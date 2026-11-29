@@ -4,7 +4,7 @@ Every Awaken Awaken no Mi release for Minecraft 1.20.1, newest first, as publish
 
 ## 4.0.1 { #v4-0-1 }
 
-<small>Released 2026-11-XX · [Download](https://www.curseforge.com/minecraft/mc-mods/awaken-awaken-no-mi/files/9887867)</small>
+<small>Released 2026-11-29 · [Download](https://www.curseforge.com/minecraft/mc-mods/awaken-awaken-no-mi/files/9887867)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>The Leopard's cooldowns fixed.</strong> 4.0.1 replaces 4.0.0 and carries all of it (see 4.0.0 below).</p>
