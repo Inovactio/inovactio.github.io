@@ -2,6 +2,21 @@
 
 Every Awaken Awaken no Mi release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/awaken-awaken-no-mi/files/all). The Minecraft 1.16.5 releases (0.2.1 to 0.7.2) are listed there too.
 
+## 4.0.1 { #v4-0-1 }
+
+<small>Released 2026-11-XX · [Download](https://www.curseforge.com/minecraft/mc-mods/awaken-awaken-no-mi/files/TO-FILL)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>The Leopard's cooldowns fixed.</strong> 4.0.1 replaces 4.0.0 and carries all of it (see 4.0.0 below).</p>
+<p>Needs <strong>AkumaLib 6.9.0</strong> or newer and <strong>Mine Mine no Mi 0.11.6</strong>, as 4.0.0 did.</p>
+<hr />
+<h3>New in 4.0.1</h3>
+<ul>
+<li><strong>Neko Neko no Mi, Model: Leopard</strong>: the awakened techniques that share a cooldown (Shugan, Madara and Bachi, or Gaicho and Hyobi) could pass it back and forth and make it grow without end, until they could never be used again. It happened to players bigger than normal size. They now keep the cooldown they should</li>
+<li><strong>If your techniques are already stuck</strong>, just log in again: a cooldown that ran away is cleared</li>
+</ul>
+</div>
+
 ## 4.0.0 { #v4-0-0 }
 
 <small>Released 2026-11-24 · [Download](https://www.curseforge.com/minecraft/mc-mods/awaken-awaken-no-mi/files/9791044)</small>
