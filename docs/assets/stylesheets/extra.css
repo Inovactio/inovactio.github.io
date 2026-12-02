@@ -214,3 +214,77 @@
   height: auto;
   border-radius: 0.3rem;
 }
+
+/* Normal / Awakened switch of a Missing fruit page (awakened.js). Without the script: the normal text, and the
+   awakening techniques below it, marked by their gold edge. */
+.md-typeset .awk-a {
+  display: none;
+}
+
+.awk-on .md-typeset .awk-a {
+  display: block;
+}
+
+.awk-on .md-typeset .awk-n {
+  display: none;
+}
+
+.awk-js:not(.awk-on) .md-typeset .awk-only,
+.awk-js:not(.awk-on) .awk-toc {
+  display: none;
+}
+
+.md-typeset .awk-only {
+  border-left: 0.2rem solid #d4a017;
+  padding-left: 0.8rem;
+}
+
+.md-typeset .awk-v {
+  color: #b8860b;
+  font-weight: 700;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .awk-v {
+  color: #f0c419;
+}
+
+/* it stays in sight under the header while the page scrolls */
+.md-typeset .awk-switch {
+  display: inline-flex;
+  position: sticky;
+  top: 3.4rem;
+  z-index: 3;
+  margin: 0 0 1em;
+  box-shadow: 0 0.1rem 0.4rem rgba(0, 0, 0, 0.25);
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.3rem;
+  overflow: hidden;
+}
+
+.md-typeset .awk-switch button {
+  padding: 0.3em 0.9em;
+  font: inherit;
+  font-size: 0.75rem;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  cursor: pointer;
+}
+
+.md-typeset .awk-switch button + button {
+  border-left: 1px solid var(--md-default-fg-color--lighter);
+}
+
+.md-typeset .awk-switch button[aria-pressed="true"] {
+  color: var(--md-primary-bg-color);
+  background: var(--md-primary-fg-color);
+}
+
+.md-typeset .awk-switch button[data-awk="1"][aria-pressed="true"] {
+  color: #000;
+  background: #f0c419;
+}
+
+.md-typeset .awk-switch button:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: -2px;
+}

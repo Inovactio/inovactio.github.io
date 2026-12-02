@@ -60,6 +60,7 @@ extra_css:
 extra_javascript:
   - assets/javascripts/sortable.js
   - assets/javascripts/model-viewer.js
+  - assets/javascripts/awakened.js
 
 # Unreleased mods: their pages stay in the repository but are not built or published.
 # Add a line here for one, and remove it (adding the page back to the nav and the home page) when it is released.
