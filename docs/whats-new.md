@@ -11,7 +11,7 @@ The pages each release added or changed, newest first. What every release does, 
 
 ## 2026-12-06: Missing Missing no Mi 9.0.0 { #2026-12-06-missing }
 
-Missing Missing no Mi 9.0.0 needs AkumaLib TO-FILL-AKUMALIB and Forge 47.4.2 or later.
+Missing Missing no Mi 9.0.0 needs AkumaLib 6.10.0 and Forge 47.4.2 or later.
 
 [Changelog](mods/missing-missing-no-mi/changelog.md#v9-0-0)
 
