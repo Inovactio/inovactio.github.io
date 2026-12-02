@@ -21,6 +21,59 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/kirin-heavy-point forms/kirin-walk-point objects/kirin-log-outouto objects/kirin-nightmare-holes objects/kirin-outouto-put"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Dream Feast](../animations/kirin-dream-feast-900.webp){ loading=lazy }
+      <figcaption>Dream Feast</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kirin Heavy Point](../animations/kirin-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Kirin Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Log Outouto](../animations/kirin-log-outouto-900.webp){ loading=lazy }
+      <figcaption>Log Outouto</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Min'ei-ka](../animations/kirin-minei-ka-900.webp){ loading=lazy }
+      <figcaption>Min'ei-ka</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mule Kick](../animations/kirin-mule-kick-900.webp){ loading=lazy }
+      <figcaption>Mule Kick</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Nightmare Holes](../animations/kirin-nightmare-holes-900.webp){ loading=lazy }
+      <figcaption>Nightmare Holes</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Outouto Put](../animations/kirin-outouto-put-900.webp){ loading=lazy }
+      <figcaption>Outouto Put</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Qilin's Strength](../animations/kirin-qilin-strength-900.webp){ loading=lazy }
+      <figcaption>Qilin's Strength</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Sleep Rings](../animations/kirin-sleep-rings-900.webp){ loading=lazy }
+      <figcaption>Sleep Rings</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kirin Walk Point](../animations/kirin-walk-point-900.webp){ loading=lazy }
+      <figcaption>Kirin Walk Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Yumeutsutsu](../animations/kirin-yumeutsutsu-900.webp){ loading=lazy }
+      <figcaption>Yumeutsutsu</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

@@ -21,6 +21,31 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/rako-heavy-point forms/rako-walk-point"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Rakko Hammer](../animations/rakko-hammer-900.webp){ loading=lazy }
+      <figcaption>Rakko Hammer</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Rako Heavy Point](../animations/rako-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Rako Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Rako Walk Point](../animations/rako-walk-point-900.webp){ loading=lazy }
+      <figcaption>Rako Walk Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Shell Breaker](../animations/shell-breaker-900.webp){ loading=lazy }
+      <figcaption>Shell Breaker</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

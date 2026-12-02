@@ -45,6 +45,10 @@ In 3D: drag to turn, scroll or pinch to zoom.
       ![Mekujira](../animations/giro-giro-giro-s1-mekujira-700.webp){ loading=lazy }
       <figcaption>Mekujira</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Peeping Mind: Kioku (awakening)](../animations/peeping-mind-kioku-900.webp){ loading=lazy }
+      <figcaption>Peeping Mind: Kioku (awakening)</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
 

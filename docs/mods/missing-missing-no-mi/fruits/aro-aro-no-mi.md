@@ -22,6 +22,51 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/constriction objects/arrow-path"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Acceleration](../animations/acceleration-900.webp){ loading=lazy }
+      <figcaption>Acceleration</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Aloe](../animations/aloe-900.webp){ loading=lazy }
+      <figcaption>Aloe</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Arrow Field (awakening)](../animations/arrow-field-900.webp){ loading=lazy }
+      <figcaption>Arrow Field (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Arrow Fist](../animations/arrow-fist-900.webp){ loading=lazy }
+      <figcaption>Arrow Fist</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Arrow Lance](../animations/arrow-lance-900.webp){ loading=lazy }
+      <figcaption>Arrow Lance</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Arrow Path](../animations/arrow-path-900.webp){ loading=lazy }
+      <figcaption>Arrow Path</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Arrow Shot](../animations/arrow-shot-900.webp){ loading=lazy }
+      <figcaption>Arrow Shot</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Constriction](../animations/constriction-900.webp){ loading=lazy }
+      <figcaption>Constriction</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Guide](../animations/guide-900.webp){ loading=lazy }
+      <figcaption>Guide</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

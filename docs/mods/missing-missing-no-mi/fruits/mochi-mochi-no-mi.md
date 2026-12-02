@@ -59,6 +59,42 @@ In 3D: drag to turn, scroll or pinch to zoom.
       ![Chikara Mochi](../animations/mochi-anim-chikara-mochi.webp){ loading=lazy }
       <figcaption>Chikara Mochi</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Amadare Mochi (awakening)](../animations/mochi-amadare-900.webp){ loading=lazy }
+      <figcaption>Amadare Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Chikara Mochi (awakening)](../animations/mochi-chikara-900.webp){ loading=lazy }
+      <figcaption>Chikara Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mochi Ginchaku (awakening)](../animations/mochi-ginchaku-900.webp){ loading=lazy }
+      <figcaption>Mochi Ginchaku (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kagami Mochi (awakening)](../animations/mochi-kagami-900.webp){ loading=lazy }
+      <figcaption>Kagami Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kashiwa Mochi (awakening)](../animations/mochi-kashiwa-900.webp){ loading=lazy }
+      <figcaption>Kashiwa Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kuri Mochi (awakening)](../animations/mochi-kuri-900.webp){ loading=lazy }
+      <figcaption>Kuri Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kuzu Mochi (awakening)](../animations/mochi-kuzu-900.webp){ loading=lazy }
+      <figcaption>Kuzu Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Muso Donuts (awakening)](../animations/mochi-muso-donuts-900.webp){ loading=lazy }
+      <figcaption>Muso Donuts (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Nagare Mochi (awakening)](../animations/mochi-nagare-900.webp){ loading=lazy }
+      <figcaption>Nagare Mochi (awakening)</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
 

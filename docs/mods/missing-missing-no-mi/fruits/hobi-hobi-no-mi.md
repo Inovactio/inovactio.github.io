@@ -57,6 +57,10 @@ In 3D: drag to turn, scroll or pinch to zoom.
       ![Zettai Meirei](../animations/hobi-hobi-hobi-s1-zettai-3p-710.webp){ loading=lazy }
       <figcaption>Zettai Meirei</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Omocha no Kuni (awakening)](../animations/omocha-no-kuni-900.webp){ loading=lazy }
+      <figcaption>Omocha no Kuni (awakening)</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
 

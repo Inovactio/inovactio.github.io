@@ -131,8 +131,6 @@ Transforms the user into a dragon hybrid with scales, claws and a long tail. Jum
 
 ![Seiryu Fly Point](../animations/seiryu-dragon-fly-720.webp){ .form-picture }
 
-![Seiryu Fly Point](../forms/seiryu-fly-point.png){ .form-picture }
-
 Transforms the user into the azure dragon, a huge flying serpent 45 blocks long with scales that take most blows. It needs room to transform
 
 | Stat | Value |

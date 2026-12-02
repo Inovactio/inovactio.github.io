@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/kabutomushi-heavy-point forms/kabutomushi-heavy-point-awakened forms/kabutomushi-walk-point forms/kabutomushi-walk-point-awakened"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/kabutomushi-heavy-point forms/kabutomushi-heavy-point-awakened forms/kabutomushi-walk-point forms/kabutomushi-walk-point-awakened forms/kabutomushi-heavy-point-awakened forms/kabutomushi-walk-point-awakened"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -68,6 +68,10 @@ In 3D: drag to turn, scroll or pinch to zoom.
       ![Beetle Ram](../animations/mushi-mushi-kabuto-s1-beetle-ram-3p-710.webp){ loading=lazy }
       <figcaption>Beetle Ram</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Great Horn Charge (awakening)](../animations/great-horn-charge-900.webp){ loading=lazy }
+      <figcaption>Great Horn Charge (awakening)</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
 
@@ -80,6 +84,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ## Kabutomushi Heavy Point { #kabutomushi-heavy-point }
 
 ![](../abilities/kabutomushi-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Kabutomushi Heavy Point](../forms/kabutomushi-heavy-point.png){ .form-picture .awk-n }![Kabutomushi Heavy Point, awakened](../forms/kabutomushi-heavy-point-awakened.png){ .form-picture .awk-a }
 
 ![Kabutomushi Heavy Point](../forms/kabutomushi-heavy-point.png){ .form-picture .awk-n }![Kabutomushi Heavy Point, awakened](../forms/kabutomushi-heavy-point-awakened.png){ .form-picture .awk-a }
 
@@ -138,6 +144,8 @@ Transforms the user into a rhinoceros beetle hybrid, with a horn, a hard shell, 
 ## Kabutomushi Walk Point { #kabutomushi-walk-point }
 
 ![](../abilities/kabutomushi-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Kabutomushi Walk Point](../forms/kabutomushi-walk-point.png){ .form-picture .awk-n }![Kabutomushi Walk Point, awakened](../forms/kabutomushi-walk-point-awakened.png){ .form-picture .awk-a }
 
 ![Kabutomushi Walk Point](../forms/kabutomushi-walk-point.png){ .form-picture .awk-n }![Kabutomushi Walk Point, awakened](../forms/kabutomushi-walk-point-awakened.png){ .form-picture .awk-a }
 

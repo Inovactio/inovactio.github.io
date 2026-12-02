@@ -23,6 +23,47 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/hound-heavy-point forms/hound-walk-point objects/hound-phantom-pack"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Baying](../animations/hound-baying-900.webp){ loading=lazy }
+      <figcaption>Baying</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Hound Heavy Point](../animations/hound-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Hound Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Hold Fast](../animations/hound-hold-fast-900.webp){ loading=lazy }
+      <figcaption>Hold Fast</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Hunting Run](../animations/hound-hunting-run-900.webp){ loading=lazy }
+      <figcaption>Hunting Run</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Phantom Pack (awakening)](../animations/hound-phantom-pack-900.webp){ loading=lazy }
+      <figcaption>Phantom Pack (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Prey Mark](../animations/hound-prey-mark-900.webp){ loading=lazy }
+      <figcaption>Prey Mark</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The Kill (awakening)](../animations/hound-the-kill-900.webp){ loading=lazy }
+      <figcaption>The Kill (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Hound Walk Point](../animations/hound-walk-point-900.webp){ loading=lazy }
+      <figcaption>Hound Walk Point</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

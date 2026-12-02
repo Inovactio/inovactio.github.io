@@ -21,6 +21,39 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/chihuahua-heavy-point forms/chihuahua-walk-point"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Chihuahua Heavy Point](../animations/chihuahua-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Chihuahua Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Little Tyrant](../animations/chihuahua-little-tyrant-900.webp){ loading=lazy }
+      <figcaption>Little Tyrant</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Scruff Hold](../animations/chihuahua-scruff-hold-900.webp){ loading=lazy }
+      <figcaption>Scruff Hold</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Shivers](../animations/chihuahua-shivers-900.webp){ loading=lazy }
+      <figcaption>Shivers</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Snap](../animations/chihuahua-snap-900.webp){ loading=lazy }
+      <figcaption>Snap</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Yapping](../animations/chihuahua-yapping-900.webp){ loading=lazy }
+      <figcaption>Yapping</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

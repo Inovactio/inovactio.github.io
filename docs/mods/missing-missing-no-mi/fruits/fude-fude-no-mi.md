@@ -21,7 +21,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/nuke-suzume objects/nobori-ryu objects/kazenbo objects/ink-snakes forms/flat-hiding"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/nuke-suzume objects/nobori-ryu objects/kazenbo objects/ink-snakes objects/ink-double objects/sumigumo forms/flat-hiding objects/ukiyo-e-no-kuni"></div>
 
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -168,6 +168,8 @@ Needs a brush in one hand
 
 ![](../abilities/ink-double.png){ .ability-icon } *Active*
 
+![Ink Double](../objects/ink-double.png){ .form-picture }
+
 The user draws a copy of themselves in ink on the ground in front of them. After a short moment it comes to life and stands there under their name, for 30 seconds at most, the monsters that see it attack it instead of the user. When it is destroyed it bursts into ink and blinds everyone near it.
 
 Using the ability again dissolves the copy. It also dissolves in water
@@ -182,6 +184,8 @@ Needs a brush in one hand
 ## Sumigumo { #sumigumo }
 
 ![](../abilities/sumigumo.png){ .ability-icon } *Active*
+
+![Sumigumo](../objects/sumigumo.png){ .form-picture }
 
 The user draws a cloud of ink on the ground where they are looking. After a short moment it rises and spreads above that place for 15 seconds, the enemies under it are blinded and monsters lose track of their targets.
 
@@ -318,6 +322,8 @@ Needs a brush in one hand
 ## Ukiyo-e no Kuni { #ukiyo-e-no-kuni }
 
 ![](../abilities/ukiyo-e-no-kuni.png){ .ability-icon } *Active · Awakening*
+
+![Ukiyo-e no Kuni](../objects/ukiyo-e-no-kuni.png){ .form-picture }
 
 Awakened. The ground and the walls around where the user stands become a canvas. The drawings they make on it come to life at once, on any block they look at, and hold no ink as long as the canvas is there. At the end, or when used again, a great wave of ink crosses the canvas where the user is looking, all the enemies on it are hurt and carried away.
 

@@ -21,6 +21,43 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/onigumo-heavy-point forms/onigumo-walk-point"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Demon Spider Thrust](../animations/demon-spider-thrust-900.webp){ loading=lazy }
+      <figcaption>Demon Spider Thrust</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Eight Arm Flurry](../animations/eight-arm-flurry-900.webp){ loading=lazy }
+      <figcaption>Eight Arm Flurry</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Onigumo Heavy Point](../animations/onigumo-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Onigumo Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Onigumo Walk Point](../animations/onigumo-walk-point-900.webp){ loading=lazy }
+      <figcaption>Onigumo Walk Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Spider Pin](../animations/spider-pin-900.webp){ loading=lazy }
+      <figcaption>Spider Pin</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Spider Pounce](../animations/spider-pounce-900.webp){ loading=lazy }
+      <figcaption>Spider Pounce</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Spider Whirl](../animations/spider-whirl-900.webp){ loading=lazy }
+      <figcaption>Spider Whirl</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

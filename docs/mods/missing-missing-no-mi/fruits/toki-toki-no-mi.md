@@ -12,7 +12,7 @@
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/toki-dial"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/toki-dial objects/jump-ahead"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -41,6 +41,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ![](../abilities/jump-ahead.png){ .ability-icon } *Active*
 
 ![Ring of hours](../objects/toki-dial.png){ .form-picture }
+
+![Jump Ahead](../objects/jump-ahead.png){ .form-picture }
 
 The user leaps ahead in time, they vanish, out of everyone's reach, and come back at the same place once the chosen time has passed.
 

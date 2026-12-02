@@ -21,6 +21,47 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/koala-heavy-point forms/koala-walk-point"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Eucalyptus](../animations/eucalyptus-900.webp){ loading=lazy }
+      <figcaption>Eucalyptus</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Jailer Beating](../animations/jailer-beating-900.webp){ loading=lazy }
+      <figcaption>Jailer Beating</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Bellow](../animations/koala-bellow-900.webp){ loading=lazy }
+      <figcaption>Bellow</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Koala Claw](../animations/koala-claw-900.webp){ loading=lazy }
+      <figcaption>Koala Claw</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Koala Heavy Point](../animations/koala-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Koala Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Koala Hug](../animations/koala-hug-900.webp){ loading=lazy }
+      <figcaption>Koala Hug</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Scent](../animations/koala-scent-900.webp){ loading=lazy }
+      <figcaption>Scent</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Koala Walk Point](../animations/koala-walk-point-900.webp){ loading=lazy }
+      <figcaption>Koala Walk Point</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

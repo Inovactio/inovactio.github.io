@@ -37,6 +37,10 @@ In 3D: drag to turn, scroll or pinch to zoom.
       ![Charlestone](../animations/ishi-ishi-ishi-s1-charlestone-700.webp){ loading=lazy }
       <figcaption>Charlestone</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Ishi no Kuni (awakening)](../animations/ishi-no-kuni-900.webp){ loading=lazy }
+      <figcaption>Ishi no Kuni (awakening)</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
 

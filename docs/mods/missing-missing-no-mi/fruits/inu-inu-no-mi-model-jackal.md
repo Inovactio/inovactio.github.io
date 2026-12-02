@@ -51,6 +51,10 @@ In 3D: drag to turn, scroll or pinch to zoom.
       ![Anubisu no Shinpan](../animations/inu-inu-jackal-walk-anubis.webp){ loading=lazy }
       <figcaption>Anubisu no Shinpan</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Anubisu no Shinpan (awakening)](../animations/anubisu-no-shinpan-900.webp){ loading=lazy }
+      <figcaption>Anubisu no Shinpan (awakening)</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
 

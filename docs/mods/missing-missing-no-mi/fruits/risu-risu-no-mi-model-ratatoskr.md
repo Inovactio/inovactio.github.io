@@ -21,6 +21,35 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/ratatoskr-heavy-point forms/ratatoskr-walk-point"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Freezing Mist](../animations/freezing-mist-900.webp){ loading=lazy }
+      <figcaption>Freezing Mist</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Niflheim](../animations/niflheim-900.webp){ loading=lazy }
+      <figcaption>Niflheim</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ragna Go-Arrow](../animations/ragna-go-arrow-900.webp){ loading=lazy }
+      <figcaption>Ragna Go-Arrow</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ratatoskr Heavy Point](../animations/ratatoskr-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Ratatoskr Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ratatoskr Walk Point](../animations/ratatoskr-walk-point-900.webp){ loading=lazy }
+      <figcaption>Ratatoskr Walk Point</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

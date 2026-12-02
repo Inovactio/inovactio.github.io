@@ -43,6 +43,10 @@ In 3D: drag to turn, scroll or pinch to zoom.
       ![Suketo](../animations/guru-legs-spin.webp){ loading=lazy }
       <figcaption>Suketo</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Guru Guru: Taifu (awakening)](../animations/guru-taifu-900.webp){ loading=lazy }
+      <figcaption>Guru Guru: Taifu (awakening)</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
 

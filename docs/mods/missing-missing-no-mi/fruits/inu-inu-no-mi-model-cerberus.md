@@ -22,7 +22,56 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/cerberus-heavy-point forms/cerberus-heavy-point-awakened forms/cerberus-walk-point forms/cerberus-walk-point-awakened"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/cerberus-heavy-point forms/cerberus-heavy-point-awakened forms/cerberus-heavy-point-awakened forms/cerberus-walk-point forms/cerberus-walk-point-awakened forms/cerberus-walk-point-awakened"></div>
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Black Flame Fangs (awakening)](../animations/black-flame-fangs-900.webp){ loading=lazy }
+      <figcaption>Black Flame Fangs (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Cerberus Heavy Point](../animations/cerberus-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Cerberus Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Pounce](../animations/cerberus-pounce-900.webp){ loading=lazy }
+      <figcaption>Pounce</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Cerberus Walk Point](../animations/cerberus-walk-point-900.webp){ loading=lazy }
+      <figcaption>Cerberus Walk Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Flying Pack (awakening)](../animations/flying-pack-900.webp){ loading=lazy }
+      <figcaption>Flying Pack (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Scramble](../animations/scramble-900.webp){ loading=lazy }
+      <figcaption>Scramble</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Smoke Leash (awakening)](../animations/smoke-leash-900.webp){ loading=lazy }
+      <figcaption>Smoke Leash (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Spiked Collars](../animations/spiked-collars-900.webp){ loading=lazy }
+      <figcaption>Spiked Collars</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Triple Bite](../animations/triple-bite-900.webp){ loading=lazy }
+      <figcaption>Triple Bite</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Triple Howl](../animations/triple-howl-900.webp){ loading=lazy }
+      <figcaption>Triple Howl</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 

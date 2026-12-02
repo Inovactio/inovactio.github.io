@@ -22,6 +22,47 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/caterpillar-heavy-point forms/caterpillar-walk-point objects/caterpillar-silk-prison"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Crawler Charge](../animations/caterpillar-crawler-charge-900.webp){ loading=lazy }
+      <figcaption>Crawler Charge</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Gnaw](../animations/caterpillar-gnaw-900.webp){ loading=lazy }
+      <figcaption>Gnaw</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Caterpillar Heavy Point](../animations/caterpillar-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Caterpillar Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Nettle Hairs](../animations/caterpillar-nettle-hairs-900.webp){ loading=lazy }
+      <figcaption>Nettle Hairs</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Silk Prison (awakening)](../animations/caterpillar-silk-prison-900.webp){ loading=lazy }
+      <figcaption>Silk Prison (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Silk Spit](../animations/caterpillar-silk-spit-900.webp){ loading=lazy }
+      <figcaption>Silk Spit</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Silk Wrap](../animations/caterpillar-silk-wrap-900.webp){ loading=lazy }
+      <figcaption>Silk Wrap</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Caterpillar Walk Point](../animations/caterpillar-walk-point-900.webp){ loading=lazy }
+      <figcaption>Caterpillar Walk Point</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

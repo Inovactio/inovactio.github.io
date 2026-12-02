@@ -22,6 +22,27 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/bat-assault-point forms/bat-fly-point"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Bat Assault Point](../animations/bat-assault-point-900.webp){ loading=lazy }
+      <figcaption>Bat Assault Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Bat Fly Point](../animations/bat-fly-point-900.webp){ loading=lazy }
+      <figcaption>Bat Fly Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Thermal Vision](../animations/thermal-vision-900.webp){ loading=lazy }
+      <figcaption>Thermal Vision</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

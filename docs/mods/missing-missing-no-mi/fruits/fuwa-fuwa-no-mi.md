@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/shishi-odoshi objects/chimaki objects/zanpa objects/item-kaiten"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/shishi-odoshi objects/chimaki objects/zanpa objects/item-kaiten objects/shishi-odoshi-colossal"></div>
 
 <!-- animations -->
 ??? example "Animations"

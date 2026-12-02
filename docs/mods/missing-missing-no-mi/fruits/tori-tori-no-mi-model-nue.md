@@ -22,6 +22,47 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/nue-heavy-point forms/nue-walk-point objects/nue-thunder-of-the-nue"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Abduction](../animations/nue-abduction-900.webp){ loading=lazy }
+      <figcaption>Abduction</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Nue Heavy Point](../animations/nue-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Nue Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ominous Cry](../animations/nue-ominous-cry-900.webp){ loading=lazy }
+      <figcaption>Ominous Cry</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Snake Tail](../animations/nue-snake-tail-900.webp){ loading=lazy }
+      <figcaption>Snake Tail</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Thunder of the Nue (awakening)](../animations/nue-thunder-of-the-nue-900.webp){ loading=lazy }
+      <figcaption>Thunder of the Nue (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Tiger Claws](../animations/nue-tiger-claws-900.webp){ loading=lazy }
+      <figcaption>Tiger Claws</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Nue Walk Point](../animations/nue-walk-point-900.webp){ loading=lazy }
+      <figcaption>Nue Walk Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Yokai Flames](../animations/nue-yokai-flames-900.webp){ loading=lazy }
+      <figcaption>Yokai Flames</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

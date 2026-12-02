@@ -21,6 +21,51 @@ In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/bull-heavy-point forms/bull-walk-point"></div>
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Bellow](../animations/bull-bellow-900.webp){ loading=lazy }
+      <figcaption>Bellow</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Chokehold](../animations/bull-chokehold-900.webp){ loading=lazy }
+      <figcaption>Chokehold</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Bull Heavy Point](../animations/bull-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Bull Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Hoof Stomp](../animations/bull-hoof-stomp-900.webp){ loading=lazy }
+      <figcaption>Hoof Stomp</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Horn Charge](../animations/bull-horn-charge-900.webp){ loading=lazy }
+      <figcaption>Horn Charge</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Joined Fists](../animations/bull-joined-fists-900.webp){ loading=lazy }
+      <figcaption>Joined Fists</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Scent](../animations/bull-scent-900.webp){ loading=lazy }
+      <figcaption>Scent</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Sudden Rush](../animations/bull-sudden-rush-900.webp){ loading=lazy }
+      <figcaption>Sudden Rush</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Bull Walk Point](../animations/bull-walk-point-900.webp){ loading=lazy }
+      <figcaption>Bull Walk Point</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
