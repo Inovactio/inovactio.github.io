@@ -74,17 +74,17 @@ Transforms the user into a fox-woman hybrid with nine tails, which focuses on ag
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +12 |
-| Step Height | +0.5 |
-| Armor | +14 |
-| Fall Resistance | +3 |
-| Toughness | +3 |
 | Entity Reach | +0.5 |
-| Max Health | +15 |
-| Jump Height | +1 |
-| Attack Speed | +0.2 |
-| Speed | +0.14 |
 | Knockback Resistance | +0.3 |
+| Step Height | +0.5 |
+| Speed | +0.14 |
+| Armor | +14 |
+| Jump Height | +1 |
+| Fall Resistance | +3 |
+| Punch Damage | +12 |
+| Max Health | +15 |
+| Attack Speed | +0.2 |
+| Toughness | +3 |
 
 </div>
 
@@ -94,18 +94,18 @@ Transforms the user into a fox-woman hybrid with nine tails, which focuses on ag
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+18</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +0.5 |
-| Armor | <span class="awk-v">+21</span> |
-| Fall Resistance | +3 |
-| Toughness | <span class="awk-v">+5</span> |
 | Entity Reach | +0.5 |
-| Max Health | <span class="awk-v">+22.5</span> |
-| Jump Height | +1 |
-| Attack Speed | +0.2 |
-| Speed | +0.14 |
 | Knockback Resistance | +0.3 |
+| Step Height | +0.5 |
+| Speed | +0.14 |
+| Armor | <span class="awk-v">+21</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1 |
+| Fall Resistance | +3 |
+| Punch Damage | <span class="awk-v">+18</span> |
+| Max Health | <span class="awk-v">+22.5</span> |
+| Attack Speed | +0.2 |
+| Toughness | <span class="awk-v">+5</span> |
 
 </div>
 
@@ -128,17 +128,17 @@ Transforms the user into a great nine-tailed fox, which focuses on speed and lon
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +14 |
-| Step Height | +1 |
-| Armor | +15 |
-| Fall Resistance | +5 |
-| Toughness | +3 |
 | Entity Reach | +1 |
-| Max Health | +20 |
-| Jump Height | +1.6 |
-| Attack Speed | +0.1 |
-| Speed | +0.38 |
 | Knockback Resistance | +0.5 |
+| Step Height | +1 |
+| Speed | +0.38 |
+| Armor | +15 |
+| Jump Height | +1.6 |
+| Fall Resistance | +5 |
+| Punch Damage | +14 |
+| Max Health | +20 |
+| Attack Speed | +0.1 |
+| Toughness | +3 |
 
 </div>
 
@@ -148,18 +148,18 @@ Transforms the user into a great nine-tailed fox, which focuses on speed and lon
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+21</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+22.5</span> |
-| Fall Resistance | +5 |
-| Toughness | <span class="awk-v">+5</span> |
 | Entity Reach | +1 |
-| Max Health | <span class="awk-v">+30</span> |
-| Jump Height | +1.6 |
-| Attack Speed | +0.1 |
-| Speed | +0.38 |
 | Knockback Resistance | +0.5 |
+| Step Height | +1 |
+| Speed | +0.38 |
+| Armor | <span class="awk-v">+22.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1.6 |
+| Fall Resistance | +5 |
+| Punch Damage | <span class="awk-v">+21</span> |
+| Max Health | <span class="awk-v">+30</span> |
+| Attack Speed | +0.1 |
+| Toughness | <span class="awk-v">+5</span> |
 
 </div>
 

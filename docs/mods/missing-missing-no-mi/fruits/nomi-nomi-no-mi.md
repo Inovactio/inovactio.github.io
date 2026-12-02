@@ -10,6 +10,10 @@
 | **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 10: 8 active, 2 passive |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/nomi-satellites"></div>
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -186,6 +190,8 @@ If used while crouching and looking at their Punk Records, they take it back as 
 ## Satellites { #nomi-satellites }
 
 ![](../abilities/nomi-satellites.png){ .ability-icon } *Active*
+
+![Satellites](../objects/nomi-satellites.png){ .form-picture }
 
 The user calls the satellites made at their Punk Records, which follow them and take the orders of Command. Used again, they go back to it. They mend by themselves, and a destroyed one is back after 10 minutes.
 

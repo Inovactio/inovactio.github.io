@@ -63,17 +63,17 @@ Transforms the user into an albatross hybrid, which can fly for a very long time
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +3 |
-| Step Height | +0.5 |
-| Armor | +4 |
-| Fall Resistance | +500 |
-| Toughness | +2 |
-| Max Health | x1.15 |
-| Jump Height | +1.3 |
-| Swim Speed | +1 |
-| Attack Speed | +0.1 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.2 |
+| Step Height | +0.5 |
+| Speed | +0.1 |
+| Armor | +4 |
+| Swim Speed | +1 |
+| Jump Height | +1.3 |
+| Fall Resistance | +500 |
+| Punch Damage | +3 |
+| Max Health | x1.15 |
+| Attack Speed | +0.1 |
+| Toughness | +2 |
 
 </div>
 
@@ -83,18 +83,18 @@ Transforms the user into an albatross hybrid, which can fly for a very long time
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+4.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +0.5 |
-| Armor | <span class="awk-v">+8</span> |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+4</span> |
-| Max Health | <span class="awk-v">x1.24</span> |
-| Jump Height | +1.3 |
-| Swim Speed | +1 |
-| Attack Speed | +0.1 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.2 |
+| Step Height | +0.5 |
+| Speed | +0.1 |
+| Armor | <span class="awk-v">+8</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Swim Speed | +1 |
+| Jump Height | +1.3 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+4.5</span> |
+| Max Health | <span class="awk-v">x1.24</span> |
+| Attack Speed | +0.1 |
+| Toughness | <span class="awk-v">+4</span> |
 
 </div>
 
@@ -117,17 +117,17 @@ Transforms the user into a great albatross, which flies for a very long time, fa
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +2 |
-| Step Height | +1 |
-| Armor | +2 |
-| Fall Resistance | +500 |
-| Toughness | +1 |
-| Max Health | x1.1 |
-| Jump Height | +1 |
-| Swim Speed | +1 |
-| Attack Speed | +0.2 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.2 |
+| Step Height | +1 |
+| Speed | +0.1 |
+| Armor | +2 |
+| Swim Speed | +1 |
+| Jump Height | +1 |
+| Fall Resistance | +500 |
+| Punch Damage | +2 |
+| Max Health | x1.1 |
+| Attack Speed | +0.2 |
+| Toughness | +1 |
 
 </div>
 
@@ -137,18 +137,18 @@ Transforms the user into a great albatross, which flies for a very long time, fa
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+3</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+6</span> |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+3</span> |
-| Max Health | <span class="awk-v">x1.15</span> |
-| Jump Height | +1 |
-| Swim Speed | +1 |
-| Attack Speed | +0.2 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.2 |
+| Step Height | +1 |
+| Speed | +0.1 |
+| Armor | <span class="awk-v">+6</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Swim Speed | +1 |
+| Jump Height | +1 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+3</span> |
+| Max Health | <span class="awk-v">x1.15</span> |
+| Attack Speed | +0.2 |
+| Toughness | <span class="awk-v">+3</span> |
 
 </div>
 

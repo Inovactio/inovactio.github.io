@@ -166,11 +166,11 @@ Makes the user very heavy, they take no knockback and less damage but moves slow
 
 | Stat | Value |
 |---|---|
+| Knockback Resistance | +1 |
 | Armor | +8 |
 | Armor Toughness | +4 |
 | Speed | <span class="stat-malus">-0.04</span> |
 | Jump Height | <span class="stat-malus">-0.6</span> |
-| Knockback Resistance | +1 |
 
 </div>
 
@@ -187,9 +187,9 @@ Makes the user very heavy, they take no knockback and less damage, but still mov
 
 | Stat | Value |
 |---|---|
+| Knockback Resistance | +1 |
 | Armor | +8 |
 | Armor Toughness | +4 |
-| Knockback Resistance | +1 |
 
 </div>
 

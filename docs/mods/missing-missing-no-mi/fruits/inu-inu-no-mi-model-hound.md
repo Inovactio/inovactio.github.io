@@ -90,10 +90,10 @@ Transforms the user into a hound-man, a tireless tracker with a bloodhound's ear
 | Stat | Value |
 |---|---|
 | Step Height | +1 |
-| Armor | +10 |
-| Toughness | +2 |
-| Max Health | +6 |
 | Speed | +0.28 |
+| Armor | +10 |
+| Max Health | +6 |
+| Toughness | +2 |
 
 </div>
 
@@ -103,12 +103,12 @@ Transforms the user into a hound-man, a tireless tracker with a bloodhound's ear
 
 | Stat | Value |
 |---|---|
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Step Height | +1 |
-| Armor | <span class="awk-v">+15</span> |
-| Toughness | <span class="awk-v">+4</span> |
-| Max Health | <span class="awk-v">+9</span> |
 | Speed | +0.28 |
+| Armor | <span class="awk-v">+15</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Max Health | <span class="awk-v">+9</span> |
+| Toughness | <span class="awk-v">+4</span> |
 
 </div>
 
@@ -132,11 +132,11 @@ Transforms the user into a big red bloodhound that runs its prey down.
 | Stat | Value |
 |---|---|
 | Step Height | +1 |
-| Armor | +8 |
-| Toughness | +2 |
-| Max Health | +6 |
-| Jump Height | +0.3 |
 | Speed | +0.63 |
+| Armor | +8 |
+| Jump Height | +0.3 |
+| Max Health | +6 |
+| Toughness | +2 |
 
 </div>
 
@@ -146,13 +146,13 @@ Transforms the user into a big red bloodhound that runs its prey down.
 
 | Stat | Value |
 |---|---|
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Step Height | +1 |
-| Armor | <span class="awk-v">+12</span> |
-| Toughness | <span class="awk-v">+4</span> |
-| Max Health | <span class="awk-v">+9</span> |
-| Jump Height | +0.3 |
 | Speed | +0.63 |
+| Armor | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +0.3 |
+| Max Health | <span class="awk-v">+9</span> |
+| Toughness | <span class="awk-v">+4</span> |
 
 </div>
 

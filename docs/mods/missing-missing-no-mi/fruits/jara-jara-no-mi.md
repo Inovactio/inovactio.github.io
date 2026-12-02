@@ -276,8 +276,8 @@ Diamond chains make the armour 50% stronger
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +8 |
+| Knockback Resistance | +0.6 |
+| Speed | <span class="stat-malus">x0.85</span> |
 | Armor Toughness | +7 |
 | Armor | +16 |
-| Speed | <span class="stat-malus">x0.85</span> |
-| Knockback Resistance | +0.6 |
+| Punch Damage | +8 |

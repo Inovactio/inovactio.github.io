@@ -309,9 +309,9 @@ Inflates the user into a giant balloon, the first hit taken makes it explode ins
 
 | Stat | Value |
 |---|---|
-| Jump Height | <span class="stat-malus">-0.5</span> |
-| Speed | <span class="stat-malus">-0.21</span> |
 | Knockback Resistance | +1 |
+| Speed | <span class="stat-malus">-0.21</span> |
+| Jump Height | <span class="stat-malus">-0.5</span> |
 
 </div>
 
@@ -332,9 +332,9 @@ Inflates the user into a giant balloon, the first 2 hits taken each make it expl
 
 | Stat | Value |
 |---|---|
-| Jump Height | <span class="stat-malus">-0.5</span> |
-| Speed | <span class="stat-malus">-0.21</span> |
 | Knockback Resistance | +1 |
+| Speed | <span class="stat-malus">-0.21</span> |
+| Jump Height | <span class="stat-malus">-0.5</span> |
 
 </div>
 

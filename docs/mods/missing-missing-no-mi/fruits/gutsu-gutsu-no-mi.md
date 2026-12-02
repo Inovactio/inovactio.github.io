@@ -251,11 +251,11 @@ The user covers their whole body with the metal of their furnace. They become mu
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +3 |
+| Knockback Resistance | +0.5 |
+| Speed | <span class="stat-malus">x0.8</span> |
 | Armor Toughness | +4 |
 | Armor | +12 |
-| Speed | <span class="stat-malus">x0.8</span> |
-| Knockback Resistance | +0.5 |
+| Punch Damage | +3 |
 
 ## Overfed { #overfed }
 
@@ -283,11 +283,11 @@ The furnace burns its metal for as long as the form lasts, and the form ends whe
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +6 |
-| Armor | +6 |
-| Max Health | x1.5 |
-| Speed | <span class="stat-malus">x0.9</span> |
 | Knockback Resistance | +0.5 |
+| Speed | <span class="stat-malus">x0.9</span> |
+| Armor | +6 |
+| Punch Damage | +6 |
+| Max Health | x1.5 |
 
 </div>
 
@@ -307,10 +307,10 @@ The furnace burns its metal for as long as the form lasts, and the form ends whe
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +6 |
-| Armor | +6 |
-| Max Health | x1.5 |
-| Speed | <span class="stat-malus">x0.9</span> |
 | Knockback Resistance | +0.5 |
+| Speed | <span class="stat-malus">x0.9</span> |
+| Armor | +6 |
+| Punch Damage | +6 |
+| Max Health | x1.5 |
 
 </div>

@@ -71,12 +71,12 @@ Transforms the user into a sea otter hybrid, sturdy and hard to push back, stron
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +9 |
-| Armor | +12 |
-| Toughness | +3 |
-| Max Health | +8 |
-| Speed | +0.07 |
 | Knockback Resistance | +0.4 |
+| Speed | +0.07 |
+| Armor | +12 |
+| Punch Damage | +9 |
+| Max Health | +8 |
+| Toughness | +3 |
 
 </div>
 
@@ -86,13 +86,13 @@ Transforms the user into a sea otter hybrid, sturdy and hard to push back, stron
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+13.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Armor | <span class="awk-v">+18</span> |
-| Toughness | <span class="awk-v">+5</span> |
-| Max Health | <span class="awk-v">+12</span> |
-| Speed | +0.07 |
 | Knockback Resistance | +0.4 |
+| Speed | +0.07 |
+| Armor | <span class="awk-v">+18</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Max Health | <span class="awk-v">+12</span> |
+| Toughness | <span class="awk-v">+5</span> |
 
 </div>
 
@@ -115,9 +115,9 @@ Transforms the user into a sea otter, quick and low, small enough to slip throug
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +6 |
-| Armor | +7 |
 | Speed | +0.31 |
+| Armor | +7 |
+| Punch Damage | +6 |
 
 </div>
 
@@ -127,11 +127,11 @@ Transforms the user into a sea otter, quick and low, small enough to slip throug
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+9</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Armor | <span class="awk-v">+11</span> |
-| Toughness | <span class="awk-v">+2</span> |
 | Speed | +0.31 |
+| Armor | <span class="awk-v">+11</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Punch Damage | <span class="awk-v">+9</span> |
+| Toughness | <span class="awk-v">+2</span> |
 
 </div>
 

@@ -99,15 +99,15 @@ Transforms the user into a qilin centaur that walks on golden clouds.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +14 |
-| Step Height | +1 |
-| Armor | +16 |
-| Fall Resistance | +500 |
-| Toughness | +5 |
-| Max Health | +20 |
-| Jump Height | +1.2 |
-| Speed | +0.21 |
 | Knockback Resistance | +0.5 |
+| Step Height | +1 |
+| Speed | +0.21 |
+| Armor | +16 |
+| Jump Height | +1.2 |
+| Fall Resistance | +500 |
+| Punch Damage | +14 |
+| Max Health | +20 |
+| Toughness | +5 |
 
 </div>
 
@@ -117,16 +117,16 @@ Transforms the user into a qilin centaur that walks on golden clouds.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+21</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+24</span> |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+7.5</span> |
-| Max Health | <span class="awk-v">+30</span> |
-| Jump Height | +1.2 |
-| Speed | +0.21 |
 | Knockback Resistance | +0.5 |
+| Step Height | +1 |
+| Speed | +0.21 |
+| Armor | <span class="awk-v">+24</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1.2 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+21</span> |
+| Max Health | <span class="awk-v">+30</span> |
+| Toughness | <span class="awk-v">+7.5</span> |
 
 </div>
 
@@ -149,16 +149,16 @@ Transforms the user into a qilin that walks on golden clouds.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +18 |
-| Step Height | +1.5 |
-| Armor | +22 |
-| Fall Resistance | +500 |
-| Toughness | +8 |
 | Entity Reach | +2 |
-| Max Health | +40 |
-| Jump Height | +1.6 |
-| Speed | +0.35 |
 | Knockback Resistance | +1 |
+| Step Height | +1.5 |
+| Speed | +0.35 |
+| Armor | +22 |
+| Jump Height | +1.6 |
+| Fall Resistance | +500 |
+| Punch Damage | +18 |
+| Max Health | +40 |
+| Toughness | +8 |
 
 </div>
 
@@ -168,17 +168,17 @@ Transforms the user into a qilin that walks on golden clouds.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+27</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1.5 |
-| Armor | <span class="awk-v">+33</span> |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+12</span> |
 | Entity Reach | +2 |
-| Max Health | <span class="awk-v">+60</span> |
-| Jump Height | +1.6 |
-| Speed | +0.35 |
 | Knockback Resistance | +1 |
+| Step Height | +1.5 |
+| Speed | +0.35 |
+| Armor | <span class="awk-v">+33</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1.6 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+27</span> |
+| Max Health | <span class="awk-v">+60</span> |
+| Toughness | <span class="awk-v">+12</span> |
 
 </div>
 
@@ -324,8 +324,8 @@ The user fuses with one of their nightmares and takes its body: twice as big, th
 
 | Stat | Value |
 |---|---|
-| Punch Damage | x1.5 |
 | Size | +1 |
+| Punch Damage | x1.5 |
 
 ## Dream Feast { #kirin-dream-feast }
 

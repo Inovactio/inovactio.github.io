@@ -83,12 +83,12 @@ Transforms the user into a spider-man: six spider arms grow out of the back of t
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +7 |
-| Armor | +15 |
-| Toughness | +3 |
 | Entity Reach | +1 |
-| Max Health | +10 |
 | Speed | +0.07 |
+| Armor | +15 |
+| Punch Damage | +7 |
+| Max Health | +10 |
+| Toughness | +3 |
 
 </div>
 
@@ -98,13 +98,13 @@ Transforms the user into a spider-man: six spider arms grow out of the back of t
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+10.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Armor | <span class="awk-v">+22.5</span> |
-| Toughness | <span class="awk-v">+5</span> |
 | Entity Reach | +1 |
-| Max Health | <span class="awk-v">+15</span> |
 | Speed | +0.07 |
+| Armor | <span class="awk-v">+22.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Max Health | <span class="awk-v">+15</span> |
+| Toughness | <span class="awk-v">+5</span> |
 
 </div>
 
@@ -127,12 +127,12 @@ Transforms the user into a big spider that climbs walls.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +8 |
 | Step Height | +1 |
-| Armor | +16 |
-| Toughness | +4 |
-| Max Health | +16 |
 | Speed | +0.24 |
+| Armor | +16 |
+| Punch Damage | +8 |
+| Max Health | +16 |
+| Toughness | +4 |
 
 </div>
 
@@ -142,13 +142,13 @@ Transforms the user into a big spider that climbs walls.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+12</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Step Height | +1 |
-| Armor | <span class="awk-v">+24</span> |
-| Toughness | <span class="awk-v">+6</span> |
-| Max Health | <span class="awk-v">+24</span> |
 | Speed | +0.24 |
+| Armor | <span class="awk-v">+24</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Punch Damage | <span class="awk-v">+12</span> |
+| Max Health | <span class="awk-v">+24</span> |
+| Toughness | <span class="awk-v">+6</span> |
 
 </div>
 

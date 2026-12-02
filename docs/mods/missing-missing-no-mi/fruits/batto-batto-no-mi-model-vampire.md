@@ -68,16 +68,16 @@ Transforms the user into a winged vampire with fangs and claws, which can fly an
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +9 |
-| Step Height | +0.5 |
-| Armor | +6 |
-| Fall Resistance | +500 |
-| Toughness | +3 |
-| Max Health | x1.4 |
-| Jump Height | +1.3 |
-| Attack Speed | +0.2 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.3 |
+| Step Height | +0.5 |
+| Speed | +0.1 |
+| Armor | +6 |
+| Jump Height | +1.3 |
+| Fall Resistance | +500 |
+| Punch Damage | +9 |
+| Max Health | x1.4 |
+| Attack Speed | +0.2 |
+| Toughness | +3 |
 
 </div>
 
@@ -87,17 +87,17 @@ Transforms the user into a winged vampire with fangs and claws, which can fly an
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+13.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +0.5 |
-| Armor | <span class="awk-v">+10</span> |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+5</span> |
-| Max Health | <span class="awk-v">x1.68</span> |
-| Jump Height | +1.3 |
-| Attack Speed | +0.2 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.3 |
+| Step Height | +0.5 |
+| Speed | +0.1 |
+| Armor | <span class="awk-v">+10</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1.3 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Max Health | <span class="awk-v">x1.68</span> |
+| Attack Speed | +0.2 |
+| Toughness | <span class="awk-v">+5</span> |
 
 </div>
 
@@ -120,16 +120,16 @@ Transforms the user into a giant bat, fast in the air
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +7 |
-| Step Height | +1 |
-| Armor | +4 |
-| Fall Resistance | +500 |
-| Toughness | +2 |
-| Max Health | x1.3 |
-| Jump Height | +1 |
-| Attack Speed | +0.2 |
-| Speed | +0.21 |
 | Knockback Resistance | +0.3 |
+| Step Height | +1 |
+| Speed | +0.21 |
+| Armor | +4 |
+| Jump Height | +1 |
+| Fall Resistance | +500 |
+| Punch Damage | +7 |
+| Max Health | x1.3 |
+| Attack Speed | +0.2 |
+| Toughness | +2 |
 
 </div>
 
@@ -139,17 +139,17 @@ Transforms the user into a giant bat, fast in the air
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+10.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+8</span> |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+4</span> |
-| Max Health | <span class="awk-v">x1.5</span> |
-| Jump Height | +1 |
-| Attack Speed | +0.2 |
-| Speed | +0.21 |
 | Knockback Resistance | +0.3 |
+| Step Height | +1 |
+| Speed | +0.21 |
+| Armor | <span class="awk-v">+8</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Max Health | <span class="awk-v">x1.5</span> |
+| Attack Speed | +0.2 |
+| Toughness | <span class="awk-v">+4</span> |
 
 </div>
 

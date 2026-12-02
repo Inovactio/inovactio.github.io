@@ -22,7 +22,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/note-soldiers objects/uta-staff forms/knight-form objects/tot-musica objects/parade-float"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/note-soldiers objects/uta-staff forms/knight-form objects/tot-musica objects/parade-float objects/uta-guests objects/uta-giant-note"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -269,11 +269,11 @@ In Uta World, the user puts on golden armour with a lance and a shield, becoming
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +6 |
-| Armor Toughness | +4 |
-| Armor | +12 |
 | Entity Reach | +1.5 |
 | Knockback Resistance | +0.4 |
+| Armor Toughness | +4 |
+| Armor | +12 |
+| Punch Damage | +6 |
 
 ## Tot Musica { #tot-musica }
 

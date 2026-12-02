@@ -7,35 +7,203 @@ Every Missing Missing no Mi release for Minecraft 1.20.1, newest first, as publi
 <small>Released 2026-12-06 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/TO-FILL-FILE-ID)</small>
 
 <div class="changelog-body" markdown="0">
-<p><strong>24 new fruits, and awakenings.</strong> Twenty-four Devil Fruits join the addon, from the manga and the films. Twenty-seven
-fruits get an awakening of their own: awakening techniques, and base techniques that grow stronger once the fruit is
-awakened. Many Zoan forms, summons and objects are redrawn in big Minecraft-style blocks.</p>
-<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib TO-FILL</strong> or newer.
-Client and server.</p>
+<p><strong>24 new fruits and the awakenings.</strong> 24 Devil Fruits come in, from the manga, the films and the anime. 25 fruits get
+an awakening of their own, with new awakening abilities and base abilities that grow stronger once the fruit is
+awakened. Most Zoan hybrids and full forms, and many summons, are redrawn in big Minecraft style blocks.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib 6.10.0</strong> or newer.
+Client and server. Curios is optional, 5.2.0 or newer.</p>
+<p>⚠️ <strong>Update AkumaLib to 6.10.0 on the server and on every client.</strong> Both sides need the same version.</p>
+<p>⚠️ <strong>The awakenings need the base mod's server option "Enable Awakenings"</strong>, which is off by default. Without it
+no fruit is awakened and the awakening abilities stay locked.</p>
+<p>⚠️ <strong>On a server set <code>allow-flight=true</code></strong> in <code>server.properties</code>, as before. Several fruits fly or hover, and without it
+the server kicks their users.</p>
 <hr />
 <h2>New fruits</h2>
 <ul>
-<li>Paramecia: <strong>Raki Raki</strong>, <strong>Aro Aro</strong>, <strong>Jara Jara</strong>, <strong>Oshi Oshi</strong>, <strong>Nori Nori</strong>, <strong>Tsutsu Tsutsu</strong>, <strong>Iku Iku</strong>,
-  <strong>Iba Iba</strong> and <strong>Bijo Bijo no Mi</strong>.</li>
-<li>Zoan: <strong>Ushi Ushi no Mi, Model: Bull</strong>, <strong>Rako Rako no Mi</strong>, <strong>Kumo Kumo no Mi</strong> (Onigumo), <strong>Inu Inu no Mi, Model:
-  Chihuahua</strong>, <strong>Model: Hound</strong>, <strong>Mushi Mushi no Mi, Model: Caterpillar</strong>, <strong>Batto Batto no Mi</strong>, <strong>Yutai Yutai no Mi,
-  Model: Koala</strong> and <strong>Uma Uma no Mi, Model: Zebra</strong>.</li>
-<li>Mythical Zoan: <strong>Risu Risu no Mi, Model: Ratatoskr</strong>, <strong>Inu Inu no Mi, Model: Cerberus</strong>, <strong>Ryu Ryu no Mi, Model:
-  Kirin</strong>, <strong>Tori Tori no Mi, Model: Nue</strong>, <strong>Ryu Ryu no Mi, Model: Nidhoggr</strong> and <strong>Saru Saru no Mi, Model: Shojo</strong>.</li>
+<li><strong>Raki Raki no Mi</strong> (Baccarat, <em>Film Gold</em>), Paramecia, iron box. She steals luck with a touch. While her luck reserve
+  lasts, blows and shots at her may miss, and each miss spends some of it. Her luck is Minecraft's own Luck, so it also
+  helps her fishing and her loot.</li>
+<li><strong>Aro Aro no Mi</strong> (Manmayer Gunko), Paramecia, golden box. Arrows that bind, carry, pierce and steer bodies and shots.
+  It has a bird to ride, a path to walk in the air and Arrow Field as its awakening.</li>
+<li><strong>Jara Jara no Mi</strong> (Mad Treasure, <em>Heart of Gold</em>), Paramecia, iron box. Chains grown from the body. Chain Hammer,
+  Mad Chain, Chain Lock, Mad Anchor with Chain Bridge on Alt, Mad Collar, Treasure Chain and Gigantea, a giant of chains.</li>
+<li><strong>Oshi Oshi no Mi</strong> (Morley), Paramecia, wooden box. She pushes the ground like clay. Tunnel, Upturned Street, Through
+  the Weapon and Rolling Ground. What she pushes stays pushed.</li>
+<li><strong>Nori Nori no Mi</strong> (Bluegrass), Paramecia, wooden box. She rides and steers whatever she rides, creatures and
+  players she may fight, and uses her mount's own weapons.</li>
+<li><strong>Tsutsu Tsutsu no Mi</strong> (Urban), Paramecia, wooden box. The top of the head becomes a cannon made of hair. Cannon
+  Shot, Volley, Mortar Shot and Grand Cannon fill a heat gauge, and a full gauge greys the cannon until it is cleaned.</li>
+<li><strong>Iku Iku no Mi</strong> (Biblo), Paramecia, wooden box. What is in his territory grows, thrown things, held items and
+  blocks, never a living body. A grown infused weapon releases its beast twice as big.</li>
+<li><strong>Iba Iba no Mi</strong> (a God's Knight), Paramecia, golden box. Thorned iron vines out of the ground and the body. Fire
+  burns the thorns. Its bramble serpents are its awakening.</li>
+<li><strong>Bijo Bijo no Mi</strong> (Ann, <em>Stampede</em>), Paramecia, iron box. She touches a picture and it steps out as a phantom.
+  Portrait Card, Show Decoys and Phantom Dragon. Pressing an illusion again makes it vanish.</li>
+<li><strong>Ushi Ushi no Mi, Model: Bull</strong> (Minotaurus), Zoan, iron box. A Holstein bull man and a whole bull.</li>
+<li><strong>Rako Rako no Mi</strong> (Pomsky), Zoan, iron box. The sea otter, with Rakko Hammer and Shell Breaker.</li>
+<li><strong>Kumo Kumo no Mi</strong> (Onigumo), Zoan, iron box. A spider man with six arms that strike with each blow, and a whole
+  spider.</li>
+<li><strong>Inu Inu no Mi, Model: Chihuahua</strong> (Minochihuahua), Zoan, wooden box. A fast little jailer dog.</li>
+<li><strong>Inu Inu no Mi, Model: Hound</strong>, Zoan, iron box. A red bloodhound that marks its prey and tracks it through walls.</li>
+<li><strong>Mushi Mushi no Mi, Model: Caterpillar</strong>, Zoan, wooden box. Silk and poison, and a crawling colossus.</li>
+<li><strong>Batto Batto no Mi</strong> (Stussy), Zoan, iron box. A winged hybrid and a bat. Sleep Bite, Thermal Vision and Dive.</li>
+<li><strong>Yutai Yutai no Mi, Model: Koala</strong> (Minokoala), Zoan, wooden box. A big koala man.</li>
+<li><strong>Uma Uma no Mi, Model: Zebra</strong> (Minozebra), Zoan, iron box. The horse forms in a zebra coat, with Ushirogeri.</li>
+<li><strong>Risu Risu no Mi, Model: Ratatoskr</strong> (Ragnir), Mythical Zoan, golden box. An ice squirrel man and a whole ice
+  squirrel.</li>
+<li><strong>Inu Inu no Mi, Model: Cerberus</strong> (Shamrock's sword), Mythical Zoan, golden box. Three heads, spiked collars and a
+  giant three headed dog. The paws burn with black flames once awakened.</li>
+<li><strong>Ryu Ryu no Mi, Model: Kirin</strong> (Killingham), Mythical Zoan, golden box. A centaur and a whole qilin that fly, with
+  nightmares for whoever sleeps.</li>
+<li><strong>Tori Tori no Mi, Model: Nue</strong>, Mythical Zoan, golden box. A flying beast of legend. Thunder of the Nue is a great
+  storm and Yokai Flames a beam.</li>
+<li><strong>Ryu Ryu no Mi, Model: Nidhoggr</strong> (Loki), Mythical Zoan, golden box. A black dragon 16 blocks high. Thorheim ends in
+  a swelling ball of lightning that carves a crater.</li>
+<li><strong>Saru Saru no Mi, Model: Shojo</strong> (Grount), Mythical Zoan, golden box. A huge red ape arm and the whole shojo. Its
+  Leap charges while the key is held.</li>
 </ul>
-<h2>Awakenings</h2>
-<p>With the base mod's "Enable Awakenings" server option on, an awakened fruit's Devil Fruit techniques hit half again as
-hard. These fruits also get awakening techniques, and their base techniques improve: Aro Aro, Ato Ato, Buki Buki, Fude
-Fude, Fuku Fuku, Giro Giro, Guru Guru, Hira Hira, Hobi Hobi, Iba Iba, Ishi Ishi, Jake Jake, Kuri Kuri, Mochi Mochi, Nui
-Nui, Pamu Pamu, Ton Ton, Toshi Toshi, Tsutsu Tsutsu and Uta Uta, and the Cerberus, Hound, Jackal, Caterpillar,
-Kabutomushi, Suzumebachi and Nue. Awakened Zoan forms show smoke and one exaggerated trait.</p>
-<h2>Reworked</h2>
+<h2>New awakenings</h2>
+<p>Each awakening ability is in the Awakening tab and needs the awakened fruit. Unless said otherwise it lasts 15 s over
+24 blocks around the user, its cooldown is 60 s from its end, and using it again ends it early.</p>
 <ul>
-<li>Zoan hybrids and full forms in vanilla-style blocks; the Seiryu dragon, the Fuwa lion, the Hoya genie, Big Father, the
-  Soru homies, the Hobi toys, the Fude drawings, the Giro whales and Uta World in big Minecraft-style blocks.</li>
-<li>The Nomi Nomi cuts off its brain into Punk Records and makes satellites.</li>
-<li>Many fixes from the verification passes (holds, grapples, summons on servers, techniques that go on while another is
-  used).</li>
+<li><strong>Ton Ton no Mi.</strong> <strong>Ton Ton Juryoku</strong> makes everything around heavier every 3 s, then crushes all enemies at once
+  for 36. Float, Vise, Heavy Body and Hyakuton Stomp get stronger.</li>
+<li><strong>Nui Nui no Mi.</strong> <strong>Nui Nui Tapis</strong> turns the ground into a cloth. Rows of stitches hurt and sew the enemies on it,
+  and at the end the thread is pulled for 40. Nuitsuke, Tsukuroi, Ude Nui and Nui Tobi get stronger.</li>
+<li><strong>Pamu Pamu no Mi.</strong> <strong>Punc Field</strong> bursts the ground under every enemy once a second, and everything still swollen
+  ruptures at the end for 10 to 40. All 7 base abilities get stronger, and Punc Bala shows its shots left on its slot.</li>
+<li><strong>Ato Ato no Mi.</strong> <strong>Ato no Galeria</strong> makes an art gallery. Enemies in it are 40 % slower and deal 40 % less, and
+  those who stay 5 s are hung in a mural. The varnish hurts them all for 40 at the end. Dying Art, Heaven's Do Art,
+  Panorama Art and Readymade Art get stronger.</li>
+<li><strong>Hira Hira no Mi.</strong> <strong>Gran Bandera</strong> waves the ground like a flag, tosses the enemies and cuts their armour by 30 %,
+  then Lock hits them all for 40. Corrida Glaive now stays out until its one blow. Vipera Glaive, Army Bandera, Death
+  Enjambre, Steel Cape and Lock get stronger.</li>
+<li><strong>Hobi Hobi no Mi.</strong> <strong>Omocha no Kuni</strong> makes a land of toys for 20 s. Creatures that stay 5 s and players that stay
+  10 s become toys. Every creature in it is turned, however many. Keiyaku, Little Black Bears, Atamawari Ningyo, Noroi
+  and Kaijo get stronger.</li>
+<li><strong>Buki Buki no Mi.</strong> <strong>Arsenal</strong> makes a cannon come out of the block the user touches, 3 cannons one per use, each
+  shooting the closest enemy for 25 s. Gatling Girl and Missile Girl get stronger.</li>
+<li><strong>Guru Guru no Mi.</strong> <strong>Taifu</strong> spins the ground, drags the enemies in, hurts them for 2 to 4 a blow and turns their
+  shots aside. Toppu Matasaburo, Guru Guru Toshaho, Hiko and Kaiten Ningen get stronger.</li>
+<li><strong>Ishi Ishi no Mi.</strong> <strong>Ishi no Kuni</strong> turns earth, sand and wood to stone for 60 s. Stone fists come out under the
+  enemies every 3 s, and spikes launch them all for 40 at the end. Everything comes back as it was. All 7 base
+  abilities get stronger.</li>
+<li><strong>Giro Giro no Mi.</strong> <strong>Peeping Mind Kioku</strong> opens a great eye every 3 s. Enemies that do not turn their back forget
+  their last ability or who they fought, and the user sees them through walls. It does no damage. Giro Giro Vision,
+  Peeping Mind, Hierro Lagrima Mekujira and Insight get stronger.</li>
+<li><strong>Fuku Fuku no Mi.</strong> <strong>Fuku Fuku Kigae</strong> dresses the enemies who stay on its cloth in the chosen outfit, and their
+  own armour no longer protects them. In a faction's clothes their own side attacks them. Doron, Dress Up, Garb Blade
+  and Gofukuten get stronger.</li>
+<li><strong>Fude Fude no Mi.</strong> <strong>Ukiyo-e no Kuni</strong> turns the ground and the walls into a canvas. Drawings come alive at once on
+  any block and cost no ink, and a great wave of ink hits for 40 at the end. Ink, Nuke Suzume, Nobori Ryu, Kazenbo and
+  Ink Snakes get stronger.</li>
+<li><strong>Jake Jake no Mi.</strong> <strong>Jake Jake Ningyo</strong> gathers the blocks around into a big puppet for 20 s. The user walks in it
+  and throws its heavy fists, and the puppet takes the hits. Possession, Ninin-baori and Rarara Ranbo get stronger.</li>
+<li><strong>Kuri Kuri no Mi.</strong> <strong>Hot Cream</strong> gives the cream a heat gauge. The hotter it is the harder it burns, and boiling
+  cream catches enemies in caramel. <strong>Flambage</strong> sets all the cream ablaze for 40 to 80. Cream Monster becomes a
+  colossus of cream 4.5 blocks tall with 6 tentacles. All 7 base abilities get stronger.</li>
+<li><strong>Tsutsu Tsutsu no Mi.</strong> <strong>Cannon Field</strong> raises 3 cannons out of the ground for 12 s, shooting the closest enemies.
+  It does not heat the head cannon. Grand Cannon is a base ability again. Cannon Shot, Volley, Mortar Shot, Grand Cannon
+  and the Heat Gauge get stronger.</li>
+<li><strong>Uta Uta no Mi.</strong> <strong>Dream Overflow</strong> lets the dream leak into the real world. The Uta World abilities work outside
+  it, Tot Musica excepted, and the user flies while her voice lasts. Song, Staff and Trick or Treat get stronger.</li>
+<li><strong>Mushi Mushi no Mi, Model: Kabutomushi.</strong> <strong>Great Horn Charge</strong> catches up to 4 enemies in the horn's fork and
+  throws them all for 40. Awakened, the beetle wears an oversized horn. Its forms and all 6 abilities get stronger.</li>
+<li><strong>Mushi Mushi no Mi, Model: Suzumebachi.</strong> <strong>Suzumebachi Su</strong> sets down a nest. Its hornets sting and mark the
+  enemies, then the whole colony strikes every marked enemy for 30. Awakened, the hornet wears a great stinger. Its
+  forms and all 4 abilities get stronger.</li>
+<li><strong>Inu Inu no Mi, Model: Jackal.</strong> <strong>Anubisu no Shinpan</strong> becomes the awakening. It bites for 35 a target under 30 %
+  health.</li>
+<li><strong>Inu Inu no Mi, Model: Hound.</strong> <strong>The Kill</strong> makes every enemy around the prey, and <strong>Phantom Pack</strong> calls 4 spectral
+  bloodhounds. Using Phantom Pack again sends the pack away.</li>
+<li><strong>Mushi Mushi no Mi, Model: Caterpillar.</strong> <strong>Silk Prison</strong> spins a woven sphere of silk that wraps and poisons every
+  enemy inside, until the user undoes it.</li>
+<li><strong>Inu Inu no Mi, Model: Cerberus.</strong> <strong>Black Flame Fangs</strong>, <strong>Smoke Leash</strong> and <strong>Flying Pack</strong>, where the three heads
+  leave their necks and bite by themselves.</li>
+<li><strong>Tori Tori no Mi, Model: Nue.</strong> <strong>Thunder of the Nue</strong> calls a black thundercloud up to 48 blocks away. 7 bolts fall,
+  then the whole cloud discharges in a ball of lightning.</li>
+<li><strong>Iba Iba no Mi.</strong> <strong>Iba Launcher</strong>, <strong>Ibaride Serpent</strong> and <strong>Ibaran Kiryu</strong>, the bramble serpents and the dragon
+  skull.</li>
+<li><strong>Aro Aro no Mi.</strong> <strong>Arrow Field</strong> gives an arrow to every enemy around and throws the whole crowd the way the user
+  faces.</li>
+<li><strong>Every Zoan.</strong> Awakened forms are stronger and show smoke. The Cerberus' paw flames, the Kabutomushi's horn and the
+  Suzumebachi's stinger show only on the awakened forms.</li>
+</ul>
+<h2>Reworked fruits</h2>
+<ul>
+<li><strong>Seiryu.</strong> Bolo Breath is a cone of fire that ends in a swelling ball and its crater. Tatsumaki raises real tornadoes
+  and a second press ends it. Tatsumaki keeps going while another ability is used. The dragon and the hybrid are
+  redrawn in big blocks.</li>
+<li><strong>Nidhoggr and Ratatoskr.</strong> Ragna Jinheim gathers its cloud over the ground the user aims at, up to 48 blocks. Ragna
+  Izuchi needs rain. Thorheim hits the bodies its crater reaches.</li>
+<li><strong>Kirin.</strong> The nightmares follow the target's size. Dream Feast gives 3 vanilla foods marked Dream, which feed nothing
+  and fade after a minute. Yumeutsutsu shows its stats.</li>
+<li><strong>Iba Iba.</strong> The bramble serpent has round eyes and is green by default. Iba Shibari and Iba Whip join the base kit.</li>
+<li><strong>Toshi Toshi.</strong> Child Self, Old Self and both futures give their stats only while their form is on, and each mode
+  now gets its own.</li>
+<li><strong>Hound.</strong> Phantom Pack ends when used again.</li>
+<li><strong>Caterpillar.</strong> Slower but tougher forms. Silk Prison is a woven sphere that closes and opens.</li>
+<li><strong>Chihuahua.</strong> Faster forms that step up a block.</li>
+<li><strong>Koala.</strong> The koala man is half again as big and stronger.</li>
+<li><strong>Uma Uma and Zebra.</strong> The whole horse and the zebra are 70 % faster. The whole horse is Minecraft's own horse, its
+  coat picked from its owner. Bare hand blows punch unless the user knows Black Leg.</li>
+<li><strong>Kumo Kumo (Onigumo).</strong> Your own hand in first person, 1 more block of reach, and the arms strike with each blow.</li>
+<li><strong>Nue.</strong> Thunder of the Nue is a great storm and Yokai Flames a beam.</li>
+<li><strong>Shojo.</strong> Leap charges while its key is held and crushes where it lands.</li>
+<li><strong>Iku Iku.</strong> <strong>Grow a Block</strong> grows the block looked at into one big block for 60 s. The hand lock works on weapons,
+  tools and food, and grown food feeds twice.</li>
+<li><strong>Oshi Oshi.</strong> Hidden Room is gone.</li>
+<li><strong>Bijo Bijo.</strong> Phantomize, Show Decoys and Phantom Dragon last until used again.</li>
+<li><strong>Batto Batto.</strong> Sleep Bite grabs before the sleep.</li>
+<li><strong>Zanpa (Fuwa Fuwa).</strong> The time in the water follows the gap of Doriki, from 1 s to 5 s. It starts with a blow that
+  can be dodged, and it no longer chains with Chimaki.</li>
+<li><strong>Nuke Nuke.</strong> Pass Through lasts 30 s and recharges 5 s plus half of the time spent.</li>
+<li><strong>Mori Mori.</strong> Jukon and Jukai end once nobody is held.</li>
+<li><strong>Nomi Nomi.</strong> <strong>Cut the Brain</strong> turns the user's brain into Punk Records, a block that keeps their knowledge. At
+  Punk Records the user makes <strong>satellites</strong> and calls them out with <strong>Satellites</strong>. Atlas strikes, Lilith shoots
+  bubbles of sea water, Shaka marks whoever the user fights, Pythagoras heals, Edison repairs gear and York carries a
+  bag. A book behind the "?" of the Punk Records screen tells what each one does.</li>
+<li><strong>Raki Raki.</strong> The luck reserve wears off 3 times slower.</li>
+</ul>
+<h2>Models and art</h2>
+<ul>
+<li>Most Zoan hybrids and full forms are redrawn in big Minecraft style blocks. Wolf, Eagle, Falcon, Albatross, Vampire,
+  Kyubi, Jackal, Tanuki, Dalmatian, Dachshund, Cheetah, Pegasus, Uma, Onyudo, Rako, Okuchi, Seiryu, Spinosaurus,
+  Kabutomushi, Suzumebachi, Triceratops, Rosamygale, Nidhoggr, Alpaca, Bake-danuki, Pachycephalosaurus, Saber Tiger,
+  Shojo, Ratatoskr and the Tama Tama rooster, chick and yolk. They are also much lighter on the frame rate.</li>
+<li>Many hybrids tint the player's skin in their own colour.</li>
+<li>Big hybrids step up a whole block.</li>
+<li>Redrawn in big blocks too. The Hoya genie, the Fuwa colossal lion, Big Father, the Soru homies, the Hobi toys, the
+  Fude drawings, the Giro tear whales and everything in Uta World.</li>
+<li>The Shiro castle's inside is reworked room by room. Existing castles are updated and keep their furniture.</li>
+<li>New fruit icons for the Nidhoggr, and new stems for the Batto, Nori and Shojo fruits. The Tsutsu heat gauge icon is
+  redrawn.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>Holds never push a body into blocks nor across dimensions, and another user's hold is kept.</li>
+<li>Grapples take the user off the mount, pull a big body faster, and the first fall after a pull is free.</li>
+<li>Searches of some abilities no longer grow twice for a big body.</li>
+<li>The Kill, Phantom Pack, Silk Prison, Ishi no Kuni and Taifu keep going while another ability is used.</li>
+<li>Summoned allies stay on a server with <code>spawn-animals=false</code>.</li>
+<li>Summons, walls and drawings leave with their chunk and come back with it.</li>
+<li>Little Tyrant, the Nemu Nemu memories and Hakobune damage bonuses work again.</li>
+<li>Koro's bombs get the awakened bonus.</li>
+<li>Fire Girl lands all its pulses on a slow server.</li>
+<li>The awakened Missile Girl no longer opens every body around to the next hit.</li>
+<li>Sickle Girl no longer leaves the chain arm on the hand.</li>
+<li>Silk Wrap gets its cooldown when it lands.</li>
+<li>The Shiku Primed effect goes with the fruit.</li>
+<li>The Vampire bat is drawn inside its box.</li>
+<li>Child Self's hand in first person stays on the arm.</li>
+<li>Gunyo no Su's web stands closer for a man, and a Saber Tiger NPC lands Pounce up close.</li>
+</ul>
+<h2>For servers and modpacks</h2>
+<ul>
+<li>By default the boxes no longer give the duplicates of two other addons (Cart and Blitz Utility). The removals are in
+  data files of their own, so a server can put them back.</li>
+<li>Old saves are safe. Removed abilities and items (Hidden Room, the Dream Dish, the swabbing effect, the hand made
+  Hellhound forms) are dropped cleanly when the world loads.</li>
 </ul>
 </div>
 

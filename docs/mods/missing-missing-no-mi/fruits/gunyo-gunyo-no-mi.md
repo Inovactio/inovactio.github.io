@@ -193,11 +193,11 @@ The user hardens clay into a heavy armour all over their body until they take it
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +4 |
+| Knockback Resistance | +0.5 |
+| Speed | <span class="stat-malus">x0.85</span> |
 | Armor Toughness | +4 |
 | Armor | +12 |
-| Speed | <span class="stat-malus">x0.85</span> |
-| Knockback Resistance | +0.5 |
+| Punch Damage | +4 |
 
 ## Clay Bridge { #gunyo-clay-bridge }
 

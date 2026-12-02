@@ -71,18 +71,18 @@ Transforms the user into a saber tiger hybrid, which is very fast and agile and 
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +10 |
-| Step Height | +1 |
-| Armor | +15 |
-| Fall Resistance | +6 |
-| Toughness | +3 |
 | Entity Reach | +0.5 |
-| Max Health | +10 |
-| Jump Height | +1.2 |
-| Attack Speed | +0.15 |
-| Speed | +0.21 |
-| Block Reach | +0.5 |
 | Knockback Resistance | +0.2 |
+| Step Height | +1 |
+| Speed | +0.21 |
+| Armor | +15 |
+| Jump Height | +1.2 |
+| Fall Resistance | +6 |
+| Punch Damage | +10 |
+| Max Health | +10 |
+| Attack Speed | +0.15 |
+| Toughness | +3 |
+| Block Reach | +0.5 |
 
 </div>
 
@@ -92,19 +92,19 @@ Transforms the user into a saber tiger hybrid, which is very fast and agile and 
 
 | Stat | Value |
 |---|---|
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Armor | <span class="awk-v">+22.5</span> |
-| Fall Resistance | +6 |
 | Entity Reach | +0.5 |
-| Max Health | <span class="awk-v">+15</span> |
+| Armor | <span class="awk-v">+22.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 | Jump Height | +1.2 |
-| Punch Damage | <span class="awk-v">+15</span> |
-| Step Height | +1 |
-| Toughness | <span class="awk-v">+5</span> |
+| Fall Resistance | +6 |
 | Attack Speed | +0.15 |
-| Speed | +0.21 |
+| Toughness | <span class="awk-v">+5</span> |
 | Block Reach | +0.5 |
 | Knockback Resistance | +0.2 |
+| Step Height | +1 |
+| Speed | +0.21 |
+| Punch Damage | <span class="awk-v">+15</span> |
+| Max Health | <span class="awk-v">+15</span> |
 
 </div>
 
@@ -127,18 +127,18 @@ Transforms the user into a saber tiger, a very fast big cat that hunts by surpri
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +13 |
-| Step Height | +1 |
-| Armor | +15 |
-| Fall Resistance | +6 |
-| Toughness | +3 |
 | Entity Reach | +0.5 |
-| Max Health | +14 |
-| Jump Height | +1.2 |
-| Attack Speed | +0.2 |
-| Speed | +0.35 |
-| Block Reach | +0.5 |
 | Knockback Resistance | +0.3 |
+| Step Height | +1 |
+| Speed | +0.35 |
+| Armor | +15 |
+| Jump Height | +1.2 |
+| Fall Resistance | +6 |
+| Punch Damage | +13 |
+| Max Health | +14 |
+| Attack Speed | +0.2 |
+| Toughness | +3 |
+| Block Reach | +0.5 |
 
 </div>
 
@@ -148,19 +148,19 @@ Transforms the user into a saber tiger, a very fast big cat that hunts by surpri
 
 | Stat | Value |
 |---|---|
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Armor | <span class="awk-v">+22.5</span> |
-| Fall Resistance | +6 |
 | Entity Reach | +0.5 |
-| Max Health | <span class="awk-v">+21</span> |
+| Armor | <span class="awk-v">+22.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 | Jump Height | +1.2 |
-| Punch Damage | <span class="awk-v">+19.5</span> |
-| Step Height | +1 |
-| Toughness | <span class="awk-v">+5</span> |
+| Fall Resistance | +6 |
 | Attack Speed | +0.2 |
-| Speed | +0.35 |
+| Toughness | <span class="awk-v">+5</span> |
 | Block Reach | +0.5 |
 | Knockback Resistance | +0.3 |
+| Step Height | +1 |
+| Speed | +0.35 |
+| Punch Damage | <span class="awk-v">+19.5</span> |
+| Max Health | <span class="awk-v">+21</span> |
 
 </div>
 

@@ -87,9 +87,9 @@ The user's left arm turns into a huge red-furred ape arm with claws. Their punch
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +7 |
 | Entity Reach | +1 |
 | Attack Knockback | +0.5 |
+| Punch Damage | +7 |
 
 </div>
 
@@ -99,12 +99,12 @@ The user's left arm turns into a huge red-furred ape arm with claws. Their punch
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+10.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Armor | <span class="awk-v">+4</span> |
 | Entity Reach | +1 |
-| Toughness | <span class="awk-v">+2</span> |
+| Armor | <span class="awk-v">+4</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 | Attack Knockback | +0.5 |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Toughness | <span class="awk-v">+2</span> |
 
 </div>
 
@@ -127,16 +127,16 @@ Transforms the user into a shojo, a huge red long-haired ape.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +10 |
-| Step Height | +1 |
-| Armor | +10 |
-| Fall Resistance | +6 |
-| Toughness | +3 |
 | Entity Reach | +1.5 |
-| Max Health | +20 |
-| Jump Height | +1 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.8 |
+| Step Height | +1 |
+| Speed | +0.1 |
+| Armor | +10 |
+| Jump Height | +1 |
+| Fall Resistance | +6 |
+| Punch Damage | +10 |
+| Max Health | +20 |
+| Toughness | +3 |
 
 </div>
 
@@ -146,17 +146,17 @@ Transforms the user into a shojo, a huge red long-haired ape.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+15</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+15</span> |
-| Fall Resistance | +6 |
-| Toughness | <span class="awk-v">+5</span> |
 | Entity Reach | +1.5 |
-| Max Health | <span class="awk-v">+30</span> |
-| Jump Height | +1 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.8 |
+| Step Height | +1 |
+| Speed | +0.1 |
+| Armor | <span class="awk-v">+15</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1 |
+| Fall Resistance | +6 |
+| Punch Damage | <span class="awk-v">+15</span> |
+| Max Health | <span class="awk-v">+30</span> |
+| Toughness | <span class="awk-v">+5</span> |
 
 </div>
 

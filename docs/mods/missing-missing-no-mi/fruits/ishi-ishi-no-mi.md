@@ -328,12 +328,12 @@ The user creates a giant stone body around them, hits break the stone instead of
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +20 |
+| Entity Reach | +2 |
+| Knockback Resistance | +1 |
 | Step Height | +1.5 |
 | Fall Resistance | +500 |
-| Entity Reach | +2 |
+| Punch Damage | +20 |
 | Block Reach | +2 |
-| Knockback Resistance | +1 |
 
 </div>
 
@@ -391,12 +391,12 @@ Awakened: each block of the giant takes 3 HP of blows instead of 2, and the ston
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +20 |
+| Entity Reach | +2 |
+| Knockback Resistance | +1 |
 | Step Height | +1.5 |
 | Fall Resistance | +500 |
-| Entity Reach | +2 |
+| Punch Damage | +20 |
 | Block Reach | +2 |
-| Knockback Resistance | +1 |
 
 </div>
 

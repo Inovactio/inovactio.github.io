@@ -280,14 +280,14 @@ The size can be changed before using it, the giant golem lasts less and has a lo
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +14 |
+| Entity Reach | +2 |
+| Knockback Resistance | +0.5 |
 | Step Height | +1 |
 | Armor | +8 |
 | Fall Resistance | +6 |
-| Entity Reach | +2 |
+| Punch Damage | +14 |
 | Attack Speed | <span class="stat-malus">x0.85</span> |
 | Block Reach | +2 |
-| Knockback Resistance | +0.5 |
 
 ## Wakagi { #wakagi }
 

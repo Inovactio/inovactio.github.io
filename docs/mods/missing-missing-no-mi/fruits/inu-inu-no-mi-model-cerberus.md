@@ -98,15 +98,15 @@ Transforms the user into a three-headed dog hybrid.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +13 |
-| Size | +0.27 |
-| Step Height | +0.5 |
-| Armor | +16 |
-| Toughness | +5 |
-| Max Health | +20 |
-| Jump Height | +1 |
-| Speed | +0.17 |
 | Knockback Resistance | +0.5 |
+| Step Height | +0.5 |
+| Size | +0.27 |
+| Speed | +0.17 |
+| Armor | +16 |
+| Jump Height | +1 |
+| Punch Damage | +13 |
+| Max Health | +20 |
+| Toughness | +5 |
 
 </div>
 
@@ -116,16 +116,16 @@ Transforms the user into a three-headed dog hybrid.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+19.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Size | +0.27 |
-| Step Height | +0.5 |
-| Armor | <span class="awk-v">+24</span> |
-| Toughness | <span class="awk-v">+7.5</span> |
-| Max Health | <span class="awk-v">+30</span> |
-| Jump Height | +1 |
-| Speed | +0.17 |
 | Knockback Resistance | +0.5 |
+| Step Height | +0.5 |
+| Size | +0.27 |
+| Speed | +0.17 |
+| Armor | <span class="awk-v">+24</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+19.5</span> |
+| Max Health | <span class="awk-v">+30</span> |
+| Toughness | <span class="awk-v">+7.5</span> |
 
 </div>
 
@@ -148,16 +148,16 @@ Transforms the user into a giant three-headed dog.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +18 |
-| Step Height | +1.5 |
-| Armor | +22 |
-| Fall Resistance | +8 |
-| Toughness | +8 |
 | Entity Reach | +2 |
-| Max Health | +40 |
-| Jump Height | +1.6 |
-| Speed | +0.35 |
 | Knockback Resistance | +1 |
+| Step Height | +1.5 |
+| Speed | +0.35 |
+| Armor | +22 |
+| Jump Height | +1.6 |
+| Fall Resistance | +8 |
+| Punch Damage | +18 |
+| Max Health | +40 |
+| Toughness | +8 |
 
 </div>
 
@@ -167,17 +167,17 @@ Transforms the user into a giant three-headed dog.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+27</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1.5 |
-| Armor | <span class="awk-v">+33</span> |
-| Fall Resistance | +8 |
-| Toughness | <span class="awk-v">+12</span> |
 | Entity Reach | +2 |
-| Max Health | <span class="awk-v">+60</span> |
-| Jump Height | +1.6 |
-| Speed | +0.35 |
 | Knockback Resistance | +1 |
+| Step Height | +1.5 |
+| Speed | +0.35 |
+| Armor | <span class="awk-v">+33</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1.6 |
+| Fall Resistance | +8 |
+| Punch Damage | <span class="awk-v">+27</span> |
+| Max Health | <span class="awk-v">+60</span> |
+| Toughness | <span class="awk-v">+12</span> |
 
 </div>
 

@@ -89,10 +89,10 @@ Transforms the user into a caterpillar-man, with a long ringed body that spins s
 | Stat | Value |
 |---|---|
 | Step Height | +1 |
-| Armor | +8 |
-| Toughness | +1 |
-| Max Health | +4 |
 | Speed | <span class="stat-malus">-0.1</span> |
+| Armor | +8 |
+| Max Health | +4 |
+| Toughness | +1 |
 | Max Health | x1.25 |
 
 </div>
@@ -103,12 +103,12 @@ Transforms the user into a caterpillar-man, with a long ringed body that spins s
 
 | Stat | Value |
 |---|---|
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Step Height | +1 |
-| Armor | <span class="awk-v">+12</span> |
-| Toughness | <span class="awk-v">+3</span> |
-| Max Health | <span class="awk-v">+6</span> |
 | Speed | <span class="stat-malus">-0.1</span> |
+| Armor | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Max Health | <span class="awk-v">+6</span> |
+| Toughness | <span class="awk-v">+3</span> |
 | Max Health | x1.25 |
 
 </div>
@@ -132,13 +132,13 @@ Transforms the user into a giant caterpillar, slow but very tough, that charges 
 
 | Stat | Value |
 |---|---|
-| Step Height | +1.5 |
-| Armor | +14 |
-| Toughness | +3 |
 | Entity Reach | +1 |
-| Max Health | +16 |
-| Speed | <span class="stat-malus">-0.28</span> |
 | Knockback Resistance | +0.6 |
+| Step Height | +1.5 |
+| Speed | <span class="stat-malus">-0.28</span> |
+| Armor | +14 |
+| Max Health | +16 |
+| Toughness | +3 |
 | Max Health | x1.6 |
 
 </div>
@@ -149,14 +149,14 @@ Transforms the user into a giant caterpillar, slow but very tough, that charges 
 
 | Stat | Value |
 |---|---|
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1.5 |
-| Armor | <span class="awk-v">+21</span> |
-| Toughness | <span class="awk-v">+5</span> |
 | Entity Reach | +1 |
-| Max Health | <span class="awk-v">+24</span> |
-| Speed | <span class="stat-malus">-0.28</span> |
 | Knockback Resistance | +0.6 |
+| Step Height | +1.5 |
+| Speed | <span class="stat-malus">-0.28</span> |
+| Armor | <span class="awk-v">+21</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Max Health | <span class="awk-v">+24</span> |
+| Toughness | <span class="awk-v">+5</span> |
 | Max Health | x1.6 |
 
 </div>

@@ -91,13 +91,13 @@ Transforms the user into a Holstein bull-man who keeps the use of his hands.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +9 |
-| Step Height | +1 |
-| Armor | +15 |
-| Toughness | +4 |
-| Max Health | +14 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.5 |
+| Step Height | +1 |
+| Speed | +0.1 |
+| Armor | +15 |
+| Punch Damage | +9 |
+| Max Health | +14 |
+| Toughness | +4 |
 
 </div>
 
@@ -107,14 +107,14 @@ Transforms the user into a Holstein bull-man who keeps the use of his hands.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+13.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+22.5</span> |
-| Toughness | <span class="awk-v">+6</span> |
-| Max Health | <span class="awk-v">+21</span> |
-| Speed | +0.1 |
 | Knockback Resistance | +0.5 |
+| Step Height | +1 |
+| Speed | +0.1 |
+| Armor | <span class="awk-v">+22.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Max Health | <span class="awk-v">+21</span> |
+| Toughness | <span class="awk-v">+6</span> |
 
 </div>
 
@@ -137,14 +137,14 @@ Transforms the user into a Holstein bull, heavy and hard to stop.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +12 |
-| Step Height | +1 |
-| Armor | +18 |
-| Toughness | +10 |
-| Max Health | +26 |
-| Jump Height | +0.5 |
-| Speed | +0.28 |
 | Knockback Resistance | +1 |
+| Step Height | +1 |
+| Speed | +0.28 |
+| Armor | +18 |
+| Jump Height | +0.5 |
+| Punch Damage | +12 |
+| Max Health | +26 |
+| Toughness | +10 |
 
 </div>
 
@@ -154,15 +154,15 @@ Transforms the user into a Holstein bull, heavy and hard to stop.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+18</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+27</span> |
-| Toughness | <span class="awk-v">+15</span> |
-| Max Health | <span class="awk-v">+39</span> |
-| Jump Height | +0.5 |
-| Speed | +0.28 |
 | Knockback Resistance | +1 |
+| Step Height | +1 |
+| Speed | +0.28 |
+| Armor | <span class="awk-v">+27</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +0.5 |
+| Punch Damage | <span class="awk-v">+18</span> |
+| Max Health | <span class="awk-v">+39</span> |
+| Toughness | <span class="awk-v">+15</span> |
 
 </div>
 

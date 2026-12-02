@@ -175,8 +175,8 @@ Awakened. The blocks around lend their shape to a big puppet that wears the user
 
 | Stat | Value |
 |---|---|
+| Knockback Resistance | +1 |
 | Step Height | +0.4 |
 | Speed | <span class="stat-malus">x0.85</span> |
-| Knockback Resistance | +1 |
 
 </div>

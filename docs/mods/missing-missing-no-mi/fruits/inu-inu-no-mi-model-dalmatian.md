@@ -77,12 +77,12 @@ Transforms the user into a dalmatian hybrid, a tall spotted dog man that runs fa
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +7 |
-| Armor | +8 |
-| Toughness | +2 |
-| Max Health | +4 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.2 |
+| Speed | +0.1 |
+| Armor | +8 |
+| Punch Damage | +7 |
+| Max Health | +4 |
+| Toughness | +2 |
 
 </div>
 
@@ -92,13 +92,13 @@ Transforms the user into a dalmatian hybrid, a tall spotted dog man that runs fa
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+10.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Armor | <span class="awk-v">+12</span> |
-| Toughness | <span class="awk-v">+4</span> |
-| Max Health | <span class="awk-v">+6</span> |
-| Speed | +0.1 |
 | Knockback Resistance | +0.2 |
+| Speed | +0.1 |
+| Armor | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Max Health | <span class="awk-v">+6</span> |
+| Toughness | <span class="awk-v">+4</span> |
 
 </div>
 
@@ -121,12 +121,12 @@ Transforms the user into a big dalmatian, a fast running dog with black spots.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +5 |
 | Step Height | +1 |
+| Speed | +0.38 |
 | Armor | +5 |
 | Jump Height | +1 |
+| Punch Damage | +5 |
 | Attack Speed | +0.2 |
-| Speed | +0.38 |
 
 </div>
 
@@ -136,14 +136,14 @@ Transforms the user into a big dalmatian, a fast running dog with black spots.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+7.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Step Height | +1 |
-| Armor | <span class="awk-v">+9</span> |
-| Toughness | <span class="awk-v">+2</span> |
-| Jump Height | +1 |
-| Attack Speed | +0.2 |
 | Speed | +0.38 |
+| Armor | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+7.5</span> |
+| Attack Speed | +0.2 |
+| Toughness | <span class="awk-v">+2</span> |
 
 </div>
 

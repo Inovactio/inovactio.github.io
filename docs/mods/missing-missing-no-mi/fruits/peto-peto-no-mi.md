@@ -94,10 +94,10 @@ When it ends, the user is weak and slow for a while
 | Stat | Value |
 |---|---|
 | Mining Speed | x1.2 |
-| Armor | +6 |
-| Attack Damage | +6 |
-| Attack Speed | x1.1 |
 | Speed | x1.4 |
+| Armor | +6 |
+| Attack Speed | x1.1 |
+| Attack Damage | +6 |
 
 ## Levitation { #peto-levitation }
 

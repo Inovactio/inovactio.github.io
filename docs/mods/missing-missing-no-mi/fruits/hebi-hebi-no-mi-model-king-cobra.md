@@ -82,14 +82,14 @@ Transforms the user into a half-snake, their upper body on a long king cobra tai
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +7 |
-| Step Height | +1 |
-| Armor | +8 |
-| Toughness | +2 |
 | Entity Reach | +1.7 |
-| Max Health | x1.2 |
-| Speed | +0.07 |
 | Knockback Resistance | +0.3 |
+| Step Height | +1 |
+| Speed | +0.07 |
+| Armor | +8 |
+| Punch Damage | +7 |
+| Max Health | x1.2 |
+| Toughness | +2 |
 
 </div>
 
@@ -99,15 +99,15 @@ Transforms the user into a half-snake, their upper body on a long king cobra tai
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+10.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+12</span> |
-| Toughness | <span class="awk-v">+4</span> |
 | Entity Reach | +1.7 |
-| Max Health | <span class="awk-v">x1.32</span> |
-| Speed | +0.07 |
 | Knockback Resistance | +0.3 |
+| Step Height | +1 |
+| Speed | +0.07 |
+| Armor | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Max Health | <span class="awk-v">x1.32</span> |
+| Toughness | <span class="awk-v">+4</span> |
 
 </div>
 
@@ -130,15 +130,15 @@ Transforms the user into a huge king cobra, ten blocks long, its hood raised.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +8 |
-| Step Height | +1 |
-| Armor | +9 |
-| Toughness | +2 |
 | Entity Reach | +0.9 |
+| Knockback Resistance | +0.4 |
+| Step Height | +1 |
+| Speed | +0.24 |
+| Armor | +9 |
+| Punch Damage | +8 |
 | Max Health | x1.25 |
 | Attack Speed | +0.2 |
-| Speed | +0.24 |
-| Knockback Resistance | +0.4 |
+| Toughness | +2 |
 
 </div>
 
@@ -148,16 +148,16 @@ Transforms the user into a huge king cobra, ten blocks long, its hood raised.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+12</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+13.5</span> |
-| Toughness | <span class="awk-v">+4</span> |
 | Entity Reach | +0.9 |
+| Knockback Resistance | +0.4 |
+| Step Height | +1 |
+| Speed | +0.24 |
+| Armor | <span class="awk-v">+13.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Punch Damage | <span class="awk-v">+12</span> |
 | Max Health | <span class="awk-v">x1.41</span> |
 | Attack Speed | +0.2 |
-| Speed | +0.24 |
-| Knockback Resistance | +0.4 |
+| Toughness | <span class="awk-v">+4</span> |
 
 </div>
 

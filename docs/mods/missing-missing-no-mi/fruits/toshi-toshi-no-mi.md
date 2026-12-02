@@ -108,10 +108,10 @@ The user ages into a future like Nika, their arms stretch and their fist inflate
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +8 |
-| Fall Resistance | +500 |
 | Entity Reach | +4 |
 | Jump Height | +0.65 |
+| Fall Resistance | +500 |
+| Punch Damage | +8 |
 
 </div>
 
@@ -163,10 +163,10 @@ The user ages into the freest future they can imagine, like Nika's awakened form
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +16 |
-| Fall Resistance | +500 |
-| Jump Height | +0.65 |
 | Speed | x1.39 |
+| Jump Height | +0.65 |
+| Fall Resistance | +500 |
+| Punch Damage | +16 |
 
 </div>
 

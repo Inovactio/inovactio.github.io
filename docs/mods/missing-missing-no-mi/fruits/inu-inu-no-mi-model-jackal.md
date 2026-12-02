@@ -83,14 +83,14 @@ Transforms the user into a jackal hybrid, a tall black dog man with long legs an
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +8 |
-| Step Height | +0.5 |
-| Armor | +8 |
-| Fall Resistance | +2 |
-| Max Health | x1.2 |
-| Jump Height | +1 |
-| Speed | +0.14 |
 | Knockback Resistance | +0.2 |
+| Step Height | +0.5 |
+| Speed | +0.14 |
+| Armor | +8 |
+| Jump Height | +1 |
+| Fall Resistance | +2 |
+| Punch Damage | +8 |
+| Max Health | x1.2 |
 
 </div>
 
@@ -100,16 +100,16 @@ Transforms the user into a jackal hybrid, a tall black dog man with long legs an
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+12</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
+| Knockback Resistance | +0.2 |
 | Step Height | +0.5 |
+| Speed | +0.14 |
 | Armor | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1 |
 | Fall Resistance | +2 |
+| Punch Damage | <span class="awk-v">+12</span> |
 | Max Health | <span class="awk-v">x1.32</span> |
 | Toughness | <span class="awk-v">+2</span> |
-| Jump Height | +1 |
-| Speed | +0.14 |
-| Knockback Resistance | +0.2 |
 
 </div>
 
@@ -132,13 +132,13 @@ Transforms the user into a big black jackal that runs very fast.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +6 |
 | Step Height | +1 |
-| Armor | +5 |
-| Fall Resistance | +4 |
-| Jump Height | +2 |
-| Attack Speed | +0.3 |
 | Speed | +0.45 |
+| Armor | +5 |
+| Jump Height | +2 |
+| Fall Resistance | +4 |
+| Punch Damage | +6 |
+| Attack Speed | +0.3 |
 
 </div>
 
@@ -148,15 +148,15 @@ Transforms the user into a big black jackal that runs very fast.
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+9</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Step Height | +1 |
-| Armor | <span class="awk-v">+9</span> |
-| Fall Resistance | +4 |
-| Toughness | <span class="awk-v">+2</span> |
-| Jump Height | +2 |
-| Attack Speed | +0.3 |
 | Speed | +0.45 |
+| Armor | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +2 |
+| Fall Resistance | +4 |
+| Punch Damage | <span class="awk-v">+9</span> |
+| Attack Speed | +0.3 |
+| Toughness | <span class="awk-v">+2</span> |
 
 </div>
 

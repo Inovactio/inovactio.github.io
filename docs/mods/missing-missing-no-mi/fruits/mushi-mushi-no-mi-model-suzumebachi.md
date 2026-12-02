@@ -68,16 +68,16 @@ Transforms the user into a giant hornet hybrid with four arms that attack fast, 
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +6 |
-| Step Height | +0.5 |
-| Armor | +5 |
-| Fall Resistance | +500 |
-| Toughness | +2 |
-| Max Health | x1.2 |
-| Jump Height | +1 |
-| Attack Speed | +0.8 |
-| Speed | +0.28 |
 | Knockback Resistance | +0.1 |
+| Step Height | +0.5 |
+| Speed | +0.28 |
+| Armor | +5 |
+| Jump Height | +1 |
+| Fall Resistance | +500 |
+| Punch Damage | +6 |
+| Max Health | x1.2 |
+| Attack Speed | +0.8 |
+| Toughness | +2 |
 
 </div>
 
@@ -93,17 +93,17 @@ Transforms the user into a giant hornet hybrid with four arms that attack fast, 
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+9</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +0.5 |
-| Armor | <span class="awk-v">+9</span> |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+4</span> |
-| Max Health | <span class="awk-v">x1.32</span> |
-| Jump Height | +1 |
-| Attack Speed | +0.8 |
-| Speed | +0.28 |
 | Knockback Resistance | +0.1 |
+| Step Height | +0.5 |
+| Speed | +0.28 |
+| Armor | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+9</span> |
+| Max Health | <span class="awk-v">x1.32</span> |
+| Attack Speed | +0.8 |
+| Toughness | <span class="awk-v">+4</span> |
 
 </div>
 
@@ -126,16 +126,16 @@ Transforms the user into a giant hornet, which is light, fast in the air and has
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +5 |
-| Step Height | +1 |
-| Armor | +3 |
-| Fall Resistance | +500 |
-| Toughness | +1 |
-| Max Health | x1.1 |
-| Jump Height | +0.5 |
-| Attack Speed | +0.6 |
-| Speed | +0.21 |
 | Knockback Resistance | +0.2 |
+| Step Height | +1 |
+| Speed | +0.21 |
+| Armor | +3 |
+| Jump Height | +0.5 |
+| Fall Resistance | +500 |
+| Punch Damage | +5 |
+| Max Health | x1.1 |
+| Attack Speed | +0.6 |
+| Toughness | +1 |
 
 </div>
 
@@ -151,17 +151,17 @@ Transforms the user into a giant hornet, which is light, fast in the air and has
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+7.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+7</span> |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+3</span> |
-| Max Health | <span class="awk-v">x1.15</span> |
-| Jump Height | +0.5 |
-| Attack Speed | +0.6 |
-| Speed | +0.21 |
 | Knockback Resistance | +0.2 |
+| Step Height | +1 |
+| Speed | +0.21 |
+| Armor | <span class="awk-v">+7</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +0.5 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+7.5</span> |
+| Max Health | <span class="awk-v">x1.15</span> |
+| Attack Speed | +0.6 |
+| Toughness | <span class="awk-v">+3</span> |
 
 </div>
 

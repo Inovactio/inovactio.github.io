@@ -67,17 +67,17 @@ Transforms the user into a spider hybrid with 6 black arms and a spider abdomen,
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +9 |
+| Entity Reach | +1 |
+| Knockback Resistance | +0.4 |
 | Step Height | +1 |
+| Speed | +0.07 |
 | Armor | +16 |
 | Fall Resistance | +6 |
-| Toughness | +4 |
-| Entity Reach | +1 |
+| Punch Damage | +9 |
 | Max Health | +15 |
 | Attack Speed | +0.1 |
-| Speed | +0.07 |
+| Toughness | +4 |
 | Block Reach | +1 |
-| Knockback Resistance | +0.4 |
 
 </div>
 
@@ -87,18 +87,18 @@ Transforms the user into a spider hybrid with 6 black arms and a spider abdomen,
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+13.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+24</span> |
-| Fall Resistance | +6 |
-| Toughness | <span class="awk-v">+6</span> |
 | Entity Reach | +1 |
+| Knockback Resistance | +0.4 |
+| Step Height | +1 |
+| Speed | +0.07 |
+| Armor | <span class="awk-v">+24</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Fall Resistance | +6 |
+| Punch Damage | <span class="awk-v">+13.5</span> |
 | Max Health | <span class="awk-v">+22.5</span> |
 | Attack Speed | +0.1 |
-| Speed | +0.07 |
+| Toughness | <span class="awk-v">+6</span> |
 | Block Reach | +1 |
-| Knockback Resistance | +0.4 |
 
 </div>
 
@@ -121,18 +121,18 @@ Transforms the user into a giant spider, which is fast, low to the ground and ha
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +9 |
-| Step Height | +1 |
-| Armor | +16 |
-| Fall Resistance | +6 |
-| Toughness | +3 |
 | Entity Reach | +1 |
-| Max Health | +15 |
-| Jump Height | +1 |
-| Attack Speed | +0.2 |
-| Speed | +0.21 |
-| Block Reach | +1 |
 | Knockback Resistance | +0.2 |
+| Step Height | +1 |
+| Speed | +0.21 |
+| Armor | +16 |
+| Jump Height | +1 |
+| Fall Resistance | +6 |
+| Punch Damage | +9 |
+| Max Health | +15 |
+| Attack Speed | +0.2 |
+| Toughness | +3 |
+| Block Reach | +1 |
 
 </div>
 
@@ -142,19 +142,19 @@ Transforms the user into a giant spider, which is fast, low to the ground and ha
 
 | Stat | Value |
 |---|---|
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Armor | <span class="awk-v">+24</span> |
-| Fall Resistance | +6 |
 | Entity Reach | +1 |
-| Max Health | <span class="awk-v">+22.5</span> |
+| Armor | <span class="awk-v">+24</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 | Jump Height | +1 |
-| Punch Damage | <span class="awk-v">+13.5</span> |
-| Step Height | +1 |
-| Toughness | <span class="awk-v">+5</span> |
+| Fall Resistance | +6 |
 | Attack Speed | +0.2 |
-| Speed | +0.21 |
+| Toughness | <span class="awk-v">+5</span> |
 | Block Reach | +1 |
 | Knockback Resistance | +0.2 |
+| Step Height | +1 |
+| Speed | +0.21 |
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Max Health | <span class="awk-v">+22.5</span> |
 
 </div>
 

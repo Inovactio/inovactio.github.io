@@ -294,11 +294,11 @@ The user covers their whole body with gold, becoming much tougher and harder to 
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +4 |
+| Knockback Resistance | +0.6 |
+| Speed | <span class="stat-malus">x0.75</span> |
 | Armor Toughness | +6 |
 | Armor | +14 |
-| Speed | <span class="stat-malus">x0.75</span> |
-| Knockback Resistance | +0.6 |
+| Punch Damage | +4 |
 
 ## Golden Tesoro { #golden-tesoro }
 
@@ -347,12 +347,12 @@ The user creates a giant golden body around them, the hits damages the gold inst
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +20 |
+| Entity Reach | +2 |
+| Knockback Resistance | +1 |
 | Step Height | +1.5 |
 | Fall Resistance | +500 |
-| Entity Reach | +2 |
+| Punch Damage | +20 |
 | Block Reach | +2 |
-| Knockback Resistance | +1 |
 
 ## Gon Fuoco di Dio { #gon-fuoco-di-dio }
 

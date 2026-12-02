@@ -46,15 +46,15 @@ Transforms the user into a bake-danuki hybrid, whose brush tail writes the leave
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +12 |
-| Armor | +15 |
-| Fall Resistance | +3 |
-| Toughness | +4 |
-| Max Health | +20 |
-| Jump Height | +1 |
-| Attack Speed | +0.2 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.3 |
+| Speed | +0.1 |
+| Armor | +15 |
+| Jump Height | +1 |
+| Fall Resistance | +3 |
+| Punch Damage | +12 |
+| Max Health | +20 |
+| Attack Speed | +0.2 |
+| Toughness | +4 |
 
 </div>
 
@@ -64,16 +64,16 @@ Transforms the user into a bake-danuki hybrid, whose brush tail writes the leave
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+18</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Armor | <span class="awk-v">+22.5</span> |
-| Fall Resistance | +3 |
-| Toughness | <span class="awk-v">+6</span> |
-| Max Health | <span class="awk-v">+30</span> |
-| Jump Height | +1 |
-| Attack Speed | +0.2 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.3 |
+| Speed | +0.1 |
+| Armor | <span class="awk-v">+22.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1 |
+| Fall Resistance | +3 |
+| Punch Damage | <span class="awk-v">+18</span> |
+| Max Health | <span class="awk-v">+30</span> |
+| Attack Speed | +0.2 |
+| Toughness | <span class="awk-v">+6</span> |
 
 </div>
 
@@ -96,14 +96,14 @@ Transforms the user into a small bake-danuki, very quick, whose brush tail write
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +10 |
 | Step Height | +0.5 |
-| Armor | +12 |
-| Fall Resistance | +4 |
-| Toughness | +3 |
-| Max Health | +10 |
-| Jump Height | +1 |
 | Speed | +0.28 |
+| Armor | +12 |
+| Jump Height | +1 |
+| Fall Resistance | +4 |
+| Punch Damage | +10 |
+| Max Health | +10 |
+| Toughness | +3 |
 
 </div>
 
@@ -113,15 +113,15 @@ Transforms the user into a small bake-danuki, very quick, whose brush tail write
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+15</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Step Height | +0.5 |
-| Armor | <span class="awk-v">+18</span> |
-| Fall Resistance | +4 |
-| Toughness | <span class="awk-v">+5</span> |
-| Max Health | <span class="awk-v">+15</span> |
-| Jump Height | +1 |
 | Speed | +0.28 |
+| Armor | <span class="awk-v">+18</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1 |
+| Fall Resistance | +4 |
+| Punch Damage | <span class="awk-v">+15</span> |
+| Max Health | <span class="awk-v">+15</span> |
+| Toughness | <span class="awk-v">+5</span> |
 
 </div>
 

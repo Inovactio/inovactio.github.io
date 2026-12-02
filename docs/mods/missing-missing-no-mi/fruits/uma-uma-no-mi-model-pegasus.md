@@ -73,16 +73,16 @@ Transforms the user into a Pegasus hybrid, which flies and fights with hooves an
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +11 |
-| Step Height | +0.5 |
-| Armor | +14 |
-| Fall Resistance | +500 |
-| Toughness | +3 |
-| Max Health | +15 |
-| Jump Height | +1 |
-| Attack Speed | +0.1 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.4 |
+| Step Height | +0.5 |
+| Speed | +0.1 |
+| Armor | +14 |
+| Jump Height | +1 |
+| Fall Resistance | +500 |
+| Punch Damage | +11 |
+| Max Health | +15 |
+| Attack Speed | +0.1 |
+| Toughness | +3 |
 
 </div>
 
@@ -92,17 +92,17 @@ Transforms the user into a Pegasus hybrid, which flies and fights with hooves an
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+16.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +0.5 |
-| Armor | <span class="awk-v">+21</span> |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+5</span> |
-| Max Health | <span class="awk-v">+22.5</span> |
-| Jump Height | +1 |
-| Attack Speed | +0.1 |
-| Speed | +0.1 |
 | Knockback Resistance | +0.4 |
+| Step Height | +0.5 |
+| Speed | +0.1 |
+| Armor | <span class="awk-v">+21</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+16.5</span> |
+| Max Health | <span class="awk-v">+22.5</span> |
+| Attack Speed | +0.1 |
+| Toughness | <span class="awk-v">+5</span> |
 
 </div>
 
@@ -125,15 +125,15 @@ Transforms the user into a Pegasus, a winged war horse that flies and carries tw
 
 | Stat | Value |
 |---|---|
-| Punch Damage | +10 |
-| Step Height | +1 |
-| Armor | +16 |
-| Fall Resistance | +500 |
-| Toughness | +4 |
-| Max Health | +25 |
-| Jump Height | +1.2 |
-| Speed | +0.24 |
 | Knockback Resistance | +0.7 |
+| Step Height | +1 |
+| Speed | +0.24 |
+| Armor | +16 |
+| Jump Height | +1.2 |
+| Fall Resistance | +500 |
+| Punch Damage | +10 |
+| Max Health | +25 |
+| Toughness | +4 |
 
 </div>
 
@@ -143,16 +143,16 @@ Transforms the user into a Pegasus, a winged war horse that flies and carries tw
 
 | Stat | Value |
 |---|---|
-| Punch Damage | <span class="awk-v">+15</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Step Height | +1 |
-| Armor | <span class="awk-v">+24</span> |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+6</span> |
-| Max Health | <span class="awk-v">+37.5</span> |
-| Jump Height | +1.2 |
-| Speed | +0.24 |
 | Knockback Resistance | +0.7 |
+| Step Height | +1 |
+| Speed | +0.24 |
+| Armor | <span class="awk-v">+24</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Jump Height | +1.2 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+15</span> |
+| Max Health | <span class="awk-v">+37.5</span> |
+| Toughness | <span class="awk-v">+6</span> |
 
 </div>
 
