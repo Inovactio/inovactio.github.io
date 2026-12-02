@@ -10,9 +10,9 @@ Every Missing Missing no Mi release for Minecraft 1.20.1, newest first, as publi
 <p><strong>24 new fruits and the awakenings.</strong> 24 Devil Fruits come in, from the manga, the films and the anime. 25 fruits get
 an awakening of their own, with new awakening abilities and base abilities that grow stronger once the fruit is
 awakened. Most Zoan hybrids and full forms, and many summons, are redrawn in big Minecraft style blocks.</p>
-<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib 6.10.0</strong> or newer.
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib 7.0.0</strong> or newer.
 Client and server. Curios is optional, 5.2.0 or newer.</p>
-<p>⚠️ <strong>Update AkumaLib to 6.10.0 on the server and on every client.</strong> Both sides need the same version.</p>
+<p>⚠️ <strong>Update AkumaLib to 7.0.0 on the server and on every client.</strong> Both sides need the same version.</p>
 <p>⚠️ <strong>The awakenings need the base mod's server option "Enable Awakenings"</strong>, which is off by default. Without it
 no fruit is awakened and the awakening abilities stay locked.</p>
 <p>⚠️ <strong>On a server set <code>allow-flight=true</code></strong> in <code>server.properties</code>, as before. Several fruits fly or hover, and without it
