@@ -119,7 +119,7 @@ Transforms the user into a wolf, which focuses on speed and long jumps.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -167,7 +167,7 @@ Transforms the user into a wolf-man hybrid with claws, which focuses on strength
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

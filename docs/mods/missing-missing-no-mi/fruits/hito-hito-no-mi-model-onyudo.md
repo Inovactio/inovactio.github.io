@@ -85,7 +85,7 @@ Transforms the user into an onyudo hybrid, a tall and strong warrior monk with a
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -138,7 +138,7 @@ Transforms the user into an onyudo, a giant warrior monk as tall as 8 blocks, ve
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

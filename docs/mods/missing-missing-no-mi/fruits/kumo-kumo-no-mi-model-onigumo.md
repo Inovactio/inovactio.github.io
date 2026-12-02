@@ -94,7 +94,7 @@ Transforms the user into a spider-man: six spider arms grow out of the back of t
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -138,7 +138,7 @@ Transforms the user into a big spider that climbs walls.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

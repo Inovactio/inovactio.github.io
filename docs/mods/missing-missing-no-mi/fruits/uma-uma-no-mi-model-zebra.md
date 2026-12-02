@@ -88,7 +88,7 @@ Transforms the user into a zebra hybrid, a strong striped man with hooves and a 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -137,7 +137,7 @@ Transforms the user into a big zebra that runs fast and can carry another player
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

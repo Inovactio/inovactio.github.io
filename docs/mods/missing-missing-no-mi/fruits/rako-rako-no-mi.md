@@ -82,7 +82,7 @@ Transforms the user into a sea otter hybrid, sturdy and hard to push back, stron
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -123,7 +123,7 @@ Transforms the user into a sea otter, quick and low, small enough to slip throug
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

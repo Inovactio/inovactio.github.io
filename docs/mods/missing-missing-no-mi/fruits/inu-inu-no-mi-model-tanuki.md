@@ -81,7 +81,7 @@ Transforms the user into a tanuki hybrid, a round and sturdy brawler with a big 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -126,7 +126,7 @@ Transforms the user into a tanuki, a small and quick animal that fits through a 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

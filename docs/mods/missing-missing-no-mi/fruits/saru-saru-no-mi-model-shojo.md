@@ -95,7 +95,7 @@ The user's left arm turns into a huge red-furred ape arm with claws. Their punch
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -142,7 +142,7 @@ Transforms the user into a shojo, a huge red long-haired ape.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

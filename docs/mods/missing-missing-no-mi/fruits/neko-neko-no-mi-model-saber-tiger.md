@@ -88,7 +88,7 @@ Transforms the user into a saber tiger hybrid, which is very fast and agile and 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -144,7 +144,7 @@ Transforms the user into a saber tiger, a very fast big cat that hunts by surpri
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

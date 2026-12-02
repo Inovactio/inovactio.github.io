@@ -99,7 +99,7 @@ Transforms the user into a caterpillar-man, with a long ringed body that spins s
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -145,7 +145,7 @@ Transforms the user into a giant caterpillar, slow but very tough, that charges 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

@@ -78,7 +78,7 @@ Transforms the user into an eagle hybrid, heavy and tough, which can fly and sti
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -130,7 +130,7 @@ Transforms the user into a great eagle, which flies and can carry off its prey i
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

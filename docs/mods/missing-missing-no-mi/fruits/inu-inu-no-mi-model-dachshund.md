@@ -86,7 +86,7 @@ Transforms the user into a dachshund hybrid, a small dog man that bites and bark
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -126,7 +126,7 @@ Transforms the user into a dachshund, a long dog on short legs that fits through
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

@@ -83,7 +83,7 @@ Transforms the user into a spider hybrid with 6 black arms and a spider abdomen,
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -138,7 +138,7 @@ Transforms the user into a giant spider, which is fast, low to the ground and ha
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

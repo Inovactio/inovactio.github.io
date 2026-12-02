@@ -98,7 +98,7 @@ Transforms the user into a dragon hybrid with black dragon plates on their face,
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -156,7 +156,7 @@ Transforms the user into the Nidhoggr, a huge black dragon with four legs and tw
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

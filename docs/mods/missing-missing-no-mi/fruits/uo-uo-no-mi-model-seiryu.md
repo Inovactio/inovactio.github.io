@@ -105,7 +105,7 @@ Transforms the user into a dragon hybrid with scales, claws and a long tail. Jum
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -159,7 +159,7 @@ Transforms the user into the azure dragon, a huge flying serpent 45 blocks long 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

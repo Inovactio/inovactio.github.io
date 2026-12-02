@@ -22,7 +22,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/cerberus-heavy-point forms/cerberus-heavy-point-awakened forms/cerberus-walk-point forms/cerberus-walk-point-awakened"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/cerberus-heavy-point forms/cerberus-heavy-point-awakened forms/cerberus-heavy-point-awakened forms/cerberus-walk-point forms/cerberus-walk-point-awakened forms/cerberus-walk-point-awakened"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -112,7 +112,7 @@ Transforms the user into a three-headed dog hybrid.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -163,7 +163,7 @@ Transforms the user into a giant three-headed dog.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

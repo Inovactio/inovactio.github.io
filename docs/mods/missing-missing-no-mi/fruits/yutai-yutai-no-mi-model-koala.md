@@ -101,7 +101,7 @@ Transforms the user into a massive koala-man, strong and hard to push back.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -146,7 +146,7 @@ Transforms the user into a koala that climbs walls as trees.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

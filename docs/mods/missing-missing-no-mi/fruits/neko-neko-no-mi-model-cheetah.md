@@ -93,7 +93,7 @@ Transforms the user into a cheetah hybrid, very fast and light with sharp claws.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -137,7 +137,7 @@ Transforms the user into a cheetah, the fastest runner of all with a keen nose.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

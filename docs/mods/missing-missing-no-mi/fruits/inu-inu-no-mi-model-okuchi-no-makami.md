@@ -103,7 +103,7 @@ Transforms the user into the hybrid of the wolf god, which focuses on strength a
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -156,7 +156,7 @@ Transforms the user into the great white wolf god, which focuses on speed, weigh
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

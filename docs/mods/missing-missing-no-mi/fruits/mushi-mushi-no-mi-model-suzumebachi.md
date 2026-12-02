@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/suzumebachi-heavy-point forms/suzumebachi-heavy-point-awakened forms/suzumebachi-walk-point forms/suzumebachi-walk-point-awakened objects/pink-hornets objects/suzumebachi-su"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/suzumebachi-heavy-point forms/suzumebachi-heavy-point-awakened forms/suzumebachi-walk-point forms/suzumebachi-walk-point-awakened objects/pink-hornets forms/suzumebachi-heavy-point-awakened forms/suzumebachi-walk-point-awakened objects/suzumebachi-su"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -52,6 +52,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ## Suzumebachi Heavy Point { #suzumebachi-heavy-point }
 
 ![](../abilities/suzumebachi-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Suzumebachi Heavy Point](../forms/suzumebachi-heavy-point.png){ .form-picture .awk-n }![Suzumebachi Heavy Point, awakened](../forms/suzumebachi-heavy-point-awakened.png){ .form-picture .awk-a }
 
 ![Suzumebachi Heavy Point](../forms/suzumebachi-heavy-point.png){ .form-picture .awk-n }![Suzumebachi Heavy Point, awakened](../forms/suzumebachi-heavy-point-awakened.png){ .form-picture .awk-a }
 
@@ -89,7 +91,7 @@ Transforms the user into a giant hornet hybrid with four arms that attack fast, 
 | Cooldown | 1 s |
 | Hold | ∞ s |
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -110,6 +112,8 @@ Transforms the user into a giant hornet hybrid with four arms that attack fast, 
 ## Suzumebachi Walk Point { #suzumebachi-walk-point }
 
 ![](../abilities/suzumebachi-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Suzumebachi Walk Point](../forms/suzumebachi-walk-point.png){ .form-picture .awk-n }![Suzumebachi Walk Point, awakened](../forms/suzumebachi-walk-point-awakened.png){ .form-picture .awk-a }
 
 ![Suzumebachi Walk Point](../forms/suzumebachi-walk-point.png){ .form-picture .awk-n }![Suzumebachi Walk Point, awakened](../forms/suzumebachi-walk-point-awakened.png){ .form-picture .awk-a }
 
@@ -147,7 +151,7 @@ Transforms the user into a giant hornet, which is light, fast in the air and has
 | Cooldown | 1 s |
 | Hold | ∞ s |
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

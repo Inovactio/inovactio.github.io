@@ -95,7 +95,7 @@ Transforms the user into a half-snake, their upper body on a long and heavy anac
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -143,7 +143,7 @@ Transforms the user into a huge anaconda, fourteen blocks long and very heavy.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

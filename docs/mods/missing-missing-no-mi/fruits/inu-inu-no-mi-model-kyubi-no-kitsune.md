@@ -90,7 +90,7 @@ Transforms the user into a fox-woman hybrid with nine tails, which focuses on ag
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -144,7 +144,7 @@ Transforms the user into a great nine-tailed fox, which focuses on speed and lon
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

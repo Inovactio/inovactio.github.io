@@ -88,7 +88,7 @@ Transforms the user into a Pegasus hybrid, which flies and fights with hooves an
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -139,7 +139,7 @@ Transforms the user into a Pegasus, a winged war horse that flies and carries tw
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

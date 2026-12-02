@@ -82,7 +82,7 @@ Transforms the user into a falcon hybrid, which can fly and still use weapons.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -134,7 +134,7 @@ Transforms the user into a big falcon, which flies fast and can carry another pl
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

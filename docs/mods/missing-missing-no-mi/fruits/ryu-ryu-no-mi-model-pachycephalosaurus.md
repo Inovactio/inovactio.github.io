@@ -84,7 +84,7 @@ Transforms the user into a pachycephalosaurus hybrid, which is fast, jumps high 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -140,7 +140,7 @@ Transforms the user into a pachycephalosaurus, a big and strong dinosaur that ru
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

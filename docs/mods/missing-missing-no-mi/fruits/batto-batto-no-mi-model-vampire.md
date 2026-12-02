@@ -83,7 +83,7 @@ Transforms the user into a winged vampire with fangs and claws, which can fly an
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -135,7 +135,7 @@ Transforms the user into a giant bat, fast in the air
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

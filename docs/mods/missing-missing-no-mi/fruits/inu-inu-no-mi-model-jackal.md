@@ -96,7 +96,7 @@ Transforms the user into a jackal hybrid, a tall black dog man with long legs an
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -144,7 +144,7 @@ Transforms the user into a big black jackal that runs very fast.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

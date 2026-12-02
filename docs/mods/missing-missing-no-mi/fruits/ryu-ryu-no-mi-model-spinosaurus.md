@@ -87,7 +87,7 @@ Transforms the user into a spinosaurus hybrid, which is agile and has big claws 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -142,7 +142,7 @@ Transforms the user into a spinosaurus, a huge and strong dinosaur with a sail o
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

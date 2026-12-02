@@ -83,7 +83,7 @@ Transforms the user into a triceratops hybrid, with 3 horns, a thick hide and a 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -137,7 +137,7 @@ Transforms the user into a triceratops, a huge and slow beast on 4 legs with the
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

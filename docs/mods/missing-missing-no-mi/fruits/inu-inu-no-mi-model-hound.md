@@ -99,7 +99,7 @@ Transforms the user into a hound-man, a tireless tracker with a bloodhound's ear
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -142,7 +142,7 @@ Transforms the user into a big red bloodhound that runs its prey down.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

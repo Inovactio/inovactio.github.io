@@ -88,7 +88,7 @@ Transforms the user into an ice squirrel hybrid, the cold can't take them.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -138,7 +138,7 @@ Transforms the user into the Ratatoskr, a big ice squirrel, the cold can't take 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

@@ -79,7 +79,7 @@ Transforms the user into an albatross hybrid, which can fly for a very long time
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -133,7 +133,7 @@ Transforms the user into a great albatross, which flies for a very long time, fa
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

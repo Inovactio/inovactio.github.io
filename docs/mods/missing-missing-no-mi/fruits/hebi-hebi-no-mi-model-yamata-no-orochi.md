@@ -78,7 +78,7 @@ Transforms the user into a serpent hybrid, with 7 serpent heads on long necks gr
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -129,7 +129,7 @@ Transforms the user into the Yamata no Orochi, a huge serpent with 8 heads on lo
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

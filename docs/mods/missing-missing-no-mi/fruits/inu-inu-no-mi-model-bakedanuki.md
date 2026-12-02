@@ -60,7 +60,7 @@ Transforms the user into a bake-danuki hybrid, whose brush tail writes the leave
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -109,7 +109,7 @@ Transforms the user into a small bake-danuki, very quick, whose brush tail write
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

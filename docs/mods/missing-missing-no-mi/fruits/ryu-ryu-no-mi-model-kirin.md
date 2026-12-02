@@ -113,7 +113,7 @@ Transforms the user into a qilin centaur that walks on golden clouds.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -164,7 +164,7 @@ Transforms the user into a qilin that walks on golden clouds.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

@@ -95,7 +95,7 @@ Transforms the user into a half-snake, their upper body on a long king cobra tai
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -144,7 +144,7 @@ Transforms the user into a huge king cobra, ten blocks long, its hood raised.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

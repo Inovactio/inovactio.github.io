@@ -91,7 +91,7 @@ Transforms the user into a chihuahua-man, quick on their feet, with big ears and
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -134,7 +134,7 @@ Transforms the user into a tiny, fast chihuahua.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

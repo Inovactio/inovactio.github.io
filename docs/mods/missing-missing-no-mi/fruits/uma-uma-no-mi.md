@@ -86,7 +86,7 @@ Transforms the user into a horse hybrid, a strong horse man with hooves and a ma
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -135,7 +135,7 @@ Transforms the user into a big horse that runs fast and can carry another player
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

@@ -88,7 +88,7 @@ Transforms the user into a dalmatian hybrid, a tall spotted dog man that runs fa
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -132,7 +132,7 @@ Transforms the user into a big dalmatian, a fast running dog with black spots.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

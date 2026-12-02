@@ -81,7 +81,7 @@ The user grows two big bat wings on their back, they can fly and still use their
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -129,7 +129,7 @@ Transforms the user into a bat, quick and nimble in the air
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

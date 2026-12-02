@@ -58,7 +58,7 @@ Transforms the user into an alpaca hybrid, sturdy in thick wool and hard to push
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -101,7 +101,7 @@ Transforms the user into a white alpaca, a quick and sure-footed runner.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

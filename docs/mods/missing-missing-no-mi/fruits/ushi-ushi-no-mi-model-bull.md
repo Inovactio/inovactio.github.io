@@ -103,7 +103,7 @@ Transforms the user into a Holstein bull-man who keeps the use of his hands.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -150,7 +150,7 @@ Transforms the user into a Holstein bull, heavy and hard to stop.
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|

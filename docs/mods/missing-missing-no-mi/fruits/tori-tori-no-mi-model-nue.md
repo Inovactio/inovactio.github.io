@@ -103,7 +103,7 @@ Transforms the user into a Nue hybrid who keeps the use of his hands and flies. 
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
@@ -156,7 +156,7 @@ Transforms the user into a Nue, a tiger-bodied beast with a monkey face and a sn
 
 <div class="awk-a" markdown>
 
-**Stats (Awakened)**
+**Stats while active**
 
 | Stat | Value |
 |---|---|
