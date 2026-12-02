@@ -1,3 +1,19 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+  - "Nagare Mochi"
+  - "Kagami Mochi"
+  - "Amadare Mochi"
+  - "Muso Donuts"
+  - "Chikara Mochi"
+  - "Mochi Ginchaku"
+  - "Kuzu Mochi"
+  - "Kashiwa Mochi"
+  - "Kuri Mochi"
+---
+
 # Mochi Mochi no Mi
 
 ![](../fruit-icons/mochi-mochi-no-mi.png){ .mod-icon }
@@ -7,7 +23,7 @@
 | **Type** | Paramecia |
 | **Theme** | Mochi |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **2.16%**, iron **0.108%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 23: 21 active, 2 passive |
 | **Effects applied** | ![](../effect-icons/stuck-in-mochi.png){ .effect-mini }[Stuck in Mochi](../effects.md#effect-stuck-in-mochi) |
 
@@ -43,6 +59,42 @@ In 3D: drag to turn, scroll or pinch to zoom.
       ![Chikara Mochi](../animations/mochi-anim-chikara-mochi.webp){ loading=lazy }
       <figcaption>Chikara Mochi</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Amadare Mochi (awakening)](../animations/mochi-amadare-900.webp){ loading=lazy }
+      <figcaption>Amadare Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Chikara Mochi (awakening)](../animations/mochi-chikara-900.webp){ loading=lazy }
+      <figcaption>Chikara Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mochi Ginchaku (awakening)](../animations/mochi-ginchaku-900.webp){ loading=lazy }
+      <figcaption>Mochi Ginchaku (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kagami Mochi (awakening)](../animations/mochi-kagami-900.webp){ loading=lazy }
+      <figcaption>Kagami Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kashiwa Mochi (awakening)](../animations/mochi-kashiwa-900.webp){ loading=lazy }
+      <figcaption>Kashiwa Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kuri Mochi (awakening)](../animations/mochi-kuri-900.webp){ loading=lazy }
+      <figcaption>Kuri Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kuzu Mochi (awakening)](../animations/mochi-kuzu-900.webp){ loading=lazy }
+      <figcaption>Kuzu Mochi (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Muso Donuts (awakening)](../animations/mochi-muso-donuts-900.webp){ loading=lazy }
+      <figcaption>Muso Donuts (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Nagare Mochi (awakening)](../animations/mochi-nagare-900.webp){ loading=lazy }
+      <figcaption>Nagare Mochi (awakening)</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
 
@@ -50,6 +102,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Stretching Arm { #mochi-stretching-arm }
 
@@ -61,6 +114,8 @@ Applies ![](../effect-icons/stuck-in-mochi.png){ .effect-mini }[Stuck in Mochi](
 
 The user's arm of soft mochi stretches and punches the enemy they look at from far away. The mochi sticks to the enemy and holds it a moment
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Fist, Indirect, Physical |
@@ -69,6 +124,21 @@ The user's arm of soft mochi stretches and punches the enemy they look at from f
 | Damage | 7 |
 | Range | 12 blocks (line) |
 | Stuck | 1.5 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Fist, Indirect, Physical |
+| Haki | Hardening |
+| Cooldown | 6 s |
+| Damage | <span class="awk-v">7 (+3.5)</span> |
+| Range | 12 blocks (line) |
+| Stuck | 1.5 s |
+
+</div>
 
 ## Mochi Lump { #mochi-lump }
 
@@ -80,6 +150,8 @@ Applies ![](../effect-icons/stuck-in-mochi.png){ .effect-mini }[Stuck in Mochi](
 
 The user throws a lump of soft mochi where they look. The first enemy it hits is stuck in it. Water and rain free whoever is stuck, and a stuck player holds the use key to eat their way out
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Projectile |
@@ -87,6 +159,20 @@ The user throws a lump of soft mochi where they look. The first enemy it hits is
 | Cooldown | 7 s |
 | Damage | 4 |
 | Stuck | 2.5 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Projectile |
+| Haki | Special |
+| Cooldown | 7 s |
+| Damage | <span class="awk-v">4 (+2)</span> |
+| Stuck | 2.5 s |
+
+</div>
 
 ## Flowing Body { #mochi-flowing-body }
 
@@ -107,6 +193,8 @@ The body of the user opens like soft mochi while they slip a few blocks where th
 
 Extra arms of soft mochi follow each of the user's own hits in close combat with more punches, once a second on the same enemy. They harden only while the user's Armament Haki is on
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Fist, Physical |
@@ -114,6 +202,20 @@ Extra arms of soft mochi follow each of the user's own hits in close combat with
 | Extra Blows per Hit | 2 |
 | Damage per Extra Blow | 3 |
 | Once per Enemy Every | 1 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Fist, Physical |
+| Haki | Hardening |
+| Extra Blows per Hit | 2 |
+| Damage per Extra Blow | <span class="awk-v">3 (+1.5)</span> |
+| Once per Enemy Every | 1 s |
+
+</div>
 
 ## Kaku Mochi { #mochi-kaku }
 
@@ -138,12 +240,31 @@ The user presses their forearms into square blocks of hardened mochi. Their punc
 
 The user throws a barrage of square fists of hardened mochi where they are looking. Needs Armament Haki hardening unlocked
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Fist, Projectile, Physical |
 | Haki | Hardening |
 | Haki Cost | 60 |
 | Damage | 40 |
+| Cooldown | 12 s |
+| Repeater | 10 projectiles |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Fist, Projectile, Physical |
+| Haki | Hardening |
+| Haki Cost | 60 |
+| Damage | <span class="awk-v">40 (+20)</span> |
+| Cooldown | 12 s |
+| Repeater | 10 projectiles |
+
+</div>
 
 ## Yaki Mochi { #mochi-yaki }
 
@@ -152,6 +273,8 @@ The user throws a barrage of square fists of hardened mochi where they are looki
 ![Yaki Mochi](../objects/mochi-yaki.png){ .form-picture }
 
 The user's forearm swells and shoots its fist far away, so fast that it catches fire. It hits every enemy in its way and sets them on fire. Needs Armament Haki hardening unlocked
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -163,6 +286,22 @@ The user's forearm swells and shoots its fist far away, so fast that it catches 
 | Damage | 18 |
 | Fists | 3 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Fist, Projectile, Physical |
+| Haki | Hardening |
+| Cooldown | 11 s |
+| Haki Cost | 20 per second |
+| Hold | 5 s |
+| Damage | <span class="awk-v">18 (+9)</span> |
+| Fists | 3 |
+
+</div>
+
 ## Yanagi Mochi { #mochi-yanagi }
 
 ![](../abilities/mochi-yanagi.png){ .ability-icon } *Active*
@@ -170,6 +309,8 @@ The user's forearm swells and shoots its fist far away, so fast that it catches 
 ![Yanagi Mochi](../objects/mochi-yanagi.png){ .form-picture }
 
 The user's raised leg grows many long legs of mochi that stamp the ground in front again and again. Every enemy under them is hit at each stamp
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -179,6 +320,20 @@ The user's raised leg grows many long legs of mochi that stamp the ground in fro
 | Damage | 30 |
 | Range | 2.5 blocks (area) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Hardening |
+| Cooldown | 15 s |
+| Damage | <span class="awk-v">30 (+15)</span> |
+| Range | 2.5 blocks (area) |
+
+</div>
+
 ## Tori Mochi { #mochi-tori }
 
 ![](../abilities/mochi-tori.png){ .ability-icon } *Active*
@@ -186,6 +341,8 @@ The user's raised leg grows many long legs of mochi that stamp the ground in fro
 ![Tori Mochi](../objects/mochi-tori.png){ .form-picture }
 
 A whip of mochi winds around the enemy the user looks at and throws it where the user is looking
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -195,6 +352,20 @@ A whip of mochi winds around the enemy the user looks at and throws it where the
 | Damage | 8 |
 | Range | 14 blocks (line) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 10 s |
+| Damage | <span class="awk-v">8 (+4)</span> |
+| Range | 14 blocks (line) |
+
+</div>
+
 ## Mochi Tsuki { #mochi-tsuki }
 
 ![](../abilities/mochi-tsuki.png){ .ability-icon } *Active*
@@ -202,6 +373,8 @@ A whip of mochi winds around the enemy the user looks at and throws it where the
 ![Mochi Tsuki](../forms/mochi-tsuki.png){ .form-picture }
 
 The user twists their arm of mochi tight and lets it go while it thrusts the weapon they hold. The drilling stab hits every enemy in a line and the weapon adds its damage. Needs a weapon in hand
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -212,6 +385,21 @@ The user twists their arm of mochi tight and lets it go while it thrusts the wea
 | Range | 7 blocks (line) |
 | Most Damage from the Weapon | +12 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Imbuing |
+| Cooldown | 10 s |
+| Damage | <span class="awk-v">12 (+6)</span> |
+| Range | 7 blocks (line) |
+| Most Damage from the Weapon | +12 |
+
+</div>
+
 ## Mochi Hadan { #mochi-hadan }
 
 ![](../abilities/mochi-hadan.png){ .ability-icon } *Active*
@@ -221,6 +409,8 @@ The user twists their arm of mochi tight and lets it go while it thrusts the wea
 The user shoots a hardened fingertip as a bullet and their forearm becomes a Gatling gun of mochi. While it is out, holding right click with an empty hand fires a stream of bullets. Needs Armament Haki hardening unlocked
 
 Use the ability again to put the Gatling gun away
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -233,6 +423,23 @@ Use the ability again to put the Gatling gun away
 | Bullets | 20 |
 | Damage per Bullet | 2 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Projectile |
+| Haki | Hardening |
+| Cooldown | 15 s |
+| Haki Cost | 20 per second |
+| Hold | 12 s |
+| Damage | <span class="awk-v">6 (+3)</span> |
+| Bullets | 20 |
+| Damage per Bullet | <span class="awk-v">2 (+1)</span> |
+
+</div>
+
 ## Zan Giri Mochi { #mochi-zan-giri }
 
 ![](../abilities/mochi-zan-giri.png){ .ability-icon } *Active*
@@ -240,6 +447,8 @@ Use the ability again to put the Gatling gun away
 ![Zan Giri Mochi](../forms/mochi-zan-giri.png){ .form-picture }
 
 The user rolls forward as a spiked ring of mochi, the first enemy it meets gets hurt and stops it. Then their arm swells into spiked mochi, they twist their body like a spring and let it go. A giant arm whips round them, hits every enemy in reach and throws them away. Needs Armament Haki hardening unlocked
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -250,6 +459,22 @@ The user rolls forward as a spiked ring of mochi, the first enemy it meets gets 
 | Charge | 1 s |
 | Damage | 6–24 |
 | Range | 8 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Fist, Physical |
+| Haki | Hardening |
+| Cooldown | 15 s |
+| Haki Cost | 100 |
+| Charge | 1 s |
+| Damage | <span class="awk-v">6–24 (+3–+12)</span> |
+| Range | 8 blocks (area) |
+
+</div>
 
 ## Mochi Wall { #mochi-wall }
 
@@ -267,9 +492,11 @@ The user raises a wall of soft mochi in front of them. It stops bodies and hits,
 | Hold | 10 s |
 | Stuck on Touch | 3 s |
 
+<div class="awk-only" markdown>
+
 ## Nagare Mochi { #mochi-nagare }
 
-![](../abilities/mochi-nagare.png){ .ability-icon } *Active*
+![](../abilities/mochi-nagare.png){ .ability-icon } *Active · Awakening*
 
 Applies ![](../effect-icons/stuck-in-mochi.png){ .effect-mini }[Stuck in Mochi](../effects.md#effect-stuck-in-mochi)
 
@@ -284,9 +511,13 @@ Awakened. The ground around the enemy the user looks at turns to mochi and seize
 | Range | 28 blocks (line) |
 | Stuck | 5 s |
 
+</div>
+
+<div class="awk-only" markdown>
+
 ## Kagami Mochi { #mochi-kagami }
 
-![](../abilities/mochi-kagami.png){ .ability-icon } *Active*
+![](../abilities/mochi-kagami.png){ .ability-icon } *Active · Awakening*
 
 Applies ![](../effect-icons/stuck-in-mochi.png){ .effect-mini }[Stuck in Mochi](../effects.md#effect-stuck-in-mochi)
 
@@ -301,9 +532,13 @@ Awakened. Mochi falls on the enemy the user looks at and buries it in a shell of
 | Range | 28 blocks (line) |
 | Hold | 6 s |
 
+</div>
+
+<div class="awk-only" markdown>
+
 ## Amadare Mochi { #mochi-amadare }
 
-![](../abilities/mochi-amadare.png){ .ability-icon } *Active*
+![](../abilities/mochi-amadare.png){ .ability-icon } *Active · Awakening*
 
 Applies ![](../effect-icons/stuck-in-mochi.png){ .effect-mini }[Stuck in Mochi](../effects.md#effect-stuck-in-mochi)
 
@@ -317,9 +552,13 @@ Awakened. The ground around the user grows blunt arms of mochi that close on eve
 | Damage | 30 |
 | Range | 10 blocks (area) |
 
+</div>
+
+<div class="awk-only" markdown>
+
 ## Muso Donuts { #mochi-muso-donuts }
 
-![](../abilities/mochi-muso-donuts.png){ .ability-icon } *Active*
+![](../abilities/mochi-muso-donuts.png){ .ability-icon } *Active · Awakening*
 
 ![Muso Donuts](../objects/mochi-muso-donuts.png){ .form-picture }
 
@@ -335,9 +574,13 @@ Used again the rings go. The longer they stood the longer the cooldown
 | Hold | 25 s |
 | Rings | 4 |
 
+</div>
+
+<div class="awk-only" markdown>
+
 ## Chikara Mochi { #mochi-chikara }
 
-![](../abilities/mochi-chikara.png){ .ability-icon } *Active*
+![](../abilities/mochi-chikara.png){ .ability-icon } *Active · Awakening*
 
 ![Chikara Mochi](../objects/mochi-chikara.png){ .form-picture }
 
@@ -351,9 +594,13 @@ Awakened. A donut of mochi swells over the user's shoulder and a giant arm of ha
 | Damage | 70 |
 | Range | 28 blocks (line) |
 
+</div>
+
+<div class="awk-only" markdown>
+
 ## Mochi Ginchaku { #mochi-ginchaku }
 
-![](../abilities/mochi-ginchaku.png){ .ability-icon } *Active*
+![](../abilities/mochi-ginchaku.png){ .ability-icon } *Active · Awakening*
 
 ![Mochi Ginchaku](../objects/mochi-ginchaku.png){ .form-picture }
 
@@ -368,9 +615,13 @@ Awakened. A donut of mochi swells over the user's shoulder and throws its giant 
 | Damage per Punch | 4 |
 | Range | 14 blocks (area) |
 
+</div>
+
+<div class="awk-only" markdown>
+
 ## Kuzu Mochi { #mochi-kuzu }
 
-![](../abilities/mochi-kuzu.png){ .ability-icon } *Active*
+![](../abilities/mochi-kuzu.png){ .ability-icon } *Active · Awakening*
 
 ![Kuzu Mochi](../objects/mochi-kuzu.png){ .form-picture }
 
@@ -384,9 +635,13 @@ Awakened. A donut of mochi swells over the user's shoulder and nine giant arms o
 | Damage | 90 |
 | Range | 3.5 blocks (area) |
 
+</div>
+
+<div class="awk-only" markdown>
+
 ## Kashiwa Mochi { #mochi-kashiwa }
 
-![](../abilities/mochi-kashiwa.png){ .ability-icon } *Active*
+![](../abilities/mochi-kashiwa.png){ .ability-icon } *Active · Awakening*
 
 ![Kashiwa Mochi](../objects/mochi-kashiwa.png){ .form-picture }
 
@@ -403,28 +658,32 @@ Awakened. Two donuts of mochi swell over the user's shoulders and two giant open
 | Range | 28 blocks (line) |
 | Claps while Held | 4 |
 
+</div>
+
+<div class="awk-only" markdown>
+
 ## Kuri Mochi { #mochi-kuri }
 
-![](../abilities/mochi-kuri.png){ .ability-icon } *Active*
+![](../abilities/mochi-kuri.png){ .ability-icon } *Active · Awakening*
 
 ![Kuri Mochi](../objects/mochi-kuri.png){ .form-picture }
 
-Awakened. A donut of mochi swells beside the user, bristles with hardened spikes and shoots them, press the Alt key to switch between the two ways
+Awakened. A donut of mochi swells beside the user, bristles with hardened spikes and shoots them.
 
 Kuri Mochi shoots where the user is looking, from the donut over their shoulder or the nearest ring of Muso Donuts
 
-Kuri Mochi Sentry leaves the donut in the air in front of the user, it shoots the nearest enemy it sees by itself for a while
+With the **Alt key** it is **Kuri Mochi Sentry**: Kuri Mochi Sentry leaves the donut in the air in front of the user, it shoots the nearest enemy it sees by itself for a while
 
-Kuri Mochi Sentry
+| Stat | Kuri Mochi | Kuri Mochi Sentry |
+|---|---|---|
+| Damage type | Blunt, Projectile | Blunt, Projectile |
+| Haki | Hardening | Hardening |
+| Cooldown | 20 s | 20 s |
+| Spikes | 24 | 24 |
+| Damage per Spike | 6 | 6 |
+| Sentry Time | — | 6 s |
 
-| Stat | Value |
-|---|---|
-| Damage type | Blunt, Projectile |
-| Haki | Hardening |
-| Cooldown | 20 s |
-| Spikes | 24 |
-| Damage per Spike | 6 |
-| Sentry Time | 6 s |
+</div>
 
 ## Mochi Body { #mochi-body }
 

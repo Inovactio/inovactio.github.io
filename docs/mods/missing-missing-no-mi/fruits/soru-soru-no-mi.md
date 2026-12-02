@@ -7,7 +7,7 @@
 | **Type** | Paramecia |
 | **Theme** | Soul |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **2.16%**, iron **0.108%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 8: 7 active, 1 passive |
 
 In 3D: drag to turn, scroll or pinch to zoom.
@@ -37,15 +37,15 @@ Everyone has 1 soul for each 1000 Doriki, or for each 20 max health without Dori
 
 The user sees pink soul smoke coming out of anyone who is afraid of them
 
-The ability mode key switches between Soul Pocus, the mode it starts in, and Give Back a Soul. Give Back a Soul gives one stolen soul back to the one the user looks at, it only works with a soul the user took from that one
+With the **Alt key** it is **Give Back a Soul**: the user gives one stolen soul back to the one they look at. It only works with a soul the user took from that one
 
-| Stat | Value |
-|---|---|
-| Cooldown | 1–12 s |
-| Range | 9 blocks (area) |
-| Give Back Range | 8  blocks |
-| Afraid Under | 50 % |
-| Stolen Souls Kept | 100 |
+| Stat | Soul Pocus | Give Back a Soul |
+|---|---|---|
+| Cooldown | 12 s | 1 s |
+| Range | 9 blocks (area) | — |
+| Afraid Under | 50 % | — |
+| Stolen Souls Kept | 100 | — |
+| Give Back Range | — | 8  blocks |
 
 ## Thundercloud { #soru-thundercloud }
 

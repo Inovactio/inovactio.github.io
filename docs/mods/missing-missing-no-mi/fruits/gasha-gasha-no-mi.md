@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Gasha Gasha no Mi
 
 ![](../fruit-icons/gasha-gasha-no-mi.png){ .mod-icon }
@@ -7,13 +14,13 @@
 | **Type** | Paramecia |
 | **Theme** | Assembly |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **2.16%**, iron **0.108%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 11: 10 active, 1 passive |
 | **Transformations** | [Unión Armado](#union-armado), [Blindado](#blindado) |
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/canon-armado objects/torreta objects/soldado forms/union-armado forms/blindado"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/canon-armado objects/torreta objects/soldado forms/union-armado forms/blindado objects/muralla"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -52,6 +59,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Desmontar { #desmontar }
 
@@ -82,6 +90,8 @@ If used while crouching, repairs the item in the user's hand with its material f
 
 ![](../abilities/muralla.png){ .ability-icon } *Active*
 
+![Muralla](../objects/muralla.png){ .form-picture }
+
 The user creates a big wall where they are looking, made from the ground blocks, which sends the enemies near it flying. The wall stops enemies and projectiles and disappears after 10 seconds. Using the ability again brings the wall down.
 
 | Stat | Value |
@@ -89,7 +99,6 @@ The user creates a big wall where they are looking, made from the ground blocks,
 | Cooldown | 12 s |
 | Hold | 10 s |
 | Range | 8 blocks (line) |
-| Charge | 0 s |
 
 ## Cañón Armado { #canon-armado }
 
@@ -141,7 +150,6 @@ Building the soldier takes metal blocks near the user, or 6 iron ingots and 2 co
 |---|---|
 | Cooldown | 60 s |
 | Hold | 90 s |
-| Charge | 0 s |
 
 ## Unión Armado { #union-armado }
 
@@ -155,7 +163,7 @@ The size can be changed before using it. The colossus looks like the ground it w
 
 Building the mech takes metal blocks near the user, or 8 iron ingots and 2 copper ingots from the inventory.
 
-Unión Armado
+**Unión Armado**
 
 | Stat | Value |
 |---|---|
@@ -164,12 +172,29 @@ Unión Armado
 | Size | x3 |
 | Fist Damage | +10 |
 | Armor | +8 |
-| Unión Armado | Coloso |
+
+**Unión Armado: Coloso**
+
+| Stat | Value |
+|---|---|
 | Cooldown | 18–90 s |
 | Hold | 30 s |
 | Size | x8 |
 | Fist Damage | +22 |
 | Armor | +14 |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Knockback Resistance | +0.5 |
+| Block Reach | +2 |
+| Entity Reach | +2 |
+| Fall Resistance | +6 |
+| Attack Speed | <span class="stat-malus">x0.85</span> |
+| Armor | +8 |
+| Punch Damage | +10 |
+| Step Height | +1 |
 
 ## Ultimate Faust { #ultimate-faust }
 
@@ -181,6 +206,8 @@ Deals more damage while Busoshoku Haki is active.
 
 Needs Armament Haki mastery
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -191,6 +218,23 @@ Needs Armament Haki mastery
 | Range | 20 blocks (line) |
 | Range | 6 blocks (area) |
 | Damage | 80 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 40 s |
+| Haki Cost | 400 |
+| Charge | 2 s |
+| Range | 20 blocks (line) |
+| Range | 6 blocks (area) |
+| Damage | <span class="awk-v">80 (+40)</span> |
+
+</div>
 
 ## Blindado { #blindado }
 
@@ -207,6 +251,16 @@ Needs Armament Haki mastery
 | Stat | Value |
 |---|---|
 | Haki Cost | 20 per second |
+| Cooldown | 60 s |
+| Hold | 40 s |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +8 |
+| Punch Damage | +12 |
+| Speed | x1.2 |
 
 ## Det Sterkeste Strike { #det-sterkeste-strike }
 
@@ -218,6 +272,8 @@ Requires Blindado to be active.
 
 Needs Armament Haki mastery
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -226,6 +282,21 @@ Needs Armament Haki mastery
 | Haki Cost | 200 |
 | Range | 4 blocks (cone) |
 | Damage | 80 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 20 s |
+| Haki Cost | 200 |
+| Range | 4 blocks (cone) |
+| Damage | <span class="awk-v">80 (+40)</span> |
+
+</div>
 
 ## Scrap Parts { #gasha-parts }
 

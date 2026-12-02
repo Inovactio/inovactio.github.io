@@ -60,6 +60,7 @@ extra_css:
 extra_javascript:
   - assets/javascripts/sortable.js
   - assets/javascripts/model-viewer.js
+  - assets/javascripts/awakened.js
 
 # Unreleased mods: their pages stay in the repository but are not built or published.
 # Add a line here for one, and remove it (adding the page back to the nav and the home page) when it is released.
@@ -226,10 +227,12 @@ nav:
           - mods/missing-missing-no-mi/fruits/index.md
           - Paramecia:
               - "Ami Ami no Mi": mods/missing-missing-no-mi/fruits/ami-ami-no-mi.md
+              - "Aro Aro no Mi": mods/missing-missing-no-mi/fruits/aro-aro-no-mi.md
               - "Ato Ato no Mi": mods/missing-missing-no-mi/fruits/ato-ato-no-mi.md
               - "Atsu Atsu no Mi": mods/missing-missing-no-mi/fruits/atsu-atsu-no-mi.md
               - "Bata Bata no Mi": mods/missing-missing-no-mi/fruits/bata-bata-no-mi.md
               - "Beri Beri no Mi": mods/missing-missing-no-mi/fruits/beri-beri-no-mi.md
+              - "Bijo Bijo no Mi": mods/missing-missing-no-mi/fruits/bijo-bijo-no-mi.md
               - "Bisu Bisu no Mi": mods/missing-missing-no-mi/fruits/bisu-bisu-no-mi.md
               - "Buki Buki no Mi": mods/missing-missing-no-mi/fruits/buki-buki-no-mi.md
               - "Buku Buku no Mi": mods/missing-missing-no-mi/fruits/buku-buku-no-mi.md
@@ -248,9 +251,12 @@ nav:
               - "Hira Hira no Mi": mods/missing-missing-no-mi/fruits/hira-hira-no-mi.md
               - "Hobi Hobi no Mi": mods/missing-missing-no-mi/fruits/hobi-hobi-no-mi.md
               - "Hoya Hoya no Mi": mods/missing-missing-no-mi/fruits/hoya-hoya-no-mi.md
+              - "Iba Iba no Mi": mods/missing-missing-no-mi/fruits/iba-iba-no-mi.md
+              - "Iku Iku no Mi": mods/missing-missing-no-mi/fruits/iku-iku-no-mi.md
               - "Iro Iro no Mi": mods/missing-missing-no-mi/fruits/iro-iro-no-mi.md
               - "Ishi Ishi no Mi": mods/missing-missing-no-mi/fruits/ishi-ishi-no-mi.md
               - "Jake Jake no Mi": mods/missing-missing-no-mi/fruits/jake-jake-no-mi.md
+              - "Jara Jara no Mi": mods/missing-missing-no-mi/fruits/jara-jara-no-mi.md
               - "Juku Juku no Mi": mods/missing-missing-no-mi/fruits/juku-juku-no-mi.md
               - "Kama Kama no Mi": mods/missing-missing-no-mi/fruits/kama-kama-no-mi.md
               - "Kibi Kibi no Mi": mods/missing-missing-no-mi/fruits/kibi-kibi-no-mi.md
@@ -271,11 +277,14 @@ nav:
               - "Nemu Nemu no Mi": mods/missing-missing-no-mi/fruits/nemu-nemu-no-mi.md
               - "Noko Noko no Mi": mods/missing-missing-no-mi/fruits/noko-noko-no-mi.md
               - "Nomi Nomi no Mi": mods/missing-missing-no-mi/fruits/nomi-nomi-no-mi.md
+              - "Nori Nori no Mi": mods/missing-missing-no-mi/fruits/nori-nori-no-mi.md
               - "Nui Nui no Mi": mods/missing-missing-no-mi/fruits/nui-nui-no-mi.md
               - "Nuke Nuke no Mi": mods/missing-missing-no-mi/fruits/nuke-nuke-no-mi.md
+              - "Oshi Oshi no Mi": mods/missing-missing-no-mi/fruits/oshi-oshi-no-mi.md
               - "Pamu Pamu no Mi": mods/missing-missing-no-mi/fruits/pamu-pamu-no-mi.md
               - "Peto Peto no Mi": mods/missing-missing-no-mi/fruits/peto-peto-no-mi.md
               - "Poke Poke no Mi": mods/missing-missing-no-mi/fruits/poke-poke-no-mi.md
+              - "Raki Raki no Mi": mods/missing-missing-no-mi/fruits/raki-raki-no-mi.md
               - "Riki Riki no Mi": mods/missing-missing-no-mi/fruits/riki-riki-no-mi.md
               - "Shari Shari no Mi": mods/missing-missing-no-mi/fruits/shari-shari-no-mi.md
               - "Shibo Shibo no Mi": mods/missing-missing-no-mi/fruits/shibo-shibo-no-mi.md
@@ -287,6 +296,7 @@ nav:
               - "Toki Toki no Mi": mods/missing-missing-no-mi/fruits/toki-toki-no-mi.md
               - "Ton Ton no Mi": mods/missing-missing-no-mi/fruits/ton-ton-no-mi.md
               - "Toshi Toshi no Mi": mods/missing-missing-no-mi/fruits/toshi-toshi-no-mi.md
+              - "Tsutsu Tsutsu no Mi": mods/missing-missing-no-mi/fruits/tsutsu-tsutsu-no-mi.md
               - "Uta Uta no Mi": mods/missing-missing-no-mi/fruits/uta-uta-no-mi.md
               - "Wapu Wapu no Mi": mods/missing-missing-no-mi/fruits/wapu-wapu-no-mi.md
               - "Woshu Woshu no Mi": mods/missing-missing-no-mi/fruits/woshu-woshu-no-mi.md
@@ -298,35 +308,50 @@ nav:
               - "Susu Susu no Mi": mods/missing-missing-no-mi/fruits/susu-susu-no-mi.md
               - "Toro Toro no Mi": mods/missing-missing-no-mi/fruits/toro-toro-no-mi.md
           - Zoan:
+              - "Batto Batto no Mi": mods/missing-missing-no-mi/fruits/batto-batto-no-mi.md
               - "Batto Batto no Mi, Model: Vampire": mods/missing-missing-no-mi/fruits/batto-batto-no-mi-model-vampire.md
               - "Hebi Hebi no Mi, Model: Anaconda": mods/missing-missing-no-mi/fruits/hebi-hebi-no-mi-model-anaconda.md
               - "Hebi Hebi no Mi, Model: King Cobra": mods/missing-missing-no-mi/fruits/hebi-hebi-no-mi-model-king-cobra.md
               - "Hebi Hebi no Mi, Model: Yamata no Orochi": mods/missing-missing-no-mi/fruits/hebi-hebi-no-mi-model-yamata-no-orochi.md
               - "Hito Hito no Mi, Model: Onyudo": mods/missing-missing-no-mi/fruits/hito-hito-no-mi-model-onyudo.md
               - "Inu Inu no Mi, Model: Bake-danuki": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-bakedanuki.md
+              - "Inu Inu no Mi, Model: Cerberus": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-cerberus.md
+              - "Inu Inu no Mi, Model: Chihuahua": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-chihuahua.md
               - "Inu Inu no Mi, Model: Dachshund": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-dachshund.md
               - "Inu Inu no Mi, Model: Dalmatian": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-dalmatian.md
+              - "Inu Inu no Mi, Model: Hound": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-hound.md
               - "Inu Inu no Mi, Model: Jackal": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-jackal.md
               - "Inu Inu no Mi, Model: Kyubi no Kitsune": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-kyubi-no-kitsune.md
               - "Inu Inu no Mi, Model: Okuchi no Makami": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-okuchi-no-makami.md
               - "Inu Inu no Mi, Model: Tanuki": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-tanuki.md
               - "Inu Inu no Mi, Model: Wolf": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-wolf.md
+              - "Kumo Kumo no Mi": mods/missing-missing-no-mi/fruits/kumo-kumo-no-mi-model-onigumo.md
               - "Kumo Kumo no Mi, Model: Rosamygale Grauvogeli": mods/missing-missing-no-mi/fruits/kumo-kumo-no-mi-model-rosamygale-grauvogeli.md
+              - "Mushi Mushi no Mi, Model: Caterpillar": mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-caterpillar.md
               - "Mushi Mushi no Mi, Model: Kabutomushi": mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-kabutomushi.md
               - "Mushi Mushi no Mi, Model: Suzumebachi": mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-suzumebachi.md
               - "Neko Neko no Mi, Model: Cheetah": mods/missing-missing-no-mi/fruits/neko-neko-no-mi-model-cheetah.md
               - "Neko Neko no Mi, Model: Saber Tiger": mods/missing-missing-no-mi/fruits/neko-neko-no-mi-model-saber-tiger.md
+              - "Rako Rako no Mi": mods/missing-missing-no-mi/fruits/rako-rako-no-mi.md
+              - "Risu Risu no Mi, Model: Ratatoskr": mods/missing-missing-no-mi/fruits/risu-risu-no-mi-model-ratatoskr.md
+              - "Ryu Ryu no Mi, Model: Kirin": mods/missing-missing-no-mi/fruits/ryu-ryu-no-mi-model-kirin.md
+              - "Ryu Ryu no Mi, Model: Nidhoggr": mods/missing-missing-no-mi/fruits/ryu-ryu-no-mi-model-nidhoggr.md
               - "Ryu Ryu no Mi, Model: Pachycephalosaurus": mods/missing-missing-no-mi/fruits/ryu-ryu-no-mi-model-pachycephalosaurus.md
               - "Ryu Ryu no Mi, Model: Spinosaurus": mods/missing-missing-no-mi/fruits/ryu-ryu-no-mi-model-spinosaurus.md
               - "Ryu Ryu no Mi, Model: Triceratops": mods/missing-missing-no-mi/fruits/ryu-ryu-no-mi-model-triceratops.md
+              - "Saru Saru no Mi, Model: Shojo": mods/missing-missing-no-mi/fruits/saru-saru-no-mi-model-shojo.md
               - "Tama Tama no Mi": mods/missing-missing-no-mi/fruits/tama-tama-no-mi.md
               - "Tori Tori no Mi, Model: Albatross": mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-albatross.md
               - "Tori Tori no Mi, Model: Eagle": mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-eagle.md
               - "Tori Tori no Mi, Model: Falcon": mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-falcon.md
+              - "Tori Tori no Mi, Model: Nue": mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-nue.md
               - "Uma Uma no Mi": mods/missing-missing-no-mi/fruits/uma-uma-no-mi.md
               - "Uma Uma no Mi, Model: Pegasus": mods/missing-missing-no-mi/fruits/uma-uma-no-mi-model-pegasus.md
+              - "Uma Uma no Mi, Model: Zebra": mods/missing-missing-no-mi/fruits/uma-uma-no-mi-model-zebra.md
               - "Uo Uo no Mi, Model: Seiryu": mods/missing-missing-no-mi/fruits/uo-uo-no-mi-model-seiryu.md
               - "Ushi Ushi no Mi, Model: Alpaca": mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-alpaca.md
+              - "Ushi Ushi no Mi, Model: Bull": mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-bull.md
+              - "Yutai Yutai no Mi, Model: Koala": mods/missing-missing-no-mi/fruits/yutai-yutai-no-mi-model-koala.md
       - All abilities: mods/missing-missing-no-mi/all-abilities.md
       - Status effects: mods/missing-missing-no-mi/effects.md
       - For addon developers: mods/missing-missing-no-mi/developers.md

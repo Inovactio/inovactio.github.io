@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Ami Ami no Mi
 
 ![](../fruit-icons/ami-ami-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Net |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [No Shock Taimo](#no-shock-taimo) |
 
@@ -44,6 +51,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Mucho Neto Net { #mucho-neto-net }
 
@@ -53,6 +61,8 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 Throws a sticky net that wraps the target, making it unable to move for 3 seconds.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile, Indirect |
@@ -61,6 +71,21 @@ Throws a sticky net that wraps the target, making it unable to move for 3 second
 | Range | 22.4 blocks (line) |
 | Damage | 3 |
 | Hold | 3 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile, Indirect |
+| Haki | Special |
+| Cooldown | 8 s |
+| Range | 22.4 blocks (line) |
+| Damage | <span class="awk-v">3 (+1.5)</span> |
+| Hold | 3 s |
+
+</div>
 
 ## Neto Net Hoso Mo { #neto-net-hoso-mo }
 
@@ -86,6 +111,8 @@ Throws a sticky net that becomes a dome on the targeted location, all enemies in
 
 The user eats an iron ingot and throws a barbed wire net that holds the target for 2 seconds and damages it every second.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile, Indirect |
@@ -96,6 +123,22 @@ The user eats an iron ingot and throws a barbed wire net that holds the target f
 | Damage | 6.5 |
 | Hold | 2 s |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile, Indirect |
+| Element | Metal |
+| Haki | Special |
+| Cooldown | 10 s |
+| Range | 22.4 blocks (line) |
+| Damage | <span class="awk-v">6.5 (+3.25)</span> |
+| Hold | 2 s |
+
+</div>
+
 ## Mucho Tetsujo Mo { #mucho-tetsujo-mo }
 
 ![](../abilities/mucho-tetsujo-mo.png){ .ability-icon } *Active*
@@ -103,6 +146,8 @@ The user eats an iron ingot and throws a barbed wire net that holds the target f
 ![Mucho Tetsujo Mo](../objects/mucho-tetsujo-mo.png){ .form-picture }
 
 The user eats an iron ingot and creates an iron cage around the enemy they are looking at, the cage holds the enemy and deals damage while it shrinks.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -114,6 +159,22 @@ The user eats an iron ingot and creates an iron cage around the enemy they are l
 | Damage | 12 |
 | Hold | 3 s |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Element | Metal |
+| Haki | Special |
+| Cooldown | 15 s |
+| Range | 16 blocks (line) |
+| Damage | <span class="awk-v">12 (+6)</span> |
+| Hold | 3 s |
+
+</div>
+
 ## Mucho Kaji Mo { #mucho-kaji-mo }
 
 ![](../abilities/mucho-kaji-mo.png){ .ability-icon } *Active*
@@ -121,6 +182,8 @@ The user eats an iron ingot and creates an iron cage around the enemy they are l
 ![Mucho Kaji Mo](../objects/mucho-kaji-mo.png){ .form-picture }
 
 The user eats a fire charge and throws a burning net that holds the target for 2 seconds and sets it on fire.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -132,6 +195,22 @@ The user eats a fire charge and throws a burning net that holds the target for 2
 | Damage | 6 |
 | Hold | 2 s |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile, Indirect |
+| Element | Fire |
+| Haki | Special |
+| Cooldown | 10 s |
+| Range | 22.4 blocks (line) |
+| Damage | <span class="awk-v">6 (+3)</span> |
+| Hold | 2 s |
+
+</div>
+
 ## Millionet { #millionet }
 
 ![](../abilities/millionet.png){ .ability-icon } *Active*
@@ -139,6 +218,8 @@ The user eats a fire charge and throws a burning net that holds the target for 2
 ![Millionet](../objects/millionet.png){ .form-picture }
 
 The user drinks a water bottle and throws a net made of boiling water, which burns the target and holds it for 2 seconds.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -149,6 +230,22 @@ The user drinks a water bottle and throws a net made of boiling water, which bur
 | Range | 22.4 blocks (line) |
 | Damage | 9 |
 | Hold | 2 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile, Indirect |
+| Element | Water |
+| Haki | Special |
+| Cooldown | 10 s |
+| Range | 22.4 blocks (line) |
+| Damage | <span class="awk-v">9 (+4.5)</span> |
+| Hold | 2 s |
+
+</div>
 
 ## No Shock Taimo { #no-shock-taimo }
 
@@ -164,3 +261,5 @@ Mucho-Mucho Zenshin Taimo. While the body is a net, the ability mode key makes t
 |---|---|
 | Damage type | Indirect |
 | Haki | Special |
+| Cooldown | 5 s |
+| Hold | 30 s |

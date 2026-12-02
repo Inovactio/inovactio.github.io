@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Inu Inu no Mi, Model: Bake-danuki
 
 ![](../fruit-icons/inu-inu-no-mi-model-bakedanuki.png){ .mod-icon }
@@ -6,7 +13,7 @@
 |---|---|
 | **Type** | Mythical Zoan |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **2.16%**, iron **0.108%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 10: 10 active, 0 passive |
 | **Transformations** | [Bake-danuki Heavy Point](#bake-danuki-heavy-point), [Bake-danuki Walk Point](#bake-danuki-walk-point) |
 
@@ -18,6 +25,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Bake-danuki Heavy Point { #bake-danuki-heavy-point }
 
@@ -27,6 +35,48 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a bake-danuki hybrid, whose brush tail writes the leaves.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Knockback Resistance | +0.3 |
+| Max Health | +20 |
+| Toughness | +4 |
+| Fall Resistance | +3 |
+| Attack Speed | +0.2 |
+| Armor | +15 |
+| Jump Height | +1 |
+| Punch Damage | +12 |
+| Speed | +0.1 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Knockback Resistance | +0.3 |
+| Max Health | <span class="awk-v">+30</span> |
+| Toughness | <span class="awk-v">+6</span> |
+| Fall Resistance | +3 |
+| Attack Speed | +0.2 |
+| Armor | <span class="awk-v">+22.5</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+18</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.1 |
+
+</div>
+
 ## Bake-danuki Walk Point { #bake-danuki-walk-point }
 
 ![](../abilities/bake-danuki-walk-point.png){ .ability-icon } *Active · Transformation*
@@ -34,6 +84,46 @@ Transforms the user into a bake-danuki hybrid, whose brush tail writes the leave
 ![Bake-danuki Walk Point](../forms/bake-danuki-walk-point.png){ .form-picture }
 
 Transforms the user into a small bake-danuki, very quick, whose brush tail writes the leaves.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | +10 |
+| Toughness | +3 |
+| Fall Resistance | +4 |
+| Armor | +12 |
+| Jump Height | +1 |
+| Punch Damage | +10 |
+| Speed | +0.28 |
+| Step Height | +0.5 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | <span class="awk-v">+15</span> |
+| Toughness | <span class="awk-v">+5</span> |
+| Fall Resistance | +4 |
+| Armor | <span class="awk-v">+18</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+15</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.28 |
+| Step Height | +0.5 |
+
+</div>
 
 ## Konoha Henge { #item-leaf }
 
@@ -106,6 +196,8 @@ While in a bake-danuki form, the user turns into an object. As an umbrella they 
 
 The ability mode key switches between the umbrella and the brush
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Haki | Special |
@@ -113,6 +205,20 @@ The ability mode key switches between the umbrella and the brush
 | Hold | 10 s |
 | Damage | 20 |
 | Range | 8–1.5 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Haki | Special |
+| Cooldown | 25 s |
+| Hold | 10 s |
+| Damage | <span class="awk-v">20 (+10)</span> |
+| Range | 8–1.5 blocks (line) |
+
+</div>
 
 ## Kusuri no Ha { #medicine-leaf }
 
@@ -132,6 +238,8 @@ While in a bake-danuki form, the user writes "medicine" on a leaf, which heals 8
 
 While in a bake-danuki form, the user throws a storm of leaves that strikes every foe around them. Out of it come clones of the last four people they have seen, at a quarter of their strength, for 15 seconds
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Haki | Special |
@@ -139,3 +247,17 @@ While in a bake-danuki form, the user throws a storm of leaves that strikes ever
 | Charge | 1 s |
 | Damage | 30 |
 | Range | 5 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Haki | Special |
+| Cooldown | 90 s |
+| Charge | 1 s |
+| Damage | <span class="awk-v">30 (+15)</span> |
+| Range | 5 blocks (area) |
+
+</div>

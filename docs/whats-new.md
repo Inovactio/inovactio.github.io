@@ -9,6 +9,16 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
+## 2026-12-06: Missing Missing no Mi 9.0.0 { #2026-12-06-missing }
+
+Missing Missing no Mi 9.0.0 needs AkumaLib 7.0.0 and Forge 47.4.2 or later.
+
+[Changelog](mods/missing-missing-no-mi/changelog.md#v9-0-0)
+
+- **24 new fruits**: [Bull](mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-bull.md), [Rako Rako](mods/missing-missing-no-mi/fruits/rako-rako-no-mi.md), [Onigumo](mods/missing-missing-no-mi/fruits/kumo-kumo-no-mi-model-onigumo.md), [Chihuahua](mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-chihuahua.md), [Hound](mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-hound.md), [Caterpillar](mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-caterpillar.md), [Raki Raki](mods/missing-missing-no-mi/fruits/raki-raki-no-mi.md), [Aro Aro](mods/missing-missing-no-mi/fruits/aro-aro-no-mi.md), [Batto Batto](mods/missing-missing-no-mi/fruits/batto-batto-no-mi.md), [Ratatoskr](mods/missing-missing-no-mi/fruits/risu-risu-no-mi-model-ratatoskr.md), [Cerberus](mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-cerberus.md), [Kirin](mods/missing-missing-no-mi/fruits/ryu-ryu-no-mi-model-kirin.md), [Nue](mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-nue.md), [Koala](mods/missing-missing-no-mi/fruits/yutai-yutai-no-mi-model-koala.md), [Jara Jara](mods/missing-missing-no-mi/fruits/jara-jara-no-mi.md), [Oshi Oshi](mods/missing-missing-no-mi/fruits/oshi-oshi-no-mi.md), [Nori Nori](mods/missing-missing-no-mi/fruits/nori-nori-no-mi.md), [Tsutsu Tsutsu](mods/missing-missing-no-mi/fruits/tsutsu-tsutsu-no-mi.md), [Iku Iku](mods/missing-missing-no-mi/fruits/iku-iku-no-mi.md), [Iba Iba](mods/missing-missing-no-mi/fruits/iba-iba-no-mi.md), [Bijo Bijo](mods/missing-missing-no-mi/fruits/bijo-bijo-no-mi.md), [Zebra](mods/missing-missing-no-mi/fruits/uma-uma-no-mi-model-zebra.md), [Nidhoggr](mods/missing-missing-no-mi/fruits/ryu-ryu-no-mi-model-nidhoggr.md) and [Shojo](mods/missing-missing-no-mi/fruits/saru-saru-no-mi-model-shojo.md)
+- **Awakenings**: a **Normal / Awakened** switch on every fruit page whose values change once the fruit is awakened, the awakening techniques, and a **When awakened** column in the [all abilities](mods/missing-missing-no-mi/all-abilities.md) table ([how awakenings work](mods/missing-missing-no-mi/index.md#awakenings))
+- New models and pictures for the reworked forms, creatures and objects, the box odds of every fruit and the [status effects](mods/missing-missing-no-mi/effects.md)
+
 ## 2026-11-18: Missing Missing no Mi 8.1.0 { #2026-11-18-missing }
 
 Missing Missing no Mi 8.1.0 needs AkumaLib 6.8.1 (network protocol changed since 6.7.0: update the server and every player together) and Forge 47.4.2 or later.

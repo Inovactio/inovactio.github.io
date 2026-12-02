@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Inu Inu no Mi, Model: Dachshund
 
 ![](../fruit-icons/inu-inu-no-mi-model-dachshund.png){ .mod-icon }
@@ -6,7 +13,7 @@
 |---|---|
 | **Type** | Zoan |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 6: 6 active, 0 passive |
 | **Transformations** | [Dachshund Heavy Point](#dachshund-heavy-point), [Dachshund Walk Point](#dachshund-walk-point) |
 
@@ -49,6 +56,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Dachshund Heavy Point { #dachshund-heavy-point }
 
@@ -58,6 +66,39 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a dachshund hybrid, a small dog man that bites and barks a lot.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | +2 |
+| Armor | +6 |
+| Punch Damage | +7 |
+| Speed | +0.07 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | <span class="awk-v">+3</span> |
+| Toughness | <span class="awk-v">+2</span> |
+| Armor | <span class="awk-v">+10</span> |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.07 |
+
+</div>
+
 ## Dachshund Walk Point { #dachshund-walk-point }
 
 ![](../abilities/dachshund-walk-point.png){ .ability-icon } *Active · Transformation*
@@ -66,11 +107,44 @@ Transforms the user into a dachshund hybrid, a small dog man that bites and bark
 
 Transforms the user into a dachshund, a long dog on short legs that fits through a one block gap.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +3 |
+| Punch Damage | +5 |
+| Speed | +0.35 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Toughness | <span class="awk-v">+2</span> |
+| Armor | <span class="awk-v">+7</span> |
+| Punch Damage | <span class="awk-v">+7.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.35 |
+
+</div>
+
 ## Badger Hunt { #badger-hunt }
 
 ![](../abilities/badger-hunt.png){ .ability-icon } *Active*
 
 While in the full dachshund form and on soft ground, the user goes under the ground straight to the target and jumps out under it, throwing it in the air
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -79,6 +153,20 @@ While in the full dachshund form and on soft ground, the user goes under the gro
 | Cooldown | 12 s |
 | Damage | 10 |
 | Reach Underground | 12  blocks |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 12 s |
+| Damage | <span class="awk-v">10 (+5)</span> |
+| Reach Underground | 12  blocks |
+
+</div>
 
 ## Big Bark { #big-bark }
 
@@ -100,6 +188,8 @@ The user barks way too loud for their size at the enemies in front of them. Smal
 
 The user jumps at the target and bites it and just won't let go, hanging on it and nibbling it. A strong enough hit shakes them off, use the ability again to let go
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -109,6 +199,22 @@ The user jumps at the target and bites it and just won't let go, hanging on it a
 | Hangs On | 6 s |
 | Total Damage | 12 |
 | Shaken Off By A Hit Of | 4 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 15 s |
+| Damage | <span class="awk-v">2 (+1)</span> |
+| Hangs On | 6 s |
+| Total Damage | <span class="awk-v">12 (+6)</span> |
+| Shaken Off By A Hit Of | 4 |
+
+</div>
 
 ## Low Run { #low-run }
 

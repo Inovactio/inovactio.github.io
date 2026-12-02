@@ -7,8 +7,13 @@
 | **Type** | Paramecia |
 | **Theme** | Paint |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 4: 4 active, 0 passive |
+| **Effects applied** | ![](../effect-icons/camouflapaint.png){ .effect-mini }[Camouflapaint](../effects.md#effect-camouflapaint), ![](../effect-icons/hade-iro.png){ .effect-mini }[Hade Iro](../effects.md#effect-hade-iro), ![](../effect-icons/uragiri-iro.png){ .effect-mini }[Uragiri Iro](../effects.md#effect-uragiri-iro) |
+
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/migawari-nuri"></div>
 
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -18,6 +23,8 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 ## Camouflapaint { #camouflapaint }
 
 ![](../abilities/camouflapaint.png){ .ability-icon } *Active*
+
+Applies ![](../effect-icons/camouflapaint.png){ .effect-mini }[Camouflapaint](../effects.md#effect-camouflapaint)
 
 The user sprays themselves and their allies around with paint the colours of what is behind them, so nobody sees them for a while. Their crew, the creatures that serve them and their own beasts are painted, an ally player only if they sneak. Hitting or being hit washes the paint off. Observation Haki sees through it. Use it again to wash all the paint off, the cooldown is only for the time spent
 
@@ -45,6 +52,8 @@ Whoever the user looks at is remembered. The ability mode key opens the memory, 
 
 ![](../abilities/migawari-nuri.png){ .ability-icon } *Active*
 
+![Migawari Nuri](../objects/migawari-nuri.png){ .form-picture }
+
 The user paints a crude double of themselves that stands still. Monsters around go for it instead of the user until it is struck down or its time is over. Observation Haki sees through it
 
 | Stat | Value |
@@ -67,6 +76,6 @@ The user sprays a bright colour on the one they look at. For a while it glows th
 | Stat | Hade Iro | Uragiri Iro |
 |---|---|---|
 | Cooldown | 15 s | 30 s |
-| Range | 16 blocks (line) | 16 blocks (line), 10 blocks round it |
-| Seen Through Walls For | 30 s |  |
-| Attacked For |  | 10 s |
+| Range | 16 blocks (line) | 16–10 blocks (line) |
+| Seen Through Walls For | 30 s | — |
+| Attacked For | — | 10 s |

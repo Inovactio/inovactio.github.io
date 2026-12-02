@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Atsu Atsu no Mi
 
 ![](../fruit-icons/atsu-atsu-no-mi.png){ .mod-icon }
@@ -7,13 +14,13 @@
 | **Type** | Paramecia |
 | **Theme** | Heat |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 12: 12 active, 0 passive |
 | **Transformations** | [Netsuryo Up](#netsuryo-up) |
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/atsuyaki-tamago objects/net-tire objects/atsu-atsu-no-gatling"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/atsuyaki-tamago objects/net-tire objects/atsu-atsu-no-gatling forms/netsuryo-up objects/atsu-gesho"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -40,16 +47,21 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Netsuryo Up { #netsuryo-up }
 
 ![](../abilities/netsuryo-up.png){ .ability-icon } *Active · Transformation*
+
+![Netsuryo Up](../forms/netsuryo-up.png){ .form-picture }
 
 The user raises their body heat to 3,000, 5,500 or 10,000 degrees. The hotter they are, the more their other abilities hurt and the further ice and snow melt around them, but the shorter it lasts.
 
 Enemies standing close catch fire and so do the ones who hit the user with their hands or a weapon. At 10,000 degrees allies burn too, and the stone under the user's feet turns to lava for a while.
 
 The **Alt key** picks: **3,000 Degrees**, **5,500 Degrees** or **10,000 Degrees**
+
+<div class="awk-n" markdown>
 
 | Stat | 3,000 Degrees | 5,500 Degrees | 10,000 Degrees |
 |---|---|---|---|
@@ -63,6 +75,24 @@ The **Alt key** picks: **3,000 Degrees**, **5,500 Degrees** or **10,000 Degrees*
 | Damage | — | — | 2 |
 | Damage to Who Hits the User | — | — | 2 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | 3,000 Degrees | 5,500 Degrees | 10,000 Degrees |
+|---|---|---|---|
+| Element | Fire | Fire | Fire |
+| Haki | Special | Special | Special |
+| Range | 2.5 blocks (area) | 2.5 blocks (area) | 4 blocks (area) |
+| Other Abilities' Damage | +25 % | +50 % | +100 % |
+| Melting | 3 | 5 | 8 |
+| Burns Who Hits the User | 3 s | 3 s | 5 s |
+| Duration | 60 s | 30 s | 12 s |
+| Damage | — | — | <span class="awk-v">2 (+1)</span> |
+| Damage to Who Hits the User | — | — | <span class="awk-v">2 (+1)</span> |
+
+</div>
+
 ## Atsuyaki Tamago { #atsuyaki-tamago }
 
 ![](../abilities/atsuyaki-tamago.png){ .ability-icon } *Active*
@@ -71,6 +101,8 @@ The **Alt key** picks: **3,000 Degrees**, **5,500 Degrees** or **10,000 Degrees*
 
 The user throws a ball of heat that burns what it hits and melts ice and snow where it lands.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile |
@@ -78,6 +110,20 @@ The user throws a ball of heat that burns what it hits and melts ice and snow wh
 | Haki | Special |
 | Cooldown | 5 s |
 | Damage | 8 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile |
+| Element | Fire |
+| Haki | Special |
+| Cooldown | 5 s |
+| Damage | <span class="awk-v">8 (+4)</span> |
+
+</div>
 
 ## Atsu Atsu no Gatling { #atsu-atsu-no-gatling }
 
@@ -88,6 +134,8 @@ The user throws a ball of heat that burns what it hits and melts ice and snow wh
 The user throws a barrage of slow balls of heat where they are looking.
 
 Use the ability again to stop it.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -100,13 +148,34 @@ Use the ability again to stop it.
 | Balls | 13 |
 | Total Damage | 32.5 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile |
+| Element | Fire |
+| Haki | Special |
+| Cooldown | 13 s |
+| Hold | 2 s |
+| Damage | <span class="awk-v">2.5 (+1.25)</span> |
+| Balls | 13 |
+| Total Damage | <span class="awk-v">32.5 (+16.25)</span> |
+
+</div>
+
 ## Atsu Gesho { #atsu-gesho }
 
 ![](../abilities/atsu-gesho.png){ .ability-icon } *Active*
 
+![Atsu Gesho](../objects/atsu-gesho.png){ .form-picture }
+
 A whirlwind of scalding steam seizes the enemy the user is looking at, they can't move and are burned for as long as it turns. It lasts less on players and bosses.
 
 Use the ability again to let go.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -119,11 +188,30 @@ Use the ability again to let go.
 | Total Damage | 8–16 |
 | Range | 14 blocks (line) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Element | Fire |
+| Haki | Special |
+| Cooldown | 16 s |
+| Hold | 2–4 s |
+| Damage | <span class="awk-v">2 (+1)</span> |
+| Total Damage | <span class="awk-v">8–16 (+4–+8)</span> |
+| Range | 14 blocks (line) |
+
+</div>
+
 ## Atsuage { #atsuage }
 
 ![](../abilities/atsuage.png){ .ability-icon } *Active*
 
 A whirlwind of steam carries the enemy the user is looking at high in the air, then lets them fall and the fall hurts them. It goes half as high with players and bosses. Used with no enemy in sight, it takes the one held by Atsu Gesho.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -135,6 +223,23 @@ A whirlwind of steam carries the enemy the user is looking at high in the air, t
 | Lift Height | 6–12 |
 | Fall Damage | 3–9 |
 | Range | 14 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Element | Fire |
+| Haki | Special |
+| Cooldown | 15 s |
+| Damage | <span class="awk-v">6 (+3)</span> |
+| Lift Height | 6–12 |
+| Fall Damage | 3–9 |
+| Range | 14 blocks (line) |
+
+</div>
 
 ## Atsutto Odoroku Hana Jet { #hana-jet }
 
@@ -152,6 +257,8 @@ A jet of steam throws the user through the air where they are looking. The fall 
 
 The user charges head first, the first enemy they meet is burned and thrown back. It hits harder during the flight of the Hana Jet.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Physical |
@@ -160,11 +267,27 @@ The user charges head first, the first enemy they meet is burned and thrown back
 | Cooldown | 8 s |
 | Damage | 12–18 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Physical |
+| Element | Fire |
+| Haki | Hardening |
+| Cooldown | 8 s |
+| Damage | <span class="awk-v">12–18 (+6–+9)</span> |
+
+</div>
+
 ## Steam Iron { #steam-iron }
 
 ![](../abilities/steam-iron.png){ .ability-icon } *Active*
 
 The user leaps and comes down flat on the ground, enemies around the landing are burned and thrown back and ice and snow melt.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -175,11 +298,28 @@ The user leaps and comes down flat on the ground, enemies around the landing are
 | Damage | 14 |
 | Range | 3 blocks (area) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Physical |
+| Element | Fire |
+| Haki | Hardening |
+| Cooldown | 11 s |
+| Damage | <span class="awk-v">14 (+7)</span> |
+| Range | 3 blocks (area) |
+
+</div>
+
 ## Steam Iron: 10,000 Degree Press { #steam-iron-press }
 
 ![](../abilities/steam-iron-press.png){ .ability-icon } *Active*
 
 Only at 10,000 degrees, the user leaps high above and comes down flat on a wide area, burning and throwing back every enemy in it.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -189,6 +329,21 @@ Only at 10,000 degrees, the user leaps high above and comes down flat on a wide 
 | Cooldown | 35 s |
 | Damage | 30 |
 | Range | 5.5 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Physical |
+| Element | Fire |
+| Haki | Hardening |
+| Cooldown | 35 s |
+| Damage | <span class="awk-v">30 (+15)</span> |
+| Range | 5.5 blocks (area) |
+
+</div>
 
 ## Net Tire { #net-tire }
 
@@ -200,6 +355,8 @@ The user rolls forward as a burning wheel, much faster, enemies in the way are b
 
 Jumping while rolling makes the wheel bound high once, and it hits the enemy it lands on. Use the ability again to stop.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Physical |
@@ -209,6 +366,22 @@ Jumping while rolling makes the wheel bound high once, and it hits the enemy it 
 | Hold | 5 s |
 | Damage | 8 |
 | Bound Height | 2 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Physical |
+| Element | Fire |
+| Haki | Hardening |
+| Cooldown | 13 s |
+| Hold | 5 s |
+| Damage | <span class="awk-v">8 (+4)</span> |
+| Bound Height | 2 |
+
+</div>
 
 ## Slippery Slippery { #slippery-slippery }
 
@@ -229,6 +402,8 @@ Use the ability again to stop.
 
 Standing in or beside lava, the user raises it into a wave and rides it forward, enemies it reaches are burned and swept along.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
@@ -237,3 +412,18 @@ Standing in or beside lava, the user raises it into a wave and rides it forward,
 | Cooldown | 20 s |
 | Damage | 16 |
 | Range | 14 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Element | Fire |
+| Haki | Special |
+| Cooldown | 20 s |
+| Damage | <span class="awk-v">16 (+8)</span> |
+| Range | 14 blocks (line) |
+
+</div>

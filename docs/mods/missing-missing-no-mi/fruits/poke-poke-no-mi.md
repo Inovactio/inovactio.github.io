@@ -7,7 +7,7 @@
 | **Type** | Paramecia |
 | **Theme** | Pocket |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 3: 3 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/absorbed.png){ .effect-mini }[Absorbed](../effects.md#effect-absorbed), ![](../effect-icons/exhausted.png){ .effect-mini }[Exhausted](../effects.md#effect-exhausted), ![](../effect-icons/just-woken.png){ .effect-mini }[Just Woken](../effects.md#effect-just-woken), ![](../effect-icons/puppet.png){ .effect-mini }[Puppet](../effects.md#effect-puppet), [Swallowed](../effects.md#effect-swallowed), ![](../effect-icons/wide-awake.png){ .effect-mini }[Wide Awake](../effects.md#effect-wide-awake) |
 
@@ -21,6 +21,10 @@
     </figure>
     </div>
 <!-- /animations -->
+
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/poke-swallow"></div>
 
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -43,6 +47,8 @@ Bows, crossbows, guns and cannons take their ammo from the pockets when the inve
 
 ![](../abilities/poke-swallow.png){ .ability-icon } *Active*
 
+![Swallowing Pocket](../forms/poke-swallow.png){ .form-picture }
+
 Applies ![](../effect-icons/absorbed.png){ .effect-mini }[Absorbed](../effects.md#effect-absorbed), ![](../effect-icons/exhausted.png){ .effect-mini }[Exhausted](../effects.md#effect-exhausted), ![](../effect-icons/just-woken.png){ .effect-mini }[Just Woken](../effects.md#effect-just-woken), ![](../effect-icons/puppet.png){ .effect-mini }[Puppet](../effects.md#effect-puppet), [Swallowed](../effects.md#effect-swallowed), ![](../effect-icons/wide-awake.png){ .effect-mini }[Wide Awake](../effects.md#effect-wide-awake)
 
 The user's belly swells and its zip opens into a big pocket that swallows the projectiles that come from the front
@@ -62,18 +68,13 @@ A living target at least twice as small as the user is swallowed and spat out un
 
 ![](../abilities/poke-store.png){ .ability-icon } *Active*
 
-Puts things in the user's pockets without opening them, the ability mode key switches what is taken
+Puts things in the user's pockets without opening them.
 
 Held Item puts the item in the user's hand in the pockets
 
-Around puts the items lying on the ground around the user in the pockets
+With the **Alt key** it is **Around**: Around puts the items lying on the ground around the user in the pockets
 
-Held Item
-
-Around
-
-| Stat | Value |
-|---|---|
-| Cooldown | 2 s |
-| Cooldown | 8 s |
-| Reach | 5 blocks |
+| Stat | Held Item | Around |
+|---|---|---|
+| Cooldown | 2 s | 8 s |
+| Reach | — | 5 blocks |

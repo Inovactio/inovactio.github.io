@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Tama Tama no Mi
 
 ![](../fruit-icons/tama-tama-no-mi.png){ .mod-icon }
@@ -6,7 +13,7 @@
 |---|---|
 | **Type** | Zoan |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 5: 4 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/yolk.png){ .effect-mini }[Yolk](../effects.md#effect-yolk) |
 
@@ -18,12 +25,15 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Peck { #tama-peck }
 
 ![](../abilities/tama-peck.png){ .ability-icon } *Active*
 
 As a chick or a rooster the user pecks the enemy in front of them with their beak. The rooster hits harder
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -32,6 +42,20 @@ As a chick or a rooster the user pecks the enemy in front of them with their bea
 | Cooldown | 5 s |
 | Damage | 8–10 |
 | Range | 3.5 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 5 s |
+| Damage | <span class="awk-v">8–10 (+4–+5)</span> |
+| Range | 3.5 blocks (line) |
+
+</div>
 
 ## Dash { #tama-chick-dash }
 
@@ -50,6 +74,8 @@ As a chick or a rooster the user leans forward and runs much faster for a few se
 
 As a rooster the user beats their wings and throws back all enemies in front of them
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical, Indirect |
@@ -58,6 +84,21 @@ As a rooster the user beats their wings and throws back all enemies in front of 
 | Cooldown | 10 s |
 | Range | 5 blocks (area) |
 | Damage | 10 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical, Indirect |
+| Element | Wind |
+| Haki | Special |
+| Cooldown | 10 s |
+| Range | 5 blocks (area) |
+| Damage | <span class="awk-v">10 (+5)</span> |
+
+</div>
 
 ## Crow { #tama-crow }
 
@@ -85,17 +126,23 @@ The yolk can't move, attack or use abilities and any hit kills it for real
 
 The user can't choose their form. After 10 minutes without losing a life the user is an egg again with all 3 lives
 
-Egg
-
-Chick
-
-Rooster
+**Egg**
 
 | Stat | Value |
 |---|---|
 | Armor | +4 |
+
+**Chick**
+
+| Stat | Value |
+|---|---|
 | Speed | x1.35 |
 | Fist Damage | +2 |
+
+**Rooster**
+
+| Stat | Value |
+|---|---|
 | Fist Damage | +4 |
 | Armor | +6 |
 | Armor Toughness | +3 |

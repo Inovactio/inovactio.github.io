@@ -7,7 +7,7 @@
 | **Type** | Paramecia |
 | **Theme** | Mirror |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 6: 6 active, 0 passive |
 
 In 3D: drag to turn, scroll or pinch to zoom.
@@ -75,6 +75,11 @@ The next punch of the user raises a mirror behind the target and pushes it into 
 A creature stays inside until the user lets it out by sneaking and using that mirror. For a player every mirror inside stays shut for a minute. They come out sooner if the user is knocked out, dies or leaves, or if they follow the user through a mirror. Bosses can't be pushed in.
 
 Used inside Mirro-World next to a mirror, the user's hand comes out of its twin and pulls in the first enemy standing in front of it.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 30 s |
+| Hold | 10 s |
 
 ## Mirror Image { #mira-image }
 

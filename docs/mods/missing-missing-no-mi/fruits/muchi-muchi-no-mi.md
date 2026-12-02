@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Muchi Muchi no Mi
 
 ![](../fruit-icons/muchi-muchi-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Whip |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 9: 9 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/kneeling.png){ .effect-mini }[Kneeling](../effects.md#effect-kneeling) |
 
@@ -15,12 +22,13 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Whip { #muchi-whip }
 
 ![](../abilities/muchi-whip.png){ .ability-icon } *Active*
 
-The user takes out their whip, the other techniques of the fruit need it in hand. Used again it is put away
+The user takes out their whip, the other abilities of the fruit need it in hand. Used again it is put away
 
 The whip vanishes if it leaves the user's hands
 
@@ -36,6 +44,8 @@ The user lashes the enemy they look at with the whip. A player lashed obeys a sh
 
 Needs the whip in hand, take it out with Whip
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt |
@@ -43,6 +53,20 @@ Needs the whip in hand, take it out with Whip
 | Cooldown | 3 s |
 | Damage | 6 |
 | Range | 12 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt |
+| Haki | Imbuing |
+| Cooldown | 3 s |
+| Damage | <span class="awk-v">6 (+3)</span> |
+| Range | 12 blocks (line) |
+
+</div>
 
 ## Obey { #muchi-obey }
 
@@ -65,6 +89,8 @@ The user lashes the ground they look at. It tears itself out and flies at the ne
 
 Needs the whip in hand, take it out with Whip
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt |
@@ -72,6 +98,20 @@ Needs the whip in hand, take it out with Whip
 | Cooldown | 20 s |
 | Damage | 18 |
 | Range | 12 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt |
+| Haki | Imbuing |
+| Cooldown | 20 s |
+| Damage | <span class="awk-v">18 (+9)</span> |
+| Range | 12 blocks (line) |
+
+</div>
 
 ## Close in! { #muchi-close-in }
 
@@ -81,6 +121,8 @@ The user lashes the enemy they look at and the ground closes round it, holding i
 
 Needs the whip in hand, take it out with Whip
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt |
@@ -88,6 +130,20 @@ Needs the whip in hand, take it out with Whip
 | Cooldown | 20 s |
 | Damage | 4 |
 | Range | 12 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt |
+| Haki | Imbuing |
+| Cooldown | 20 s |
+| Damage | <span class="awk-v">4 (+2)</span> |
+| Range | 12 blocks (line) |
+
+</div>
 
 ## Back! { #muchi-back }
 

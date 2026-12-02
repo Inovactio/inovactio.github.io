@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Noko Noko no Mi
 
 ![](../fruit-icons/noko-noko-no-mi.png){ .mod-icon }
@@ -7,18 +14,19 @@
 | **Type** | Paramecia |
 | **Theme** | Mushroom |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 7: 7 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/spores.png){ .effect-mini }[Spores](../effects.md#effect-spores) |
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/spin-drill objects/run-hypha objects/fatal-bomb"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/spin-drill objects/run-hypha objects/fatal-bomb objects/lot-stiffen"></div>
 
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Spin Drill { #spin-drill }
 
@@ -30,12 +38,27 @@ Applies ![](../effect-icons/spores.png){ .effect-mini }[Spores](../effects.md#ef
 
 The user's hand becomes a drill that pierces the enemy in front of them and fills the wound with poisonous spores
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Fist, Physical |
 | Haki | Hardening |
 | Cooldown | 7 s |
 | Damage | 12 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Fist, Physical |
+| Haki | Hardening |
+| Cooldown | 7 s |
+| Damage | <span class="awk-v">12 (+6)</span> |
+
+</div>
 
 ## Shade Dance { #shade-dance }
 
@@ -45,12 +68,27 @@ Applies ![](../effect-icons/spores.png){ .effect-mini }[Spores](../effects.md#ef
 
 The user fires 10 bullets of spores where they are looking, each one poisons the enemy it hits
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile |
 | Haki | Imbuing |
 | Cooldown | 8 s |
 | Damage | 1.5 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile |
+| Haki | Imbuing |
+| Cooldown | 8 s |
+| Damage | <span class="awk-v">1.5 (+0.75)</span> |
+
+</div>
 
 ## Cross Shade { #cross-shade }
 
@@ -60,6 +98,8 @@ Applies ![](../effect-icons/spores.png){ .effect-mini }[Spores](../effects.md#ef
 
 The user fires 5 streams of spores at once in front of them, each bullet poisons the enemy it hits
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile |
@@ -67,9 +107,24 @@ The user fires 5 streams of spores at once in front of them, each bullet poisons
 | Cooldown | 12 s |
 | Damage | 1.5 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile |
+| Haki | Imbuing |
+| Cooldown | 12 s |
+| Damage | <span class="awk-v">1.5 (+0.75)</span> |
+
+</div>
+
 ## Lot Stiffen { #lot-stiffen }
 
 ![](../abilities/lot-stiffen.png){ .ability-icon } *Active*
+
+![Lot Stiffen](../objects/lot-stiffen.png){ .form-picture }
 
 The user creates 6 copies of themselves made of spores that attract the enemies around. A destroyed copy leaves a small cloud of spores
 
@@ -117,6 +172,8 @@ The user releases a cloud of spores in front of them, everyone inside is poisone
 
 The user fires a sphere full of spores that bursts into a huge deadly cloud, everyone inside but the user is heavily poisoned and paralyzed for a moment. Fire burns the cloud away
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile |
@@ -124,3 +181,17 @@ The user fires a sphere full of spores that bursts into a huge deadly cloud, eve
 | Cooldown | 180 s |
 | Damage | 10 |
 | Range | 14 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile |
+| Haki | Imbuing |
+| Cooldown | 180 s |
+| Damage | <span class="awk-v">10 (+5)</span> |
+| Range | 14 blocks (area) |
+
+</div>

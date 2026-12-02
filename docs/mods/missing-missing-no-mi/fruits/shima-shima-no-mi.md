@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Shima Shima no Mi
 
 ![](../fruit-icons/shima-shima-no-mi.png){ .mod-icon }
@@ -7,22 +14,25 @@
 | **Type** | Paramecia |
 | **Theme** | Island |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **2.16%**, iron **0.108%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 8: 7 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/island-spirit.png){ .effect-mini }[Island Spirit](../effects.md#effect-island-spirit) |
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/shima-island-arm objects/shima-island-hand objects/shima-arm-swarm objects/shima-rising-ground objects/shima-island-face"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/shima-island-arm objects/shima-island-hand objects/shima-arm-swarm objects/shima-rising-ground objects/shima-island-face objects/shima-merge"></div>
 
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Merge { #shima-merge }
 
 ![](../abilities/shima-merge.png){ .ability-icon } *Active*
+
+![Merge](../objects/shima-merge.png){ .form-picture }
 
 Applies ![](../effect-icons/island-spirit.png){ .effect-mini }[Island Spirit](../effects.md#effect-island-spirit)
 
@@ -51,6 +61,8 @@ A giant arm of ground rises and strikes down where the user aims, hitting every 
 
 Only while merged, anywhere on their land. The bigger the island the bigger and stronger it rises.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -60,6 +72,22 @@ Only while merged, anywhere on their land. The bigger the island the bigger and 
 | Life Lost if Broken | 15 % |
 | Damage | 26–156 |
 | Range | 2.5–15 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Special |
+| Cooldown | 8–48 s |
+| Arm Health | 30–180 |
+| Life Lost if Broken | 15 % |
+| Damage | <span class="awk-v">26–156 (+13–+78)</span> |
+| Range | 2.5–15 blocks (area) |
+
+</div>
 
 ## Island Hand { #shima-island-hand }
 
@@ -71,6 +99,8 @@ A giant hand of ground rises, seizes the one the user aims at and holds them up.
 
 Only while merged, anywhere on their land. The bigger the island the bigger and stronger it rises.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -78,6 +108,20 @@ Only while merged, anywhere on their land. The bigger the island the bigger and 
 | Cooldown | 10–60 s |
 | Hold | 4 s |
 | Damage | 14–84 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Special |
+| Cooldown | 10–60 s |
+| Hold | 4 s |
+| Damage | <span class="awk-v">14–84 (+7–+42)</span> |
+
+</div>
 
 ## Arm Swarm { #shima-arm-swarm }
 
@@ -89,6 +133,8 @@ A field of small arms of ground rises where the user aims and they strike down o
 
 Only while merged, anywhere on their land. The bigger the island the bigger and stronger they rise.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -96,6 +142,20 @@ Only while merged, anywhere on their land. The bigger the island the bigger and 
 | Cooldown | 15–90 s |
 | Damage | 14–84 |
 | Range | 6–36 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Special |
+| Cooldown | 15–90 s |
+| Damage | <span class="awk-v">14–84 (+7–+42)</span> |
+| Range | 6–36 blocks (area) |
+
+</div>
 
 ## Island Face { #shima-island-face }
 
@@ -121,6 +181,8 @@ The face of rock turns to the nearest enemy and bites everything in front of its
 
 Only while merged and with the face out. The bigger the island the further and harder it bites.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -128,6 +190,20 @@ Only while merged and with the face out. The bigger the island the further and h
 | Cooldown | 6–36 s |
 | Damage | 20–120 |
 | Range | 5–30 blocks (cone) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Special |
+| Cooldown | 6–36 s |
+| Damage | <span class="awk-v">20–120 (+10–+60)</span> |
+| Range | 5–30 blocks (cone) |
+
+</div>
 
 ## Rising Ground { #shima-rising-ground }
 
@@ -139,6 +215,8 @@ Only while merged. A line of spikes jumps out where the user aims, one after the
 
 With the **Alt key** it is **Rising Wall**: only while merged. A wall rises across the user's sight where the user aims. It stops enemies and projectiles until it sinks back or the user uses it again.
 
+<div class="awk-n" markdown>
+
 | Stat | Rising Spikes | Rising Wall |
 |---|---|---|
 | Damage type | Physical | Physical |
@@ -148,6 +226,22 @@ With the **Alt key** it is **Rising Wall**: only while merged. A wall rises acro
 | Line Length | 9.8–58.8 blocks | — |
 | Hold | — | 10 s |
 | Wall Width | — | 5–30 blocks |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Rising Spikes | Rising Wall |
+|---|---|---|
+| Damage type | Physical | Physical |
+| Haki | Special | Special |
+| Cooldown | 7–42 s | 15–90 s |
+| Damage | <span class="awk-v">18–108 (+9–+54)</span> | — |
+| Line Length | 9.8–58.8 blocks | — |
+| Hold | — | 10 s |
+| Wall Width | — | 5–30 blocks |
+
+</div>
 
 ## Itch { #shima-itch }
 

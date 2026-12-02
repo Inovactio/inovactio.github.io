@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Gocha Gocha no Mi
 
 ![](../fruit-icons/gocha-gocha-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Merging |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 2: 2 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/merged.png){ .effect-mini }[Merged](../effects.md#effect-merged) |
 
@@ -15,6 +22,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Gattai { #gocha-gattai }
 
@@ -41,6 +49,8 @@ When the giant falls nobody dies, everyone comes out with one heart
 
 The giant sweeps everything in front with the weapons of all its members as one huge weapon. Each weapon held by a member and the blow of each merged creature adds to the damage. Only the merged giant can use it
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -49,3 +59,18 @@ The giant sweeps everything in front with the weapons of all its members as one 
 | Damage | 10 |
 | Range | 5 blocks (area) |
 | Most Damage from Merged Weapons | +30 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Imbuing |
+| Cooldown | 8 s |
+| Damage | <span class="awk-v">10 (+5)</span> |
+| Range | 5 blocks (area) |
+| Most Damage from Merged Weapons | +30 |
+
+</div>

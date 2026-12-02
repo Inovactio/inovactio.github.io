@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Gabu Gabu no Mi
 
 ![](../fruit-icons/gabu-gabu-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Liquor |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 6: 5 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/drunkenness.png){ .effect-mini }[Drunkenness](../effects.md#effect-drunkenness), ![](../effect-icons/hangover.png){ .effect-mini }[Hangover](../effects.md#effect-hangover) |
 
@@ -15,6 +22,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Suiken { #gabu-suiken }
 
@@ -34,6 +42,8 @@ Drunk enemies walk crooked, very drunk they miss some blows and shots and when t
 
 After a great gulp the user breathes a stream of burning liquor in front of them that burns every enemy it swallows
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Indirect |
@@ -43,6 +53,22 @@ After a great gulp the user breathes a stream of burning liquor in front of them
 | Hold | 2 s |
 | Damage | 28 |
 | Range | 8 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Element | Fire |
+| Haki | Special |
+| Cooldown | 15 s |
+| Hold | 2 s |
+| Damage | <span class="awk-v">28 (+14)</span> |
+| Range | 8 blocks (line) |
+
+</div>
 
 ## Sake Shibuki { #gabu-sake-shibuki }
 
@@ -81,6 +107,8 @@ Applies ![](../effect-icons/drunkenness.png){ .effect-mini }[Drunkenness](../eff
 
 The user shoots a jet of liquor at the enemy they look at, it push them back and make them very drunk
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Indirect |
@@ -89,6 +117,21 @@ The user shoots a jet of liquor at the enemy they look at, it push them back and
 | Range | 24 blocks (line) |
 | Damage | 6 |
 | Drunkenness | +50 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Haki | Special |
+| Cooldown | 12 s |
+| Range | 24 blocks (line) |
+| Damage | <span class="awk-v">6 (+3)</span> |
+| Drunkenness | +50 |
+
+</div>
 
 ## Tokkuri { #gabu-tokkuri }
 

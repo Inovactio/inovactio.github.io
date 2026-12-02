@@ -7,14 +7,14 @@
 | **Type** | Paramecia |
 | **Theme** | Return |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 6: 6 active, 0 passive |
 | **Transformations** | [Own Youth](#own-youth) |
 | **Effects applied** | ![](../effect-icons/younger.png){ .effect-mini }[Younger](../effects.md#effect-younger) |
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/modo-modo-shot"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/modo-modo-shot forms/own-youth"></div>
 
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -77,7 +77,22 @@ The lava or soft ground under the feet of the enemy the user is looking at harde
 
 ![](../abilities/own-youth.png){ .ability-icon } *Active · Transformation*
 
+![Own Youth](../forms/own-youth.png){ .form-picture }
+
 The user sends their own body back in time, they become small and quick but their blows are weaker
+
+| Stat | Value |
+|---|---|
+| Cooldown | 10 s |
+| Hold | ∞ s |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Attack Damage | <span class="stat-malus">x0.7</span> |
+| Punch Damage | <span class="stat-malus">x0.6</span> |
+| Speed | x1.4 |
 
 ## Renew { #renew }
 

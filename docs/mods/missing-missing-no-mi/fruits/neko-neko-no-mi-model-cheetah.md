@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Neko Neko no Mi, Model: Cheetah
 
 ![](../fruit-icons/neko-neko-no-mi-model-cheetah.png){ .mod-icon }
@@ -6,7 +13,7 @@
 |---|---|
 | **Type** | Zoan |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Cheetah Heavy Point](#cheetah-heavy-point), [Cheetah Walk Point](#cheetah-walk-point) |
 
@@ -55,6 +62,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Cheetah Heavy Point { #cheetah-heavy-point }
 
@@ -64,6 +72,41 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Transforms the user into a cheetah hybrid, very fast and light with sharp claws.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Attack Speed | +0.2 |
+| Armor | +6 |
+| Jump Height | +1.2 |
+| Punch Damage | +6 |
+| Speed | +0.42 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Toughness | <span class="awk-v">+2</span> |
+| Attack Speed | +0.2 |
+| Armor | <span class="awk-v">+10</span> |
+| Jump Height | +1.2 |
+| Punch Damage | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.42 |
+
+</div>
+
 ## Cheetah Walk Point { #cheetah-walk-point }
 
 ![](../abilities/cheetah-walk-point.png){ .ability-icon } *Active · Transformation*
@@ -72,11 +115,50 @@ Transforms the user into a cheetah hybrid, very fast and light with sharp claws.
 
 Transforms the user into a cheetah, the fastest runner of all with a keen nose.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Attack Speed | +0.3 |
+| Armor | +3 |
+| Jump Height | +1.5 |
+| Punch Damage | +5 |
+| Speed | +1.05 |
+| Step Height | +1 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Toughness | <span class="awk-v">+2</span> |
+| Attack Speed | +0.3 |
+| Armor | <span class="awk-v">+7</span> |
+| Jump Height | +1.5 |
+| Punch Damage | <span class="awk-v">+7.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +1.05 |
+| Step Height | +1 |
+
+</div>
+
 ## Sanbai-soku Rocket Dash { #sanbai-soku-rocket-dash }
 
 ![](../abilities/sanbai-soku-rocket-dash.png){ .ability-icon } *Active*
 
 While in the full cheetah form, the user runs more than twice as fast for a few seconds and turns sharp where they look, the tail keeps them on course. Enemies on the way get hurt and thrown aside
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -86,6 +168,21 @@ While in the full cheetah form, the user runs more than twice as fast for a few 
 | Speed | +120 % |
 | Lasts | 4 s |
 | Damage | 10 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 15 s |
+| Speed | +120 % |
+| Lasts | 4 s |
+| Damage | <span class="awk-v">10 (+5)</span> |
+
+</div>
 
 ## Kagitsuke { #kagitsuke }
 
@@ -105,6 +202,8 @@ While in a cheetah form, the user smells the creature they are looking at, even 
 
 While in a cheetah form, the user leaps on the target and strikes it. Deals more damage if the user was running
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -112,11 +211,26 @@ While in a cheetah form, the user leaps on the target and strikes it. Deals more
 | Cooldown | 8 s |
 | Damage | 14–21 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 8 s |
+| Damage | <span class="awk-v">14–21 (+7–+10.5)</span> |
+
+</div>
+
 ## Tsumekake { #tsumekake }
 
 ![](../abilities/tsumekake.png){ .ability-icon } *Active*
 
 While in a cheetah form, the user hooks the leg of the enemy in front of them with a claw. The enemy falls and can't move for a moment, then it is slow for a while
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -128,11 +242,29 @@ While in a cheetah form, the user hooks the leg of the enemy in front of them wi
 | Knocked Down | 1.5 s |
 | Then Slowed | 3 s |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 9 s |
+| Damage | <span class="awk-v">12 (+6)</span> |
+| Range | 2.5 blocks (line) |
+| Knocked Down | 1.5 s |
+| Then Slowed | 3 s |
+
+</div>
+
 ## Zebra Rush { #zebra-rush }
 
 ![](../abilities/zebra-rush.png){ .ability-icon } *Active*
 
 While in a cheetah form, the user rushes through the enemies around in a lightning zigzag, 6 times in 3 seconds. Each enemy crossed by a pass gets hit by a claw
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -142,3 +274,18 @@ While in a cheetah form, the user rushes through the enemies around in a lightni
 | Range | 12 blocks (area) |
 | Damage | 5 |
 | Passes | 6 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 40 s |
+| Range | 12 blocks (area) |
+| Damage | <span class="awk-v">5 (+2.5)</span> |
+| Passes | 6 |
+
+</div>

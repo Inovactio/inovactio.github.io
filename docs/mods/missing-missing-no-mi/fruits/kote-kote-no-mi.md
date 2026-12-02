@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Kote Kote no Mi
 
 ![](../fruit-icons/kote-kote-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Gauntlet |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 10: 10 active, 0 passive |
 
 In 3D: drag to turn, scroll or pinch to zoom.
@@ -79,6 +86,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Gauntlet Punch { #gauntlet-punch }
 
@@ -88,15 +96,33 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 The user sends a giant gauntlet that punches where they are looking. It damages and pushes back every enemy around where it lands. Takes one of the user's two gauntlets.
 
-With the **Alt key** it is **Gauntlet Rush**: both gauntlets strike in turn, six blows of 5 in a little more than a second. Each blow goes where the user is looking at that moment. Used again it stops. Takes both of the user's gauntlets.
+![](../abilities/gauntlet-rush.png){ .effect-mini }With the **Alt key** it is **Gauntlet Rush**: Both gauntlets strike in turn, six blows of 5 in a little more than a second. Each blow goes where the user is looking at that moment. Used again it stops. Takes both of the user's gauntlets.
+
+<div class="awk-n" markdown>
 
 | Stat | Gauntlet Punch | Gauntlet Rush |
 |---|---|---|
 | Damage type | Fist, Indirect, Physical | Fist, Indirect, Physical |
 | Haki | Hardening | Hardening |
 | Cooldown | 5 s | 12 s |
-| Damage | 16 | 5 a blow, six blows |
+| Damage | 16 | 5 |
 | Range | 16 blocks (line) | 16 blocks (line) |
+| Duration | — | 1 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Gauntlet Punch | Gauntlet Rush |
+|---|---|---|
+| Damage type | Fist, Indirect, Physical | Fist, Indirect, Physical |
+| Haki | Hardening | Hardening |
+| Cooldown | 5 s | 12 s |
+| Damage | <span class="awk-v">16 (+8)</span> | <span class="awk-v">5 (+2.5)</span> |
+| Range | 16 blocks (line) | 16 blocks (line) |
+| Duration | — | 1 s |
+
+</div>
 
 ## Gauntlet Hammer { #gauntlet-hammer }
 
@@ -104,14 +130,29 @@ With the **Alt key** it is **Gauntlet Rush**: both gauntlets strike in turn, six
 
 The user's two gauntlets, clasped, rise over the spot they are looking at and crash down on it. Every enemy around it is hurt and thrown up. Takes both of the user's gauntlets.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
 | Haki | Hardening |
 | Cooldown | 14 s |
-| Charge | 0.4 s |
 | Damage | 30 |
 | Range | 3 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Hardening |
+| Cooldown | 14 s |
+| Damage | <span class="awk-v">30 (+15)</span> |
+| Range | 3 blocks (area) |
+
+</div>
 
 ## Gauntlet Grab { #gauntlet-grab }
 
@@ -121,7 +162,9 @@ The user sends a gauntlet that rips out the block they are looking at and holds 
 
 Using it again throws the block where the user is looking. It hurts what it hits and stays where it lands. A block held too long falls by itself.
 
-With the **Alt key** it is **Gauntlet Boulder**: both gauntlets tear out a mass of ground under the block the user is looking at and hold it over their head. Used again it is thrown and bursts on what it hits, hurting every enemy around. The hole closes after a while. Takes both of the user's gauntlets.
+![](../abilities/gauntlet-boulder.png){ .effect-mini }With the **Alt key** it is **Gauntlet Boulder**: Both gauntlets tear out a mass of ground under the block the user is looking at and hold it over their head. Used again it is thrown and bursts on what it hits, hurting every enemy around. The hole closes after a while. Takes both of the user's gauntlets.
+
+<div class="awk-n" markdown>
 
 | Stat | Gauntlet Grab | Gauntlet Boulder |
 |---|---|---|
@@ -130,7 +173,22 @@ With the **Alt key** it is **Gauntlet Boulder**: both gauntlets tear out a mass 
 | Cooldown | 8 s | 16 s |
 | Hold | 20 s | 10 s |
 | Damage | 16 | 32 |
-| Range | 12 blocks (line) | 3 blocks (area), a mass of 3 x 3 x 2 blocks |
+| Range | 12 blocks (line) | 3 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Gauntlet Grab | Gauntlet Boulder |
+|---|---|---|
+| Damage type | Blunt, Projectile | Blunt, Projectile |
+| Haki | Special | Special |
+| Cooldown | 8 s | 16 s |
+| Hold | 20 s | 10 s |
+| Damage | <span class="awk-v">16 (+8)</span> | <span class="awk-v">32 (+16)</span> |
+| Range | 12 blocks (line) | 3 blocks (area) |
+
+</div>
 
 ## Lightning Barrier { #lightning-barrier }
 
@@ -140,14 +198,13 @@ With the **Alt key** it is **Gauntlet Boulder**: both gauntlets tear out a mass 
 
 The user raises a pane of solid lightning in front of them. It sends back every projectile that reaches it.
 
-With the **Alt key** it is **Lightning Catch**: for 3 seconds a gauntlet waits before the user and catches the first enemy projectile that comes near, then throws it at the one who sent it, half as strong again. Takes one of the user's two gauntlets.
+![](../abilities/lightning-catch.png){ .effect-mini }With the **Alt key** it is **Lightning Catch**: For 3 seconds a gauntlet waits before the user and catches the first enemy projectile that comes near, then throws it at the one who sent it, half as strong again. Takes one of the user's two gauntlets.
 
 | Stat | Lightning Barrier | Lightning Catch |
 |---|---|---|
 | Cooldown | 14 s | 10 s |
 | Duration | 8 s | 3 s |
-| Range | | 3 blocks (area) |
-| Thrown back | | x1.5 damage |
+| Range | — | 3 blocks (area) |
 
 ## Tensei Hoshi { #tensei-hoshi }
 
@@ -175,6 +232,8 @@ Two giant gauntlets raise a dome of lightning over the user. Projectiles from ou
 
 Use the ability again to lower the dome.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Element | Lightning |
@@ -185,11 +244,29 @@ Use the ability again to lower the dome.
 | Range | 5 blocks (area) |
 | Damage Taken | -20 % |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Element | Lightning |
+| Haki | Special |
+| Cooldown | 24 s |
+| Hold | 8 s |
+| Damage | <span class="awk-v">12 (+6)</span> |
+| Range | 5 blocks (area) |
+| Damage Taken | -20 % |
+
+</div>
+
 ## Gauntlet Vise { #gauntlet-vise }
 
 ![](../abilities/gauntlet-vise.png){ .ability-icon } *Active*
 
 Two gauntlets close on the enemy the user is looking at and crush it, then hold it in place for a moment. Takes both of the user's gauntlets.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -199,6 +276,21 @@ Two gauntlets close on the enemy the user is looking at and crush it, then hold 
 | Duration | 2 s |
 | Damage | 24 |
 | Range | 12 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 14 s |
+| Duration | 2 s |
+| Damage | <span class="awk-v">24 (+12)</span> |
+| Range | 12 blocks (line) |
+
+</div>
 
 ## Gauntlet Lift { #gauntlet-lift }
 
@@ -231,6 +323,8 @@ Two gauntlets seize the boat or minecart the user is looking at and steer it whe
 
 Use the ability again to let go.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
@@ -239,3 +333,18 @@ Use the ability again to let go.
 | Hold | 10 s |
 | Damage | 10 |
 | Range | 24 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 20 s |
+| Hold | 10 s |
+| Damage | <span class="awk-v">10 (+5)</span> |
+| Range | 24 blocks (line) |
+
+</div>
