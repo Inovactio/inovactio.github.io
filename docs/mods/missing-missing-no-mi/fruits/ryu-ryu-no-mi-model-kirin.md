@@ -19,7 +19,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/kirin-heavy-point forms/kirin-walk-point objects/kirin-log-outouto"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/kirin-heavy-point forms/kirin-walk-point objects/kirin-log-outouto objects/kirin-sleep-rings"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -200,6 +200,8 @@ The user sweeps round in a circle and the enemies around fall asleep. A blow doe
 ## Sleep Rings { #kirin-sleep-rings }
 
 ![](../abilities/kirin-sleep-rings.png){ .ability-icon } *Active*
+
+![Sleep Rings](../objects/kirin-sleep-rings.png){ .form-picture }
 
 The user shoots a beam of rings: the first enemy it meets falls asleep. A blow does not wake it
 

@@ -22,7 +22,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/ibarrier objects/iba-shibari objects/guren-jigoku objects/ibaride-serpent"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/ibarrier objects/ibarush objects/iba-shibari objects/guren-jigoku objects/iba-launcher objects/ibaride-serpent objects/ibaran-kiryu"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -108,6 +108,8 @@ Thorn vines come out of the ground in front of the user and make a wall, it stop
 ## Ibarush { #ibarush }
 
 ![](../abilities/ibarush.png){ .ability-icon } *Active*
+
+![Ibarush](../objects/ibarush.png){ .form-picture }
 
 Thick briars come out of the ground behind the user and rush where they look, they go through every enemy in a line and make them bleed
 
@@ -264,6 +266,8 @@ The user throws a thorn vine at the block they look at, it bites in and pulls th
 
 ![](../abilities/iba-launcher.png){ .ability-icon } *Active · Awakening*
 
+![Iba Launcher](../objects/iba-launcher.png){ .form-picture }
+
 Three bramble serpents come out of the ground around the user and spit lots of iron thorns where they look, each thorn makes the enemy bleed
 
 | Stat | Value |
@@ -298,6 +302,8 @@ A bramble serpent comes out of the ground and the user rides it for a while, it 
 ## Ibaran Kiryu { #ibaran-kiryu }
 
 ![](../abilities/ibaran-kiryu.png){ .ability-icon } *Active · Awakening*
+
+![Ibaran Kiryu](../objects/ibaran-kiryu.png){ .form-picture }
 
 The user makes a vine into a dragon skull with thorn fangs and sends it flying where they look, its jaws snap on the first thing it hits and blow up
 

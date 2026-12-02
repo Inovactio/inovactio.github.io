@@ -22,7 +22,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/cerberus-heavy-point forms/cerberus-heavy-point-awakened forms/cerberus-walk-point forms/cerberus-walk-point-awakened"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/cerberus-heavy-point forms/cerberus-heavy-point-awakened forms/cerberus-walk-point forms/cerberus-walk-point-awakened objects/flying-pack"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -356,6 +356,8 @@ Awakened. The user throws a wisp of black smoke at the enemy they look at, pulls
 ## Flying Pack { #flying-pack }
 
 ![](../abilities/flying-pack.png){ .ability-icon } *Active · Awakening*
+
+![Flying Pack](../objects/flying-pack.png){ .form-picture }
 
 Awakened. The three heads of the giant dog leave their necks and stay in the air by it for a while, each biting by itself the nearest enemy.
 

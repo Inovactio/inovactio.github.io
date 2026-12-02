@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/constriction objects/arrow-path"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/arrow-shot objects/constriction objects/arrow-path"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -112,6 +112,8 @@ The user taps the enemies around with strips and sets arrows on them. For a whil
 ## Arrow Shot { #arrow-shot }
 
 ![](../abilities/arrow-shot.png){ .ability-icon } *Active*
+
+![Arrow Shot](../objects/arrow-shot.png){ .form-picture }
 
 The user fires arrows from the hand one after the other like a gun. Each one goes through every body in its way.
 

@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/espada-girl forms/revolver-girl forms/revolver-leg forms/gatling-girl objects/sickle-girl forms/fire-girl forms/missile-girl forms/flying-disk-girl"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/espada-girl forms/revolver-girl forms/revolver-leg forms/gatling-girl objects/sickle-girl forms/fire-girl forms/missile-girl forms/flying-disk-girl objects/buki-arsenal"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -338,6 +338,8 @@ Turns the user into a spinning cutting disk that dashes forward, cutting and pus
 ## Buki Buki: Arsenal { #buki-arsenal }
 
 ![](../abilities/buki-arsenal.png){ .ability-icon } *Active · Awakening*
+
+![Buki Buki: Arsenal](../objects/buki-arsenal.png){ .form-picture }
 
 Makes a cannon come out of the block the user touches. It shoots the closest enemy every second. Up to 3 cannons, one per use, then the ability recharges.
 

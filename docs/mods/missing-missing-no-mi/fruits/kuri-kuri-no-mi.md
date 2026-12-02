@@ -22,7 +22,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/cream-ball objects/cream-grab objects/cream-monster objects/cream-shell"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/cream-ball objects/cream-grab objects/cream-monster objects/cream-shell forms/cream-monster"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -215,6 +215,8 @@ The cream keeps spreading. Boiling, using it again hardens it into caramel inste
 ![](../abilities/cream-monster.png){ .ability-icon } *Active*
 
 ![Cream Monster](../objects/cream-monster.png){ .form-picture }
+
+![Cream Monster](../forms/cream-monster.png){ .form-picture }
 
 Applies ![](../effect-icons/cream-burn.png){ .effect-mini }[Cream Burn](../effects.md#effect-cream-burn)
 

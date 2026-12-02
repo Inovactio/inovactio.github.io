@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/chain-lock forms/gigantea"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/mad-chain objects/chain-lock forms/gigantea"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -98,6 +98,8 @@ The user wraps chains round their arm and fist and punches the enemy in front, t
 ## Mad Chain { #mad-chain }
 
 ![](../abilities/mad-chain.png){ .ability-icon } *Active*
+
+![Mad Chain](../objects/mad-chain.png){ .form-picture }
 
 The user shoots 8 chains from their arm where they are looking, each stabbing the first enemy it meets with its sharp tip
 
