@@ -186,7 +186,7 @@ The user charges their head cannon and fires a big shell where they look, it mak
 | Element | Explosion |
 | Haki | Imbuing |
 | Cooldown | 30 s |
-| Charge | 2 s |
+| Charge | 1.5 s |
 | Range | 48 blocks (line) |
 | Damage | 24 |
 | Blast Radius | 5  blocks |

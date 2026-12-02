@@ -103,7 +103,7 @@ Uta World is built of its own blocks, which nothing breaks: Dream Stage, Dream F
 | Stat | Value |
 |---|---|
 | Cooldown | 30–120 s |
-| Charge | <span class="awk-v">2 s</span> |
+| Charge | <span class="awk-v">1.5 s</span> |
 | Range | <span class="awk-v">24 blocks (area)</span> |
 | Defeat Cost | <span class="awk-v">80 %</span> |
 
@@ -136,10 +136,11 @@ In Uta World, the user calls soldiers shaped like musical notes that fight for t
 | Stat | Value |
 |---|---|
 | Cooldown | 30 s |
-| Damage | <span class="awk-v">7 (+3.5)</span> |
+| Awakened, Cooldown Outside | <span class="awk-v">15 s</span> |
+| Damage | <span class="awk-v">14</span> |
 | Soldiers | 4 |
-| Fat Soldier Damage | 5 |
-| Note Damage | 4 |
+| Fat Soldier Damage | <span class="awk-v">10</span> |
+| Note Damage | <span class="awk-v">8</span> |
 | Soldier Time | 25 s |
 | Awakened, Voice Outside | 25 % |
 
@@ -258,6 +259,8 @@ Applies ![](../effect-icons/absorbed.png){ .effect-mini }[Absorbed](../effects.m
 
 In Uta World, the user puts on golden armour with a lance and a shield, becoming tougher and hitting harder and from further away
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Awakened, Voice Outside | 10 % |
@@ -274,6 +277,31 @@ In Uta World, the user puts on golden armour with a lance and a shield, becoming
 | Armor Toughness | +4 |
 | Armor | +12 |
 | Punch Damage | +6 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Awakened Armor | <span class="awk-v">16</span> |
+| Awakened Punch Damage | <span class="awk-v">+12</span> |
+| Awakened, Voice Outside | 10 % |
+| Awakened, Voice Outside | 2 %/s |
+| Cooldown | 10 s |
+| Hold | ∞ s |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Entity Reach | +1.5 |
+| Knockback Resistance | +0.4 |
+| Armor Toughness | +4 |
+| Armor | +12 |
+| Punch Damage | +6 |
+
+</div>
 
 ## Tot Musica { #tot-musica }
 
