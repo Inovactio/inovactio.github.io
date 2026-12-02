@@ -41,7 +41,7 @@ Player wikis and developer documentation for Inovactio's Minecraft mods. All of 
 
     ---
 
-    100 Devil Fruits of One Piece the base mod does not have yet, canon and non-canon, with their techniques.
+    124 Devil Fruits of One Piece the base mod does not have yet, canon and non-canon, with their techniques.
 
     **Needs:** Mine Mine no Mi, AkumaLib
 

@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Maki Maki no Mi
 
 ![](../fruit-icons/maki-maki-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Scroll |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 7: 7 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/wound.png){ .effect-mini }[Wound in Paper](../effects.md#effect-wound) |
 
@@ -19,6 +26,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Maki Maki no Jutsu { #maki-maki-no-jutsu }
 
@@ -61,6 +69,8 @@ The user winds a long scroll around the enemy they are looking at, it can't move
 
 Hokan lets its attacks out against a wrapped enemy
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Indirect |
@@ -69,6 +79,20 @@ Hokan lets its attacks out against a wrapped enemy
 | Damage | 2.5 |
 | Range | 12 blocks (line) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Haki | Special |
+| Cooldown | 15 s |
+| Damage | <span class="awk-v">2.5 (+1.25)</span> |
+| Range | 12 blocks (line) |
+
+</div>
+
 ## Katon { #katon }
 
 ![](../abilities/katon.png){ .ability-icon } *Active*
@@ -76,6 +100,8 @@ Hokan lets its attacks out against a wrapped enemy
 The user's scroll swallows the fire nearby, which goes out, then lets it out 3 times as a jet of flame that burns the enemies in front of them.
 
 Lava nearby fills the scroll too
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -86,6 +112,21 @@ Lava nearby fills the scroll too
 | Damage | 4–12 |
 | Range | 9 blocks (line) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Element | Fire |
+| Haki | Special |
+| Cooldown | 10 s |
+| Damage | <span class="awk-v">4–12 (+2–+6)</span> |
+| Range | 9 blocks (line) |
+
+</div>
+
 ## Deluge { #deluge }
 
 ![](../abilities/deluge.png){ .ability-icon } *Active*
@@ -93,6 +134,8 @@ Lava nearby fills the scroll too
 The user's scroll takes in water nearby, or the rain, then lets it out 3 times as a wave that throws the enemies back, soaks them and puts out every fire it passes.
 
 The wave leaves no water behind
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -102,6 +145,21 @@ The wave leaves no water behind
 | Cooldown | 12 s |
 | Damage | 5 |
 | Range | 10 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Element | Water |
+| Haki | Special |
+| Cooldown | 12 s |
+| Damage | <span class="awk-v">5 (+2.5)</span> |
+| Range | 10 blocks (line) |
+
+</div>
 
 ## Storage Scroll { #storage-scroll }
 

@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Inu Inu no Mi, Model: Dalmatian
 
 ![](../fruit-icons/inu-inu-no-mi-model-dalmatian.png){ .mod-icon }
@@ -6,7 +13,7 @@
 |---|---|
 | **Type** | Zoan |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 12: 12 active, 0 passive |
 | **Transformations** | [Dalmatian Heavy Point](#dalmatian-heavy-point), [Dalmatian Walk Point](#dalmatian-walk-point) |
 
@@ -49,6 +56,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Dalmatian Heavy Point { #dalmatian-heavy-point }
 
@@ -58,6 +66,42 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a dalmatian hybrid, a tall spotted dog man that runs fast and guards its friends.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +7 |
+| Armor | +8 |
+| Toughness | +2 |
+| Max Health | +4 |
+| Speed | +0.1 |
+| Knockback Resistance | +0.2 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Armor | <span class="awk-v">+12</span> |
+| Toughness | <span class="awk-v">+4</span> |
+| Max Health | <span class="awk-v">+6</span> |
+| Speed | +0.1 |
+| Knockback Resistance | +0.2 |
+
+</div>
+
 ## Dalmatian Walk Point { #dalmatian-walk-point }
 
 ![](../abilities/dalmatian-walk-point.png){ .ability-icon } *Active · Transformation*
@@ -66,11 +110,50 @@ Transforms the user into a dalmatian hybrid, a tall spotted dog man that runs fa
 
 Transforms the user into a big dalmatian, a fast running dog with black spots.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +5 |
+| Step Height | +1 |
+| Armor | +5 |
+| Jump Height | +1 |
+| Attack Speed | +0.2 |
+| Speed | +0.38 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+7.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +1 |
+| Armor | <span class="awk-v">+9</span> |
+| Toughness | <span class="awk-v">+2</span> |
+| Jump Height | +1 |
+| Attack Speed | +0.2 |
+| Speed | +0.38 |
+
+</div>
+
 ## Kamikudaki { #kamikudaki }
 
 ![](../abilities/kamikudaki.png){ .ability-icon } *Active*
 
 The user bites hard the enemy in front of them
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -80,11 +163,27 @@ The user bites hard the enemy in front of them
 | Damage | 7–8 |
 | Range | 2.5 blocks (line) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 5 s |
+| Damage | <span class="awk-v">7–8 (+3.5–+4)</span> |
+| Range | 2.5 blocks (line) |
+
+</div>
+
 ## Tobikakari { #tobikakari }
 
 ![](../abilities/tobikakari.png){ .ability-icon } *Active*
 
 The user jumps on the target and knocks it down, holding it on the ground with their paws so it cant move for a moment
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -94,6 +193,21 @@ The user jumps on the target and knocks it down, holding it on the ground with t
 | Damage | 8 |
 | Spring Reach | 8  blocks |
 | Pinned Down | 1.5 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 12 s |
+| Damage | <span class="awk-v">8 (+4)</span> |
+| Spring Reach | 8  blocks |
+| Pinned Down | 1.5 s |
+
+</div>
 
 ## Hoegoe { #hoegoe }
 
@@ -139,6 +253,8 @@ The user shakes like a wet dog and gets rid of slowness, water and fire, the fir
 
 The user throws themself on the target like a mad dog and bites and claws it again and again, faster and faster, without letting it go
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -148,11 +264,28 @@ The user throws themself on the target like a mad dog and bites and claws it aga
 | Hits | 10 |
 | Total Damage | 18 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 30 s |
+| Damage | <span class="awk-v">1.8 (+0.9)</span> |
+| Hits | 10 |
+| Total Damage | <span class="awk-v">18 (+9)</span> |
+
+</div>
+
 ## Kiba Shigan { #kiba-shigan }
 
 ![](../abilities/kiba-shigan.png){ .ability-icon } *Active*
 
 While in the hybrid form, the user darts at the enemy and bites it as fast as a Shigan, the fangs go through the armour and the wound bleeds
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -163,11 +296,28 @@ While in the hybrid form, the user darts at the enemy and bites it as fast as a 
 | Through Armour | 40 % |
 | Bleeding | 3 s |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 8 s |
+| Damage | <span class="awk-v">12 (+6)</span> |
+| Through Armour | 40 % |
+| Bleeding | 3 s |
+
+</div>
+
 ## O Rankyaku { #o-rankyaku }
 
 ![](../abilities/o-rankyaku.png){ .ability-icon } *Active*
 
 While in the hybrid form, the user flicks their tail so fast it throws a thin air blade
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -178,11 +328,28 @@ While in the hybrid form, the user flicks their tail so fast it throws a thin ai
 | Damage | 10 |
 | Range | 24 blocks (line) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile |
+| Element | Wind |
+| Haki | Imbuing |
+| Cooldown | 12 s |
+| Damage | <span class="awk-v">10 (+5)</span> |
+| Range | 24 blocks (line) |
+
+</div>
+
 ## Tekkai: Kaeshi Kiba { #tekkai-kaeshi-kiba }
 
 ![](../abilities/tekkai-kaeshi-kiba.png){ .ability-icon } *Active*
 
 While in the hybrid form, the user freezes in Tekkai and takes less damage, the first enemy that hits them gets bitten back
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -193,11 +360,28 @@ While in the hybrid form, the user freezes in Tekkai and takes less damage, the 
 | Damage | 10 |
 | Holds Up To | 3 s |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 10 s |
+| Damage Taken | -60 % |
+| Damage | <span class="awk-v">10 (+5)</span> |
+| Holds Up To | 3 s |
+
+</div>
+
 ## Soru: Inazuma { #soru-inazuma }
 
 ![](../abilities/soru-inazuma.png){ .ability-icon } *Active*
 
 While in the hybrid form, the user zigzags with Soru from one enemy to the next and bites each of them
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -207,3 +391,18 @@ While in the hybrid form, the user zigzags with Soru from one enemy to the next 
 | Damage | 5 |
 | Enemies Bitten | 4 |
 | Reach | 10  blocks |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 10 s |
+| Damage | <span class="awk-v">5 (+2.5)</span> |
+| Enemies Bitten | 4 |
+| Reach | 10  blocks |
+
+</div>

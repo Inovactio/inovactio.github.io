@@ -1,3 +1,11 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+  - "Nui Nui: Tapis"
+---
+
 # Nui Nui no Mi
 
 ![](../fruit-icons/nui-nui-no-mi.png){ .mod-icon }
@@ -7,8 +15,8 @@
 | **Type** | Paramecia |
 | **Theme** | Stitch |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
-| **Abilities** | 7: 7 active, 0 passive |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
+| **Abilities** | 8: 8 active, 0 passive |
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
@@ -55,6 +63,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Nuitsuke { #nuitsuke }
 
@@ -66,11 +75,24 @@ Throws a needle and thread at an enemy and sews it to the ground where it stands
 
 An enemy at least twice as big as the user is sewn all over for 10 seconds instead, and its melee hits don't land.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 10 s |
-| Charge | under 1 s |
 | Duration | 6 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 10 s |
+| Duration | 6 s |
+| Needles | <span class="awk-v">3</span> |
+
+</div>
 
 ## Nuiawase { #nuiawase }
 
@@ -81,7 +103,6 @@ Throws a needle and thread at an enemy and sews it to the closest other enemy, s
 | Stat | Value |
 |---|---|
 | Cooldown | 12 s |
-| Charge | under 1 s |
 | Duration | 6 s |
 
 ## Haute Couture: Patchwork { #haute-couture-patchwork }
@@ -90,19 +111,37 @@ Throws a needle and thread at an enemy and sews it to the closest other enemy, s
 
 Sews all the enemies and items around the target to it, then pulls the thread so they all crash into the target. The more things hit it, the more damage it takes.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 18 s |
-| Charge | under 1 s |
 | Damage | 4–20 |
 | Range | 8 blocks (area) |
 | Damage When Yanked | 3 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 18 s |
+| Damage | <span class="awk-v">4–20 (+2–+10)</span> |
+| Range | 8 blocks (area) |
+| Damage When Yanked | <span class="awk-v">3 (+1.5)</span> |
+
+</div>
+
 ## Tsukuroi { #tsukuroi }
 
 ![](../abilities/tsukuroi.png){ .ability-icon } *Active*
+
+<div class="awk-n" markdown>
 
 Sews shut the wounds of the ally the user is looking at, or the user's own. It stops the bleeding and heals a little health over a few seconds.
 
@@ -111,6 +150,21 @@ Sews shut the wounds of the ally the user is looking at, or the user's own. It s
 | Cooldown | 20 s |
 | Regeneration | +4 |
 | Duration | 5 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+Sews shut the wounds of the ally the user is looking at, or the user's own, and those of all allies nearby too. It stops the bleeding and heals a little health over a few seconds.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 20 s |
+| Range | <span class="awk-v">6 blocks (area)</span> |
+| Regeneration | +4 |
+| Duration | 5 s |
+
+</div>
 
 ## Hodoki { #hodoki }
 
@@ -121,11 +175,12 @@ Undoes every stitch the user made, at once.
 | Stat | Value |
 |---|---|
 | Cooldown | 1 s |
-| Charge | under 1 s |
 
 ## Ude Nui { #ude-nui }
 
 ![](../abilities/ude-nui.png){ .ability-icon } *Active*
+
+<div class="awk-n" markdown>
 
 Sews the arms of the enemy the user is looking at to its body. For 4 seconds it can't hit or shoot arrows, but it can still move and use abilities.
 
@@ -134,9 +189,24 @@ Sews the arms of the enemy the user is looking at to its body. For 4 seconds it 
 | Damage type | Physical, Indirect |
 | Haki | Special |
 | Cooldown | 15 s |
-| Charge | under 1 s |
 | Damage | 5 |
 | Duration | 4 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+Sews the arms of the enemy the user is looking at to its body. For 8 seconds it can't hit or shoot arrows, but it can still move and use abilities.
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical, Indirect |
+| Haki | Special |
+| Cooldown | 15 s |
+| Damage | <span class="awk-v">5 (+2.5)</span> |
+| Duration | <span class="awk-v">8 s</span> |
+
+</div>
 
 ## Nui Tobi { #nui-tobi }
 
@@ -144,7 +214,41 @@ Sews the arms of the enemy the user is looking at to its body. For 4 seconds it 
 
 Throws a needle and thread at the block the user is looking at, then the thread pulls the user to it. The fall right after does no damage. Using it again lets go.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 8 s |
 | Range | 24 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 8 s |
+| Range | <span class="awk-v">48 blocks (line)</span> |
+
+</div>
+
+<div class="awk-only" markdown>
+
+## Nui Nui: Tapis { #nui-nui-tapis }
+
+![](../abilities/nui-nui-tapis.png){ .ability-icon } *Active · Awakening*
+
+Awakened. The ground around where the user stands becomes a cloth. Rows of stitches run through it, hurting the enemies standing on it and sewing them to it for a moment. At the end, or when used again, the thread is pulled and all the enemies on it are hurt and dragged to the middle.
+
+| Stat | Value |
+|---|---|
+| Haki | Special |
+| Cooldown | 60 s |
+| Hold | 15 s |
+| Damage | 5 |
+| Range | 24 blocks (area) |
+| A Row Every | 3 s |
+| Sewn For | 1 s |
+| Thread Pulled | 40 |
+
+</div>

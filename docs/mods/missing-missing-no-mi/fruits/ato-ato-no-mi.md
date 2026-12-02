@@ -1,3 +1,11 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+  - "Ato no Galeria"
+---
+
 # Ato Ato no Mi
 
 ![](../fruit-icons/ato-ato-no-mi.png){ .mod-icon }
@@ -7,8 +15,8 @@
 | **Type** | Paramecia |
 | **Theme** | Art |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
-| **Abilities** | 8: 8 active, 0 passive |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
+| **Abilities** | 9: 9 active, 0 passive |
 | **Transformations** | [Heaven's Do Art](#heavens-do-art) |
 | **Effects applied** | ![](../effect-icons/art.png){ .effect-mini }[Art](../effects.md#effect-art) |
 
@@ -57,6 +65,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Broken-Fu Art { #broken-fu-art }
 
@@ -69,7 +78,6 @@ Throws a cloud that turns the enemy it touches into abstract art, slowing it and
 | Stat | Value |
 |---|---|
 | Cooldown | 45 s |
-| Charge | under 1 s |
 | Duration | 30 s |
 
 ## Dying Art { #dying-art }
@@ -82,13 +90,27 @@ Applies ![](../effect-icons/art.png){ .effect-mini }[Art](../effects.md#effect-a
 
 Flattens the enemy the user is looking at into a mural, where it can't move and slowly dies.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Haki | Special |
 | Cooldown | 20 s |
-| Charge | under 1 s |
 | Damage | 9 |
 | Duration | 6 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Haki | Special |
+| Cooldown | 20 s |
+| Damage | <span class="awk-v">18 (+9)</span> |
+| Duration | 6 s |
+
+</div>
 
 ## Fukugen { #fukugen }
 
@@ -99,7 +121,6 @@ Restores everything the user turned into art. Everything is also restored if the
 | Stat | Value |
 |---|---|
 | Cooldown | 2 s |
-| Charge | under 1 s |
 
 ## Heaven's Do Art { #heavens-do-art }
 
@@ -107,10 +128,27 @@ Restores everything the user turned into art. Everything is also restored if the
 
 The user enters a world of their art, becoming giant and absorbing most of the damage they take. Using it again ends it.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage Taken | -60 % |
 | Size | x2 |
+| Cooldown | 30 s |
+| Hold | 10 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage Taken | -60 % |
+| Size | x2 |
+| Cooldown | 30 s |
+| Hold | <span class="awk-v">20 s</span> |
+
+</div>
 
 ## Panorama Art { #panorama-art }
 
@@ -120,12 +158,26 @@ Applies ![](../effect-icons/art.png){ .effect-mini }[Art](../effects.md#effect-a
 
 The user releases a wide cloud in front of them that turns all enemies it touches into abstract art, slowing them and making their weapons and fists useless.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 25 s |
-| Charge | under 1 s |
 | Duration | 10 s |
 | Range | 9 blocks (cone) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 25 s |
+| Duration | 10 s |
+| Range | <span class="awk-v">14 blocks (cone)</span> |
+| Cone Angle | <span class="awk-v">100 °</span> |
+
+</div>
 
 ## Still Life Art { #still-life-art }
 
@@ -148,7 +200,6 @@ Turns the ground where the user is looking into abstract art for a while. All en
 | Stat | Value |
 |---|---|
 | Cooldown | 25 s |
-| Charge | under 1 s |
 | Duration | 8 s |
 | Range | 4 blocks (area) |
 
@@ -160,10 +211,49 @@ Turns the ground where the user is looking into abstract art for a while. All en
 
 Makes an art sculpture out of the block the user is looking at, which attracts all nearby hostile creatures for a while or until it is destroyed.
 
+<div class="awk-n" markdown>
+
 Only one sculpture can be active.
 
 | Stat | Value |
 |---|---|
 | Cooldown | 30 s |
-| Charge | under 1 s |
 | Duration | 10 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+Makes 3 sculptures at once, side by side.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 30 s |
+| Duration | 10 s |
+
+</div>
+
+<div class="awk-only" markdown>
+
+## Ato no Galeria { #ato-no-galeria }
+
+![](../abilities/ato-no-galeria.png){ .ability-icon } *Active · Awakening*
+
+Applies ![](../effect-icons/art.png){ .effect-mini }[Art](../effects.md#effect-art)
+
+Awakened. The ground around where the user stands becomes an art gallery. Enemies in it are slower and deal less damage, and those who stay too long are hung in a mural, where they can't move and slowly die. At the end, or when used again, the varnish hurts all the enemies standing in it.
+
+| Stat | Value |
+|---|---|
+| Haki | Special |
+| Cooldown | 60 s |
+| Hold | 15 s |
+| Range | 24 blocks (area) |
+| Enemy Speed In It | -40 % |
+| Enemy Damage In It | -40 % |
+| Hung After | 5 s |
+| Hung For | 4 s |
+| Damage | 20 |
+| Varnish | 40 |
+
+</div>

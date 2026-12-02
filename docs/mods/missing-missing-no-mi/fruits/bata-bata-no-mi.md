@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Bata Bata no Mi
 
 ![](../fruit-icons/bata-bata-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Butter |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 6: 6 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/butter-cuffs.png){ .effect-mini }[Butter Cuffs](../effects.md#effect-butter-cuffs), ![](../effect-icons/butter-wrap.png){ .effect-mini }[Butter Wrap](../effects.md#effect-butter-wrap) |
 
@@ -52,6 +59,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Butter Lump { #bata-lump }
 
@@ -61,6 +69,8 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 The user throws a lump of butter where they look. It hits the first enemy in its way and slows it for a moment
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Projectile |
@@ -68,6 +78,20 @@ The user throws a lump of butter where they look. It hits the first enemy in its
 | Cooldown | 4 s |
 | Range | 54 blocks (line) |
 | Damage | 5 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Projectile |
+| Haki | Special |
+| Cooldown | 4 s |
+| Range | 54 blocks (line) |
+| Damage | <span class="awk-v">5 (+2.5)</span> |
+
+</div>
 
 ## Butter Cuffs { #bata-cuffs }
 
@@ -119,7 +143,6 @@ Using it again takes the butter back
 | Hold | 10 s |
 | Range | 10 blocks (line) |
 | Range | 5 blocks (area) |
-| Charge | 0 s |
 
 ## Butter Slide { #bata-slide }
 
@@ -133,7 +156,6 @@ Using it again stops the slide and takes the trail back
 |---|---|
 | Cooldown | 15 s |
 | Hold | 10 s |
-| Charge | 0 s |
 
 ## Burning Butter { #bata-burning }
 
@@ -142,6 +164,8 @@ Using it again stops the slide and takes the trail back
 Applies ![](../effect-icons/butter-cuffs.png){ .effect-mini }[Butter Cuffs](../effects.md#effect-butter-cuffs), ![](../effect-icons/butter-wrap.png){ .effect-mini }[Butter Wrap](../effects.md#effect-butter-wrap)
 
 The user heats all their butter at once. Everyone held in the user's butter is burnt, and every enemy standing in it a little less. Then the butter melts away
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -152,3 +176,19 @@ The user heats all their butter at once. Everyone held in the user's butter is b
 | Damage | 12 |
 | Damage | 8 |
 | Range | 24 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Element | Fire |
+| Haki | Special |
+| Cooldown | 20 s |
+| Damage | <span class="awk-v">12 (+6)</span> |
+| Damage | <span class="awk-v">8 (+4)</span> |
+| Range | 24 blocks (area) |
+
+</div>

@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Goru Goru no Mi
 
 ![](../fruit-icons/goru-goru-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Gold |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **2.16%**, iron **0.108%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 12: 10 active, 2 passive |
 | **Transformations** | [Golden Armour](#golden-armour), [Golden Tesoro](#golden-tesoro) |
 | **Effects applied** | ![](../effect-icons/gold-dust.png){ .effect-mini }[Gold Dust](../effects.md#effect-gold-dust), ![](../effect-icons/golden-statue.png){ .effect-mini }[Golden Statue](../effects.md#effect-golden-statue) |
@@ -45,6 +52,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Gold Hoard { #gold-hoard }
 
@@ -102,6 +110,8 @@ As Golden Tesoro the golem punches with Gon Inferno instead, a bigger exploding 
 
 ![](../abilities/gon-bomba-alt.png){ .effect-mini }With the **Alt key** it is **Gon Bomba**: the user covers their arm with a golden gauntlet and punches the enemy in front, the gold then explodes damaging all nearby enemies.
 
+<div class="awk-n" markdown>
+
 | Stat | Gon Tempesta | Gon Bomba |
 |---|---|---|
 | Damage type | Fist, Physical | Fist, Physical |
@@ -112,6 +122,22 @@ As Golden Tesoro the golem punches with Gon Inferno instead, a bigger exploding 
 | Damage | 16 | 22 |
 | Range | 8 blocks (cone) | 3 blocks (area) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Gon Tempesta | Gon Bomba |
+|---|---|---|
+| Damage type | Fist, Physical | Fist, Physical |
+| Element | Explosion | Explosion |
+| Haki | Hardening | Hardening |
+| Cooldown | 12 s | 10 s |
+| Gold Held | <span class="stat-malus">18</span> | <span class="stat-malus">18</span> |
+| Damage | <span class="awk-v">16 (+8)</span> | <span class="awk-v">22 (+11)</span> |
+| Range | 8 blocks (cone) | 3 blocks (area) |
+
+</div>
+
 ## Gon Lancia { #gon-lancia }
 
 ![](../abilities/gon-lancia.png){ .ability-icon } *Active*
@@ -119,6 +145,8 @@ As Golden Tesoro the golem punches with Gon Inferno instead, a bigger exploding 
 ![Gon Lancia](../objects/gon-lancia.png){ .form-picture }
 
 The user fires 9 golden spikes from their fingertips where they are looking, the gold of each spike is left where it lands.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -128,6 +156,20 @@ The user fires 9 golden spikes from their fingertips where they are looking, the
 | Gold Thrown | <span class="stat-malus">9</span> |
 | Damage | 3 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile |
+| Haki | Imbuing |
+| Cooldown | 10 s |
+| Gold Thrown | <span class="stat-malus">9</span> |
+| Damage | <span class="awk-v">3 (+1.5)</span> |
+
+</div>
+
 ## Gon L'ira di Dio { #gon-lira-di-dio }
 
 ![](../abilities/gon-lira-di-dio.png){ .ability-icon } *Active*
@@ -135,6 +177,8 @@ The user fires 9 golden spikes from their fingertips where they are looking, the
 The user throws a wave of gold in front of them, damaging and pushing back all the enemies it falls on. The gold stays where the wave lands.
 
 With the **Alt key** it is **Gon L'ira di Dio**: the user throws a huge golden tendril straight where they are looking, damaging and pushing away all the enemies on its way.
+
+<div class="awk-n" markdown>
 
 | Stat | Gold Splash | Gon L'ira di Dio |
 |---|---|---|
@@ -146,6 +190,22 @@ With the **Alt key** it is **Gon L'ira di Dio**: the user throws a huge golden t
 | Range | 10 blocks (line) | 16 blocks (line) |
 | Gold Held | — | <span class="stat-malus">36</span> |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Gold Splash | Gon L'ira di Dio |
+|---|---|---|
+| Damage type | Blunt | Blunt |
+| Haki | Hardening | Hardening |
+| Cooldown | 16 s | 14 s |
+| Gold Thrown | <span class="stat-malus">36</span> | — |
+| Damage | <span class="awk-v">14 (+7)</span> | <span class="awk-v">26 (+13)</span> |
+| Range | 10 blocks (line) | 16 blocks (line) |
+| Gold Held | — | <span class="stat-malus">36</span> |
+
+</div>
+
 ## Gon Incantesimo { #gon-incantesimo }
 
 ![](../abilities/gon-incantesimo.png){ .ability-icon } *Active*
@@ -155,6 +215,8 @@ With the **Alt key** it is **Gon L'ira di Dio**: the user throws a huge golden t
 A golden tendril covered in spikes comes out of the ground and wraps around the enemy the user is looking at, they are stuck in place and damaged every second but can still attack.
 
 Use the ability again to release the enemy
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -166,11 +228,29 @@ Use the ability again to release the enemy
 | Damage | 2–12 |
 | Range | 14 blocks (line) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Haki | Special |
+| Cooldown | 16 s |
+| Gold Held | <span class="stat-malus">36</span> |
+| Hold | 6 s |
+| Damage | <span class="awk-v">2–12 (+1–+6)</span> |
+| Range | 14 blocks (line) |
+
+</div>
+
 ## Gon Frenesia { #gon-frenesia }
 
 ![](../abilities/gon-frenesia.png){ .ability-icon } *Active*
 
 The user forms a long golden blade on their arm and slashes all the enemies in front of them, pushing them back.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -180,6 +260,21 @@ The user forms a long golden blade on their arm and slashes all the enemies in f
 | Gold Held | <span class="stat-malus">18</span> |
 | Damage | 18 |
 | Range | 4 blocks (cone) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Slash |
+| Haki | Imbuing |
+| Cooldown | 8 s |
+| Gold Held | <span class="stat-malus">18</span> |
+| Damage | <span class="awk-v">18 (+9)</span> |
+| Range | 4 blocks (cone) |
+
+</div>
 
 ## Golden Armour { #golden-armour }
 
@@ -192,6 +287,18 @@ The user covers their whole body with gold, becoming much tougher and harder to 
 | Stat | Value |
 |---|---|
 | Gold Held | <span class="stat-malus">144</span> |
+| Cooldown | 20 s |
+| Hold | ∞ s |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +4 |
+| Armor Toughness | +6 |
+| Armor | +14 |
+| Speed | <span class="stat-malus">x0.75</span> |
+| Knockback Resistance | +0.6 |
 
 ## Golden Tesoro { #golden-tesoro }
 
@@ -199,11 +306,12 @@ The user covers their whole body with gold, becoming much tougher and harder to 
 
 The user creates a giant golden body around them, the hits damages the gold instead of the user and it repairs itself while standing among gold blocks. The golem breaks when there is no gold left. The size can be changed before using it, a bigger golem is slower and golems can't jump.
 
-Golden Tesoro
+| Stat | Value |
+|---|---|
+| Cooldown | 60 s |
+| Hold | ∞ s |
 
-Great Golden Tesoro
-
-Huge Golden Tesoro
+**Golden Tesoro**
 
 | Stat | Value |
 |---|---|
@@ -212,22 +320,45 @@ Huge Golden Tesoro
 | Gold Body | 288 |
 | Fist Damage | +20 |
 | Movement Speed | <span class="stat-malus">-25 %</span> |
+
+**Great Golden Tesoro**
+
+| Stat | Value |
+|---|---|
 | Size | x5 |
 | Gold Held | <span class="stat-malus">288</span> |
 | Gold Body | 576 |
 | Fist Damage | +35 |
 | Movement Speed | <span class="stat-malus">-50 %</span> |
+
+**Huge Golden Tesoro**
+
+| Stat | Value |
+|---|---|
 | Size | x8 |
 | Gold Held | <span class="stat-malus">576</span> |
 | Gold Body | 1,152 |
 | Fist Damage | +50 |
 | Movement Speed | <span class="stat-malus">-75 %</span> |
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +20 |
+| Step Height | +1.5 |
+| Fall Resistance | +500 |
+| Entity Reach | +2 |
+| Block Reach | +2 |
+| Knockback Resistance | +1 |
+
 ## Gon Fuoco di Dio { #gon-fuoco-di-dio }
 
 ![](../abilities/gon-fuoco-di-dio.png){ .ability-icon } *Active*
 
 Only as Golden Tesoro. The golem fires a beam from its eyes where the user is looking, damaging all the enemies on its way and exploding at the end. A bigger golem hits harder.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -237,3 +368,18 @@ Only as Golden Tesoro. The golem fires a beam from its eyes where the user is lo
 | Cooldown | 20 s |
 | Damage | 20 |
 | Range | 32 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Element | Explosion |
+| Haki | Special |
+| Cooldown | 20 s |
+| Damage | <span class="awk-v">20 (+10)</span> |
+| Range | 32 blocks (line) |
+
+</div>

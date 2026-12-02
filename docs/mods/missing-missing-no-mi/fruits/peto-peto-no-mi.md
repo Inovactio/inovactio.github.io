@@ -7,7 +7,7 @@
 | **Type** | Paramecia |
 | **Theme** | Pet |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Red Collar](#red-collar) |
 | **Effects applied** | ![](../effect-icons/collared.png){ .effect-mini }[Collared](../effects.md#effect-collared), ![](../effect-icons/lowered.png){ .effect-mini }[Lowered](../effects.md#effect-lowered) |
@@ -43,15 +43,21 @@ A player collared for 30 seconds can't be controlled, but suffers the user's Ord
 
 Applies ![](../effect-icons/lowered.png){ .effect-mini }[Lowered](../effects.md#effect-lowered)
 
-The user gives a short order to the collared one they are looking at, Lie Down pins them in place and Drop makes them unable to strike. The order is chosen with the alternate mode
+The user gives a short order to the collared one they are looking at.
+
+Lie Down pins them in place.
 
 A collared player's collar breaks after 3 orders
 
-| Stat | Value |
-|---|---|
-| Cooldown | 6 s |
-| Hold | 3–4 s |
-| Range | 20 blocks (line) |
+The **Alt key** picks: **Lie Down** or **Drop**
+
+**Drop**: Drop makes them unable to strike.
+
+| Stat | Lie Down | Drop |
+|---|---|---|
+| Cooldown | 6 s | 6 s |
+| Hold | 3 s | 4 s |
+| Range | 20 blocks (line) | 20 blocks (line) |
 
 ## Full Strength { #full-strength }
 
@@ -75,6 +81,21 @@ The user orders the collared creature they are looking at to its full strength, 
 The user puts a red collar on their own neck and orders themselves to their full strength, they grow, hit harder, move and strike faster and take less damage
 
 When it ends, the user is weak and slow for a while
+
+| Stat | Value |
+|---|---|
+| Cooldown | 70 s |
+| Hold | 20 s |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Mining Speed | x1.2 |
+| Armor | +6 |
+| Attack Damage | +6 |
+| Attack Speed | x1.1 |
+| Speed | x1.4 |
 
 ## Levitation { #peto-levitation }
 

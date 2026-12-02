@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Hebi Hebi no Mi, Model: King Cobra
 
 ![](../fruit-icons/hebi-hebi-no-mi-model-king-cobra.png){ .mod-icon }
@@ -6,7 +13,7 @@
 |---|---|
 | **Type** | Zoan |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [King Cobra Heavy Point](#king-cobra-heavy-point), [King Cobra Walk Point](#king-cobra-walk-point) |
 | **Effects applied** | ![](../effect-icons/coiled.png){ .effect-mini }[Coiled](../effects.md#effect-coiled), ![](../effect-icons/corroded.png){ .effect-mini }[Corroded](../effects.md#effect-corroded), ![](../effect-icons/frightened.png){ .effect-mini }[Frightened](../effects.md#effect-frightened) |
@@ -54,6 +61,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## King Cobra Heavy Point { #king-cobra-heavy-point }
 
@@ -63,6 +71,46 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Transforms the user into a half-snake, their upper body on a long king cobra tail that gives their blows reach.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +7 |
+| Step Height | +1 |
+| Armor | +8 |
+| Toughness | +2 |
+| Entity Reach | +1.7 |
+| Max Health | x1.2 |
+| Speed | +0.07 |
+| Knockback Resistance | +0.3 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +1 |
+| Armor | <span class="awk-v">+12</span> |
+| Toughness | <span class="awk-v">+4</span> |
+| Entity Reach | +1.7 |
+| Max Health | <span class="awk-v">x1.32</span> |
+| Speed | +0.07 |
+| Knockback Resistance | +0.3 |
+
+</div>
+
 ## King Cobra Walk Point { #king-cobra-walk-point }
 
 ![](../abilities/king-cobra-walk-point.png){ .ability-icon } *Active · Transformation*
@@ -70,6 +118,48 @@ Transforms the user into a half-snake, their upper body on a long king cobra tai
 ![King Cobra Walk Point](../forms/king-cobra-walk-point.png){ .form-picture }
 
 Transforms the user into a huge king cobra, ten blocks long, its hood raised.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +8 |
+| Step Height | +1 |
+| Armor | +9 |
+| Toughness | +2 |
+| Entity Reach | +0.9 |
+| Max Health | x1.25 |
+| Attack Speed | +0.2 |
+| Speed | +0.24 |
+| Knockback Resistance | +0.4 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +1 |
+| Armor | <span class="awk-v">+13.5</span> |
+| Toughness | <span class="awk-v">+4</span> |
+| Entity Reach | +0.9 |
+| Max Health | <span class="awk-v">x1.41</span> |
+| Attack Speed | +0.2 |
+| Speed | +0.24 |
+| Knockback Resistance | +0.4 |
+
+</div>
 
 ## Modoku { #modoku }
 
@@ -80,6 +170,8 @@ Transforms the user into a huge king cobra, ten blocks long, its hood raised.
 Applies ![](../effect-icons/corroded.png){ .effect-mini }[Corroded](../effects.md#effect-corroded)
 
 The user spits a corrosive purple venom where they look. The enemy it hits is poisoned and its armor corroded. If it misses, it leaves a cloud of poison smoke
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -92,6 +184,23 @@ The user spits a corrosive purple venom where they look. The enemy it hits is po
 | Armor Corroded | -20 % |
 | Smoke Cloud on a Miss | 6 s |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile |
+| Haki | Special |
+| Cooldown | 10 s |
+| Damage | <span class="awk-v">10 (+5)</span> |
+| Spit Range | 20  blocks |
+| Poison II | 5 s |
+| Armor Corroded | -20 % |
+| Smoke Cloud on a Miss | 6 s |
+
+</div>
+
 ## Heavy Stick { #heavy-stick }
 
 ![](../abilities/heavy-stick.png){ .ability-icon } *Active*
@@ -99,6 +208,8 @@ The user spits a corrosive purple venom where they look. The enemy it hits is po
 The user hardens their tail with Armament Haki and thrusts it straight where they look, far ahead, into the first enemy in its way. Needs Armament Haki hardening unlocked
 
 Needs Armament Haki mastery
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -109,6 +220,21 @@ Needs Armament Haki mastery
 | Damage | 22 |
 | Thrust Reach | 8–10  blocks |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 12 s |
+| Haki Cost | 60 |
+| Damage | <span class="awk-v">22 (+11)</span> |
+| Thrust Reach | 8–10  blocks |
+
+</div>
+
 ## Makitsuki { #makitsuki }
 
 ![](../abilities/makitsuki.png){ .ability-icon } *Active*
@@ -116,6 +242,8 @@ Needs Armament Haki mastery
 Applies ![](../effect-icons/coiled.png){ .effect-mini }[Coiled](../effects.md#effect-coiled)
 
 The user winds their long body round the enemy in front of them and squeezes it. It can't move, jump or strike and takes damage. A blow on the user lets it go. Use the ability again to let it go
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -125,6 +253,21 @@ The user winds their long body round the enemy in front of them and squeezes it.
 | Held | 4 s |
 | Damage | 16 |
 | Reach | 4–5.4  blocks |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 16 s |
+| Held | 4 s |
+| Damage | <span class="awk-v">16 (+8)</span> |
+| Reach | 4–5.4  blocks |
+
+</div>
 
 ## Ikaku { #ikaku }
 
@@ -148,6 +291,8 @@ The user spreads their hood and hisses. Nearby enemies are frightened. Small cre
 
 Two cobras of flames rise out of the ground beside the user and bite the nearby enemies in turn from both sides, setting them on fire
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Haki | Special |
@@ -156,3 +301,18 @@ Two cobras of flames rise out of the ground beside the user and bite the nearby 
 | Bites | 6 |
 | Range | 10  blocks |
 | Burning | 4 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Haki | Special |
+| Cooldown | 35 s |
+| Damage | <span class="awk-v">30 (+15)</span> |
+| Bites | 6 |
+| Range | 10  blocks |
+| Burning | 4 s |
+
+</div>

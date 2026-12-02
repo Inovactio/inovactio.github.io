@@ -1,3 +1,11 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+  - "Fuku Fuku: Kigae"
+---
+
 # Fuku Fuku no Mi
 
 ![](../fruit-icons/fuku-fuku-no-mi.png){ .mod-icon }
@@ -7,8 +15,8 @@
 | **Type** | Paramecia |
 | **Theme** | Clothes |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
-| **Abilities** | 4: 4 active, 0 passive |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
+| **Abilities** | 5: 5 active, 0 passive |
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
@@ -18,10 +26,13 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Doron { #doron }
 
 ![](../abilities/doron.png){ .ability-icon } *Active*
+
+<div class="awk-n" markdown>
 
 The user turns a leaf or a stone from their bag into the chosen outfit and wears it in place of their armor, which goes back to the bag.
 
@@ -37,9 +48,33 @@ The wardrobe holds seven outfits, four pieces each, worn in place of the armour:
 |---|---|
 | Cooldown | 10 s |
 
+</div>
+
+<div class="awk-a" markdown>
+
+The user makes the chosen outfit out of nothing and wears it in place of their armor, which goes back to the bag.
+
+Taking a piece off turns the whole outfit back into nothing
+
+Used again with the same outfit on, it takes the outfit off
+
+The ability mode key opens the wardrobe, where the outfit is chosen
+
+The wardrobe holds seven outfits, four pieces each, worn in place of the armour: **Samurai Armor** (Samurai Helmet, Samurai Cuirass, Samurai Hakama, Samurai Shin Guards: protects like an iron armor), **Warm Clothes** (Fur Hat, the base mod's winter coat, Padded Trousers, Fur Boots: no freezing, frostbite lasts half as long), **Marine Uniform** and **Pirate Outfit** (the base mod's own clothes), **Bandit Garb** (the base mod's hat, Bandit Vest, Bandit Trousers, Bandit Boots), **Revolutionary Cape** (the base mod's top hat, Revolutionary Cape, Revolutionary Trousers, Revolutionary Boots) and **Shishi Costume** (Shishi Head, Shishi Coat, Shishi Trousers, Shishi Tabi). In a faction's clothes that faction leaves the wearer alone until he strikes one of them, in the Shishi Costume monsters do, and his name is hidden.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 10 s |
+| Outfit Armor | <span class="awk-v">15</span> |
+| Samurai Armor | <span class="awk-v">20</span> |
+
+</div>
+
 ## Dress Up { #dress-up }
 
 ![](../abilities/dress-up.png){ .ability-icon } *Active*
+
+<div class="awk-n" markdown>
 
 The user turns a leaf or a stone from their bag into the chosen outfit on the ally they are looking at. The ally's own armor goes back to the ally's bag. A player must be crouching to be dressed.
 
@@ -48,9 +83,24 @@ The user turns a leaf or a stone from their bag into the chosen outfit on the al
 | Cooldown | 10 s |
 | Range | 5 blocks (line) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+The user makes the chosen outfit out of nothing on all the allies nearby. Their own armor goes back to their bags. A player must be crouching to be dressed.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 10 s |
+| Range | <span class="awk-v">8 blocks (area)</span> |
+
+</div>
+
 ## Garb Blade { #garb-blade }
 
 ![](../abilities/garb-blade.png){ .ability-icon } *Active*
+
+<div class="awk-n" markdown>
 
 The user turns a leaf or a stone from their bag into a katana, in their hand or their hotbar.
 
@@ -62,11 +112,30 @@ Used again, it turns the katana back
 |---|---|
 | Cooldown | 10 s |
 
+</div>
+
+<div class="awk-a" markdown>
+
+The user makes a master's katana out of nothing, in their hand or their hotbar.
+
+Put away in the bag, in a chest, or thrown, it disappears
+
+Used again, it turns the katana back
+
+| Stat | Value |
+|---|---|
+| Cooldown | 10 s |
+| Katana Damage | <span class="awk-v">+3</span> |
+
+</div>
+
 ## Gofukuten { #gofukuten }
 
 ![](../abilities/gofukuten.png){ .ability-icon } *Active*
 
 ![Gofukuten](../objects/gofukuten.png){ .form-picture }
+
+<div class="awk-n" markdown>
 
 The user sets up a gate in front of them, for half a minute at most. Whoever walks through it and is not their enemy is dressed in the chosen outfit, with no leaf nor stone needed.
 
@@ -76,3 +145,41 @@ Used again while the gate stands, it takes the gate down. The longer the gate st
 |---|---|
 | Cooldown | 60–90 s |
 | Hold | 30 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+The user sets up a gate in front of them, for a whole minute at most. Whoever walks through it and is not their enemy is dressed in the chosen outfit, with no leaf nor stone needed.
+
+Used again while the gate stands, it takes the gate down. The longer the gate stood, the shorter the cooldown
+
+| Stat | Value |
+|---|---|
+| Cooldown | <span class="awk-v">30–90 s</span> |
+| Hold | <span class="awk-v">60 s</span> |
+
+</div>
+
+<div class="awk-only" markdown>
+
+## Fuku Fuku: Kigae { #fuku-kigae }
+
+![](../abilities/fuku-kigae.png){ .ability-icon } *Active · Awakening*
+
+Awakened. The ground around where the user stands becomes cloth. Enemies who stay on it are forced into the chosen outfit, and their own armor doesn't protect them. Use the ability again to stop it.
+
+In a faction's clothes, everyone who fights that faction attacks them, even their own comrades. In the Shishi Costume, monsters do.
+
+The Samurai Armor makes them slow and unable to jump. The Warm Clothes weaken their hits.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 60 s |
+| Hold | 15 s |
+| Range | 24 blocks (area) |
+| Dressed After | 2 s |
+| Players And Bosses After | 4 s |
+| Players And Bosses For | 8 s |
+
+</div>

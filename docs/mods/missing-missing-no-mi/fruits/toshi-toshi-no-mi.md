@@ -1,3 +1,13 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+  - "Distortion Future: Nika Mitaina Mirai"
+  - "Tokudai!! "Nika no Punch""
+  - "Atashi Ga Ichiban Jiyuna Mirai"
+---
+
 # Toshi Toshi no Mi
 
 ![](../fruit-icons/toshi-toshi-no-mi.png){ .mod-icon }
@@ -7,10 +17,14 @@
 | **Type** | Paramecia |
 | **Theme** | Age |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **2.16%**, iron **0.108%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 12: 11 active, 1 passive |
 | **Transformations** | [Distortion Future](#distortion-future), [Distortion Future: Nika Mitaina Mirai](#nika-mitaina-mirai), [Atashi Ga Ichiban Jiyuna Mirai](#atashi-ga-ichiban-jiyuna-mirai), [Child Self](#child-self) |
-| **Effects applied** | ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), [Rotting Gear](../effects.md#effect-rotting-gear), ![](../effect-icons/younger.png){ .effect-mini }[Younger](../effects.md#effect-younger) |
+| **Effects applied** | ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), ![](../effect-icons/exhausted-future.png){ .effect-mini }[Exhausted Future](../effects.md#effect-exhausted-future), ![](../effect-icons/near-death-experience.png){ .effect-mini }[Near Death Experience](../effects.md#effect-near-death-experience), [Rotting Gear](../effects.md#effect-rotting-gear), ![](../effect-icons/younger.png){ .effect-mini }[Younger](../effects.md#effect-younger) |
+
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/old-self forms/nika-mitaina-mirai"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -33,14 +47,11 @@
     </div>
 <!-- /animations -->
 
-In 3D: drag to turn, scroll or pinch to zoom.
-
-<div class="model-viewer" data-models="../../" data-ids="forms/old-self forms/nika-mitaina-mirai"></div>
-
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Conviction { #toshi-conviction }
 
@@ -72,9 +83,11 @@ Each future costs conviction to start and every second, and ends when none is le
 | Touch Conviction Cost | 15 | 15 |
 | Touch Cooldown | 5 s | 5 s |
 
+<div class="awk-only" markdown>
+
 ## Distortion Future: Nika Mitaina Mirai { #nika-mitaina-mirai }
 
-![](../abilities/nika-mitaina-mirai.png){ .ability-icon } *Active · Transformation*
+![](../abilities/nika-mitaina-mirai.png){ .ability-icon } *Active · Transformation · Awakening*
 
 ![Nika Mitaina Mirai](../forms/nika-mitaina-mirai.png){ .form-picture }
 
@@ -87,10 +100,24 @@ The user ages into a future like Nika, their arms stretch and their fist inflate
 | Conviction a Second | 2 |
 | Punch Damage | +8 |
 | Reach | +4 |
+| Hold | ∞ s |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +8 |
+| Fall Resistance | +500 |
+| Entity Reach | +4 |
+| Jump Height | +0.65 |
+
+</div>
+
+<div class="awk-only" markdown>
 
 ## Tokudai!! "Nika no Punch" { #tokudai-nika-no-punch }
 
-![](../abilities/tokudai-nika-no-punch.png){ .ability-icon } *Active*
+![](../abilities/tokudai-nika-no-punch.png){ .ability-icon } *Active · Awakening*
 
 In a future like Nika, the user inflates their fist, coats it with Armament Haki and throws it forward, hitting every enemy in a line and sending them flying.
 
@@ -106,9 +133,15 @@ Needs Armament Haki mastery
 | Range | 10 blocks (line) |
 | Damage | 39 |
 
+</div>
+
+<div class="awk-only" markdown>
+
 ## Atashi Ga Ichiban Jiyuna Mirai { #atashi-ga-ichiban-jiyuna-mirai }
 
-![](../abilities/atashi-ga-ichiban-jiyuna-mirai.png){ .ability-icon } *Active · Transformation*
+![](../abilities/atashi-ga-ichiban-jiyuna-mirai.png){ .ability-icon } *Active · Transformation · Awakening*
+
+Applies ![](../effect-icons/exhausted-future.png){ .effect-mini }[Exhausted Future](../effects.md#effect-exhausted-future)
 
 The user ages into the freest future they can imagine, like Nika's awakened form, much stronger, faster and tougher, and Tokudai!! "Nika no Punch" is open. It needs full conviction and empties it, and afterwards the user is exhausted and cannot take on any future for a while.
 
@@ -120,6 +153,18 @@ The user ages into the freest future they can imagine, like Nika's awakened form
 | Damage Taken | -39 % |
 | Duration | 30 s |
 | Exhausted After | 30 s |
+| Hold | 30 s |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +16 |
+| Fall Resistance | +500 |
+| Jump Height | +0.65 |
+| Speed | x1.39 |
+
+</div>
 
 ## Toshi Tsuki { #toshi-tsuki }
 
@@ -158,7 +203,7 @@ The user ages metal until it rusts and breaks. Aimed at an enemy, their metal we
 
 ![](../abilities/nde.png){ .ability-icon } *Active*
 
-Applies ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged)
+Applies ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), ![](../effect-icons/near-death-experience.png){ .effect-mini }[Near Death Experience](../effects.md#effect-near-death-experience)
 
 The user fires a shot, from a gun in their hand or with bare hands. It deals no damage, the enemy it hits ages into a skeleton for an instant, then stands shaken, unable to move or attack, and a creature runs away afterwards. The enemy stays old for a while after.
 
@@ -176,6 +221,8 @@ The user fires a shot, from a gun in their hand or with bare hands. It deals no 
 
 The user lays a hand on the enemy in front of them and pushes its years to the end. An aged enemy takes a heavy blow and an aged creature that is weak enough dies of old age, an enemy that is not aged takes a lighter blow.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Haki | Special |
@@ -186,6 +233,22 @@ The user lays a hand on the enemy in front of them and pushes its years to the e
 | Damage on the Aged | 30 |
 | Aged Creature Dies Under | 30 health |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Haki | Special |
+| Cooldown | 12 s |
+| Cast Time | 0.3 s |
+| Range | 4 blocks (line) |
+| Damage | <span class="awk-v">12 (+6)</span> |
+| Damage on the Aged | <span class="awk-v">30 (+15)</span> |
+| Aged Creature Dies Under | 30 health |
+
+</div>
+
 ## Old Age Wave { #old-age-wave }
 
 ![](../abilities/old-age-wave.png){ .ability-icon } *Active*
@@ -193,6 +256,8 @@ The user lays a hand on the enemy in front of them and pushes its years to the e
 Applies ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), ![](../effect-icons/younger.png){ .effect-mini }[Younger](../effects.md#effect-younger)
 
 The user shines with their power and every enemy around them grows old and takes some damage. A child the user made gets its age back instead.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -206,6 +271,25 @@ The user shines with their power and every enemy around them grows old and takes
 | Health of the Aged | -25 % |
 | Jump of the Aged | -30 % |
 | Old Age on Players | 90 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Haki | Special |
+| Cooldown | 40 s |
+| Cast Time | 0.4 s |
+| Range | 6 blocks (area) |
+| Damage | <span class="awk-v">8 (+4)</span> |
+| Speed of the Aged | -33 % |
+| Damage of the Aged | -40 % |
+| Health of the Aged | -25 % |
+| Jump of the Aged | -30 % |
+| Old Age on Players | 90 s |
+
+</div>
 
 ## Rejuvenation { #rejuvenation }
 

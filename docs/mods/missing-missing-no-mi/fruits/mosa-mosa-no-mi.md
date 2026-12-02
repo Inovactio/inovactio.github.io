@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Mosa Mosa no Mi
 
 ![](../fruit-icons/mosa-mosa-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Growth |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 8: 7 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/buried.png){ .effect-mini }[Buried](../effects.md#effect-buried) |
 
@@ -19,6 +26,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Greenery { #greenery }
 
@@ -45,6 +53,8 @@ The user dances, making the plants around them grow and covering the grass with 
 
 The user lashes a thorny vine where they are looking, damaging all the enemies on its way
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Slash |
@@ -52,6 +62,20 @@ The user lashes a thorny vine where they are looking, damaging all the enemies o
 | Cooldown | 6 s |
 | Damage | 10 |
 | Range | 12 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Slash |
+| Haki | Imbuing |
+| Cooldown | 6 s |
+| Damage | <span class="awk-v">10 (+5)</span> |
+| Range | 12 blocks (line) |
+
+</div>
 
 ## Vine Grip { #vine-grip }
 
@@ -63,6 +87,8 @@ A vine shoots out of the closest plant and wraps around the enemy the user is lo
 
 Use the ability again to release the enemy
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
@@ -71,6 +97,21 @@ Use the ability again to release the enemy
 | Hold | 5 s |
 | Damage | 8 |
 | Range | 18 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 14 s |
+| Hold | 5 s |
+| Damage | <span class="awk-v">8 (+4)</span> |
+| Range | 18 blocks (line) |
+
+</div>
 
 ## Green Wall { #green-wall }
 
@@ -97,6 +138,8 @@ Plants rise around the enemy the user is looking at and swallow them, they can't
 
 Use the ability again to release the enemy
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
@@ -105,6 +148,21 @@ Use the ability again to release the enemy
 | Hold | 3 s |
 | Damage | 6–15 |
 | Range | 16 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 18 s |
+| Hold | 3 s |
+| Damage | <span class="awk-v">6–15 (+3–+7.5)</span> |
+| Range | 16 blocks (line) |
+
+</div>
 
 ## Root Bridge { #root-bridge }
 
@@ -123,6 +181,8 @@ Roots grow in front of the user into a bridge that lasts for a while, it goes up
 
 The user dances wildly, big plants rise next to all the enemies around them and slam them
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
@@ -130,3 +190,17 @@ The user dances wildly, big plants rise next to all the enemies around them and 
 | Cooldown | 30 s |
 | Damage | 16 |
 | Range | 12 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 30 s |
+| Damage | <span class="awk-v">16 (+8)</span> |
+| Range | 12 blocks (area) |
+
+</div>

@@ -7,8 +7,12 @@
 | **Type** | Paramecia |
 | **Theme** | Time |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 4: 4 active, 0 passive |
+
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/toki-dial"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -26,10 +30,6 @@
     </figure>
     </div>
 <!-- /animations -->
-
-In 3D: drag to turn, scroll or pinch to zoom.
-
-<div class="model-viewer" data-models="../../" data-ids="objects/toki-dial"></div>
 
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 

@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Inu Inu no Mi, Model: Wolf
 
 ![](../fruit-icons/inu-inu-no-mi-model-wolf.png){ .mod-icon }
@@ -6,7 +13,7 @@
 |---|---|
 | **Type** | Zoan |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 13: 12 active, 1 passive |
 | **Transformations** | [Wolf Walk Point](#wolf-walk-point), [Wolf Heavy Point](#wolf-heavy-point) |
 
@@ -79,6 +86,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Wolf Walk Point { #wolf-walk-point }
 
@@ -88,6 +96,45 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Transforms the user into a wolf, which focuses on speed and long jumps.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +6 |
+| Step Height | +1 |
+| Armor | +6 |
+| Fall Resistance | +4 |
+| Jump Height | +1.8 |
+| Attack Speed | +0.3 |
+| Speed | +0.42 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +1 |
+| Armor | <span class="awk-v">+10</span> |
+| Fall Resistance | +4 |
+| Toughness | <span class="awk-v">+2</span> |
+| Jump Height | +1.8 |
+| Attack Speed | +0.3 |
+| Speed | +0.42 |
+
+</div>
+
 ## Wolf Heavy Point { #wolf-heavy-point }
 
 ![](../abilities/wolf-heavy-point.png){ .ability-icon } *Active · Transformation*
@@ -96,11 +143,54 @@ Transforms the user into a wolf, which focuses on speed and long jumps.
 
 Transforms the user into a wolf-man hybrid with claws, which focuses on strength.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +8 |
+| Step Height | +1 |
+| Armor | +9 |
+| Fall Resistance | +2 |
+| Max Health | x1.25 |
+| Jump Height | +0.8 |
+| Speed | +0.1 |
+| Knockback Resistance | +0.3 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +1 |
+| Armor | <span class="awk-v">+13.5</span> |
+| Fall Resistance | +2 |
+| Max Health | <span class="awk-v">x1.41</span> |
+| Toughness | <span class="awk-v">+2</span> |
+| Jump Height | +0.8 |
+| Speed | +0.1 |
+| Knockback Resistance | +0.3 |
+
+</div>
+
 ## Kamitsuki { #kamitsuki }
 
 ![](../abilities/kamitsuki.png){ .ability-icon } *Active*
 
 The user jumps at the target and bites it, making it bleed. The whole wolf bites harder.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -110,11 +200,27 @@ The user jumps at the target and bites it, making it bleed. The whole wolf bites
 | Damage | 9 |
 | Damage in the Wolf Form | 12 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 6 s |
+| Damage | <span class="awk-v">9 (+4.5)</span> |
+| Damage in the Wolf Form | <span class="awk-v">12 (+6)</span> |
+
+</div>
+
 ## Shippu { #shippu }
 
 ![](../abilities/shippu.png){ .ability-icon } *Active*
 
 While in the wolf form, the user runs at full speed knocking down all enemies in their path.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -122,6 +228,19 @@ While in the wolf form, the user runs at full speed knocking down all enemies in
 | Haki | Hardening |
 | Cooldown | 8 s |
 | Damage | 9 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Physical |
+| Haki | Hardening |
+| Cooldown | 8 s |
+| Damage | <span class="awk-v">9 (+4.5)</span> |
+
+</div>
 
 ## Toboe { #toboe }
 
@@ -166,6 +285,8 @@ While in a wolf form, the user can see in the dark. During the night they are al
 
 While in the hybrid form, the user joins both hands and stabs the enemy in front of them with all 10 clawed fingers at once.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -173,11 +294,26 @@ While in the hybrid form, the user joins both hands and stabs the enemy in front
 | Cooldown | 8 s |
 | Damage | 9 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 8 s |
+| Damage | <span class="awk-v">9 (+4.5)</span> |
+
+</div>
+
 ## Gekko Jusshigan { #gekko-jusshigan }
 
 ![](../abilities/gekko-jusshigan.png){ .ability-icon } *Active*
 
 While in the hybrid form, the user springs up off the air and plunges onto the target, stabbing it with all 10 claws. Deals more damage during the night.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -187,23 +323,57 @@ While in the hybrid form, the user springs up off the air and plunges onto the t
 | Damage | 18 |
 | Damage at Night | x1.3 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 15 s |
+| Damage | <span class="awk-v">18 (+9)</span> |
+| Damage at Night | x1.3 |
+
+</div>
+
 ## Rankyaku: Koro { #rankyaku-koro }
 
 ![](../abilities/rankyaku-koro.png){ .ability-icon } *Active*
 
 ![Rankyaku: Koro](../objects/rankyaku-koro.png){ .form-picture }
 
-While in the hybrid form, the user kicks a blade of air that skips across the ground towards the target. In the alternate mode, Lupus Fall, they kick four wolves of air that burst on what they hit.
+While in the hybrid form, the user kicks a blade of air that skips across the ground towards the target.
 
-| Stat | Value |
-|---|---|
-| Damage type | Slash, Projectile |
-| Element | Wind |
-| Haki | Imbuing |
-| Cooldown | 7 s |
-| Damage | 12 |
-| Lupus Fall Damage | 20 |
-| Lupus Fall Cooldown | 12 s |
+The **Alt key** picks: **Koro** or **Lupus Fall**
+
+**Lupus Fall**: While in the hybrid form, the user kicks four wolves of air that burst on what they hit.
+
+<div class="awk-n" markdown>
+
+| Stat | Koro | Lupus Fall |
+|---|---|---|
+| Damage type | Slash, Projectile | Slash, Projectile |
+| Element | Wind | Wind |
+| Haki | Imbuing | Imbuing |
+| Cooldown | 7 s | 12 s |
+| Damage | 12 | — |
+| Lupus Fall Damage | — | 20 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Koro | Lupus Fall |
+|---|---|---|
+| Damage type | Slash, Projectile | Slash, Projectile |
+| Element | Wind | Wind |
+| Haki | Imbuing | Imbuing |
+| Cooldown | 7 s | 12 s |
+| Damage | <span class="awk-v">12 (+6)</span> | — |
+| Lupus Fall Damage | — | <span class="awk-v">20 (+10)</span> |
+
+</div>
 
 ## Tekkai Kenpo: Roga no Kamae { #tekkai-kenpo-roga-no-kamae }
 
@@ -222,24 +392,47 @@ While in the hybrid form, the user hardens their body like iron, taking less dam
 
 ![](../abilities/tekkai-kenpo.png){ .ability-icon } *Active*
 
-While in the hybrid form, the user punches the enemy in front of them in the stomach with an iron fist, leaving them winded. In the alternate mode, Matenro, they drop onto their hands and kick the enemy up into the air.
+While in the hybrid form, the user punches the enemy in front of them in the stomach with an iron fist, leaving them winded.
 
-| Stat | Value |
-|---|---|
-| Damage type | Physical |
-| Haki | Hardening |
-| Cooldown | 8 s |
-| Damage | 10 |
-| Target Winded | 2 s |
-| Matenro Damage | 8 |
-| Matenro Cooldown | 10 s |
-| Matenro Cast | 0.6 s |
+The **Alt key** picks: **Don Poro** or **Matenro**
+
+**Matenro**: While in the hybrid form, the user drops onto their hands and kicks the enemy in front of them up into the air.
+
+<div class="awk-n" markdown>
+
+| Stat | Don Poro | Matenro |
+|---|---|---|
+| Damage type | Physical | Physical |
+| Haki | Hardening | Hardening |
+| Cooldown | 8 s | 10 s |
+| Damage | 10 | — |
+| Target Winded | 2 s | — |
+| Matenro Cast | — | 0.6 s |
+| Matenro Damage | — | 8 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Don Poro | Matenro |
+|---|---|---|
+| Damage type | Physical | Physical |
+| Haki | Hardening | Hardening |
+| Cooldown | 8 s | 10 s |
+| Damage | <span class="awk-v">10 (+5)</span> | — |
+| Target Winded | 2 s | — |
+| Matenro Cast | — | 0.6 s |
+| Matenro Damage | — | <span class="awk-v">8 (+4)</span> |
+
+</div>
 
 ## Rokaru Area Network { #rokaru-area-network }
 
 ![](../abilities/rokaru-area-network.png){ .ability-icon } *Active*
 
 While in the hybrid form, the user rushes at the enemy in sight with Soru and slashes them with both hands so fast they seem to have many.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -248,3 +441,17 @@ While in the hybrid form, the user rushes at the enemy in sight with Soru and sl
 | Cooldown | 10 s |
 | Damage | 12 |
 | Slashes | 8 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 10 s |
+| Damage | <span class="awk-v">12 (+6)</span> |
+| Slashes | 8 |
+
+</div>

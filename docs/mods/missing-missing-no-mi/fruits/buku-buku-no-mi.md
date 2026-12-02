@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Buku Buku no Mi
 
 ![](../fruit-icons/buku-buku-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Book |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 8: 7 active, 1 passive (1 hidden, not in the ability menu) |
 | **Effects applied** | ![](../effect-icons/shut-in-a-book.png){ .effect-mini }[Shut in a Book](../effects.md#effect-shut-in-a-book), ![](../effect-icons/world-of-books.png){ .effect-mini }[World of Books](../effects.md#effect-world-of-books) |
 
@@ -60,6 +67,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Cutting Page { #buku-page }
 
@@ -69,14 +77,29 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 The user throws a torn page as sharp as a blade where they look. It cuts the first enemy in its way and makes it bleed
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile |
 | Haki | Special |
 | Cooldown | 6 s |
-| Charge | 0 s |
 | Range | 78 blocks (line) |
 | Damage | 11.4 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile |
+| Haki | Special |
+| Cooldown | 6 s |
+| Range | 78 blocks (line) |
+| Damage | <span class="awk-v">11.4 (+5.7)</span> |
+
+</div>
 
 ## Book Barrage { #buku-barrage }
 
@@ -112,14 +135,31 @@ The books come in four covers, a book drawn at random each time (the buttons of 
 
 The user throws a volley of heavy books where they are looking
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Projectile |
 | Haki | Special |
 | Cooldown | 10 s |
-| Charge | 0 s |
 | Range | 66 blocks (line) |
 | Damage | 24 |
+| Repeater | 8 projectiles |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Projectile |
+| Haki | Special |
+| Cooldown | 10 s |
+| Range | 66 blocks (line) |
+| Damage | <span class="awk-v">24 (+12)</span> |
+| Repeater | 8 projectiles |
+
+</div>
 
 ## Book Wall { #buku-wall }
 
@@ -131,7 +171,6 @@ Great books stand in a row in front of the user and stop enemies and projectiles
 
 | Stat | Value |
 |---|---|
-| Charge | 0 s |
 | Cooldown | 20 s |
 | Hold | 8 s |
 
@@ -145,7 +184,6 @@ Using it again throws them all back where the user looks. If the book closes by 
 
 | Stat | Value |
 |---|---|
-| Charge | 0 s |
 | Cooldown | 12 s |
 | Hold | 5 s |
 
@@ -159,7 +197,6 @@ A book floats under the feet of the user and carries them. The user can fly unti
 
 | Stat | Value |
 |---|---|
-| Charge | 0 s |
 | Cooldown | 5 s |
 | Hold | ∞ s |
 
@@ -175,7 +212,6 @@ The book closes when the user is hit or uses the ability again
 
 | Stat | Value |
 |---|---|
-| Charge | 0 s |
 | Cooldown | 20 s |
 | Hold | 10 s |
 | Range | 16 blocks (line) |
@@ -190,14 +226,13 @@ The user shuts the creature they look at inside a book from their bag. The creat
 
 A player is shut in for 4 seconds and nothing touches them. Hitting the book lets them out sooner, and burning it does too but they come out burning
 
-The mode key switches to Bookmark, where the user goes into a book of their own for up to 4 seconds and nothing touches them. Using it again lets them out
+With the **Alt key** it is **Bookmark**: the user goes into a book of their own for up to 4 seconds and nothing touches them. Using it again lets them out
 
-| Stat | Value |
-|---|---|
-| Cooldown | 20 s |
-| Charge | 0 s |
-| Range | 6 blocks (line) |
-| Hold | 4 s |
+| Stat | Imprison | Bookmark |
+|---|---|---|
+| Cooldown | 20 s | 20 s |
+| Range | 6 blocks (line) | — |
+| Hold | 4 s | 4 s |
 
 ## Book Flight { #buku-flight }
 

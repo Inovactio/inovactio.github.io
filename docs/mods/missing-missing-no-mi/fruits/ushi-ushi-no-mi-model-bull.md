@@ -1,0 +1,288 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
+# Ushi Ushi no Mi, Model: Bull
+
+![](../fruit-icons/ushi-ushi-no-mi-model-bull.png){ .mod-icon }
+
+| | |
+|---|---|
+| **Type** | Zoan |
+| **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
+| **Abilities** | 9: 9 active, 0 passive |
+| **Transformations** | [Bull Heavy Point](#bull-heavy-point), [Bull Walk Point](#bull-walk-point) |
+
+Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
+
+!!! note "About the values"
+    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
+
+## Bull Heavy Point { #bull-heavy-point }
+
+![](../abilities/bull-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+Transforms the user into a Holstein bull-man who keeps the use of his hands.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +9 |
+| Step Height | +1 |
+| Armor | +15 |
+| Toughness | +4 |
+| Max Health | +14 |
+| Speed | +0.1 |
+| Knockback Resistance | +0.5 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +1 |
+| Armor | <span class="awk-v">+22.5</span> |
+| Toughness | <span class="awk-v">+6</span> |
+| Max Health | <span class="awk-v">+21</span> |
+| Speed | +0.1 |
+| Knockback Resistance | +0.5 |
+
+</div>
+
+## Bull Walk Point { #bull-walk-point }
+
+![](../abilities/bull-walk-point.png){ .ability-icon } *Active · Transformation*
+
+Transforms the user into a Holstein bull, heavy and hard to stop.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +12 |
+| Step Height | +1 |
+| Armor | +18 |
+| Toughness | +10 |
+| Max Health | +26 |
+| Jump Height | +0.5 |
+| Speed | +0.28 |
+| Knockback Resistance | +1 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+18</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +1 |
+| Armor | <span class="awk-v">+27</span> |
+| Toughness | <span class="awk-v">+15</span> |
+| Max Health | <span class="awk-v">+39</span> |
+| Jump Height | +0.5 |
+| Speed | +0.28 |
+| Knockback Resistance | +1 |
+
+</div>
+
+## Joined Fists { #bull-joined-fists }
+
+![](../abilities/bull-joined-fists.png){ .ability-icon } *Active*
+
+While a bull-man, the user raises both fists joined over the head and brings them down on the enemy in front, stunning it for a moment.
+
+<div class="awk-n" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 10 s |
+| Damage | 24 |
+| Range | 3 blocks (line) |
+| Stun | 1  seconds |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 10 s |
+| Damage | <span class="awk-v">24 (+12)</span> |
+| Range | 3 blocks (line) |
+| Stun | 1  seconds |
+
+</div>
+
+## Sudden Rush { #bull-sudden-rush }
+
+![](../abilities/bull-sudden-rush.png){ .ability-icon } *Active*
+
+The user crouches and lunges forward low and fast. The first enemy in the way gets hit and thrown back, and the rush stops there.
+
+<div class="awk-n" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 12 s |
+| Damage | 20 |
+| Range | 12 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 12 s |
+| Damage | <span class="awk-v">20 (+10)</span> |
+| Range | 12 blocks (line) |
+
+</div>
+
+## Horn Charge { #bull-horn-charge }
+
+![](../abilities/bull-horn-charge.png){ .ability-icon } *Active*
+
+The user lowers the head and charges horns first. The first enemy met is gored and tossed up into the air.
+
+<div class="awk-n" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 15 s |
+| Damage | 22 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 15 s |
+| Damage | <span class="awk-v">22 (+11)</span> |
+
+</div>
+
+## Chokehold { #bull-chokehold }
+
+![](../abilities/bull-chokehold.png){ .ability-icon } *Active*
+
+While a bull-man, the user grabs the enemy in front by the throat, lifts it and chokes it for a few seconds before throwing it aside.
+
+<div class="awk-n" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 18 s |
+| Damage | 4 |
+| Range | 3 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 18 s |
+| Damage | <span class="awk-v">4 (+2)</span> |
+| Range | 3 blocks (line) |
+
+</div>
+
+## Hoof Stomp { #bull-hoof-stomp }
+
+![](../abilities/bull-hoof-stomp.png){ .ability-icon } *Active*
+
+The user stamps the ground with a hoof. Enemies around get hurt and slowed.
+
+<div class="awk-n" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 14 s |
+| Damage | 19 |
+| Range | 5 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 14 s |
+| Damage | <span class="awk-v">19 (+9.5)</span> |
+| Range | 5 blocks (area) |
+
+</div>
+
+## Bellow { #bull-bellow }
+
+![](../abilities/bull-bellow.png){ .ability-icon } *Active*
+
+The user throws the head up and bellows. Enemies around are weakened and slowed for a few seconds.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 25 s |
+| Range | 10 blocks (area) |
+| Weakness and Slowness | 5  seconds |
+
+## Scent { #bull-scent }
+
+![](../abilities/bull-scent.png){ .ability-icon } *Active*
+
+The user sniffs the air and smells out every living being nearby, shown through walls for a few seconds.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 30 s |
+| Range | 30 blocks (area) |
+| Beings Shown | 10  seconds |

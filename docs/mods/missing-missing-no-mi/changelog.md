@@ -2,6 +2,43 @@
 
 Every Missing Missing no Mi release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all).
 
+## 9.0.0 { #v9-0-0 }
+
+<small>Released 2026-12-06 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/TO-FILL-FILE-ID)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>24 new fruits, and awakenings.</strong> Twenty-four Devil Fruits join the addon, from the manga and the films. Twenty-seven
+fruits get an awakening of their own: awakening techniques, and base techniques that grow stronger once the fruit is
+awakened. Many Zoan forms, summons and objects are redrawn in big Minecraft-style blocks.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib TO-FILL</strong> or newer.
+Client and server.</p>
+<hr />
+<h2>New fruits</h2>
+<ul>
+<li>Paramecia: <strong>Raki Raki</strong>, <strong>Aro Aro</strong>, <strong>Jara Jara</strong>, <strong>Oshi Oshi</strong>, <strong>Nori Nori</strong>, <strong>Tsutsu Tsutsu</strong>, <strong>Iku Iku</strong>,
+  <strong>Iba Iba</strong> and <strong>Bijo Bijo no Mi</strong>.</li>
+<li>Zoan: <strong>Ushi Ushi no Mi, Model: Bull</strong>, <strong>Rako Rako no Mi</strong>, <strong>Kumo Kumo no Mi</strong> (Onigumo), <strong>Inu Inu no Mi, Model:
+  Chihuahua</strong>, <strong>Model: Hound</strong>, <strong>Mushi Mushi no Mi, Model: Caterpillar</strong>, <strong>Batto Batto no Mi</strong>, <strong>Yutai Yutai no Mi,
+  Model: Koala</strong> and <strong>Uma Uma no Mi, Model: Zebra</strong>.</li>
+<li>Mythical Zoan: <strong>Risu Risu no Mi, Model: Ratatoskr</strong>, <strong>Inu Inu no Mi, Model: Cerberus</strong>, <strong>Ryu Ryu no Mi, Model:
+  Kirin</strong>, <strong>Tori Tori no Mi, Model: Nue</strong>, <strong>Ryu Ryu no Mi, Model: Nidhoggr</strong> and <strong>Saru Saru no Mi, Model: Shojo</strong>.</li>
+</ul>
+<h2>Awakenings</h2>
+<p>With the base mod's "Enable Awakenings" server option on, an awakened fruit's Devil Fruit techniques hit half again as
+hard. These fruits also get awakening techniques, and their base techniques improve: Aro Aro, Ato Ato, Buki Buki, Fude
+Fude, Fuku Fuku, Giro Giro, Guru Guru, Hira Hira, Hobi Hobi, Iba Iba, Ishi Ishi, Jake Jake, Kuri Kuri, Mochi Mochi, Nui
+Nui, Pamu Pamu, Ton Ton, Toshi Toshi, Tsutsu Tsutsu and Uta Uta, and the Cerberus, Hound, Jackal, Caterpillar,
+Kabutomushi, Suzumebachi and Nue. Awakened Zoan forms show smoke and one exaggerated trait.</p>
+<h2>Reworked</h2>
+<ul>
+<li>Zoan hybrids and full forms in vanilla-style blocks; the Seiryu dragon, the Fuwa lion, the Hoya genie, Big Father, the
+  Soru homies, the Hobi toys, the Fude drawings, the Giro whales and Uta World in big Minecraft-style blocks.</li>
+<li>The Nomi Nomi cuts off its brain into Punk Records and makes satellites.</li>
+<li>Many fixes from the verification passes (holds, grapples, summons on servers, techniques that go on while another is
+  used).</li>
+</ul>
+</div>
+
 ## 8.1.0 { #v8-1-0 }
 
 <small>Released 2026-11-18 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/9687839)</small>

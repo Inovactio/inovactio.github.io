@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Mato Mato no Mi
 
 ![](../fruit-icons/mato-mato-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Target |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 5: 5 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/marked.png){ .effect-mini }[Marked](../effects.md#effect-marked) |
 
@@ -15,6 +22,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Mato Tsuke { #mato-tsuke }
 
@@ -22,14 +30,16 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 Applies ![](../effect-icons/marked.png){ .effect-mini }[Marked](../effects.md#effect-marked)
 
-The user touches the one they look at with their hand and marks them. Each hand holds one mark until it touches someone else with this ability, the right hand and the left hand each have their own mark. Everything the fruit throws flies to the mark of the hand in use
+The user touches the one they look at with their hand and marks them. Each hand holds one mark until it touches someone else with this ability. Everything the fruit throws flies to the mark of the hand in use
 
 The user sees where each mark is, from anywhere in the same world. A mark on a player lasts 10 minutes
 
-| Stat | Value |
-|---|---|
-| Cooldown | 2 s |
-| Range | 3 blocks (line) |
+With the **Alt key** it is **Left Hand**
+
+| Stat | Right Hand | Left Hand |
+|---|---|---|
+| Cooldown | 2 s | 2 s |
+| Range | 3 blocks (line) | 3 blocks (line) |
 
 ## Mato Nage { #mato-nage }
 
@@ -56,6 +66,8 @@ Applies ![](../effect-icons/marked.png){ .effect-mini }[Marked](../effects.md#ef
 
 The user touches a creature next to them and it flies at the mark of the hand in use. Both get hurt when it lands, harder the farther it flew. A wall on the way stops it. Players and bosses can't be thrown
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
@@ -64,6 +76,21 @@ The user touches a creature next to them and it flies at the mark of the hand in
 | ability.inomissing.stat.name.mato_touch_reach | 3 blocks |
 | Range | 64 blocks (line) |
 | Damage | 6 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 15 s |
+| ability.inomissing.stat.name.mato_touch_reach | 3 blocks |
+| Range | 64 blocks (line) |
+| Damage | <span class="awk-v">6 (+3)</span> |
+
+</div>
 
 ## Tobi Nori { #mato-tobi-nori }
 
@@ -89,6 +116,8 @@ The user lays both hands on the ground and a large mass of it breaks off in fron
 
 The hole closes after a while. A heavy blow to the user makes the mass fall
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
@@ -97,3 +126,18 @@ The hole closes after a while. A heavy blow to the user makes the mass fall
 | Charge | 2 s |
 | Range | 64 blocks (line) |
 | Damage | 20 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 90 s |
+| Charge | 2 s |
+| Range | 64 blocks (line) |
+| Damage | <span class="awk-v">20 (+10)</span> |
+
+</div>

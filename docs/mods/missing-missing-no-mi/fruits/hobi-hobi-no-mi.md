@@ -1,3 +1,11 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+  - "Omocha no Kuni"
+---
+
 # Hobi Hobi no Mi
 
 ![](../fruit-icons/hobi-hobi-no-mi.png){ .mod-icon }
@@ -7,8 +15,8 @@
 | **Type** | Paramecia |
 | **Theme** | Toys |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
-| **Abilities** | 7: 6 active, 1 passive |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
+| **Abilities** | 8: 7 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/toy.png){ .effect-mini }[Toy](../effects.md#effect-toy) |
 
 In 3D: drag to turn, scroll or pinch to zoom.
@@ -56,6 +64,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Omocha { #omocha }
 
@@ -67,23 +76,42 @@ Applies ![](../effect-icons/toy.png){ .effect-mini }[Toy](../effects.md#effect-t
 
 The next touch of the user's bare hand turns the target into a toy for as long as the curse lasts. A new toy only defends itself until Keiyaku is used on it.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 15 s |
+| Hold | 10 s |
+
 ## Keiyaku { #keiyaku }
 
 ![](../abilities/keiyaku.png){ .ability-icon } *Active*
 
 Makes a contract with a toy the user made. A creature then follows and fights for the user, and a player can no longer attack the user.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 1 s |
-| Charge | under 1 s |
 | Range | 10 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Range | <span class="awk-v">24 blocks (line)</span> |
+
+</div>
 
 ## Little Black Bears { #little-black-bears }
 
 ![](../abilities/little-black-bears.png){ .ability-icon } *Active*
 
 ![Little Black Bears](../objects/little-black-bears.png){ .form-picture }
+
+<div class="awk-n" markdown>
 
 The user dashes around touching up to 8 nearby creatures and turns them into small black teddy bears, already under contract.
 
@@ -93,6 +121,20 @@ The user dashes around touching up to 8 nearby creatures and turns them into sma
 | Charge | 1 s |
 | Range | 6 blocks (area) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+The user dashes around touching up to 12 nearby creatures and turns them into small black teddy bears, already under contract.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 45 s |
+| Charge | <span class="awk-v">1.2 s</span> |
+| Range | <span class="awk-v">9 blocks (area)</span> |
+
+</div>
+
 ## Atamawari Ningyo { #atamawari-ningyo }
 
 ![](../abilities/atamawari-ningyo.png){ .ability-icon } *Active*
@@ -101,18 +143,41 @@ The user dashes around touching up to 8 nearby creatures and turns them into sma
 
 Builds 8 of the user's toys under contract into a giant nutcracker that fights for the user. When its time is up or it is destroyed, it comes apart into the same toys.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 120 s |
-| Charge | under 1 s |
 | Hold | 60 s |
 | Range | 16 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 120 s |
+| Hold | <span class="awk-v">120 s</span> |
+| Range | 16 blocks (area) |
+
+</div>
 
 ## Noroi { #noroi }
 
 ![](../abilities/noroi.png){ .ability-icon } *Passive*
 
+<div class="awk-n" markdown>
+
 The fruit keeps the user as a child, smaller and weaker. All the toys are turned back if the user dies, is knocked out, loses their powers or leaves.
+
+</div>
+
+<div class="awk-a" markdown>
+
+The fruit keeps the user as a child, smaller and weaker. All the toys are turned back if the user dies, is knocked out, loses their powers or leaves. Toys under contract have 50% more health and damage.
+
+</div>
 
 ## Zettai Meirei { #zettai-meirei }
 
@@ -123,7 +188,6 @@ Gives an absolute order to every toy under contract near the user. For 10 second
 | Stat | Value |
 |---|---|
 | Cooldown | 30 s |
-| Charge | under 1 s |
 | Hold | 10 s |
 | Range | 24 blocks (area) |
 | Toys' Damage | x1.5 |
@@ -134,8 +198,41 @@ Gives an absolute order to every toy under contract near the user. For 10 second
 
 The user turns the toy they are looking at back into what it was. The other toys stay toys.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 5 s |
-| Charge | under 1 s |
 | Range | 10 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 5 s |
+| Range | <span class="awk-v">24 blocks (line)</span> |
+
+</div>
+
+<div class="awk-only" markdown>
+
+## Omocha no Kuni { #omocha-no-kuni }
+
+![](../abilities/omocha-no-kuni.png){ .ability-icon } *Active · Awakening*
+
+Applies ![](../effect-icons/toy.png){ .effect-mini }[Toy](../effects.md#effect-toy)
+
+Awakened. Makes a land of toys around the user. Enemies who stay in it too long become toys: creatures until some time after it ends, unless Keiyaku is used on them, and players until it ends. Bosses only become weaker. Use the ability again to stop it.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 60 s |
+| Hold | 20 s |
+| Range | 24 blocks (area) |
+| Creatures Turned After | 5 s |
+| Players Turned After | 10 s |
+| Creatures Back After The End | 30 s |
+
+</div>

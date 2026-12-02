@@ -7,7 +7,7 @@
 | **Type** | Paramecia |
 | **Theme** | Warp |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 8: 8 active, 0 passive |
 
 <!-- animations -->
@@ -76,7 +76,6 @@ The user touches the enemy in front of them and warps it to where they look. In 
 | Stat | Value |
 |---|---|
 | Cooldown | 12 s |
-| Charge | 0 s |
 | Range | 24 blocks (line) |
 | Touch | 3  blocks |
 
@@ -91,7 +90,6 @@ A player must be crouching to be taken
 | Stat | Value |
 |---|---|
 | Cooldown | 30 s |
-| Charge | 0 s |
 | Range | 40 blocks (line) |
 | Takes Allies Within | 5  blocks |
 
@@ -106,7 +104,6 @@ A player must be crouching to be caught
 | Stat | Value |
 |---|---|
 | Cooldown | 20 s |
-| Charge | 0 s |
 | Range | 64 blocks (line) |
 
 ## Warp Shot { #wapu-warp-shot }
@@ -117,7 +114,6 @@ For a while every projectile the user fires vanishes and comes out behind the en
 
 | Stat | Value |
 |---|---|
-| Charge | 0 s |
 | Cooldown | 30 s |
 | Hold | 10 s |
 | Range | 64 blocks (line) |
@@ -130,7 +126,6 @@ For a moment the user is on guard. The first hit or shot that comes misses them 
 
 | Stat | Value |
 |---|---|
-| Charge | 0 s |
 | Cooldown | 20 s |
 | Hold | 5 s |
 | Behind the Attacker | 3  blocks |
@@ -159,6 +154,5 @@ Their own pets and crouching allies stay. Bosses are too strong for it
 | Stat | Value |
 |---|---|
 | Cooldown | 20 s |
-| Charge | 0 s |
 | Sent | 4–8  blocks |
 | Range | 6 blocks (area) |

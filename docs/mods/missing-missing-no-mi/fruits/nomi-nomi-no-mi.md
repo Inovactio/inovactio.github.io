@@ -7,8 +7,8 @@
 | **Type** | Paramecia |
 | **Theme** | Brain |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **2.16%**, iron **0.108%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
-| **Abilities** | 8: 6 active, 2 passive |
+| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Abilities** | 10: 8 active, 2 passive |
 
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -19,7 +19,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 ![](../abilities/nomi-knowledge.png){ .ability-icon } *Passive*
 
-The user's brain grows as they study the world, up to 300 knowledge, and never forgets. Sampling a Zoan, pricking an animal, analysing a creature or a Devil Fruit, entering a new biome, seeing or taking a technique, making SMILEs, grafting traits and infusing weapons teach them. The first time teaches most, each repeat half as much, down to nothing: a Zoan sampled gives 40, then 20, 10, 5... A Devil Fruit analysed on its user gives 10, a biome entered for the first time 3, a technique seen within 16 blocks or taken 2 (not the user's own), a trait grafted 15. At 100 they can make SMILEs and graft traits, and at 300 they can make a weapon eat a Zoan fruit and graft the rarest traits.
+The user's brain grows as they study the world, up to 300 knowledge, and never forgets. Sampling a Zoan, pricking an animal, analysing a creature or a Devil Fruit, entering a new biome, seeing or taking a technique, making SMILEs, grafting traits and infusing weapons teach them. The first time teaches most, each repeat half as much, down to nothing. At 100 they can make SMILEs and graft traits, and at 300 they can make a weapon eat a Zoan fruit and graft the rarest traits.
 
 ## Perfect Memory { #nomi-perfect-memory }
 
@@ -70,22 +70,6 @@ A body holds 3 traits stable; each one more takes 10% of max health and 15% of e
 With the **Alt key** it is **Graft Another**: From 100 knowledge, the user grafts the trait selected in a Lineage Factor Sample on the body within reach and uses the sample up: a player who crouches before them or one of their own creatures. The rarest traits need 300 knowledge: the Lunarian traits and those of the warden, the wither skeleton, the enderman, the Wither and the Ender Dragon.
 
 | Stat | Self Graft | Graft Another |
-|---|---|---|
-| Cooldown | 120 s | 120 s |
-| Charge | 3 s | 3 s |
-| Range | — | 3 blocks (line) |
-
-## Lineage Purge { #nomi-lineage-purge }
-
-![](../abilities/nomi-lineage-purge.png){ .ability-icon } *Active*
-
-From 100 knowledge, the user draws their own newest grafted trait back out. It is lost.
-
-No Lineage Factor Sample comes back.
-
-With the **Alt key** it is **Purge Another**: From 100 knowledge, the user draws the newest grafted trait out of the body within reach: a player who crouches before them or one of their own creatures. It is lost.
-
-| Stat | Self Purge | Purge Another |
 |---|---|---|
 | Cooldown | 120 s | 120 s |
 | Charge | 3 s | 3 s |
@@ -159,6 +143,22 @@ One prick of the [Syringe](#nomi-syringe) takes one creature's blood. The Lineag
 
 <!-- /nomi-traits -->
 
+## Lineage Purge { #nomi-lineage-purge }
+
+![](../abilities/nomi-lineage-purge.png){ .ability-icon } *Active*
+
+From 100 knowledge, the user draws their own newest grafted trait back out. It is lost.
+
+No Lineage Factor Sample comes back.
+
+With the **Alt key** it is **Purge Another**: From 100 knowledge, the user draws the newest grafted trait out of the body within reach: a player who crouches before them or one of their own creatures. It is lost.
+
+| Stat | Self Purge | Purge Another |
+|---|---|---|
+| Cooldown | 120 s | 120 s |
+| Charge | 3 s | 3 s |
+| Range | — | 3 blocks (line) |
+
 ## Infusion { #nomi-infusion }
 
 ![](../abilities/nomi-infusion.png){ .ability-icon } *Active*
@@ -169,3 +169,34 @@ From 300 knowledge, with a Zoan fruit in one hand and a weapon or tool in the ot
 |---|---|
 | Cooldown | 120 s |
 | Charge | 3 s |
+
+## Cut the Brain { #nomi-cut-the-brain }
+
+![](../abilities/nomi-cut-the-brain.png){ .ability-icon } *Active*
+
+At 300 knowledge, the user stands still and cuts off their swollen brain for half of their max health, which never kills them. It becomes Punk Records, a block placed in front of them, and an antenna links their head to it. All knowledge is kept. A hit stops them.
+
+If used while crouching and looking at their Punk Records, they take it back as an item only they can place. If it is broken or lost, they can remake it 20 minutes later. If they lose the fruit, it keeps their knowledge until they eat it again.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 10 s |
+| Charge | 5 s |
+
+## Satellites { #nomi-satellites }
+
+![](../abilities/nomi-satellites.png){ .ability-icon } *Active*
+
+The user calls the satellites made at their Punk Records, which follow them and take the orders of Command. Used again, they go back to it. They mend by themselves, and a destroyed one is back after 10 minutes.
+
+Atlas strikes whoever the user fights, and its Mighty Punch throws them far away. It gets tougher and stronger with the user's Doriki.
+
+Lilith keeps her distance and shoots bubbles of sea water, which slow Devil Fruit users. Shaka never strikes. He analyses what is near and marks whoever the user fights, whom the user and their satellites hurt more.
+
+Pythagoras heals the most hurt of the user and their allies, then of their satellites and creatures, unless it was struck in the last 3 seconds. Edison repairs what the user and their allies wear and hold when they were not struck in the last 5 seconds, and the others' destroyed bodies are back after 5 minutes. Neither ever strikes.
+
+York carries a bag of 27 slots for the user, 36 at 3000 Doriki, 45 at 6000 and 54 at 10000, which only they open, by touching her or at Punk Records. If touched while crouching, she takes what lies around her, or stops. The bag spills where Punk Records is broken.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 10 s |

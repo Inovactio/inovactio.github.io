@@ -17,13 +17,13 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **8.1.0** |
+| Version documented | **9.0.0** |
 | Mod id | `inomissing` |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [8.1.0](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/9687839) · [changelog](changelog.md) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [9.0.0](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/TO-FILL-FILE-ID) · [changelog](changelog.md) |
 
 ## What it adds
 
-**100 Devil Fruits**: 65 Paramecia, 6 Logia and 29 Zoan (5 of them ancient, 8 mythical), with their abilities, transformations, summoned creatures and status effects.
+**124 Devil Fruits**: 74 Paramecia, 6 Logia and 44 Zoan (5 of them ancient, 14 mythical), with their abilities, transformations, summoned creatures and status effects.
 
 The fruits behave like the base mod's own:
 
@@ -32,6 +32,12 @@ The fruits behave like the base mod's own:
 - they appear in the base mod's **Devil Fruits** creative tab.
 
 Nothing here replaces or rebalances the base mod, and a fruit Mine Mine no Mi has itself is never added twice.
+
+## Awakenings { #awakenings }
+
+With the base mod's **Enable Awakenings** server option on (off by default), an awakened fruit gets more out of its kit. Every Devil Fruit technique of the awakened fruit hits half again as hard (AkumaLib's `awakenedDamage`, x1.5). Many fruits also get **awakening techniques** of their own, or base techniques and forms that grow stronger. The Zoans get an awakened look, with smoke and one exaggerated trait.
+
+On a fruit page, the **Normal / Awakened** switch under the title shows the values of the awakened fruit and its awakening techniques. The choice is kept from page to page. The [all abilities](all-abilities.md) table lists what the awakening changes in its **When awakened** column.
 
 ## NPCs with these fruits
 
@@ -58,7 +64,7 @@ Mine Mine no Mi's **captains, notorious NPCs and troops** can draw every fruit o
 | Minecraft | 1.20.1 |
 | Forge | 47.4.2 or later (an older Forge crashes when a chest is opened) |
 | [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | 0.11.6 |
-| [AkumaLib](../../akumalib/index.md) | **6.8.1 or later** |
+| [AkumaLib](../../akumalib/index.md) | **TO-FILL-AKUMALIB or later** |
 
 ## Getting started
 
@@ -70,7 +76,7 @@ Mine Mine no Mi's **captains, notorious NPCs and troops** can draw every fruit o
 
 | Page | What you'll find |
 |---|---|
-| **[Fruits](fruits/index.md)** | the 100 fruits, one page each, with every ability's description and values, and the odds of each box |
+| **[Fruits](fruits/index.md)** | the 124 fruits, one page each, with every ability's description and values, and the odds of each box |
 | **[All abilities](all-abilities.md)** | every ability in one table you can sort and filter: cooldown, charge, hold, damage, range |
 | **[Status effects](effects.md)** | the effects the fruits inflict or grant, and what applies each one |
 | **[For addon developers](developers.md)** | make another addon's creatures fight as this addon's Zoans |

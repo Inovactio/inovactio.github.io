@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Hito Hito no Mi, Model: Onyudo
 
 ![](../fruit-icons/hito-hito-no-mi-model-onyudo.png){ .mod-icon }
@@ -6,7 +13,7 @@
 |---|---|
 | **Type** | Mythical Zoan |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **2.16%**, iron **0.108%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 8: 8 active, 0 passive |
 | **Transformations** | [Onyudo Heavy Point](#onyudo-heavy-point), [Onyudo Guard Point](#onyudo-guard-point) |
 | **Effects applied** | [Stomped Flat](../effects.md#effect-stomped-flat) |
@@ -42,6 +49,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Onyudo Heavy Point { #onyudo-heavy-point }
 
@@ -51,6 +59,50 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into an onyudo hybrid, a tall and strong warrior monk with a long reach.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +11 |
+| Step Height | +1 |
+| Armor | +14 |
+| Fall Resistance | +6 |
+| Toughness | +4 |
+| Entity Reach | +2 |
+| Max Health | +20 |
+| Speed | +0.04 |
+| Block Reach | +2 |
+| Knockback Resistance | +0.5 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+16.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +1 |
+| Armor | <span class="awk-v">+21</span> |
+| Fall Resistance | +6 |
+| Toughness | <span class="awk-v">+6</span> |
+| Entity Reach | +2 |
+| Max Health | <span class="awk-v">+30</span> |
+| Speed | +0.04 |
+| Block Reach | +2 |
+| Knockback Resistance | +0.5 |
+
+</div>
+
 ## Onyudo Guard Point { #onyudo-guard-point }
 
 ![](../abilities/onyudo-guard-point.png){ .ability-icon } *Active · Transformation*
@@ -59,11 +111,59 @@ Transforms the user into an onyudo hybrid, a tall and strong warrior monk with a
 
 Transforms the user into an onyudo, a giant warrior monk as tall as 8 blocks, very strong, fast for its size and with a very long reach.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +15 |
+| Step Height | +2 |
+| Armor | +20 |
+| Fall Resistance | +10 |
+| Toughness | +8 |
+| Entity Reach | +7 |
+| Max Health | +40 |
+| Attack Speed | <span class="stat-malus">-0.2</span> |
+| Speed | +0.07 |
+| Block Reach | +7 |
+| Knockback Resistance | +1 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+22.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +2 |
+| Armor | <span class="awk-v">+30</span> |
+| Fall Resistance | +10 |
+| Toughness | <span class="awk-v">+12</span> |
+| Entity Reach | +7 |
+| Max Health | <span class="awk-v">+60</span> |
+| Attack Speed | <span class="stat-malus">-0.2</span> |
+| Speed | +0.07 |
+| Block Reach | +7 |
+| Knockback Resistance | +1 |
+
+</div>
+
 ## Great Sweep { #great-sweep }
 
 ![](../abilities/great-sweep.png){ .ability-icon } *Active*
 
 The user sweeps what they are holding in a wide arc in front of them, hitting all the enemies there and sending them away. A better weapon deals more damage
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -73,11 +173,27 @@ The user sweeps what they are holding in a wide arc in front of them, hitting al
 | Damage | 11–26 |
 | Range | 6–11 blocks (area) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 8 s |
+| Damage | <span class="awk-v">11–26 (+5.5–+13)</span> |
+| Range | 6–11 blocks (area) |
+
+</div>
+
 ## Long Thrust { #long-thrust }
 
 ![](../abilities/long-thrust.png){ .ability-icon } *Active*
 
 The user thrusts what they are holding straight ahead with both hands, hitting all the enemies in a long line and pushing them back. A better weapon deals more damage
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -86,6 +202,20 @@ The user thrusts what they are holding straight ahead with both hands, hitting a
 | Cooldown | 9 s |
 | Damage | 14–30 |
 | Range | 8–15 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 9 s |
+| Damage | <span class="awk-v">14–30 (+7–+15)</span> |
+| Range | 8–15 blocks (line) |
+
+</div>
 
 ## Monk's Guard { #monks-guard }
 
@@ -115,6 +245,8 @@ The user stomps the ground, all nearby enemies standing on it are damaged and kn
 
 A target at least twice as small as the user stays pinned to the ground for longer
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -122,6 +254,20 @@ A target at least twice as small as the user stays pinned to the ground for long
 | Cooldown | 11 s |
 | Damage | 12–18 |
 | Range | 5–10 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 11 s |
+| Damage | <span class="awk-v">12–18 (+6–+9)</span> |
+| Range | 5–10 blocks (area) |
+
+</div>
 
 ## Dread Gaze { #dread-gaze }
 
@@ -141,6 +287,8 @@ The user stares down the nearby enemies that are looking at them, weakening and 
 
 While in the giant onyudo form, the user raises what they are holding above their head and brings it down, splitting the ground in a long line in front of them. Enemies on the line take heavy damage and are knocked down. A better weapon deals more damage
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -148,3 +296,17 @@ While in the giant onyudo form, the user raises what they are holding above thei
 | Cooldown | 32 s |
 | Damage | 26–40 |
 | Range | 24 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 32 s |
+| Damage | <span class="awk-v">26–40 (+13–+20)</span> |
+| Range | 24 blocks (line) |
+
+</div>

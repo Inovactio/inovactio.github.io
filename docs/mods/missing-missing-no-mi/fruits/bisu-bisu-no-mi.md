@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Bisu Bisu no Mi
 
 ![](../fruit-icons/bisu-bisu-no-mi.png){ .mod-icon }
@@ -7,7 +14,7 @@
 | **Type** | Paramecia |
 | **Theme** | Biscuit |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 9: 9 active, 0 passive |
 
 In 3D: drag to turn, scroll or pinch to zoom.
@@ -43,6 +50,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Biscuit Hei { #bisu-hei }
 
@@ -72,6 +80,8 @@ In water or rain the biscuit gets soft. A soft soldier takes double damage and a
 
 A pile of hardened biscuit shields falls on the enemy the user looks at. It hurts the enemy and pins them to the ground for a moment.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
@@ -81,6 +91,22 @@ A pile of hardened biscuit shields falls on the enemy the user looks at. It hurt
 | Range | 16 blocks (line) |
 | Pinned For | 3 s |
 | Pinned For, a Player | 2 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 15 s |
+| Damage | <span class="awk-v">14 (+7)</span> |
+| Range | 16 blocks (line) |
+| Pinned For | 3 s |
+| Pinned For, a Player | 2 s |
+
+</div>
 
 ## Biscuit Wall { #bisu-wall }
 
@@ -92,7 +118,6 @@ A wall of hard biscuit rises in front of the user and stops enemies and projecti
 
 | Stat | Value |
 |---|---|
-| Charge | 0 s |
 | Cooldown | 20 s |
 | Hold | 10 s |
 
@@ -121,6 +146,8 @@ In water or rain the armour gets soft and breaks twice as fast.
 
 Inside the biscuit armour the user dashes forward with two spinning swords, hitting every enemy on the way and throwing them aside.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -128,13 +155,28 @@ Inside the biscuit armour the user dashes forward with two spinning swords, hitt
 | Cooldown | 12 s |
 | Damage | 18 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 12 s |
+| Damage | <span class="awk-v">18 (+9)</span> |
+
+</div>
+
 ## Honey Pretzel { #bisu-honey-pretzel }
 
 ![](../abilities/bisu-honey-pretzel.png){ .ability-icon } *Active*
 
-The user leaps at the enemy and thrusts the sword they hold. The blow sends a shock wave that hits every enemy around
+Honey Pretzel, the user leaps at the enemy and thrusts the sword they hold. The blow sends a shock wave that hits every enemy around.
 
-![](../abilities/bisu-crash-pretzel.png){ .effect-mini }With the **Alt key** it is **Crash Pretzel**: the same thrust, stronger, and the point of the sword explodes when it strikes. It does not break blocks
+With the **Alt key** it is **Crash Pretzel**: Crash Pretzel, the same thrust, stronger, and the point of the sword explodes when it strikes. It does not break blocks.
+
+<div class="awk-n" markdown>
 
 | Stat | Honey Pretzel | Crash Pretzel |
 |---|---|---|
@@ -142,7 +184,21 @@ The user leaps at the enemy and thrusts the sword they hold. The blow sends a sh
 | Haki | Imbuing | Imbuing |
 | Cooldown | 12 s | 20 s |
 | Damage | 16 | 22 |
-| Shock Wave Radius | 2.5 blocks | 2.5 blocks |
+| Shock Wave Radius | 2.5 | 2.5 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Honey Pretzel | Crash Pretzel |
+|---|---|---|
+| Damage type | Slash, Physical | Slash, Physical |
+| Haki | Imbuing | Imbuing |
+| Cooldown | 12 s | 20 s |
+| Damage | <span class="awk-v">16 (+8)</span> | <span class="awk-v">22 (+11)</span> |
+| Shock Wave Radius | 2.5 | 2.5 |
+
+</div>
 
 ## Crush Biscuit { #bisu-crush-biscuit }
 
@@ -165,6 +221,8 @@ The sword crumbles if it leaves the hand of the user, in water or under the rain
 
 The user crushes biscuits and throws the hardened crumbs in a fan in front of them, hitting every enemy close ahead.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
@@ -172,6 +230,20 @@ The user crushes biscuits and throws the hardened crumbs in a fan in front of th
 | Cooldown | 12 s |
 | Damage | 12 |
 | Range | 6 blocks (cone) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 12 s |
+| Damage | <span class="awk-v">12 (+6)</span> |
+| Range | 6 blocks (cone) |
+
+</div>
 
 ## Biscuit Rations { #bisu-biscuit-rations }
 

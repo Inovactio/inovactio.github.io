@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Tori Tori no Mi, Model: Falcon
 
 ![](../fruit-icons/tori-tori-no-mi-model-falcon.png){ .mod-icon }
@@ -6,7 +13,7 @@
 |---|---|
 | **Type** | Zoan |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 11: 9 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Falcon Assault Point](#falcon-assault-point), [Falcon Fly Point](#falcon-fly-point) |
 
@@ -39,6 +46,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Falcon Assault Point { #falcon-assault-point }
 
@@ -48,6 +56,50 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Transforms the user into a falcon hybrid, which can fly and still use weapons.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +6 |
+| Step Height | +0.5 |
+| Armor | +5 |
+| Fall Resistance | +500 |
+| Toughness | +2 |
+| Max Health | x1.2 |
+| Jump Height | +1.5 |
+| Attack Speed | +0.2 |
+| Speed | +0.14 |
+| Knockback Resistance | +0.2 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +0.5 |
+| Armor | <span class="awk-v">+9</span> |
+| Fall Resistance | +500 |
+| Toughness | <span class="awk-v">+4</span> |
+| Max Health | <span class="awk-v">x1.32</span> |
+| Jump Height | +1.5 |
+| Attack Speed | +0.2 |
+| Speed | +0.14 |
+| Knockback Resistance | +0.2 |
+
+</div>
+
 ## Falcon Fly Point { #falcon-fly-point }
 
 ![](../abilities/falcon-fly-point.png){ .ability-icon } *Active · Transformation*
@@ -55,6 +107,50 @@ Transforms the user into a falcon hybrid, which can fly and still use weapons.
 ![Falcon Fly Point](../forms/falcon-fly-point.png){ .form-picture }
 
 Transforms the user into a big falcon, which flies fast and can carry another player.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +5 |
+| Step Height | +1 |
+| Armor | +2 |
+| Fall Resistance | +500 |
+| Toughness | +1 |
+| Max Health | x1.1 |
+| Jump Height | +1 |
+| Attack Speed | +0.3 |
+| Speed | +0.28 |
+| Knockback Resistance | +0.1 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+7.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +1 |
+| Armor | <span class="awk-v">+6</span> |
+| Fall Resistance | +500 |
+| Toughness | <span class="awk-v">+3</span> |
+| Max Health | <span class="awk-v">x1.15</span> |
+| Jump Height | +1 |
+| Attack Speed | +0.3 |
+| Speed | +0.28 |
+| Knockback Resistance | +0.1 |
+
+</div>
 
 ## Falcon Flight { #falcon-flight }
 
@@ -79,6 +175,8 @@ Requires Falcon Fly Point to be active.
 
 While in the air, the user dives at the target and slashes it with their talons.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -86,6 +184,20 @@ While in the air, the user dives at the target and slashes it with their talons.
 | Cooldown | 8 s |
 | Damage | 12 |
 | Range | 24 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 8 s |
+| Damage | <span class="awk-v">12 (+6)</span> |
+| Range | 24 blocks (line) |
+
+</div>
 
 ## Tsukami Otoshi { #tsukami-otoshi }
 
@@ -105,6 +217,8 @@ While in the falcon form, the user grabs the enemy under them with their talons 
 
 The user flaps their wings and pushes back all enemies in front of them. Projectiles are sent back too.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Indirect |
@@ -114,11 +228,28 @@ The user flaps their wings and pushes back all enemies in front of them. Project
 | Range | 7 blocks (area) |
 | Damage | 3 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Element | Wind |
+| Haki | Special |
+| Cooldown | 10 s |
+| Range | 7 blocks (area) |
+| Damage | <span class="awk-v">3 (+1.5)</span> |
+
+</div>
+
 ## Kyukoka { #kyukoka }
 
 ![](../abilities/kyukoka.png){ .ability-icon } *Active*
 
 While in the air, the user dives straight down at very high speed, damaging all enemies around the impact and sending them flying. The higher the dive, the bigger the damage.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -128,11 +259,27 @@ While in the air, the user dives straight down at very high speed, damaging all 
 | Damage | 10–20 |
 | Range | 4 blocks (area) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Physical |
+| Haki | Hardening |
+| Cooldown | 15 s |
+| Damage | <span class="awk-v">10–20 (+5–+10)</span> |
+| Range | 4 blocks (area) |
+
+</div>
+
 ## Kagizume { #kagizume }
 
 ![](../abilities/kagizume.png){ .ability-icon } *Active*
 
 While in the hybrid form, the user slashes the enemies in front of them a few times with their talons. The last slash sends them in the air.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -141,6 +288,20 @@ While in the hybrid form, the user slashes the enemies in front of them a few ti
 | Cooldown | 11 s |
 | Damage | 16 |
 | Range | 3 blocks (line) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 11 s |
+| Damage | <span class="awk-v">16 (+8)</span> |
+| Range | 3 blocks (line) |
+
+</div>
 
 ## Hayabusa no Me { #hayabusa-no-me }
 
@@ -162,9 +323,24 @@ The user looks around with the eyes of a falcon. All living beings around them c
 
 The user flaps their wings and throws 4 sharp feathers where they are looking.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile |
 | Haki | Imbuing |
 | Cooldown | 8 s |
 | Damage | 16 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Projectile |
+| Haki | Imbuing |
+| Cooldown | 8 s |
+| Damage | <span class="awk-v">16 (+8)</span> |
+
+</div>

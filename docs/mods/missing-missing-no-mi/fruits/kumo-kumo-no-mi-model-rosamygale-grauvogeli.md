@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Kumo Kumo no Mi, Model: Rosamygale Grauvogeli
 
 ![](../fruit-icons/kumo-kumo-no-mi-model-rosamygale-grauvogeli.png){ .mod-icon }
@@ -6,7 +13,7 @@
 |---|---|
 | **Type** | Ancient Zoan |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
-| **Chance per opening** | iron **1.33%**, wooden **0.067%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 10: 9 active, 1 passive |
 | **Transformations** | [Rosamygale Heavy Point](#rosamygale-heavy-point), [Rosamygale Walk Point](#rosamygale-walk-point) |
 
@@ -39,6 +46,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Rosamygale Heavy Point { #rosamygale-heavy-point }
 
@@ -48,6 +56,52 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Transforms the user into a spider hybrid with 6 black arms and a spider abdomen, which weaves sticky webs. Its punches poison for 4 seconds.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +9 |
+| Step Height | +1 |
+| Armor | +16 |
+| Fall Resistance | +6 |
+| Toughness | +4 |
+| Entity Reach | +1 |
+| Max Health | +15 |
+| Attack Speed | +0.1 |
+| Speed | +0.07 |
+| Block Reach | +1 |
+| Knockback Resistance | +0.4 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Step Height | +1 |
+| Armor | <span class="awk-v">+24</span> |
+| Fall Resistance | +6 |
+| Toughness | <span class="awk-v">+6</span> |
+| Entity Reach | +1 |
+| Max Health | <span class="awk-v">+22.5</span> |
+| Attack Speed | +0.1 |
+| Speed | +0.07 |
+| Block Reach | +1 |
+| Knockback Resistance | +0.4 |
+
+</div>
+
 ## Rosamygale Walk Point { #rosamygale-walk-point }
 
 ![](../abilities/rosamygale-walk-point.png){ .ability-icon } *Active · Transformation*
@@ -55,6 +109,54 @@ Transforms the user into a spider hybrid with 6 black arms and a spider abdomen,
 ![Rosamygale Walk Point](../forms/rosamygale-walk-point.png){ .form-picture }
 
 Transforms the user into a giant spider, which is fast, low to the ground and has a poisonous bite. Its punches poison for 4 seconds.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Hold | ∞ s |
+
+<div class="awk-n" markdown>
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +9 |
+| Step Height | +1 |
+| Armor | +16 |
+| Fall Resistance | +6 |
+| Toughness | +3 |
+| Entity Reach | +1 |
+| Max Health | +15 |
+| Jump Height | +1 |
+| Attack Speed | +0.2 |
+| Speed | +0.21 |
+| Block Reach | +1 |
+| Knockback Resistance | +0.2 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+**Stats (Awakened)**
+
+| Stat | Value |
+|---|---|
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Armor | <span class="awk-v">+24</span> |
+| Fall Resistance | +6 |
+| Entity Reach | +1 |
+| Max Health | <span class="awk-v">+22.5</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Step Height | +1 |
+| Toughness | <span class="awk-v">+5</span> |
+| Attack Speed | +0.2 |
+| Speed | +0.21 |
+| Block Reach | +1 |
+| Knockback Resistance | +0.2 |
+
+</div>
 
 ## Wall Walker { #wall-walker }
 
@@ -66,21 +168,21 @@ Requires Rosamygale Heavy Point or Rosamygale Walk Point to be active.
 
 ## Hard Gum { #hard-gum }
 
-![](../abilities/web-trap.png){ .ability-icon } *Active*
+![](../abilities/hard-gum.png){ .ability-icon } *Active*
 
 While in a spider form, the user lays a hidden web on the ground where they stand, the first one to step on it is held in place and wrapped in sticky web. The trap disappears after 60 seconds
 
-![](../abilities/hard-gum.png){ .effect-mini }With the **Alt key** it is **Hard Gum**: the user throws a mass of sticky web where they are looking, it holds every enemy that walks into it. The web disappears after 40 seconds, burns easily and shatters in the cold
+![](../abilities/hard-gum-alt.png){ .effect-mini }With the **Alt key** it is **Hard Gum**: While in a spider form, the user throws a mass of sticky web where they are looking, it holds every enemy that walks into it. The web disappears after 40 seconds, burns easily and shatters in the cold
 
 | Stat | Web Trap | Hard Gum |
 |---|---|---|
 | Cooldown | 8 s | 12 s |
-| Range |  | 12 blocks (line) |
 | Web Lasts | 60 s | 40 s |
-| Holds For | 4 s |  |
-| Webs Up At Most | 60 |  |
-| Web Width |  | 3 blocks |
-| Web Height |  | 2 blocks |
+| Holds For | 4 s | — |
+| Webs Up At Most | 60 | — |
+| Range | — | 12 blocks (line) |
+| Web Width | — | 3 blocks |
+| Web Height | — | 2 blocks |
 
 ## Marianette { #marianette }
 
@@ -127,6 +229,8 @@ While in a spider form, the user winds a nearby enemy that is already caught in 
 
 While in the full spider form, the user bites the enemy in front of them with their fangs and injects a strong poison for 6 seconds
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -135,11 +239,27 @@ While in the full spider form, the user bites the enemy in front of them with th
 | Damage | 22 |
 | Range | 2.5 blocks (line) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 10 s |
+| Damage | <span class="awk-v">22 (+11)</span> |
+| Range | 2.5 blocks (line) |
+
+</div>
+
 ## Venom Legs { #venom-legs }
 
 ![](../abilities/venom-legs.png){ .ability-icon } *Active*
 
 While in the spider hybrid form, the user strikes the enemies in front of them with all 6 arms at once, the poison on their tips poisons them for 4 seconds
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -149,11 +269,25 @@ While in the spider hybrid form, the user strikes the enemies in front of them w
 | Damage | 22 |
 | Range | 3 blocks (line) |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Hardening |
+| Cooldown | 12 s |
+| Damage | <span class="awk-v">22 (+11)</span> |
+| Range | 3 blocks (line) |
+
+</div>
+
 ## Thread Pull { #thread-pull }
 
 ![](../abilities/thread-pull.png){ .ability-icon } *Active*
 
-While in a spider form, the user throws a thread at the block they are looking at, the thread then pulls them to it. Use the ability again to let go
+While in a spider form, the user throws a thread at the block they are looking at, the thread then pulls them to it and the fall right after does no damage. Use the ability again to let go
 
 | Stat | Value |
 |---|---|

@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Juku Juku no Mi
 
 ![](../fruit-icons/juku-juku-no-mi.png){ .mod-icon }
@@ -7,9 +14,9 @@
 | **Type** | Paramecia |
 | **Theme** | Ripening |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
-| **Chance per opening** | wooden **1.53%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 5: 5 active, 0 passive |
-| **Effects applied** | ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged) |
+| **Effects applied** | ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), [Rotting Gear](../effects.md#effect-rotting-gear) |
 
 <!-- animations -->
 ??? example "Animations"
@@ -28,6 +35,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit.
 
 ## Decaying Touch { #decaying-touch }
 
@@ -60,7 +68,9 @@ The ground the user looks at rots into a pit that goes on deepening for a while.
 
 The ceiling above the enemy the user looks at rots through and falls on whoever is under it. The fallen blocks break where they land.
 
-The harder the ceiling, the longer it takes to rot and the more it hurts. A giant's rubble hits twice as hard
+The harder the ceiling, the longer it takes to rot and the more it hurts.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -68,24 +78,38 @@ The harder the ceiling, the longer it takes to rot and the more it hurts. A gian
 | Range | 16 blocks (line) |
 | Damage a Block, by Hardness | 2–40 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 20 s |
+| Range | 16 blocks (line) |
+| Damage a Block, by Hardness | <span class="awk-v">2–40 (+1–+20)</span> |
+
+</div>
+
 ## Aging Touch { #aging-touch }
 
 ![](../abilities/aging-touch.png){ .ability-icon } *Active*
 
-Applies ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged)
+Applies ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), [Rotting Gear](../effects.md#effect-rotting-gear)
 
-The enemy the user touches grows old. A creature stays old until it dies, a player or a boss for a while. A young animal grows up instead.
+Aging Touch, the enemy the user touches grows old. A creature stays old until it dies, a player or a boss for a while. A young animal grows up instead.
 
-![](../abilities/rot-gear.png){ .effect-mini }With the **Alt key** it is **Rot Gear**: the weapon and the armor of the enemy the user touches rot, and a piece that had too little durability left breaks.
+![](../abilities/rot-gear.png){ .effect-mini }With the **Alt key** it is **Rot Gear**: Rot Gear, the weapon and the armor of the enemy the user touches rot, and a piece that had too little durability left breaks.
 
 | Stat | Aging Touch | Rot Gear |
 |---|---|---|
 | Cooldown | 15 s | 15 s |
 | Range | 4.5 blocks (line) | 4.5 blocks (line) |
-| Speed of the Aged | <span class="stat-malus">-33 %</span> | |
-| Damage of the Aged | <span class="stat-malus">-40 %</span> | |
-| Old Age on Players | 90 s | |
-| Durability Lost | | <span class="stat-malus">-34 %</span> |
+| Speed of the Aged | -33 % | — |
+| Damage of the Aged | -40 % | — |
+| Health of the Aged | -25 % | — |
+| Jump of the Aged | -30 % | — |
+| Old Age on Players | 90 s | — |
+| Durability Lost | — | -34 % |
 
 ## Ripen { #ripen }
 
