@@ -17,6 +17,51 @@ tags:
 | **Abilities** | 9: 9 active, 0 passive |
 | **Transformations** | [Shojo Heavy Point](#shojo-heavy-point), [Shojo Walk Point](#shojo-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/shojo-heavy-point forms/shojo-walk-point"></div>
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Gorilla Fist](../animations/gorilla-fist-900.webp){ loading=lazy }
+      <figcaption>Gorilla Fist</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Full Power](../animations/gorilla-full-power-900.webp){ loading=lazy }
+      <figcaption>Full Power</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Pounding](../animations/gorilla-pounding-900.webp){ loading=lazy }
+      <figcaption>Pounding</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Chest Drum](../animations/shojo-chest-drum-900.webp){ loading=lazy }
+      <figcaption>Chest Drum</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Shojo Heavy Point](../animations/shojo-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Shojo Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Leap](../animations/shojo-leap-900.webp){ loading=lazy }
+      <figcaption>Leap</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Shojo Smash](../animations/shojo-smash-900.webp){ loading=lazy }
+      <figcaption>Shojo Smash</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Shojo Walk Point](../animations/shojo-walk-point-900.webp){ loading=lazy }
+      <figcaption>Shojo Walk Point</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -26,6 +71,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ## Shojo Heavy Point { #shojo-heavy-point }
 
 ![](../abilities/shojo-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Shojo Heavy Point](../forms/shojo-heavy-point.png){ .form-picture }
 
 The user's left arm turns into a huge red-furred ape arm with claws. Their punches hit harder and further.
 
@@ -64,6 +111,8 @@ The user's left arm turns into a huge red-furred ape arm with claws. Their punch
 ## Shojo Walk Point { #shojo-walk-point }
 
 ![](../abilities/shojo-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Shojo Walk Point](../forms/shojo-walk-point.png){ .form-picture }
 
 Transforms the user into a shojo, a huge red long-haired ape.
 

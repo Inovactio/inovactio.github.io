@@ -21,7 +21,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/puropera forms/suketo forms/senpu"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/puropera forms/suketo forms/senpu objects/guru-taifu"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -231,6 +231,8 @@ Taking a melee hit while a part of the user is spinning stops all rotations exce
 ## Guru Guru: Taifu { #guru-taifu }
 
 ![](../abilities/guru-taifu.png){ .ability-icon } *Active · Awakening*
+
+![Guru Guru: Taifu](../objects/guru-taifu.png){ .form-picture }
 
 Awakened. Makes the ground spin around where the user stands. Enemies on it are dragged towards the middle, hurt and spun around, and enemy shots are turned aside. Use the ability again to stop it.
 

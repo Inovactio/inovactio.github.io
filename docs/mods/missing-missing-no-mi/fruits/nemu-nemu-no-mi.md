@@ -40,6 +40,10 @@
     </div>
 <!-- /animations -->
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/nemu-omokage"></div>
+
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -99,6 +103,8 @@ The user looks in the eyes of a sleeper and hypnotizes it. A creature wakes up a
 ## Omokage { #nemu-omokage }
 
 ![](../abilities/nemu-omokage.png){ .ability-icon } *Active*
+
+![Omokage](../objects/nemu-omokage.png){ .form-picture }
 
 Applies ![](../effect-icons/haunted.png){ .effect-mini }[Haunted](../effects.md#effect-haunted)
 

@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/gofukuten"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/gofukuten objects/fuku-kigae"></div>
 
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -166,6 +166,8 @@ Used again while the gate stands, it takes the gate down. The longer the gate st
 ## Fuku Fuku: Kigae { #fuku-kigae }
 
 ![](../abilities/fuku-kigae.png){ .ability-icon } *Active · Awakening*
+
+![Fuku Fuku: Kigae](../objects/fuku-kigae.png){ .form-picture }
 
 Awakened. The ground around where the user stands becomes cloth. Enemies who stay on it are forced into the chosen outfit, and their own armor doesn't protect them. Use the ability again to stop it.
 

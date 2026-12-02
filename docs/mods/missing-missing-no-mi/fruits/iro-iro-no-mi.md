@@ -11,6 +11,10 @@
 | **Abilities** | 4: 4 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/camouflapaint.png){ .effect-mini }[Camouflapaint](../effects.md#effect-camouflapaint), ![](../effect-icons/hade-iro.png){ .effect-mini }[Hade Iro](../effects.md#effect-hade-iro), ![](../effect-icons/uragiri-iro.png){ .effect-mini }[Uragiri Iro](../effects.md#effect-uragiri-iro) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/migawari-nuri"></div>
+
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -47,6 +51,8 @@ Whoever the user looks at is remembered. The ability mode key opens the memory, 
 ## Migawari Nuri { #migawari-nuri }
 
 ![](../abilities/migawari-nuri.png){ .ability-icon } *Active*
+
+![Migawari Nuri](../objects/migawari-nuri.png){ .form-picture }
 
 The user paints a crude double of themselves that stands still. Monsters around go for it instead of the user until it is struck down or its time is over. Observation Haki sees through it
 

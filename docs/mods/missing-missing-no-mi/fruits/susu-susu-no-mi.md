@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/obelisusu"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/obelisusu objects/karasu-renkon"></div>
 
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -87,6 +87,8 @@ Use the ability again to call the crows back.
 ## Karasu Renkon { #karasu-renkon }
 
 ![](../abilities/karasu-renkon.png){ .ability-icon } *Active*
+
+![Karasu Renkon](../objects/karasu-renkon.png){ .form-picture }
 
 Karasu Renkon, the user sends a murder of soot crows on the target they look at, the crows cover it and peck it again and again.
 

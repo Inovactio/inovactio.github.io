@@ -20,6 +20,10 @@ tags:
 | **Abilities** | 10: 10 active, 0 passive |
 | **Transformations** | [Cerberus Heavy Point](#cerberus-heavy-point), [Cerberus Walk Point](#cerberus-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/cerberus-heavy-point forms/cerberus-heavy-point-awakened forms/cerberus-walk-point forms/cerberus-walk-point-awakened"></div>
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -29,6 +33,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ## Cerberus Heavy Point { #cerberus-heavy-point }
 
 ![](../abilities/cerberus-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Cerberus Heavy Point](../forms/cerberus-heavy-point.png){ .form-picture .awk-n }![Cerberus Heavy Point, awakened](../forms/cerberus-heavy-point-awakened.png){ .form-picture .awk-a }
 
 Transforms the user into a three-headed dog hybrid.
 
@@ -77,6 +83,8 @@ Transforms the user into a three-headed dog hybrid.
 ## Cerberus Walk Point { #cerberus-walk-point }
 
 ![](../abilities/cerberus-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Cerberus Walk Point](../forms/cerberus-walk-point.png){ .form-picture .awk-n }![Cerberus Walk Point, awakened](../forms/cerberus-walk-point-awakened.png){ .form-picture .awk-a }
 
 Transforms the user into a giant three-headed dog.
 

@@ -20,6 +20,55 @@ tags:
 | **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 10: 10 active, 0 passive |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/ibarrier objects/iba-shibari objects/guren-jigoku objects/ibaride-serpent"></div>
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Guren Jigoku](../animations/guren-jigoku-900.webp){ loading=lazy }
+      <figcaption>Guren Jigoku</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Iba Launcher (awakening)](../animations/iba-launcher-900.webp){ loading=lazy }
+      <figcaption>Iba Launcher (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Iba Shibari](../animations/iba-shibari-900.webp){ loading=lazy }
+      <figcaption>Iba Shibari</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Iba Whip](../animations/iba-whip-900.webp){ loading=lazy }
+      <figcaption>Iba Whip</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ibaran Kiryu (awakening)](../animations/ibaran-kiryu-900.webp){ loading=lazy }
+      <figcaption>Ibaran Kiryu (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ibaride Grapnel](../animations/ibaride-grapnel-900.webp){ loading=lazy }
+      <figcaption>Ibaride Grapnel</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ibaride Serpent (awakening)](../animations/ibaride-serpent-900.webp){ loading=lazy }
+      <figcaption>Ibaride Serpent (awakening)</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ibarrier](../animations/ibarrier-900.webp){ loading=lazy }
+      <figcaption>Ibarrier</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ibarush](../animations/ibarush-900.webp){ loading=lazy }
+      <figcaption>Ibarush</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -29,6 +78,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ## Ibarrier { #ibarrier }
 
 ![](../abilities/ibarrier.png){ .ability-icon } *Active*
+
+![Ibarrier](../objects/ibarrier.png){ .form-picture }
 
 Thorn vines come out of the ground in front of the user and make a wall, it stops enemies and projectiles until its broken and anyone pressing on it gets cut and bleeds. Fire burns it, using it again takes the wall down
 
@@ -88,6 +139,8 @@ Thick briars come out of the ground behind the user and rush where they look, th
 
 ![](../abilities/iba-shibari.png){ .ability-icon } *Active*
 
+![Iba Shibari](../objects/iba-shibari.png){ .form-picture }
+
 A thorn vine comes out of the ground under the enemy the user looks at and squeezes them, they cant move, get cut every second and bleed. Fire burns the vine off
 
 <div class="awk-n" markdown>
@@ -141,6 +194,8 @@ The user lashes a thorn vine at the enemy they look at, it cuts them, makes them
 ## Guren Jigoku { #guren-jigoku }
 
 ![](../abilities/guren-jigoku.png){ .ability-icon } *Active*
+
+![Guren Jigoku](../objects/guren-jigoku.png){ .form-picture }
 
 The user covers the ground around them with a bed of thorns, enemies on it get cut every second and bleed, they walk slower and cant jump or sprint. Fire burns the bed away, using it again ends it
 
@@ -225,6 +280,8 @@ Three bramble serpents come out of the ground around the user and spit lots of i
 ## Ibaride Serpent { #ibaride-serpent }
 
 ![](../abilities/ibaride-serpent.png){ .ability-icon } *Active · Awakening*
+
+![Ibaride Serpent](../objects/ibaride-serpent.png){ .form-picture }
 
 A bramble serpent comes out of the ground and the user rides it for a while, it climbs walls and bites the enemies it runs into, making them bleed, getting off sends it back in the ground
 

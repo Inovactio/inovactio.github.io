@@ -56,8 +56,16 @@ tags:
       ![Senton Press](../animations/ton-ton-ton-press-v2-3p-s1-710.webp){ loading=lazy }
       <figcaption>Senton Press</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Ton Ton: Juryoku (awakening)](../animations/ton-juryoku-900.webp){ loading=lazy }
+      <figcaption>Ton Ton: Juryoku (awakening)</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
+
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/ton-juryoku"></div>
 
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -308,6 +316,8 @@ The user grabs the enemy in front of them, becomes 1000 tonnes heavy and falls o
 ## Ton Ton: Juryoku { #ton-juryoku }
 
 ![](../abilities/ton-juryoku.png){ .ability-icon } *Active · Awakening*
+
+![Ton Ton: Juryoku](../objects/ton-juryoku.png){ .form-picture }
 
 Awakened. Everything around where the user stomps grows heavier and heavier. Enemies are slowed and hurt, then they cannot jump or fly, then they can barely move, and at the end they are all crushed at once. Their first fall there hurts twice as much. Use the ability again to stop it without the crush.
 

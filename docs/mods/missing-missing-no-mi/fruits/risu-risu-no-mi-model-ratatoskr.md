@@ -17,6 +17,10 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Ratatoskr Heavy Point](#ratatoskr-heavy-point), [Ratatoskr Walk Point](#ratatoskr-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/ratatoskr-heavy-point forms/ratatoskr-walk-point"></div>
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -26,6 +30,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ## Ratatoskr Heavy Point { #ratatoskr-heavy-point }
 
 ![](../abilities/ratatoskr-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Ratatoskr Heavy Point](../forms/ratatoskr-heavy-point.png){ .form-picture }
 
 Transforms the user into an ice squirrel hybrid, the cold can't take them.
 
@@ -72,6 +78,8 @@ Transforms the user into an ice squirrel hybrid, the cold can't take them.
 ## Ratatoskr Walk Point { #ratatoskr-walk-point }
 
 ![](../abilities/ratatoskr-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Ratatoskr Walk Point](../forms/ratatoskr-walk-point.png){ .form-picture }
 
 Transforms the user into the Ratatoskr, a big ice squirrel, the cold can't take them.
 

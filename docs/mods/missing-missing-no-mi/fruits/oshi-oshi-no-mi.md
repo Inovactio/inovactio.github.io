@@ -17,6 +17,27 @@ tags:
 | **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 4: 4 active, 0 passive |
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Rolling Ground](../animations/oshi-rolling-ground-900.webp){ loading=lazy }
+      <figcaption>Rolling Ground</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Tunnel](../animations/oshi-tunnel-900.webp){ loading=lazy }
+      <figcaption>Tunnel</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Upturned Street](../animations/oshi-upturned-street-900.webp){ loading=lazy }
+      <figcaption>Upturned Street</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"

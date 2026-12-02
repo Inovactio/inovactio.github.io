@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/kama-tsume objects/kama-kama-no-kamaitachi objects/kama-kama-no-tsumujikaze"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/kama-tsume objects/kama-kama-no-kamaitachi objects/kama-kama-no-tsumujikaze objects/kama-kama-no-kamaitachi-midareuchi"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -131,6 +131,8 @@ If used while crouching, launches two crossed blades instead which deals more da
 ## Kama Kama no Kamaitachi Midareuchi { #kama-kama-no-kamaitachi-midareuchi }
 
 ![](../abilities/kama-kama-no-kamaitachi-midareuchi.png){ .ability-icon } *Active*
+
+![Kama Kama no Kamaitachi Midareuchi](../objects/kama-kama-no-kamaitachi-midareuchi.png){ .form-picture }
 
 The user slashes the air multiple times launching a lot of air blades, after which a whirlwind is created where the user was looking.
 

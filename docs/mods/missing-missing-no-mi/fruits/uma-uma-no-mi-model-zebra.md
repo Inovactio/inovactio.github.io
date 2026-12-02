@@ -17,6 +17,39 @@ tags:
 | **Abilities** | 6: 5 active, 1 passive |
 | **Transformations** | [Zebra Heavy Point](#zebra-heavy-point), [Zebra Walk Point](#zebra-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/zebra-heavy-point forms/zebra-walk-point"></div>
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Kakeashi](../animations/kakeashi-900.webp){ loading=lazy }
+      <figcaption>Kakeashi</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Uma Kamitsuki](../animations/uma-kamitsuki-900.webp){ loading=lazy }
+      <figcaption>Uma Kamitsuki</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ushirogeri](../animations/ushirogeri-900.webp){ loading=lazy }
+      <figcaption>Ushirogeri</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Zebra Heavy Point](../animations/zebra-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Zebra Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Zebra Walk Point](../animations/zebra-walk-point-900.webp){ loading=lazy }
+      <figcaption>Zebra Walk Point</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -26,6 +59,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ## Zebra Heavy Point { #zebra-heavy-point }
 
 ![](../abilities/zebra-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Zebra Heavy Point](../forms/zebra-heavy-point.png){ .form-picture }
 
 Transforms the user into a zebra hybrid, a strong striped man with hooves and a mane.
 
@@ -72,6 +107,8 @@ Transforms the user into a zebra hybrid, a strong striped man with hooves and a 
 ## Zebra Walk Point { #zebra-walk-point }
 
 ![](../abilities/zebra-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Zebra Walk Point](../forms/zebra-walk-point.png){ .form-picture }
 
 Transforms the user into a big zebra that runs fast and can carry another player on its back
 

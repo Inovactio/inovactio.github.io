@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/suzumebachi-heavy-point forms/suzumebachi-walk-point objects/pink-hornets"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/suzumebachi-heavy-point forms/suzumebachi-heavy-point-awakened forms/suzumebachi-walk-point forms/suzumebachi-walk-point-awakened objects/pink-hornets objects/suzumebachi-su"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -49,7 +49,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 ![](../abilities/suzumebachi-heavy-point.png){ .ability-icon } *Active · Transformation*
 
-![Suzumebachi Heavy Point](../forms/suzumebachi-heavy-point.png){ .form-picture }
+![Suzumebachi Heavy Point](../forms/suzumebachi-heavy-point.png){ .form-picture .awk-n }![Suzumebachi Heavy Point, awakened](../forms/suzumebachi-heavy-point-awakened.png){ .form-picture .awk-a }
 
 Transforms the user into a giant hornet hybrid with four arms that attack fast, wings to fly with and a poisonous stinger.
 
@@ -107,7 +107,7 @@ Transforms the user into a giant hornet hybrid with four arms that attack fast, 
 
 ![](../abilities/suzumebachi-walk-point.png){ .ability-icon } *Active · Transformation*
 
-![Suzumebachi Walk Point](../forms/suzumebachi-walk-point.png){ .form-picture }
+![Suzumebachi Walk Point](../forms/suzumebachi-walk-point.png){ .form-picture .awk-n }![Suzumebachi Walk Point, awakened](../forms/suzumebachi-walk-point-awakened.png){ .form-picture .awk-a }
 
 Transforms the user into a giant hornet, which is light, fast in the air and has a poisonous stinger.
 
@@ -367,6 +367,8 @@ While in the hybrid form, the user bites the enemy in front of them with their m
 ## Suzumebachi: Su { #suzumebachi-su }
 
 ![](../abilities/suzumebachi-su.png){ .ability-icon } *Active · Awakening*
+
+![Suzumebachi: Su](../objects/suzumebachi-su.png){ .form-picture }
 
 Awakened. While in either form, the user sets down a nest. Hornets come out of it, sting the enemies around and mark them with a scent. At the end, or when used again, the whole colony strikes every marked enemy around the nest.
 

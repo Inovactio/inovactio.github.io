@@ -18,6 +18,10 @@ tags:
 | **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 9: 9 active, 0 passive |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/constriction objects/arrow-path"></div>
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -102,6 +106,8 @@ The user fires arrows from the hand one after the other like a gun. Each one goe
 
 ![](../abilities/constriction.png){ .ability-icon } *Active*
 
+![Constriction](../objects/constriction.png){ .form-picture }
+
 Strips wrap round the target and up to 2 enemies next to it. They are held in place and crushed and can barely breathe.
 
 ![](../abilities/carry.png){ .effect-mini }With the **Alt key** it is **Carry**: Strips bind the target and carry it in front of the user, whatever its size. Use again to throw it. A carried body breaks free if it lands a hit on the user.
@@ -181,6 +187,8 @@ A lance of arrows forms in the user's hand and the user lunges forward with it, 
 ## Arrow Path { #arrow-path }
 
 ![](../abilities/arrow-path.png){ .ability-icon } *Active*
+
+![Arrow Path](../objects/arrow-path.png){ .form-picture }
 
 A flat path of arrows unrolls from the user's feet. The user skates fast on it while anyone else on it is carried along to its end and cannot stop, unless they jump off. Looking up it becomes a platform that lifts the user into the air.
 

@@ -18,6 +18,43 @@ tags:
 | **Transformations** | [Nidhoggr Heavy Point](#nidhoggr-heavy-point), [Nidhoggr Fly Point](#nidhoggr-fly-point) |
 | **Effects applied** | ![](../effect-icons/nidhoggr-wound.png){ .effect-mini }[Nidhoggr Wound](../effects.md#effect-nidhoggr-wound) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/nidhoggr-heavy-point forms/nidhoggr-fly-point objects/ragna-jinheim"></div>
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Nidhoggr Claws](../animations/nidhoggr-claws-900.webp){ loading=lazy }
+      <figcaption>Nidhoggr Claws</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Nidhoggr Crush](../animations/nidhoggr-crush-900.webp){ loading=lazy }
+      <figcaption>Nidhoggr Crush</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Nidhoggr Fly Point](../animations/nidhoggr-fly-point-900.webp){ loading=lazy }
+      <figcaption>Nidhoggr Fly Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Nidhoggr Heavy Point](../animations/nidhoggr-heavy-point-900.webp){ loading=lazy }
+      <figcaption>Nidhoggr Heavy Point</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ragna Jinheim](../animations/ragna-jinheim-900.webp){ loading=lazy }
+      <figcaption>Ragna Jinheim</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Thorheim](../animations/thorheim-900.webp){ loading=lazy }
+      <figcaption>Thorheim</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -27,6 +64,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ## Nidhoggr Heavy Point { #nidhoggr-heavy-point }
 
 ![](../abilities/nidhoggr-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Nidhoggr Heavy Point](../forms/nidhoggr-heavy-point.png){ .form-picture }
 
 Transforms the user into a dragon hybrid with black dragon plates on their face, great wings and black claws. It can fly
 
@@ -83,6 +122,8 @@ Transforms the user into a dragon hybrid with black dragon plates on their face,
 ## Nidhoggr Fly Point { #nidhoggr-fly-point }
 
 ![](../abilities/nidhoggr-fly-point.png){ .ability-icon } *Active · Transformation*
+
+![Nidhoggr Fly Point](../forms/nidhoggr-fly-point.png){ .form-picture }
 
 Transforms the user into the Nidhoggr, a huge black dragon with four legs and two great wings that flies and breathes lightning
 
@@ -218,6 +259,8 @@ With the Supreme King Haki infusion on, the lightning turns black, hits much har
 ## Ragna Jinheim { #ragna-jinheim }
 
 ![](../abilities/ragna-jinheim.png){ .ability-icon } *Active*
+
+![Ragna Jinheim](../objects/ragna-jinheim.png){ .form-picture }
 
 A thundercloud gathers over where the user aims and bolt after bolt of lightning falls from it on the enemies under it
 

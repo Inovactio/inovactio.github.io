@@ -17,6 +17,10 @@ tags:
 | **Abilities** | 9: 8 active, 1 passive |
 | **Transformations** | [Koala Heavy Point](#koala-heavy-point), [Koala Walk Point](#koala-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/koala-heavy-point forms/koala-walk-point"></div>
+
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -26,6 +30,8 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 ## Koala Heavy Point { #koala-heavy-point }
 
 ![](../abilities/koala-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Koala Heavy Point](../forms/koala-heavy-point.png){ .form-picture }
 
 Transforms the user into a massive koala-man, strong and hard to push back.
 
@@ -74,6 +80,8 @@ Transforms the user into a massive koala-man, strong and hard to push back.
 ## Koala Walk Point { #koala-walk-point }
 
 ![](../abilities/koala-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Koala Walk Point](../forms/koala-walk-point.png){ .form-picture }
 
 Transforms the user into a koala that climbs walls as trees.
 

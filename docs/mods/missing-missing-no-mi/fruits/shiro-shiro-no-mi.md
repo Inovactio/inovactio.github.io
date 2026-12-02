@@ -19,7 +19,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/shiro-body-cannons forms/shiro-castle-tank"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/shiro-body-cannons forms/shiro-castle-tank forms/shiro-big-father"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -200,6 +200,8 @@ It lasts 30 seconds, 10 as Big Father, use it again to stop sooner
 ## Big Father { #shiro-big-father }
 
 ![](../abilities/shiro-big-father.png){ .ability-icon } *Active*
+
+![Big Father](../forms/shiro-big-father.png){ .form-picture }
 
 The user becomes a giant walking fortress covered with cannons, the fortress takes the hits instead of the user and its cannons fire by themselves at enemies nearby
 

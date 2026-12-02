@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/canon-armado objects/torreta objects/soldado forms/union-armado forms/blindado"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/canon-armado objects/torreta objects/soldado forms/union-armado forms/blindado objects/muralla"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -89,6 +89,8 @@ If used while crouching, repairs the item in the user's hand with its material f
 ## Muralla { #muralla }
 
 ![](../abilities/muralla.png){ .ability-icon } *Active*
+
+![Muralla](../objects/muralla.png){ .form-picture }
 
 The user creates a big wall where they are looking, made from the ground blocks, which sends the enemies near it flying. The wall stops enemies and projectiles and disappears after 10 seconds. Using the ability again brings the wall down.
 

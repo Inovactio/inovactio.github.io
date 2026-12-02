@@ -17,6 +17,31 @@ tags:
 | **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 4: 4 active, 0 passive |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/bijo-show-decoys objects/bijo-phantom-dragon"></div>
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Phantom Dragon](../animations/bijo-phantom-dragon-900.webp){ loading=lazy }
+      <figcaption>Phantom Dragon</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Portrait](../animations/bijo-portrait-900.webp){ loading=lazy }
+      <figcaption>Portrait</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Show Decoys](../animations/bijo-show-decoys-900.webp){ loading=lazy }
+      <figcaption>Show Decoys</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -55,6 +80,8 @@ The user draws the creature or player they look at: a sheet of paper from their 
 
 ![](../abilities/bijo-show-decoys.png){ .ability-icon } *Active*
 
+![Show Decoys](../objects/bijo-show-decoys.png){ .form-picture }
+
 The user makes four phantoms of their show for 15 seconds. Flowers: nearby creatures stop and stare at them. Food: animals and monsters run to it. Crowd: fans that monsters attack instead of the user
 
 The ability mode key changes what the phantoms show
@@ -71,6 +98,8 @@ Using it again makes the phantoms vanish. The cooldown grows with the time they 
 ## Phantom Dragon { #bijo-phantom-dragon }
 
 ![](../abilities/bijo-phantom-dragon.png){ .ability-icon } *Active*
+
+![Phantom Dragon](../objects/bijo-phantom-dragon.png){ .form-picture }
 
 The user raises a huge phantom dragon in front of them for 10 seconds. It roars, making nearby enemies flee, then strikes the ground in front of it three times
 

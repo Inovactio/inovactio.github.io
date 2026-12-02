@@ -22,7 +22,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/dying-art objects/readymade-art"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/dying-art objects/readymade-art forms/heavens-do-art objects/mosaic-art"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -57,6 +57,10 @@ In 3D: drag to turn, scroll or pinch to zoom.
     <figure markdown="span">
       ![Heaven's Do Art](../animations/ato-ato-ato-s1-heavens-do-3p-710.webp){ loading=lazy }
       <figcaption>Heaven's Do Art</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ato no Galeria (awakening)](../animations/ato-no-galeria-900.webp){ loading=lazy }
+      <figcaption>Ato no Galeria (awakening)</figcaption>
     </figure>
     </div>
 <!-- /animations -->
@@ -126,6 +130,8 @@ Restores everything the user turned into art. Everything is also restored if the
 
 ![](../abilities/heavens-do-art.png){ .ability-icon } *Active · Transformation*
 
+![Heaven's Do Art](../forms/heavens-do-art.png){ .form-picture }
+
 The user enters a world of their art, becoming giant and absorbing most of the damage they take. Using it again ends it.
 
 <div class="awk-n" markdown>
@@ -194,6 +200,8 @@ For a few seconds, all enemy projectiles that get close to the user are turned i
 ## Mosaic Art { #mosaic-art }
 
 ![](../abilities/mosaic-art.png){ .ability-icon } *Active*
+
+![Mosaic Art](../objects/mosaic-art.png){ .form-picture }
 
 Turns the ground where the user is looking into abstract art for a while. All enemies standing on it are heavily slowed.
 

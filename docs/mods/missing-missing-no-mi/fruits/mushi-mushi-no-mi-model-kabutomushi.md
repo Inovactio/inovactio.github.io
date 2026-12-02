@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/kabutomushi-heavy-point forms/kabutomushi-walk-point"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/kabutomushi-heavy-point forms/kabutomushi-heavy-point-awakened forms/kabutomushi-walk-point forms/kabutomushi-walk-point-awakened"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -81,7 +81,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 ![](../abilities/kabutomushi-heavy-point.png){ .ability-icon } *Active · Transformation*
 
-![Kabutomushi Heavy Point](../forms/kabutomushi-heavy-point.png){ .form-picture }
+![Kabutomushi Heavy Point](../forms/kabutomushi-heavy-point.png){ .form-picture .awk-n }![Kabutomushi Heavy Point, awakened](../forms/kabutomushi-heavy-point-awakened.png){ .form-picture .awk-a }
 
 Transforms the user into a rhinoceros beetle hybrid, with a horn, a hard shell, four arms and wings to fly.
 
@@ -139,7 +139,7 @@ Transforms the user into a rhinoceros beetle hybrid, with a horn, a hard shell, 
 
 ![](../abilities/kabutomushi-walk-point.png){ .ability-icon } *Active · Transformation*
 
-![Kabutomushi Walk Point](../forms/kabutomushi-walk-point.png){ .form-picture }
+![Kabutomushi Walk Point](../forms/kabutomushi-walk-point.png){ .form-picture .awk-n }![Kabutomushi Walk Point, awakened](../forms/kabutomushi-walk-point-awakened.png){ .form-picture .awk-a }
 
 Transforms the user into a big rhinoceros beetle with a thick shell. It can fly and carry another player.
 

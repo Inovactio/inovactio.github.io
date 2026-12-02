@@ -19,7 +19,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 ![](../abilities/nomi-knowledge.png){ .ability-icon } *Passive*
 
-The user's brain grows as they study the world, up to 300 knowledge, and never forgets. Sampling a Zoan, pricking an animal, analysing a creature or a Devil Fruit, entering a new biome, seeing or taking a technique, making SMILEs, grafting traits and infusing weapons teach them. The first time teaches most, each repeat half as much, down to nothing. At 100 they can make SMILEs and graft traits, and at 300 they can make a weapon eat a Zoan fruit and graft the rarest traits.
+The user's brain grows as they study the world, up to 300 knowledge, and never forgets. Sampling a Zoan, pricking an animal, analysing a creature or a Devil Fruit, entering a new biome, seeing or taking a technique, making SMILEs, grafting traits and infusing weapons teach them. The first time teaches most, each repeat half as much, down to nothing: a Zoan sampled gives 40, then 20, 10, 5... A Devil Fruit analysed on its user gives 10, a biome entered for the first time 3, a technique seen within 16 blocks or taken 2 (not the user's own), a trait grafted 15. At 100 they can make SMILEs and graft traits, and at 300 they can make a weapon eat a Zoan fruit and graft the rarest traits.
 
 ## Perfect Memory { #nomi-perfect-memory }
 

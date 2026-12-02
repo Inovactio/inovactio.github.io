@@ -19,6 +19,10 @@ tags:
 | **Abilities** | 4: 4 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/jake-possessed.png){ .effect-mini }[Possessed](../effects.md#effect-jake-possessed) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/jake-ningyo"></div>
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -134,6 +138,8 @@ While the user is a jacket, they throw a storm of punches with the arms of the o
 ## Jake Jake: Ningyo { #jake-ningyo }
 
 ![](../abilities/jake-ningyo.png){ .ability-icon } *Active · Awakening*
+
+![Jake Jake: Ningyo](../forms/jake-ningyo.png){ .form-picture }
 
 Awakened. The blocks around lend their shape to a big puppet that wears the user as its jacket. The user walks in it, attacking throws its heavy fists, and the hits they would take break the puppet instead. At the end, or when used again, it bursts into its blocks and hurts everyone close.
 

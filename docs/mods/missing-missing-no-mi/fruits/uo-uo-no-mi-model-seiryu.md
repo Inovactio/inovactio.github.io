@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/seiryu-heavy-point forms/seiryu-fly-point forms/seiryu-kaen-daiko"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/seiryu-heavy-point forms/seiryu-fly-point forms/seiryu-kaen-daiko objects/seiryu-bolo-breath objects/seiryu-tatsumaki"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -198,6 +198,8 @@ Requires Seiryu Fly Point to be active.
 ## Bolo Breath { #seiryu-bolo-breath }
 
 ![](../abilities/seiryu-bolo-breath.png){ .ability-icon } *Active*
+
+![Bolo Breath](../objects/seiryu-bolo-breath.png){ .form-picture }
 
 The user breathes a great beam of fire that burns every enemy in it and blows up where it hits, breaking blocks and setting fires. Where it ends, a ball of fire swells, burning what it reaches and carving a crater. As the dragon the beam and the ball are much bigger and it ends with a spread of fireballs
 
@@ -390,6 +392,8 @@ While in the dragon form, the user swings their tail round in front of them and 
 ## Tatsumaki { #seiryu-tatsumaki }
 
 ![](../abilities/seiryu-tatsumaki.png){ .ability-icon } *Active*
+
+![Tatsumaki](../objects/seiryu-tatsumaki.png){ .form-picture }
 
 While in the dragon form, the user raises tornadoes
 

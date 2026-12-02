@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/atsuyaki-tamago objects/net-tire objects/atsu-atsu-no-gatling"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/atsuyaki-tamago objects/net-tire objects/atsu-atsu-no-gatling forms/netsuryo-up objects/atsu-gesho"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -52,6 +52,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ## Netsuryo Up { #netsuryo-up }
 
 ![](../abilities/netsuryo-up.png){ .ability-icon } *Active · Transformation*
+
+![Netsuryo Up](../forms/netsuryo-up.png){ .form-picture }
 
 The user raises their body heat to 3,000, 5,500 or 10,000 degrees. The hotter they are, the more their other abilities hurt and the further ice and snow melt around them, but the shorter it lasts.
 
@@ -166,6 +168,8 @@ Use the ability again to stop it.
 ## Atsu Gesho { #atsu-gesho }
 
 ![](../abilities/atsu-gesho.png){ .ability-icon } *Active*
+
+![Atsu Gesho](../objects/atsu-gesho.png){ .form-picture }
 
 A whirlwind of scalding steam seizes the enemy the user is looking at, they can't move and are burned for as long as it turns. It lasts less on players and bosses.
 

@@ -18,6 +18,10 @@ tags:
 | **Abilities** | 11: 9 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Nue Heavy Point](#nue-heavy-point), [Nue Walk Point](#nue-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/nue-heavy-point forms/nue-walk-point objects/nue-thunder-of-the-nue"></div>
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -27,6 +31,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ## Nue Heavy Point { #nue-heavy-point }
 
 ![](../abilities/nue-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Nue Heavy Point](../forms/nue-heavy-point.png){ .form-picture }
 
 Transforms the user into a Nue hybrid who keeps the use of his hands and flies. Their health grows by 20 %.
 
@@ -77,6 +83,8 @@ Transforms the user into a Nue hybrid who keeps the use of his hands and flies. 
 ## Nue Walk Point { #nue-walk-point }
 
 ![](../abilities/nue-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Nue Walk Point](../forms/nue-walk-point.png){ .form-picture }
 
 Transforms the user into a Nue, a tiger-bodied beast with a monkey face and a snake for a tail, that flies. Their health grows by 35 %.
 
@@ -299,6 +307,8 @@ The user breathes a beam of yokai flames that burns every enemy in it and blows 
 ## Thunder of the Nue { #nue-thunder-of-the-nue }
 
 ![](../abilities/nue-thunder-of-the-nue.png){ .ability-icon } *Active · Awakening*
+
+![Thunder of the Nue](../objects/nue-thunder-of-the-nue.png){ .form-picture }
 
 A huge black thundercloud gathers over where the user looks and lightning strikes the enemies under it again and again. Then the whole cloud discharges at once in a ball of lightning that blasts a crater. Needs the awakened fruit.
 

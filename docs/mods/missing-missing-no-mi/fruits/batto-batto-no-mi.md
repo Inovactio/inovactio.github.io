@@ -18,6 +18,10 @@ tags:
 | **Transformations** | [Bat Assault Point](#bat-assault-point), [Bat Fly Point](#bat-fly-point) |
 | **Effects applied** | ![](../effect-icons/asleep.png){ .effect-mini }[Asleep](../effects.md#effect-asleep), ![](../effect-icons/memories-taken.png){ .effect-mini }[Memories Taken](../effects.md#effect-memories-taken), ![](../effect-icons/nemu-memories.png){ .effect-mini }[Nemu Memories](../effects.md#effect-nemu-memories) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/bat-assault-point forms/bat-fly-point"></div>
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -27,6 +31,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ## Bat Assault Point { #bat-assault-point }
 
 ![](../abilities/bat-assault-point.png){ .ability-icon } *Active · Transformation*
+
+![Bat Assault Point](../forms/bat-assault-point.png){ .form-picture }
 
 The user grows two big bat wings on their back, they can fly and still use their hands and weapons.
 
@@ -73,6 +79,8 @@ The user grows two big bat wings on their back, they can fly and still use their
 ## Bat Fly Point { #bat-fly-point }
 
 ![](../abilities/bat-fly-point.png){ .ability-icon } *Active · Transformation*
+
+![Bat Fly Point](../forms/bat-fly-point.png){ .form-picture }
 
 Transforms the user into a bat, quick and nimble in the air
 

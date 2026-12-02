@@ -17,6 +17,10 @@ tags:
 | **Abilities** | 5: 4 active, 1 passive |
 | **Transformations** | [Rako Heavy Point](#rako-heavy-point), [Rako Walk Point](#rako-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/rako-heavy-point forms/rako-walk-point"></div>
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -26,6 +30,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ## Rako Heavy Point { #rako-heavy-point }
 
 ![](../abilities/rako-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Rako Heavy Point](../forms/rako-heavy-point.png){ .form-picture }
 
 Transforms the user into a sea otter hybrid, sturdy and hard to push back, strong enough to swing a heavy hammer.
 
@@ -68,6 +74,8 @@ Transforms the user into a sea otter hybrid, sturdy and hard to push back, stron
 ## Rako Walk Point { #rako-walk-point }
 
 ![](../abilities/rako-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Rako Walk Point](../forms/rako-walk-point.png){ .form-picture }
 
 Transforms the user into a sea otter, quick and low, small enough to slip through a hole one block high.
 

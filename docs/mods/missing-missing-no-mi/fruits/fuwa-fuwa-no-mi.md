@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/shishi-odoshi objects/chimaki objects/zanpa"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/shishi-odoshi objects/chimaki objects/zanpa objects/item-kaiten"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -68,6 +68,8 @@ The user makes themselves weightless allowing them to fly, the speed is higher w
 ## Item Kaiten { #item-kaiten }
 
 ![](../abilities/item-kaiten.png){ .ability-icon } *Active*
+
+![Item Kaiten](../objects/item-kaiten.png){ .form-picture }
 
 The user takes up to 6 blocks from the ground that will float and spin around them. Each block stops one projectile, taking a melee hit drops all of them.
 

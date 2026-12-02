@@ -17,6 +17,10 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Chihuahua Heavy Point](#chihuahua-heavy-point), [Chihuahua Walk Point](#chihuahua-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/chihuahua-heavy-point forms/chihuahua-walk-point"></div>
+
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -26,6 +30,8 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 ## Chihuahua Heavy Point { #chihuahua-heavy-point }
 
 ![](../abilities/chihuahua-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Chihuahua Heavy Point](../forms/chihuahua-heavy-point.png){ .form-picture }
 
 Transforms the user into a chihuahua-man, quick on their feet, with big ears and a muzzle.
 
@@ -70,6 +76,8 @@ Transforms the user into a chihuahua-man, quick on their feet, with big ears and
 ## Chihuahua Walk Point { #chihuahua-walk-point }
 
 ![](../abilities/chihuahua-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Chihuahua Walk Point](../forms/chihuahua-walk-point.png){ .form-picture }
 
 Transforms the user into a tiny, fast chihuahua.
 

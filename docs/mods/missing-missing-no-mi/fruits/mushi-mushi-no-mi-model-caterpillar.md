@@ -18,6 +18,10 @@ tags:
 | **Abilities** | 8: 8 active, 0 passive |
 | **Transformations** | [Caterpillar Heavy Point](#caterpillar-heavy-point), [Caterpillar Walk Point](#caterpillar-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/caterpillar-heavy-point forms/caterpillar-walk-point objects/caterpillar-silk-prison"></div>
+
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -27,6 +31,8 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 ## Caterpillar Heavy Point { #caterpillar-heavy-point }
 
 ![](../abilities/caterpillar-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Caterpillar Heavy Point](../forms/caterpillar-heavy-point.png){ .form-picture }
 
 Transforms the user into a caterpillar-man, with a long ringed body that spins silk and grows stinging hairs.
 
@@ -69,6 +75,8 @@ Transforms the user into a caterpillar-man, with a long ringed body that spins s
 ## Caterpillar Walk Point { #caterpillar-walk-point }
 
 ![](../abilities/caterpillar-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Caterpillar Walk Point](../forms/caterpillar-walk-point.png){ .form-picture }
 
 Transforms the user into a giant caterpillar, slow but very tough, that charges and gnaws through anything.
 
@@ -276,6 +284,8 @@ While a whole caterpillar, the user gnaws the enemy in front: its armour wears d
 ## Silk Prison { #caterpillar-silk-prison }
 
 ![](../abilities/caterpillar-silk-prison.png){ .ability-icon } *Active · Awakening*
+
+![Silk Prison](../objects/caterpillar-silk-prison.png){ .form-picture }
 
 Awakened. The user spins a sphere of silk round themselves, until they undo it. Every enemy inside is struck once, then stays wrapped in a cocoon and poisoned while inside. The user may walk out.
 

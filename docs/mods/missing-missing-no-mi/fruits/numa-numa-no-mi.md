@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/numa-numa-no-gatling-gun objects/numachi objects/numa-kyu objects/doro-nami objects/numa-no-te"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/numa-numa-no-gatling-gun objects/numachi objects/numa-kyu objects/doro-nami objects/numa-no-te objects/sokonashi-numa"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -297,6 +297,8 @@ The swamp spits 3 big volleys of the things stored inside it in front of the use
 ## Sokonashi Numa { #sokonashi-numa }
 
 ![](../abilities/sokonashi-numa.png){ .ability-icon } *Active*
+
+![Sokonashi Numa](../objects/sokonashi-numa.png){ .form-picture }
 
 Applies [In the Swamp](../effects.md#effect-in-the-swamp)
 

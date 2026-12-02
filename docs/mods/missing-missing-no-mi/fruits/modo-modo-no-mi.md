@@ -14,7 +14,7 @@
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/modo-modo-shot"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/modo-modo-shot forms/own-youth"></div>
 
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -76,6 +76,8 @@ The lava or soft ground under the feet of the enemy the user is looking at harde
 ## Own Youth { #own-youth }
 
 ![](../abilities/own-youth.png){ .ability-icon } *Active · Transformation*
+
+![Own Youth](../forms/own-youth.png){ .form-picture }
 
 The user sends their own body back in time, they become small and quick but their blows are weaker
 

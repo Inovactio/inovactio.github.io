@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/nuitsuke"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/nuitsuke objects/nui-nui-tapis"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -55,6 +55,10 @@ In 3D: drag to turn, scroll or pinch to zoom.
     <figure markdown="span">
       ![Hodoki](../animations/nui-nui-nui-hodoki-s1-710.webp){ loading=lazy }
       <figcaption>Hodoki</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Nui Nui: Tapis (awakening)](../animations/nui-nui-tapis-900.webp){ loading=lazy }
+      <figcaption>Nui Nui: Tapis (awakening)</figcaption>
     </figure>
     </div>
 <!-- /animations -->
@@ -237,6 +241,8 @@ Throws a needle and thread at the block the user is looking at, then the thread 
 ## Nui Nui: Tapis { #nui-nui-tapis }
 
 ![](../abilities/nui-nui-tapis.png){ .ability-icon } *Active · Awakening*
+
+![Nui Nui: Tapis](../objects/nui-nui-tapis.png){ .form-picture }
 
 Awakened. The ground around where the user stands becomes a cloth. Rows of stitches run through it, hurting the enemies standing on it and sewing them to it for a moment. At the end, or when used again, the thread is pulled and all the enemies on it are hurt and dragged to the middle.
 

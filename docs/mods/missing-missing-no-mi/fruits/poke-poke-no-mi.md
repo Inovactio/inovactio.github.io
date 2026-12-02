@@ -22,6 +22,10 @@
     </div>
 <!-- /animations -->
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/poke-swallow"></div>
+
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -42,6 +46,8 @@ Bows, crossbows, guns and cannons take their ammo from the pockets when the inve
 ## Swallowing Pocket { #poke-swallow }
 
 ![](../abilities/poke-swallow.png){ .ability-icon } *Active*
+
+![Swallowing Pocket](../forms/poke-swallow.png){ .form-picture }
 
 Applies ![](../effect-icons/absorbed.png){ .effect-mini }[Absorbed](../effects.md#effect-absorbed), ![](../effect-icons/exhausted.png){ .effect-mini }[Exhausted](../effects.md#effect-exhausted), ![](../effect-icons/just-woken.png){ .effect-mini }[Just Woken](../effects.md#effect-just-woken), ![](../effect-icons/puppet.png){ .effect-mini }[Puppet](../effects.md#effect-puppet), [Swallowed](../effects.md#effect-swallowed), ![](../effect-icons/wide-awake.png){ .effect-mini }[Wide Awake](../effects.md#effect-wide-awake)
 

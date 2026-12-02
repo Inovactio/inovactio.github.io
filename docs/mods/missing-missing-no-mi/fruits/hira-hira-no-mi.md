@@ -21,7 +21,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/vipera-glaive objects/steel-cape"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/vipera-glaive objects/steel-cape objects/gran-bandera"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -50,6 +50,10 @@ In 3D: drag to turn, scroll or pinch to zoom.
     <figure markdown="span">
       ![Death Enjambre](../animations/hira-anim-death-enjambre.webp){ loading=lazy }
       <figcaption>Death Enjambre</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Gran Bandera (awakening)](../animations/gran-bandera-900.webp){ loading=lazy }
+      <figcaption>Gran Bandera (awakening)</figcaption>
     </figure>
     </div>
 <!-- /animations -->
@@ -260,6 +264,8 @@ While falling the user's body flattens like a flag and floats down slowly. Crouc
 ## Gran Bandera { #gran-bandera }
 
 ![](../abilities/gran-bandera.png){ .ability-icon } *Active · Awakening*
+
+![Gran Bandera](../objects/gran-bandera.png){ .form-picture }
 
 Awakened. The ground around where the user stands waves like a flag. Each wave hurts and tosses the enemies standing on it, and their armor protects less there. At the end, or when used again, the ground hardens all at once, hurting the enemies on it and holding them in place.
 

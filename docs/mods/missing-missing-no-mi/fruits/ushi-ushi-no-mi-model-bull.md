@@ -17,6 +17,10 @@ tags:
 | **Abilities** | 9: 9 active, 0 passive |
 | **Transformations** | [Bull Heavy Point](#bull-heavy-point), [Bull Walk Point](#bull-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/bull-heavy-point forms/bull-walk-point"></div>
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -26,6 +30,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ## Bull Heavy Point { #bull-heavy-point }
 
 ![](../abilities/bull-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Bull Heavy Point](../forms/bull-heavy-point.png){ .form-picture }
 
 Transforms the user into a Holstein bull-man who keeps the use of his hands.
 
@@ -70,6 +76,8 @@ Transforms the user into a Holstein bull-man who keeps the use of his hands.
 ## Bull Walk Point { #bull-walk-point }
 
 ![](../abilities/bull-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Bull Walk Point](../forms/bull-walk-point.png){ .form-picture }
 
 Transforms the user into a Holstein bull, heavy and hard to stop.
 

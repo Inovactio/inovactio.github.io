@@ -21,7 +21,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/omocha objects/little-black-bears objects/atamawari-ningyo"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/omocha objects/little-black-bears objects/atamawari-ningyo objects/omocha-no-kuni"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -221,6 +221,8 @@ The user turns the toy they are looking at back into what it was. The other toys
 ## Omocha no Kuni { #omocha-no-kuni }
 
 ![](../abilities/omocha-no-kuni.png){ .ability-icon } *Active · Awakening*
+
+![Omocha no Kuni](../objects/omocha-no-kuni.png){ .form-picture }
 
 Applies ![](../effect-icons/toy.png){ .effect-mini }[Toy](../effects.md#effect-toy)
 

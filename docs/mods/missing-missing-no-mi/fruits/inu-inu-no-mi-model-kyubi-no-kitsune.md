@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/kyubi-heavy-point forms/kyubi-walk-point objects/kyubi-fox-fire objects/kyubi-fox-fire-ring"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/kyubi-heavy-point forms/kyubi-walk-point objects/kyubi-fox-fire objects/kyubi-fox-fire-ring objects/kyubi-vanish"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -332,6 +332,8 @@ Only in the hybrid or the fox form
 ## Vanish { #kyubi-vanish }
 
 ![](../abilities/kyubi-vanish.png){ .ability-icon } *Active*
+
+![Vanish](../objects/kyubi-vanish.png){ .form-picture }
 
 Applies ![](../effect-icons/vanished.png){ .effect-mini }[Vanished](../effects.md#effect-vanished)
 

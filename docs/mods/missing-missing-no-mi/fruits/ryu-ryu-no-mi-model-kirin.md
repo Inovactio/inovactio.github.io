@@ -17,6 +17,10 @@ tags:
 | **Abilities** | 12: 11 active, 1 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Kirin Heavy Point](#kirin-heavy-point), [Kirin Walk Point](#kirin-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/kirin-heavy-point forms/kirin-walk-point objects/kirin-log-outouto objects/kirin-nightmare-holes objects/kirin-outouto-put"></div>
+
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -26,6 +30,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ## Kirin Heavy Point { #kirin-heavy-point }
 
 ![](../abilities/kirin-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Kirin Heavy Point](../forms/kirin-heavy-point.png){ .form-picture }
 
 Transforms the user into a qilin centaur that walks on golden clouds.
 
@@ -74,6 +80,8 @@ Transforms the user into a qilin centaur that walks on golden clouds.
 ## Kirin Walk Point { #kirin-walk-point }
 
 ![](../abilities/kirin-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Kirin Walk Point](../forms/kirin-walk-point.png){ .form-picture }
 
 Transforms the user into a qilin that walks on golden clouds.
 
@@ -125,6 +133,8 @@ Transforms the user into a qilin that walks on golden clouds.
 
 ![](../abilities/kirin-log-outouto.png){ .ability-icon } *Active*
 
+![Log Outouto](../objects/kirin-log-outouto.png){ .form-picture }
+
 The user sweeps round in a circle and the enemies around fall asleep. A blow does not wake them; bosses sleep half as long
 
 | Stat | Value |
@@ -151,6 +161,8 @@ The user shoots a beam of rings: the first enemy it meets falls asleep. A blow d
 
 ![](../abilities/kirin-nightmare-holes.png){ .ability-icon } *Active*
 
+![Nightmare Holes](../objects/kirin-nightmare-holes.png){ .form-picture }
+
 A hole of nightmare opens under each sleeper nearby, and the shadow of what it fears climbs out and fights for the user. Struck down, it rises once more. With no sleeper, the user's own nightmare comes out
 
 | Stat | Value |
@@ -162,6 +174,8 @@ A hole of nightmare opens under each sleeper nearby, and the shadow of what it f
 ## Outouto Put { #kirin-outouto-put }
 
 ![](../abilities/kirin-outouto-put.png){ .ability-icon } *Active*
+
+![Outouto Put](../objects/kirin-outouto-put.png){ .form-picture }
 
 The enemy the user looks at dozes off, and a stronger shadow of what it fears is pulled out of its dream to fight it
 

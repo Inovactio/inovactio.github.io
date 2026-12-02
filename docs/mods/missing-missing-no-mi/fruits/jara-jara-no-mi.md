@@ -18,6 +18,47 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Gigantea](#gigantea) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/chain-lock forms/gigantea"></div>
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, at size 1, third person.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Chain Hammer](../animations/chain-hammer-900.webp){ loading=lazy }
+      <figcaption>Chain Hammer</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Chain Lock](../animations/chain-lock-900.webp){ loading=lazy }
+      <figcaption>Chain Lock</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Gigantea](../animations/gigantea-900.webp){ loading=lazy }
+      <figcaption>Gigantea</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mad Anchor](../animations/mad-anchor-900.webp){ loading=lazy }
+      <figcaption>Mad Anchor</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mad Chain](../animations/mad-chain-900.webp){ loading=lazy }
+      <figcaption>Mad Chain</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mad Collar](../animations/mad-collar-900.webp){ loading=lazy }
+      <figcaption>Mad Collar</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Treasure Chain](../animations/treasure-chain-900.webp){ loading=lazy }
+      <figcaption>Treasure Chain</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -87,6 +128,8 @@ The user shoots 8 chains from their arm where they are looking, each stabbing th
 ## Chain Lock { #chain-lock }
 
 ![](../abilities/chain-lock.png){ .ability-icon } *Active*
+
+![Chain Lock](../objects/chain-lock.png){ .form-picture }
 
 The user throws a chain at the enemy they are looking at and wraps it round them: the enemy cannot move, and the chains squeeze it every second
 
@@ -209,6 +252,8 @@ Diamond chains go half through armour, and make the armour of Gigantea 50% stron
 ## Gigantea { #gigantea }
 
 ![](../abilities/gigantea.png){ .ability-icon } *Active · Transformation*
+
+![Gigantea](../forms/gigantea.png){ .form-picture }
 
 The user wraps chains round their whole body: a hard armour, and a body twice as big. Their punches are heavier, they are harder to push and a little slower
 

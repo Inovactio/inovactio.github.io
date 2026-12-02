@@ -14,7 +14,7 @@
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/collar"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/collar forms/red-collar"></div>
 
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -77,6 +77,8 @@ The user orders the collared creature they are looking at to its full strength, 
 ## Red Collar { #red-collar }
 
 ![](../abilities/red-collar.png){ .ability-icon } *Active · Transformation*
+
+![Red Collar](../forms/red-collar.png){ .form-picture }
 
 The user puts a red collar on their own neck and orders themselves to their full strength, they grow, hit harder, move and strike faster and take less damage
 

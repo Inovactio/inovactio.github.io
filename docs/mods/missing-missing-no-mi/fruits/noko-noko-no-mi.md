@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/spin-drill objects/run-hypha objects/fatal-bomb"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/spin-drill objects/run-hypha objects/fatal-bomb objects/lot-stiffen"></div>
 
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -123,6 +123,8 @@ The user fires 5 streams of spores at once in front of them, each bullet poisons
 ## Lot Stiffen { #lot-stiffen }
 
 ![](../abilities/lot-stiffen.png){ .ability-icon } *Active*
+
+![Lot Stiffen](../objects/lot-stiffen.png){ .form-picture }
 
 The user creates 6 copies of themselves made of spores that attract the enemies around. A destroyed copy leaves a small cloud of spores
 

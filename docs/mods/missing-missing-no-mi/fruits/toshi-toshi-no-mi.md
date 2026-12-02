@@ -24,7 +24,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/old-self forms/nika-mitaina-mirai"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/old-self forms/nika-mitaina-mirai forms/nika-mitaina-mirai-awakened forms/distortion-future forms/distortion-future-awakened forms/atashi-ga-ichiban-jiyuna-mirai forms/child-self"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -63,6 +63,8 @@ The user's belief in their futures, up to 100. It rises when they land blows and
 
 ![](../abilities/distortion-future.png){ .ability-icon } *Active · Transformation*
 
+![Distortion Future](../forms/distortion-future.png){ .form-picture .awk-n }![Distortion Future, awakened](../forms/distortion-future-awakened.png){ .form-picture .awk-a }
+
 Applies ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), ![](../effect-icons/younger.png){ .effect-mini }[Younger](../effects.md#effect-younger)
 
 The user ages into a possible future of theirs, big and muscular, they hit harder and take less damage.
@@ -89,7 +91,7 @@ Each future costs conviction to start and every second, and ends when none is le
 
 ![](../abilities/nika-mitaina-mirai.png){ .ability-icon } *Active · Transformation · Awakening*
 
-![Nika Mitaina Mirai](../forms/nika-mitaina-mirai.png){ .form-picture }
+![Nika Mitaina Mirai](../forms/nika-mitaina-mirai.png){ .form-picture .awk-n }![Nika Mitaina Mirai, awakened](../forms/nika-mitaina-mirai-awakened.png){ .form-picture .awk-a }
 
 The user ages into a future like Nika, their arms stretch and their fist inflates, they reach further, jump higher and take no fall damage. It allows Tokudai!! "Nika no Punch". It costs conviction to start and every second, and ends when none is left.
 
@@ -140,6 +142,8 @@ Needs Armament Haki mastery
 ## Atashi Ga Ichiban Jiyuna Mirai { #atashi-ga-ichiban-jiyuna-mirai }
 
 ![](../abilities/atashi-ga-ichiban-jiyuna-mirai.png){ .ability-icon } *Active · Transformation · Awakening*
+
+![Atashi Ga Ichiban Jiyuna Mirai](../forms/atashi-ga-ichiban-jiyuna-mirai.png){ .form-picture }
 
 Applies ![](../effect-icons/exhausted-future.png){ .effect-mini }[Exhausted Future](../effects.md#effect-exhausted-future)
 
@@ -310,6 +314,8 @@ The user takes years off an ally in front of them, or off themselves if nobody i
 ![](../abilities/child-self.png){ .ability-icon } *Active · Transformation*
 
 ![Old Self](../forms/old-self.png){ .form-picture }
+
+![Child Self](../forms/child-self.png){ .form-picture }
 
 The user takes back their real age and is a child again, small and quick, and creatures notice them from half as far, but they have less health and their blows are weaker.
 

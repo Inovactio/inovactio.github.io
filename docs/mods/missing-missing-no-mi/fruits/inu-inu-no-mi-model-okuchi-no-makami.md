@@ -19,7 +19,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/okuchi-heavy-point forms/okuchi-walk-point objects/namuji-hyoga"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/okuchi-heavy-point forms/okuchi-walk-point objects/namuji-hyoga objects/okuchi-ice-wall"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -333,6 +333,8 @@ With Frost Weapon the held weapon, or the bare hand, is coated in ice for a whil
 ## Ice Wall { #okuchi-ice-wall }
 
 ![](../abilities/okuchi-ice-wall.png){ .ability-icon } *Active*
+
+![Ice Wall](../objects/okuchi-ice-wall.png){ .form-picture }
 
 A wall of ice rises in front of the user and stops enemies and projectiles for a while. Using the ability again brings the wall down
 

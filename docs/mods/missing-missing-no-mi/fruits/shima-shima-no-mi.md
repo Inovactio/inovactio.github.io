@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/shima-island-arm objects/shima-island-hand objects/shima-arm-swarm objects/shima-rising-ground objects/shima-island-face"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/shima-island-arm objects/shima-island-hand objects/shima-arm-swarm objects/shima-rising-ground objects/shima-island-face objects/shima-merge"></div>
 
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -31,6 +31,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ## Merge { #shima-merge }
 
 ![](../abilities/shima-merge.png){ .ability-icon } *Active*
+
+![Merge](../objects/shima-merge.png){ .form-picture }
 
 Applies ![](../effect-icons/island-spirit.png){ .effect-mini }[Island Spirit](../effects.md#effect-island-spirit)
 

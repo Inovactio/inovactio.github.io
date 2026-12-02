@@ -21,7 +21,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/punc-bala forms/fashion-punc"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/punc-bala forms/fashion-punc objects/punc-field"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -46,6 +46,10 @@ In 3D: drag to turn, scroll or pinch to zoom.
     <figure markdown="span">
       ![Fashion Punc](../animations/pamu-fashion-punc-swell.webp){ loading=lazy }
       <figcaption>Fashion Punc</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Punc Field (awakening)](../animations/punc-field-900.webp){ loading=lazy }
+      <figcaption>Punc Field (awakening)</figcaption>
     </figure>
     </div>
 <!-- /animations -->
@@ -373,6 +377,8 @@ Inflates the ground in a huge area around the user and then makes it all explode
 ## Punc Field { #punc-field }
 
 ![](../abilities/punc-field.png){ .ability-icon } *Active · Awakening*
+
+![Punc Field](../objects/punc-field.png){ .form-picture }
 
 Awakened. The ground swells and bursts under every enemy around where the user stood, again and again, and the swelling runs from one enemy to the next. Use the ability again, or wait, and everything still swollen bursts at once, harder the more bursts there were.
 

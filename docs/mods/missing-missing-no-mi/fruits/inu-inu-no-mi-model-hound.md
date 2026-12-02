@@ -19,6 +19,10 @@ tags:
 | **Abilities** | 8: 8 active, 0 passive |
 | **Transformations** | [Hound Heavy Point](#hound-heavy-point), [Hound Walk Point](#hound-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/hound-heavy-point forms/hound-walk-point objects/hound-phantom-pack"></div>
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -28,6 +32,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ## Hound Heavy Point { #hound-heavy-point }
 
 ![](../abilities/hound-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Hound Heavy Point](../forms/hound-heavy-point.png){ .form-picture }
 
 Transforms the user into a hound-man, a tireless tracker with a bloodhound's ears and nose.
 
@@ -68,6 +74,8 @@ Transforms the user into a hound-man, a tireless tracker with a bloodhound's ear
 ## Hound Walk Point { #hound-walk-point }
 
 ![](../abilities/hound-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Hound Walk Point](../forms/hound-walk-point.png){ .form-picture }
 
 Transforms the user into a big red bloodhound that runs its prey down.
 
@@ -252,6 +260,8 @@ Awakened. Every enemy around becomes the user's prey for a while: it glows, the 
 ## Phantom Pack { #hound-phantom-pack }
 
 ![](../abilities/hound-phantom-pack.png){ .ability-icon } *Active · Awakening*
+
+![Phantom Pack](../objects/hound-phantom-pack.png){ .form-picture }
 
 Awakened. The user calls a pack of spectral bloodhounds. They run down the user's marked prey, or else the nearest enemies, and their bites slow it. Used again, the pack goes.
 

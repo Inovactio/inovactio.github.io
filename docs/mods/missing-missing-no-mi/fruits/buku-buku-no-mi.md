@@ -20,7 +20,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/buku-page objects/buku-barrage objects/buku-flying-book objects/buku-wall"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/buku-page objects/buku-barrage objects/buku-flying-book objects/buku-wall objects/buku-swallow objects/buku-sekai"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -178,6 +178,8 @@ Great books stand in a row in front of the user and stop enemies and projectiles
 
 ![](../abilities/buku-swallow.png){ .ability-icon } *Active*
 
+![Swallowing Book](../objects/buku-swallow.png){ .form-picture }
+
 An open book in front of the user swallows the projectiles that come from the front
 
 Using it again throws them all back where the user looks. If the book closes by itself they are lost
@@ -203,6 +205,8 @@ A book floats under the feet of the user and carries them. The user can fly unti
 ## Hon no Sekai { #buku-sekai }
 
 ![](../abilities/buku-sekai.png){ .ability-icon } *Active*
+
+![Hon no Sekai](../objects/buku-sekai.png){ .form-picture }
 
 Applies ![](../effect-icons/world-of-books.png){ .effect-mini }[World of Books](../effects.md#effect-world-of-books)
 

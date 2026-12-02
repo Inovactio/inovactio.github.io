@@ -21,7 +21,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/gon-bomba objects/gon-lancia objects/gon-incantesimo forms/golden-armour"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/gon-bomba objects/gon-lancia objects/gon-incantesimo forms/golden-armour forms/golden-tesoro"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -303,6 +303,8 @@ The user covers their whole body with gold, becoming much tougher and harder to 
 ## Golden Tesoro { #golden-tesoro }
 
 ![](../abilities/golden-tesoro.png){ .ability-icon } *Active · Transformation*
+
+![Golden Tesoro](../forms/golden-tesoro.png){ .form-picture }
 
 The user creates a giant golden body around them, the hits damages the gold instead of the user and it repairs itself while standing among gold blocks. The golem breaks when there is no gold left. The size can be changed before using it, a bigger golem is slower and golems can't jump.
 

@@ -17,6 +17,10 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Onigumo Heavy Point](#onigumo-heavy-point), [Onigumo Walk Point](#onigumo-walk-point) |
 
+In 3D: drag to turn, scroll or pinch to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/onigumo-heavy-point forms/onigumo-walk-point"></div>
+
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
@@ -26,6 +30,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ## Onigumo Heavy Point { #onigumo-heavy-point }
 
 ![](../abilities/onigumo-heavy-point.png){ .ability-icon } *Active · Transformation*
+
+![Onigumo Heavy Point](../forms/onigumo-heavy-point.png){ .form-picture }
 
 Transforms the user into a spider-man: six spider arms grow out of the back of the head and strike beside the user's own hands.
 
@@ -68,6 +74,8 @@ Transforms the user into a spider-man: six spider arms grow out of the back of t
 ## Onigumo Walk Point { #onigumo-walk-point }
 
 ![](../abilities/onigumo-walk-point.png){ .ability-icon } *Active · Transformation*
+
+![Onigumo Walk Point](../forms/onigumo-walk-point.png){ .form-picture }
 
 Transforms the user into a big spider that climbs walls.
 

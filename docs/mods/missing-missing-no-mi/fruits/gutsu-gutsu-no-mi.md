@@ -21,7 +21,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/molten-shot objects/molten-stream objects/molten-sphere forms/metal-coat"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/molten-shot objects/molten-stream objects/molten-sphere forms/metal-coat forms/overfed"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -260,6 +260,8 @@ The user covers their whole body with the metal of their furnace. They become mu
 ## Overfed { #overfed }
 
 ![](../abilities/overfed.png){ .ability-icon } *Active · Transformation*
+
+![Overfed](../forms/overfed.png){ .form-picture }
 
 With at least 32 ingots in the furnace, the user's body swells. They are bigger, much stronger and harder to push. They are so hot that enemies close to them are burned, ice and snow melt and what can burn catches fire. The fuller the furnace, the hotter and the further.
 

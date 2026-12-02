@@ -21,7 +21,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/nuke-suzume objects/nobori-ryu objects/kazenbo objects/ink-snakes"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/nuke-suzume objects/nobori-ryu objects/kazenbo objects/ink-snakes forms/flat-hiding"></div>
 
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -218,6 +218,8 @@ Needs a brush in one hand
 ## Flat Hiding { #flat-hiding }
 
 ![](../abilities/flat-hiding.png){ .ability-icon } *Active · Transformation*
+
+![Flat Hiding](../forms/flat-hiding.png){ .form-picture }
 
 The user flattens against the wall beside them and becomes a drawing on it, for 30 seconds at most. Monsters lose track of them and their name can't be seen.
 
