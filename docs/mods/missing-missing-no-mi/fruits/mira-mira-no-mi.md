@@ -12,7 +12,7 @@
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/mira-reflection forms/mira-image"></div>
+<div class="model-viewer" data-models="../../" data-ids="objects/mira-reflection"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -84,8 +84,6 @@ Used inside Mirro-World next to a mirror, the user's hand comes out of its twin 
 ## Mirror Image { #mira-image }
 
 ![](../abilities/mira-image.png){ .ability-icon } *Active*
-
-![Mirror Image](../forms/mira-image.png){ .form-picture }
 
 The user takes the look of whoever they look at. Creatures on the side of the one copied leave the user alone, and creatures that go for the one copied may go for the user instead.
 

@@ -19,7 +19,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/kirin-heavy-point forms/kirin-walk-point objects/kirin-log-outouto objects/kirin-nightmare-holes objects/kirin-outouto-put"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/kirin-heavy-point forms/kirin-walk-point objects/kirin-log-outouto"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -214,8 +214,6 @@ The user shoots a beam of rings: the first enemy it meets falls asleep. A blow d
 
 ![](../abilities/kirin-nightmare-holes.png){ .ability-icon } *Active*
 
-![Nightmare Holes](../objects/kirin-nightmare-holes.png){ .form-picture }
-
 A hole of nightmare opens under each sleeper nearby, and the shadow of what it fears climbs out and fights for the user. Struck down, it rises once more. With no sleeper, the user's own nightmare comes out
 
 | Stat | Value |
@@ -227,8 +225,6 @@ A hole of nightmare opens under each sleeper nearby, and the shadow of what it f
 ## Outouto Put { #kirin-outouto-put }
 
 ![](../abilities/kirin-outouto-put.png){ .ability-icon } *Active*
-
-![Outouto Put](../objects/kirin-outouto-put.png){ .form-picture }
 
 The enemy the user looks at dozes off, and a stronger shadow of what it fears is pulled out of its dream to fight it
 

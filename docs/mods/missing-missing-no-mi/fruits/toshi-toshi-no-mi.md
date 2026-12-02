@@ -24,7 +24,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/old-self forms/nika-mitaina-mirai forms/nika-mitaina-mirai-awakened forms/nika-mitaina-mirai-awakened forms/distortion-future forms/distortion-future-awakened forms/distortion-future-awakened forms/atashi-ga-ichiban-jiyuna-mirai forms/child-self"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/old-self forms/nika-mitaina-mirai forms/nika-mitaina-mirai-awakened forms/distortion-future forms/distortion-future-awakened forms/atashi-ga-ichiban-jiyuna-mirai forms/child-self"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -90,8 +90,6 @@ Each future costs conviction to start and every second, and ends when none is le
 ## Distortion Future: Nika Mitaina Mirai { #nika-mitaina-mirai }
 
 ![](../abilities/nika-mitaina-mirai.png){ .ability-icon } *Active · Transformation · Awakening*
-
-![Nika Mitaina Mirai](../forms/nika-mitaina-mirai.png){ .form-picture .awk-n }![Nika Mitaina Mirai, awakened](../forms/nika-mitaina-mirai-awakened.png){ .form-picture .awk-a }
 
 ![Nika Mitaina Mirai](../forms/nika-mitaina-mirai.png){ .form-picture .awk-n }![Nika Mitaina Mirai, awakened](../forms/nika-mitaina-mirai-awakened.png){ .form-picture .awk-a }
 

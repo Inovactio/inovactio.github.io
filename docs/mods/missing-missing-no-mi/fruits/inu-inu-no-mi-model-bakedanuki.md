@@ -19,7 +19,7 @@ tags:
 
 In 3D: drag to turn, scroll or pinch to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/bake-danuki-walk-point forms/bake-danuki-heavy-point objects/hyakki-yako"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/bake-danuki-walk-point forms/bake-danuki-heavy-point"></div>
 
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -235,8 +235,6 @@ While in a bake-danuki form, the user writes "medicine" on a leaf, which heals 8
 ## Hyakki Yako { #hyakki-yako }
 
 ![](../abilities/hyakki-yako.png){ .ability-icon } *Active*
-
-![Hyakki Yako](../objects/hyakki-yako.png){ .form-picture }
 
 While in a bake-danuki form, the user throws a storm of leaves that strikes every foe around them. Out of it come clones of the last four people they have seen, at a quarter of their strength, for 15 seconds
 
