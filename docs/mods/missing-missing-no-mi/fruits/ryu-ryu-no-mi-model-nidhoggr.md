@@ -80,18 +80,18 @@ Transforms the user into a dragon hybrid with black dragon plates on their face,
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +3 |
 | Knockback Resistance | +0.75 |
-| Step Height | +1 |
-| Speed | +0.15 |
-| Armor Toughness | +9 |
+| Max Health | +20 |
+| Block Reach | +3 |
+| Entity Reach | +3 |
+| Toughness | +8 |
+| Fall Resistance | +500 |
 | Armor | +22 |
 | Jump Height | +0.5 |
-| Fall Resistance | +500 |
 | Punch Damage | +15 |
-| Max Health | +20 |
-| Toughness | +8 |
-| Block Reach | +3 |
+| Armor Toughness | +9 |
+| Speed | +0.15 |
+| Step Height | +1 |
 | Max Health | x1.25 |
 
 </div>
@@ -102,19 +102,19 @@ Transforms the user into a dragon hybrid with black dragon plates on their face,
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +3 |
-| Armor | <span class="awk-v">+33</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +0.5 |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+12</span> |
-| Block Reach | +3 |
 | Knockback Resistance | +0.75 |
-| Step Height | +1 |
-| Speed | +0.15 |
-| Armor Toughness | +9 |
+| Entity Reach | +3 |
+| Fall Resistance | +500 |
 | Punch Damage | <span class="awk-v">+22.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 | Max Health | <span class="awk-v">+30</span> |
+| Block Reach | +3 |
+| Toughness | <span class="awk-v">+12</span> |
+| Armor | <span class="awk-v">+33</span> |
+| Jump Height | +0.5 |
+| Armor Toughness | +9 |
+| Speed | +0.15 |
+| Step Height | +1 |
 | Max Health | x1.25 |
 
 </div>
@@ -138,18 +138,18 @@ Transforms the user into the Nidhoggr, a huge black dragon with four legs and tw
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +13 |
 | Knockback Resistance | +1 |
-| Step Height | +1 |
-| Speed | +0.21 |
-| Armor Toughness | +12 |
+| Max Health | +30 |
+| Block Reach | +13 |
+| Entity Reach | +13 |
+| Toughness | +18 |
+| Fall Resistance | +500 |
 | Armor | +28 |
 | Jump Height | +1.2 |
-| Fall Resistance | +500 |
 | Punch Damage | +20 |
-| Max Health | +30 |
-| Toughness | +18 |
-| Block Reach | +13 |
+| Armor Toughness | +12 |
+| Speed | +0.21 |
+| Step Height | +1 |
 | Max Health | x1.5 |
 
 </div>
@@ -160,19 +160,19 @@ Transforms the user into the Nidhoggr, a huge black dragon with four legs and tw
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +13 |
-| Armor | <span class="awk-v">+42</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.2 |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+27</span> |
-| Block Reach | +13 |
 | Knockback Resistance | +1 |
-| Step Height | +1 |
-| Speed | +0.21 |
-| Armor Toughness | +12 |
+| Entity Reach | +13 |
+| Fall Resistance | +500 |
 | Punch Damage | <span class="awk-v">+30</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 | Max Health | <span class="awk-v">+45</span> |
+| Block Reach | +13 |
+| Toughness | <span class="awk-v">+27</span> |
+| Armor | <span class="awk-v">+42</span> |
+| Jump Height | +1.2 |
+| Armor Toughness | +12 |
+| Speed | +0.21 |
+| Step Height | +1 |
 | Max Health | x1.5 |
 
 </div>

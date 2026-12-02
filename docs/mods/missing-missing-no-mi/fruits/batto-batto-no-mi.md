@@ -68,14 +68,14 @@ The user grows two big bat wings on their back, they can fly and still use their
 
 | Stat | Value |
 |---|---|
-| Speed | +0.14 |
+| Max Health | x1.2 |
+| Toughness | +2 |
+| Fall Resistance | +500 |
+| Attack Speed | +0.2 |
 | Armor | +5 |
 | Jump Height | +1.5 |
-| Fall Resistance | +500 |
 | Punch Damage | +6 |
-| Max Health | x1.2 |
-| Attack Speed | +0.2 |
-| Toughness | +2 |
+| Speed | +0.14 |
 
 </div>
 
@@ -85,15 +85,15 @@ The user grows two big bat wings on their back, they can fly and still use their
 
 | Stat | Value |
 |---|---|
-| Speed | +0.14 |
-| Armor | <span class="awk-v">+9</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.5 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+9</span> |
 | Max Health | <span class="awk-v">x1.32</span> |
-| Attack Speed | +0.2 |
 | Toughness | <span class="awk-v">+4</span> |
+| Fall Resistance | +500 |
+| Attack Speed | +0.2 |
+| Armor | <span class="awk-v">+9</span> |
+| Jump Height | +1.5 |
+| Punch Damage | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.14 |
 
 </div>
 
@@ -116,14 +116,14 @@ Transforms the user into a bat, quick and nimble in the air
 
 | Stat | Value |
 |---|---|
-| Speed | +0.28 |
+| Max Health | x1.1 |
+| Toughness | +1 |
+| Fall Resistance | +500 |
+| Attack Speed | +0.3 |
 | Armor | +2 |
 | Jump Height | +1 |
-| Fall Resistance | +500 |
 | Punch Damage | +4 |
-| Max Health | x1.1 |
-| Attack Speed | +0.3 |
-| Toughness | +1 |
+| Speed | +0.28 |
 
 </div>
 
@@ -133,15 +133,15 @@ Transforms the user into a bat, quick and nimble in the air
 
 | Stat | Value |
 |---|---|
-| Speed | +0.28 |
-| Armor | <span class="awk-v">+6</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+6</span> |
 | Max Health | <span class="awk-v">x1.15</span> |
-| Attack Speed | +0.3 |
 | Toughness | <span class="awk-v">+3</span> |
+| Fall Resistance | +500 |
+| Attack Speed | +0.3 |
+| Armor | <span class="awk-v">+6</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+6</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.28 |
 
 </div>
 

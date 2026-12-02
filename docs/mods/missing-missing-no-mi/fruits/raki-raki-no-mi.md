@@ -55,7 +55,7 @@ The user's stolen luck, up to 100. It slowly goes back to its owners. While some
 
 ![](../abilities/raki-luck-theft.png){ .ability-icon } *Active*
 
-The user touches the one they look at and steals their luck. The victim is unlucky for a while: its blows miss, it trips, drops what it holds, catches fire, or something falls on its head. It also has Minecraft's Bad Luck for that time
+The user touches the one they look at and steals their luck. The victim is unlucky for a while, its blows miss, it trips, drops what it holds, catches fire, or something falls on its head. It also has Minecraft's Bad Luck for that time
 
 <div class="awk-n" markdown>
 
@@ -123,9 +123,9 @@ The user throws a gold coin, paid with one of their own berries. With enough luc
 
 ![](../abilities/raki-stroke-of-luck.png){ .ability-icon } *Active*
 
-The user spends luck on a sure thing: the next creature they kill soon drops its loot twice. Never a Devil Fruit. The user also gains Minecraft's Luck for a few minutes. Press ALT to switch to Sure Critical
+The user spends luck on a sure thing, the next creature they kill soon drops its loot twice. Never a Devil Fruit. The user also gains Minecraft's Luck for a few minutes. Press ALT to switch to Sure Critical
 
-With the **Alt key** it is **Sure Critical**: the user spends luck on a sure thing: the next damage they deal soon, any blow or technique, is doubled. The user also gains Minecraft's Luck for a few minutes. Press ALT to switch to Doubled Loot
+With the **Alt key** it is **Sure Critical**: the user spends luck on a sure thing, the next damage they deal soon, any blow or ability, is doubled. The user also gains Minecraft's Luck for a few minutes. Press ALT to switch to Doubled Loot
 
 | Stat | Doubled Loot | Sure Critical |
 |---|---|---|

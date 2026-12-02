@@ -188,7 +188,7 @@ The user can see through everything. Invisible creatures nearby are visible to t
 
 ![Peeping Mind: Kioku](../objects/peeping-mind-kioku.png){ .form-picture }
 
-Awakened. A great eye opens again and again over the ground around where the user stands. Every enemy there that doesn't turn its back to it has its mind read: it forgets the last ability it used, or who it was fighting, and the user sees it through walls. Using it again closes the eye.
+Awakened. A great eye opens again and again over the ground around where the user stands. Every enemy there that doesn't turn its back to it has its mind read, it forgets the last ability it used, or who it was fighting, and the user sees it through walls. Using it again closes the eye.
 
 | Stat | Value |
 |---|---|

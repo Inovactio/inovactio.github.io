@@ -70,7 +70,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 ![Onigumo Heavy Point](../forms/onigumo-heavy-point.png){ .form-picture }
 
-Transforms the user into a spider-man: six spider arms grow out of the back of the head and strike beside the user's own hands.
+Transforms the user into a spider-man, six spider arms grow out of the back of the head and strike beside the user's own hands.
 
 | Stat | Value |
 |---|---|
@@ -83,12 +83,12 @@ Transforms the user into a spider-man: six spider arms grow out of the back of t
 
 | Stat | Value |
 |---|---|
+| Max Health | +10 |
 | Entity Reach | +1 |
-| Speed | +0.07 |
+| Toughness | +3 |
 | Armor | +15 |
 | Punch Damage | +7 |
-| Max Health | +10 |
-| Toughness | +3 |
+| Speed | +0.07 |
 
 </div>
 
@@ -98,13 +98,13 @@ Transforms the user into a spider-man: six spider arms grow out of the back of t
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1 |
-| Speed | +0.07 |
-| Armor | <span class="awk-v">+22.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+10.5</span> |
 | Max Health | <span class="awk-v">+15</span> |
+| Entity Reach | +1 |
 | Toughness | <span class="awk-v">+5</span> |
+| Armor | <span class="awk-v">+22.5</span> |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.07 |
 
 </div>
 
@@ -127,12 +127,12 @@ Transforms the user into a big spider that climbs walls.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.24 |
-| Armor | +16 |
-| Punch Damage | +8 |
 | Max Health | +16 |
 | Toughness | +4 |
+| Armor | +16 |
+| Punch Damage | +8 |
+| Speed | +0.24 |
+| Step Height | +1 |
 
 </div>
 
@@ -142,13 +142,13 @@ Transforms the user into a big spider that climbs walls.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.24 |
-| Armor | <span class="awk-v">+24</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+12</span> |
 | Max Health | <span class="awk-v">+24</span> |
 | Toughness | <span class="awk-v">+6</span> |
+| Armor | <span class="awk-v">+24</span> |
+| Punch Damage | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.24 |
+| Step Height | +1 |
 
 </div>
 
@@ -156,7 +156,7 @@ Transforms the user into a big spider that climbs walls.
 
 ![](../abilities/eight-arm-flurry.png){ .ability-icon } *Active*
 
-The user strikes the enemies in front again and again with all eight arms (the spider: its front legs). The last blow sends them flying.
+The user strikes the enemies in front again and again with all eight arms (the spider uses its front legs). The last blow sends them flying.
 
 <div class="awk-n" markdown>
 

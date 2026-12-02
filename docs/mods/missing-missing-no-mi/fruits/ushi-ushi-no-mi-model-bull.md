@@ -92,12 +92,12 @@ Transforms the user into a Holstein bull-man who keeps the use of his hands.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.5 |
-| Step Height | +1 |
-| Speed | +0.1 |
-| Armor | +15 |
-| Punch Damage | +9 |
 | Max Health | +14 |
 | Toughness | +4 |
+| Armor | +15 |
+| Punch Damage | +9 |
+| Speed | +0.1 |
+| Step Height | +1 |
 
 </div>
 
@@ -108,13 +108,13 @@ Transforms the user into a Holstein bull-man who keeps the use of his hands.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.5 |
-| Step Height | +1 |
-| Speed | +0.1 |
-| Armor | <span class="awk-v">+22.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+13.5</span> |
 | Max Health | <span class="awk-v">+21</span> |
 | Toughness | <span class="awk-v">+6</span> |
+| Armor | <span class="awk-v">+22.5</span> |
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.1 |
+| Step Height | +1 |
 
 </div>
 
@@ -138,13 +138,13 @@ Transforms the user into a Holstein bull, heavy and hard to stop.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +1 |
-| Step Height | +1 |
-| Speed | +0.28 |
+| Max Health | +26 |
+| Toughness | +10 |
 | Armor | +18 |
 | Jump Height | +0.5 |
 | Punch Damage | +12 |
-| Max Health | +26 |
-| Toughness | +10 |
+| Speed | +0.28 |
+| Step Height | +1 |
 
 </div>
 
@@ -155,14 +155,14 @@ Transforms the user into a Holstein bull, heavy and hard to stop.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +1 |
-| Step Height | +1 |
-| Speed | +0.28 |
-| Armor | <span class="awk-v">+27</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +0.5 |
-| Punch Damage | <span class="awk-v">+18</span> |
 | Max Health | <span class="awk-v">+39</span> |
 | Toughness | <span class="awk-v">+15</span> |
+| Armor | <span class="awk-v">+27</span> |
+| Jump Height | +0.5 |
+| Punch Damage | <span class="awk-v">+18</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.28 |
+| Step Height | +1 |
 
 </div>
 

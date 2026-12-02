@@ -187,14 +187,14 @@ Building the mech takes metal blocks near the user, or 8 iron ingots and 2 coppe
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +0.5 |
-| Step Height | +1 |
-| Armor | +8 |
-| Fall Resistance | +6 |
-| Punch Damage | +10 |
-| Attack Speed | <span class="stat-malus">x0.85</span> |
 | Block Reach | +2 |
+| Entity Reach | +2 |
+| Fall Resistance | +6 |
+| Attack Speed | <span class="stat-malus">x0.85</span> |
+| Armor | +8 |
+| Punch Damage | +10 |
+| Step Height | +1 |
 
 ## Ultimate Faust { #ultimate-faust }
 
@@ -258,9 +258,9 @@ Needs Armament Haki mastery
 
 | Stat | Value |
 |---|---|
-| Speed | x1.2 |
 | Armor | +8 |
 | Punch Damage | +12 |
+| Speed | x1.2 |
 
 ## Det Sterkeste Strike { #det-sterkeste-strike }
 

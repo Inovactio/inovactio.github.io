@@ -100,14 +100,14 @@ Transforms the user into a qilin centaur that walks on golden clouds.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.5 |
-| Step Height | +1 |
-| Speed | +0.21 |
-| Armor | +16 |
-| Jump Height | +1.2 |
-| Fall Resistance | +500 |
-| Punch Damage | +14 |
 | Max Health | +20 |
 | Toughness | +5 |
+| Fall Resistance | +500 |
+| Armor | +16 |
+| Jump Height | +1.2 |
+| Punch Damage | +14 |
+| Speed | +0.21 |
+| Step Height | +1 |
 
 </div>
 
@@ -118,15 +118,15 @@ Transforms the user into a qilin centaur that walks on golden clouds.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.5 |
-| Step Height | +1 |
-| Speed | +0.21 |
-| Armor | <span class="awk-v">+24</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.2 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+21</span> |
 | Max Health | <span class="awk-v">+30</span> |
 | Toughness | <span class="awk-v">+7.5</span> |
+| Fall Resistance | +500 |
+| Armor | <span class="awk-v">+24</span> |
+| Jump Height | +1.2 |
+| Punch Damage | <span class="awk-v">+21</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.21 |
+| Step Height | +1 |
 
 </div>
 
@@ -149,16 +149,16 @@ Transforms the user into a qilin that walks on golden clouds.
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
-| Speed | +0.35 |
+| Max Health | +40 |
+| Entity Reach | +2 |
+| Toughness | +8 |
+| Fall Resistance | +500 |
 | Armor | +22 |
 | Jump Height | +1.6 |
-| Fall Resistance | +500 |
 | Punch Damage | +18 |
-| Max Health | +40 |
-| Toughness | +8 |
+| Speed | +0.35 |
+| Step Height | +1.5 |
 
 </div>
 
@@ -168,17 +168,17 @@ Transforms the user into a qilin that walks on golden clouds.
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
-| Speed | +0.35 |
-| Armor | <span class="awk-v">+33</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.6 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+27</span> |
 | Max Health | <span class="awk-v">+60</span> |
+| Entity Reach | +2 |
 | Toughness | <span class="awk-v">+12</span> |
+| Fall Resistance | +500 |
+| Armor | <span class="awk-v">+33</span> |
+| Jump Height | +1.6 |
+| Punch Damage | <span class="awk-v">+27</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.35 |
+| Step Height | +1.5 |
 
 </div>
 
@@ -188,7 +188,7 @@ Transforms the user into a qilin that walks on golden clouds.
 
 ![Log Outouto](../objects/kirin-log-outouto.png){ .form-picture }
 
-The user sweeps round in a circle and the enemies around fall asleep. A blow does not wake them; bosses sleep half as long
+The user sweeps round in a circle and the enemies around fall asleep. A blow does not wake them, bosses sleep half as long
 
 | Stat | Value |
 |---|---|
@@ -203,7 +203,7 @@ The user sweeps round in a circle and the enemies around fall asleep. A blow doe
 
 ![Sleep Rings](../objects/kirin-sleep-rings.png){ .form-picture }
 
-The user shoots a beam of rings: the first enemy it meets falls asleep. A blow does not wake it
+The user shoots a beam of rings, the first enemy it meets falls asleep. A blow does not wake it
 
 | Stat | Value |
 |---|---|
@@ -239,7 +239,7 @@ The enemy the user looks at dozes off, and a stronger shadow of what it fears is
 
 ![](../abilities/kirin-minei-ka.png){ .ability-icon } *Active*
 
-The enemy the user looks at falls into a sleep paralysis: its body can't move, even once awake. Longer on a sleeper
+The enemy the user looks at falls into a sleep paralysis, its body can't move, even once awake. Longer on a sleeper
 
 | Stat | Value |
 |---|---|
@@ -312,7 +312,7 @@ The user's hind hooves kick out behind them, throwing back every enemy there.
 
 ![](../abilities/kirin-yumeutsutsu.png){ .ability-icon } *Active*
 
-The user fuses with one of their nightmares and takes its body: twice as big, their blows half again as strong, and those around are slowed and weakened by fear
+The user fuses with one of their nightmares and takes its body, twice as big, their blows half again as strong, and those around are slowed and weakened by fear
 
 | Stat | Value |
 |---|---|
@@ -331,7 +331,7 @@ The user fuses with one of their nightmares and takes its body: twice as big, th
 
 ![](../abilities/kirin-dream-feast.png){ .ability-icon } *Active*
 
-The user pulls dishes out of the dream of a sleeper they look at: they fill the stomach but give no real sustenance, and fade after a minute
+The user pulls dishes out of the dream of a sleeper they look at, they fill the stomach but give no real sustenance, and fade after a minute
 
 | Stat | Value |
 |---|---|

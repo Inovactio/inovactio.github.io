@@ -87,14 +87,14 @@ Transforms the user into a massive koala-man, strong and hard to push back.
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.5 |
 | Knockback Resistance | +0.5 |
-| Speed | +0.04 |
+| Max Health | +6 |
+| Block Reach | +1.5 |
+| Entity Reach | +1.5 |
+| Toughness | +3 |
 | Armor | +12 |
 | Punch Damage | +10 |
-| Max Health | +6 |
-| Toughness | +3 |
-| Block Reach | +1.5 |
+| Speed | +0.04 |
 | Max Health | x1.2 |
 
 </div>
@@ -105,15 +105,15 @@ Transforms the user into a massive koala-man, strong and hard to push back.
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.5 |
 | Knockback Resistance | +0.5 |
-| Speed | +0.04 |
-| Armor | <span class="awk-v">+18</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+15</span> |
 | Max Health | <span class="awk-v">+9</span> |
-| Toughness | <span class="awk-v">+5</span> |
 | Block Reach | +1.5 |
+| Entity Reach | +1.5 |
+| Toughness | <span class="awk-v">+5</span> |
+| Armor | <span class="awk-v">+18</span> |
+| Punch Damage | <span class="awk-v">+15</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.04 |
 | Max Health | x1.2 |
 
 </div>
@@ -137,10 +137,10 @@ Transforms the user into a koala that climbs walls as trees.
 
 | Stat | Value |
 |---|---|
-| Speed | +0.24 |
+| Toughness | +1 |
 | Armor | +6 |
 | Punch Damage | +4 |
-| Toughness | +1 |
+| Speed | +0.24 |
 
 </div>
 
@@ -150,11 +150,11 @@ Transforms the user into a koala that climbs walls as trees.
 
 | Stat | Value |
 |---|---|
-| Speed | +0.24 |
-| Armor | <span class="awk-v">+10</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+6</span> |
 | Toughness | <span class="awk-v">+3</span> |
+| Armor | <span class="awk-v">+10</span> |
+| Punch Damage | <span class="awk-v">+6</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.24 |
 
 </div>
 

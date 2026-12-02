@@ -226,10 +226,10 @@ Use it again to stop. The less is left of the fortress the longer the cooldown, 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
-| Speed | <span class="stat-malus">x0.35</span> |
 | Fall Resistance | +20 |
 | Punch Damage | +10 |
+| Speed | <span class="stat-malus">x0.35</span> |
+| Step Height | +1.5 |
 
 </div>
 
@@ -252,10 +252,10 @@ Use it again to stop. The less is left of the fortress the longer the cooldown, 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
-| Speed | <span class="stat-malus">x0.35</span> |
 | Fall Resistance | +20 |
 | Punch Damage | +10 |
+| Speed | <span class="stat-malus">x0.35</span> |
+| Step Height | +1.5 |
 
 </div>
 

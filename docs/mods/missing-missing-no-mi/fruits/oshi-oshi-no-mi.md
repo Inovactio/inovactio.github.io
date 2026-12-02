@@ -48,7 +48,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 ![](../abilities/oshi-tunnel.png){ .ability-icon } *Active*
 
-The user pushes the ground ahead and walks through it where they look, up and down too. The ground is packed into the walls of the tunnel, which hold; nothing drops. Enemies in the way are shoved aside
+The user pushes the ground ahead and walks through it where they look, up and down too. The ground is packed into the walls of the tunnel, which hold, nothing drops. Enemies in the way are shoved aside
 
 Using it again stops
 
@@ -84,7 +84,7 @@ Using it again stops
 
 ![](../abilities/oshi-upturned-street.png){ .ability-icon } *Active*
 
-The user pushes the ground: a slab of it is torn up before the spot they look at, turns over and falls upside down on it, crushing and slowing the enemies under it
+The user pushes the ground, a slab of it is torn up before the spot they look at, turns over and falls upside down on it, crushing and slowing the enemies under it
 
 The slab stays where it fell
 
@@ -118,7 +118,7 @@ The slab stays where it fell
 
 ![](../abilities/oshi-through-the-weapon.png){ .ability-icon } *Active*
 
-The user jabs the weapon in their hand into the ground and pushes through it: a swell runs through the ground to the enemy they look at, hurting the enemies it passes under, who stumble and cannot jump for a moment
+The user jabs the weapon in their hand into the ground and pushes through it, a swell runs through the ground to the enemy they look at, hurting the enemies it passes under, who stumble and cannot jump for a moment
 
 Needs a weapon in hand
 
@@ -150,7 +150,7 @@ Needs a weapon in hand
 
 ![](../abilities/oshi-rolling-ground.png){ .ability-icon } *Active*
 
-The user stomps and pushes the ground with both hands: it swells in a ring that rolls out round them, throwing up and away the enemies it passes under, then settles back
+The user stomps and pushes the ground with both hands, it swells in a ring that rolls out round them, throwing up and away the enemies it passes under, then settles back
 
 <div class="awk-n" markdown>
 

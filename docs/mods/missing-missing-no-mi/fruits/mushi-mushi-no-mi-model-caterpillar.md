@@ -88,11 +88,11 @@ Transforms the user into a caterpillar-man, with a long ringed body that spins s
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | <span class="stat-malus">-0.1</span> |
-| Armor | +8 |
 | Max Health | +4 |
 | Toughness | +1 |
+| Armor | +8 |
+| Speed | <span class="stat-malus">-0.1</span> |
+| Step Height | +1 |
 | Max Health | x1.25 |
 
 </div>
@@ -103,12 +103,12 @@ Transforms the user into a caterpillar-man, with a long ringed body that spins s
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | <span class="stat-malus">-0.1</span> |
-| Armor | <span class="awk-v">+12</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Max Health | <span class="awk-v">+6</span> |
 | Toughness | <span class="awk-v">+3</span> |
+| Armor | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | <span class="stat-malus">-0.1</span> |
+| Step Height | +1 |
 | Max Health | x1.25 |
 
 </div>
@@ -132,13 +132,13 @@ Transforms the user into a giant caterpillar, slow but very tough, that charges 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1 |
 | Knockback Resistance | +0.6 |
-| Step Height | +1.5 |
-| Speed | <span class="stat-malus">-0.28</span> |
-| Armor | +14 |
 | Max Health | +16 |
+| Entity Reach | +1 |
 | Toughness | +3 |
+| Armor | +14 |
+| Speed | <span class="stat-malus">-0.28</span> |
+| Step Height | +1.5 |
 | Max Health | x1.6 |
 
 </div>
@@ -149,14 +149,14 @@ Transforms the user into a giant caterpillar, slow but very tough, that charges 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1 |
 | Knockback Resistance | +0.6 |
-| Step Height | +1.5 |
-| Speed | <span class="stat-malus">-0.28</span> |
+| Max Health | <span class="awk-v">+24</span> |
+| Entity Reach | +1 |
+| Toughness | <span class="awk-v">+5</span> |
 | Armor | <span class="awk-v">+21</span> |
 | Regen Rate | <span class="awk-v">+0.5</span> |
-| Max Health | <span class="awk-v">+24</span> |
-| Toughness | <span class="awk-v">+5</span> |
+| Speed | <span class="stat-malus">-0.28</span> |
+| Step Height | +1.5 |
 | Max Health | x1.6 |
 
 </div>
@@ -197,7 +197,7 @@ The user spits a shot of silk that slows the enemy it hits. On the ground or a w
 
 ![](../abilities/caterpillar-silk-wrap.png){ .ability-icon } *Active*
 
-While a caterpillar-man, the user spins silk round the enemy in front. Wrapped, it can neither move, strike nor use a technique for a few seconds, longer if the user's silk had slowed it.
+While a caterpillar-man, the user spins silk round the enemy in front. Wrapped, it can neither move, strike nor use an ability for a few seconds, longer if the user's silk had slowed it.
 
 <div class="awk-n" markdown>
 
@@ -290,7 +290,7 @@ While a whole caterpillar, the user bunches up and rushes straight ahead, throwi
 
 ![](../abilities/caterpillar-gnaw.png){ .ability-icon } *Active*
 
-While a whole caterpillar, the user gnaws the enemy in front: its armour wears down and protects less for a while. Aimed at leaves, wood, crops and other soft blocks, the user eats them.
+While a whole caterpillar, the user gnaws the enemy in front, its armour wears down and protects less for a while. Aimed at leaves, wood, crops and other soft blocks, the user eats them.
 
 <div class="awk-n" markdown>
 

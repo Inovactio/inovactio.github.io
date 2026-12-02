@@ -90,9 +90,9 @@ The user sends their own body back in time, they become small and quick but thei
 
 | Stat | Value |
 |---|---|
-| Speed | x1.4 |
-| Punch Damage | <span class="stat-malus">x0.6</span> |
 | Attack Damage | <span class="stat-malus">x0.7</span> |
+| Punch Damage | <span class="stat-malus">x0.6</span> |
+| Speed | x1.4 |
 
 ## Renew { #renew }
 

@@ -133,7 +133,7 @@ The user shoots 8 chains from their arm where they are looking, each stabbing th
 
 ![Chain Lock](../objects/chain-lock.png){ .form-picture }
 
-The user throws a chain at the enemy they are looking at and wraps it round them: the enemy cannot move, and the chains squeeze it every second
+The user throws a chain at the enemy they are looking at and wraps it round them, the enemy cannot move, and the chains squeeze it every second
 
 A player is bound for 2 seconds
 
@@ -171,13 +171,13 @@ A player is bound for 2 seconds
 
 ![](../abilities/mad-anchor.png){ .ability-icon } *Active*
 
-Mad Anchor: the user shoots a chain with an anchor tip at what they are looking at. An enemy is hooked and dragged to the user, unless it is more than twice as big: then the user is dragged to it. A block pulls the user to it, and the fall right after does no damage
+Mad Anchor, the user shoots a chain with an anchor tip at what they are looking at. An enemy is hooked and dragged to the user, unless it is more than twice as big, then the user is dragged to it. A block pulls the user to it, and the fall right after does no damage
 
-Mad Anchor: the user shoots a chain with an anchor tip at what they are looking at. An enemy is hooked and dragged to the user, unless it is more than twice as big: then the user is dragged to it. A block pulls the user to it, and the fall right after does no damage
+Mad Anchor, the user shoots a chain with an anchor tip at what they are looking at. An enemy is hooked and dragged to the user, unless it is more than twice as big, then the user is dragged to it. A block pulls the user to it, and the fall right after does no damage
 
 The mode key changes between the two
 
-![](../abilities/chain-bridge.png){ .effect-mini }With the **Alt key** it is **Chain Bridge**: Chain Bridge: the user lays a bridge of chains across the air from their feet, the way they face. It lasts 20 seconds, using it again takes it down
+![](../abilities/chain-bridge.png){ .effect-mini }With the **Alt key** it is **Chain Bridge**: Chain Bridge, the user lays a bridge of chains across the air from their feet, the way they face. It lasts 20 seconds, using it again takes it down
 
 <div class="awk-n" markdown>
 
@@ -211,7 +211,7 @@ The mode key changes between the two
 
 The user closes a collar of chain round the neck of the creature they are looking at, its chain in their hand like a leash. The creature fights for the user and cannot go farther than the chain. Never on a player
 
-Using it again tightens the collar: the creature is dragged back to the user and hurt
+Using it again tightens the collar, the creature is dragged back to the user and hurt
 
 <div class="awk-n" markdown>
 
@@ -241,7 +241,7 @@ Using it again tightens the collar: the creature is dragged back to the user and
 
 ![](../abilities/treasure-chain.png){ .ability-icon } *Active*
 
-The user changes what their chains are made of: steel, gold or diamond. The chains stay that way until it is changed again
+The user changes what their chains are made of, steel, gold or diamond. The chains stay that way until it is changed again
 
 Gold chains hit 25% harder
 
@@ -257,7 +257,7 @@ Diamond chains go half through armour, and make the armour of Gigantea 50% stron
 
 ![Gigantea](../forms/gigantea.png){ .form-picture }
 
-The user wraps chains round their whole body: a hard armour, and a body twice as big. Their punches are heavier, they are harder to push and a little slower
+The user wraps chains round their whole body, a hard armour, and a body twice as big. Their punches are heavier, they are harder to push and a little slower
 
 Diamond chains make the armour 50% stronger
 
@@ -277,7 +277,7 @@ Diamond chains make the armour 50% stronger
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.6 |
-| Speed | <span class="stat-malus">x0.85</span> |
-| Armor Toughness | +7 |
 | Armor | +16 |
 | Punch Damage | +8 |
+| Armor Toughness | +7 |
+| Speed | <span class="stat-malus">x0.85</span> |

@@ -80,12 +80,12 @@ Transforms the user into a chihuahua-man, quick on their feet, with big ears and
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.2 |
-| Step Height | +1 |
-| Speed | +0.45 |
-| Armor | +6 |
-| Punch Damage | +6 |
 | Max Health | +4 |
 | Toughness | +1 |
+| Armor | +6 |
+| Punch Damage | +6 |
+| Speed | +0.45 |
+| Step Height | +1 |
 
 </div>
 
@@ -96,13 +96,13 @@ Transforms the user into a chihuahua-man, quick on their feet, with big ears and
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.2 |
-| Step Height | +1 |
-| Speed | +0.45 |
-| Armor | <span class="awk-v">+10</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+9</span> |
 | Max Health | <span class="awk-v">+6</span> |
 | Toughness | <span class="awk-v">+3</span> |
+| Armor | <span class="awk-v">+10</span> |
+| Punch Damage | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.45 |
+| Step Height | +1 |
 
 </div>
 
@@ -125,10 +125,10 @@ Transforms the user into a tiny, fast chihuahua.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.77 |
 | Armor | +3 |
 | Punch Damage | +2 |
+| Speed | +0.77 |
+| Step Height | +1 |
 
 </div>
 
@@ -138,12 +138,12 @@ Transforms the user into a tiny, fast chihuahua.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.77 |
-| Armor | <span class="awk-v">+7</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+3</span> |
 | Toughness | <span class="awk-v">+2</span> |
+| Armor | <span class="awk-v">+7</span> |
+| Punch Damage | <span class="awk-v">+3</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.77 |
+| Step Height | +1 |
 
 </div>
 

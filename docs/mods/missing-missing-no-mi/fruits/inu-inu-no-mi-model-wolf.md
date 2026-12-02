@@ -107,13 +107,13 @@ Transforms the user into a wolf, which focuses on speed and long jumps.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.42 |
+| Fall Resistance | +4 |
+| Attack Speed | +0.3 |
 | Armor | +6 |
 | Jump Height | +1.8 |
-| Fall Resistance | +4 |
 | Punch Damage | +6 |
-| Attack Speed | +0.3 |
+| Speed | +0.42 |
+| Step Height | +1 |
 
 </div>
 
@@ -123,15 +123,15 @@ Transforms the user into a wolf, which focuses on speed and long jumps.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.42 |
-| Armor | <span class="awk-v">+10</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.8 |
-| Fall Resistance | +4 |
-| Punch Damage | <span class="awk-v">+9</span> |
-| Attack Speed | +0.3 |
 | Toughness | <span class="awk-v">+2</span> |
+| Fall Resistance | +4 |
+| Attack Speed | +0.3 |
+| Armor | <span class="awk-v">+10</span> |
+| Jump Height | +1.8 |
+| Punch Damage | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.42 |
+| Step Height | +1 |
 
 </div>
 
@@ -155,13 +155,13 @@ Transforms the user into a wolf-man hybrid with claws, which focuses on strength
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.3 |
-| Step Height | +1 |
-| Speed | +0.1 |
+| Max Health | x1.25 |
+| Fall Resistance | +2 |
 | Armor | +9 |
 | Jump Height | +0.8 |
-| Fall Resistance | +2 |
 | Punch Damage | +8 |
-| Max Health | x1.25 |
+| Speed | +0.1 |
+| Step Height | +1 |
 
 </div>
 
@@ -172,15 +172,15 @@ Transforms the user into a wolf-man hybrid with claws, which focuses on strength
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.3 |
-| Step Height | +1 |
-| Speed | +0.1 |
-| Armor | <span class="awk-v">+13.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +0.8 |
-| Fall Resistance | +2 |
-| Punch Damage | <span class="awk-v">+12</span> |
 | Max Health | <span class="awk-v">x1.41</span> |
 | Toughness | <span class="awk-v">+2</span> |
+| Fall Resistance | +2 |
+| Armor | <span class="awk-v">+13.5</span> |
+| Jump Height | +0.8 |
+| Punch Damage | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.1 |
+| Step Height | +1 |
 
 </div>
 

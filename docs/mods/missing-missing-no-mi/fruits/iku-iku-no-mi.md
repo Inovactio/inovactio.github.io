@@ -35,7 +35,7 @@ Shots of enemies stay as they are. Use it again to end it
 
 ![](../abilities/iku-grow-object.png){ .ability-icon } *Active*
 
-The item in the user's hand grows and stays grown, one of a stack at a time. Only a weapon, a tool or food can grow: a grown weapon or tool reaches further, grown food feeds twice as much
+The item in the user's hand grows and stays grown, one of a stack at a time. Only a weapon, a tool or food can grow, a grown weapon or tool reaches further, grown food feeds twice as much
 
 With the **Alt key** it is **Return to Size**: the item in the user's hand goes back to its size, never smaller than it was
 

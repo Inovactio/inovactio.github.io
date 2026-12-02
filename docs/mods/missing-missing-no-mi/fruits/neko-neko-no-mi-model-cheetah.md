@@ -83,11 +83,11 @@ Transforms the user into a cheetah hybrid, very fast and light with sharp claws.
 
 | Stat | Value |
 |---|---|
-| Speed | +0.42 |
+| Attack Speed | +0.2 |
 | Armor | +6 |
 | Jump Height | +1.2 |
 | Punch Damage | +6 |
-| Attack Speed | +0.2 |
+| Speed | +0.42 |
 
 </div>
 
@@ -97,13 +97,13 @@ Transforms the user into a cheetah hybrid, very fast and light with sharp claws.
 
 | Stat | Value |
 |---|---|
-| Speed | +0.42 |
+| Toughness | <span class="awk-v">+2</span> |
+| Attack Speed | +0.2 |
 | Armor | <span class="awk-v">+10</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Jump Height | +1.2 |
 | Punch Damage | <span class="awk-v">+9</span> |
-| Attack Speed | +0.2 |
-| Toughness | <span class="awk-v">+2</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.42 |
 
 </div>
 
@@ -126,12 +126,12 @@ Transforms the user into a cheetah, the fastest runner of all with a keen nose.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +1.05 |
+| Attack Speed | +0.3 |
 | Armor | +3 |
 | Jump Height | +1.5 |
 | Punch Damage | +5 |
-| Attack Speed | +0.3 |
+| Speed | +1.05 |
+| Step Height | +1 |
 
 </div>
 
@@ -141,14 +141,14 @@ Transforms the user into a cheetah, the fastest runner of all with a keen nose.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +1.05 |
+| Toughness | <span class="awk-v">+2</span> |
+| Attack Speed | +0.3 |
 | Armor | <span class="awk-v">+7</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Jump Height | +1.5 |
 | Punch Damage | <span class="awk-v">+7.5</span> |
-| Attack Speed | +0.3 |
-| Toughness | <span class="awk-v">+2</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +1.05 |
+| Step Height | +1 |
 
 </div>
 

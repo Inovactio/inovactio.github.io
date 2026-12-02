@@ -72,11 +72,11 @@ Transforms the user into a sea otter hybrid, sturdy and hard to push back, stron
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.4 |
-| Speed | +0.07 |
-| Armor | +12 |
-| Punch Damage | +9 |
 | Max Health | +8 |
 | Toughness | +3 |
+| Armor | +12 |
+| Punch Damage | +9 |
+| Speed | +0.07 |
 
 </div>
 
@@ -87,12 +87,12 @@ Transforms the user into a sea otter hybrid, sturdy and hard to push back, stron
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.4 |
-| Speed | +0.07 |
-| Armor | <span class="awk-v">+18</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+13.5</span> |
 | Max Health | <span class="awk-v">+12</span> |
 | Toughness | <span class="awk-v">+5</span> |
+| Armor | <span class="awk-v">+18</span> |
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.07 |
 
 </div>
 
@@ -115,9 +115,9 @@ Transforms the user into a sea otter, quick and low, small enough to slip throug
 
 | Stat | Value |
 |---|---|
-| Speed | +0.31 |
 | Armor | +7 |
 | Punch Damage | +6 |
+| Speed | +0.31 |
 
 </div>
 
@@ -127,11 +127,11 @@ Transforms the user into a sea otter, quick and low, small enough to slip throug
 
 | Stat | Value |
 |---|---|
-| Speed | +0.31 |
-| Armor | <span class="awk-v">+11</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+9</span> |
 | Toughness | <span class="awk-v">+2</span> |
+| Armor | <span class="awk-v">+11</span> |
+| Punch Damage | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.31 |
 
 </div>
 
@@ -209,6 +209,6 @@ While in a sea otter form, the user grabs the enemy in front and smashes it agai
 
 ![](../abilities/dense-fur.png){ .ability-icon } *Passive*
 
-While in a sea otter form, the very dense fur takes a fifth of the damage from close blows and falls, and keeps the cold out: no freezing in powder snow, and cold effects last half as long
+While in a sea otter form, the very dense fur takes a fifth of the damage from close blows and falls, and keeps the cold out, no freezing in powder snow, and cold effects last half as long
 
 Requires Rako Heavy Point or Rako Walk Point to be active.

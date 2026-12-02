@@ -68,7 +68,7 @@ Using it again while a phantom stands makes a second one if the user holds a pic
 
 ![](../abilities/bijo-portrait.png){ .ability-icon } *Active*
 
-The user draws the creature or player they look at: a sheet of paper from their inventory becomes a Portrait Card of them, which Phantomize turns into a phantom
+The user draws the creature or player they look at, a sheet of paper from their inventory becomes a Portrait Card of them, which Phantomize turns into a phantom
 
 | Stat | Value |
 |---|---|
@@ -82,7 +82,7 @@ The user draws the creature or player they look at: a sheet of paper from their 
 
 ![Show Decoys](../objects/bijo-show-decoys.png){ .form-picture }
 
-The user makes four phantoms of their show for 15 seconds. Flowers: nearby creatures stop and stare at them. Food: animals and monsters run to it. Crowd: fans that monsters attack instead of the user
+The user makes four phantoms of their show for 15 seconds. Flowers make nearby creatures stop and stare at them. Food makes animals and monsters run to it. A crowd gives fans that monsters attack instead of the user
 
 The ability mode key changes what the phantoms show
 

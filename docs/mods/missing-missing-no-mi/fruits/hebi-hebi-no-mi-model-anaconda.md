@@ -82,14 +82,14 @@ Transforms the user into a half-snake, their upper body on a long and heavy anac
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.7 |
 | Knockback Resistance | +0.4 |
-| Step Height | +1 |
-| Speed | +0.04 |
+| Max Health | x1.3 |
+| Entity Reach | +1.7 |
+| Toughness | +3 |
 | Armor | +10 |
 | Punch Damage | +8 |
-| Max Health | x1.3 |
-| Toughness | +3 |
+| Speed | +0.04 |
+| Step Height | +1 |
 
 </div>
 
@@ -99,15 +99,15 @@ Transforms the user into a half-snake, their upper body on a long and heavy anac
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.7 |
 | Knockback Resistance | +0.4 |
-| Step Height | +1 |
-| Speed | +0.04 |
-| Armor | <span class="awk-v">+15</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+12</span> |
 | Max Health | <span class="awk-v">x1.5</span> |
+| Entity Reach | +1.7 |
 | Toughness | <span class="awk-v">+5</span> |
+| Armor | <span class="awk-v">+15</span> |
+| Punch Damage | <span class="awk-v">+12</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.04 |
+| Step Height | +1 |
 
 </div>
 
@@ -130,14 +130,14 @@ Transforms the user into a huge anaconda, fourteen blocks long and very heavy.
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.35 |
 | Knockback Resistance | +0.6 |
-| Step Height | +1 |
-| Speed | +0.17 |
+| Max Health | x1.4 |
+| Entity Reach | +1.35 |
+| Toughness | +3 |
 | Armor | +11 |
 | Punch Damage | +9 |
-| Max Health | x1.4 |
-| Toughness | +3 |
+| Speed | +0.17 |
+| Step Height | +1 |
 
 </div>
 
@@ -147,15 +147,15 @@ Transforms the user into a huge anaconda, fourteen blocks long and very heavy.
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.35 |
 | Knockback Resistance | +0.6 |
-| Step Height | +1 |
-| Speed | +0.17 |
-| Armor | <span class="awk-v">+16.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+13.5</span> |
 | Max Health | <span class="awk-v">x1.68</span> |
+| Entity Reach | +1.35 |
 | Toughness | <span class="awk-v">+5</span> |
+| Armor | <span class="awk-v">+16.5</span> |
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.17 |
+| Step Height | +1 |
 
 </div>
 

@@ -65,14 +65,14 @@ Transforms the user into a serpent hybrid, with 7 serpent heads on long necks gr
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1 |
 | Knockback Resistance | +0.3 |
-| Armor | +14 |
-| Fall Resistance | +3 |
-| Punch Damage | +10 |
 | Max Health | +20 |
-| Toughness | +4 |
 | Block Reach | +1 |
+| Entity Reach | +1 |
+| Toughness | +4 |
+| Fall Resistance | +3 |
+| Armor | +14 |
+| Punch Damage | +10 |
 
 </div>
 
@@ -82,15 +82,15 @@ Transforms the user into a serpent hybrid, with 7 serpent heads on long necks gr
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1 |
 | Knockback Resistance | +0.3 |
-| Armor | <span class="awk-v">+21</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Fall Resistance | +3 |
-| Punch Damage | <span class="awk-v">+15</span> |
 | Max Health | <span class="awk-v">+30</span> |
-| Toughness | <span class="awk-v">+6</span> |
 | Block Reach | +1 |
+| Entity Reach | +1 |
+| Toughness | <span class="awk-v">+6</span> |
+| Fall Resistance | +3 |
+| Armor | <span class="awk-v">+21</span> |
+| Punch Damage | <span class="awk-v">+15</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 
 </div>
 
@@ -113,17 +113,17 @@ Transforms the user into the Yamata no Orochi, a huge serpent with 8 heads on lo
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +3 |
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
-| Speed | <span class="stat-malus">-0.14</span> |
-| Armor | +18 |
-| Fall Resistance | +8 |
-| Punch Damage | +12 |
 | Max Health | +40 |
-| Attack Speed | <span class="stat-malus">-0.3</span> |
-| Toughness | +6 |
 | Block Reach | +3 |
+| Entity Reach | +3 |
+| Toughness | +6 |
+| Fall Resistance | +8 |
+| Attack Speed | <span class="stat-malus">-0.3</span> |
+| Armor | +18 |
+| Punch Damage | +12 |
+| Speed | <span class="stat-malus">-0.14</span> |
+| Step Height | +1.5 |
 
 </div>
 
@@ -133,18 +133,18 @@ Transforms the user into the Yamata no Orochi, a huge serpent with 8 heads on lo
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +3 |
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
-| Speed | <span class="stat-malus">-0.14</span> |
-| Armor | <span class="awk-v">+27</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Fall Resistance | +8 |
-| Punch Damage | <span class="awk-v">+18</span> |
 | Max Health | <span class="awk-v">+60</span> |
-| Attack Speed | <span class="stat-malus">-0.3</span> |
-| Toughness | <span class="awk-v">+9</span> |
 | Block Reach | +3 |
+| Entity Reach | +3 |
+| Toughness | <span class="awk-v">+9</span> |
+| Fall Resistance | +8 |
+| Attack Speed | <span class="stat-malus">-0.3</span> |
+| Armor | <span class="awk-v">+27</span> |
+| Punch Damage | <span class="awk-v">+18</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | <span class="stat-malus">-0.14</span> |
+| Step Height | +1.5 |
 
 </div>
 

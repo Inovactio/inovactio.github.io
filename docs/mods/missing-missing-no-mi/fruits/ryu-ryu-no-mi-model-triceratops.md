@@ -67,17 +67,17 @@ Transforms the user into a triceratops hybrid, with 3 horns, a thick hide and a 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +0.5 |
 | Knockback Resistance | +0.6 |
-| Step Height | +0.5 |
-| Speed | <span class="stat-malus">-0.04</span> |
-| Armor | +18 |
-| Fall Resistance | +500 |
-| Punch Damage | +9 |
 | Max Health | +15 |
-| Attack Speed | <span class="stat-malus">-0.15</span> |
-| Toughness | +6 |
 | Block Reach | +0.5 |
+| Entity Reach | +0.5 |
+| Toughness | +6 |
+| Fall Resistance | +500 |
+| Attack Speed | <span class="stat-malus">-0.15</span> |
+| Armor | +18 |
+| Punch Damage | +9 |
+| Speed | <span class="stat-malus">-0.04</span> |
+| Step Height | +0.5 |
 
 </div>
 
@@ -87,18 +87,18 @@ Transforms the user into a triceratops hybrid, with 3 horns, a thick hide and a 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +0.5 |
 | Knockback Resistance | +0.6 |
-| Step Height | +0.5 |
-| Speed | <span class="stat-malus">-0.04</span> |
-| Armor | <span class="awk-v">+27</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+13.5</span> |
 | Max Health | <span class="awk-v">+22.5</span> |
-| Attack Speed | <span class="stat-malus">-0.15</span> |
-| Toughness | <span class="awk-v">+9</span> |
 | Block Reach | +0.5 |
+| Entity Reach | +0.5 |
+| Toughness | <span class="awk-v">+9</span> |
+| Fall Resistance | +500 |
+| Attack Speed | <span class="stat-malus">-0.15</span> |
+| Armor | <span class="awk-v">+27</span> |
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | <span class="stat-malus">-0.04</span> |
+| Step Height | +0.5 |
 
 </div>
 
@@ -121,17 +121,17 @@ Transforms the user into a triceratops, a huge and slow beast on 4 legs with the
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +1 |
-| Step Height | +1 |
-| Speed | <span class="stat-malus">-0.1</span> |
-| Armor | +25 |
-| Fall Resistance | +5 |
-| Punch Damage | +4 |
 | Max Health | +30 |
-| Attack Speed | <span class="stat-malus">-0.3</span> |
-| Toughness | +10 |
 | Block Reach | +2 |
+| Entity Reach | +2 |
+| Toughness | +10 |
+| Fall Resistance | +5 |
+| Attack Speed | <span class="stat-malus">-0.3</span> |
+| Armor | +25 |
+| Punch Damage | +4 |
+| Speed | <span class="stat-malus">-0.1</span> |
+| Step Height | +1 |
 
 </div>
 
@@ -141,18 +141,18 @@ Transforms the user into a triceratops, a huge and slow beast on 4 legs with the
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +1 |
-| Step Height | +1 |
-| Speed | <span class="stat-malus">-0.1</span> |
-| Armor | <span class="awk-v">+37.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Fall Resistance | +5 |
-| Punch Damage | <span class="awk-v">+6</span> |
 | Max Health | <span class="awk-v">+45</span> |
-| Attack Speed | <span class="stat-malus">-0.3</span> |
-| Toughness | <span class="awk-v">+15</span> |
 | Block Reach | +2 |
+| Entity Reach | +2 |
+| Toughness | <span class="awk-v">+15</span> |
+| Fall Resistance | +5 |
+| Attack Speed | <span class="stat-malus">-0.3</span> |
+| Armor | <span class="awk-v">+37.5</span> |
+| Punch Damage | <span class="awk-v">+6</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | <span class="stat-malus">-0.1</span> |
+| Step Height | +1 |
 
 </div>
 

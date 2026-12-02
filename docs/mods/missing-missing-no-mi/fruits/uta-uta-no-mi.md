@@ -272,11 +272,11 @@ In Uta World, the user puts on golden armour with a lance and a shield, becoming
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.5 |
 | Knockback Resistance | +0.4 |
-| Armor Toughness | +4 |
+| Entity Reach | +1.5 |
 | Armor | +12 |
 | Punch Damage | +6 |
+| Armor Toughness | +4 |
 
 </div>
 
@@ -295,11 +295,11 @@ In Uta World, the user puts on golden armour with a lance and a shield, becoming
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.5 |
 | Knockback Resistance | +0.4 |
-| Armor Toughness | +4 |
+| Entity Reach | +1.5 |
 | Armor | +12 |
 | Punch Damage | +6 |
+| Armor Toughness | +4 |
 
 </div>
 
@@ -329,7 +329,7 @@ A full voice is a dream of 5 minutes (10 minutes for an awakened fruit), half th
 
 In the dream the user flies freely, the creatures taken by the song fight for the user there
 
-Awakened, the user's dream techniques also work outside Uta World, Tot Musica excepted: each one there takes a share of the voice
+Awakened, the user's dream abilities also work outside Uta World, Tot Musica excepted, and each one there takes a share of the voice
 
 <div class="awk-only" markdown>
 
@@ -337,10 +337,10 @@ Awakened, the user's dream techniques also work outside Uta World, Tot Musica ex
 
 ![](../abilities/dream-overflow.png){ .ability-icon } *Passive · Awakening*
 
-The dream overflows into the real world: the techniques of Uta World also work outside it, Tot Musica excepted, each one taking a share of the user's voice. Outside, the user flies freely while the voice lasts, and a spent voice must come back to 10% before the user flies again
+The dream overflows into the real world, the abilities of Uta World also work outside it, Tot Musica excepted, each one taking a share of the user's voice. Outside, the user flies freely while the voice lasts, and a spent voice must come back to 10% before the user flies again
 
-Outside the dream, at most 6 note soldiers and giant notes at once: the oldest soldier scatters to make room
+Outside the dream, at most 6 note soldiers and giant notes at once, the oldest soldier scatters to make room
 
-The dream grows stronger: a song of 1.5 seconds heard 24 blocks away, a dream of up to 10 minutes, and a defeat in it costs 80% of full health
+The dream grows stronger, a song of 1.5 seconds heard 24 blocks away, a dream of up to 10 minutes, and a defeat in it costs 80% of full health
 
 </div>

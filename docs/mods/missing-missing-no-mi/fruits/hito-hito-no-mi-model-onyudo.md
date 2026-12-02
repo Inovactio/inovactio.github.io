@@ -70,16 +70,16 @@ Transforms the user into an onyudo hybrid, a tall and strong warrior monk with a
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +0.5 |
-| Step Height | +1 |
-| Speed | +0.04 |
-| Armor | +14 |
-| Fall Resistance | +6 |
-| Punch Damage | +11 |
 | Max Health | +20 |
-| Toughness | +4 |
 | Block Reach | +2 |
+| Entity Reach | +2 |
+| Toughness | +4 |
+| Fall Resistance | +6 |
+| Armor | +14 |
+| Punch Damage | +11 |
+| Speed | +0.04 |
+| Step Height | +1 |
 
 </div>
 
@@ -89,17 +89,17 @@ Transforms the user into an onyudo hybrid, a tall and strong warrior monk with a
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +0.5 |
-| Step Height | +1 |
-| Speed | +0.04 |
-| Armor | <span class="awk-v">+21</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Fall Resistance | +6 |
-| Punch Damage | <span class="awk-v">+16.5</span> |
 | Max Health | <span class="awk-v">+30</span> |
-| Toughness | <span class="awk-v">+6</span> |
 | Block Reach | +2 |
+| Entity Reach | +2 |
+| Toughness | <span class="awk-v">+6</span> |
+| Fall Resistance | +6 |
+| Armor | <span class="awk-v">+21</span> |
+| Punch Damage | <span class="awk-v">+16.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.04 |
+| Step Height | +1 |
 
 </div>
 
@@ -122,17 +122,17 @@ Transforms the user into an onyudo, a giant warrior monk as tall as 8 blocks, ve
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +7 |
 | Knockback Resistance | +1 |
-| Step Height | +2 |
-| Speed | +0.07 |
-| Armor | +20 |
-| Fall Resistance | +10 |
-| Punch Damage | +15 |
 | Max Health | +40 |
-| Attack Speed | <span class="stat-malus">-0.2</span> |
-| Toughness | +8 |
 | Block Reach | +7 |
+| Entity Reach | +7 |
+| Toughness | +8 |
+| Fall Resistance | +10 |
+| Attack Speed | <span class="stat-malus">-0.2</span> |
+| Armor | +20 |
+| Punch Damage | +15 |
+| Speed | +0.07 |
+| Step Height | +2 |
 
 </div>
 
@@ -142,18 +142,18 @@ Transforms the user into an onyudo, a giant warrior monk as tall as 8 blocks, ve
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +7 |
 | Knockback Resistance | +1 |
-| Step Height | +2 |
-| Speed | +0.07 |
-| Armor | <span class="awk-v">+30</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Fall Resistance | +10 |
-| Punch Damage | <span class="awk-v">+22.5</span> |
 | Max Health | <span class="awk-v">+60</span> |
-| Attack Speed | <span class="stat-malus">-0.2</span> |
-| Toughness | <span class="awk-v">+12</span> |
 | Block Reach | +7 |
+| Entity Reach | +7 |
+| Toughness | <span class="awk-v">+12</span> |
+| Fall Resistance | +10 |
+| Attack Speed | <span class="stat-malus">-0.2</span> |
+| Armor | <span class="awk-v">+30</span> |
+| Punch Damage | <span class="awk-v">+22.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.07 |
+| Step Height | +2 |
 
 </div>
 

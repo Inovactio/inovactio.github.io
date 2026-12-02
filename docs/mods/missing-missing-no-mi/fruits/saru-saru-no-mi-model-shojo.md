@@ -100,11 +100,11 @@ The user's left arm turns into a huge red-furred ape arm with claws. Their punch
 | Stat | Value |
 |---|---|
 | Entity Reach | +1 |
-| Armor | <span class="awk-v">+4</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Attack Knockback | +0.5 |
-| Punch Damage | <span class="awk-v">+10.5</span> |
 | Toughness | <span class="awk-v">+2</span> |
+| Attack Knockback | +0.5 |
+| Armor | <span class="awk-v">+4</span> |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 
 </div>
 
@@ -127,16 +127,16 @@ Transforms the user into a shojo, a huge red long-haired ape.
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.5 |
 | Knockback Resistance | +0.8 |
-| Step Height | +1 |
-| Speed | +0.1 |
+| Max Health | +20 |
+| Entity Reach | +1.5 |
+| Toughness | +3 |
+| Fall Resistance | +6 |
 | Armor | +10 |
 | Jump Height | +1 |
-| Fall Resistance | +6 |
 | Punch Damage | +10 |
-| Max Health | +20 |
-| Toughness | +3 |
+| Speed | +0.1 |
+| Step Height | +1 |
 
 </div>
 
@@ -146,17 +146,17 @@ Transforms the user into a shojo, a huge red long-haired ape.
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.5 |
 | Knockback Resistance | +0.8 |
-| Step Height | +1 |
-| Speed | +0.1 |
-| Armor | <span class="awk-v">+15</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1 |
-| Fall Resistance | +6 |
-| Punch Damage | <span class="awk-v">+15</span> |
 | Max Health | <span class="awk-v">+30</span> |
+| Entity Reach | +1.5 |
 | Toughness | <span class="awk-v">+5</span> |
+| Fall Resistance | +6 |
+| Armor | <span class="awk-v">+15</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+15</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.1 |
+| Step Height | +1 |
 
 </div>
 
@@ -292,7 +292,7 @@ The fall does them no harm and they crush and throw back the enemies around wher
 
 ![](../abilities/shojo-chest-drum.png){ .ability-icon } *Active*
 
-The shojo beats its chest and roars: every enemy nearby is pushed back, slowed and weakened for a while.
+The shojo beats its chest and roars, every enemy nearby is pushed back, slowed and weakened for a while.
 
 | Stat | Value |
 |---|---|
@@ -303,7 +303,7 @@ The shojo beats its chest and roars: every enemy nearby is pushed back, slowed a
 
 ![](../abilities/gorilla-full-power.png){ .ability-icon } *Active*
 
-The user lets their gorilla arm loose: it grows even bigger and steams, their punches and abilities hit much harder and their shockwaves go further.
+The user lets their gorilla arm loose, it grows even bigger and steams, their punches and abilities hit much harder and their shockwaves go further.
 
 | Stat | Value |
 |---|---|
@@ -315,7 +315,7 @@ The user lets their gorilla arm loose: it grows even bigger and steams, their pu
 
 ![](../abilities/shojo-smash.png){ .ability-icon } *Active*
 
-The user draws their arm far back, then lands one enormous blow: a huge shockwave sweeps everything in front of them.
+The user draws their arm far back, then lands one enormous blow, a huge shockwave sweeps everything in front of them.
 
 <div class="awk-n" markdown>
 

@@ -87,17 +87,17 @@ Transforms the user into the hybrid of the wolf god, which focuses on strength a
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +0.5 |
 | Knockback Resistance | +0.5 |
-| Step Height | +0.5 |
-| Speed | +0.17 |
+| Max Health | +20 |
+| Entity Reach | +0.5 |
+| Toughness | +5 |
+| Fall Resistance | +3 |
+| Attack Speed | +0.2 |
 | Armor | +16 |
 | Jump Height | +1 |
-| Fall Resistance | +3 |
 | Punch Damage | +13 |
-| Max Health | +20 |
-| Attack Speed | +0.2 |
-| Toughness | +5 |
+| Speed | +0.17 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -107,18 +107,18 @@ Transforms the user into the hybrid of the wolf god, which focuses on strength a
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +0.5 |
 | Knockback Resistance | +0.5 |
-| Step Height | +0.5 |
-| Speed | +0.17 |
-| Armor | <span class="awk-v">+24</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1 |
-| Fall Resistance | +3 |
-| Punch Damage | <span class="awk-v">+19.5</span> |
 | Max Health | <span class="awk-v">+30</span> |
-| Attack Speed | +0.2 |
+| Entity Reach | +0.5 |
 | Toughness | <span class="awk-v">+7.5</span> |
+| Fall Resistance | +3 |
+| Attack Speed | +0.2 |
+| Armor | <span class="awk-v">+24</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+19.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.17 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -141,16 +141,16 @@ Transforms the user into the great white wolf god, which focuses on speed, weigh
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.5 |
 | Knockback Resistance | +0.7 |
-| Step Height | +1 |
-| Speed | +0.42 |
+| Max Health | +30 |
+| Entity Reach | +1.5 |
+| Toughness | +6 |
+| Fall Resistance | +5 |
 | Armor | +18 |
 | Jump Height | +1.6 |
-| Fall Resistance | +5 |
 | Punch Damage | +16 |
-| Max Health | +30 |
-| Toughness | +6 |
+| Speed | +0.42 |
+| Step Height | +1 |
 
 </div>
 
@@ -160,17 +160,17 @@ Transforms the user into the great white wolf god, which focuses on speed, weigh
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.5 |
 | Knockback Resistance | +0.7 |
-| Step Height | +1 |
-| Speed | +0.42 |
-| Armor | <span class="awk-v">+27</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.6 |
-| Fall Resistance | +5 |
-| Punch Damage | <span class="awk-v">+24</span> |
 | Max Health | <span class="awk-v">+45</span> |
+| Entity Reach | +1.5 |
 | Toughness | <span class="awk-v">+9</span> |
+| Fall Resistance | +5 |
+| Armor | <span class="awk-v">+27</span> |
+| Jump Height | +1.6 |
+| Punch Damage | <span class="awk-v">+24</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.42 |
+| Step Height | +1 |
 
 </div>
 

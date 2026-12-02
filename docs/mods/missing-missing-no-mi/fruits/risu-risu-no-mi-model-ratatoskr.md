@@ -76,13 +76,13 @@ Transforms the user into an ice squirrel hybrid, the cold can't take them.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.4 |
-| Step Height | +0.5 |
-| Speed | +0.14 |
+| Max Health | +20 |
+| Toughness | +4 |
 | Armor | +16 |
 | Jump Height | +1 |
 | Punch Damage | +14 |
-| Max Health | +20 |
-| Toughness | +4 |
+| Speed | +0.14 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -93,14 +93,14 @@ Transforms the user into an ice squirrel hybrid, the cold can't take them.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.4 |
-| Step Height | +0.5 |
-| Speed | +0.14 |
-| Armor | <span class="awk-v">+24</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1 |
-| Punch Damage | <span class="awk-v">+21</span> |
 | Max Health | <span class="awk-v">+30</span> |
 | Toughness | <span class="awk-v">+6</span> |
+| Armor | <span class="awk-v">+24</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+21</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.14 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -123,16 +123,16 @@ Transforms the user into the Ratatoskr, a big ice squirrel, the cold can't take 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1 |
 | Knockback Resistance | +0.7 |
-| Step Height | +1 |
-| Speed | +0.28 |
+| Max Health | +30 |
+| Entity Reach | +1 |
+| Toughness | +6 |
+| Fall Resistance | +4 |
 | Armor | +20 |
 | Jump Height | +1.5 |
-| Fall Resistance | +4 |
 | Punch Damage | +16 |
-| Max Health | +30 |
-| Toughness | +6 |
+| Speed | +0.28 |
+| Step Height | +1 |
 
 </div>
 
@@ -142,17 +142,17 @@ Transforms the user into the Ratatoskr, a big ice squirrel, the cold can't take 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1 |
 | Knockback Resistance | +0.7 |
-| Step Height | +1 |
-| Speed | +0.28 |
-| Armor | <span class="awk-v">+30</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.5 |
-| Fall Resistance | +4 |
-| Punch Damage | <span class="awk-v">+24</span> |
 | Max Health | <span class="awk-v">+45</span> |
+| Entity Reach | +1 |
 | Toughness | <span class="awk-v">+9</span> |
+| Fall Resistance | +4 |
+| Armor | <span class="awk-v">+30</span> |
+| Jump Height | +1.5 |
+| Punch Damage | <span class="awk-v">+24</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.28 |
+| Step Height | +1 |
 
 </div>
 

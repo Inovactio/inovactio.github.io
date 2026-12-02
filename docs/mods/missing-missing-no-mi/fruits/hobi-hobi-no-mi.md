@@ -230,7 +230,7 @@ The user turns the toy they are looking at back into what it was. The other toys
 
 Applies ![](../effect-icons/toy.png){ .effect-mini }[Toy](../effects.md#effect-toy)
 
-Awakened. Makes a land of toys around the user. Enemies who stay in it too long become toys: creatures until some time after it ends, unless Keiyaku is used on them, and players until it ends. Bosses only become weaker. Use the ability again to stop it.
+Awakened. Makes a land of toys around the user. Enemies who stay in it too long become toys, creatures until some time after it ends, unless Keiyaku is used on them, and players until it ends. Bosses only become weaker. Use the ability again to stop it.
 
 | Stat | Value |
 |---|---|

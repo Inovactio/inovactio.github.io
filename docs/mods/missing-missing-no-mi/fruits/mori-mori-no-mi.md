@@ -280,14 +280,14 @@ The size can be changed before using it, the giant golem lasts less and has a lo
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +0.5 |
-| Step Height | +1 |
-| Armor | +8 |
-| Fall Resistance | +6 |
-| Punch Damage | +14 |
-| Attack Speed | <span class="stat-malus">x0.85</span> |
 | Block Reach | +2 |
+| Entity Reach | +2 |
+| Fall Resistance | +6 |
+| Attack Speed | <span class="stat-malus">x0.85</span> |
+| Armor | +8 |
+| Punch Damage | +14 |
+| Step Height | +1 |
 
 ## Wakagi { #wakagi }
 
@@ -318,8 +318,8 @@ The user fills their wood with water so fire doesn't deal extra damage to them a
 
 | Stat | Value |
 |---|---|
-| Speed | <span class="stat-malus">x0.8</span> |
 | Attack Speed | <span class="stat-malus">x0.8</span> |
+| Speed | <span class="stat-malus">x0.8</span> |
 
 ## Hanaguruma { #hanaguruma }
 

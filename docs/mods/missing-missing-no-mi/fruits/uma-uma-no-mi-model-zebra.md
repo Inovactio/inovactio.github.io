@@ -76,13 +76,13 @@ Transforms the user into a zebra hybrid, a strong striped man with hooves and a 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.3 |
-| Step Height | +0.5 |
-| Speed | +0.1 |
+| Max Health | +15 |
+| Toughness | +3 |
 | Armor | +12 |
 | Jump Height | +1 |
 | Punch Damage | +9 |
-| Max Health | +15 |
-| Toughness | +3 |
+| Speed | +0.1 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -93,14 +93,14 @@ Transforms the user into a zebra hybrid, a strong striped man with hooves and a 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.3 |
-| Step Height | +0.5 |
-| Speed | +0.1 |
-| Armor | <span class="awk-v">+18</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1 |
-| Punch Damage | <span class="awk-v">+13.5</span> |
 | Max Health | <span class="awk-v">+22.5</span> |
 | Toughness | <span class="awk-v">+5</span> |
+| Armor | <span class="awk-v">+18</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+13.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.1 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -124,14 +124,14 @@ Transforms the user into a big zebra that runs fast and can carry another player
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.6 |
-| Step Height | +0.4 |
-| Speed | +0.49 |
-| Armor | +12 |
-| Jump Height | +1.5 |
-| Fall Resistance | +4 |
-| Punch Damage | +7 |
 | Max Health | +20 |
 | Toughness | +3 |
+| Fall Resistance | +4 |
+| Armor | +12 |
+| Jump Height | +1.5 |
+| Punch Damage | +7 |
+| Speed | +0.49 |
+| Step Height | +0.4 |
 
 </div>
 
@@ -142,15 +142,15 @@ Transforms the user into a big zebra that runs fast and can carry another player
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.6 |
-| Step Height | +0.4 |
-| Speed | +0.49 |
-| Armor | <span class="awk-v">+18</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.5 |
-| Fall Resistance | +4 |
-| Punch Damage | <span class="awk-v">+10.5</span> |
 | Max Health | <span class="awk-v">+30</span> |
 | Toughness | <span class="awk-v">+5</span> |
+| Fall Resistance | +4 |
+| Armor | <span class="awk-v">+18</span> |
+| Jump Height | +1.5 |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.49 |
+| Step Height | +0.4 |
 
 </div>
 

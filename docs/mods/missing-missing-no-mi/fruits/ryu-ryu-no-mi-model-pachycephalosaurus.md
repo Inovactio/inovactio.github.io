@@ -67,18 +67,18 @@ Transforms the user into a pachycephalosaurus hybrid, which is fast, jumps high 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +0.5 |
 | Knockback Resistance | +0.3 |
-| Step Height | +1 |
-| Speed | +0.12 |
+| Max Health | +12 |
+| Block Reach | +0.5 |
+| Entity Reach | +0.5 |
+| Toughness | +3 |
+| Fall Resistance | +4 |
+| Attack Speed | +0.1 |
 | Armor | +15 |
 | Jump Height | +1.6 |
-| Fall Resistance | +4 |
 | Punch Damage | +10 |
-| Max Health | +12 |
-| Attack Speed | +0.1 |
-| Toughness | +3 |
-| Block Reach | +0.5 |
+| Speed | +0.12 |
+| Step Height | +1 |
 
 </div>
 
@@ -88,19 +88,19 @@ Transforms the user into a pachycephalosaurus hybrid, which is fast, jumps high 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +0.5 |
-| Armor | <span class="awk-v">+22.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.6 |
-| Fall Resistance | +4 |
-| Attack Speed | +0.1 |
-| Toughness | <span class="awk-v">+5</span> |
-| Block Reach | +0.5 |
 | Knockback Resistance | +0.3 |
-| Step Height | +1 |
-| Speed | +0.12 |
+| Entity Reach | +0.5 |
+| Fall Resistance | +4 |
 | Punch Damage | <span class="awk-v">+15</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 | Max Health | <span class="awk-v">+18</span> |
+| Block Reach | +0.5 |
+| Toughness | <span class="awk-v">+5</span> |
+| Attack Speed | +0.1 |
+| Armor | <span class="awk-v">+22.5</span> |
+| Jump Height | +1.6 |
+| Speed | +0.12 |
+| Step Height | +1 |
 
 </div>
 
@@ -123,18 +123,18 @@ Transforms the user into a pachycephalosaurus, a big and strong dinosaur that ru
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1 |
 | Knockback Resistance | +0.6 |
-| Step Height | +1 |
-| Speed | +0.1 |
+| Max Health | +20 |
+| Block Reach | +1 |
+| Entity Reach | +1 |
+| Toughness | +4 |
+| Fall Resistance | +3 |
+| Attack Speed | <span class="stat-malus">-0.2</span> |
 | Armor | +17 |
 | Jump Height | +0.5 |
-| Fall Resistance | +3 |
 | Punch Damage | +13 |
-| Max Health | +20 |
-| Attack Speed | <span class="stat-malus">-0.2</span> |
-| Toughness | +4 |
-| Block Reach | +1 |
+| Speed | +0.1 |
+| Step Height | +1 |
 
 </div>
 
@@ -144,19 +144,19 @@ Transforms the user into a pachycephalosaurus, a big and strong dinosaur that ru
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1 |
-| Armor | <span class="awk-v">+25.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +0.5 |
-| Fall Resistance | +3 |
-| Attack Speed | <span class="stat-malus">-0.2</span> |
-| Toughness | <span class="awk-v">+6</span> |
-| Block Reach | +1 |
 | Knockback Resistance | +0.6 |
-| Step Height | +1 |
-| Speed | +0.1 |
+| Entity Reach | +1 |
+| Fall Resistance | +3 |
 | Punch Damage | <span class="awk-v">+19.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 | Max Health | <span class="awk-v">+30</span> |
+| Block Reach | +1 |
+| Toughness | <span class="awk-v">+6</span> |
+| Attack Speed | <span class="stat-malus">-0.2</span> |
+| Armor | <span class="awk-v">+25.5</span> |
+| Jump Height | +0.5 |
+| Speed | +0.1 |
+| Step Height | +1 |
 
 </div>
 

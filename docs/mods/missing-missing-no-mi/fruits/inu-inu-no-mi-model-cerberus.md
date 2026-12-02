@@ -99,14 +99,14 @@ Transforms the user into a three-headed dog hybrid.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.5 |
-| Step Height | +0.5 |
+| Max Health | +20 |
 | Size | +0.27 |
-| Speed | +0.17 |
+| Toughness | +5 |
 | Armor | +16 |
 | Jump Height | +1 |
 | Punch Damage | +13 |
-| Max Health | +20 |
-| Toughness | +5 |
+| Speed | +0.17 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -117,15 +117,15 @@ Transforms the user into a three-headed dog hybrid.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.5 |
-| Step Height | +0.5 |
+| Max Health | <span class="awk-v">+30</span> |
 | Size | +0.27 |
-| Speed | +0.17 |
+| Toughness | <span class="awk-v">+7.5</span> |
 | Armor | <span class="awk-v">+24</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Jump Height | +1 |
 | Punch Damage | <span class="awk-v">+19.5</span> |
-| Max Health | <span class="awk-v">+30</span> |
-| Toughness | <span class="awk-v">+7.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.17 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -148,16 +148,16 @@ Transforms the user into a giant three-headed dog.
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
-| Speed | +0.35 |
+| Max Health | +40 |
+| Entity Reach | +2 |
+| Toughness | +8 |
+| Fall Resistance | +8 |
 | Armor | +22 |
 | Jump Height | +1.6 |
-| Fall Resistance | +8 |
 | Punch Damage | +18 |
-| Max Health | +40 |
-| Toughness | +8 |
+| Speed | +0.35 |
+| Step Height | +1.5 |
 
 </div>
 
@@ -167,17 +167,17 @@ Transforms the user into a giant three-headed dog.
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
-| Speed | +0.35 |
-| Armor | <span class="awk-v">+33</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.6 |
-| Fall Resistance | +8 |
-| Punch Damage | <span class="awk-v">+27</span> |
 | Max Health | <span class="awk-v">+60</span> |
+| Entity Reach | +2 |
 | Toughness | <span class="awk-v">+12</span> |
+| Fall Resistance | +8 |
+| Armor | <span class="awk-v">+33</span> |
+| Jump Height | +1.6 |
+| Punch Damage | <span class="awk-v">+27</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.35 |
+| Step Height | +1.5 |
 
 </div>
 
@@ -245,7 +245,7 @@ The spiked collars of the user's three heads spin like saws, tearing every enemy
 
 ![](../abilities/triple-howl.png){ .ability-icon } *Active*
 
-The user's three heads bark at once: every enemy nearby is pushed back, slowed and weakened for a while.
+The user's three heads bark at once, every enemy nearby is pushed back, slowed and weakened for a while.
 
 | Stat | Value |
 |---|---|
@@ -320,7 +320,7 @@ Only in the giant dog form
 
 ![](../abilities/black-flame-fangs.png){ .ability-icon } *Active · Awakening*
 
-Awakened. Black flames coat the fangs of the user's three heads, which bite together the enemy in front of them; the ground round the bite burns with black flames for a while.
+Awakened. Black flames coat the fangs of the user's three heads, which bite together the enemy in front of them, and the ground round the bite burns with black flames for a while.
 
 | Stat | Value |
 |---|---|

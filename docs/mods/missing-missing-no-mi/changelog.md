@@ -34,15 +34,16 @@ the server kicks their users.</p>
 <li><strong>Tsutsu Tsutsu no Mi</strong> (Urban), Paramecia, wooden box. The top of the head becomes a cannon made of hair. Cannon
   Shot, Volley, Mortar Shot and Grand Cannon fill a heat gauge, and a full gauge greys the cannon until it is cleaned.</li>
 <li><strong>Iku Iku no Mi</strong> (Biblo), Paramecia, wooden box. What is in his territory grows, thrown things, held items and
-  blocks, never a living body. A grown infused weapon releases its beast twice as big.</li>
+  blocks, never a living body. Grow a Block makes the block looked at one big block for 60 s, and grown food feeds
+  twice. A grown infused weapon releases its beast twice as big.</li>
 <li><strong>Iba Iba no Mi</strong> (a God's Knight), Paramecia, golden box. Thorned iron vines out of the ground and the body. Fire
   burns the thorns. Its bramble serpents are its awakening.</li>
 <li><strong>Bijo Bijo no Mi</strong> (Ann, <em>Stampede</em>), Paramecia, iron box. She touches a picture and it steps out as a phantom.
   Portrait Card, Show Decoys and Phantom Dragon. Pressing an illusion again makes it vanish.</li>
 <li><strong>Ushi Ushi no Mi, Model: Bull</strong> (Minotaurus), Zoan, iron box. A Holstein bull man and a whole bull.</li>
 <li><strong>Rako Rako no Mi</strong> (Pomsky), Zoan, iron box. The sea otter, with Rakko Hammer and Shell Breaker.</li>
-<li><strong>Kumo Kumo no Mi</strong> (Onigumo), Zoan, iron box. A spider man with six arms that strike with each blow, and a whole
-  spider.</li>
+<li><strong>Kumo Kumo no Mi</strong> (Onigumo), Zoan, iron box. A spider man with six arms that strike with each blow and 1 more
+  block of reach, and a whole spider.</li>
 <li><strong>Inu Inu no Mi, Model: Chihuahua</strong> (Minochihuahua), Zoan, wooden box. A fast little jailer dog.</li>
 <li><strong>Inu Inu no Mi, Model: Hound</strong>, Zoan, iron box. A red bloodhound that marks its prey and tracks it through walls.</li>
 <li><strong>Mushi Mushi no Mi, Model: Caterpillar</strong>, Zoan, wooden box. Silk and poison, and a crawling colossus.</li>
@@ -50,17 +51,19 @@ the server kicks their users.</p>
 <li><strong>Yutai Yutai no Mi, Model: Koala</strong> (Minokoala), Zoan, wooden box. A big koala man.</li>
 <li><strong>Uma Uma no Mi, Model: Zebra</strong> (Minozebra), Zoan, iron box. The horse forms in a zebra coat, with Ushirogeri.</li>
 <li><strong>Risu Risu no Mi, Model: Ratatoskr</strong> (Ragnir), Mythical Zoan, golden box. An ice squirrel man and a whole ice
-  squirrel.</li>
+  squirrel. Ragna Izuchi needs rain.</li>
 <li><strong>Inu Inu no Mi, Model: Cerberus</strong> (Shamrock's sword), Mythical Zoan, golden box. Three heads, spiked collars and a
   giant three headed dog. The paws burn with black flames once awakened.</li>
 <li><strong>Ryu Ryu no Mi, Model: Kirin</strong> (Killingham), Mythical Zoan, golden box. A centaur and a whole qilin that fly, with
-  nightmares for whoever sleeps.</li>
+  nightmares for whoever sleeps. Dream Feast gives 3 foods marked Dream, which fill the stomach without saturation and
+  fade after a minute.</li>
 <li><strong>Tori Tori no Mi, Model: Nue</strong>, Mythical Zoan, golden box. A flying beast of legend. Thunder of the Nue is a great
   storm and Yokai Flames a beam.</li>
 <li><strong>Ryu Ryu no Mi, Model: Nidhoggr</strong> (Loki), Mythical Zoan, golden box. A black dragon 16 blocks high. Thorheim ends in
-  a swelling ball of lightning that carves a crater.</li>
+  a swelling ball of lightning that carves a crater and hits the bodies it reaches. Ragna Jinheim gathers its cloud over
+  the ground the user aims at, up to 48 blocks.</li>
 <li><strong>Saru Saru no Mi, Model: Shojo</strong> (Grount), Mythical Zoan, golden box. A huge red ape arm and the whole shojo. Its
-  Leap charges while the key is held.</li>
+  Leap charges while the key is held and crushes where it lands.</li>
 </ul>
 <h2>New awakenings</h2>
 <p>Each awakening ability is in the Awakening tab and needs the awakened fruit. Unless said otherwise it lasts 15 s over
@@ -103,7 +106,7 @@ the server kicks their users.</p>
   cream catches enemies in caramel. <strong>Flambage</strong> sets all the cream ablaze for 40 to 80. Cream Monster becomes a
   colossus of cream 4.5 blocks tall with 6 tentacles. All 7 base abilities get stronger.</li>
 <li><strong>Tsutsu Tsutsu no Mi.</strong> <strong>Cannon Field</strong> raises 3 cannons out of the ground for 12 s, shooting the closest enemies.
-  It does not heat the head cannon. Grand Cannon is a base ability again. Cannon Shot, Volley, Mortar Shot, Grand Cannon
+  It does not heat the head cannon. Cannon Shot, Volley, Mortar Shot, Grand Cannon
   and the Heat Gauge get stronger.</li>
 <li><strong>Uta Uta no Mi.</strong> <strong>Dream Overflow</strong> lets the dream leak into the real world. The Uta World abilities work outside
   it, Tot Musica excepted, and the user flies while her voice lasts. Song, Staff and Trick or Treat get stronger.</li>
@@ -134,27 +137,10 @@ the server kicks their users.</p>
 <li><strong>Seiryu.</strong> Bolo Breath is a cone of fire that ends in a swelling ball and its crater. Tatsumaki raises real tornadoes
   and a second press ends it. Tatsumaki keeps going while another ability is used. The dragon and the hybrid are
   redrawn in big blocks.</li>
-<li><strong>Nidhoggr and Ratatoskr.</strong> Ragna Jinheim gathers its cloud over the ground the user aims at, up to 48 blocks. Ragna
-  Izuchi needs rain. Thorheim hits the bodies its crater reaches.</li>
-<li><strong>Kirin.</strong> The nightmares follow the target's size. Dream Feast gives 3 vanilla foods marked Dream, which feed nothing
-  and fade after a minute. Yumeutsutsu shows its stats.</li>
-<li><strong>Iba Iba.</strong> The bramble serpent has round eyes and is green by default. Iba Shibari and Iba Whip join the base kit.</li>
 <li><strong>Toshi Toshi.</strong> Child Self, Old Self and both futures give their stats only while their form is on, and each mode
   now gets its own.</li>
-<li><strong>Hound.</strong> Phantom Pack ends when used again.</li>
-<li><strong>Caterpillar.</strong> Slower but tougher forms. Silk Prison is a woven sphere that closes and opens.</li>
-<li><strong>Chihuahua.</strong> Faster forms that step up a block.</li>
-<li><strong>Koala.</strong> The koala man is half again as big and stronger.</li>
-<li><strong>Uma Uma and Zebra.</strong> The whole horse and the zebra are 70 % faster. The whole horse is Minecraft's own horse, its
-  coat picked from its owner. Bare hand blows punch unless the user knows Black Leg.</li>
-<li><strong>Kumo Kumo (Onigumo).</strong> Your own hand in first person, 1 more block of reach, and the arms strike with each blow.</li>
-<li><strong>Nue.</strong> Thunder of the Nue is a great storm and Yokai Flames a beam.</li>
-<li><strong>Shojo.</strong> Leap charges while its key is held and crushes where it lands.</li>
-<li><strong>Iku Iku.</strong> <strong>Grow a Block</strong> grows the block looked at into one big block for 60 s. The hand lock works on weapons,
-  tools and food, and grown food feeds twice.</li>
-<li><strong>Oshi Oshi.</strong> Hidden Room is gone.</li>
-<li><strong>Bijo Bijo.</strong> Phantomize, Show Decoys and Phantom Dragon last until used again.</li>
-<li><strong>Batto Batto.</strong> Sleep Bite grabs before the sleep.</li>
+<li><strong>Uma Uma.</strong> The whole horse is 70 % faster. It is Minecraft's own horse, its coat picked from its owner. Bare hand
+  blows punch unless the user knows Black Leg.</li>
 <li><strong>Zanpa (Fuwa Fuwa).</strong> The time in the water follows the gap of Doriki, from 1 s to 5 s. It starts with a blow that
   can be dodged, and it no longer chains with Chimaki.</li>
 <li><strong>Nuke Nuke.</strong> Pass Through lasts 30 s and recharges 5 s plus half of the time spent.</li>
@@ -163,7 +149,6 @@ the server kicks their users.</p>
   Punk Records the user makes <strong>satellites</strong> and calls them out with <strong>Satellites</strong>. Atlas strikes, Lilith shoots
   bubbles of sea water, Shaka marks whoever the user fights, Pythagoras heals, Edison repairs gear and York carries a
   bag. A book behind the "?" of the Punk Records screen tells what each one does.</li>
-<li><strong>Raki Raki.</strong> The luck reserve wears off 3 times slower.</li>
 </ul>
 <h2>Models and art</h2>
 <ul>

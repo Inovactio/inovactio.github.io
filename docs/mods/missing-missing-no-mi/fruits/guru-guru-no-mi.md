@@ -226,7 +226,7 @@ Taking a melee hit while a part of the user is spinning stops all rotations, if 
 
 <div class="awk-a" markdown>
 
-Taking a melee hit while a part of the user is spinning stops all rotations except the propeller: a flying user does not fall.
+Taking a melee hit while a part of the user is spinning stops all rotations except the propeller, so a flying user does not fall.
 
 </div>
 

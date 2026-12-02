@@ -89,11 +89,11 @@ Transforms the user into a hound-man, a tireless tracker with a bloodhound's ear
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.28 |
-| Armor | +10 |
 | Max Health | +6 |
 | Toughness | +2 |
+| Armor | +10 |
+| Speed | +0.28 |
+| Step Height | +1 |
 
 </div>
 
@@ -103,12 +103,12 @@ Transforms the user into a hound-man, a tireless tracker with a bloodhound's ear
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.28 |
-| Armor | <span class="awk-v">+15</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Max Health | <span class="awk-v">+9</span> |
 | Toughness | <span class="awk-v">+4</span> |
+| Armor | <span class="awk-v">+15</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.28 |
+| Step Height | +1 |
 
 </div>
 
@@ -131,12 +131,12 @@ Transforms the user into a big red bloodhound that runs its prey down.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.63 |
-| Armor | +8 |
-| Jump Height | +0.3 |
 | Max Health | +6 |
 | Toughness | +2 |
+| Armor | +8 |
+| Jump Height | +0.3 |
+| Speed | +0.63 |
+| Step Height | +1 |
 
 </div>
 
@@ -146,13 +146,13 @@ Transforms the user into a big red bloodhound that runs its prey down.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.63 |
-| Armor | <span class="awk-v">+12</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +0.3 |
 | Max Health | <span class="awk-v">+9</span> |
 | Toughness | <span class="awk-v">+4</span> |
+| Armor | <span class="awk-v">+12</span> |
+| Jump Height | +0.3 |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.63 |
+| Step Height | +1 |
 
 </div>
 
@@ -160,7 +160,7 @@ Transforms the user into a big red bloodhound that runs its prey down.
 
 ![](../abilities/hound-prey-mark.png){ .ability-icon } *Active*
 
-The user takes the scent of the creature they look at, even through walls, or else of the last one they bit. For a long while they can follow it anywhere: it glows when near, an arrow on the screen shows its way when far, and the user alone sees its trail.
+The user takes the scent of the creature they look at, even through walls, or else of the last one they bit. For a long while they can follow it anywhere, it glows when near, an arrow on the screen shows its way when far, and the user alone sees its trail.
 
 <div class="awk-n" markdown>
 
@@ -188,7 +188,7 @@ The user takes the scent of the creature they look at, even through walls, or el
 
 ![](../abilities/hound-hunting-run.png){ .ability-icon } *Active*
 
-The user runs their prey down: they run much faster, even faster toward a marked prey, and their first hit on it strikes harder and ends the run. Use the ability again to stop.
+The user runs their prey down, they run much faster, even faster toward a marked prey, and their first hit on it strikes harder and ends the run. Use the ability again to stop.
 
 <div class="awk-n" markdown>
 
@@ -284,7 +284,7 @@ The user bays like a hunting hound. The enemies in front are stunned for a momen
 
 ![](../abilities/hound-the-kill.png){ .ability-icon } *Active · Awakening*
 
-Awakened. Every enemy around becomes the user's prey for a while: it glows, the user's hits on it strike harder and go through half of its armour, and Hunting Run is ready again with no cooldown.
+Awakened. Every enemy around becomes the user's prey for a while, it glows, the user's hits on it strike harder and go through half of its armour, and Hunting Run is ready again with no cooldown.
 
 | Stat | Value |
 |---|---|

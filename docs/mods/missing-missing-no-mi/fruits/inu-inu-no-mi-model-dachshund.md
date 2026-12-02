@@ -77,10 +77,10 @@ Transforms the user into a dachshund hybrid, a small dog man that bites and bark
 
 | Stat | Value |
 |---|---|
-| Speed | +0.07 |
+| Max Health | +2 |
 | Armor | +6 |
 | Punch Damage | +7 |
-| Max Health | +2 |
+| Speed | +0.07 |
 
 </div>
 
@@ -90,12 +90,12 @@ Transforms the user into a dachshund hybrid, a small dog man that bites and bark
 
 | Stat | Value |
 |---|---|
-| Speed | +0.07 |
-| Armor | <span class="awk-v">+10</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+10.5</span> |
 | Max Health | <span class="awk-v">+3</span> |
 | Toughness | <span class="awk-v">+2</span> |
+| Armor | <span class="awk-v">+10</span> |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.07 |
 
 </div>
 
@@ -118,9 +118,9 @@ Transforms the user into a dachshund, a long dog on short legs that fits through
 
 | Stat | Value |
 |---|---|
-| Speed | +0.35 |
 | Armor | +3 |
 | Punch Damage | +5 |
+| Speed | +0.35 |
 
 </div>
 
@@ -130,11 +130,11 @@ Transforms the user into a dachshund, a long dog on short legs that fits through
 
 | Stat | Value |
 |---|---|
-| Speed | +0.35 |
-| Armor | <span class="awk-v">+7</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+7.5</span> |
 | Toughness | <span class="awk-v">+2</span> |
+| Armor | <span class="awk-v">+7</span> |
+| Punch Damage | <span class="awk-v">+7.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.35 |
 
 </div>
 

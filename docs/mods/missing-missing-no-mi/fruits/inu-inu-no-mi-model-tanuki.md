@@ -70,12 +70,12 @@ Transforms the user into a tanuki hybrid, a round and sturdy brawler with a big 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.4 |
-| Speed | +0.04 |
+| Max Health | +6 |
+| Toughness | +3 |
+| Attack Speed | +0.1 |
 | Armor | +8 |
 | Punch Damage | +5 |
-| Max Health | +6 |
-| Attack Speed | +0.1 |
-| Toughness | +3 |
+| Speed | +0.04 |
 
 </div>
 
@@ -86,13 +86,13 @@ Transforms the user into a tanuki hybrid, a round and sturdy brawler with a big 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.4 |
-| Speed | +0.04 |
-| Armor | <span class="awk-v">+12</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+7.5</span> |
 | Max Health | <span class="awk-v">+9</span> |
-| Attack Speed | +0.1 |
 | Toughness | <span class="awk-v">+5</span> |
+| Attack Speed | +0.1 |
+| Armor | <span class="awk-v">+12</span> |
+| Punch Damage | <span class="awk-v">+7.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.04 |
 
 </div>
 
@@ -115,12 +115,12 @@ Transforms the user into a tanuki, a small and quick animal that fits through a 
 
 | Stat | Value |
 |---|---|
-| Speed | +0.28 |
-| Armor | +4 |
-| Fall Resistance | +3 |
-| Punch Damage | +3 |
-| Attack Speed | +0.2 |
 | Toughness | +1 |
+| Fall Resistance | +3 |
+| Attack Speed | +0.2 |
+| Armor | +4 |
+| Punch Damage | +3 |
+| Speed | +0.28 |
 
 </div>
 
@@ -130,13 +130,13 @@ Transforms the user into a tanuki, a small and quick animal that fits through a 
 
 | Stat | Value |
 |---|---|
-| Speed | +0.28 |
-| Armor | <span class="awk-v">+8</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Fall Resistance | +3 |
-| Punch Damage | <span class="awk-v">+4.5</span> |
-| Attack Speed | +0.2 |
 | Toughness | <span class="awk-v">+3</span> |
+| Fall Resistance | +3 |
+| Attack Speed | +0.2 |
+| Armor | <span class="awk-v">+8</span> |
+| Punch Damage | <span class="awk-v">+4.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.28 |
 
 </div>
 

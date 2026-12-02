@@ -74,15 +74,15 @@ Transforms the user into a Pegasus hybrid, which flies and fights with hooves an
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.4 |
-| Step Height | +0.5 |
-| Speed | +0.1 |
+| Max Health | +15 |
+| Toughness | +3 |
+| Fall Resistance | +500 |
+| Attack Speed | +0.1 |
 | Armor | +14 |
 | Jump Height | +1 |
-| Fall Resistance | +500 |
 | Punch Damage | +11 |
-| Max Health | +15 |
-| Attack Speed | +0.1 |
-| Toughness | +3 |
+| Speed | +0.1 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -93,16 +93,16 @@ Transforms the user into a Pegasus hybrid, which flies and fights with hooves an
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.4 |
-| Step Height | +0.5 |
-| Speed | +0.1 |
-| Armor | <span class="awk-v">+21</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+16.5</span> |
 | Max Health | <span class="awk-v">+22.5</span> |
-| Attack Speed | +0.1 |
 | Toughness | <span class="awk-v">+5</span> |
+| Fall Resistance | +500 |
+| Attack Speed | +0.1 |
+| Armor | <span class="awk-v">+21</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+16.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.1 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -126,14 +126,14 @@ Transforms the user into a Pegasus, a winged war horse that flies and carries tw
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.7 |
-| Step Height | +1 |
-| Speed | +0.24 |
-| Armor | +16 |
-| Jump Height | +1.2 |
-| Fall Resistance | +500 |
-| Punch Damage | +10 |
 | Max Health | +25 |
 | Toughness | +4 |
+| Fall Resistance | +500 |
+| Armor | +16 |
+| Jump Height | +1.2 |
+| Punch Damage | +10 |
+| Speed | +0.24 |
+| Step Height | +1 |
 
 </div>
 
@@ -144,15 +144,15 @@ Transforms the user into a Pegasus, a winged war horse that flies and carries tw
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.7 |
-| Step Height | +1 |
-| Speed | +0.24 |
-| Armor | <span class="awk-v">+24</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.2 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+15</span> |
 | Max Health | <span class="awk-v">+37.5</span> |
 | Toughness | <span class="awk-v">+6</span> |
+| Fall Resistance | +500 |
+| Armor | <span class="awk-v">+24</span> |
+| Jump Height | +1.2 |
+| Punch Damage | <span class="awk-v">+15</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.24 |
+| Step Height | +1 |
 
 </div>
 

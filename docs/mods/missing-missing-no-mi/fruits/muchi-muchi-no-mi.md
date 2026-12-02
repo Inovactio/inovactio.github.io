@@ -28,7 +28,7 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 ![](../abilities/muchi-whip.png){ .ability-icon } *Active*
 
-The user takes out their whip, the other techniques of the fruit need it in hand. Used again it is put away
+The user takes out their whip, the other abilities of the fruit need it in hand. Used again it is put away
 
 The whip vanishes if it leaves the user's hands
 

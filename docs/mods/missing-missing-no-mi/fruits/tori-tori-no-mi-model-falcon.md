@@ -68,15 +68,15 @@ Transforms the user into a falcon hybrid, which can fly and still use weapons.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.2 |
-| Step Height | +0.5 |
-| Speed | +0.14 |
+| Max Health | x1.2 |
+| Toughness | +2 |
+| Fall Resistance | +500 |
+| Attack Speed | +0.2 |
 | Armor | +5 |
 | Jump Height | +1.5 |
-| Fall Resistance | +500 |
 | Punch Damage | +6 |
-| Max Health | x1.2 |
-| Attack Speed | +0.2 |
-| Toughness | +2 |
+| Speed | +0.14 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -87,16 +87,16 @@ Transforms the user into a falcon hybrid, which can fly and still use weapons.
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.2 |
-| Step Height | +0.5 |
-| Speed | +0.14 |
-| Armor | <span class="awk-v">+9</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.5 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+9</span> |
 | Max Health | <span class="awk-v">x1.32</span> |
-| Attack Speed | +0.2 |
 | Toughness | <span class="awk-v">+4</span> |
+| Fall Resistance | +500 |
+| Attack Speed | +0.2 |
+| Armor | <span class="awk-v">+9</span> |
+| Jump Height | +1.5 |
+| Punch Damage | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.14 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -120,15 +120,15 @@ Transforms the user into a big falcon, which flies fast and can carry another pl
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.1 |
-| Step Height | +1 |
-| Speed | +0.28 |
+| Max Health | x1.1 |
+| Toughness | +1 |
+| Fall Resistance | +500 |
+| Attack Speed | +0.3 |
 | Armor | +2 |
 | Jump Height | +1 |
-| Fall Resistance | +500 |
 | Punch Damage | +5 |
-| Max Health | x1.1 |
-| Attack Speed | +0.3 |
-| Toughness | +1 |
+| Speed | +0.28 |
+| Step Height | +1 |
 
 </div>
 
@@ -139,16 +139,16 @@ Transforms the user into a big falcon, which flies fast and can carry another pl
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.1 |
-| Step Height | +1 |
-| Speed | +0.28 |
-| Armor | <span class="awk-v">+6</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+7.5</span> |
 | Max Health | <span class="awk-v">x1.15</span> |
-| Attack Speed | +0.3 |
 | Toughness | <span class="awk-v">+3</span> |
+| Fall Resistance | +500 |
+| Attack Speed | +0.3 |
+| Armor | <span class="awk-v">+6</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+7.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.28 |
+| Step Height | +1 |
 
 </div>
 

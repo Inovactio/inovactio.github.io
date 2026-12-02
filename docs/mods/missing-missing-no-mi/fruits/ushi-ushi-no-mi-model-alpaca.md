@@ -48,11 +48,11 @@ Transforms the user into an alpaca hybrid, sturdy in thick wool and hard to push
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.2 |
-| Speed | +0.07 |
-| Armor | +9 |
-| Punch Damage | +7 |
 | Max Health | +4 |
 | Toughness | +2 |
+| Armor | +9 |
+| Punch Damage | +7 |
+| Speed | +0.07 |
 
 </div>
 
@@ -63,12 +63,12 @@ Transforms the user into an alpaca hybrid, sturdy in thick wool and hard to push
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.2 |
-| Speed | +0.07 |
-| Armor | <span class="awk-v">+13.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Punch Damage | <span class="awk-v">+10.5</span> |
 | Max Health | <span class="awk-v">+6</span> |
 | Toughness | <span class="awk-v">+4</span> |
+| Armor | <span class="awk-v">+13.5</span> |
+| Punch Damage | <span class="awk-v">+10.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.07 |
 
 </div>
 
@@ -91,11 +91,11 @@ Transforms the user into a white alpaca, a quick and sure-footed runner.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.28 |
 | Armor | +7 |
 | Jump Height | +1 |
 | Punch Damage | +5 |
+| Speed | +0.28 |
+| Step Height | +1 |
 
 </div>
 
@@ -105,13 +105,13 @@ Transforms the user into a white alpaca, a quick and sure-footed runner.
 
 | Stat | Value |
 |---|---|
-| Step Height | +1 |
-| Speed | +0.28 |
+| Toughness | <span class="awk-v">+2</span> |
 | Armor | <span class="awk-v">+11</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
 | Jump Height | +1 |
 | Punch Damage | <span class="awk-v">+7.5</span> |
-| Toughness | <span class="awk-v">+2</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.28 |
+| Step Height | +1 |
 
 </div>
 

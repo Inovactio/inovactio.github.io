@@ -71,17 +71,17 @@ Transforms the user into a spinosaurus hybrid, which is agile and has big claws 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +0.5 |
 | Knockback Resistance | +0.4 |
-| Step Height | +0.5 |
-| Speed | +0.1 |
+| Max Health | +15 |
+| Block Reach | +0.5 |
+| Entity Reach | +0.5 |
+| Toughness | +4 |
+| Fall Resistance | +4 |
 | Armor | +16 |
 | Jump Height | +0.5 |
-| Fall Resistance | +4 |
 | Punch Damage | +10 |
-| Max Health | +15 |
-| Toughness | +4 |
-| Block Reach | +0.5 |
+| Speed | +0.1 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -91,18 +91,18 @@ Transforms the user into a spinosaurus hybrid, which is agile and has big claws 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +0.5 |
 | Knockback Resistance | +0.4 |
-| Step Height | +0.5 |
-| Speed | +0.1 |
-| Armor | <span class="awk-v">+24</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +0.5 |
-| Fall Resistance | +4 |
-| Punch Damage | <span class="awk-v">+15</span> |
 | Max Health | <span class="awk-v">+22.5</span> |
-| Toughness | <span class="awk-v">+6</span> |
 | Block Reach | +0.5 |
+| Entity Reach | +0.5 |
+| Toughness | <span class="awk-v">+6</span> |
+| Fall Resistance | +4 |
+| Armor | <span class="awk-v">+24</span> |
+| Jump Height | +0.5 |
+| Punch Damage | <span class="awk-v">+15</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.1 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -125,18 +125,18 @@ Transforms the user into a spinosaurus, a huge and strong dinosaur with a sail o
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.5 |
 | Knockback Resistance | +0.7 |
-| Step Height | +1 |
-| Speed | +0.08 |
+| Max Health | +25 |
+| Block Reach | +1.5 |
+| Entity Reach | +1.5 |
+| Toughness | +4 |
+| Fall Resistance | +4 |
+| Attack Speed | <span class="stat-malus">-0.25</span> |
 | Armor | +18 |
 | Jump Height | +0.5 |
-| Fall Resistance | +4 |
 | Punch Damage | +15 |
-| Max Health | +25 |
-| Attack Speed | <span class="stat-malus">-0.25</span> |
-| Toughness | +4 |
-| Block Reach | +1.5 |
+| Speed | +0.08 |
+| Step Height | +1 |
 
 </div>
 
@@ -146,19 +146,19 @@ Transforms the user into a spinosaurus, a huge and strong dinosaur with a sail o
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +1.5 |
-| Armor | <span class="awk-v">+27</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +0.5 |
-| Fall Resistance | +4 |
-| Attack Speed | <span class="stat-malus">-0.25</span> |
-| Toughness | <span class="awk-v">+6</span> |
-| Block Reach | +1.5 |
 | Knockback Resistance | +0.7 |
-| Step Height | +1 |
-| Speed | +0.08 |
+| Entity Reach | +1.5 |
+| Fall Resistance | +4 |
 | Punch Damage | <span class="awk-v">+22.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 | Max Health | <span class="awk-v">+37.5</span> |
+| Block Reach | +1.5 |
+| Toughness | <span class="awk-v">+6</span> |
+| Attack Speed | <span class="stat-malus">-0.25</span> |
+| Armor | <span class="awk-v">+27</span> |
+| Jump Height | +0.5 |
+| Speed | +0.08 |
+| Step Height | +1 |
 
 </div>
 

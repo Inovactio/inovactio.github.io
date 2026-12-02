@@ -88,18 +88,18 @@ Transforms the user into a dragon hybrid with scales, claws and a long tail. Jum
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +3 |
 | Knockback Resistance | +0.7 |
-| Step Height | +1 |
-| Speed | +0.15 |
-| Armor Toughness | +8 |
+| Max Health | +26 |
+| Block Reach | +3 |
+| Entity Reach | +3 |
+| Toughness | +7 |
+| Fall Resistance | +500 |
 | Armor | +21 |
 | Jump Height | +0.5 |
-| Fall Resistance | +500 |
 | Punch Damage | +13 |
-| Max Health | +26 |
-| Toughness | +7 |
-| Block Reach | +3 |
+| Armor Toughness | +8 |
+| Speed | +0.15 |
+| Step Height | +1 |
 
 </div>
 
@@ -109,19 +109,19 @@ Transforms the user into a dragon hybrid with scales, claws and a long tail. Jum
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +3 |
-| Armor | <span class="awk-v">+31.5</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +0.5 |
-| Fall Resistance | +500 |
-| Toughness | <span class="awk-v">+10.5</span> |
-| Block Reach | +3 |
 | Knockback Resistance | +0.7 |
-| Step Height | +1 |
-| Speed | +0.15 |
-| Armor Toughness | +8 |
+| Entity Reach | +3 |
+| Fall Resistance | +500 |
 | Punch Damage | <span class="awk-v">+19.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 | Max Health | <span class="awk-v">+39</span> |
+| Block Reach | +3 |
+| Toughness | <span class="awk-v">+10.5</span> |
+| Armor | <span class="awk-v">+31.5</span> |
+| Jump Height | +0.5 |
+| Armor Toughness | +8 |
+| Speed | +0.15 |
+| Step Height | +1 |
 
 </div>
 
@@ -145,15 +145,15 @@ Transforms the user into the azure dragon, a huge flying serpent 45 blocks long 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +12 |
 | Knockback Resistance | +1 |
-| Armor Toughness | +12 |
-| Armor | +26 |
-| Fall Resistance | +500 |
-| Punch Damage | +18 |
 | Max Health | +45 |
-| Toughness | +16 |
 | Block Reach | +12 |
+| Entity Reach | +12 |
+| Toughness | +16 |
+| Fall Resistance | +500 |
+| Armor | +26 |
+| Punch Damage | +18 |
+| Armor Toughness | +12 |
 
 </div>
 
@@ -163,16 +163,16 @@ Transforms the user into the azure dragon, a huge flying serpent 45 blocks long 
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +12 |
 | Knockback Resistance | +1 |
-| Armor Toughness | +12 |
-| Armor | <span class="awk-v">+39</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+27</span> |
 | Max Health | <span class="awk-v">+67.5</span> |
-| Toughness | <span class="awk-v">+24</span> |
 | Block Reach | +12 |
+| Entity Reach | +12 |
+| Toughness | <span class="awk-v">+24</span> |
+| Fall Resistance | +500 |
+| Armor | <span class="awk-v">+39</span> |
+| Punch Damage | <span class="awk-v">+27</span> |
+| Armor Toughness | +12 |
+| Regen Rate | <span class="awk-v">+0.5</span> |
 
 </div>
 

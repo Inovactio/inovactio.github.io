@@ -328,18 +328,18 @@ The user creates a giant stone body around them, hits break the stone instead of
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
+| Block Reach | +2 |
+| Entity Reach | +2 |
 | Fall Resistance | +500 |
 | Punch Damage | +20 |
-| Block Reach | +2 |
+| Step Height | +1.5 |
 
 </div>
 
 <div class="awk-a" markdown>
 
-Awakened: each block of the giant takes 3 HP of blows instead of 2, and the stone grows back twice as fast. The user creates a giant stone body around them, hits break the stone instead of hurting the user, and it grows back while standing on stone. The giant breaks when there is no stone left. The size can be changed before using it, a bigger giant is slower and giants can't jump.
+Awakened, each block of the giant takes 3 HP of blows instead of 2, and the stone grows back twice as fast. The user creates a giant stone body around them, hits break the stone instead of hurting the user, and it grows back while standing on stone. The giant breaks when there is no stone left. The size can be changed before using it, a bigger giant is slower and giants can't jump.
 
 | Stat | Value |
 |---|---|
@@ -391,12 +391,12 @@ Awakened: each block of the giant takes 3 HP of blows instead of 2, and the ston
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
+| Block Reach | +2 |
+| Entity Reach | +2 |
 | Fall Resistance | +500 |
 | Punch Damage | +20 |
-| Block Reach | +2 |
+| Step Height | +1.5 |
 
 </div>
 

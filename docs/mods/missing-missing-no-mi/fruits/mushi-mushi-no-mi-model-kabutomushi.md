@@ -101,15 +101,15 @@ Transforms the user into a rhinoceros beetle hybrid, with a horn, a hard shell, 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.5 |
-| Step Height | +0.5 |
-| Speed | +0.1 |
+| Max Health | x1.2 |
+| Toughness | +4 |
+| Fall Resistance | +500 |
+| Attack Speed | +0.2 |
 | Armor | +8 |
 | Jump Height | +1 |
-| Fall Resistance | +500 |
 | Punch Damage | +6 |
-| Max Health | x1.2 |
-| Attack Speed | +0.2 |
-| Toughness | +4 |
+| Speed | +0.1 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -126,16 +126,16 @@ Transforms the user into a rhinoceros beetle hybrid, with a horn, a hard shell, 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.5 |
-| Step Height | +0.5 |
-| Speed | +0.1 |
-| Armor | <span class="awk-v">+12</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+9</span> |
 | Max Health | <span class="awk-v">x1.32</span> |
-| Attack Speed | +0.2 |
 | Toughness | <span class="awk-v">+6</span> |
+| Fall Resistance | +500 |
+| Attack Speed | +0.2 |
+| Armor | <span class="awk-v">+12</span> |
+| Jump Height | +1 |
+| Punch Damage | <span class="awk-v">+9</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.1 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -159,15 +159,15 @@ Transforms the user into a big rhinoceros beetle with a thick shell. It can fly 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.9 |
-| Step Height | +1 |
-| Speed | +0.07 |
+| Max Health | x1.3 |
+| Toughness | +6 |
+| Fall Resistance | +500 |
+| Attack Speed | +0.1 |
 | Armor | +12 |
 | Jump Height | +0.5 |
-| Fall Resistance | +500 |
 | Punch Damage | +5 |
-| Max Health | x1.3 |
-| Attack Speed | +0.1 |
-| Toughness | +6 |
+| Speed | +0.07 |
+| Step Height | +1 |
 
 </div>
 
@@ -184,16 +184,16 @@ Transforms the user into a big rhinoceros beetle with a thick shell. It can fly 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.9 |
-| Step Height | +1 |
-| Speed | +0.07 |
-| Armor | <span class="awk-v">+18</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +0.5 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+7.5</span> |
 | Max Health | <span class="awk-v">x1.5</span> |
-| Attack Speed | +0.1 |
 | Toughness | <span class="awk-v">+9</span> |
+| Fall Resistance | +500 |
+| Attack Speed | +0.1 |
+| Armor | <span class="awk-v">+18</span> |
+| Jump Height | +0.5 |
+| Punch Damage | <span class="awk-v">+7.5</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.07 |
+| Step Height | +1 |
 
 </div>
 

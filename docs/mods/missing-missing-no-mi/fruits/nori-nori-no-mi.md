@@ -32,7 +32,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 ![](../abilities/nori-forced-ride.png){ .ability-icon } *Active*
 
-The user jumps on the back of the creature they look at, even a hostile one with no saddle, and steers it: it goes where they say and turns where they look. A mount that flies or swims goes up and down with their look. It attacks no one while ridden
+The user jumps on the back of the creature they look at, even a hostile one with no saddle, and steers it, it goes where they say and turns where they look. A mount that flies or swims goes up and down with their look. It attacks no one while ridden
 
 A player can be ridden too, for 3 to 12 seconds by the gap in Doriki, or for good past a gap of 8000. Bosses and creatures much smaller than the user cant be ridden. Crouch or use it again to get off
 
@@ -47,7 +47,7 @@ A player can be ridden too, for 3 to 12 seconds by the gap in Doriki, or for goo
 
 ![](../abilities/nori-mounts-weapons.png){ .ability-icon } *Active*
 
-While riding, the user makes their mount attack what they look at with its own weapon: a skeleton shoots, a blaze throws fireballs, a ghast its big fireball, a guardian fires its beam, a creeper blows up (the user is spared). Any other mount strikes with its own blow
+While riding, the user makes their mount attack what they look at with its own weapon, a skeleton shoots, a blaze throws fireballs, a ghast its big fireball, a guardian fires its beam, a creeper blows up (the user is spared). Any other mount strikes with its own blow
 
 The damage is the mount's own
 

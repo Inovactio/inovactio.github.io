@@ -89,14 +89,14 @@ Transforms the user into a Nue hybrid who keeps the use of his hands and flies. 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.5 |
-| Step Height | +1 |
-| Speed | +0.17 |
-| Armor | +16 |
-| Jump Height | +1.2 |
-| Fall Resistance | +500 |
-| Punch Damage | +14 |
 | Max Health | +20 |
 | Toughness | +5 |
+| Fall Resistance | +500 |
+| Armor | +16 |
+| Jump Height | +1.2 |
+| Punch Damage | +14 |
+| Speed | +0.17 |
+| Step Height | +1 |
 | Max Health | x1.2 |
 
 </div>
@@ -108,15 +108,15 @@ Transforms the user into a Nue hybrid who keeps the use of his hands and flies. 
 | Stat | Value |
 |---|---|
 | Knockback Resistance | +0.5 |
-| Step Height | +1 |
-| Speed | +0.17 |
-| Armor | <span class="awk-v">+24</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.2 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+21</span> |
 | Max Health | <span class="awk-v">+30</span> |
 | Toughness | <span class="awk-v">+7.5</span> |
+| Fall Resistance | +500 |
+| Armor | <span class="awk-v">+24</span> |
+| Jump Height | +1.2 |
+| Punch Damage | <span class="awk-v">+21</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.17 |
+| Step Height | +1 |
 | Max Health | x1.2 |
 
 </div>
@@ -140,16 +140,16 @@ Transforms the user into a Nue, a tiger-bodied beast with a monkey face and a sn
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
-| Speed | +0.35 |
+| Max Health | +40 |
+| Entity Reach | +2 |
+| Toughness | +8 |
+| Fall Resistance | +500 |
 | Armor | +22 |
 | Jump Height | +1.6 |
-| Fall Resistance | +500 |
 | Punch Damage | +18 |
-| Max Health | +40 |
-| Toughness | +8 |
+| Speed | +0.35 |
+| Step Height | +1.5 |
 | Max Health | x1.35 |
 
 </div>
@@ -160,17 +160,17 @@ Transforms the user into a Nue, a tiger-bodied beast with a monkey face and a sn
 
 | Stat | Value |
 |---|---|
-| Entity Reach | +2 |
 | Knockback Resistance | +1 |
-| Step Height | +1.5 |
-| Speed | +0.35 |
-| Armor | <span class="awk-v">+33</span> |
-| Regen Rate | <span class="awk-v">+0.5</span> |
-| Jump Height | +1.6 |
-| Fall Resistance | +500 |
-| Punch Damage | <span class="awk-v">+27</span> |
 | Max Health | <span class="awk-v">+60</span> |
+| Entity Reach | +2 |
 | Toughness | <span class="awk-v">+12</span> |
+| Fall Resistance | +500 |
+| Armor | <span class="awk-v">+33</span> |
+| Jump Height | +1.6 |
+| Punch Damage | <span class="awk-v">+27</span> |
+| Regen Rate | <span class="awk-v">+0.5</span> |
+| Speed | +0.35 |
+| Step Height | +1.5 |
 | Max Health | x1.35 |
 
 </div>
