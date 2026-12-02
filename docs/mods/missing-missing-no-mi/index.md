@@ -35,7 +35,7 @@ Nothing here replaces or rebalances the base mod, and a fruit Mine Mine no Mi ha
 
 ## Awakenings { #awakenings }
 
-With the base mod's **Enable Awakenings** server option on (off by default), an awakened fruit gets more out of its kit. Every Devil Fruit technique of the awakened fruit hits half again as hard (AkumaLib's `awakenedDamage`, x1.5). Many fruits also get **awakening techniques** of their own, or base techniques and forms that grow stronger. The Zoans get an awakened look, with smoke and one exaggerated trait.
+With the base mod's **Enable Awakenings** server option on (off by default), an awakened fruit gets more out of its kit. As a rule its Devil Fruit techniques hit half again as hard (AkumaLib's `awakenedDamage`, x1.5); each fruit page shows the awakened figures. Many fruits also get **awakening techniques** of their own, or base techniques and forms that grow stronger. The Zoans get an awakened look, with smoke and one exaggerated trait.
 
 On a fruit page, the **Normal / Awakened** switch under the title shows the values of the awakened fruit and its awakening techniques. The choice is kept from page to page. The [all abilities](all-abilities.md) table lists what the awakening changes in its **When awakened** column.
 
