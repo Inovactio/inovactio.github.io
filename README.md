@@ -26,6 +26,8 @@ python -m venv ../site-venv
 ../site-venv/Scripts/mkdocs serve
 ```
 
-Pull requests run `mkdocs build --strict`; merging to `main` deploys to the `gh-pages` branch.
+Pull requests run `mkdocs build --strict`; merging to `main` deploys to the `gh-pages` branch. The merge
+commit must not say `[skip ci]`, in its title or its body: GitHub then skips the deploy and the live site
+stays on the previous version.
 
 © Inovactio. All Rights Reserved.
