@@ -8,7 +8,15 @@
  *
  * A pose is either one list of faces (drawn with the chosen variant's texture) or `layers`, each {texture, size,
  * faces}: a partial form is the player's model and the form's own, each with its texture. A layer's texture may be
- * "$variant": the variant chosen (a boat's hull under its sail).
+ * "$variant": the variant chosen (a boat's hull under its sail). A layer may have a `tint` [r, g, b] (0 to 1) that
+ * multiplies its texture, as the game's vertex colour does (an Oni's horns, from the root's colour to the tip's).
+ *
+ * A model may have `choices`: rows of options, [{label, options: [{label, swatch?}]}], and each pose a `pick`, one
+ * option index per row; the viewer then shows one row of buttons per choice in place of the poses' (a horn's shape,
+ * its colour). A swatch is a CSS colour, or two for a gradient from the root to the tip; a pose's `swatches` (one
+ * per row, null to keep the row's) gives the swatch its own option shows while it is picked with the other rows' picks.
+ * A row whose options have a `gradient` [root, tip] (hex colours) picks no pose: it colours the layers that have an
+ * `along` (0 at the root, 1 at the tip) as the game does, root + (tip - root) * along; its pick in a pose is null.
  *
  * A face is [ox, oy, oz, ux, uy, uz, vx, vy, vz, tu, tv, tw, th, nx, ny, nz] in Minecraft model space (y down, head
  * towards -z): corners O, O+U, O+U+V, O+V, texture rectangle (tu, tv, tw, th) in texels. The shading matches the
@@ -29,11 +37,11 @@
     }`;
   const FRAGMENT = `
     precision mediump float;
-    uniform sampler2D skin; varying vec2 vUv; varying float vShade;
+    uniform sampler2D skin; uniform vec3 tint; varying vec2 vUv; varying float vShade;
     void main() {
       vec4 c = texture2D(skin, vUv);
       if (c.a < 0.5) discard;
-      gl_FragColor = vec4(c.rgb * vShade, 1.0);
+      gl_FragColor = vec4(c.rgb * tint * vShade, 1.0);
     }`;
 
   function compile(gl, type, source) {
@@ -93,8 +101,9 @@
     const canvas = document.createElement('canvas');
     canvas.setAttribute('role', 'img');
     const bar = document.createElement('div'), variants = document.createElement('div'), poses = document.createElement('div');
+    const choices = document.createElement('div');
     bar.className = variants.className = poses.className = 'model-viewer-buttons';
-    root.append(bar, canvas, variants, poses);
+    root.append(bar, canvas, variants, poses, choices);
     const gl = canvas.getContext('webgl', { alpha: true, antialias: true, premultipliedAlpha: false });
     if (!gl) {
       root.textContent = 'This browser cannot show the 3D view (WebGL is off).';
@@ -111,7 +120,7 @@
     const attr = n => gl.getAttribLocation(prog, n);
     const textures = {};
 
-    let models = [], data = null, meshes = [], frame = null, animal = 0, variant = 0, pose = 0;
+    let models = [], data = null, meshes = [], frame = null, animal = 0, variant = 0, pose = 0, picks = [];
     let yaw = -2.5, pitch = 0.45, zoom = 1.4, spinning = true;
 
     function highlight(row, i) {
@@ -147,17 +156,30 @@
       const p = data.poses[pose];
       if (!p.layers) return [{ texture: data.variants[variant].texture, size: data.texture, faces: p.faces }];
       // a layer whose texture is "$variant" wears the chosen variant's (a boat: the hull chosen, then its sail)
-      return p.layers.map(l => l.texture === '$variant' ? Object.assign({}, l, { texture: data.variants[variant].texture }) : l);
+      const g = gradient();
+      return p.layers.map(function (l) {
+        const out = l.texture === '$variant' ? Object.assign({}, l, { texture: data.variants[variant].texture }) : l;
+        return l.along === undefined || !g ? out : Object.assign({}, out, { tint: [0, 1, 2].map(c => (g[0][c] + (g[1][c] - g[0][c]) * l.along) / 255) });
+      });
+    }
+
+    const isColour = row => row.options.some(o => o.gradient);
+    const rgb = hex => [0, 2, 4].map(k => parseInt(hex.replace('#', '').substr(k, 2), 16));
+
+    // the picked colour row's root and tip, as [r, g, b] 0..255, or null
+    function gradient() {
+      const r = (data.choices || []).findIndex(isColour);
+      return r < 0 ? null : data.choices[r].options[picks[r]].gradient.map(rgb);
     }
 
     function upload() {
       meshes.forEach(m => Object.values(m.buf).forEach(b => gl.deleteBuffer(b)));
-      const built = layers().map(l => ({ mesh: buildMesh(l.faces, l.size), url: data.folder + l.texture }));
+      const built = layers().map(l => ({ mesh: buildMesh(l.faces, l.size), url: data.folder + l.texture, tint: l.tint || [1, 1, 1] }));
       const lo = [0, 1, 2].map(k => Math.min(...built.map(b => b.mesh.lo[k])));
       const hi = [0, 1, 2].map(k => Math.max(...built.map(b => b.mesh.hi[k])));
       frame = { centre: lo.map((l, k) => (l + hi[k]) / 2),
         radius: Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 2 };
-      meshes = built.map(function ({ mesh, url }) {
+      meshes = built.map(function ({ mesh, url, tint }) {
         const buf = { pos: gl.createBuffer(), uv: gl.createBuffer(), nor: gl.createBuffer(), idx: gl.createBuffer() };
         ['pos', 'uv', 'nor'].forEach(function (k) {
           gl.bindBuffer(gl.ARRAY_BUFFER, buf[k]);
@@ -165,21 +187,62 @@
         });
         gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, buf.idx);
         gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, mesh.idx, gl.STATIC_DRAW);
-        return { buf: buf, count: mesh.idx.length, texture: glTexture(url) };
+        return { buf: buf, count: mesh.idx.length, texture: glTexture(url), tint: tint };
       });
+    }
+
+    // the pose whose pick is `want`, or -1
+    function poseOf(want) {
+      return data.poses.findIndex(p => p.pick && p.pick.every((o, r) => isColour(data.choices[r]) || o === want[r]));
+    }
+
+    // a row per choice; a swatch shows its colour. An option of the first row that no pose has with the other rows'
+    // picks takes that option's first pose (a mink kind with fewer colourings); in the other rows such an option is
+    // left out (a kind's colourings only)
+    function choiceRows() {
+      choices.replaceChildren(...(data.choices || []).map(function (row, r) {
+        const line = document.createElement('div');
+        line.className = 'model-viewer-buttons';
+        line.setAttribute('role', 'group');
+        line.setAttribute('aria-label', row.label);
+        row.options.forEach(function (o, i) {
+          const want = picks.slice(); want[r] = i;
+          let k = poseOf(want);
+          if (k < 0 && r === 0 && !isColour(row)) {
+            k = data.poses.findIndex(p => p.pick && p.pick[0] === i);
+            if (k >= 0) want.splice(0, want.length, ...data.poses[k].pick.map((o, c) => o === null ? picks[c] : o));
+          }
+          if (k < 0) return;
+          const own = data.poses[k].swatches ? data.poses[k].swatches[r] : null;
+          const swatch = own || o.swatch || o.gradient;
+          const b = button(swatch ? '' : o.label, function () { picks = want; pose = k; choiceRows(); upload(); });
+          b.title = o.label;
+          b.setAttribute('aria-label', row.label + ': ' + o.label);
+          b.setAttribute('aria-pressed', String(picks[r] === i));
+          if (swatch) {
+            b.classList.add('model-viewer-swatch');
+            b.style.background = Array.isArray(swatch) ? 'linear-gradient(to top, ' + swatch.join(', ') + ')' : swatch;
+          }
+          b.classList.toggle('md-button--primary', picks[r] === i);
+          line.append(b);
+        });
+        return line;
+      }));
     }
 
     function rows() {
       variants.replaceChildren(...(data.variants.length > 1 ? data.variants.map((v, i) =>
         button(v.label, function () { variant = i; highlight(variants, i); upload(); })) : []));
-      poses.replaceChildren(...(data.poses.length > 1 ? data.poses.map((p, i) =>
+      poses.replaceChildren(...(data.poses.length > 1 && !data.choices ? data.poses.map((p, i) =>
         button(p.label, function () { pose = i; highlight(poses, i); upload(); })) : []));
       highlight(variants, variant);
       highlight(poses, pose);
+      choiceRows();
     }
 
     function show(i) {
       animal = i; variant = 0; pose = 0;
+      picks = models[i].poses[0].pick ? models[i].poses[0].pick.map(o => o === null ? 0 : o) : [];
       highlight(bar, i);
       data = models[i];
       canvas.setAttribute('aria-label', data.name + ', a 3D model you can turn');
@@ -208,6 +271,7 @@
           });
           gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, m.buf.idx);
           gl.bindTexture(gl.TEXTURE_2D, m.texture);
+          gl.uniform3fv(gl.getUniformLocation(prog, 'tint'), m.tint);
           gl.drawElements(gl.TRIANGLES, m.count, gl.UNSIGNED_SHORT, 0);
         });
       }
