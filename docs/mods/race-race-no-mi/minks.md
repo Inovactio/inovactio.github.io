@@ -64,7 +64,7 @@ The Mink is the base mod's race, with its three kinds (Dog, Lion, Bunny). Since 
 
 ![The seven minks side by side, each at its size: Dog, Lion, Bunny, Cat, Jaguar, Polar Bear, Bull](models/mink-lineup.png){ .form-picture }
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the seven kinds and a Lion in Sulong. The fur is one of the kind's canon colours, picked from the player's identity.
+In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the seven kinds and a Lion in Sulong, the swatches between the kind's canon fur colours, one of which is picked from the player's identity.
 
 <div class="model-viewer" data-models="../models/" data-ids="minks"></div>
 

@@ -46,7 +46,7 @@ A Tontatta is the player's own body at a quarter of the size, with a bushy tail 
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The three tails, in the colour of the skin's hair, and the pointed nose one Tontatta in two has; all from the player's identity.
+In 3D: drag to turn, scroll or pinch to zoom. The buttons pick the tail, in the colour of the skin's hair, and the nose: the pointed one is one Tontatta's in two; all from the player's identity.
 
 <div class="model-viewer" data-models="../models/" data-ids="tontatta"></div>
 <!-- /models -->
