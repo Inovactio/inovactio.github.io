@@ -91,6 +91,9 @@ Two more rules help them get there:
 
 - **A fading bounty**: after 3 game days online with no new bounty, it loses a fifth of what it was every game day.
   At 0 they are still a pirate, but the amnesty is free.
+  **It cannot be turned off.** No server config, gamerule or datapack disables the fading or changes its timing
+  (3 game days, then a fifth a day): these values are fixed in the code. An operator can only look at it or speed it
+  up for one player with `/akumalib faction fading show|skip_quiet|skip_day`.
 - **Truce**: inside a Marine base, a pirate who could go back, with no weapon in hand and no Marine struck or robbed
   in the last minute, is left alone by the Marines, so they can reach the desk.
 
