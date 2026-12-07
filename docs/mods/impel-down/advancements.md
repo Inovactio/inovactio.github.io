@@ -16,6 +16,7 @@ Impel Down has an advancement tab of its own, **Impel Down**: a thread down the 
 | **Impel Down** | Go in through a prison's door. |
 | **Chief Of The Guard** (goal) | Kill the chief of the guard. |
 | **Jailbreak** | Free a prisoner. |
+| **Great Escape** | Escape from your cell and out through the great gate ([bounty and titles](renown.md#escaping-your-cell)). |
 | **Level 1 Crimson Hell** | Get down to level 1. |
 | **Not In My Cell** | Kill a venomous spider. |
 | **Blue Brute** | Kill a Blugori. |
@@ -31,3 +32,4 @@ Impel Down has an advancement tab of its own, **Impel Down**: a thread down the 
 | **Level 6 Eternal Hell** | Get down to level 6. |
 | **Warden** (goal) | Kill the warden. |
 | **Rock Bottom** (challenge) | Kill the warden on level 6. |
+| **Impel Down Beaten** (challenge) | Get to level 6, kill the warden and get out alive, all in one trip ([how](renown.md#impel-down-beaten)). |

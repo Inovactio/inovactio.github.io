@@ -35,8 +35,11 @@ The tower also has blocks with no item, placed only by the tower:
 | **Great Gate Leaf**, **Great Gate Iron** | The great gate of level 0, always shut. Walk against it to go out. Unbreakable. |
 | **Icicle** | Level 5's icicles: they never melt. |
 | **Lift Gate**, **Lift Desk** | The [staff lift](keys.md#the-lift-key)'s grille and its desk. |
+| **Lift Wall**, **Lift Floor**, **Lift Post**, **Lift Beam** | The lift cabin's riveted iron: wall plates, tread-plate floor, corner posts, beams (since 0.2.0). |
 | **Control Desk** | Level 0's desk that [opens the cells of a level](keys.md#the-master-key-and-the-control-desk). |
 | **Surveillance Snail** | A den den mushi on the wall that [raises the alarm](the-tower.md#the-alarm). Easy to break. |
+| **Great Surveillance Snail** | Level 0's great den den mushi. Break any part of it and the whole snail goes, and with it [the tower's alarm](the-tower.md#the-alarm). |
+| **Vault Door** | The seastone door of [the Devil Fruit vault](the-vault.md): unbreakable; only the warden's Vault Key opens it. |
 | **Weapon on a Table** | A sword or a pistol on a guards' table: freed prisoners take them. |
 
 **Blocks the tower laid drop nothing** when broken, whatever breaks them: the [mending](the-tower.md#the-tower-mends-itself) puts them back. The ones you place yourself drop as usual.
@@ -59,7 +62,7 @@ The tower's people wear their uniforms, and the tower's chests hold some. Each p
 | Item | What it is |
 |---|---|
 | **Hidden Hook** | What a [jailed](jailed.md#escaping) player may find in his cell: held by his door, it forces the lock. |
-| **Keys** | The cell keys, the Master Key and the Lift Key: see [keys, lifts and desks](keys.md). |
+| **Keys** | The cell keys, the Master Key, the Lift Key and the Vault Key: see [keys, lifts and desks](keys.md). |
 
 ## Loot
 
@@ -68,3 +71,5 @@ The tower's chests are in its armories, depots, offices, laboratory, refectory a
 Two more kinds of chest: **a prisoner's stash**, hidden in one cell in eight on levels 1 to 6, and **the remains** in the beasts' lairs of levels 1, 2 and 5.
 
 **Devil Fruit boxes** may be in the tower's chests (not in a stash or the remains), more often the deeper. And every tower keeps **one box for certain on level 6**, always in the same depot chest. The server can change these chances (`fruitBoxes` in the [configuration](configuration.md#tower)). Chests fill again after each [mending](the-tower.md#the-tower-mends-itself).
+
+Under level 6, **[the Devil Fruit vault](the-vault.md)** holds three more boxes of its own (a Golden Box and two Iron Boxes, each with its Key), behind a door only the warden's key opens; it fills again at one mending in three.
