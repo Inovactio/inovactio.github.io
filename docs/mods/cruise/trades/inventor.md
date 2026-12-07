@@ -14,6 +14,21 @@ The Inventor builds the crew's gear at the **Workshop**: the Fisher's rods and p
 
 **Devil Fruits** (since 0.8.0): the [Gutsu Gutsu no Mi](../../missing-missing-no-mi/fruits/gutsu-gutsu-no-mi.md) (one more) and the [Gasha Gasha no Mi](../../missing-missing-no-mi/fruits/gasha-gasha-no-mi.md) (an ingredient back) help this trade. Its user earns 15 % more of its XP: see [Devil Fruits that help a trade](../trades-and-levels.md#devil-fruits-that-help-a-trade).
 
+## Can I make the basic tools without the Inventor trade?
+
+**Mostly no.** Apart from the Bug Catcher Net, every Cruise tool is made at the Workshop, and the Workshop asks for the Inventor trade and its level.
+
+- **Anyone, at an ordinary crafting table:** the **Bug Catcher Net** (string and sticks), the benches of every trade (Workshop, Upgrade Bench and the others), the wood blocks, Flour and the Cruise guide. The vanilla fishing rod and vanilla tools are unchanged.
+- **Inventor only, at the Workshop:** traps, the Reel and the Sieve (level 1), the Whopper Fishing Rod (5), the rod and line upgrades (8), the Woodsman's Axe (20), Enhanced Traps (22), the Enhanced Pickaxe (25), the Enhanced Bug Catcher Net (28), the Ultimate Reel (30), the Sea King Fishing Rod (32), the Felling Saw (35), the Catch Bag (46), and all the parts, instruments, dials and boat parts on this page.
+- **The Lumberjack makes no tools**: his Woodsman's Axe and Felling Saw come from the Inventor.
+- **Fitting a part needs no trade**: anyone can use the Upgrade Bench, as long as they have the part.
+
+Whether you have the trade depends on the [mode](../trades-and-levels.md#solo-or-crew):
+
+- **Solo** (single player and LAN by default): you practise all fourteen trades, so you are an Inventor too and only need the level.
+- **Crew** (dedicated servers by default): only a player who picked the Inventor trade can use the Workshop. The others get these tools from their crew's Inventor or from a trade.
+- A trade the server turned off cannot be practised by anyone.
+
 ## The benches
 
 Both are built at an ordinary crafting table, and anyone can build them. They face you when you place them.

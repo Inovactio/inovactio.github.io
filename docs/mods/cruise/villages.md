@@ -430,6 +430,16 @@ A wound from a fall, from fire or from a player earns nothing: only one a monste
 - **Lost villagers.** Every 6 to 9 days, one of a village's people gets lost a few hundred blocks from it. The news on the [notice board](#the-notice-board) and the barkeepers say which way and how far. Find him and right click: he follows you, on foot or into your boat. Bring him home within the day for **+25 reputation** and some prosperity. After a day he walks back alone. See [Configuration](configuration.md#lost-villagers).
 - **Castaways.** A [ship in distress](events-at-sea.md#a-ship-in-distress) now carries two or three castaways. Right click and they follow you, onto your boat too. Bring them to **any village** for **+10 reputation each** there. One who follows you stays with you: another player cannot take him while you are near.
 
+#### How do I make them stop following me?
+
+There is **no way to dismiss them** or send them away yourself: right clicking again does nothing new, and there is no command for it. One who follows you stops in three cases:
+
+- **You bring him where he was going.** A castaway in **any village**, a lost villager in **his own village**: he thanks you, you earn the reputation, and he leaves at once.
+- **His time is up.** A castaway nobody brought within **one game day** (24 000 ticks, about 20 minutes) of the ship in distress appearing goes his own way and disappears. A lost villager whose day is over walks home alone and disappears.
+- **Another player takes him.** Once you are more than **64 blocks** away from him, another player can right click him and he follows that player instead.
+
+While he still follows you, he stands still when you are not there for him: logged out, dead, in spectator mode or in another dimension. When you come back he follows you again, and a world saved with him following keeps him. Left far behind in a loaded area, he is brought to your side, as a tamed wolf is.
+
 ### Stolen goods
 
 ![](icons/stolen_goods.png){ .item-icon } The chests of pirate ships now hold **Stolen Goods**, taken from the nearest village. The crate says which one, and about what it is worth. Bring it back to the head of that village **within 7 days** for up to **+30 reputation** and some prosperity: the more it is worth, the more it thanks you. Too late, and the village has given it up. Another village does not take it.
