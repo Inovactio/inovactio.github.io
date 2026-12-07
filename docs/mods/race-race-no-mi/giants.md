@@ -93,14 +93,25 @@ The slider is the same for both: 6.25 % either way, by steps of 3.125 %. The fig
 - Under a roof too low for him, he **hunches**: half his height (3.6 blocks), walking at 0.6 of his speed, and his techniques reach and hit only as much as a man's (half as much, for a giant of size 4). **Shift** hunches him too.
 - Lower still, he goes **on all fours**: a third of his height (2.4 blocks), at 0.3 of his speed, and he uses **no technique** (his passive goes on).
 - In a hybrid form of a Devil Fruit, the form bends with his hunched body, and tails lie as they do when he stands.
+- A giant who lets go of **Shift** beside a block, where he only fits bent, stands up a step aside instead of staying bent, hands on the ground.
+
+### Auto-Crawl { #auto-crawl }
+
+Since 1.0.0, **Options > Controls** has an **Auto-Crawl** button (ON or OFF, under Auto-Jump; each player's own choice, kept by their game and told to the server).
+
+- **ON** (the default): where neither standing nor hunching fits, he goes on all fours, as before.
+- **OFF**: where only all fours would fit, he first steps aside, up to 1 block, to a place where he can stand or hunch (never through bars or a pane). He goes on all fours only while he holds **Sneak**, or when there is no such place within the block.
+
+The same button works for every race taller than a man that hunches ([Oni](oni.md), [Buccaneers](buccaneers.md), [Lunarians](lunarians.md), the [Wotan](wotan.md)...). Beside it, the **Race Gauges** button shows or hides the race gauges on the screen (giants have none).
 
 ### Blocks: zones and precision (G)
 
 - By default he **breaks a 3x3x3** (an Ancient giant a **5x5x5**, so he fits the hole he digs): the 3x3 of the face he aims at and the two layers behind it. The zone breaks in the time of its hardest block, the tool wears once per block, and every block drops what it would.
 - He **places a 3x3x3** the same way (an Ancient giant a 5x5x5), growing out of the face toward him, **one item per block placed**, as long as he holds some.
-- Blocks with something inside (chests, furnaces...) are never taken in a zone, only the one he aims at.
+- Blocks with something inside (chests, furnaces...) are never taken in a zone, only the one he aims at. Water and lava are never taken either, and do not slow the zone.
 - The **G** key (Controls: "Giant: zones / precision") switches to **precision mode**: one block at a time, with his long reach (about 12.7 blocks at size 4). The mode is shown on screen.
-- Zones follow the base mod's ability griefing setting and its protected areas: where they forbid it, he works block by block. A server can turn zones off for everyone (`giantAreaBlocks`).
+- Zones follow the base mod's ability griefing setting and its protected areas: where they forbid it, he works block by block. Since 1.0.0 a block of the zone that he may not work (a protected area, the spawn protection, beyond the world border) is left alone, and it no longer slows the rest of the zone. A server can turn zones off for everyone (`giantAreaBlocks`).
+- Since 1.0.0 the Half Giant has the same hands: a 2x2x2 below size 2.5, a 3x3x3 from it.
 
 ### Plants
 
@@ -113,7 +124,7 @@ He walks through **leaves** and **bamboo** without breaking them. **Vines** (all
 
 ### Sleep: the couch
 
-A man's bed is too small for him. A giant sleeps on a **couch**: a 3x3 of **hay bales** or **wool** (tag `racenomi:giant_bedding`), clicked with an empty hand. The bed's rules stay: at night, no monster near, and room to lie down (9 blocks long, 3 wide, 2 high above the couch). The couch becomes his respawn point. A server can turn the couch off (`giantCouch`): he then sleeps in a normal bed.
+A man's bed is too small for him. A giant sleeps on a **couch**: a 3x3 of **hay bales** or **wool** (tag `racenomi:giant_bedding`), clicked with an empty hand. The bed's rules stay: at night, no monster near, and room to lie down (9 blocks long, 3 wide, 2 high above the couch). The couch becomes his respawn point. If the couch is broken, his next death lets the respawn point go, as a broken bed does, with the game's message ("You have no home bed or charged respawn anchor, or it was obstructed"). A server can turn the couch off (`giantCouch`): he then sleeps in a normal bed.
 
 ### Chests and other blocks
 
@@ -134,20 +145,22 @@ The user never gives way: weakness and despair do not take hold of them, and the
 
 ![](abilities/ancient-blood.png){ .ability-icon } *Passive, Ancient giants*
 
-The blood of the first conquerors of the New World: the user keeps going, and blows do not push them back.
+The blood of the first conquerors of the New World: the user keeps going, but is slow, and an easy target for projectiles and explosions (Oars Jr. was cut down by the Marines' cannons).
 
 | Stat | Value |
 |---|---|
 | Toughness | +3 |
-| Knockback | none: blows do not push them |
+| Movement speed | <span class="stat-malus">-10 %</span> |
+| Attack speed | <span class="stat-malus">-10 %</span> |
+| Damage taken from projectiles and explosions | <span class="stat-malus">+15 %</span> (an arrow of 10 hurts 11.5) |
 
-Nothing is added to the damage: the size gives it.
+Nothing is added to the damage: the size gives it. Since 1.0.0 an Ancient giant is no longer immune to knockback: his size pushes him as little as any giant's (the old immunity is taken off old saves as they load). The +15 % counts every blow tagged as a projectile or an explosion, and any blow dealt by a thrown or shot body, once the blow is whole.
 
 ## Shoulder Carry { #shoulder-carry }
 
 ![](abilities/shoulder-carry.png){ .ability-icon } *Passive, giants*
 
-Right-click with an empty hand on a crouching player at least twice smaller than the giant to take them on his shoulder, one at a time. They can hit and use their techniques from there, but not on him, and he does not hurt them. They get down by crouching again, their fall spared; a crouching giant sets them down with an empty right-click.
+Right-click with an empty hand on a crouching player at least twice smaller than the giant to take them on his shoulder, one at a time. They can hit and use their techniques from there, but not on him, and he does not hurt them. They get down by crouching again, their fall spared; a crouching giant sets them down with an empty right-click. They are set down on the ground beside his shoulder, or, where there is no room, by his other shoulder, then before him, then behind him, and at his feet when nowhere else fits. The giant's right hand steadies them as they climb on and lowers them as he sets them down, with a sound each time.
 
 ## Higher steps and water { #steps }
 
@@ -155,7 +168,13 @@ A giant steps a third of his height: the Elbaf giant 2.4 blocks, the Ancient gia
 
 ## Techniques
 
-In the abilities tree, a branch only giants see: Stomp first, then Giant's Grip, Boulder Throw and Elbaf Charge, then Hakoku, then Roar of Elbaf. Continent Puller sits after Boulder Throw and only the Ancient giants see it.
+In the abilities tree, a branch only giants see: Stomp first, then Giant's Grip, Boulder Throw and Elbaf Charge, then Hakoku, then Roar of Elbaf. Continent Puller sits after Boulder Throw and only the Ancient giants see it. Since 1.0.0 Stomp and Giant's Grip are the Half Giant's too, on the same nodes (the tree says "Giant or Half Giant").
+
+Each technique has its own pose since 1.0.0 (the charge bent shoulder first, the body held before the chest then thrown, the foot raised and stamped), and the giants' NPCs use them in a fight.
+
+### Giants and the Swordsman style { #swordsman }
+
+Dorry fights with a sword and Brogy with an axe: since 1.0.0 a giant whose fighting style is **Swordsman** deals **x1.25 damage** (+25 %) with Stomp, Giant's Grip, Boulder Throw, Hakoku, Elbaf Charge and Continent Puller. Roar of Elbaf deals no damage. Hakoku's tooltip shows it, as "Giant techniques' damage as a Swordsman". It counts for anyone who uses these techniques, the [Wotan](wotan.md) and the Half Giant included.
 
 !!! note "About the values"
     Damage is what the target really loses, in health points (2 = one heart), and ranges are in blocks, for a body of size 1: a giant's grow with his size. Cooldowns and times are in seconds.
@@ -179,21 +198,23 @@ The user brings their foot down: the ground shakes around them, and those at the
 | Stat | Value |
 |---|---|
 | Cooldown | 10 s |
-| Damage | 4 |
+| Damage | 10 (x1.25 as a Swordsman) |
 | Range | 4 blocks around |
+
+Since 1.0.0 Stomp deals 10 real health points to a body of size 1 (20 for a giant of size 4); it was 4 (8 for a giant), weaker than a punch.
 
 ### Giant's Grip { #giants-grip }
 
 ![](abilities/giant-grip.png){ .ability-icon } *Active, giants*
 
-The user takes a body in their fist and holds it before their chest. Used again, it is thrown where they look and is hurt when it slams into a wall, the ground or another body. A body more than half his height is too big to hold, and one that blocks, guards or dodges cannot be taken.
+The user takes a body in their fist and holds it before their chest. Used again, it is thrown where they look and is hurt when it slams into a wall, the ground or another body. Any body of a man's size (up to 2 blocks tall: a player, a zombie, a villager) can be held; a taller one only if it is no more than half the user's height. One that blocks, guards or dodges cannot be taken. An NPC giant throws what it holds after 1 second.
 
 | Stat | Value |
 |---|---|
 | Cooldown | 15 s |
 | Hold | up to 5 s |
 | Reach | 3 blocks |
-| Damage | 10, when the thrown body slams into something |
+| Damage | 10, when the thrown body slams into something (x1.25 as a Swordsman) |
 | Lets go | once he takes 8 damage |
 
 ### Boulder Throw { #boulder-throw }
@@ -206,7 +227,7 @@ The user tears a boulder of real ground out in front of them and lifts it over t
 |---|---|
 | Cooldown | 12 s |
 | Hold | up to 5 s |
-| Damage | 14, to enemies around where it bursts |
+| Damage | 14, to enemies around where it bursts (x1.25 as a Swordsman) |
 | Range | 3 blocks around the burst |
 | Boulder | 3 x 3 x 2 blocks for a man, 5 x 5 x 4 for a giant at size 4 |
 
@@ -221,7 +242,7 @@ The strike of Elbaf's warriors: with a weapon in hand, the user swings a cut tha
 | Stat | Value |
 |---|---|
 | Cooldown | 15 s |
-| Damage | 20 |
+| Damage | 20 (x1.25 as a Swordsman: 25) |
 | Range | 32 blocks (line) |
 | Needs | a weapon in the main hand |
 
@@ -234,7 +255,7 @@ The user charges straight ahead, along the way they faced when they started, wha
 | Stat | Value |
 |---|---|
 | Cooldown | 12 s, at size 4 |
-| Damage | 8 |
+| Damage | 8 (x1.25 as a Swordsman) |
 | Range | 16 blocks in 0.8 s at size 4 (a man's body would run 8) |
 
 ### Roar of Elbaf { #elbaf-roar }
@@ -259,5 +280,5 @@ After Oars's epithet. The user sinks their hands into the ground and hauls it to
 | Stat | Value |
 |---|---|
 | Cooldown | 14 s |
-| Damage | 24, the strongest giant technique |
+| Damage | 24, the strongest giant technique (x1.25 as a Swordsman: 30) |
 | Range | 12 blocks (a wide line) |

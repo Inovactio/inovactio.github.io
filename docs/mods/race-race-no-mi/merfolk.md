@@ -77,7 +77,7 @@ The user has a fish tail in the water: they swim faster than anyone in the sea, 
 
 **With a Devil Fruit** the user loses all of it, unless a Bubbly Coral keeps them dry.
 
-**Fishman Karate**: the five techniques of the base mod's Fishman Karate open to every race cost a merfolk a fishman's price. Two Fish Engine and Yarinami stay the fishmen's.
+**Fish-Man Karate**: since 1.0.0 the merfolk count as fishmen for the whole art: they are **born to** [Fish-Man Karate](fishman-karate.md#who), with no master nor trial. They buy every technique of the art at a fishman's price, get the whole water bonus, and may buy the reserved techniques (Pack of Sharks, Yarinami, Yabusame, Kairyu Ipponzeoi, Uzushio Ipponzeoi, Buraikan). Only **Two Fish Engine** stays the fishmen's (a swimmer's body), and Shark on Tooth the Saw-shark's.
 
 ## Swift Tail { #swift-tail }
 
@@ -127,7 +127,7 @@ The user sends a cone of water in front of them that carries enemies away and sl
 | Cooldown | 8 s |
 | Damage | 6 |
 | Range | 8 blocks, 12 in the water |
-| Slowness | 3 s |
+| Slowness | Slowness II for 3 s, 5 s in the water |
 
 ### Tail Sweep { #tail-sweep }
 

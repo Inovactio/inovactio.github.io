@@ -99,6 +99,8 @@ Wings come off only by an operator's command:
 
 The sky makes its people stronger. From **Y 128** up to **Y 256**, in any dimension, the passive's bonuses, the dial bonus and the Mantra grow from x1 to **x1.5**; under Y 128 they are as on the ground. In [Sky Island](../sky-island/index.md)'s Skypiea they are always full. The Wingless Birkan's bonuses do not change with height.
 
+Since 1.0.0, in combat mode, while the altitude raises them (above x1), the passive's icon shows on screen with the factor under it, for example **x1.25**. The **Race Gauges** button in Options > Controls hides it.
+
 ## Dials
 
 The base mod's dials work better in their hands, more so high up:
@@ -106,6 +108,7 @@ The base mod's dials work better in their hands, more so high up:
 - The **Axe**, **Flame**, **Impact** and **Milky Dials** (used with a right click) and the **Reject Dial** (with a blow) hit **25 % harder** and are ready again **25 % sooner**; **40 %** for a Skypiean. Up to 37.5 % and 60 % high in the sky.
 - The Reject Dial's blow is not raised (it already kills), only its cooldown is shortened.
 - Breath, Flash and Eisen Dials do nothing when used, so there is nothing to raise.
+- With [Sky Island](../sky-island/dials.md), its **Jet**, **Ball** and **Water Dials** grow the same way (since 1.0.0): the Jet Dial throws them farther (speed x1.25, x1.4 for a Skypiean), the Ball Dial's cloud holds them longer (5 s becomes 6.25 s, 7 s for a Skypiean), the Water Dial reaches farther and pushes harder (6 blocks becomes 7.5, 8.4 for a Skypiean), and each is ready again 25 % sooner (40 % for a Skypiean). The altitude grows these too. Its Heat and Vision Dials are not raised.
 
 Several techniques below are **stronger with a real dial carried** anywhere in the inventory: their damage (or range) is raised by the same bonus.
 
@@ -131,6 +134,10 @@ In the abilities tree: Axe Slash and Impact first, then Sky Leap, then each sub-
 | ![](abilities/divine-stride.png){ .fruit-icon } [Divine Stride](#divine-stride) | Birkan, with wings | 5,000 Doriki, 10 martial arts points | Mantra Mark |
 | ![](abilities/war-cry.png){ .fruit-icon } [War Cry](#war-cry) | Shandia | 3,000 Doriki, 5 martial arts points | Sky Leap |
 | ![](abilities/berserker.png){ .fruit-icon } [Berserker](#berserker) | Shandia | 5,000 Doriki, 10 martial arts points | War Cry |
+
+### Sky people and the Art of Weather { #art-of-weather }
+
+Since 1.0.0, a sky person who fights in the base mod's **Art of Weather** style (a weather wizard) deals **x1.25 damage** with three dial techniques: [Impact](#impact), [Breath Gale](#breath-gale) and both blends of [Dial Blend](#dial-blend). It stacks with the dial carried. Axe Slash is not raised, though Impact's tooltip speaks of "dial techniques". Breath Gale's range and push stay as they are.
 
 ### Axe Slash { #axe-slash }
 
@@ -158,6 +165,7 @@ For a moment the user catches blows in an Impact Dial, taking only half of each.
 | Damage | 8, plus half of each blow caught (up to 24 more; 48 for a giant-sized body) |
 | Range | 4 blocks around |
 | With an Impact Dial | damage +25 % (+40 % for a Skypiean) |
+| As an Art of Weather user | damage x1.25 |
 
 ### Sky Leap { #sky-leap }
 
@@ -183,6 +191,7 @@ The user lets a Breath Dial go all at once: a gust in a cone that throws enemies
 | Damage | 4 |
 | Range | 8 blocks, a cone 70 degrees wide |
 | With a Breath Dial | damage, range and push +40 % |
+| As an Art of Weather user | damage x1.25 |
 
 ### Dial Blend { #dial-blend }
 
@@ -197,6 +206,7 @@ The user lets two dials go together. The base mod's **ALT** key switches between
 | Range | 4 blocks around | 20 blocks |
 | Also | Blindness for 3 s | sets it on fire for 5 s |
 | Stronger with | a Flash Dial (+40 %) | a Flame Dial (+40 %) |
+| As an Art of Weather user | damage x1.25 | damage x1.25 |
 
 ### Mantra Mark { #mantra-mark }
 
