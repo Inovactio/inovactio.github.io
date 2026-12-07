@@ -105,6 +105,8 @@ The user raises a huge phantom dragon in front of them for 10 seconds. It roars,
 
 Using it again makes the dragon vanish
 
+- The dragon rises 8 blocks ahead of the user, in the way they face, and stands 10 blocks tall and 5 wide (size 1; it grows and shrinks with the user).
+
 <div class="awk-n" markdown>
 
 | Stat | Value |

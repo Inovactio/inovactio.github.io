@@ -3,6 +3,7 @@
 tags:
   - "awakening"
   - "awakened"
+  - "Mucho Tenmo"
 ---
 
 # Ami Ami no Mi
@@ -15,7 +16,7 @@ tags:
 | **Theme** | Net |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
 | **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
-| **Abilities** | 7: 7 active, 0 passive |
+| **Abilities** | 8: 8 active, 0 passive |
 | **Transformations** | [No Shock Taimo](#no-shock-taimo) |
 
 In 3D: drag to turn, scroll or pinch to zoom.
@@ -59,9 +60,9 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 ![Mucho Neto Net](../objects/mucho-neto-net.png){ .form-picture }
 
-Throws a sticky net that wraps the target, making it unable to move for 3 seconds.
-
 <div class="awk-n" markdown>
+
+Throws a sticky net that wraps the target, making it unable to move for 3 seconds.
 
 | Stat | Value |
 |---|---|
@@ -76,6 +77,8 @@ Throws a sticky net that wraps the target, making it unable to move for 3 second
 
 <div class="awk-a" markdown>
 
+Throws <span class="awk-v">3</span> sticky nets that wrap the targets, making them unable to move for <span class="awk-v">5</span> seconds.
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile, Indirect |
@@ -83,15 +86,22 @@ Throws a sticky net that wraps the target, making it unable to move for 3 second
 | Cooldown | 8 s |
 | Range | 22.4 blocks (line) |
 | Damage | <span class="awk-v">3 (+1.5)</span> |
-| Hold | 3 s |
+| Hold | <span class="awk-v">5 s</span> |
+| Nets | <span class="awk-v">3</span> |
+
+- The 3 nets leave in a fan, 15° apart. A body is caught by one net of the fan only.
 
 </div>
+
+- Mucho Neto Net, Mucho Cho Shi Mo, Mucho Kaji Mo and Millionet are the thrown nets. They share one cooldown: while one cools down, the other three are greyed out until it is done. Once the fruit is awakened, each net has its own cooldown.
 
 ## Neto Net Hoso Mo { #neto-net-hoso-mo }
 
 ![](../abilities/neto-net-hoso-mo.png){ .ability-icon } *Active*
 
 ![Neto Net Hoso Mo](../objects/neto-net-hoso-mo.png){ .form-picture }
+
+<div class="awk-n" markdown>
 
 Throws a sticky net that becomes a dome on the targeted location, all enemies inside are slowed and can't leave it for 5 seconds.
 
@@ -103,15 +113,31 @@ Throws a sticky net that becomes a dome on the targeted location, all enemies in
 | Range | 4.5 blocks (area) |
 | Hold | 5 s |
 
+</div>
+
+<div class="awk-a" markdown>
+
+Throws a sticky net that becomes a <span class="awk-v">wide</span> dome on the targeted location, all enemies inside are slowed and can't leave it for <span class="awk-v">10</span> seconds.
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Cooldown | 16 s |
+| Range | 20 blocks (line) |
+| Range | <span class="awk-v">8 blocks (area)</span> |
+| Hold | <span class="awk-v">10 s</span> |
+
+</div>
+
 ## Mucho Cho Shi Mo { #mucho-cho-shi-mo }
 
 ![](../abilities/mucho-cho-shi-mo.png){ .ability-icon } *Active*
 
 ![Mucho Cho Shi Mo](../objects/mucho-cho-shi-mo.png){ .form-picture }
 
-The user eats an iron ingot and throws a barbed wire net that holds the target for 2 seconds and damages it every second.
-
 <div class="awk-n" markdown>
+
+The user eats an iron ingot and throws a barbed wire net that holds the target for 2 seconds and damages it every second.
 
 | Stat | Value |
 |---|---|
@@ -127,6 +153,8 @@ The user eats an iron ingot and throws a barbed wire net that holds the target f
 
 <div class="awk-a" markdown>
 
+The user throws a barbed wire net <span class="awk-v">without eating anything</span> that holds the target for <span class="awk-v">4</span> seconds and damages it every second.
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile, Indirect |
@@ -134,8 +162,8 @@ The user eats an iron ingot and throws a barbed wire net that holds the target f
 | Haki | Special |
 | Cooldown | 10 s |
 | Range | 22.4 blocks (line) |
-| Damage | <span class="awk-v">6.5 (+3.25)</span> |
-| Hold | 2 s |
+| Damage | <span class="awk-v">8.5 (+4.25)</span> |
+| Hold | <span class="awk-v">4 s</span> |
 
 </div>
 
@@ -145,9 +173,9 @@ The user eats an iron ingot and throws a barbed wire net that holds the target f
 
 ![Mucho Tetsujo Mo](../objects/mucho-tetsujo-mo.png){ .form-picture }
 
-The user eats an iron ingot and creates an iron cage around the enemy they are looking at, the cage holds the enemy and deals damage while it shrinks.
-
 <div class="awk-n" markdown>
+
+The user eats an iron ingot and creates an iron cage around the enemy they are looking at, the cage holds the enemy and deals damage while it shrinks.
 
 | Stat | Value |
 |---|---|
@@ -163,6 +191,8 @@ The user eats an iron ingot and creates an iron cage around the enemy they are l
 
 <div class="awk-a" markdown>
 
+The user creates <span class="awk-v">without eating anything</span> an iron cage around the enemy they are looking at, and around <span class="awk-v">each enemy within 3</span> blocks of it, <span class="awk-v">4</span> at most. Each cage holds its enemy and deals damage while it shrinks.
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Indirect |
@@ -172,6 +202,9 @@ The user eats an iron ingot and creates an iron cage around the enemy they are l
 | Range | 16 blocks (line) |
 | Damage | <span class="awk-v">12 (+6)</span> |
 | Hold | 3 s |
+| Cages | <span class="awk-v">4</span> |
+
+- The other cages go to the enemies nearest the first one, the nearest first.
 
 </div>
 
@@ -181,9 +214,9 @@ The user eats an iron ingot and creates an iron cage around the enemy they are l
 
 ![Mucho Kaji Mo](../objects/mucho-kaji-mo.png){ .form-picture }
 
-The user eats a fire charge and throws a burning net that holds the target for 2 seconds and sets it on fire.
-
 <div class="awk-n" markdown>
+
+The user eats a fire charge and throws a burning net that holds the target for 2 seconds and sets it on fire.
 
 | Stat | Value |
 |---|---|
@@ -199,6 +232,8 @@ The user eats a fire charge and throws a burning net that holds the target for 2
 
 <div class="awk-a" markdown>
 
+The user throws a burning net <span class="awk-v">without eating anything</span> that holds the target for <span class="awk-v">4</span> seconds and sets it on fire for <span class="awk-v">8</span> seconds.
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile, Indirect |
@@ -207,7 +242,7 @@ The user eats a fire charge and throws a burning net that holds the target for 2
 | Cooldown | 10 s |
 | Range | 22.4 blocks (line) |
 | Damage | <span class="awk-v">6 (+3)</span> |
-| Hold | 2 s |
+| Hold | <span class="awk-v">4 s</span> |
 
 </div>
 
@@ -217,9 +252,9 @@ The user eats a fire charge and throws a burning net that holds the target for 2
 
 ![Millionet](../objects/millionet.png){ .form-picture }
 
-The user drinks a water bottle and throws a net made of boiling water, which burns the target and holds it for 2 seconds.
-
 <div class="awk-n" markdown>
+
+The user drinks a water bottle and throws a net made of boiling water, which burns the target and holds it for 2 seconds.
 
 | Stat | Value |
 |---|---|
@@ -231,9 +266,13 @@ The user drinks a water bottle and throws a net made of boiling water, which bur
 | Damage | 9 |
 | Hold | 2 s |
 
+- The target burns for 4 seconds.
+
 </div>
 
 <div class="awk-a" markdown>
+
+The user throws a net made of boiling water <span class="awk-v">without drinking anything</span>, which burns the target for <span class="awk-v">8</span> seconds and holds it for <span class="awk-v">4</span> seconds.
 
 | Stat | Value |
 |---|---|
@@ -243,7 +282,7 @@ The user drinks a water bottle and throws a net made of boiling water, which bur
 | Cooldown | 10 s |
 | Range | 22.4 blocks (line) |
 | Damage | <span class="awk-v">9 (+4.5)</span> |
-| Hold | 2 s |
+| Hold | <span class="awk-v">4 s</span> |
 
 </div>
 
@@ -253,9 +292,23 @@ The user drinks a water bottle and throws a net made of boiling water, which bur
 
 ![No Shock Taimo](../forms/no-shock-taimo.png){ .form-picture }
 
+<div class="awk-n" markdown>
+
 The user's body becomes a net that absorbs the hits, melee attacks and projectiles deal 70% less damage. Does not work against blades, fire, explosions and Haki.
 
 Mucho-Mucho Zenshin Taimo. While the body is a net, the ability mode key makes the user fall on the enemy in sight and hold it inside their body for 3 seconds.
+
+- Zenshin Taimo reaches an enemy up to 8 blocks away.
+
+</div>
+
+<div class="awk-a" markdown>
+
+The user's body becomes a net that absorbs the hits, melee attacks and projectiles deal <span class="awk-v">85%</span> less damage. Does not work against blades, fire, explosions and Haki.
+
+Mucho-Mucho Zenshin Taimo. While the body is a net, the ability mode key makes the user fall on the enemy in sight <span class="awk-v">up to 14</span> blocks away and hold it inside their body for 3 seconds.
+
+</div>
 
 | Stat | Value |
 |---|---|
@@ -263,3 +316,32 @@ Mucho-Mucho Zenshin Taimo. While the body is a net, the ability mode key makes t
 | Haki | Special |
 | Cooldown | 5 s |
 | Hold | 30 s |
+
+<div class="awk-only" markdown>
+
+## Mucho Tenmo { #mucho-tenmo }
+
+![](../abilities/mucho-tenmo.png){ .ability-icon } *Active · Awakening*
+
+Awakened. Nets stretch over the ground and the blocks all around the user. The enemies in them are slowed and their barbs hurt them, one that moves is wrapped for a moment, and the projectiles of the enemies are caught in them. Using it again takes the nets down.
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Haki | Special |
+| Cooldown | 60 s |
+| Charge | 0.25 s |
+| Hold | 12 s |
+| Damage | 3 |
+| Range | 12 blocks (area) |
+| Wrapped For | 1 s |
+| At Most Every | 3 s |
+
+- Cast on the ground only. The web is spread where the user stood when it was cast and stays there: it does not follow the user. It reaches 4 blocks over and under that spot.
+- Every enemy in it has Slowness II. The barbs deal their damage to each enemy once a second.
+- An enemy that moves in it is wrapped in a sticky net for 1 s, then cannot be wrapped again for 3 s.
+- An enemy's arrow or other projectile that comes in stops in the air and hangs there. The user's own shots and his allies' go through. When the web is gone, the caught shots fall.
+- Using it again, or a fruit no longer awakened, takes the nets down. The cooldown starts when it ends. A cast cut short gives a share of the cooldown.
+- The web is a look only: no block is changed. The other techniques can be used while it lasts.
+
+</div>

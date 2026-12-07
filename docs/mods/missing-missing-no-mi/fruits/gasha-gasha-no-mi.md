@@ -3,6 +3,7 @@
 tags:
   - "awakening"
   - "awakened"
+  - "Desmontaje Total"
 ---
 
 # Gasha Gasha no Mi
@@ -15,7 +16,7 @@ tags:
 | **Theme** | Assembly |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
 | **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
-| **Abilities** | 11: 10 active, 1 passive |
+| **Abilities** | 12: 11 active, 1 passive |
 | **Transformations** | [Unión Armado](#union-armado), [Blindado](#blindado) |
 
 In 3D: drag to turn, scroll or pinch to zoom.
@@ -65,14 +66,31 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 ![](../abilities/desmontar.png){ .ability-icon } *Active*
 
-Breaks the crafted block or the dropped item the user is looking at into half the ingredients of its recipe, rounded down. A damaged item gives fewer ingredients.
+Breaks the crafted block or the dropped item the user is looking at into half the ingredients of its recipe (all of them once the fruit is awakened), rounded down. A damaged item gives fewer ingredients.
 
 A thing that can be made in more than one way does not come apart.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
 | Cooldown | 2 s |
 | Range | 5 blocks (line) |
+| Given Back | 50 % |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 2 s |
+| Range | <span class="awk-v">10 blocks (line)</span> |
+| Given Back | <span class="awk-v">100 %</span> |
+
+- A crafting table taken apart gives its 4 planks, not 2.
+
+</div>
 
 ## Taller { #taller }
 
@@ -82,9 +100,25 @@ Opens a crafting table anywhere.
 
 If used while crouching, repairs the item in the user's hand with its material from the inventory, with no anvil or experience needed.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 1 s |
+| Repair a Unit | 25 % |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 1 s |
+| Repair a Unit | <span class="awk-v">50 %</span> |
+
+</div>
+
+- Each unit of material used gives back that share of the item's full durability, rounded up.
 
 ## Muralla { #muralla }
 
@@ -92,13 +126,33 @@ If used while crouching, repairs the item in the user's hand with its material f
 
 ![Muralla](../objects/muralla.png){ .form-picture }
 
-The user creates a big wall where they are looking, made from the ground blocks, which sends the enemies near it flying. The wall stops enemies and projectiles and disappears after 10 seconds. Using the ability again brings the wall down.
+The user creates a big wall where they are looking, made from the ground blocks, which sends the enemies near it flying. The wall stops enemies and projectiles and disappears after 10 seconds (bigger and for 20 seconds once the fruit is awakened). Using the ability again brings the wall down.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
 | Cooldown | 12 s |
 | Hold | 10 s |
 | Range | 8 blocks (line) |
+| Wall Width | 11 blocks |
+| Wall Height | 6 blocks |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 12 s |
+| Hold | <span class="awk-v">20 s</span> |
+| Range | 8 blocks (line) |
+| Wall Width | <span class="awk-v">17 blocks</span> |
+| Wall Height | <span class="awk-v">9 blocks</span> |
+
+</div>
+
+- The size and the time are set each time a wall rises: a wall raised once the fruit is no longer awakened is back to 11 × 6 blocks for 10 s.
 
 ## Cañón Armado { #canon-armado }
 
@@ -112,10 +166,30 @@ Use the ability again to remove the cannon.
 
 Making the cannon takes metal blocks near the user, or 2 iron ingots from the inventory.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Blunt, Projectile |
 | Cooldown | 2 s |
+| Reload | 1 s |
+| Shell Reload | 2 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Projectile |
+| Cooldown | 2 s |
+| Reload | <span class="awk-v">0.5 s</span> |
+| Shell Reload | <span class="awk-v">1 s</span> |
+| Parts | <span class="awk-v">Free</span> |
+
+</div>
+
+- Reload is the wait after a bullet, a cannon ball or an arrow; Shell Reload the wait after a TNT or gunpowder shell.
 
 ## Torreta { #torreta }
 
@@ -125,14 +199,37 @@ Making the cannon takes metal blocks near the user, or 2 iron ingots from the in
 
 Creates a turret where the user is looking and loads it with up to 32 bullets from the inventory. The turret shoots the closest enemy every second, for 1 minute or until it has no more bullets or is destroyed.
 
-The unused bullets are given back to the user. Only one turret can be active.
+The unused bullets are given back to the user. Only one turret can be active, two once the fruit is awakened.
 
 Building the turret takes metal blocks near the user, or 4 iron ingots and 2 gunpowder from the inventory.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
 | Cooldown | 30 s |
 | Range | 8 blocks (line) |
+| Hold | 60 s |
+| Turrets | 1 |
+
+- The turret has 40 health.
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 30 s |
+| Range | 8 blocks (line) |
+| Hold | <span class="awk-v">120 s</span> |
+| Turrets | <span class="awk-v">2</span> |
+| Parts | <span class="awk-v">Free</span> |
+
+- Each turret has 60 health and stands for 2 minutes. Its bullets deal the same damage as before.
+- With two turrets up, a new one takes the oldest down. Once the fruit is no longer awakened, the next turret leaves only itself.
+
+</div>
 
 ## Soldado { #soldado }
 
@@ -142,14 +239,34 @@ Building the turret takes metal blocks near the user, or 4 iron ingots and 2 gun
 
 Creates a soldier made of scrap in front of the user, which follows them and attacks their enemies for 90 seconds. A broken soldier comes back after 10 seconds as long as the ability is active.
 
-Only one soldier can be active.
+Only one soldier can be active, three once the fruit is awakened.
 
 Building the soldier takes metal blocks near the user, or 6 iron ingots and 2 copper ingots from the inventory, also each time it comes back.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
 | Cooldown | 60 s |
 | Hold | 90 s |
+| Soldiers | 1 |
+
+- The soldier has 60 health.
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 60 s |
+| Hold | 90 s |
+| Soldiers | <span class="awk-v">3</span> |
+| Parts | <span class="awk-v">Free</span> |
+
+- Each soldier has 90 health. Their blows deal the same damage as before.
+
+</div>
 
 ## Unión Armado { #union-armado }
 
@@ -162,6 +279,8 @@ The user creates a giant mech around them, increasing the damage and the range o
 The size can be changed before using it. The colossus looks like the ground it was made on, lasts less and has a longer cooldown.
 
 Building the mech takes metal blocks near the user, or 8 iron ingots and 2 copper ingots from the inventory.
+
+<div class="awk-n" markdown>
 
 **Unión Armado**
 
@@ -182,6 +301,39 @@ Building the mech takes metal blocks near the user, or 8 iron ingots and 2 coppe
 | Size | x8 |
 | Fist Damage | +22 |
 | Armor | +14 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+Parts: <span class="awk-v">Free</span>
+
+**Unión Armado**
+
+| Stat | Value |
+|---|---|
+| Cooldown | 6–30 s |
+| Hold | <span class="awk-v">120 s</span> |
+| Size | x3 |
+| Fist Damage | <span class="awk-v">+15</span> |
+| Armor | +8 |
+
+**Unión Armado: Coloso**
+
+| Stat | Value |
+|---|---|
+| Cooldown | 18–90 s |
+| Hold | <span class="awk-v">60 s</span> |
+| Size | x8 |
+| Fist Damage | <span class="awk-v">+33</span> |
+| Armor | +14 |
+
+- Each size lasts twice as long and its fists strike half again as hard; the armor stays the same. The hold and the fists are set as the mech is built: an awakening lost meanwhile does not change them.
+
+</div>
+
+- The cooldown goes with the time spent in the form: the share of its hold used, a fifth of the full cooldown at least.
+- The mech of size x3 and [Blindado](#blindado) put each other away. The colossus holds together with Blindado: see [Blindado](#blindado).
 
 **Stats while active**
 
@@ -227,11 +379,11 @@ Needs Armament Haki mastery
 |---|---|
 | Damage type | Physical |
 | Haki | Hardening |
-| Cooldown | 40 s |
+| Cooldown | <span class="awk-v">30 s</span> |
 | Haki Cost | 400 |
 | Charge | 2 s |
 | Range | 20 blocks (line) |
-| Range | 6 blocks (area) |
+| Range | <span class="awk-v">9 blocks (area)</span> |
 | Damage | <span class="awk-v">80 (+40)</span> |
 
 </div>
@@ -246,13 +398,33 @@ The user's arms get bigger with scrap and Busoshoku Haki, increasing their punch
 
 Growing the arms takes metal blocks near the user, or 3 iron ingots from the inventory.
 
+It can also harden the whole Unión Armado colossus.
+
 Needs Armament Haki mastery
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
 | Haki Cost | 20 per second |
 | Cooldown | 60 s |
 | Hold | 40 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Haki Cost | <span class="awk-v">10 per second</span> |
+| Cooldown | 60 s |
+| Hold | <span class="awk-v">80 s</span> |
+| Awakened Punch Damage | <span class="awk-v">+18</span> |
+| Parts | <span class="awk-v">Free</span> |
+
+- The fists get +18 in place of the +12 below; the armor and the speed stay the same. The hold and the fists are set as the arms grow.
+
+</div>
 
 **Stats while active**
 
@@ -261,6 +433,10 @@ Needs Armament Haki mastery
 | Armor | +8 |
 | Punch Damage | +12 |
 | Speed | x1.2 |
+
+- With the Unión Armado colossus, Blindado holds together, used before the colossus or inside it. Its fists, armor and speed are added to the colossus's (+34 fists and +22 armor together, not awakened), and the colossus takes the blue of Busoshoku Haki in place of the ground's look.
+- Letting Blindado go leaves the colossus as it was. The colossus coming apart leaves Blindado on, with its arms back on the user.
+- The mech of size x3 does not hold with it: building the mech puts Blindado away, and Blindado puts the mech away.
 
 ## Det Sterkeste Strike { #det-sterkeste-strike }
 
@@ -291,12 +467,14 @@ Needs Armament Haki mastery
 |---|---|
 | Damage type | Physical |
 | Haki | Hardening |
-| Cooldown | 20 s |
+| Cooldown | <span class="awk-v">15 s</span> |
 | Haki Cost | 200 |
-| Range | 4 blocks (cone) |
+| Range | <span class="awk-v">6 blocks (cone)</span> |
 | Damage | <span class="awk-v">80 (+40)</span> |
 
 </div>
+
+- Used from inside the Unión Armado colossus (with Blindado on in it), its reach grows with the colossus's size.
 
 ## Scrap Parts { #gasha-parts }
 
@@ -305,3 +483,40 @@ Needs Armament Haki mastery
 Shows the iron ingots, copper ingots and gunpowder the user carries, in green when there are enough metal blocks around them to build for free.
 
 Soldado costs 6 iron and 2 copper, Torreta 4 iron and 2 gunpowder, Cañón Armado 2 iron, Blindado 3 iron, and Unión Armado (the mech or the colossus) 8 iron and 2 copper. Muralla is free.
+
+<div class="awk-a" markdown>
+
+<span class="awk-v">Awakened, every construction is free.</span>
+
+- The gauge reads "Free", in gold: no metal blocks and no ingots are needed anywhere.
+
+</div>
+
+<div class="awk-only" markdown>
+
+## Desmontaje Total { #desmontaje-total }
+
+![](../abilities/desmontaje-total.png){ .ability-icon } *Active · Awakening*
+
+Awakened. A wave around the user takes apart the weapons and armor of nearby enemies for a few seconds, then gives them back. The pieces fuse into a cage around the strongest enemy.
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt |
+| Haki | Special |
+| Cooldown | 120 s |
+| Charge | 1 s |
+| Range | 14 blocks (area) |
+| Damage | 6 |
+| Equipment Away For | 10 s |
+
+- After the 1 s cast, the wave reaches 14 blocks out from the side of the user's body, and 7 blocks up and down. It hits every enemy there once, whether it has gear to take or not.
+- It takes what each enemy holds in both hands and the four armor pieces it wears, for 10 s; a boss (the Ender Dragon, the Wither, and the base mod's bosses such as Morgan, Buggy, Kuro, Don Krieg, Arlong or Mr. 0) gets them back after 5 s. Never taken: a piece with the Curse of Binding, a weapon an ability made, an elytra while its wearer is gliding.
+- The pieces are never lost: they come back at their time, at the owner's death before anything drops (the game's own rules then apply), when a player leaves the game, and after a save or a server restart. A player sees "Equipment taken apart: back in … s".
+- An item put in an emptied slot meanwhile goes to the player's inventory when the piece comes back (an NPC drops it). With a full inventory, the piece waits until there is room ("make room in your inventory to get it back").
+- The cage: around the enemy with the most max health among those that lost a piece (never a boss, never a body wider than 5 blocks), a box of iron blocks, iron bars, iron trapdoors and chains, with a floor of iron where it would stand on nothing. It stands 10 s, and breaking one of its blocks brings it all down, dropping nothing. It is built only where the blocks are free, and not at all in a protected area or with the ability griefing rule off. No enemy lost a piece: no cage.
+- Players in creative or spectator mode are left alone, and so are the user's allies.
+- A cast cut short gives a share of the cooldown. A bigger body sends the wave further.
+- NPCs never use it.
+
+</div>

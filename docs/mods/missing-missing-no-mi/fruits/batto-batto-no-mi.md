@@ -105,6 +105,8 @@ The user grows two big bat wings on their back, they can fly and still use their
 
 Transforms the user into a bat, quick and nimble in the air
 
+- The bat is drawn after Minecraft's new bat (the 1.20.3 look), in the colours of Stussy's wings: about 2.6 blocks of wingspan at size 1.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 1 s |
