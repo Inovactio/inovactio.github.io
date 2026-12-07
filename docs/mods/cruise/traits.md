@@ -10,11 +10,19 @@ tags:
   - sky trait
   - dial tinkerer
   - will of d
+  - blind
+  - huntress
+  - stone reader
+  - keen nose
+  - thick fur
+  - lookout
+  - wader
+  - long line
 ---
 
 # Traits
 
-Since 0.6.0 every player is **born with 2 to 5 traits**, out of 78 (58 before 0.7.0): qualities and flaws of the body and of Haki, of the sea and the trades, of learning, reputation, crew, treasure and the hunt. They are drawn once, when the character is made (or at the next login of a player from before 0.6.0), stay through death, and are drawn so that the qualities outweigh the flaws only a little; two traits that contradict each other never come together.
+Since 0.6.0 every player is **born with 2 to 5 traits**, out of 85 (78 before 0.9.0, 58 before 0.7.0): qualities and flaws of the body and of Haki, of the sea and the trades, of learning, reputation, crew, treasure and the hunt. They are drawn once, when the character is made (or at the next login of a player from before 0.6.0), stay through death, and are drawn so that the qualities outweigh the flaws only a little; two traits that contradict each other never come together.
 
 - **See yours** in Mine Mine no Mi's player screen, where a sheet lists them with what each does. Since 0.7.0 it also says, under your traits, whether today's **Will of D.** is ready, or used and back tomorrow.
 - **Traits of a race or of the sky** (since 0.7.0): see [below](#traits-of-the-races). They have the same chance as any other. Characters already made keep the traits they have.
@@ -43,13 +51,15 @@ Since 0.6.0 every player is **born with 2 to 5 traits**, out of 78 (58 before 0.
 | **Short Sighted** | flaw | Far things are lost in a light fog and shots and throws deal 20 % less damage | `inocruise:short_sighted` |
 | **Fragile** | flaw | 30 % less max health | `inocruise:fragile` |
 | **Lame** | flaw | Moves 30 % slower and sprints shorter | `inocruise:lame` |
-| **Blind** | flaw | Sees nothing past a few blocks unless Observation Haki is on | `inocruise:blind` |
+| **Blind** | flaw | Sees nothing past a few blocks until Observation Haki is unlocked | `inocruise:blind` |
 | **Heavy** | flaw | Takes 20 % more damage from falls | `inocruise:heavy` |
 | **Slow Healer** | flaw | Heals 20 % slower | `inocruise:slow_healer` |
 | **Coward** | flaw | Deals 20 % less damage when below 30 % health | `inocruise:coward` |
 | **Deaf** | flaw | Hears the world muffled | `inocruise:deaf` |
 
 **Strong** and **Colossus** work on every melee hit, bare-handed or with a weapon in hand: a sword hit deals 20 % more with either of them. A character with both gets the two bonuses one after the other, 1.2 × 1.2 = 44 % more melee damage.
+
+**Blind** (since 0.9.0) lasts only until the player has unlocked Observation Haki (Kenbunshoku Haki: Aura): from then on they see as anyone does, whether the Haki is on or off. Before 0.9.0 the darkness lifted only while the Haki was on.
 
 ## The sea and the trades
 
@@ -98,25 +108,39 @@ Since 0.6.0 every player is **born with 2 to 5 traits**, out of 78 (58 before 0.
 
 ## Traits of the races
 
-Since 0.7.0 a new character can be born with a trait of their people: 15 traits, each drawn **only for its races**. The fishmen are Mine Mine no Mi's own race; the other races come with [Race Race no Mi](../race-race-no-mi/index.md), and without it those traits are never drawn. A character who changes race keeps their old race's trait, but it does nothing.
+Since 0.7.0 a new character can be born with a trait of their people: 22 traits (15 before 0.9.0), each drawn **only for its races**. The fishmen and the minks are Mine Mine no Mi's own races (the minks' traits go to every kind of mink, the base mod's and Race Race no Mi's); the other races come with [Race Race no Mi](../race-race-no-mi/index.md), and without it those traits are never drawn. A character who changes race keeps their old race's trait, but it does nothing.
 
 | Trait | | What it does | Races | Id |
 |---|---|---|---|---|
 | **Kin of the Sea** | quality | Sea Kings never go for them until they strike them | fishmen, Wotan | `inocruise:kin_of_the_sea` |
 | **Shoal Caller** | quality | Fishing in a school of fish lands one more fish one time in five | merfolk | `inocruise:shoal_caller` |
-| **Hearty Eater** | quality | Food gives 20 % more saturation | giants, Wotan | `inocruise:hearty_eater` |
+| **Hearty Eater** | quality | Food gives 20 % more saturation | giants, Wotan, half giants | `inocruise:hearty_eater` |
 | **Warm Blood** | quality | Never freezes nor is slowed by the cold | Lunarians | `inocruise:warm_blood` |
 | **Fearsome** | quality | A hostile creature weaker than them that goes for them flees for 5 seconds one time in four | oni | `inocruise:fearsome` |
 | **Kind Soul** | quality | Their crewmates within 16 blocks heal 10 % faster | buccaneers | `inocruise:kind_soul` |
 | **Quick Harvest** | quality | A ripe crop gives one more of its harvest one time in five | tontatta | `inocruise:quick_harvest` |
 | **Fearless** | quality | Deals 10 % more damage when below 30 % health | modified humans | `inocruise:fearless` |
 | **Light Body** | quality | Takes 20 % less damage from falls | sky people | `inocruise:light_body` |
+| **Huntress** | quality | Shots and throws deal 10 % more damage | Kuja | `inocruise:huntress` |
+| **Stone Reader** | quality | The treasure maps they read are drawn finer and the hints reach a block further, as for Treasure Nose | three-eyes | `inocruise:stone_reader` |
+| **Long Line** | quality | Fish bite 15 % sooner | longarms | `inocruise:long_line` |
+| **Wader** | quality | Swims 20 % faster in shallow water, up to two blocks deep | longlegs | `inocruise:wader` |
+| **Lookout** | quality | A hostile creature within 24 blocks that goes for them glows for them for 3 seconds | snakenecks | `inocruise:lookout` |
+| **Keen Nose** | quality | Rare creatures within 32 blocks glow for them (a shorter Tracker) | minks | `inocruise:keen_nose` |
 | **Dry Skin** | flaw | 10 % slower and 10 % hungrier in hot and dry places | fishmen, Wotan | `inocruise:dry_skin` |
-| **Hunted** | flaw | Pirates, Marines and bandits notice them from 20 % further | merfolk, Lunarians, buccaneers | `inocruise:hunted` |
+| **Hunted** | flaw | Pirates, Marines and bandits notice them from 20 % further | merfolk, Lunarians, buccaneers, three-eyes | `inocruise:hunted` |
 | **Sinks the Boat** | flaw | A boat they steer sails 15 % slower | giants, Wotan | `inocruise:sinks_the_boat` |
 | **Feared** | flaw | Villagers pay 15 % less for their errands | oni | `inocruise:feared` |
 | **Sweet Tooth** | flaw | Food that is not sweet feeds 15 % less | tontatta | `inocruise:sweet_tooth` |
 | **Sky Sick** | flaw | 10 % slower below sea level | sky people | `inocruise:sky_sick` |
+| **Thick Fur** | flaw | 10 % slower and 10 % hungrier in hot and dry places, as Dry Skin | minks | `inocruise:thick_fur` |
+
+**The races' traits of 0.9.0**: Huntress, Stone Reader, Long Line, Wader, Lookout, Keen Nose and Thick Fur are new, and the half giants (Hearty Eater) and the three-eyes (Hunted) share an older one. A character already made keeps the traits they have.
+
+- **Never both**: Stone Reader and Treasure Nose, Keen Nose and Tracker. Their gifts do not add up.
+- **Wader** counts the water from its floor to its top where the player stands: one or two blocks of water, and they swim 20 % faster; deeper, or out of the water, nothing.
+- **Lookout**: the hostile creature that takes them for its target glows for them alone, for 3 seconds from that moment.
+- **Thick Fur** and **Dry Skin**: a hot and dry place is a biome with no rain or snow and a temperature above 1, such as the desert, the savanna, the badlands and the Nether.
 
 ## Traits of the sky
 

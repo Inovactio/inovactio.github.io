@@ -67,11 +67,13 @@ A good turn is:
 
 When you have twenty, ask at the hall to raise your flag. No Belly is asked.
 
+**Never for a modified human** (since 0.9.0): a player of [Race Race no Mi](../race-race-no-mi/index.md)'s modified humans who asks for a village's trust is told it may fear them but will never trust them. A pirate captain among them can still take it by fear; for a crew, the captain is the one who asks, so a crew whose captain is not a modified human can still win it by trust. See [The people](villages.md#the-people).
+
 ## By fear
 
 A **pirate captain** may threaten the one at the village's head instead. He gives way to a bounty of **10,000 Belly for each villager**: a village of twenty people gives way to a bounty of 200,000 Belly. He says the sum, and yours.
 
-It is quick and it is poor: see the table below. A village that fears you slips away in days unless you come back to threaten, or earn its trust. Good turns still count: at twenty, its head offers to pass to trust, and the village is then fully loyal.
+It is quick and it is poor: see the table below. A village that fears you slips away in days unless you come back to threaten, or earn its trust. Good turns still count: at twenty, its head offers to pass to trust, and the village is then fully loyal. He never offers it to a modified human (since 0.9.0).
 
 ## Trust and fear compared
 
