@@ -22,7 +22,9 @@ public static final LookSet PRISONER = LookSet.builder(new ResourceLocation("mym
         .build();
 ```
 
-`AkumaLooks` holds AkumaLib's own layers, in Mine Mine no Mi's manner (the face measured on the base mod's NPC skins; ears; hair on the head layer only, as the base mod's), and their palettes. An addon adds its own parts beside them (its outfit, a haircut of its own).
+`AkumaLooks` holds AkumaLib's own layers, in Mine Mine no Mi's manner (the face measured on the base mod's NPC skins; ears; hair on the head, never the hat layer, as the base mod's), and their palettes. An addon adds its own parts beside them (its outfit, a haircut of its own).
+
+- **Hair and beards**: `MEN_HAIR` (shaved, short, curly, long, mohawk), `WOMEN_HAIR` (framed - also `WOMAN_HAIR` alone -, braids, bun, ponytail), `BEARDS` (none, full, short) and `LONG_BEARD`, down the chest, for the old and the wise. What hangs below the head (braids, a ponytail, a long beard) is painted on the body; the mouth stays clear.
 
 - **Weights**: `colours(channel, jitter, colours, weights)` draws each colour by its weight (`AkumaLooks`: natural hair about 90 %, One Piece's vivid colours 10 %; dark eyes most common; light skins more common - a people's addon gives its own). Without weights every colour is as likely.
 - **Together**: `together(slot, part, channel, chance, colours...)` makes a part and some colours come together - the age mark and grey or white hair, 60 % of the time when only one was drawn.
@@ -91,6 +93,17 @@ A child (`isBaby()`): `look.withChild(true)` lays what the hat layer holds on th
 ## A look chosen by hand
 
 `set.look()` is the set's first look; `withPart(slot, index)`, `withColour(channel, rgb)` (any colour) and `withChild(...)` change a copy. `Look.of(texture)` reads one back, `null` for a name that is no look.
+
+## Women among the base mod's NPCs
+
+`api.entities.AkumaNpcKinds` (#1093) makes a share of the base mod's generic fighters women: grunts, brutes, snipers, captains, and a notorious NPC without a wanted poster. Bosses, traders, trainers and the tracked notorious NPCs stay as they are. A woman keeps her skin's body and clothes; only her head is painted again (a woman's face, iris and hair from `AkumaLooks`), its skin tone taken from her skin so it matches her arms, a fishman's blue or green included. A hat on the head's second layer stays, and so does a headwear painted on the head itself (two bandits' goggles and mask, two pirate captains' and a marine captain's headwear) through a mask of its own. A notorious woman takes a woman's name from the `pirate` or `marine` pool ([NPC names](npc-names.md)).
+
+- **The share** is data, one file per faction: `data/<ns>/npc_kinds/<name>.json`, `{"factions": ["mineminenomi:pirate"], "women": 20}` (percent). AkumaLib ships 20 % for the pirates, the marines, the bandits and the revolutionary army. A faction no file names has no women.
+- **Only new NPCs** are drawn, once, when they join the world. One read from a world saved before stays a man, so no NPC changes under a player's eyes. The game test server draws nothing by itself.
+- **The same woman for every player**: her look is written in the texture name the base mod already saves and sends (`AkumaNpcKinds.WOMAN`, its base skin a part of the look). No packet of AkumaLib's.
+- **An addon** reads `isWoman(npc)`, makes one with `setWoman(npc, true)` (before or after the draw: a man gets his own head back), finds the skin under her head with `skin(npc)`, and calls `dress(npc)` again after it chooses her another base skin. Race's women-only races and Kuja crews use them.
+
+A layer may also be a whole texture of another mod: `LookSet.texture("ns:textures/.../skin.png")` lays the image as it is (the woman's base skin). A part on the `LookSet.BASE` channel is a mask: where it is opaque, the first slot's pixels are put back over what was painted since (a headwear kept over the new head).
 
 ## Cost
 

@@ -29,7 +29,8 @@ What it takes care of, each rule paid for once in an addon:
 - **nothing drops**: a block broken by hand or blown up goes without a drop, and no piston moves one. A temporary wall every few seconds would otherwise be a quarry;
 - **only what is still ours comes down**: a block mined and replaced by somebody is theirs; within the dirt family a change still counts as ours (grass spreads, covered grass turns back to dirt);
 - **plants come back**: what a block replaced (grass, flowers) is put back when the group comes down;
-- **never left behind**: a group whose owner dies comes down (the base mod ends no ability on death), so does one whose owner leaves the world or the game, and every group comes down as the server stops.
+- **never left behind**: a group whose owner dies comes down (the base mod ends no ability on death), so does one whose owner leaves the world or the game, and every group comes down as the server stops;
+- **never saved**: *since 7.0.0*, a chunk that unloads gets back at once what the groups had in it (air under placed blocks, the old blocks of swaps, the blocks of gaps), written into the chunk before it is saved.
 
 `TemporaryBlocks.isTemporary(level, pos)` tells whether a block is one of them.
 
@@ -58,6 +59,46 @@ this.pit.remove();
 
 !!! warning "Your rule decides what may be replaced"
     The group replaces whatever your `BlockProtectionRule` allows. `DefaultProtectionRules.AIR` builds into air only; add foliage to it for a wall that stands in grass and flowers, which then come back.
+
+### Swapping blocks for a while
+
+*Since 7.0.0.* A group also **swaps** blocks and gives the old ones back: dirt turned to stone, a floor given another look.
+
+```java
+this.zone = TemporaryBlocks.open(entity);
+for (BlockPos pos : ground) {
+    this.zone.swap(entity, pos, Blocks.STONE.defaultBlockState(), ZONE_RULE);
+}
+// later
+this.zone.remove();
+```
+
+- **quietly**, both ways: no neighbour is told;
+- **what can no longer stand goes with it**: a flower on grass turned to stone, both halves of a tall plant, is taken out as by `cut` and comes back after the block. Left there, the first change around would pop it, and every plant beside it after it;
+- **a temporary block while swapped**: broken by hand or blown up it drops nothing and leaves a gap, which the old block fills at the end;
+- **back as it was** when the group is removed, by every way a group comes down, and as its chunk unloads;
+- **never a chest**: air (use `place`), a block with a block entity, a temporary block, a gap or a body's place are refused. `swapSize()` counts the blocks still swapped.
+
+!!! warning "No swap when ability griefing is off"
+    As for `cut`, the base mod's placer refuses to replace a block when the server has turned ability griefing off.
+
+### One group's block over another's
+
+*Since 7.1.0.* `swap` and `place` never touch a block another group holds. `cover` does: a land laid over another land (`LogiaTerrainSpread`'s shell).
+
+```java
+group.cover(entity, pos, Blocks.MUD.defaultBlockState(), RULE);   // a block, air, or another group's block
+group.cover(entity, log, Blocks.AIR.defaultBlockState(), RULE);   // a block taken out, and held: nobody places there
+```
+
+The place becomes a **pile**, this group on top:
+
+- **the top group leaves**: the block under it shows again and is that group's again;
+- **a lower group leaves**: nothing moves; the group just over it now gives back what that one was to give back. A plant it had taken out, whose ground is still another group's, comes back with that group;
+- **the top block is broken, blown up or burnt**: the pile is the top group's gap alone, which the first block of all fills at its end;
+- **the chunk unloads**: the first block of all is written into it, whichever group is asked first.
+
+`cover` is refused for a block entity, a gap, a place the group holds already, and a body standing in a place that held no block for it (a body on mud or a slab is set on top of the new block). `TemporaryBlocks.release(level, pos)` gives a place up, pile and all: call it after a block set **for good** over a temporary one, which then stays.
 
 ## `BlockWrites`
 
@@ -121,7 +162,7 @@ private void onTick(LivingEntity entity, IAbility ability) {
 
 ## `BlockPlacingHelper`
 
-A plain list of positions an ability placed, so it can take them down later: `addBlockPos`, `getBlockList`, `clear`. `StompAbility` gives its subclasses one.
+*Deprecated since 7.1.0, to go in a major version, with `StompAbility`'s field: nothing adds to it.* A plain list of positions: `addBlockPos`, `getBlockList`, `clear`.
 
 ## `BlockHighlightManager`
 

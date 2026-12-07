@@ -60,6 +60,15 @@ A gate combined with `.and(...)` or `.or(...)` is a new check and is not greyed 
 GreyedSlots.silentlyUnless(this, (entity, ability) -> isLit(entity) ? Result.success() : Result.fail(null));
 ```
 
+**Rain or a storm cloud near** (*since 6.9.0*): `TechniqueClouds.rainOrCloudNear(entity, ability, range)` is true when rain falls on the user (open sky, as the game's own "in rain") or when a technique cloud's centre is within `range` blocks across (grown with the user's size), at any height up to twice the range. A cloud is an entity whose type is in the tag `akumalib:technique_clouds` (the base mod's Weather Cloud and Mirage Cloud; an addon adds its own, with `"required": false` entries so one wrong id does not empty the whole tag), or a body an addon declares with `TechniqueClouds.addCarrier(predicate)` (a storm dragon). It reads only what the client sees, so it greys a slot:
+
+```java
+Ability.ICanUseEvent stormy = (entity, ability) -> TechniqueClouds.rainOrCloudNear(entity, ability, 24.0D)
+        ? Result.success() : Result.fail(Component.translatable("ability.mymod.needs_storm"));
+this.addCanUseCheck(stormy);
+GreyedSlots.unless(this, stormy);
+```
+
 ## Declaring a form's attributes: `MorphStats`
 
 A morph ability's stats used to take three declarations per attribute: a field, a line wiring it into the `ChangeStatsComponent`, and the modifier itself. `MorphStats` knows the UUID, attribute and default operation of each stat, so only the number is left:
@@ -80,7 +89,7 @@ Call it from the constructor. Each method applies its modifier immediately, so t
 
 ### Available stats
 
-`health`, `movementSpeed`, `armor`, `armorToughness`, `punch`, `attackSpeed`, `blockReach`, `entityReach`, `stepHeight`, `knockbackResistance`, `fallResistance`, `toughness`, `jump`, `regenRate`, `swimSpeed`, `miningSpeed`, `friction`, `gravity`, and `custom(...)` for any other attribute, including one from your own registry.
+`health`, `healthPercent` (below), `movementSpeed`, `armor`, `armorToughness`, `punch`, `attackSpeed`, `blockReach`, `entityReach`, `stepHeight`, `knockbackResistance`, `fallResistance`, `toughness`, `jump`, `regenRate`, `swimSpeed`, `miningSpeed`, `friction`, `gravity`, and `custom(...)` for any other attribute, including one from your own registry.
 
 ### Operations
 
@@ -114,6 +123,18 @@ MorphStats.on(this.statsComponent, INSTANCE, "My Heavy Point")
 ```
 
 Pass `null` to go back to unconditional stats.
+
+### Fixed and percent health on one form
+
+`healthPercent` adds a percent of max health on top of `health`:
+
+```java
+MorphStats.on(this.statsComponent, INSTANCE, "My Dragon Point")
+        .health(30, Operation.ADDITION)
+        .healthPercent(0.5);   // (base + Doriki + 30) x 1.5
+```
+
+The base mod's component keeps one modifier per attribute, so this one is held by the form's continuity instead: on when the form starts, off when it ends (a lost fruit, a removed ability and a death end it too), put back by the form's tick after a reload. It follows `onlyWhile` like the other stats, keeps the share of current health at each change, and has its own "Max Health x1.5" line in the tooltip. The ability needs a continuity, as every `MorphAbility` has.
 
 !!! note "One modifier per attribute"
     A `ChangeStatsComponent` holds a single modifier per attribute. Two techniques that want different bonuses on the same attribute at the same time need separate components or separate forms, not two `movementSpeed` calls.

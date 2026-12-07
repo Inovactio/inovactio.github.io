@@ -13,6 +13,26 @@ Adds an "Explosion" heading followed by power, size and damage lines. Each line 
 !!! warning "The damage shown is the number you pass"
     An `AbilityExplosion` with `setStaticDamage` deals its value without the `x0.4` factor, so pass the real value here, not a scaled one. See [Damage](../core-concepts/damage.md#sources-the-factor-does-not-touch).
 
+## Figures at the user's size: `SizeTooltips`
+
+```java
+.addAdvancedDescriptionLine(SizeTooltips.damageLine(name, 12.0F))     // or (name, min, max)
+```
+
+- `damageLine(name, min, max)` and `damageLine(name, damage)`: a kit's own damage line (a burst, a blow, a shot written by hand rather than by `DealDamageComponent`) with the real figure at the user's size, and an awakened fruit's x1.5 as a green bonus, as the base mod's damage line reads. Only for a hit dealt through `hurtTarget`, `AkumaSize.damage` / `hurt` / `damageOf` / `hurtOf`, a projectile or an `AbilityExplosion`: those carry both factors. A summon's blows, an attribute bonus or a fixed figure keep a plain `AbilityStat` line.
+- `rangeLine(entity, ability, min, max, type)`: the range line at the user's size, or `null` when the size changes nothing (the base mod's own line is then the right one).
+
+## Projectile damage after the factor: `AkumaAbilityHelper.getProjectileTooltipsScaled()`
+
+`ProjectileComponent.getProjectileTooltips()` shows the raw damage of a projectile that uses `ModDamageSources.ability()`, 200 say, while the base mod's `x0.4` makes it 80. `getProjectileTooltipsScaled()` shows 80.
+
+## One page a mode: `ModeTooltips`
+
+The tooltip of an ability with ALT modes, as the base mod writes it (`GomuGomuNoPistolAbility.appendDescription`): one page per mode, opened on the mode in use, each page the mode's name, its text, then its own figures. The base mod's footer "(1/2) Press [key] to cycle between pages" and key turn the pages.
+
+- `ModeTooltips.text(modId, id, lines...)`: the ability's description lines `lines` as texts, from the lang keys `registerDescriptionText` made.
+- `ModeTooltips.pages(ability, player, tip, modes, title, text, lines)`: from the ability's `appendDescription`, with a function from each mode to its title, its text and its figures (the same lines the core's advanced description takes).
+
 ## Zone stats: `AwakenTooltipHelper`
 
 ```java

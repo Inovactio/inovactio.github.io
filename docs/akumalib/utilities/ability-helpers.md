@@ -53,6 +53,8 @@ GatedUnlocks.recheck(player -> MyHelper.hasFruit(player), MyTechniqueAbility.INS
 
 ## `FruitInjectionHelper`
 
+*Deprecated since 7.1.0, to go in a major version: no addon uses it.*
+
 Adds abilities to, or removes them from, a Devil Fruit's list of ability cores, including a fruit the base mod owns:
 
 ```java
@@ -65,6 +67,14 @@ FruitInjectionHelper.removeAbilities(fruit, SomeAbility.INSTANCE.get());
 
 !!! warning "Call it once the fruit exists, and test it in game"
     The fruit is an item instance, so it has to be registered before you can pass it, and the abilities you add have to be registered too. Neither addon built on AkumaLib uses this helper today, so check in game how players who already ate the fruit are affected before relying on it.
+
+## `VisualBolts` (*since 6.9.0*)
+
+`VisualBolts.strike(level, at)` drops the game's lightning bolt on `at` for the eyes and ears only: its flash and its
+thunder, no fire, no harm, and no block changed. The game's own visual bolt (`setVisualOnly(true)`) still powered the
+lightning rod under it and scraped the copper it fell on, past any protected area; `LightningBoltVisualMixin` holds
+both back for every visual bolt. For a technique that strikes with its own damage and wants the bolt drawn over it.
+Returns false when no bolt could be made.
 
 ## Small helpers moved from Missing Missing no Mi (4.4.0)
 

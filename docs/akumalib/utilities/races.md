@@ -70,19 +70,20 @@ AkumaMinks.declareSubRace(MY_CAT_MINK_ID, AkumaMinks.Look.CAT);  // an addon's s
 | `POLAR_BEAR` | round ears, a broad muzzle, a round stub of a tail |
 | `BULL` | horns, ears out sideways, a broad muzzle, a thin tail with a tuft |
 
-Each look has 3 or 4 canon colourings (`Look.variants()`, one texture each); the wearer's UUID picks one (`AkumaMinks.variant`): stable, nothing to save. A wearer who chose a skin tint in the book gets a light fur (`mink_<look>_tinted.png`) in that tint instead, as the base mod tints its features. The base mod's `RacialFeaturesLayer` is skipped on whoever wears ours (`RacialFeaturesLayerMinkMixin`); the base mod's own NPCs of its three sub-races keep its drawing. Once `players()` is on, a player holding the base mod's Mink Lineage wears ours too (a dog's, a lion's or a bunny's by the UUID). On a broader chest (`AkumaBody`) the tail moves back with it. Shapes and textures come from one generator (`ressources/races/minks/_gen_minks.py`); `gradlew checkLayers` measures them.
+Each look has 3 or 4 canon colourings (`Look.variants()`, one texture each); the wearer's UUID and the world pick one (`AkumaMinks.variant`, through `AkumaRolls`): stable, nothing to save. A wearer who chose a skin tint in the book gets a light fur (`mink_<look>_tinted.png`) in that tint instead, as the base mod tints its features. The base mod's `RacialFeaturesLayer` is skipped on whoever wears ours (`RacialFeaturesLayerMinkMixin`); the base mod's own NPCs of its three sub-races keep its drawing. Once `players()` is on, a player holding the base mod's Mink Lineage wears ours too (a dog's, a lion's or a bunny's by the UUID and the world). On a broader chest (`AkumaBody`) the tail moves back with it. Shapes and textures come from one generator (`ressources/races/minks/_gen_minks.py`); `gradlew checkLayers` measures them.
 
 **Feral form** (*since 6.8.0*, Race #167): `AkumaMinks.feral(predicate)` names who is in their feral form now (a Sulong): read on both sides each frame, so it must read something synced. A feral wearer's features are drawn from their own texture recoloured white (its shading kept), the tail a third longer and the mane a tenth fuller, with red eyes lit in the dark over the skin's own eyes (`mink_feral_eyes.png`, the default skin's eye pixels). `AkumaMinks.furColour` gives `FERAL_FUR` then, so a race mod tinting the skin like the fur follows; whitening the skin's hair is the race mod's (`RecolouredSkins.SkinTint.skinAndHair`).
 
 ## Horns
 
-Curved horns on a player's head (`HornsModel`, `HornsLayer`), five shapes drawn from the pictures: Kaido's, Yamato's, the young Kaido's, Harald's and Loki's, and Oars'. A mod names the races that wear them, main race or sub-race, in its constructor or common setup, on both sides:
+Curved horns on a player's head (`HornsModel`, `HornsLayer`), five classic shapes drawn from the pictures: Kaido's, Yamato's, the young Kaido's, Harald's and Loki's, and Oars'. *Since 7.1.0*, five more (Race Race no Mi 1.0's Oni): Onigashima's masks' cones, a ram's, a young oni's nubs, swept back along the skull, and Kaido's with the left one broken. A mod names the races that wear them, main race or sub-race, in its constructor or common setup, on both sides, and the shapes each picks among (the classic five if it names none):
 
 ```java
-AkumaHorns.declare(new ResourceLocation(MODID, "horned_folk"));
+AkumaHorns.declare(new ResourceLocation(MODID, "ancient"));                          // AkumaHorns.CLASSIC
+AkumaHorns.declare(new ResourceLocation(MODID, "oni"), AkumaHorns.Shape.values());   // all ten
 ```
 
-The shape and the colour come from the player's UUID (`AkumaHorns.shape`, `AkumaHorns.colour`, `AkumaHorns.PALETTE`): stable, nothing to save, the same on every client. Each colour goes from the root to the tip; the skin stays the player's. A helmet does not hide the horns: they come out through it.
+The shape and the colour come from the player's UUID and the world (`AkumaHorns.shape(entity)`, `AkumaHorns.colour`, `AkumaHorns.PALETTE`, through `AkumaRolls`): stable, nothing to save, the same on every client. The shape is picked among the wearer's sub-race's shapes, else its race's, else a grafted trait's (`AkumaHorns.pool`); `shape(uuid)` and `shape(uuid, seed)`, with no entity, pick among the classic five, as they did before, and `shape(uuid, seed, pool)` among any. Each colour goes from the root to the tip; the skin stays the player's. A helmet does not hide the horns: they come out through it.
 
 ## Body shape
 
@@ -104,9 +105,26 @@ An NPC's type wins over its sub-race's shape, a sub-race's over its race's; `for
 
 **What follows the parts.** The second skin layer, Alex's thin arms, the held items (at the end of the arm), the game's armour (on the same segments, elbows included) and the Haki overlays. An armour item with a model of its own (`getHumanoidArmorModel`) is stretched to the body for its drawing, and stays straight when the elbows bend. Layers that hold on a part (the head's horns, antennae, a fishman's features) go with their part, at their old distance from the shoulder.
 
-**A chest that flares.** `waist(wide, deep)` after `chest` gives the chest's bottom its own width and depth: the chest is drawn in three bands of four rows (the top's, between, the bottom's), each ledge closed with the skin's own top or bottom. Broad above (shoulders over a narrow waist) or broad below (a belly and hips under a smaller chest), one way for both width and depth. Arms over a waist wider than the shoulders hang out a little, clear of it. An armour item with a model of its own takes the widest band's box. A chest as wide at both ends stays one box, as before.
+**A chest that flares.** `waist(wide, deep)` after `chest` gives the chest's bottom its own width and depth: the chest is drawn in three bands of four rows (the top's, between, the bottom's), each ledge closed with the skin's own top or bottom. Broad above (shoulders over a narrow waist) or broad below (a belly and hips under a smaller chest), one way for both width and depth. Arms over a waist wider than the shoulders hang out a little, clear of it. An armour item with a model of its own takes the widest band's box. A chest as wide at both ends stays one box, as before. A chest piece of the base mod worn in a Curios slot follows the chest too: a cape is drawn deeper and wider, the drums, the medic bag and the cola backpack keep their size and are set back; not on the body of a state, whose form fits its own.
 
 **Elbows.** Each elbow bends a little at rest, more with the arm's swing forward and in a blow; an arm the game or an animation raises (a bow, a technique's aim) is straight. The neck's texture is the skin's wrist rows.
+
+**A neck that bends (#1084).** `neck(length, joints)` cuts the neck into `joints + 1` segments (0 to 3 joints; `neck(length)` keeps it in one piece, as before). Smooth, without knobs: each segment a little thinner than the one below. At rest the head's look is spread over the segments, so looking down curves the neck forward and turning the head curves it aside; in the walk it does not sway, so the head stays in the line of the look. The head sits at the end of the chain with its own look, and a helmet or a hat with it. The camera and the eyes stay the size system's, in the box: the neck is drawing only. A technique's pose bends it on top, for that frame:
+
+```java
+PoseTracks.neck(model, pitch, yaw, roll);                       // an arc, shared evenly between the segments
+PoseTracks.neck(model, new float[]{0.3F, 0.6F, 0.8F, 0.5F}, new float[0], new float[0]);   // each segment, from the shoulders: a hook
+```
+
+A model without such a neck (a man, a base mod form) takes nothing.
+
+**Knees (#1083).** Legs longer than a man's (over 12) bend at a knee in their middle: smooth, as the neck, and only backwards. They take shorter, slower steps than a man's (his angle times 12 over the leg's length, the walk slowed so the foot does not slide), the knee bends in the step and in the air. Crouched, they go on all fours: knees on the ground, shins flat behind, the back bent down to the hands (a man's hunch, as Race's for its tall races, leaves them alone: `PoseTracks.knees(model)`). On a mount the shin hangs and the thighs lie on the saddle. The whole drawing then goes down until the lowest foot (or knee) is on the ground: the hips move 2 or 3 pixels in the walk; the box, the camera, the shadow and the name do not move. An armour item with a model of its own stays straight from the hip while the knee bends, as on the elbows. A technique's pose bends the knees for that frame, and lowers nothing itself:
+
+```java
+PoseTracks.knee(model, right, left);                            // radians, backwards
+```
+
+Legs posed by another animation are not lowered. A man's legs take nothing.
 
 **First person.** The real arm, straight, with the hand where the game puts a hand: the added length goes towards the shoulder, off screen. A Black Leg's first-person leg stays a man's.
 
@@ -122,7 +140,7 @@ AkumaDwarves.declare(new ResourceLocation(MODID, "tontatta"));
 AkumaDwarves.declare(MyEntities.DWARF_GUARD);   // whatever its race; a humanoid renderer
 ```
 
-The shape and the nose come from the wearer's UUID (`AkumaDwarves.tail`, `pointedNose`): stable, nothing to save, the same on every client. The tail is a big round mass off the small of the back, in three shapes (a ball, a cloud of three, a ball whose tip curls up), in the colour of the hair of the wearer's skin (`RecolouredSkins.hairColour(entity, fallback)`, on plain pixels `SkinTones.hairColour`: the main colour of the head's top, back and sides, the skin's own left out, so a hat on top does not fool it; Leo's brown for a bald head). One wearer in two has the pointed nose: not every dwarf does. It reads the skin between the eyes.
+The shape and the nose come from the wearer's UUID and the world (`AkumaDwarves.tail`, `AkumaDwarves.nose`, through `AkumaRolls`): stable, nothing to save, the same on every client. The tail is a big round mass off the small of the back, in seven shapes (a ball, a cloud of three, a ball whose tip curls up; *since 7.1.0* two balls side by side, a snowman, a plume up the back, a bunch of five), in the colour of the hair of the wearer's skin (`RecolouredSkins.hairOrFaceColour(entity, fallback)`, on plain pixels `SkinTones.hairOrFaceColour`: `SkinTones.hairColour`, the main colour of the head's top, back and sides, the skin's own left out, so a hat on top does not fool it; on the head as it is seen, overlay over skin, a hat that covers most of the top and stops before the lower half of the nape, with another colour hanging under it at the back, gives that colour, hair drawn under a hat on either layer (#1076); a hood seen all over the head leaves the hair under it. A bald head gives its eyebrows (the texels above the whites of its eyes) or its beard (the lower jaw), else its skin's own colour; Leo's brown only while the skin cannot be read). The nose is one of seven, each as often (*since 7.1.0*; one wearer in two had the pointed one before): Leo's pointed one, none (Gancho), Rampo's long one, Nubon's round one, Bomba's big one, Daikon's drop, Chao's turned up. `pointedNose` stays, true for the pointed one. It reads the skin between the eyes.
 
 ## Merfolk: a tail in the water, legs on land
 
@@ -136,11 +154,17 @@ The tail is out while `AkumaMerfolk.inTail(entity)`: in the water and swimming, 
 
 ## A people's skin and hair
 
-`RecolouredSkins.SkinTint.skinAndHair(skin, hair)` lays a colour on the bare skin, as `SkinTint.skin`, and another on the hair: on the head's and its overlay's top, back, upper sides and fringe every pixel but the skin's own, elsewhere on the head those near `SkinTones.hairColour`, each keeping a share of its light. A bald head stays bald; a hat painted there takes the colour. Draw it instead of the skin with `SkinSwaps`.
+`RecolouredSkins.SkinTint.skinAndHair(skin, hair)` lays a colour on the bare skin, as `SkinTint.skin`, and another on the hair: on the head's and its overlay's top, back, upper sides and fringe every pixel but the skin's own, elsewhere on the head those near `SkinTones.hairColour`, each keeping a share of its light. A bald head stays bald; a hat told from the hair under it keeps its colour (#1076), any other painted there takes the colour. Draw it instead of the skin with `SkinSwaps`.
 
 `RecolouredSkins.SkinTint.spotted(skin, mask, spots)` lays the colour on the bare skin, and spots in `spots` where the mask's green is, on the bare skin only (a fish's spots never land on a shirt or the hair); the mask is laid out as a player skin, its red how much of the colour each pixel takes. The whale shark's white spots and the pufferfish's brown ones (Race) are drawn so.
 
 `RecolouredSkins.skinColour(entity, fallback)` reads the bare skin's own colour off a body's skin (on plain pixels `SkinTones.skinTone`), once per skin, as `hairColour` reads the hair's: for what is drawn over a body in its own colour, such as Race's cyborg parts covered in skin.
+
+## A third eye (Race Race no Mi #15)
+
+`AkumaThirdEyes.declare(race)` gives a third eye on the forehead to the players and NPCs of that race or sub-race, or holding a grafted trait declared in it (`AkumaTraits`); a mod declares it on both sides. The eye is painted into the skin the body is drawn in, after `SkinSwaps` chose it, so it stays on a race's colour or a form's scales (`SkinMarks`, a stage of its own for marks that must survive any swap). `AkumaThirdEyes.awakeWhen(rule)` turns its iris gold while the rule holds (synced state only: it is read on every client).
+
+Where it goes (`ThirdEyePainter`): the face's eye line is found (two symmetric marks that stand out from the skin, with white in them) and the eye put two lines higher, centred, in the wearer's own colours: its iris and white copied from the eyes, the lid from the skin around the spot. When the face is unsure (no white in the eyes, a mask or a helmet, eyes too high, or a pair of eyes already on that line) it takes the standard place, the 3rd line. The hat layer is opened on the eye's line only, so a fringe or a cap's brim keeps the rest of its row. HD skins (a multiple of 64 wide) land on the same line. The first-person arm keeps the plain skin.
 
 ## Lunarian wings
 
@@ -153,7 +177,7 @@ The tail is out while `AkumaMerfolk.inTail(entity)`: in the water and swimming, 
 - **Coplanar**: two faces looking the same way in one plane, both opaque there, against the other parts and the player's own model. They flicker. Move one a tenth of a pixel off the other.
 - **Open**: a slab cut out of its texture with no wall along the cut, a transparent edge where the slab is solid, or a texel solid on one side only. From some angles one looks through it. A box in `client.race` gets its walls from `SlabWalls`, which reads the texture.
 
-Volumes that cross without sharing a plane are listed, not failed: a part's root sunk in the body is how it holds. The horns are also measured against a helmet. A new layer goes in `LayerAudit.main`.
+Volumes that cross without sharing a plane are listed, not failed: a part's root sunk in the body is how it holds. The horns are also measured against a helmet. A fishman's dorsal fin is measured against the head looking straight, up, down and to the sides (90 and 75 degrees), and any crossing fails. A new layer goes in `LayerAudit.main`.
 
 ## NPCs of a race (#946)
 
@@ -182,3 +206,9 @@ An NPC given a race wears it as a player does, on every humanoid NPC renderer (`
 - **Skin colour**: `SkinSwaps.registerLiving(priority, entity -> ...)` answers for an NPC too (`register` stays players only); the NPC's body is drawn in it (`LivingEntityRendererSkinMixin`, the texture of `getRenderType`). `RecolouredSkins.tinted` and `hair` read an NPC's own texture, the one its renderer chose.
 - **A race mod's own layers** (wings, antennae): it adds them to `NpcRaceRenderers.humanoids()` in its `AddLayers`, with a wearer check that reads the entity's race.
 - **Not yet**: the merfolk tail stays players only (`MerfolkTails` hides a player model's legs).
+
+## Looks rolled from the UUID (`AkumaRolls`)
+
+Every look picked from an entity goes through one roll: `AkumaRolls.pick(entity, salt, n)` (0 to n - 1) or `AkumaRolls.chance(entity, salt, share)`. It mixes the UUID, a salt of your own (`"dwarf_tail"`, `"horn_colour"`, `"mink_kind"`, `"mink_variant"`...; use a new one per look) and the world's hashed seed, so two looks never follow each other and the same player looks different from one world to the next. Nothing is saved.
+
+The seed is the hashed one Minecraft already sends to clients at login and respawn (`BiomeManager.obfuscateSeed`, a SHA-256: the real seed is never exposed). The server computes it from the level's seed, a client reads it from its level, and every dimension has the same, so the answer is the same on the server and on every client, in single player and on a dedicated server. With only a UUID at hand, `AkumaRolls.ambientSeed()` gives the running world's (0 with no world loaded, e.g. on the title screen); prefer the entity forms. Changing a salt, or the mix, changes that look for everyone.

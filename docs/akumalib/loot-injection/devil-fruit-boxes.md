@@ -30,7 +30,7 @@
 | `inject` | What it does |
 |---|---|
 | `"add"` | Each entry goes into the pool. An entry for a fruit the pool already holds **replaces** it, which is how a file makes any fruit, base mod ones included, rarer or more common. |
-| `"remove"` | Every entry giving one of the named items leaves the pool. Only `name` is read. |
+| `"remove"` | Every entry giving one of the named items leaves the pool. Only `name` is read. The fruit leaves the [box's result](#a-removed-fruit-stays-out) too. |
 
 In an added entry:
 
@@ -40,7 +40,7 @@ In an added entry:
 
 Everything else is an ordinary loot entry, read by the game's own loot parser.
 
-**Files add up**, across mods and data packs, in the order of their ids. **Every removal applies after every addition**, so a server data pack can take any fruit out.
+**Files add up**, across mods and data packs, in the order of their ids (the path is compared first, then the namespace: a file named `golden.json` applies before any `golden_box.json`). **Every removal applies after every addition**, so a server data pack can take any fruit out. The other way round, adding a fruit does not bring back one that a file removes: see [Putting a removed fruit back](#putting-a-removed-fruit-back).
 
 !!! tip "Another addon's fruits"
     A fruit whose mod is not loaded is skipped without a warning, so a file may list the fruits of an addon that is only sometimes installed. A table, a pool or an item that does not exist in a loaded mod is logged and skipped:
@@ -63,6 +63,25 @@ Keep the box of the file and the tier passed to `AkumaNoMiItem` in step: the tie
 
 !!! warning "Why the files apply once the reload is over"
     Loot tables are parsed in parallel with every other data loader, so the files may not be read yet when a table loads. AkumaLib applies them once the whole reload has finished, at server start and on `/reload` alike. Each reload builds new tables, so nothing is added twice.
+
+## A removed fruit stays out
+
+*Since 7.0.0.* Taking an entry out of the pool does not stop a mod that changes what the table has already rolled, as Forge's global loot modifiers do. So a fruit that a file removes from a box is also taken out of that box's **final result**, whatever put it there and in whatever order the mods run:
+
+- if an available fruit is left in the result, nothing else changes;
+- otherwise the box gives the first available fruit **its own table had drawn**. Nothing is rolled again: the weights, the one-fruit-per-world rules and the chance of an empty box stay the table's.
+
+Only the three box tables are concerned, and only the fruits removed from that box. A removed fruit the table drew itself stays: one from the next box, through the tier cascade, or one `fruitBoxMode = "MIXED"` shares from a box that still holds it. To keep a fruit out everywhere, remove it from the three boxes.
+
+## Putting a removed fruit back
+
+An `"add"` cannot: every removal applies last. A data pack **overrides the file that removes it**, with a file at the same path. It is worth keeping removals in files of their own, as Missing Missing no Mi does for the fruits other addons share with it (`data/inomissing/akumalib/dfboxes/without_<mod>/<box>.json`). A server that wants them back ships the file with no operation:
+
+```json
+{ "target": "mineminenomi:dfboxes/golden_box", "pools": [] }
+```
+
+To put back a single fruit, copy the file and leave that fruit's line out.
 
 ## Boxes that share their fruits
 

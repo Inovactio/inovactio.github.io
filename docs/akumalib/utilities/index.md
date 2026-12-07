@@ -6,7 +6,7 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 
 | Page | Helpers |
 |---|---|
-| [Targeting](targeting.md) | `AkumaTargeting`: the nearest target in a line, what the user is looking at, the point they aim at, a cone test, a range grown to the caster's morph, the enemy check |
+| [Targeting](targeting.md) | `AkumaTargeting`: the nearest target in a line, what the user is looking at, the point they aim at, a cone test, a range grown to the caster's morph, the enemy check; `FactionRules`: an addon's sides in the enemy check; `StrikeMarks`: who struck one of ours |
 | [Protected areas](protection.md) | `AkumaProtection`: the base mod's protection and griefing rules for a target or a world change it does not check itself |
 
 ## Effects
@@ -24,6 +24,7 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 | [Attribute bonuses](attribute-bonuses.md) | `AttributeBonusHelper`: a bonus on any attribute, held safely |
 | [The size system](../size/index.md) | `SizeScale`, `AkumaSize`, `FormSizes`: a section of its own |
 | [Pulls and pushes](motion.md) | `AkumaMotion`, `PullProfile`: moving a body toward a point with a tunable speed curve, or along a direction |
+| [Form transformations](morph-transitions.md) | `MorphTransitions`: taking or leaving any form is a short transformation, box and model eased, abilities and blows locked; durations by data pack |
 
 ## Blocks and visuals
 
@@ -32,6 +33,7 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 | [Blocks](blocks.md) | `TemporaryBlocks`, `PropagationHelper`, `BlockPlacingHelper`, `BlockHighlightManager`, `BlockOverlayManager`, `EntityHighlights`, `BlockWrites` |
 | [Lines](lines.md) | `AkumaLines`, `LineAnchor`, `LineStyle`: a rope or thread between two anchors, rendered on the client |
 | [Shared particles](particles.md) | `AkumaParticles`: a drop, a puff, a glint and a ring, white and tinted at sending; `AkumaParticleProviders`: gravity, pull and growth for a mod's own particles |
+| [Form tints](form-tints.md) | `/akumalib tint`, `FormTints`: a colour laid on a player's form or some of its parts, saved, seen by everyone |
 | [Tooltips](tooltips.md) | `ToolTipHelper`, `AwakenTooltipHelper`, `AkumaSourceTooltip`, `AkumaI18n` |
 | [Mixins and new versions of the base mod](mixin-report.md) | `MixinReport`, `@Protection`, `checkMixinTargets`: what to do so a newer Mine Mine no Mi does not stop the game |
 
@@ -40,10 +42,12 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 | Page | Helpers |
 |---|---|
 | [Currency](currency.md) | `AkumaCurrency`: read, give and take Belly and Extol, synced, never below zero |
-| [Doriki and Cola](doriki.md) | `AkumaStats`: read and grant Doriki, refill a cyborg's Cola; `DorikiGainEffect`: more Doriki from fights |
+| [Doriki and Cola](doriki.md) | `AkumaStats`: read and grant Doriki, refill a cyborg's Cola; `DorikiGainEffect`: more Doriki from fights; `NpcStrength`: an NPC's Doriki, health and haki drawn once |
 | [Devil Fruits](devil-fruits.md) | `AkumaDevilFruits`: a living entity's Devil Fruit as the base mod keeps it |
 | [Devil Fruits on NPCs](npc-fruits.md) | `/akumalib npcfruit`, troops and any mob with a Devil Fruit, fewer Rokushiki, NPCs that break no terrain |
 | [SMILEs](smiles.md) | `Smiles`, `SmileData`: artificial Zoan fruits, a copy or a failure, outside the One Fruit per World rule |
+| [Second fruits](second-fruits.md) | `SecondFruits`: a second Devil Fruit beside the main one, for a holder an addon names; two powers at most |
+| [Taught arts](taught-arts.md) | `Arts`, `ArtTeacherEntity`, `ArtTrialQuest`, `ArtTeachers`: a fighting style taught by a teacher after a trial, one mark per art that opens its techniques in the tree, and counted uses for a mastery |
 | [Prisons](prisons.md) | `Prisons`: the game's prison, `MarinePrison` unless an addon registers its own; `Arrests`: a player beaten by a faction handed to it |
 | [Titles](titles.md) | `AkumaTitles`: titles players earn and wear after their name, from code, professions or data packs |
 

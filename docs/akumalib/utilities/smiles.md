@@ -60,7 +60,8 @@ Zoan, and says when that Zoan has no failure form. Never whether it is a success
 - **Failure with a form**: locked for good in that form, with its own two techniques and stats.
 - **Failure with no form**: nothing at all, but the eater is still a fruit user.
 - In every case the eater cannot swim, and cannot eat another fruit: a fruit user who eats a SMILE, or a SMILE user who
-  eats a fruit or another SMILE, dies of the curse, as for a second real fruit.
+  eats a fruit or another SMILE, dies of the curse, as for a second real fruit. The one exception is a holder of a
+  second fruit (Race's Green Blood Heart), who takes it as his second: see [Second fruits](second-fruits.md).
 - The SMILE is lost on death as the base mod loses a fruit: kept on respawn only with the base mod's "Keep Devil Fruit".
   It is never reborn in an apple: nothing of it is in the world's fruit record.
 - The encyclopedia never records a SMILE, success or not (the maintainer's choice, 2026-11-12).
@@ -143,7 +144,8 @@ from the original texture as before. The turned texture is made once per (textur
 kept (`client/SmileColours`, 256 at most, the least recently drawn let go), never painted per frame. Three client
 mixins swap the texture where the base mod draws a form: `MorphRendererSmileMixin` (a full form, and its arm in first
 person), `PartialMorphFeaturesLayerSmileMixin` (a hybrid), `MorphsHandlerSmileMixin` (a hybrid's arm in first person).
-A failure form is drawn as its own texture.
+A failure form is drawn as its own texture. The same swap lays a [form tint](form-tints.md) (`/akumalib tint`) over
+these colours.
 
 ⚠️ **A form drawn by a renderer of its own** (a dragon, a snake in pieces) that builds its `RenderType` from a fixed
 texture never goes through those mixins: it asks for its texture per body, `SmileColours.texture(entity, TEXTURE)`,

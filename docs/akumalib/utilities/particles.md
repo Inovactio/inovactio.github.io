@@ -22,6 +22,12 @@ serverLevel.sendParticles(data, x, y, z, 6, 0.2D, 0.2D, 0.2D, 0.0D);
 
 `ParticleBursts.burst(level, AkumaParticles.PUFF, ...)` throws one out all round.
 
+*Since 7.1.0 (#884).* `ParticleBursts.one(level, user, ability, type, at, motion, size, life, rgb)` sends a single particle
+with a motion of its own (the base mod's particle takes its motion from the packet, so one packet is one motion): its size
+grown with the user (`REACH`; a `null` user keeps it as written), its frames run over its life, tinted when `rgb` is not
+`null`. `ParticleBursts.onBody(entity, side, ahead, up)` gives a point on a body from a man's numbers, grown with its height
+and turned with it.
+
 A particle type is never written in a world or a player: it lives in packets and the `/particle` command only, so moving
 a mod's particle onto a shared one needs no remap.
 
