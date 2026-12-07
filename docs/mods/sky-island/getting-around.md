@@ -7,6 +7,7 @@ tags:
   - travel
   - scooter
   - breath dial
+  - waver mastery
 ---
 
 # Getting around
@@ -23,6 +24,16 @@ Skypiea's cloud-sea scooter: a small wooden hull with a teal bow, a column with 
 - **Faster than a boat**: about 13 blocks a second, against 8 for a boat on the same sea.
 - **It glides on cloud**: on the islands' cloud skin and on the Milky Roads it slides as on the sea, and it climbs steps of one block.
 - A hard landing does not break it. Broken, it drops itself.
+
+**The sky people ride it better** (since 1.1.0, with [Race Race no Mi](../race-race-no-mi/sky-people.md)): a rider of its sky people drives the waver faster and turns it tighter. The same everywhere, at any height.
+
+| Rider | Top speed | Fastest turn | Held hard over |
+|---|---|---|---|
+| Anyone else | about 13 blocks a second | 200° a second | |
+| **Birkan, Shandia, Wingless Birkan** | x1.25: about 17 blocks a second | x1.25: 250° a second | keeps a little more of its speed (x1.05) on a circle x0.84 as wide |
+| **Skypiean**, raised on the waver | x1.4: about 19 blocks a second | x1.4: 280° a second | keeps x1.07 of its speed on a circle x0.77 as wide |
+
+Only the rider's own race counts: a grafted lineage does not, nor Mine Mine no Mi's own Skypiean without Race Race no Mi.
 
 **Getting one**
 

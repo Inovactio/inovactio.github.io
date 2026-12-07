@@ -38,13 +38,15 @@ The weather scientists' island. Unlike an Angel Island or an Upper Yard, it does
 
 Between the buildings: trimmed trees and **cloud trees**, blue and white flower beds, a **snowy corner** with its snowman under a snow cloud, a sunny corner of sunflowers, a **weather station**, and a line of Wind Knots near the tower. Cloud foxes and sheep live on the island.
 
-**Chests** in the control room, the houses and the garden hold a Devil Fruit box now and then; the control room is the most generous.
+**Chests** in the control room, the houses and the garden hold a Devil Fruit box now and then; the control room is the most generous. Since 1.1.0 the scientists' clothes are there too: **a piece in one chest in three** in the three houses, **one in five** in the garden.
 
 ## Its people
 
-- **Haredas**, the master of the **Art of Weather**: a long blue robe, a great white beard, a tall hat whose tip flops over, and a Birkan's small wings pointing down. He teaches the base mod's Art of Weather, and keeps to his tower. He also lives on the **climate terrace** of one Skypiean village in three.
-- **The Weatheria Scientists**: old men in wizard robes and pointed hats, in **twelve looks**. Two in each house, one at the observatory and one in the garden. They never fight: they **flee when struck**, and keep to their homes.
-- **The Weather Vendor**, at the balloon terminal's booth.
+- **Haredas**, the master of the **Art of Weather**: a long blue robe, a great white beard, a tall hat whose tip flops over, and a Birkan's small wings pointing down. He teaches the base mod's Art of Weather, and keeps to his tower. He also lives on the **climate terrace** of one Skypiean village in three. With [Race Race no Mi](../race-race-no-mi/sky-people.md) installed he **is a Birkan** of that mod (since 1.1.0): he was born on Birka.
+- **The Weatheria Scientists**: old men in wizard robes and pointed hats. Two in each house, one at the observatory and one in the garden. They never fight: they **flee when struck**, and keep to their homes. They stay human with Race Race no Mi.
+- **The Weather Vendor**, at the balloon terminal's booth: one of the scientists.
+
+**The scientists' looks** (since 1.1.0): every one has a face of his own: white or grey hair, **one of ten beards** (long, forked, a moustache, down to the floor, a goatee, bushy, braided, mutton chops and two more), **round glasses** on one in three and a **monocle** on one in six. They wear **their clothes as items**: the wizard hat in the colour of his robe, one of **twelve robe colours**; two in four the plain robe, one in four the robe trimmed in gold or silver, one in four the starry robe; brown shoes. See [Clothes](clothes.md#the-scientists-of-weatheria).
 
 <div class="mob-gallery" markdown>
 
@@ -55,7 +57,7 @@ Between the buildings: trimmed trees and **cloud trees**, blue and white flower 
 
 <figure markdown>
 ![A Weatheria Scientist in a purple robe and pointed hat](mobs/weatheria-scientist.png)
-<figcaption>A Weatheria Scientist (one of twelve looks)</figcaption>
+<figcaption>A Weatheria Scientist</figcaption>
 </figure>
 
 </div>

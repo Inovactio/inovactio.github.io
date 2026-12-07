@@ -2,6 +2,49 @@
 
 Every Sky Island release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all).
 
+## 1.1.0 { #v1-1-0 }
+
+<!-- TO-FILL after the release: date and file link -->
+<small>Released TO-FILL · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>The people of the sky, dressed as themselves.</strong> Every Skypiean, White Beret, Shandia, Birkan, divine soldier and Weatheria scientist now has a face of their own and wears their people's clothes, and all 45 pieces are items you can wear and, for most of them, dye. With Race Race no Mi, the sky's NPCs take their race from it, and its sky people master Sky Island's dials and the waver.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi</strong> 0.11.6 and <strong>AkumaLib 7.1.0</strong> or newer. Client and server. Race Race no Mi is optional.</p>
+<p>⚠️ <strong>Update AkumaLib to 7.1.0</strong> before you start: Sky Island 1.1.0 does not load with an older one.</p>
+<p>⚠️ <strong>On a server, the server and every player need Sky Island 1.1.0</strong>: the new clothes are new items.</p>
+<p>Worlds are kept. The people already living in your Skypiea get a new face once, the first time they are loaded, and are dressed then.</p>
+<hr />
+<h2>New</h2>
+<ul>
+<li><strong>A face for everyone.</strong> The sky's people no longer share a handful of skins: each one draws its own face, skin, eyes, hair and beard when it appears, in its people's palette.<ul>
+<li><strong>Skypieans</strong>: half of them women, fair-skinned, with hair of every colour, blond the commonest, pink, green or blue now and then.</li>
+<li><strong>Shandias</strong>: a quarter of the warriors are women; tanned to dark skin, war paint and tattoos. The chief has Wyper's crest, paint and great tattoo.</li>
+<li><strong>Birkans</strong>: half of the townsfolk are women; the guards are men.</li>
+<li><strong>Weatheria's scientists</strong>: white and grey hair, ten kinds of beard, round glasses or a monocle.</li>
+<li><strong>Divine soldiers</strong>: bald, their horns matching their skin. <strong>White Berets</strong>: scars, patches and beards.</li>
+<li>The wings, the antennae, the horns and the wizard hats are as they were.</li>
+</ul>
+</li>
+<li>
+<p><strong>Their clothes are items.</strong> 45 pieces in all, in the Skypiea creative tab: cloth that gives no armour and never wears out, each with a 3D model, worn in the head, chest, legs or feet slot. The NPCs wear them in their own colours and never drop them.</p>
+<ul>
+<li><strong>Skypieans</strong>: tank tops, T-shirts and shirts, the dress, Pagaya's tunic, the merchant's apron, shorts, trousers, two skirts and sandals. All dyeable. The Skypiean dial merchant sells two or three pieces at a time.</li>
+<li><strong>White Berets</strong>: the beret, shirt, trousers and boots, and McKinley's mint captain's coat. Only the coat can be dyed. Found in the chest of seized goods at their post.</li>
+<li><strong>Shandias</strong>: feather headbands, a khaki cap, a striped turban, the leather strap, the chest band, the chief's regalia, the fibre skirt, a leopard loincloth and sandals, plus <strong>Kamakiri's glasses and fur shawl</strong> and <strong>Braham's jacket</strong>. All dyeable. Found in the chests of the Shandia camps.</li>
+<li><strong>Birkans</strong>: the townsfolk's robe, headband, aprons and sandals (dyeable, sold by Birka's merchant) and the guards' indigo uniform (not dyeable, found in the vault).</li>
+<li><strong>Divine soldiers</strong>: the white robe, trousers and sandals. Not dyeable. Found in the treasure of the Sanctuary of God.</li>
+<li><strong>Weatheria's scientists</strong>: the wizard hat, three robes (plain, trimmed, starry) and shoes. All dyeable. Found in the scientists' houses and the garden.</li>
+<li>Dye them as you dye Mine Mine no Mi's own clothes: in a crafting grid, one colour layer at a time.</li>
+</ul>
+</li>
+<li>
+<p><strong>With Race Race no Mi, the sky's NPCs take their race from it.</strong> Skypieans, the dial merchants, the Waver Dealer and the White Berets are Skypieans; the Shandias are Shandias; Birka's people, Enel's divine soldiers, the four priests, Enel himself and Haredas are Birkans. They get the race's strength and the techniques it gives its NPCs. Weatheria's scientists stay human. Without it nothing changes.</p>
+</li>
+<li><strong>With Race Race no Mi, the Jet, Ball and Water Dials grow in the hands of its sky people</strong>, like the base mod's dials: +25 %, +40 % for a Skypiean, more high in the sky and always at full strength in Skypiea. The Jet Dial throws you farther, the Ball Dial's cloud holds longer (up to 8 seconds instead of 5), the Water Dial reaches farther (up to 9.6 blocks instead of 6) and pushes harder, and all three are ready again sooner.</li>
+<li><strong>With Race Race no Mi, its sky people ride the waver better</strong>: a Birkan or a Shandia drives it 25 % faster and turns it 25 % quicker, a Skypiean 40 %: a tighter circle, taken at speed.</li>
+</ul>
+</div>
+
 ## 1.0.2 { #v1-0-2 }
 
 <small>Released 2026-11-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/9517075)</small>
