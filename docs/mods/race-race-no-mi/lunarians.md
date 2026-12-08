@@ -220,6 +220,10 @@ The flame out, the user rushes straight ahead very fast: the first enemy met is 
       <figcaption>Flame Blast</figcaption>
     </figure>
     <figure markdown="span">
+      ![Flameless Rush](animations/lunarian-flameless-rush.webp){ loading=lazy }
+      <figcaption>Flameless Rush</figcaption>
+    </figure>
+    <figure markdown="span">
       ![Flaming Blow](animations/lunarian-flaming-blow.webp){ loading=lazy }
       <figcaption>Flaming Blow</figcaption>
     </figure>

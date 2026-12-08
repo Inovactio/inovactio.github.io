@@ -149,6 +149,10 @@ High in the air, the user raises a leg over their head and drops straight down, 
 
     <div class="mob-gallery" markdown>
     <figure markdown="span">
+      ![Falling Heel](animations/longleg-falling-heel.webp){ loading=lazy }
+      <figcaption>Falling Heel</figcaption>
+    </figure>
+    <figure markdown="span">
       ![Great Leap](animations/longleg-great-leap.webp){ loading=lazy }
       <figcaption>Great Leap</figcaption>
     </figure>

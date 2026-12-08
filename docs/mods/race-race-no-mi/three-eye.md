@@ -183,6 +183,10 @@ The third eye awakens, its iris gold: for a while the user dodges the next hits,
       <figcaption>Opening Strike</figcaption>
     </figure>
     <figure markdown="span">
+      ![Third Eye Awakening](animations/three-eye-third-eye-awakening.webp){ loading=lazy }
+      <figcaption>Third Eye Awakening</figcaption>
+    </figure>
+    <figure markdown="span">
       ![Third Eye Glare](animations/three-eye-third-eye-glare.webp){ loading=lazy }
       <figcaption>Third Eye Glare</figcaption>
     </figure>

@@ -279,6 +279,14 @@ Shares its cooldown with Shigan.
       <figcaption>Rankyaku Ran</figcaption>
     </figure>
     <figure markdown="span">
+      ![Rokuogan](animations/rokushiki-rokuogan.webp){ loading=lazy }
+      <figcaption>Rokuogan</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Shigan](animations/rokushiki-shigan.webp){ loading=lazy }
+      <figcaption>Shigan</figcaption>
+    </figure>
+    <figure markdown="span">
       ![Shigan Ōren](animations/rokushiki-shigan-oren.webp){ loading=lazy }
       <figcaption>Shigan Ōren</figcaption>
     </figure>

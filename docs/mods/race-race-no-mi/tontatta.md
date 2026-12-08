@@ -309,6 +309,10 @@ The Tontatta warriors' spears: once bought, the user's blows and every Tontatta 
       ![Tonta Uppercut](animations/tontatta-tonta-uppercut.webp){ loading=lazy }
       <figcaption>Tonta Uppercut</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Weapon Snatch](animations/tontatta-weapon-snatch.webp){ loading=lazy }
+      <figcaption>Weapon Snatch</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
 

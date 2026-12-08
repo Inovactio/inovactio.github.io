@@ -310,6 +310,10 @@ The user goes wild for a few seconds: they hit harder and faster, but their guar
       <figcaption>Divine Stride</figcaption>
     </figure>
     <figure markdown="span">
+      ![Impact](animations/sky-impact.webp){ loading=lazy }
+      <figcaption>Impact</figcaption>
+    </figure>
+    <figure markdown="span">
       ![Sky Leap](animations/sky-sky-leap.webp){ loading=lazy }
       <figcaption>Sky Leap</figcaption>
     </figure>
