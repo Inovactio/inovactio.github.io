@@ -4,8 +4,7 @@ Every InoFruits release for Minecraft 1.20.1, newest first, as published on [Cur
 
 ## 4.0.1 { #v4-0-1 }
 
-<!-- TO-FILL after the release: date and file link -->
-<small>Released TO-FILL · [Download](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/all)</small>
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/10138255)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>A small fix release.</strong> No fruit, ability or balance changes. Existing worlds and servers need nothing special.</p>

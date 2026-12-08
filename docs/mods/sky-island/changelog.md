@@ -4,8 +4,7 @@ Every Sky Island release for Minecraft 1.20.1, newest first, as published on [Cu
 
 ## 1.1.0 { #v1-1-0 }
 
-<!-- TO-FILL after the release: date and file link -->
-<small>Released TO-FILL · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all)</small>
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10138250)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>The people of the sky, dressed as themselves.</strong> Every Skypiean, White Beret, Shandia, Birkan, divine soldier and Weatheria scientist now has a face of their own and wears their people's clothes, and all 45 pieces are items you can wear and, for most of them, dye. With Race Race no Mi, the sky's NPCs take their race from it, and its sky people master Sky Island's dials and the waver.</p>

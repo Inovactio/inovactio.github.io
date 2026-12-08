@@ -4,8 +4,7 @@ Every Cruise Cruise no Mi release for Minecraft 1.20.1, newest first, as publish
 
 ## 0.9.0: beta { #v0-9-0 }
 
-<!-- TO-FILL after the release: date and file link -->
-<small>Released TO-FILL · [Download](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi/files/all)</small>
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi/files/10138254)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Faces of their own, clothes you can wear.</strong> Every villager, noble, Bounty Hunter and Revolutionary now has a body

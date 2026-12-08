@@ -4,8 +4,7 @@ Every Impel Down release for Minecraft 1.20.1, newest first, as published on [Cu
 
 ## 0.2.0 (beta) { #v0-2-0 }
 
-<!-- TO-FILL after the release: date and file link -->
-<small>Released TO-FILL · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/all)</small>
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/10138251)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Beat Impel Down: break in, rob the warden's vault, and get out alive.</strong> Escapes and break-ins now raise your
