@@ -346,7 +346,7 @@ Since 0.9.0 the people of Cruise **wear their clothes as items**, with a model o
 
 The nobles, the Bounty Hunters and the Revolutionaries are dressed alike in every land; the floating restaurant's noble guests wear the nobles' clothes, and its villager guests their trade's.
 
-**The clothes are yours too.** There are 52 pieces. They are cloth: no armour, and they never wear out.
+**The clothes are yours too.** There are 52 pieces, each in 3D on [the clothes page](clothes.md). They are cloth: no armour, and they never wear out.
 
 - **Dyeing.** A player dyes them as leather is dyed, layer by layer, with Mine Mine no Mi's dye recipe. The Guard Helmet and Tunic, the Goggles Cap and the two Revolutionary coats keep their colours: they cannot be dyed.
 - **Sewing.** The [Tailor](trades/tailor.md#their-clothes) sews 42 of them at the Sewing Table: the villagers', the keepers', the head's, the arena master's and the nobles'. The other 10 are never sewn: the guards' helmet and tunic, the Bounty Hunters' bandana, hat, vest and coats, and the Revolutionaries' cap and coats.

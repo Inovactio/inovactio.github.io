@@ -30,23 +30,68 @@ A Tontatta is the player's own body at a quarter of the size, with a bushy tail 
 </figure>
 
 <figure markdown>
-![A Tontatta on Steve's skin: a cloud of three](models/tontatta-2.png)
+![A Tontatta on Steve's skin: a cloud of three](models/tontatta-t2.png)
 <figcaption>a cloud of three</figcaption>
 </figure>
 
 <figure markdown>
-![A Tontatta on Steve's skin: a ball that curls up](models/tontatta-3.png)
+![A Tontatta on Steve's skin: a ball that curls up](models/tontatta-t3.png)
 <figcaption>a ball that curls up</figcaption>
 </figure>
 
 <figure markdown>
-![A Tontatta on Steve's skin: the pointed nose](models/tontatta-4.png)
-<figcaption>the pointed nose</figcaption>
+![A Tontatta on Steve's skin: two balls side by side](models/tontatta-t4.png)
+<figcaption>two balls side by side</figcaption>
+</figure>
+
+<figure markdown>
+![A Tontatta on Steve's skin: a snowman](models/tontatta-t5.png)
+<figcaption>a snowman</figcaption>
+</figure>
+
+<figure markdown>
+![A Tontatta on Steve's skin: a plume up the back](models/tontatta-t6.png)
+<figcaption>a plume up the back</figcaption>
+</figure>
+
+<figure markdown>
+![A Tontatta on Steve's skin: a bunch of five](models/tontatta-t7.png)
+<figcaption>a bunch of five</figcaption>
+</figure>
+
+<figure markdown>
+![A Tontatta on Steve's skin, with a ball of a tail: Leo's pointed nose](models/tontatta-n1.png)
+<figcaption>Leo's pointed nose</figcaption>
+</figure>
+
+<figure markdown>
+![A Tontatta on Steve's skin, with a ball of a tail: Rampo's long nose](models/tontatta-n3.png)
+<figcaption>Rampo's long nose</figcaption>
+</figure>
+
+<figure markdown>
+![A Tontatta on Steve's skin, with a ball of a tail: Nubon's round nose](models/tontatta-n4.png)
+<figcaption>Nubon's round nose</figcaption>
+</figure>
+
+<figure markdown>
+![A Tontatta on Steve's skin, with a ball of a tail: Bomba's big nose](models/tontatta-n5.png)
+<figcaption>Bomba's big nose</figcaption>
+</figure>
+
+<figure markdown>
+![A Tontatta on Steve's skin, with a ball of a tail: Daikon's drop](models/tontatta-n6.png)
+<figcaption>Daikon's drop</figcaption>
+</figure>
+
+<figure markdown>
+![A Tontatta on Steve's skin, with a ball of a tail: Chao's turned-up nose](models/tontatta-n7.png)
+<figcaption>Chao's turned-up nose</figcaption>
 </figure>
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons pick the tail, in the colour of the skin's hair, and the nose; all from the player's identity. The pictures show the three tails and the nose of before 1.0.0; the new ones are described above.
+In 3D: drag to turn, scroll or pinch to zoom. The buttons pick the tail, in the colour of the skin's hair, and the nose; all from the player's identity. The pictures show the seven tails with no nose, then the six noses with a ball of a tail.
 
 <div class="model-viewer" data-models="../models/" data-ids="tontatta"></div>
 <!-- /models -->

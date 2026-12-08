@@ -49,9 +49,34 @@ An Oni is the player's own body at 1.75 times the size: reach, blows, health, st
 <figcaption>Oars' horns</figcaption>
 </figure>
 
+<figure markdown>
+![An Oni on Steve's skin, with the masks' cones](models/oni-6.png)
+<figcaption>the masks' cones</figcaption>
+</figure>
+
+<figure markdown>
+![An Oni on Steve's skin, with a ram's horns](models/oni-7.png)
+<figcaption>a ram's horns</figcaption>
+</figure>
+
+<figure markdown>
+![An Oni on Steve's skin, with a young oni's nubs](models/oni-8.png)
+<figcaption>a young oni's nubs</figcaption>
+</figure>
+
+<figure markdown>
+![An Oni on Steve's skin, with horns swept back](models/oni-9.png)
+<figcaption>horns swept back</figcaption>
+</figure>
+
+<figure markdown>
+![An Oni on Steve's skin, with Kaido's, the left one broken](models/oni-10.png)
+<figcaption>Kaido's, the left one broken</figcaption>
+</figure>
+
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons pick the horns' shape, the swatches their colour, from the root to the tip: one shape and one of the eight colours for each player, from their identity. The pictures show the five classic shapes; the five added in 1.0.0 are described above.
+In 3D: drag to turn, scroll or pinch to zoom. The buttons pick the horns' shape, the swatches their colour, from the root to the tip: one shape and one of the eight colours for each player, from their identity. The pictures show the ten shapes, each in another of the eight colours.
 
 <div class="model-viewer" data-models="../models/" data-ids="oni"></div>
 <!-- /models -->

@@ -78,6 +78,8 @@ The base mod's blue gorilla with its axe and its moves, here on the jailers' sid
 
 In the blade forest of level 1, one at each post. **Venomous Spider Bite** poisons for 7 seconds; **Venomous Spider Leap** jumps on a foe 3 to 6 blocks away, hits harder and poisons too.
 
+[![A venomous spider at its post in the blade forest of level 1](places/level-1-venomous-spider.webp)](places/level-1-venomous-spider.webp){ target="_blank" title="Open the picture full size" }
+
 ## The Basilisk
 
 <figure markdown>
@@ -115,6 +117,8 @@ A boss bar shows while it fights.
 
 - **Puzzle Scorpion Pinch**, on a foe within 2.5 blocks: both pincers snap shut before it, its blow (3.5), every second.
 - **Puzzle Scorpion Sting**, on a foe within 2.5 blocks: the tail whips over its head, 1.25 times its blow (about 4.4), and **Poison II for 8 seconds**, every 4 seconds.
+
+[![A swarm of puzzle scorpions in the maze of level 2](places/level-2-puzzle-scorpions.webp)](places/level-2-puzzle-scorpions.webp){ target="_blank" title="Open the picture full size" }
 
 ### The centipede { #the-centipede }
 
@@ -178,6 +182,25 @@ The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tal
 | **Minorhinoceros**, a shy teal rhino who hides his face | **Minorhinoceros Clubs**, two clubs | **Demon Charge** |
 | **Minokoala**, a yellow koala who eats a leaf | **Minokoala Punch**, quick, with a knuckle-duster | — |
 | **Minozebra**, a zebra | **Minozebra Mace**, the heaviest | **Minozebra Push**: a shove that throws a foe far back |
+
+<div class="mob-gallery" markdown>
+
+<figure markdown>
+[![The Minorhinoceros at his place in the hall of level 4](places/level-4-minorhinoceros.webp)](places/level-4-minorhinoceros.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The Minorhinoceros in the hall of level 4</figcaption>
+</figure>
+
+<figure markdown>
+[![The Minokoala at his place in the hall of level 4](places/level-4-minokoala.webp)](places/level-4-minokoala.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The Minokoala</figcaption>
+</figure>
+
+<figure markdown>
+[![The Minozebra at his place in the hall of level 4, a jailer before him](places/level-4-minozebra.webp)](places/level-4-minozebra.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The Minozebra, a jailer before him</figcaption>
+</figure>
+
+</div>
 
 ## The white wolves
 
