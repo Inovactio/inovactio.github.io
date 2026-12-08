@@ -107,6 +107,9 @@ wiki, and the base techniques show their awakened values in gold.</p>
   once.</li>
 <li>Millionet now burns its target for 4 s, as its description says.</li>
 <li>Hasami's punches get the awakened bonus.</li>
+<li>Tooltips: Syrup Land, Paper Land and the Giant Tree's branch show the damage they really deal; awakened, Sacrifice
+  says up to 8 souls, and the blows of the Thundercloud, the Sun, the Soul Sword, Misery and the infused homies show
+  the x1.5 they get.</li>
 </ul>
 <h2>For servers and modpacks</h2>
 <ul>

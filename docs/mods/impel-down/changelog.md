@@ -24,7 +24,7 @@ Race Race no Mi is optional. Needed on both the client and the server.</p>
   fills again at one reset in three.</li>
 <li><strong>Freed prisoners</strong> now follow their liberator, fight the guards around them, or flee straight for the gate; those
   with a Devil Fruit fight or follow more often. A freed prisoner who gets out pays his liberator a fifth of his
-  level's escape bounty, five a day. Freed prisoners in the lift's cabin ride along with you.</li>
+  level's escape bounty, five a day; if you are offline, you are paid at your next login. Freed prisoners in the lift's cabin ride along with you.</li>
 <li><strong>Every prisoner has a name</strong>, a woman's for the women, and the same person comes back in the same place after a
   reset.</li>
 <li><strong>Prisoners' races</strong> (with Race Race no Mi) follow the story: fishmen everywhere, sky people and Tontattas on the

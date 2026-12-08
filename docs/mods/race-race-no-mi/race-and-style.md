@@ -24,7 +24,7 @@ Some races fight better with one of the base mod's fighting styles, chosen in th
 |---|---|---|
 | [Giants](giants.md), and the [Wotan](wotan.md) who share their techniques | Swordsman | *Since 1.0.0.* the damage of the six giant techniques: Stomp, Giant's Grip, Boulder Throw, Hakoku, Elbaf Charge, Continent Puller (Dorry fights with a sword, Brogy with an axe) |
 | [Minks](minks.md) | Swordsman or Brawler | *Since 1.0.0.* the damage of every mink technique (Electro through the blade as through the fists) |
-| [Sky People](sky-people.md) | Art of Weather | *Since 1.0.0.* the damage of the dial techniques: Impact, Breath Gale, Dial Blend (the Clima-Tact was remade with Skypiea's dials) |
+| [Sky People](sky-people.md) | Art of Weather | *Since 1.0.0.* the damage of the dial techniques: Axe Slash, Impact, Breath Gale, Dial Blend (the Clima-Tact was remade with Skypiea's dials) |
 | [Cyborgs](cyborgs.md) | Sniper | *Since 1.0.0.* the damage of the five shots: Franky Cannon, Franky Radical Beam, Franky Rocket Launcher, Coup de Vent, Weapons Left |
 | [Kuja](kuja.md) | Sniper | the Kuja techniques: Serpent Strike, Serpent Bind, Kuja Volley |
 | [Longarm Tribe](longarm.md) | Brawler | the damage of the four striking techniques (Reaching Fist, Long Grab, Wide Sweep, Arm Sling); Arm Vault reaches and springs 25 % farther, and Arm Sling throws 30 % faster |

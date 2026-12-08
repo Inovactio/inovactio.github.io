@@ -96,7 +96,8 @@ already unlocked stays yours (see "Old saves" below).</p>
   before (Franky Radical Beam: 50 instead of 90). Tsuiseki Hodan needs netherite shoulders. Chest and shoulders together give at most 20 armour.</li>
 <li><strong>Modified humans</strong>: one Raid Suit colour per player, picked by the first ration box; any box after gives that
   colour. A suit's techniques open with your Doriki at no price, and its bare-handed bonus grows with it. Traders fear
-  a modified human instead of refusing him: they buy at 1.25 times the price and pay 25 % less. Stealth: the first blow out of hiding reveals you and deals double.</li>
+  a modified human instead of refusing him: they buy at 1.25 times the price and pay 25 % less. Stealth: the first blow out of hiding reveals you and deals double.
+  A player who changes race forgets the suit's colour and the box: back as a modified human, a new box and a new choice.</li>
 </ul>
 <h2>Balance</h2>
 <ul>
@@ -109,7 +110,8 @@ already unlocked stays yours (see "Old saves" below).</p>
   tires you twice as long.</li>
 <li><strong>Fish-Man Karate</strong>: every technique's damage and cooldown were set again (all of them on the art's page of the
   wiki). A taught student pays 1.5 times the training points and gets a smaller water bonus on a few techniques.</li>
-<li><strong>Sky people</strong>: Sky Island's Jet, Ball and Water Dials grow with their dial bonus.</li>
+<li><strong>Sky people</strong>: Sky Island's Jet, Ball and Water Dials grow with their dial bonus. Axe Slash now gets the Art of
+  Weather's x1.25 like the other dial techniques (10 instead of 8).</li>
 <li><strong>Minks</strong>: Electro adds to the blow it rides on.</li>
 <li><strong>Sizes counted once</strong>: some techniques of big bodies counted the size twice (Impact, the cyborg's blasts).</li>
 </ul>
@@ -125,6 +127,8 @@ already unlocked stays yours (see "Old saves" below).</p>
 <li>Stealth: Ambush never lands in a wall, a potion's invisibility is kept.</li>
 <li>Coup de Vent no longer throws its user up; Henry Cracker keeps its six strikes on a lagging server.</li>
 <li>Arlong, Kuroobi and Chew keep their own colours: no more fishman skin tint over their textures.</li>
+<li>Tooltips that say what the code does: a Netherite Armored Chest reads 20 armour (the cap), Tsuiseki Hodan 1.4 cola
+  a shell; the Snakeneck's neck is a head and a half long, not two.</li>
 </ul>
 <h2>Old saves</h2>
 <ul>

@@ -16,7 +16,7 @@ tags:
 |---|---|
 | **Size** | 1, a man's (slider 0.75 to 1.25) |
 | **Passives** | Modified Body, Raid Suit, and a flaw: Unsociable |
-| **Raid Suit** | one a player: its colour is chosen once, for good |
+| **Raid Suit** | one a player: its colour is chosen once, kept while they stay a modified human |
 | **Techniques** | 7 a suit, given while it is worn, each from its Doriki (500 to 8,000) |
 | **In the abilities menu** | ![](icons/modified-human-abilities.png){ .fruit-icon } their own category |
 | **Rokushiki** | modified humans count as humans, for Rokushiki and the styles |
@@ -115,7 +115,7 @@ The box is given once, the first time the player is a born modified human. Only 
 
 **One suit a player**, as each Vinsmoke has their own:
 
-- **The first use** opens a screen with the five suits: the player in each one (drag to turn them), its name and its seven techniques. The one clicked is put on and becomes **the player's colour for good**: kept over death, and never chosen again.
+- **The first use** opens a screen with the five suits: the player in each one (drag to turn them), its name and its seven techniques. The one clicked is put on and becomes **the player's colour for good**: kept over death, and never chosen again. Only a change of race forgets it, with the box given: back as a modified human, the player gets a new box and chooses again.
 - **After that, a use** puts the suit on, or takes it off. **Any box** the player uses, given, crafted, bought or picked up, gives their own colour, and shows it in its tooltip from then on.
 - **Old saves**: a player who wore a suit before 1.0.0 keeps that colour as their own. One who wore none chooses at the next use.
 - **A lost box** can be crafted by a modified human: 4 iron ingots, 4 redstone and a diamond. With Cruise Cruise no Mi it is made at the Inventor's workstation instead. The base mod's pirate and marine traders sell one for 5,000 to 7,500 Belly (6,250 to 9,375 for a modified human, see [Unsociable](#unsociable)).

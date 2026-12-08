@@ -49,7 +49,7 @@ A prisoner you [freed](prisoners.md#breakouts) who reaches the great gate (a gia
 |---|---|---|---|---|---|---|
 | Bounty for his liberator | 2,000 | 5,000 | 10,000 | 15,000 | 30,000 | 60,000 |
 
-At most **five a Minecraft day**. You must be **online** when he gets out: a liberator who has logged off is not paid. Freeing him pays nothing by itself: only his getting out does.
+At most **five a Minecraft day**. A liberator who has logged off when he gets out is paid **at his next login**, by the same rule (five a day). Freeing him pays nothing by itself: only his getting out does.
 
 ## Impel Down Beaten
 

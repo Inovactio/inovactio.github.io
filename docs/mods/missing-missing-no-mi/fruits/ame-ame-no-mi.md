@@ -265,7 +265,7 @@ Awakened. While it lasts, the land around the user turns to a world of green can
 | Damage | 4–8 |
 | Tier 3 Hardens Every | 4 s |
 
-- The damage above is what it really deals: 4 as an enemy is hardened, 8 to each enemy at the end. The in-game tooltip reads "1.6–3.2" for it.
+- The damage above is what it really deals: 4 as an enemy is hardened, 8 to each enemy at the end.
 - **The land**: a disc of 24 blocks round the user (the server's `ameFloodRadius` in `inomissing-server.toml`, 8 to 64). It follows the user: as they move, new ground in the disc turns, and what already turned stays as it is. It turns ground from 16 blocks under the user's feet to 24 blocks over them; a cliff higher than that turns once the user has climbed.
 - **The wave**: the ground within 8 blocks of the user takes tier 1 at once. Farther out tier 1 runs from column to column at 2 blocks a second, faster the more land is already turned (up to 6 blocks a second): the whole land of radius 24 in about 12 seconds.
 - **The tiers**: a column takes tier 2 three seconds after it took tier 1, and tier 3 five seconds after tier 2, each time only once the four columns beside it hold the tier under. So the rim of the land stays at tier 1 and the next ring at tier 2: the land rises in steps from its edge.

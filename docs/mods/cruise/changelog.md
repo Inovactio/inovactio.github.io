@@ -75,7 +75,8 @@ dressed in their trade's clothes. Characters already made keep the traits they h
 <li><strong>Modified humans are feared, not refused.</strong> A player of Race Race no Mi's modified humans can now trade, talk to the
   head of a village and win a name there, but coldly: merchants sell to them 25 % dearer and buy from them 25 % cheaper,
   their reputation gains count for half (losses in full) and never pass Friend, and a village never passes under their
-  flag by trust (by fear it can). The Bounty Clerk signs them up from Liked instead of Friend.</li>
+  flag by trust (by fear it can). Their share of what their crew earns is halved too, online or not. The Bounty Clerk
+  signs them up from Liked instead of Friend.</li>
 <li><strong>Blind</strong> now lasts only until you have unlocked Observation Haki: from then on you see, whether the Haki is on or
   off.</li>
 <li>The arena masters wear the Top Hat as an item.</li>

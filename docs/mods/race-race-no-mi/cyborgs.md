@@ -110,7 +110,7 @@ Each part is **one item**, its tier written on the stack: "Iron Fire Jaw", "Diam
 | Coup de Boo Thruster | jump height | +1 | +1.5 | +2 |
 | Tank Legs | jump height | +0.5 | +1 | +1.5 |
 
-The two arms add up. **The chest and the shoulders give 20 armour at most, together**: the chest part's armour first (capped at 20), then the shoulders' up to what is left. An iron Armored Chest (16) with iron Cannon Shoulders (8) gives 20, the shoulders adding 4; a netherite Super Fridge (15) with netherite shoulders (12) gives 20 too. Toughness is not capped, nor the Back Plating's +4. The part's tooltip shows its armour before the cap. **The Armored Chest leaves the back weak**: a blow from behind deals +25 %, unless [Back Plating](#accessories) is worn.
+The two arms add up. **The chest and the shoulders give 20 armour at most, together**: the chest part's armour first (capped at 20), then the shoulders' up to what is left. An iron Armored Chest (16) with iron Cannon Shoulders (8) gives 20, the shoulders adding 4; a netherite Super Fridge (15) with netherite shoulders (12) gives 20 too. Toughness is not capped, nor the Back Plating's +4. The part's tooltip shows its armour after the cap: a netherite Armored Chest reads 20. **The Armored Chest leaves the back weak**: a blow from behind deals +25 %, unless [Back Plating](#accessories) is worn.
 
 ## Parts and their techniques { #parts }
 
@@ -455,7 +455,7 @@ A cyborg whose fighting style is **Sniper** deals **+25 %** with the five shots 
 | Cola a shell | 1.4 (14 for the 10 shells) |
 | Cooldown | 4 s |
 
-The tooltip shows 1 cola a shell (rounded); 1.4 is what each shell burns.
+The tooltip shows the 1.4 cola each shell burns.
 
 ### Rocket Shoulders { #rocket-shoulders }
 

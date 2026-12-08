@@ -91,10 +91,10 @@ Each race has its own chance, in percent of the level's prisoners; humans are th
 | Oni | — | — | — | 0.05 | 0.05 | 0.05 |
 | Buccaneer | — | — | — | — | 0.02 | 0.02 |
 | Lunarian | — | — | — | — | — | 0.01 |
-| Wotan | — | — | — | 0.05 | 0.05 | 0.05 |
-| Elbaf Giant | — | — | 2 | 3 | 3 | 4 |
+| Wotan | — | — | — | — | — | 0.05 |
+| Elbaf Giant | — | — | — | — | — | 4 |
 | Ancient Giant | — | — | — | — | — | 1 |
-| *Human* | *94.47* | *93.42* | *90.55* | *88.45* | *87.45* | *84.44* |
+| *Human* | *94.47* | *93.42* | *92.55* | *91.50* | *90.50* | *84.44* |
 
 Never drawn: the three-eyes and the merfolk.
 
@@ -102,7 +102,7 @@ Never drawn: the three-eyes and the merfolk.
 
 **Every body goes where it fits.** A body is put in a cell only if it has room there:
 
-- **The giants** (a Wotan or bigger) are jailed only in a cell tall enough for them: on level 6, **the giants' cells** along each avenue, and for **the ancient giants** the great giants' cell at the end of each avenue. Levels 3 to 5 have no giants' cells, so the Wotans and Elbaf giants of those rows never show there, and the other races of those levels are drawn a little more often in their place. In a giants' cell, an Elbaf giant or a Wotan by their weights; the great giants' cell, an ancient giant.
+- **The giants** (a Wotan or bigger) are jailed only in a cell tall enough for them: on level 6, **the giants' cells** along each avenue, and for **the ancient giants** the great giants' cell at the end of each avenue. Levels 3 to 5 have no giants' cells, so they draw no giants and no Wotans. In a giants' cell, an Elbaf giant or a Wotan by their weights; the great giants' cell, an ancient giant.
 - **Bigger men** (an Oni, a Buccaneer, a Half Giant...) count as men but are put only in a man's cell with room for their body; where there is none, that prisoner is a human instead. Nobody is drawn inside a wall.
 
 Freed, a giant walks to his level's hall and is gone in a cloud of dust.

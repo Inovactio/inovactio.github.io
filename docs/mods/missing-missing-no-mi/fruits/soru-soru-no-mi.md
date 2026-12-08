@@ -118,16 +118,16 @@ The cloud holds one soul while it is out, taken from the stolen souls first and 
 | Damage type | Indirect |
 | Cooldown | <span class="awk-v">2–30 s</span> |
 | Hold | ∞ s |
-| Indra | 9  / <span class="awk-v">4s</span> |
-| Tenman Daijizai Tenjin | 20  / 25s |
+| Indra | <span class="awk-v">13.5</span>  / <span class="awk-v">4s</span> |
+| Tenman Daijizai Tenjin | <span class="awk-v">30</span>  / 25s |
 | Tenman Radius | <span class="awk-v">6 blocks</span> |
 | Homie Reach | <span class="awk-v">28 blocks</span> |
 | Cloud Called From | <span class="awk-v">36 blocks</span> |
-| Maser | 16  / 20s |
+| Maser | <span class="awk-v">24</span>  / 20s |
 | Homie Health | <span class="awk-v">90</span> |
 | Souls While Out, Stolen First | 1 |
 
-- Awakened, every hit of the cloud deals half again as much (x1.5): the tooltip shows the figures before it.
+- Awakened, every hit of the cloud deals half again as much (x1.5), as the tooltip shows.
 - Awakened, a destroyed cloud's soul comes back after 30 seconds (the text still says 60).
 
 </div>
@@ -169,16 +169,16 @@ The sun holds one soul while it is out, taken from the stolen souls first and fr
 | Damage type | Indirect |
 | Cooldown | <span class="awk-v">2–30 s</span> |
 | Hold | ∞ s |
-| Heavenly Feuer | 7  / <span class="awk-v">3.5s</span> |
-| Heavenly Bonbon | 10  / 12s |
+| Heavenly Feuer | <span class="awk-v">10.5</span>  / <span class="awk-v">3.5s</span> |
+| Heavenly Bonbon | <span class="awk-v">15</span>  / 12s |
 | Heavenly Bonbon Radius | <span class="awk-v">5 blocks</span> |
 | Homie Reach | <span class="awk-v">28 blocks</span> |
-| Heavenly Feuer Blitz | 14  / 15s |
+| Heavenly Feuer Blitz | <span class="awk-v">21</span>  / 15s |
 | User's Hits Burn | 4 s |
 | Homie Health | <span class="awk-v">90</span> |
 | Souls While Out, Stolen First | 1 |
 
-- Awakened, every hit of the sun deals half again as much (x1.5): the tooltip shows the figures before it.
+- Awakened, every hit of the sun deals half again as much (x1.5), as the tooltip shows.
 - Awakened, a destroyed sun's soul comes back after 30 seconds (the text still says 60).
 
 </div>
@@ -221,15 +221,15 @@ The sword holds one soul while it is out, taken from the stolen souls first and 
 | Haki | Imbuing |
 | Cooldown | <span class="awk-v">2–30 s</span> |
 | Hold | ∞ s |
-| Sword Hit | 8 |
-| Ikoku | 10 |
-| Cognac | 12 |
-| Raitei | 12 |
+| Sword Hit | <span class="awk-v">12</span> |
+| Ikoku | <span class="awk-v">15</span> |
+| Cognac | <span class="awk-v">18</span> |
+| Raitei | <span class="awk-v">18</span> |
 | Special Hit Every | <span class="awk-v">3 s</span> |
 | Homie Health | <span class="awk-v">60</span> |
 | Souls While Out, Stolen First | 1 |
 
-- Awakened, the flying sword's hits and every special hit, held or flying, deal half again as much (x1.5): the tooltip shows the figures before it.
+- Awakened, the flying sword's hits and every special hit, held or flying, deal half again as much (x1.5), as the tooltip shows.
 - Awakened, a destroyed sword's soul comes back after 30 seconds (the text still says 60).
 
 </div>
@@ -265,11 +265,11 @@ Using it again splits her and the three come back, as they do when the time is o
 |---|---|
 | Cooldown | 60 s |
 | Hold | <span class="awk-v">90 s</span> |
-| Burns Around Her | 12  / s |
+| Burns Around Her | <span class="awk-v">18</span>  / s |
 | Burn Radius | <span class="awk-v">4.5 blocks</span> |
 | Homie Health | <span class="awk-v">150</span> |
 
-- Awakened, she lasts up to 90 seconds (the text still says 60), and her burns deal half again as much (x1.5): the tooltip shows the figure before it.
+- Awakened, she lasts up to 90 seconds (the text still says 60), and her burns deal half again as much (x1.5), as the tooltip shows.
 - Awakened, if she is destroyed the souls of the three come back after 30 seconds (the text still says 60).
 
 </div>
@@ -304,7 +304,7 @@ The stolen souls are burnt first and the user's own only when they have no stole
 | Souls Burnt at Most | <span class="awk-v">8</span> |
 | Lasts | 30 s |
 
-- Awakened, each use burns one more soul up to 8 (the text still says 5, and the message at the limit still says "5 souls").
+- Awakened, each use burns one more soul up to 8 (the description says 8; the message at the limit still says "5 souls").
 
 </div>
 
@@ -372,9 +372,9 @@ It holds one soul while it stands, stolen ones first, and stands until it is des
 | Tree Homie Health | <span class="awk-v">60</span> |
 | Rock Homie Health | <span class="awk-v">90</span> |
 | Flower Homie Health | <span class="awk-v">30</span> |
-| Homie Blow | 3  / 2s |
+| Homie Blow | <span class="awk-v">4.5</span>  / 2s |
 
-- Awakened, a homie's blow deals half again as much (4.5, x1.5): the tooltip shows the figure before it.
+- Awakened, a homie's blow deals half again as much (4.5, x1.5), as the tooltip shows.
 - Awakened, a destroyed homie's soul comes back after 30 seconds.
 
 </div>
@@ -409,7 +409,6 @@ Awakened. The user gives a soul to all the land around her. Flowers, grass, tree
 | Homies Fighting | 20 |
 | Giant Tree's Branch | 6 |
 
-- The branch really deals 6. The in-game tooltip reads 15 for it.
 - **The cast.** 2 s, arms raised, while a ring of souls is drawn in from 7 blocks around. Pressing again during the cast does nothing. A cast cut short wakes nothing and gives a share of the cooldown. It costs no soul.
 - **The land.** A circle with a radius of 32 blocks around the spot where the user stood, reaching 12 blocks over and under it. It stays there: it does not follow the user. Water, ground more than 12 blocks higher or lower, and builds (villages and other structures) are left alone.
 - **The wave.** Over 6 s, from the middle out, the land wakes: every small flower becomes a living flower with a face (its petals keep their colour), grass and ferns become grass with blinking eyes, tall grass and large ferns become tall grass with eyes.

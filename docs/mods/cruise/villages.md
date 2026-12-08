@@ -280,7 +280,7 @@ Pirates and bandits do not appear in the middle of a village.
 **Modified humans are feared** (since 0.9.0; turned away in 0.7.0 and 0.8.0). A player of [Race Race no Mi](../race-race-no-mi/index.md)'s modified humans, who feel nothing, is dealt with, but coldly:
 
 - **Merchants** trade with them: everything costs them **25 % more** (x1.25) and what they sell fetches **25 % less** (x0.75). The price says why: "They fear you".
-- **Reputation**: every gain counts for **half** (losses in full), crewmates' shares too, and they never rise past **Friend** (299 points at most) in any village: never Hero.
+- **Reputation**: every gain counts for **half** (losses in full), and so does their share of their crewmates' good deeds, whether they are online or not, and they never rise past **Friend** (299 points at most) in any village: never Hero.
 - **The one at the village's head** talks to them, and his town hall serves them, but a village never passes under their flag [by trust](village-flags.md#by-trust), nor goes from fear to trust for them: it may fear them, it never trusts them. By fear it can.
 - **The Bounty Clerk** signs them up once the town counts them as **Liked**, where anyone else must be a Friend.
 - The inn, the warehouse and the bank are open to them as to anyone.

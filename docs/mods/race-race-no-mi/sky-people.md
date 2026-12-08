@@ -137,7 +137,7 @@ In the abilities tree: Axe Slash and Impact first, then Sky Leap, then each sub-
 
 ### Sky people and the Art of Weather { #art-of-weather }
 
-Since 1.0.0, a sky person who fights in the base mod's **Art of Weather** style (a weather wizard) deals **x1.25 damage** with three dial techniques: [Impact](#impact), [Breath Gale](#breath-gale) and both blends of [Dial Blend](#dial-blend). It stacks with the dial carried. Axe Slash is not raised, though Impact's tooltip speaks of "dial techniques". Breath Gale's range and push stay as they are.
+Since 1.0.0, a sky person who fights in the base mod's **Art of Weather** style (a weather wizard) deals **x1.25 damage** with four dial techniques: [Axe Slash](#axe-slash), [Impact](#impact), [Breath Gale](#breath-gale) and both blends of [Dial Blend](#dial-blend). It stacks with the dial carried. Breath Gale's range and push stay as they are.
 
 ### Axe Slash { #axe-slash }
 
@@ -151,6 +151,7 @@ The user swings the air of an Axe Dial out in one blade that flies dead straight
 | Damage | 8 |
 | Range | 24 blocks (line) |
 | With an Axe Dial | damage +25 % (+40 % for a Skypiean) |
+| With the [Art of Weather](#art-of-weather) | damage x1.25 (10) |
 
 ### Impact { #impact }
 
