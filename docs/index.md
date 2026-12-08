@@ -2,8 +2,7 @@
 
 Player wikis and developer documentation for Inovactio's Minecraft mods. All of them are addons for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod), on **Minecraft 1.20.1** with **Forge**.
 
-<!-- TO-FILL after the releases: the date. -->
-!!! tip "New on TO-FILL"
+!!! tip "New on 2026-12-08"
     Race Race no Mi 1.0.0, out of the beta (six new races, the Rokushiki and Fish-Man Karate taught by masters, NPCs of every race), Missing Missing no Mi 9.1.0, Sky Island 1.1.0, Impel Down 0.2.0, Cruise Cruise no Mi 0.9.0, InoFruits 4.0.1 and AkumaLib 7.1.0. See [what's new](whats-new.md#2026-12).
 
 <div class="grid cards" markdown>

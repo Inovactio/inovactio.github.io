@@ -4,8 +4,7 @@ Every Race Race no Mi release for Minecraft 1.20.1, newest first, as published o
 
 ## 1.0.0 { #v1-0-0 }
 
-<!-- TO-FILL after the release: date and file link -->
-<small>Released TO-FILL · [Download](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/all)</small>
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/10137600)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Every race is in: the Race Race no Mi leaves the beta.</strong> Six new races join the creator book: the <strong>Half Giant</strong>, the

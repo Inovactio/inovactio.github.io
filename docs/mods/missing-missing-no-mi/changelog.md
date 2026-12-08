@@ -4,8 +4,7 @@ Every Missing Missing no Mi release for Minecraft 1.20.1, newest first, as publi
 
 ## 9.1.0 { #v9-1-0 }
 
-<!-- TO-FILL after the release: date and file link -->
-<small>Released TO-FILL · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all)</small>
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10137857)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>12 more awakenings, and Logia lands.</strong> Ami, Choki, Kama, Mori, Gasha, Fuwa, Numa, Pasa, Ame, Shiro, Juku and Soru

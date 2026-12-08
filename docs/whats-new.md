@@ -9,9 +9,7 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
-## TO-FILL: AkumaLib 7.1.0, Race Race no Mi 1.0.0, Missing Missing no Mi 9.1.0, Sky Island 1.1.0, Impel Down 0.2.0, Cruise Cruise no Mi 0.9.0, InoFruits 4.0.1 { #2026-12 }
-
-<!-- TO-FILL after the releases: the date in the heading. -->
+## 2026-12-08: AkumaLib 7.1.0, Race Race no Mi 1.0.0, Missing Missing no Mi 9.1.0, Sky Island 1.1.0, Impel Down 0.2.0, Cruise Cruise no Mi 0.9.0, InoFruits 4.0.1 { #2026-12 }
 
 AkumaLib's network protocol is now 26: update the server and every player together, a 7.0.0 game cannot join a 7.1.0 server. Race Race no Mi 1.0.0, Missing Missing no Mi 9.1.0, Sky Island 1.1.0 and Impel Down 0.2.0 need AkumaLib 7.1.0; Cruise Cruise no Mi 0.9.0 and InoFruits 4.0.1 run on it as they are.
 

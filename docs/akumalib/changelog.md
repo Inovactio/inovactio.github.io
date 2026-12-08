@@ -4,8 +4,7 @@ Every AkumaLib release for Minecraft 1.20.1, newest first, as published on [Curs
 
 ## 7.1.0 { #v7-1-0 }
 
-<!-- TO-FILL after the release: date and file link -->
-<small>Released TO-FILL · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all)</small>
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/10137430)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>NPCs with a Devil Fruit you can read and want to beat, smoother transformations, and the shared pieces of Race Race
@@ -129,8 +128,7 @@ it as they are.</p>
 
 ## 7.0.0 { #v7-0-0 }
 
-<!-- TO-FILL after the release: date and file link -->
-<small>Released TO-FILL · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all)</small>
+<small>Released 2026-12-06 · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/9972608)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Coloured forms, fitted fins and capes, names over big bodies, and the shared pieces of Missing Missing no Mi 9.0.0's
