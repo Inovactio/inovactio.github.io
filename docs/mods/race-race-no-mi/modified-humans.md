@@ -67,6 +67,27 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the fiv
 </div>
 <!-- /bodies -->
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Modified Human beside a villager, in game](ingame/body-modified-human.webp){ loading=lazy }
+      <figcaption>Modified Human</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Modified Human race](ingame/book-modified-human.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Modified Human](ingame/sheet-modified-human.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## The hidden modified human { #hidden-modified-human }
 
 *Since 0.5.0.* A Human who finds out late, as Sanji: the body was changed, the heart was not.

@@ -338,6 +338,55 @@ Chew's three spat techniques have no node in the tree: no player can buy them. F
 | ![](abilities/mizu-shuryudan.png){ .fruit-icon } **Mizu Shuryudan** | five bubbles spat one after the other hang in the air as water mines, dart at an enemy who comes near and burst on them | 12 s | 2.8 a bubble; each waits up to 20 s and hunts within 8 blocks |
 | ![](abilities/mizu-taiho.png){ .fruit-icon } **Mizu Taiho** | the user swells with water drawn in (1.5 s), then spits one great ball that goes through bodies and bursts on the block it hits, breaking blocks under Ability Griefing | 17 s | 20; up to about 60 blocks |
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Buraikan](animations/karate-buraikan.webp){ loading=lazy }
+      <figcaption>Buraikan</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kachiage Haisoku](animations/karate-kachiage-haisoku.webp){ loading=lazy }
+      <figcaption>Kachiage Haisoku</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kairyu Ipponzeoi](animations/karate-kairyu-ipponzeoi.webp){ loading=lazy }
+      <figcaption>Kairyu Ipponzeoi</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Samegawara Seiken](animations/karate-samegawara-seiken.webp){ loading=lazy }
+      <figcaption>Samegawara Seiken</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Samehada Shotei](animations/karate-samehada-shotei.webp){ loading=lazy }
+      <figcaption>Samehada Shotei</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Senmaigawara Seiken](animations/karate-senmaigawara-seiken.webp){ loading=lazy }
+      <figcaption>Senmaigawara Seiken</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Uchimizu](animations/karate-uchimizu.webp){ loading=lazy }
+      <figcaption>Uchimizu</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Uzushio Ipponzeoi](animations/karate-uzushio-ipponzeoi.webp){ loading=lazy }
+      <figcaption>Uzushio Ipponzeoi</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Yabusame](animations/karate-yabusame.webp){ loading=lazy }
+      <figcaption>Yabusame</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Yarinami](animations/karate-yarinami.webp){ loading=lazy }
+      <figcaption>Yarinami</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 ## NPCs { #npcs }
 
 - **Fishman, merfolk and Wotan NPCs** fight with the base mod's ten techniques of the art: Uchimizu, Kachiage Haisoku, Samehada Shotei, Karakusagawara Seiken, Pack of Sharks, Yarinami, Mizu Osu, Mizu Shuryudan, Mizu Taiho and Shark on Tooth. Two Fish Engine is left out.

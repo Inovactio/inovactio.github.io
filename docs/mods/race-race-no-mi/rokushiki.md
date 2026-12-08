@@ -264,6 +264,35 @@ The user thrusts one finger into the nearest enemy in front of them, again and a
 
 Shares its cooldown with Shigan.
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Rankyaku](animations/rokushiki-rankyaku.webp){ loading=lazy }
+      <figcaption>Rankyaku</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Rankyaku Ran](animations/rokushiki-rankyaku-ran.webp){ loading=lazy }
+      <figcaption>Rankyaku Ran</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Shigan Ōren](animations/rokushiki-shigan-oren.webp){ loading=lazy }
+      <figcaption>Shigan Ōren</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Soru](animations/rokushiki-soru.webp){ loading=lazy }
+      <figcaption>Soru</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Tekkai Gō](animations/rokushiki-tekkai-go.webp){ loading=lazy }
+      <figcaption>Tekkai Gō</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 ## The instructor in a fight { #instructor-fight }
 
 An art's teacher fights with his art's own techniques: the Rokushiki Instructor does not attack first, but struck, he turns on whoever struck him and uses:

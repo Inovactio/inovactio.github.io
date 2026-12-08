@@ -111,6 +111,51 @@ Since 0.4.0 the Wotan is a race of its own in the character creator, no longer a
 
 </div>
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Wotan Garfish beside a villager, in game](ingame/body-wotan-wotan-garfish.webp){ loading=lazy }
+      <figcaption>Wotan Garfish</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Hammerhead beside a villager, in game](ingame/body-wotan-wotan-hammerhead.webp){ loading=lazy }
+      <figcaption>Wotan Hammerhead</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Octopus beside a villager, in game](ingame/body-wotan-wotan-octopus.webp){ loading=lazy }
+      <figcaption>Wotan Octopus</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Pufferfish beside a villager, in game](ingame/body-wotan-wotan-pufferfish.webp){ loading=lazy }
+      <figcaption>Wotan Pufferfish</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Ray beside a villager, in game](ingame/body-wotan-wotan-ray.webp){ loading=lazy }
+      <figcaption>Wotan Ray</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Sawshark beside a villager, in game](ingame/body-wotan-wotan-sawshark.webp){ loading=lazy }
+      <figcaption>Wotan Sawshark</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Whale Shark beside a villager, in game](ingame/body-wotan-wotan-whale-shark.webp){ loading=lazy }
+      <figcaption>Wotan Whale Shark</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Wotan race](ingame/book-wotan.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Wotan](ingame/sheet-wotan.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Seven species { #species }
 
 Each Wotan is of one fish: he wears that fishman's features and skin colour (on a giant's shoulders), and holds [Fishman Body](fishmen.md#fishman-body) and his fish's own passive, the same as the fishman of that species. All seven are at the Wotan's size, 3.5: the Whale Shark Wotan is not bigger than the others, but he has the whale shark's broad chest.

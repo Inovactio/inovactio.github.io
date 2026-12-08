@@ -37,6 +37,11 @@ Other races work with an item or a body rather than a style: the Oni with a blun
 
 *Since 1.0.0.* The character creator (AkumaLib's book) shows **stat lines** beside each race's preview: the key figures of the race's passives, the same lines and figures as their tooltips, in green. A sub-race's page adds its own passives' lines under its race's. A page holds 1 to 4 lines; the Cyborg, whose body is made of parts, has none. A description or a line too long for the page ends on "...", and the whole text shows in a tooltip while the mouse is over it.
 
+<figure markdown="span">
+  ![The creator book on the Fishman race](ingame/book-fishman.webp){ loading=lazy }
+  <figcaption>The Fishmen in the creator book, their stat lines in green</figcaption>
+</figure>
+
 A node that asks a number of uses of other techniques shows each count on its tooltip, read again at every drawing, in green once reached. None of Race Race no Mi's nodes asks one now: Rokuogan opens once the six Rokushiki are bought ([Rokushiki](rokushiki.md)). The six's uses are still counted, and the race sheet shows them.
 
 ## The race sheet { #race-sheet }
@@ -47,6 +52,11 @@ A node that asks a number of uses of other techniques shows each count on its to
 - **Right page**: the **lineage traits**, by birth or grafted by the Nomi Nomi no Mi of [Missing Missing no Mi](other-mods.md#missing), and the **arts known** (Rokushiki, Fish-Man Karate), how each was learnt ("by birth", or "mark from an instructor"), and each counted technique's uses (the Rokushiki's six). The page turns when it runs past the book.
 
 It is read from AkumaLib's shared lists, so another addon's race shows there too.
+
+<figure markdown="span">
+  ![The race sheet of a Fishman](ingame/sheet-fishman.webp){ loading=lazy }
+  <figcaption>A fishman's race sheet</figcaption>
+</figure>
 
 ## Gauges on the HUD { #hud }
 

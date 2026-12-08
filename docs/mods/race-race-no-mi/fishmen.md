@@ -69,6 +69,51 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the sev
 
 Each sub-race has its own face in the character creator's book (the base mod's three too, since 0.4.0); they are shown in the table below.
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Fishman Garfish beside a villager, in game](ingame/body-fishman-fishman-garfish.webp){ loading=lazy }
+      <figcaption>Fishman Garfish</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Hammerhead beside a villager, in game](ingame/body-fishman-fishman-hammerhead.webp){ loading=lazy }
+      <figcaption>Fishman Hammerhead</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Octopus beside a villager, in game](ingame/body-fishman-fishman-octopus.webp){ loading=lazy }
+      <figcaption>Fishman Octopus</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Pufferfish beside a villager, in game](ingame/body-fishman-fishman-pufferfish.webp){ loading=lazy }
+      <figcaption>Fishman Pufferfish</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Ray beside a villager, in game](ingame/body-fishman-fishman-ray.webp){ loading=lazy }
+      <figcaption>Fishman Ray</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Sawshark beside a villager, in game](ingame/body-fishman-fishman-sawshark.webp){ loading=lazy }
+      <figcaption>Fishman Sawshark</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Whale Shark beside a villager, in game](ingame/body-fishman-fishman-whale-shark.webp){ loading=lazy }
+      <figcaption>Fishman Whale Shark</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Fishman race](ingame/book-fishman.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Fishman](ingame/sheet-fishman.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Their look
 
 A fishman player wears their sub-race's features over their own skin, and the skin-coloured parts of that skin (not the hair, eyes, mouth or clothes) take the sub-race's colour, in first person too:

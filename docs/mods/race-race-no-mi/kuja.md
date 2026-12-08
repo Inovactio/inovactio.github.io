@@ -23,6 +23,27 @@ tags:
 
 *Since 1.0.0.* The Kuja is a main race of the character creator, open to every player, man or woman. Only the base mod's NPCs keep it to women (see [NPC Kuja](#npcs)). A Kuja has a man's size and body and counts as a human for the base mod, but does not hold the humans' Human Will: Kuja Blood takes its place.
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Kuja beside a villager, in game](ingame/body-kuja.webp){ loading=lazy }
+      <figcaption>Kuja</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Kuja race](ingame/book-kuja.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Kuja](ingame/sheet-kuja.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## The snake { #the-snake }
 
 A Kuja wears a living snake over the body. A player **earns it with Serpent Call**, the first technique of the branch: until it is taken, no snake is worn. A Kuja who already held one of the other four techniques from an older world is given Serpent Call for free, within a second. The base mod's Kuja NPCs always wear theirs, and so does a body grafted with the [Kuja Lineage](#kuja-lineage). Leaving the race takes the snake off.
@@ -208,6 +229,31 @@ With a bow in either hand (the Snake Bow or any other), the user looses five arr
 - **Without a bow** in hand it is refused with "A bow is needed in hand".
 - **With Serpent Call's serpent out**, the volley goes for the serpent's prey: the body it holds, or else the enemy nearest it within 6 blocks. Three arrows fly at the prey and one at each of its two nearest neighbours within 6 blocks of it (the prey again when there are none). These arrows fly straight, without falling, and turn after their mark for up to 3 s. And the serpent bites the prey as Serpent Strike does, with its force: at once if it holds it, else it darts at it (not when it is busy elsewhere). With no prey, the fan as usual.
 - **NPCs** use it, with no bow needed, when their target is 4 to 20 blocks away.
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Kuja Volley](animations/kuja-kuja-volley.webp){ loading=lazy }
+      <figcaption>Kuja Volley</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Serpent Bind](animations/kuja-serpent-bind.webp){ loading=lazy }
+      <figcaption>Serpent Bind</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Serpent Strike](animations/kuja-serpent-strike.webp){ loading=lazy }
+      <figcaption>Serpent Strike</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Snake Bow](animations/kuja-snake-bow.webp){ loading=lazy }
+      <figcaption>Snake Bow</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 ## NPC Kuja { #npcs }
 

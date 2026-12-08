@@ -67,6 +67,31 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons pick the Ancient Giant
 
 A giant is the player's own body at four times the size: reach, blows, health, strides and techniques all grow with it, through [AkumaLib](../../akumalib/index.md)'s size system. He steps over relief up to about a quarter of his height. Server owners can take the giants out of the character creator ([configuration](configuration.md)).
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Ancient Giant beside a villager, in game](ingame/body-giant-ancient-giant.webp){ loading=lazy }
+      <figcaption>Ancient Giant</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Elbaf Giant beside a villager, in game](ingame/body-giant-elbaf-giant.webp){ loading=lazy }
+      <figcaption>Elbaf Giant</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Giant race](ingame/book-giant.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Giant](ingame/sheet-giant.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## The two peoples { #sub-races }
 
 The character creator offers the giants in two peoples. Both are giants: they keep the postures, the terrain rules, the hands and the techniques below. A player who was a giant before the peoples existed has none, and stays a giant of size 4.
@@ -282,3 +307,37 @@ After Oars's epithet. The user sinks their hands into the ground and hauls it to
 | Cooldown | 14 s |
 | Damage | 24, the strongest giant technique (x1.25 as a Swordsman: 30) |
 | Range | 12 blocks (a wide line) |
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Boulder Throw](animations/giant-boulder-throw.webp){ loading=lazy }
+      <figcaption>Boulder Throw</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Continent Puller](animations/giant-continent-puller.webp){ loading=lazy }
+      <figcaption>Continent Puller</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Elbaf Charge](animations/giant-elbaf-charge.webp){ loading=lazy }
+      <figcaption>Elbaf Charge</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Hakoku](animations/giant-hakoku.webp){ loading=lazy }
+      <figcaption>Hakoku</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Roar of Elbaf](animations/giant-roar-of-elbaf.webp){ loading=lazy }
+      <figcaption>Roar of Elbaf</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Stomp](animations/giant-stomp.webp){ loading=lazy }
+      <figcaption>Stomp</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+

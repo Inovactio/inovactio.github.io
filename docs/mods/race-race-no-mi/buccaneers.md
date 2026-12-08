@@ -66,6 +66,35 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the thr
 </div>
 <!-- /bodies -->
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Broad Buccaneer beside a villager, in game](ingame/body-buccaneer-broad-buccaneer.webp){ loading=lazy }
+      <figcaption>Broad Buccaneer</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Great Buccaneer beside a villager, in game](ingame/body-buccaneer-great-buccaneer.webp){ loading=lazy }
+      <figcaption>Great Buccaneer</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Stout Buccaneer beside a villager, in game](ingame/body-buccaneer-stout-buccaneer.webp){ loading=lazy }
+      <figcaption>Stout Buccaneer</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Buccaneer race](ingame/book-buccaneer.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Buccaneer](ingame/sheet-buccaneer.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Three busts { #busts }
 
 In the character creator a Buccaneer picks one of three busts. They change the look only: the same size, the same passive, the same techniques. Each has its own face in the creator's book.

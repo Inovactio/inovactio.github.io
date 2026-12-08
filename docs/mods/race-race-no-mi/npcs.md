@@ -32,6 +32,11 @@ Race Race no Mi's races are not only the players': the base mod's NPCs are born 
 - **A Half Giant** draws its size on the creator's slider, as a player could pick it (size 2 to 3, by steps of 0.125), then a smaller one while its body would not fit where it stands.
 - **The base mod's fishmen**: the base mod makes some of its pirate grunts, brutes and snipers fishmen. They keep that, unless their group is a crew of another race.
 
+<figure markdown="span">
+  ![Pirate grunts of eight races](ingame/npc-row.webp){ loading=lazy }
+  <figcaption>Pirate grunts born of a race: a fishman, a mink, a Skypiean, an Oni, a Lunarian, a Kuja, a Three-Eye and a Tontatta</figcaption>
+</figure>
+
 ### Kuja women among the pirates { #kuja }
 
 *Since 1.0.0.* The Kuja are women only among the NPCs: **0.25 % of all pirates**, never a man. AkumaLib makes 20 % of the pirates women, so a pirate woman is a Kuja one time in 80 (1.25 %). A Kuja NPC always wears her snake. More on the [Kuja](kuja.md) page.
@@ -140,6 +145,11 @@ A modified human NPC (Impel Down's prisoners, for one) wears a **Raid Suit** of 
 
 - Talk to him as to the base mod's trainers: he offers his art's trial to a player who may begin it, and takes it back once done. Any teacher of the art takes back a trial under way. A player who knows an art may teach it too, with no belly.
 - **Struck, he fights back with his art.** The instructor: Soru (a dash), Shigan and Rokuogan within 2.5 blocks, Tekkai and Kami-E as guards within 3, Tekkai Gō once hard pressed, Rankyaku at 3 to 16 blocks, Rankyaku Ran at 3 to 20, Shigan Ōren within 3; never Geppo nor Kamisori, steps in the air. The master: the ten Fish-Man Karate techniques [above](#fishman-karate), and the six Race Race no Mi adds (Senmaigawara, Samegawara, Kairyu and Uzushio within 3 blocks, Yabusame at 4 to 14, Buraikan at 4 to 24), the born's own included.
+
+<figure markdown="span">
+  ![The Rokushiki Instructor and the Fishman Karate Master](ingame/npc-teachers.webp){ loading=lazy }
+  <figcaption>The Rokushiki Instructor (left) and the Fishman Karate Master</figcaption>
+</figure>
 
 ## Other mods' NPCs { #other-mods }
 

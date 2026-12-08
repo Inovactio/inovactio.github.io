@@ -31,6 +31,27 @@ In 3D: drag to turn, scroll or pinch to zoom.
 <div class="model-viewer" data-models="../models/" data-ids="humans"></div>
 <!-- /models -->
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Human beside a villager, in game](ingame/body-human.webp){ loading=lazy }
+      <figcaption>Human</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Human race](ingame/book-human.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Human](ingame/sheet-human.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Human Will { #human-will }
 
 ![](abilities/human-will.png){ .ability-icon } *Passive, humans*

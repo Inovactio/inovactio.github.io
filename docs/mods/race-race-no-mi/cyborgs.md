@@ -53,6 +53,27 @@ In 3D: drag to turn, scroll or pinch to zoom. A full set at each tier (Fire Jaw,
 
 <!-- /models:0 -->
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Cyborg beside a villager, in game](ingame/body-cyborg.webp){ loading=lazy }
+      <figcaption>Cyborg</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Cyborg race](ingame/book-cyborg.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Cyborg](ingame/sheet-cyborg.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## The body { #body }
 
 ![](abilities/body.png){ .ability-icon } *Body, every cyborg*

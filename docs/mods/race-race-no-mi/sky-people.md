@@ -46,6 +46,35 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the thr
 
 <div class="model-viewer" data-models="../models/" data-ids="sky-people"></div>
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Birkan beside a villager, in game](ingame/body-sky-people-birkan.webp){ loading=lazy }
+      <figcaption>Birkan</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Shandia beside a villager, in game](ingame/body-sky-people-shandia.webp){ loading=lazy }
+      <figcaption>Shandia</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Skypiean beside a villager, in game](ingame/body-sky-people-skypiean.webp){ loading=lazy }
+      <figcaption>Skypiean</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Sky People race](ingame/book-sky-people.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Sky People](ingame/sheet-sky-people.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Wings and looks
 
 Each people has its own wings, drawn on the player's own skin:
@@ -261,3 +290,29 @@ The user goes wild for a few seconds: they hit harder and faster, but their guar
 | Damage | +4 |
 | Attack speed | +25 % |
 | Armour | <span class="stat-malus">-4</span> |
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Axe Slash](animations/sky-axe-slash.webp){ loading=lazy }
+      <figcaption>Axe Slash</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Breath Gale](animations/sky-breath-gale.webp){ loading=lazy }
+      <figcaption>Breath Gale</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Divine Stride](animations/sky-divine-stride.webp){ loading=lazy }
+      <figcaption>Divine Stride</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Sky Leap](animations/sky-sky-leap.webp){ loading=lazy }
+      <figcaption>Sky Leap</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+

@@ -96,6 +96,27 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons pick the tail, in the 
 <div class="model-viewer" data-models="../models/" data-ids="tontatta"></div>
 <!-- /models -->
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Tontatta beside a villager, in game](ingame/body-tontatta.webp){ loading=lazy }
+      <figcaption>Tontatta</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Tontatta race](ingame/book-tontatta.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Tontatta](ingame/sheet-tontatta.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Tontatta Strength { #tontatta-strength }
 
 ![](abilities/tontatta-strength.png){ .ability-icon } *Passive, Tontatta*
@@ -269,6 +290,27 @@ The Tontatta warriors' spears: once bought, the user's blows and every Tontatta 
 
 - **Polearms** are the base mod's `mineminenomi:polearms` item tag as it stands (the spear, the pipe, Nonosama's trident and staff, the Clima-Tacts and the named polearms), and any trident (`forge:tools/tridents`, the game's trident).
 - It counts on a hand blow and on Tonta Uppercut, Tonta Barrage, Underfoot Dash, Ant Burden, Tail Hammer, Tonta Whirl, Head Climb and Tontatta Swing.
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Ant Burden](animations/tontatta-ant-burden.webp){ loading=lazy }
+      <figcaption>Ant Burden</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Tonta Barrage](animations/tontatta-tonta-barrage.webp){ loading=lazy }
+      <figcaption>Tonta Barrage</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Tonta Uppercut](animations/tontatta-tonta-uppercut.webp){ loading=lazy }
+      <figcaption>Tonta Uppercut</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 ## What follows the size
 

@@ -95,6 +95,8 @@ One per tower, coiled at its post in the maze of level 2: a rooster's front and 
 
 A boss bar shows while it fights.
 
+[![The Basilisk at its post in the maze of level 2](places/level-2-basilisk.webp)](places/level-2-basilisk.webp){ target="_blank" title="Open the picture full size" }
+
 ## The Manticores
 
 <figure markdown>
@@ -105,6 +107,8 @@ A boss bar shows while it fights.
 **Packs of three** in the corridors of level 2: a lion with a man's face, each with one of four faces. When one finds a foe, the pack around joins in. **Manticore Claw** at close range, **Manticore Pounce** on a foe 4 to 10 blocks away.
 
 **It talks**: when it spots a foe, and now and then while it sits near a player, it rears up and says something over its head — *"Pants! Pants!"*, *"My bounty was 30 million!"*, sixteen lines in all.
+
+[![A Manticore of a pack on level 2](places/level-2-manticore.webp)](places/level-2-manticore.webp){ target="_blank" title="Open the picture full size" }
 
 ## The puzzle scorpions
 
@@ -186,6 +190,11 @@ The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tal
 <div class="mob-gallery" markdown>
 
 <figure markdown>
+[![The Minotaurus at his place on level 4](places/level-4-minotaurus.webp)](places/level-4-minotaurus.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The Minotaurus on level 4</figcaption>
+</figure>
+
+<figure markdown>
 [![The Minorhinoceros at his place in the hall of level 4](places/level-4-minorhinoceros.webp)](places/level-4-minorhinoceros.webp){ target="_blank" title="Open the picture full size" }
 <figcaption>The Minorhinoceros in the hall of level 4</figcaption>
 </figure>
@@ -210,6 +219,8 @@ The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tal
 </figure>
 
 **The Wolf Unit**: six packs of four in the snowed-in forest of level 5, each following its leader. When one finds a foe, the pack joins in. **White Wolf Bite** at close range, **White Wolf Leap** on a foe 3 to 6 blocks away.
+
+[![A pack of white wolves in the snowed-in forest of level 5](places/level-5-white-wolves.webp)](places/level-5-white-wolves.webp){ target="_blank" title="Open the picture full size" }
 
 ## Spawn eggs
 

@@ -22,6 +22,27 @@ tags:
 
 *Since 1.0.0.* A Longleg is a main race of the character creator, at 1.35 times a man's size: reach, blows, health, strides and techniques grow with it, through [AkumaLib](../../akumalib/index.md)'s size system. Only the legs are longer: 22 pixels where a man's are 12, with **knees** that bend (in the techniques' poses, on the ground and in the air), while the head and the body stay a man's, drawn in the player's own skin. A Longleg counts as a human for the base mod (its race checks, and the human price in the abilities tree).
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Longleg beside a villager, in game](ingame/body-longleg.webp){ loading=lazy }
+      <figcaption>Longleg</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Longleg race](ingame/book-longleg.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Longleg](ingame/sheet-longleg.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## In a man's house
 
 A Longleg is too tall for a door 2 blocks high. **Hold sneak** and they hunch to a man's height (1.8 blocks), which fits a 1 x 2 door; their 0.81 blocks of width already go through it. A roof too low for them keeps the hunch on.
@@ -120,6 +141,27 @@ High in the air, the user raises a leg over their head and drops straight down, 
 
 - Lower than 4 blocks, or on the ground, it is refused for a short wait of 0.5 s.
 - Landing in water ends the drop there.
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Great Leap](animations/longleg-great-leap.webp){ loading=lazy }
+      <figcaption>Great Leap</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Long Stride](animations/longleg-long-stride.webp){ loading=lazy }
+      <figcaption>Long Stride</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Low Sweep](animations/longleg-low-sweep.webp){ loading=lazy }
+      <figcaption>Low Sweep</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 ## NPCs { #npcs }
 

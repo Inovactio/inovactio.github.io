@@ -24,6 +24,27 @@ tags:
 
 *Since 1.0.0.* The Three-Eye is a main race of the character creator (named **Three-Eye**), open to every player. A Three-Eye has a man's size and body and counts as a human for the base mod, but does not hold the humans' Human Will: Three-Eye Blood takes its place.
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Three Eye beside a villager, in game](ingame/body-three-eye.webp){ loading=lazy }
+      <figcaption>Three Eye</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Three Eye race](ingame/book-three-eye.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Three Eye](ingame/sheet-three-eye.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## The third eye { #the-third-eye }
 
 The third eye is painted into the skin the body is drawn in, whatever it is: the player's own skin, and over a race's or a form's own skin too, so it stays on a mink's fur or a hybrid's scales. Every player sees it. Players and NPCs of the race wear it, and so does a body grafted with the [Three-Eye Lineage](#three-eye-lineage).
@@ -146,6 +167,27 @@ The third eye awakens, its iris gold: for a while the user dodges the next hits,
 - **Haki**: it pays from the base mod's Haki gauge every tick, with Armament Haki on or not; with the user's own Kenbunshoku Haki: Aura on it costs nothing. The gauge does not rest while it is on. When the gauge runs out, it ends, and is refused until the gauge comes back.
 - It does not grow with the size (`akumalib:size_exempt`).
 - NPCs do not use it.
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Foresight Counter](animations/three-eye-foresight-counter.webp){ loading=lazy }
+      <figcaption>Foresight Counter</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Opening Strike](animations/three-eye-opening-strike.webp){ loading=lazy }
+      <figcaption>Opening Strike</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Third Eye Glare](animations/three-eye-third-eye-glare.webp){ loading=lazy }
+      <figcaption>Third Eye Glare</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 ## NPC Three-Eyes { #npcs }
 

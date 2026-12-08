@@ -119,6 +119,11 @@ Every race has a size, set in the character creator with a slider: a man is 1, a
 
 The techniques of the sky people, the giants and the Wotan, the Oni, the Tontatta, the Lunarians, the Buccaneers, the merfolk, the minks, the Kuja and the Three-Eye, Longarm, Longleg and Snakeneck tribes sit in a branch of their own in the abilities tree, right of the base mod's races. Each one costs Doriki and training points, like the base mod's race techniques. The Half Giants see the giants' first two nodes (Stomp, Giant's Grip), labelled "Giant or Half Giant". A player only sees the techniques of their own race in the tree, and loses them on leaving the race (by the book or by command). The modified humans' techniques come with the Raid Suit they wear, each from its Doriki (500 to 8,000), not from the tree. The cyborgs' techniques come with the parts fitted in their body, not from the tree either.
 
+<figure markdown="span">
+  ![The Oni techniques in the abilities tree](ingame/tree-oni.webp){ loading=lazy }
+  <figcaption>The Oni branch of the abilities tree</figcaption>
+</figure>
+
 **Taught arts**: the [Rokushiki](rokushiki.md), in the base mod's branch, and [Fish-Man Karate](fishman-karate.md) are open to every race once a master has taught them (fishmen and merfolk are born to the karate). Humans cool their Rokushiki 15 % quicker; the races that do not count as humans pay 1.5 times the training points for it.
 
 **By command**, `/ability unlock_group` has a group for each race and sub-race (`racenomi:giant`, `racenomi:wotan`, `racenomi:half_giant`, `racenomi:longarm`, `racenomi:longleg`, `racenomi:snakeneck`...): a race gives its whole kit, a sub-race only its own. A technique given by a command is not taken back by the race check.

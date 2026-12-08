@@ -71,6 +71,51 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the sev
 
 <!-- /models:0 -->
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Mink Bull beside a villager, in game](ingame/body-mink-mink-bull.webp){ loading=lazy }
+      <figcaption>Mink Bull</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Bunny beside a villager, in game](ingame/body-mink-mink-bunny.webp){ loading=lazy }
+      <figcaption>Mink Bunny</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Cat beside a villager, in game](ingame/body-mink-mink-cat.webp){ loading=lazy }
+      <figcaption>Mink Cat</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Dog beside a villager, in game](ingame/body-mink-mink-dog.webp){ loading=lazy }
+      <figcaption>Mink Dog</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Jaguar beside a villager, in game](ingame/body-mink-mink-jaguar.webp){ loading=lazy }
+      <figcaption>Mink Jaguar</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Lion beside a villager, in game](ingame/body-mink-mink-lion.webp){ loading=lazy }
+      <figcaption>Mink Lion</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Polar Bear beside a villager, in game](ingame/body-mink-mink-polar-bear.webp){ loading=lazy }
+      <figcaption>Mink Polar Bear</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Mink race](ingame/book-mink.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Mink](ingame/sheet-mink.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## The seven kinds { #kinds }
 
 | Kind | Size | Passive | Own techniques |
@@ -548,6 +593,31 @@ A short lunge, head down: an electric headbutt on the first enemy met. The longe
 | Paralysis | 2.5 s | |
 | Electro charges | 1 | none |
 | Cooldown | 8 s | 4 s |
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Eleclaw](animations/mink-eleclaw.webp){ loading=lazy }
+      <figcaption>Eleclaw</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Electrical Luna](animations/mink-electrical-luna.webp){ loading=lazy }
+      <figcaption>Electrical Luna</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Electrical Tempesta](animations/mink-electrical-tempesta.webp){ loading=lazy }
+      <figcaption>Electrical Tempesta</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Electro](animations/mink-electro.webp){ loading=lazy }
+      <figcaption>Electro</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 ## Minks from before 0.5.0 { #takeover }
 

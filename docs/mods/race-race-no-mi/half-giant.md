@@ -24,6 +24,27 @@ tags:
 
 The size picked decides how they live: **up to 2.125, in a man's world**; **from 2.25, in a giant's**. The size of a Devil Fruit form does not change it: only the size picked counts.
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Half Giant beside a villager, in game](ingame/body-half-giant.webp){ loading=lazy }
+      <figcaption>Half Giant</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Half Giant race](ingame/book-half-giant.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Half Giant](ingame/sheet-half-giant.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Sizes { #sizes }
 
 | Size | Height x width | World | Hunched | Blocks by zones |

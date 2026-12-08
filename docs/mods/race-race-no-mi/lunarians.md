@@ -38,6 +38,27 @@ In 3D: drag to turn, scroll or pinch to zoom.
 <div class="model-viewer" data-models="../models/" data-ids="lunarians"></div>
 <!-- /models -->
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Lunarian beside a villager, in game](ingame/body-lunarian.webp){ loading=lazy }
+      <figcaption>Lunarian</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Lunarian race](ingame/book-lunarian.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Lunarian](ingame/sheet-lunarian.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## The flame
 
 The flame on a Lunarian's back is **lit** or **out**. It starts **out** at every login and in every new life, and goes out in water. Since 1.0.0 it also goes out for a moment after a fire technique or a heavy blow ([King's way](#doused)). Lunarian Blood holds the figures:
@@ -187,6 +208,27 @@ The flame out, the user rushes straight ahead very fast: the first enemy met is 
 | Cooldown | 8 s |
 | Damage | 10 |
 | Range | 8 blocks (line) |
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Flame Blast](animations/lunarian-flame-blast.webp){ loading=lazy }
+      <figcaption>Flame Blast</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Flaming Blow](animations/lunarian-flaming-blow.webp){ loading=lazy }
+      <figcaption>Flaming Blow</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wing Gust](animations/lunarian-wing-gust.webp){ loading=lazy }
+      <figcaption>Wing Gust</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 ## What follows the size
 

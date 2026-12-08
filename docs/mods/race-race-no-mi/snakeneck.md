@@ -22,6 +22,27 @@ tags:
 
 *Since 1.0.0.* A Snakeneck is a main race of the character creator, at 1.1 times a man's size: reach, blows, health and techniques grow with it, through [AkumaLib](../../akumalib/index.md)'s size system. Between the shoulders and the head stands a **long neck**, a head and a half long, that **bends at three joints**: it sways, coils and whips in the techniques' poses. To fit it in the body's height, the head, body, arms and legs are drawn at 0.8 of a man's, in the player's own skin. A Snakeneck counts as a human for the base mod (its race checks, and the human price in the abilities tree).
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Snakeneck beside a villager, in game](ingame/body-snakeneck.webp){ loading=lazy }
+      <figcaption>Snakeneck</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Snakeneck race](ingame/book-snakeneck.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Snakeneck](ingame/sheet-snakeneck.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## In a man's house
 
 A Snakeneck is a little too tall for a door 2 blocks high. **Hold sneak** and they hunch to a man's height (1.8 blocks), which fits a 1 x 2 door. A roof too low for them keeps the hunch on.
@@ -117,6 +138,31 @@ For a few seconds the user is ready to sway their long neck aside, in an S that 
 | Duration | 3 s (3.75 s as a Brawler or a Sniper), or until a blow is dodged |
 
 - A melee blow is a swing of a hand or a weapon, a player's or a creature's. Shots, areas and the base mod's techniques still hit.
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Long Headbutt](animations/snakeneck-long-headbutt.webp){ loading=lazy }
+      <figcaption>Long Headbutt</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Neck Coil](animations/snakeneck-neck-coil.webp){ loading=lazy }
+      <figcaption>Neck Coil</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Neck Sway](animations/snakeneck-neck-sway.webp){ loading=lazy }
+      <figcaption>Neck Sway</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Neck Whip](animations/snakeneck-neck-whip.webp){ loading=lazy }
+      <figcaption>Neck Whip</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 ## NPCs { #npcs }
 

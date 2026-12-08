@@ -54,6 +54,31 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the two
 </div>
 <!-- /bodies -->
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Great Merfolk beside a villager, in game](ingame/body-merfolk-great-merfolk.webp){ loading=lazy }
+      <figcaption>Great Merfolk</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mermaid beside a villager, in game](ingame/body-merfolk-mermaid.webp){ loading=lazy }
+      <figcaption>Mermaid</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Merfolk race](ingame/book-merfolk.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Merfolk](ingame/sheet-merfolk.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## The tail { #tail }
 
 The tail comes out when a merfolk swims off the bottom of the water, or under it. Their legs shrink up into the hips as it grows, with a burst of bubbles, and it waves faster as they swim. Standing in a shallow, the legs stay. Back on land the tail goes the same way, drops falling from the hips. Leggings and boots are hidden while the tail is out.

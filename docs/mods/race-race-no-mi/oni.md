@@ -81,6 +81,27 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons pick the horns' shape,
 <div class="model-viewer" data-models="../models/" data-ids="oni"></div>
 <!-- /models -->
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Oni beside a villager, in game](ingame/body-oni.webp){ loading=lazy }
+      <figcaption>Oni</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Oni race](ingame/book-oni.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Oni](ingame/sheet-oni.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## In a man's house
 
 An Oni is too wide and too tall for a door a block wide. **Hold sneak** and they hunch, with narrow shoulders: 0.625 wide since 1.0.0 (0.98 before) and a man's height (1.8 blocks, 1.91 at the top of the slider), which fits a 1 x 2 door and goes down the middle of an open door as a man does. A roof too low for them keeps the hunch on. The crawl is the game's own, with the same narrow shoulders; with [Auto-Crawl](giants.md#auto-crawl) OFF in Options > Controls, an Oni steps up to 1 block aside to stand or hunch rather than crawl, and crawls only while holding Sneak.
@@ -242,6 +263,31 @@ The user strikes the ground: everything around them is hit and thrown up. From t
 | Cooldown | 16 s |
 | Damage | 8 |
 | Range | 4 blocks around |
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Demon Leap](animations/oni-demon-leap.webp){ loading=lazy }
+      <figcaption>Demon Leap</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Demon Quake](animations/oni-demon-quake.webp){ loading=lazy }
+      <figcaption>Demon Quake</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Shock Fist](animations/oni-shock-fist.webp){ loading=lazy }
+      <figcaption>Shock Fist</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Thunder Club](animations/oni-thunder-club.webp){ loading=lazy }
+      <figcaption>Thunder Club</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 ## The mood gauge { #gauge }
 

@@ -24,6 +24,27 @@ tags:
 
 There is no hunch: the body is a man's and goes through a man's door.
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Longarm beside a villager, in game](ingame/body-longarm.webp){ loading=lazy }
+      <figcaption>Longarm</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Longarm race](ingame/book-longarm.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Longarm](ingame/sheet-longarm.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Longarm Blood { #longarm-blood }
 
 ![](abilities/longarm-blood.png){ .ability-icon } *Passive, Longarm Tribe*
@@ -135,6 +156,31 @@ The user swings a long arm flat all the way round, turning on the spot: every en
 | Cooldown | 16 s |
 | Damage | 8 (10 as a Brawler) |
 | Range | 5 blocks around |
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Arm Vault](animations/longarm-arm-vault.webp){ loading=lazy }
+      <figcaption>Arm Vault</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Long Grab](animations/longarm-long-grab.webp){ loading=lazy }
+      <figcaption>Long Grab</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Reaching Fist](animations/longarm-reaching-fist.webp){ loading=lazy }
+      <figcaption>Reaching Fist</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wide Sweep](animations/longarm-wide-sweep.webp){ loading=lazy }
+      <figcaption>Wide Sweep</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 ## NPCs { #npcs }
 
