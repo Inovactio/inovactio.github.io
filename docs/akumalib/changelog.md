@@ -101,7 +101,9 @@ it as they are.</p>
 <li><code>baseModFixes</code>: <code>fixClimaTactTag</code> and <code>fixLateServerTechniques</code> (both true).</li>
 <li><strong><code>/akumalib art grant &lt;player&gt; &lt;art&gt;</code></strong> and <strong><code>/akumalib art revoke &lt;player&gt; &lt;art&gt;</code></strong> (operators) give or take an
   art's mark without the trial.</li>
-<li>Data lists <code>akumalib:npc_wind_up</code> and <code>akumalib:npc_no_wind_up</code> force or spare an NPC technique's wind-up; the share
+<li>Data lists <code>akumalib:npc_wind_up</code> and <code>akumalib:npc_no_wind_up</code> force or spare an NPC technique's wind-up, and
+  <code>akumalib:npc_no_gap</code> spares an ability the gap between an NPC's techniques (a take-off that the technique from the
+  air follows at once: Missing's Float, then Vise); the share
   of women is the data pack <code>npc_kinds</code>, by faction.</li>
 <li>A server whose <code>akumalib-server.toml</code> still holds a mount size of 2.0 keeps it until the value is changed or the file
   deleted.</li>

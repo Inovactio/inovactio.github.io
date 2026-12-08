@@ -97,7 +97,7 @@ Turns the user's hands into giant scissors. Punches cut the enemy, blocks up to 
 | Hold | ∞ s |
 | Punch Damage | <span class="awk-v">9</span> |
 
-- The punches get the awakened +50% too: 9 instead of 6. It is set as the scissors come out: if the fruit is awakened while they are out, put them away and out again.
+- The punches get the awakened +50% too: 9 instead of 6.
 - The hands cut up to diamond's tier (obsidian, diamond ore), never an unbreakable block.
 
 </div>
