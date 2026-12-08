@@ -59,7 +59,7 @@ The X alone only gets you within about 4 blocks, since one pixel of the map is 4
 
 ## The chest
 
-Anyone can open the chest, or break it. The first player to open it gets the "Treasure found" message and the **X Marks the Spot** advancement (and **Legendary Treasure** for a legendary map), plus the grade's Merchant XP if they practise the Merchant trade.
+Anyone can open the chest, or break it. With **Lootr** installed (since 0.9.0) it stays a plain chest all the same, not one with loot for each player: one chest a map, shared by whoever comes. The first player to open it gets the "Treasure found" message and the **X Marks the Spot** advancement (and **Legendary Treasure** for a legendary map), plus the grade's Merchant XP if they practise the Merchant trade.
 
 | | Rumor | Old | Legendary |
 |---|---|---|---|

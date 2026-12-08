@@ -23,6 +23,51 @@ It is the mod's single decision on the question — `FactionHelper.isEnemyFactio
 ??? note "There is no shared predicate constant here, and there should not be"
     `TargetPredicate.DEFAULT_AREA_CHECK` **is** `new TargetPredicate().testEnemyFaction()`, and with only that flag set its `test` runs `getEnemyFactions` and nothing else — both read off the base mod's bytecode in AwakenAwakenNoMi#444, where twelve files had rebuilt the predicate by hand. Pass the base mod's own constant to `TargetHelper.getEntitiesInArea`; a library constant beside it would be a third spelling of one object.
 
+## `MistakenEnemies`
+
+The base mod spares the bodies of one side, and cancels their blows on one another even when an NPC is set on one of its own. A power that turns friends against each other for a while (a forced disguise) declares a rule, once, at mod construction:
+
+```java
+MistakenEnemies.register((attacker, target) -> MyDisguises.takenForAnEnemy(attacker, target));
+```
+
+A rule only adds an enmity, in `FactionHelper.isEnemyFactions` itself: NPCs then choose the target by themselves and their blows land. It is asked very often: read a map, and never call `isEnemy` from it.
+
+## `FactionRules`
+
+An addon's whole set of sides, when it also needs friends (#903): one rule per addon, answering `true` (enemies, the blow lands), `false` (friends, the blow is cancelled) or `null` (no say, the base mod's factions decide). The library's one mixin on `FactionHelper.isEnemyFactions` asks them, so an addon needs no mixin of its own on that method:
+
+```java
+FactionRules.register(new ResourceLocation("mymod", "guards"), (attacker, target) -> {
+    if (MyGuards.fighting(attacker, target)) return true;
+    if (MyGuards.spares(attacker, target)) return false;
+    return null;
+});
+```
+
+- **Enmity wins**: when one rule says enemies and another friends, they are enemies (the maintainer's choice). Within an addon, its one rule answers in its own order.
+- Registering an id again replaces its rule. `MistakenEnemies` rules are asked too, as enmities.
+- Same contract as above: asked for nearly every pair, on both sides; read a field or a map, never ask `isEnemyFactions`.
+
+## `StrikeMarks`
+
+"This player has struck one of ours", for a guard's rule of targets (#903). The library listens to every blow, finds the player behind it (`striker`: himself, the master of his pet or summon, a few owners deep, never a machine's fake player) and keeps the game time of his last blow per addon and per key, in his data kept through death:
+
+```java
+// once: a blow at one of the town's people marks the striker in that town
+StrikeMarks.watch(TOWNS, StrikeMarks.Phase.LANDED, (player, struck) -> struck instanceof Townsman man ? man.town() : null);
+
+// a guard's rule of targets: the addon decides how long a mark lasts
+boolean struck = StrikeMarks.last(player, TOWNS, town) >= 0;
+```
+
+| Phase | Event | Marks |
+|---|---|---|
+| `TRIED` | `LivingAttackEvent`, first of all, cancelled blows too | every blow tried: a Marine's blow the base mod cancels as friendly fire still marks him |
+| `LANDED` | `LivingHurtEvent`, last of all | only a blow dealt: a blow refused makes no enemy |
+
+`mark(player, id, key)` marks a deed that is no blow (a theft); `forget(player, id, key)` and `clear(player, id)` wipe. Server side only.
+
 ## `firstInLine`
 
 The nearest living entity in a line in front of the user, found by the ability's own `RangeComponent`:
@@ -117,6 +162,7 @@ The angle is **half** the opening: `45` is a 90 degree fan. A target standing ex
 
 - `AkumaAim.canStrike(user, other, core)`: a blow may land. Not himself, not a dead or invulnerable body, not a player in creative or watching, not a player he cannot hurt (PvP off, same team), an enemy by faction, and a place where the ability may be used.
 - `AkumaAim.mayFight(user, other, core)`: the same, and not a stand of armour, and not another player's animal unless its master is there and may be fought. Use it for whatever an ability holds, throws, burns, marks or pulls, and for area sweeps: the faction test calls a player's cat an enemy where no player fights another.
+- `AkumaAim.isAlly(user, other)`: one of his side, for what an ability shields, heals or spares (#1147): a player he is not an enemy of, his own tamed animal, a mob allied to him or serving him (`Masters`). Never himself nor a dead body. It is not the opposite of `mayFight`: an armour stand is neither.
 
 The sweeps (`ahead`, `alongLook`, `around`, `within`, `groundUnder`) are measured from the body, not from the eyes, and ask `mayFight`.
 

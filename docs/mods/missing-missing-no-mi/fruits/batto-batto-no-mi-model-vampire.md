@@ -109,6 +109,8 @@ Transforms the user into a winged vampire with fangs and claws, which can fly an
 
 Transforms the user into a giant bat, fast in the air
 
+- The bat is drawn after Minecraft's new bat (the 1.20.3 look), in its own colours: near-black bordeaux fur, wine wings with red bones, red eyes and two white fangs.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 1 s |

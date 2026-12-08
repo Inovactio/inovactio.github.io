@@ -360,8 +360,11 @@ nav:
       - mods/race-race-no-mi/index.md
       - Sky People: mods/race-race-no-mi/sky-people.md
       - Fishmen: mods/race-race-no-mi/fishmen.md
+      - Fish-Man Karate: mods/race-race-no-mi/fishman-karate.md
       - Humans: mods/race-race-no-mi/humans.md
+      - Rokushiki: mods/race-race-no-mi/rokushiki.md
       - Giants: mods/race-race-no-mi/giants.md
+      - Half Giant: mods/race-race-no-mi/half-giant.md
       - Wotan: mods/race-race-no-mi/wotan.md
       - Oni: mods/race-race-no-mi/oni.md
       - Tontatta: mods/race-race-no-mi/tontatta.md
@@ -371,6 +374,14 @@ nav:
       - Modified Humans: mods/race-race-no-mi/modified-humans.md
       - Minks: mods/race-race-no-mi/minks.md
       - Cyborgs: mods/race-race-no-mi/cyborgs.md
+      - Kuja: mods/race-race-no-mi/kuja.md
+      - Three-Eye Tribe: mods/race-race-no-mi/three-eye.md
+      - Longarm Tribe: mods/race-race-no-mi/longarm.md
+      - Longleg Tribe: mods/race-race-no-mi/longleg.md
+      - Snakeneck Tribe: mods/race-race-no-mi/snakeneck.md
+      - NPCs: mods/race-race-no-mi/npcs.md
+      - Race and style: mods/race-race-no-mi/race-and-style.md
+      - With other mods: mods/race-race-no-mi/other-mods.md
       - All techniques: mods/race-race-no-mi/all-techniques.md
       - Configuration: mods/race-race-no-mi/configuration.md
       - Changelog: mods/race-race-no-mi/changelog.md
@@ -384,6 +395,7 @@ nav:
       - Weatheria: mods/sky-island/weatheria.md
       - Wildlife: mods/sky-island/wildlife.md
       - Dials: mods/sky-island/dials.md
+      - Clothes: mods/sky-island/clothes.md
       - Blocks: mods/sky-island/blocks.md
       - Advancements: mods/sky-island/advancements.md
       - Configuration: mods/sky-island/configuration.md
@@ -397,6 +409,8 @@ nav:
       - The prisoners: mods/impel-down/prisoners.md
       - Keys, lifts and desks: mods/impel-down/keys.md
       - Jailed: mods/impel-down/jailed.md
+      - Bounty and titles: mods/impel-down/renown.md
+      - The Devil Fruit vault: mods/impel-down/the-vault.md
       - Blocks and items: mods/impel-down/blocks-and-items.md
       - Advancements: mods/impel-down/advancements.md
       - Configuration: mods/impel-down/configuration.md
@@ -423,6 +437,7 @@ nav:
       - Around the islands:
           - Villages: mods/cruise/villages.md
           - Towns: mods/cruise/towns.md
+          - Clothes: mods/cruise/clothes.md
           - A village under your flag: mods/cruise/village-flags.md
           - Village events: mods/cruise/village-events.md
           - Merchants and contracts: mods/cruise/merchants-and-contracts.md
@@ -474,6 +489,9 @@ nav:
           - Devil Fruits: akumalib/utilities/devil-fruits.md
           - Devil Fruits on NPCs: akumalib/utilities/npc-fruits.md
           - SMILEs: akumalib/utilities/smiles.md
+          - Second fruits: akumalib/utilities/second-fruits.md
+          - Taught arts: akumalib/utilities/taught-arts.md
+          - Form transformations: akumalib/utilities/morph-transitions.md
           - Races by data pack: akumalib/utilities/races-by-datapack.md
           - Prisons: akumalib/utilities/prisons.md
       - Ability base classes:
@@ -481,6 +499,7 @@ nav:
           - Zones: akumalib/ability-base-classes/zones.md
           - Spreading blocks: akumalib/ability-base-classes/spreading-blocks.md
           - Terrain: akumalib/ability-base-classes/terrain.md
+          - Logia terrain: akumalib/ability-base-classes/logia-terrain.md
           - Passives: akumalib/ability-base-classes/passives.md
           - Movement: akumalib/ability-base-classes/movement.md
           - Baton and spear techniques: akumalib/ability-base-classes/weapon-techniques.md
@@ -527,6 +546,8 @@ nav:
           - Torn ground: akumalib/entities/torn-ground.md
           - NPC looks: akumalib/entities/npc-looks.md
           - NPC clothes: akumalib/entities/npc-armour.md
+          - NPC names: akumalib/entities/npc-names.md
+          - Dragon Number Thirteen: akumalib/entities/dragon-thirteen.md
       - Professions:
           - akumalib/professions/index.md
           - Levels and XP: akumalib/professions/levels-and-xp.md
@@ -555,6 +576,7 @@ nav:
           - Blocks: akumalib/utilities/blocks.md
           - Lines: akumalib/utilities/lines.md
           - Shared particles: akumalib/utilities/particles.md
+          - Form tints: akumalib/utilities/form-tints.md
           - Tooltips: akumalib/utilities/tooltips.md
           - Screens: akumalib/utilities/screens.md
       - Fixes to the base mod: akumalib/utilities/base-mod-fixes.md

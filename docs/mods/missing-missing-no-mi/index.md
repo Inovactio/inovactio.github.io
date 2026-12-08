@@ -17,7 +17,7 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **9.0.0** |
+| Version documented | **9.1.0** |
 | Mod id | `inomissing` |
 | Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [9.0.0](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/9973115) · [changelog](changelog.md) |
 
@@ -38,6 +38,8 @@ Nothing here replaces or rebalances the base mod, and a fruit Mine Mine no Mi ha
 With the base mod's **Enable Awakenings** server option on (off by default), an awakened fruit gets more out of its kit. As a rule its Devil Fruit techniques hit half again as hard (AkumaLib's `awakenedDamage`, x1.5); each fruit page shows the awakened figures. Many fruits also get **awakening techniques** of their own, or base techniques and forms that grow stronger. The Zoans get an awakened look, with smoke and one exaggerated trait.
 
 On a fruit page, the **Normal / Awakened** switch under the title shows the values of the awakened fruit and its awakening techniques. The choice is kept from page to page. The [all abilities](all-abilities.md) table lists what the awakening changes in its **When awakened** column.
+
+**Logia lands** (since 9.1.0): four Logia awakenings, [Daishinrin](fruits/mori-mori-no-mi.md#daishinrin), [Dai Numachi](fruits/numa-numa-no-mi.md#numa-great-swamp), [Syrup Land](fruits/ame-ame-no-mi.md#syrup-flood) and [Paper Land](fruits/pasa-pasa-no-mi.md#paper-land), turn the land round the user into forest, swamp, candy or paper, in three tiers, relief and trees included. By default the land stays for good: AkumaLib's `logiaAwakeningTerrain` in `akumalib-server.toml` can make it come back at the end (`TEMPORARY`) or refuse the technique (`OFF`), for every fruit or one fruit at a time (`logiaAwakeningTerrainFruits`; see [Awakenings](../../akumalib/core-concepts/awakenings.md)). Each land has its radius in `inomissing-server.toml`: `moriForestRadius` (64), `numaSwampRadius`, `ameFloodRadius` and `pasaLandRadius` (24 each), from 8 to 64 blocks.
 
 ## NPCs with these fruits
 
@@ -64,7 +66,7 @@ Mine Mine no Mi's **captains, notorious NPCs and troops** can draw every fruit o
 | Minecraft | 1.20.1 |
 | Forge | 47.4.2 or later (an older Forge crashes when a chest is opened) |
 | [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | 0.11.6 |
-| [AkumaLib](../../akumalib/index.md) | **7.0.0 or later** |
+| [AkumaLib](../../akumalib/index.md) | **7.1.0 or later** |
 
 ## Getting started
 

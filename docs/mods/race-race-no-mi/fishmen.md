@@ -9,19 +9,20 @@ tags:
   - pufferfish
   - hammerhead
   - swim
+  - fishman-karate
 ---
 
 # Fishmen
 
 ![](abilities/fishman-body.png){ .mod-icon }
 
-The base mod's fishmen and their three sub-races, **Saw-shark**, **Ray** and **Garfish**, made whole, and four more since 0.4.0: **Octopus**, **Whale Shark**, **Pufferfish** and **Hammerhead**. Each has a body of its own on the player, its skin colour, and a passive for every fishman plus one per sub-race. They replace the base mod's Fishman Passive Bonuses. The [Wotan](wotan.md), half giant, comes in the same seven species.
+The base mod's fishmen and their three sub-races, **Saw-shark**, **Ray** and **Garfish**, made whole, and four more since 0.4.0: **Octopus**, **Whale Shark**, **Pufferfish** and **Hammerhead**. Each has a body of its own on the player, its skin colour, and a passive for every fishman plus one per sub-race. They replace the base mod's Fishman Passive Bonuses. Every fishman is born to [Fish-Man Karate](fishman-karate.md): its whole tree at a fishman's price, with no master nor trial. The [Wotan](wotan.md), half giant, comes in the same seven species.
 
 | | |
 |---|---|
 | **Size** | 1.25, about 2.25 blocks high (slider about 0.94 to 1.56); the Whale Shark 1.5, about 2.7 blocks |
 | **Passives** | Fishman Body, and one per sub-race |
-| **Techniques** | none added by this mod |
+| **Techniques** | born to [Fish-Man Karate](fishman-karate.md): 13 techniques to buy, 6 of them reserved to those born to it; a 14th, [Shark on Tooth](fishman-karate.md#shark-on-tooth), for the Saw-shark |
 
 <div class="mob-gallery" markdown>
 
@@ -68,6 +69,51 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the sev
 
 Each sub-race has its own face in the character creator's book (the base mod's three too, since 0.4.0); they are shown in the table below.
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Fishman Garfish beside a villager, in game](ingame/body-fishman-fishman-garfish.webp){ loading=lazy }
+      <figcaption>Fishman Garfish</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Hammerhead beside a villager, in game](ingame/body-fishman-fishman-hammerhead.webp){ loading=lazy }
+      <figcaption>Fishman Hammerhead</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Octopus beside a villager, in game](ingame/body-fishman-fishman-octopus.webp){ loading=lazy }
+      <figcaption>Fishman Octopus</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Pufferfish beside a villager, in game](ingame/body-fishman-fishman-pufferfish.webp){ loading=lazy }
+      <figcaption>Fishman Pufferfish</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Ray beside a villager, in game](ingame/body-fishman-fishman-ray.webp){ loading=lazy }
+      <figcaption>Fishman Ray</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Sawshark beside a villager, in game](ingame/body-fishman-fishman-sawshark.webp){ loading=lazy }
+      <figcaption>Fishman Sawshark</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Fishman Whale Shark beside a villager, in game](ingame/body-fishman-fishman-whale-shark.webp){ loading=lazy }
+      <figcaption>Fishman Whale Shark</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Fishman race](ingame/book-fishman.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Fishman](ingame/sheet-fishman.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Their look
 
 A fishman player wears their sub-race's features over their own skin, and the skin-coloured parts of that skin (not the hair, eyes, mouth or clothes) take the sub-race's colour, in first person too:
@@ -99,7 +145,9 @@ The features take the skin colour picked in the character creator, if any. A sli
 | ![](abilities/pufferfish-body.png){ .fruit-icon } [Pufferfish Body](#pufferfish-body) | Pufferfish | a close attacker takes 2 damage, poisoned one time in four |
 | ![](abilities/hammerhead-body.png){ .fruit-icon } [Hammerhead Body](#hammerhead-body) | Hammerhead | +2 damage, blows push 50 % further |
 
-Each sub-race's page in the character creator shows Fishman Body first, then its own passive. A fishman with no sub-race holds Fishman Body alone. The base mod's fishman NPCs (Arlong, Kuroobi, Chew...) carry their sub-race's passive too.
+Each sub-race's page in the character creator shows Fishman Body first, then its own passive. A fishman with no sub-race holds Fishman Body alone. The base mod's fishman NPCs (Arlong, Kuroobi, Chew...) carry their sub-race's passive too, and every fishman NPC fights with the base mod's techniques of [Fish-Man Karate](fishman-karate.md#npcs).
+
+The base mod's challenge fishmen keep their own colours: Race Race no Mi tints no skin on Arlong, Kuroobi and Chew ([Challenge NPCs](npcs.md#challenges)).
 
 ### Fishman Body { #fishman-body }
 
@@ -190,3 +238,14 @@ The user's blows hit harder and throw the target further back.
 |---|---|
 | Damage | +2 |
 | Knockback | +50 %, for blows struck by hand or with a held weapon |
+
+## Fish-Man Karate { #fishman-karate }
+
+Since 1.0.0 Fish-Man Karate is an art other races must learn from a master; a fishman of any sub-race is **born to it**. In the abilities tree, a fishman:
+
+- buys every technique of the art at its own price, the other races paying 1.5 times the points;
+- gets the whole **water bonus** (x2 for Uchimizu, Kachiage Haisoku and Senmaigawara Seiken, x2.5 for Karakusagawara Seiken), where a taught student gets half;
+- alone with the merfolk (and a Wotan once taught) may buy the **reserved** techniques: Pack of Sharks, Yarinami, Yabusame, Kairyu Ipponzeoi, Uzushio Ipponzeoi and Buraikan;
+- may buy **Two Fish Engine** (the merfolk may not), and, a Saw-shark, **Shark on Tooth**, Arlong's spinning bite, which the base mod gave to NPCs only.
+
+Every technique, its price and figures: [Fish-Man Karate](fishman-karate.md).

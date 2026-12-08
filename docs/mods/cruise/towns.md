@@ -127,10 +127,10 @@ Each land has its own names for them; the one at the town's head says them.
 | **Manor** | manor | villa | manor house | estate house | lord's hall |
 | **Garden** | garden | oasis garden | winter garden | shade garden | walled garden |
 
-- **The nobles** live there: noblemen, noblewomen, old noblemen and young noblewomen, dressed as the floating restaurant's noble guests. A noble who dies is followed by another noble.
+- **The nobles** live there: noblemen, noblewomen, old noblemen and young noblewomen, dressed as the floating restaurant's noble guests (since 0.9.0 in [clothes they wear as items](villages.md#their-clothes), alike in every land). A noble who dies is followed by another noble.
 - **They have their likes.** A Marine is welcome. A pirate with **any bounty at all** gets only a wary word and they step away from him, where the other townspeople wait for a bounty of 100 000 Belly. Anyone the town fears gets the same.
 - **The town hall** says it: the window of the one at the town's head has a line on its nobles and where they live.
-- **Their orders** (since 0.6.0). Up to **2 nobles** at a time have the exclamation mark. Each wants **one Superb dish** of the Cook or **one outfit** sewn by a Tailor, and pays **2 to 2.5 times** what it is worth, the best paid errands of all, with the Cook's or the Tailor's XP. See [Errands](villages.md#errands).
+- **Their orders** (since 0.6.0). Up to **2 nobles** at a time have the exclamation mark. Each wants **one Superb dish** of the Cook or **one outfit** sewn by a Tailor (since 0.9.0, of the [people's clothes](villages.md#their-clothes) only the nobles' own pieces, never a villager's), and pays **2 to 2.5 times** what it is worth, the best paid errands of all, with the Cook's or the Tailor's XP. See [Errands](villages.md#errands).
 - **A noble town is dearer.** Every merchant of a town with a noble quarter buys and sells **25 % dearer**.
 - **The Antiquarian**, a merchant found nowhere else, keeps the manor's library. He buys only Fine and Superb dishes and harvests, dearer than anyone, and sells rarities of the trades: see [Merchants and contracts](merchants-and-contracts.md#the-antiquarian).
 
@@ -138,13 +138,7 @@ Each land has its own names for them; the one at the town's head says them.
 
 Guards live at the barracks and keep the town. Each is as strong as one of Mine Mine no Mi's brutes, and carries one of Mine Mine no Mi's plain weapons. Like everyone in a town, each has a name. No monster spawns within a town; the guards deal with those that walk in, and go round a wall to one they only hear.
 
-| Land | How its guards dress |
-|---|---|
-| Plains | a grey coat and a peaked cap |
-| Desert | a collar of gold and a corselet of scales |
-| Snowy plains | a green coat and a white fur cap |
-| Savanna | hide and grass |
-| Taiga | a crested helmet and a purple cape |
+**Their dress** (since 0.9.0): every guard wears the Guard Helmet, the Guard Tunic, Trousers and Tall Boots as [items](villages.md#their-clothes), in one of his land's six sets of colours; a player cannot dye the helmet and the tunic. Before 0.9.0 each land had its own: a grey coat and a peaked cap in the plains, a gold collar and scale corselet in the desert, a green coat and fur cap in the snow, hide and grass in the savanna, a crested helmet and purple cape in the taiga.
 
 **Their round.** One of them is always on his round of the gates, by the lanes, by day and by night, while the others stand at their posts. They take it in turns, a quarter of a day each.
 
@@ -195,7 +189,7 @@ A town that is closed to you closes your stall for as long. The detail is on [th
 
 ## The inn
 
-The Innkeeper stands behind the counter, dressed as his land dresses. Speak to him and take a room for the night.
+The Innkeeper stands behind the counter, in his waistcoat in his land's colours. Speak to him and take a room for the night.
 
 | | |
 |---|---|
@@ -212,7 +206,7 @@ The Innkeeper stands behind the counter, dressed as his land dresses. Speak to h
 
 ## The warehouse
 
-The Storekeeper stands by his table, dressed as his land dresses. Speak to him to see the town's **orders in bulk**.
+The Storekeeper stands by his table, in his waistcoat in his land's colours. Speak to him to see the town's **orders in bulk**.
 
 | | The notice board | The warehouse |
 |---|---|---|
@@ -306,7 +300,7 @@ Since 0.6.0 every new town hides a **smuggler's cellar** under its tavern, open 
 
 ## The bounty office
 
-Since 0.6.0 every new town has a **Bounty Clerk** by its notice board, where a civilian becomes a Bounty Hunter: see [Becoming a Bounty Hunter](villages.md#becoming-a-bounty-hunter).
+Since 0.6.0 every new town has a **Bounty Clerk** by its notice board, where a civilian becomes a Bounty Hunter: see [Becoming a Bounty Hunter](villages.md#becoming-a-bounty-hunter). He signs up a civilian with no bounty whom the town counts as a **Friend**; since 0.9.0 a [modified human](villages.md#the-people) only needs to be **Liked**.
 
 ## Plots for sale
 

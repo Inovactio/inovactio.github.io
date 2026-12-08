@@ -8,6 +8,7 @@ tags:
   - jet dial
   - vision dial
   - photo
+  - dial mastery
 ---
 
 # Dials
@@ -30,6 +31,22 @@ Five are **used in your hand**: right-click to use one, and it is gone. Sneak an
 | **Vision Dial** | used | **A photo** of the place: see [the Vision Photo](#the-vision-photo) below. |
 
 A used dial has a short rest (half a second) before the next.
+
+## In the hands of the sky people
+
+Since 1.1.0, with [Race Race no Mi](../race-race-no-mi/sky-people.md#dials) installed, **its sky people master three of these dials** as they master the base mod's: the **Jet**, **Ball** and **Water Dials** are stronger in their hands and ready again sooner. A Birkan, a Shandia or a Wingless Birkan has **+25 %**, a Skypiean **+40 %**. Like the race's other dial bonuses it grows with height, from Y 128 to Y 256, up to **+37.5 %** and **+60 %**, and **in Skypiea it is always full**.
+
+| Dial | Anyone else | Sky people (ground) | Skypiean (ground) | Sky people (Skypiea) | Skypiean (Skypiea) |
+|---|---|---|---|---|---|
+| **Jet Dial**: how hard it throws you | x1 | x1.25 | x1.4 | x1.375 | x1.6 |
+| **Ball Dial**: how long the cloud holds | 5 s | 6.25 s | 7 s | 6.9 s | 8 s |
+| **Water Dial**: the jet's reach | 6 blocks | 7.5 blocks | 8.4 blocks | 8.25 blocks | 9.6 blocks |
+| **Water Dial**: its push | x1 | x1.25 | x1.4 | x1.375 | x1.6 |
+| **Rest** before the next of these three | 0.5 s | 0.4 s | 0.3 s | 0.3 s | 0.2 s |
+
+- The Water Dial puts out fire all along its longer jet.
+- A player with a Sky People lineage grafted on another race gets part of the common bonus, as for the base mod's dials.
+- The other five dials have no strength to grow. Without Race Race no Mi, or for any other race (Mine Mine no Mi's own Skypiean included), the three dials are as above.
 
 ## Where to find them
 

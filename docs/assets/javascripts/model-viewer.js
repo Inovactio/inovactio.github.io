@@ -21,6 +21,11 @@
  * A face is [ox, oy, oz, ux, uy, uz, vx, vy, vz, tu, tv, tw, th, nx, ny, nz] in Minecraft model space (y down, head
  * towards -z): corners O, O+U, O+U+V, O+V, texture rectangle (tu, tv, tw, th) in texels. The shading matches the
  * static pictures on the page: 0.55 + 0.45 * max(0, n.l).
+ *
+ * A list of many models (a page of clothes): data-list="1" hides the row of model buttons and loads each model only
+ * when it is shown; any element of the page with data-model="<id>" (a link in a table) shows that model in the
+ * viewer that has it, and scrolls to it. An inventory of their icons: <div class="mc-inventory"> of <button class="mc-slot"
+ * data-model="<id>" aria-label="<name>"><img ...></button>, the one clicked marked `selected`.
  */
 (function () {
   const VERTEX = `
@@ -241,10 +246,16 @@
     }
 
     function show(i) {
+      if (!models[i]) {
+        load(i).then(function () { show(i); });
+        return;
+      }
       animal = i; variant = 0; pose = 0;
       picks = models[i].poses[0].pick ? models[i].poses[0].pick.map(o => o === null ? 0 : o) : [];
       highlight(bar, i);
       data = models[i];
+      // a list has no model buttons: its name says which piece is shown
+      if (root.dataset.list) bar.textContent = data.name;
       canvas.setAttribute('aria-label', data.name + ', a 3D model you can turn');
       rows(); upload();
     }
@@ -310,14 +321,42 @@
 
     // the models are small (a few kilobytes each): load them all, then name the buttons after them
     // An id may name a sub-folder ("forms/kuma-kuma-walk-point"): a model's textures sit beside its file.
-    Promise.all(ids.map(id => fetch(base + id + '.json').then(r => r.json()))).then(function (loaded) {
-      loaded.forEach(function (m, i) { m.folder = base + ids[i].replace(/[^/]*$/, ''); });
-      models = loaded;
+    function load(i) {
+      return fetch(base + ids[i] + '.json').then(r => r.json()).then(function (m) {
+        m.folder = base + ids[i].replace(/[^/]*$/, '');
+        models[i] = m;
+      });
+    }
+    root.showModel = function (id) {
+      const i = ids.indexOf(id);
+      if (i >= 0) show(i);
+      return i >= 0;
+    };
+    if (root.dataset.list) {
+      models = ids.map(() => null);
+      show(0);
+      requestAnimationFrame(draw);
+      return;
+    }
+    Promise.all(ids.map((id, i) => load(i))).then(function () {
       models.forEach(function (m, i) { bar.append(button(m.name, function () { show(i); })); });
       show(0);
       requestAnimationFrame(draw);
     });
   }
+
+  // a link with data-model="<id>": that model in the viewer of the page that has it
+  document.addEventListener('click', function (e) {
+    const link = e.target.closest && e.target.closest('[data-model]');
+    if (!link) return;
+    const viewer = [...document.querySelectorAll('.model-viewer')].find(v => v.showModel && v.dataset.ids.split(/\s+/).includes(link.dataset.model));
+    if (!viewer) return;
+    e.preventDefault();
+    // a slot of an inventory of clothes stays marked as the one shown
+    link.parentElement.querySelectorAll('[data-model]').forEach(x => x.classList.toggle('selected', x === link));
+    viewer.showModel(link.dataset.model);
+    viewer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
 
   function init() {
     document.querySelectorAll('.model-viewer').forEach(function (root) {

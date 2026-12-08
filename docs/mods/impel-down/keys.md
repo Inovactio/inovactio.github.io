@@ -8,19 +8,21 @@ tags:
   - lift
   - elevator
   - control desk
+  - vault key
 ---
 
 # Keys, lifts and desks
 
 ![The cell keys of levels 0 to 6, the Master Key and the Lift Key](items/keys.png){ .pixelated }
 
-Three kinds of keys, all taken from the guards. **A key works only in the prison it was taken in, and only until that prison [mends](the-tower.md#the-tower-mends-itself)**: after that, *"The locks were changed since this key was taken"*. A key from another prison says so, and one from the creative tab opens nothing.
+Four kinds of keys, all taken from the guards. **A key works only in the prison it was taken in, and only until that prison [mends](the-tower.md#the-tower-mends-itself)**: after that, *"The locks were changed since this key was taken"*. A key from another prison says so, and one from the creative tab opens nothing.
 
 | Key | What it opens | Who carries it |
 |---|---|---|
 | ![](items/cell_key_1.png){ .item-icon } **Cell Key**, one per level | the cell doors and giants' grilles of its own level | each head jailer, always; now and then a jailer (more often on level 0) |
 | ![](items/master_key.png){ .item-icon } **Master Key** | the control desk of level 0 | the chief of the guard, always |
 | ![](items/lift_key.png){ .item-icon } **Lift Key** | the staff lift | the chief of the guard and the warden, always; a head jailer, one time in four |
+| ![](items/vault_key.png){ .item-icon } **Vault Key** | the door of [the Devil Fruit vault](the-vault.md) under level 6 | the warden, always |
 
 ## Cell keys
 
@@ -38,8 +40,11 @@ The **control desk** stands in the surveillance room of level 0. Use it with the
 
 The guards' **staff lift** runs in a shaft from level 6 to level 0, with a cabin on every level behind a tall iron grille, the **Lift Gate**.
 
-- The Lift Key opens the whole grille; it shuts by itself a few seconds after the last one through. From inside the cabin it opens by hand.
-- In the cabin, use the **Lift Desk** with the Lift Key in hand, and pick a level. The screen fades to black, chains rattle, and **everyone in the cabin** comes along.
+Since 0.2.0 the cabin is of **riveted iron**: wall plates, a tread-plate floor, posts at the corners and beside the gate, and beams round it and over the gate (the **Lift Wall**, **Lift Floor**, **Lift Post** and **Lift Beam** blocks, laid by the tower only).
+
+- The Lift Key opens the whole grille; it shuts by itself, the whole grille at once, a few seconds after the last one through, but never on someone standing in it. From inside the cabin it opens by hand.
+- In the cabin, use the **Lift Desk** with the Lift Key in hand, and pick a level on the parchment board. **The gate shuts**, the cabin grinds off, the screen of **every rider** fades to black with a light shake, chains rattle, and **everyone in the cabin** comes along: the players, and the **prisoners they freed** standing in the cabin with them, who then make for the gate from where they arrive.
+- **One ride at a time** from a desk: a second ride asked before the first has left is refused.
 - **Up to level 0**: always.
 - **Down to a level**: only once you have **killed that level's head jailer** in this tower (*"Beat the head jailer of level N first"*). The tower forgets it when it mends.
 

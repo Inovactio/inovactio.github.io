@@ -12,7 +12,9 @@ Every class here extends a Mine Mine no Mi type and encodes a technique shape th
 | a charged sphere that applies effects to what is inside | `ZoneAbility` | [Zones](zones.md) |
 | a zone that converts the ground and restores it afterwards | `SpreadingBlockAbility` | [Zones](zones.md) |
 | a radial wave converting blocks outward | `BlockWaveAbility` | [Terrain](terrain.md) |
+| an explosion that swells where a beam ends, striking once and carving a crater | `SwellingBlastAbility` | [Terrain](terrain.md) |
 | flooding the surroundings with a block after a charge | `OceanAbility` | [Terrain](terrain.md) |
+| a Logia's land spreading round its user in tiers, kept or given back (a forest, a swamp) | `LogiaTerrainSpread` | [Logia terrain](logia-terrain.md) |
 | a passive granting attribute bonuses under a condition | `ConditionalStatPassiveAbility` | [Passives](passives.md) |
 | a passive aura hitting nearby enemies | `AuraAbility` | [Passives](passives.md) |
 | damage dealt by sprinting into things | `RunningSmashAbility` | [Passives](passives.md) |
@@ -37,7 +39,7 @@ Every class here extends a Mine Mine no Mi type and encodes a technique shape th
 | turning materials into an item | `CraftingAbility` | [Items and blocks](items-and-blocks.md) |
 | firing a transmutation projectile | `TransmutationAbility` | [Items and blocks](items-and-blocks.md) |
 | a state in which hitting blocks does something | `BlockUseAbility` | [Items and blocks](items-and-blocks.md) |
-| an awakened Zoan form, with its smoke | `AwakenZoanAbility` | [Awakened Zoan](awakened-zoan.md) |
+| an awakened Zoan form, with its smoke (automatic for every Zoan form, or hand-made) | `AutoAwakenedForms`, `AwakenSmoke`, `AwakenZoanAbility` | [Awakened Zoan](awakened-zoan.md) |
 
 ## Damage units differ between classes
 

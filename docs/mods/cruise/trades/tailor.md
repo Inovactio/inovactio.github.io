@@ -8,7 +8,7 @@ The Tailor sews Mine Mine no Mi's clothing at the **Sewing Table**: hats, capes,
 |---|---|
 | Workstation | ![](../block-models/sewing-table.png){ .block-mini }**Sewing Table** |
 | How it is made | String, any Wool, Shears on top; 3 planks in the middle; plank, empty, plank at the bottom |
-| Recipes | 103 |
+| Recipes | 145 (103 before 0.9.0) |
 | Levels | 1 to 100; new recipes up to level 50 |
 
 Every recipe asks for a Tailor level and pays Tailor XP: 12 XP at level 1, rising to 110 at level 50.
@@ -25,9 +25,10 @@ Every recipe asks for a Tailor level and pays Tailor XP: 12 XP at level 1, risin
 - **Base-mod items taken from the crafting table**: the Flag (1), the Umbrella (4) and the Medic Bag (8). While the **takeOverBaseRecipes** setting is on (the default), they are made only here; see the takeover on the [Blacksmith](blacksmith.md) page and [Configuration](../configuration.md).
 - **Uniforms and headwear**: pirate and Marine uniforms (3 and 4), the Tricorne (6), Sniper Goggles (10), the Wizard Hat (12), the Plume Hat (15), the Bicorne (18), the Wide Brim Hat (20), the Pirate and Marine Captain Capes (22), the MH5 Gas Mask (24), the CP9 outfit (38), the Vice Admiral outfit (45) and the Fleet Admiral's Hat (50).
 - **The Straw Hat crew**: the Straw Hat (2), Luffy's (7), Zoro's (8), Usopp's (9) and Sanji's (11) outfits, the two Chopper's Hats (26 and 27), the Sogeking Mask (29), Franky's Glasses and Shirt (34) and the Soul King Crown (41).
+- **The people's clothes** (since 0.9.0): 42 pieces the villagers, the keepers, the heads, the arena masters and the nobles of Cruise wear, from level 2 to 10. See [Their clothes](#their-clothes).
 - **Other characters' outfits and accessories**, from level 13 up: pieces for Kuro, Kuroobi, Arlong, Smoker, Mr 1, Mr 3, Mr 5, Crocodile, Kizaru, Law, Senor Pink, Killer, Kuma, Doflamingo and Mihawk, Ace's and Sabo's hats, and more.
 
-The recipes are spread fairly evenly up to level 50 (24 at levels 1–10, 22 at 11–20, 23 at 21–30, 19 at 31–40, 15 at 41–50).
+The recipes go up to level 50: 66 at levels 1–10 (42 of them the people's clothes), 22 at 11–20, 23 at 21–30, 19 at 31–40, 15 at 41–50.
 
 ### Ingredients from the other trades
 
@@ -47,27 +48,69 @@ These are all the Sewing Table's recipes:
 | Bandana | 1 | 12 | 2 × ![](../icons/scrap_of_cloak.png){ .item-icon }Scrap of Cloak, String |
 | Flag | 1 | 12 | 3 × Stick, 4 × any wool |
 | ![](../icons/scrap_of_cloak.png){ .item-icon }Scrap of Cloak ×2 | 1 | 12 | 2 × any wool, String |
+| Boy Cap | 2 | 14 | 2 × White Wool, String |
+| Eyeshade | 2 | 14 | 2 × White Wool, String |
+| Farmer Straw Hat | 2 | 14 | 3 × Wheat, String |
+| Fisherman Cap | 2 | 14 | 2 × White Wool, String |
+| Flat Cap | 2 | 14 | 2 × White Wool, String |
+| Flower Wreath | 2 | 14 | 2 × White Wool, String |
+| Hair Bow | 2 | 14 | 2 × White Wool, String |
+| Headscarf | 2 | 14 | 2 × White Wool, String |
+| Shoes | 2 | 14 | 2 × Leather |
+| Straw Boater | 2 | 14 | 3 × Wheat, String |
 | Straw Hat | 2 | 14 | 6 × ![](../icons/ancient_rice.png){ .item-icon }Ancient Rice, Red Wool, String |
+| Tall Boots | 2 | 14 | 4 × Leather |
+| Work Boots | 2 | 14 | 3 × Leather |
+| Farmer Overalls | 3 | 16 | 3 × White Wool, String |
+| Knee Skirt | 3 | 16 | 3 × White Wool, String |
+| Long Skirt | 3 | 16 | 3 × White Wool, String |
 | Pirate Boots | 3 | 16 | 2 × Leather, any hides |
 | Pirate Pants | 3 | 16 | 4 × Black Wool, String |
 | Pirate Shirt | 3 | 16 | 3 × Red Wool, 2 × White Wool, String |
+| Shorts | 3 | 16 | 3 × White Wool, String |
+| Trousers | 3 | 16 | 3 × White Wool, String |
+| Bounty Clerk Vest | 4 | 18 | 4 × White Wool, String |
+| Cardigan | 4 | 18 | 4 × White Wool, String |
+| Clerk Shirt | 4 | 18 | 4 × White Wool, String |
+| Craftsman Apron | 4 | 18 | 3 × Leather, White Wool, String |
+| Farmer Shirt | 4 | 18 | 4 × White Wool, String |
+| Fisherman Jumper | 4 | 18 | 4 × White Wool, String |
+| Girl Dress | 4 | 18 | 4 × White Wool, String |
+| Innkeeper Waistcoat | 4 | 18 | 4 × White Wool, String |
 | Marine Boots | 4 | 18 | 2 × Leather, Black Dye |
 | Marine Hat | 4 | 18 | 3 × White Wool, Blue Wool |
 | Marine Pants | 4 | 18 | 4 × Blue Wool, String |
 | Marine Shirt | 4 | 18 | 4 × White Wool, Blue Wool, String |
+| Peasant Blouse | 4 | 18 | 4 × White Wool, String |
+| Storekeeper Waistcoat | 4 | 18 | 4 × White Wool, String |
+| Striped Shirt | 4 | 18 | 4 × White Wool, String |
+| Townswoman Blouse | 4 | 18 | 4 × White Wool, String |
 | Umbrella | 4 | 18 | 3 × any wool, 2 × Stick |
 | Tricorne | 6 | 22 | 3 × Black Wool, any hides, Leather, Gold Nugget |
 | Luffy's Pants | 7 | 24 | 4 × Blue Wool, White Wool |
 | Luffy's Sandals | 7 | 24 | 2 × ![](../icons/ancient_rice.png){ .item-icon }Ancient Rice, String |
 | Luffy's Shirt | 7 | 24 | 5 × Red Wool, Gold Nugget |
+| Bonnet | 8 | 26 | 2 × White Wool, String, 2 × Gold Nugget |
+| Bowler Hat | 8 | 26 | 2 × White Wool, String, 2 × Gold Nugget |
+| Breeches | 8 | 26 | 3 × White Wool, String, 2 × Gold Nugget |
+| Feathered Hat | 8 | 26 | 2 × White Wool, String, 2 × Gold Nugget |
+| Gown Skirt | 8 | 26 | 3 × White Wool, String, 2 × Gold Nugget |
 | Medic Bag | 8 | 26 | 2 × String, 5 × Leather, Lapis Lazuli |
+| Top Hat | 8 | 26 | 2 × White Wool, String, 2 × Gold Nugget |
 | Zoro's Boots | 8 | 26 | 2 × Leather, any hides |
 | Zoro's Pants | 8 | 26 | 4 × Black Wool, 2 × Green Wool |
 | Zoro's Shirt | 8 | 26 | 5 × White Wool, String |
 | Usopp's Boots | 9 | 28 | 2 × Leather, any hides, String |
 | Usopp's Overall | 9 | 28 | 5 × Brown Wool, String, Gold Nugget |
 | Usopp's Pants | 9 | 28 | 4 × Brown Wool, String, any hides |
+| Banker Waistcoat | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Frilled Bodice | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Gown Bodice | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Mayor Coat | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Old Noble Coat | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Ringmaster Coat | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
 | Sniper Goggles | 10 | 30 | 2 × any hides, 2 × Glass Pane, Iron Ingot, String |
+| Tailcoat | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
 | Sanji's Pants | 11 | 32 | 4 × Black Wool, String |
 | Sanji's Shirt | 11 | 32 | 4 × Blue Wool, White Wool, String |
 | Sanji's Shoes | 11 | 32 | 2 × Leather, Black Dye, ![](../icons/pure_iron_ore.png){ .item-icon }Pure Iron Ore |
@@ -147,6 +190,59 @@ These are all the Sewing Table's recipes:
 | Doflamingo's Glasses | 47 | 104 | 2 × Glass Pane, Red Dye, 2 × Gold Ingot, 2 × ![](../icons/diamond_fragment.png){ .item-icon }Diamond Fragment |
 | Mihawk's Hat | 48 | 106 | 4 × Black Wool, 2 × Feather, any wings, Gold Ingot, ![](../icons/diamond_fragment.png){ .item-icon }Diamond Fragment |
 | Fleet Admiral's Hat | 50 | 110 | 4 × White Wool, ![](../icons/seagull.png){ .item-icon }Seagull, 2 × Gold Ingot, Diamond, Blue Wool |
+
+## Their clothes { #their-clothes }
+
+Since 0.9.0 the people of Cruise wear their clothes as items: see [Their clothes](../villages.md#their-clothes). The Tailor sews 42 of the 52 pieces, all from White Wool, String, Leather, Wheat and Gold Nuggets; the other 10 (the guards' helmet and tunic, the Bounty Hunters' bandana, hat, vest and coats, the Revolutionaries' cap and coats) are never sewn.
+
+- **Dye them.** A piece comes off the table in its usual colours. It is dyed as leather is, layer by layer, with Mine Mine no Mi's dye recipe: one or two layers a piece (a coat and its trim, a hat and its band).
+- **No armour**: they protect nothing and never wear out.
+- **A noble's order** for an outfit may ask for one of the nobles' own pieces (Top Hat, Tailcoat, Feathered Hat, Gown Bodice, Gown Skirt, Old Noble Coat, Breeches, Bonnet, Frilled Bodice), never for a villager's; Mine Mine no Mi's clothes the Tailor sews stay in its draw. See [the noble quarter](../towns.md#the-noble-quarter).
+
+| Makes | Level | XP | Ingredients |
+|---|---|---|---|
+| Boy Cap | 2 | 14 | 2 × White Wool, String |
+| Eyeshade | 2 | 14 | 2 × White Wool, String |
+| Farmer Straw Hat | 2 | 14 | 3 × Wheat, String |
+| Fisherman Cap | 2 | 14 | 2 × White Wool, String |
+| Flat Cap | 2 | 14 | 2 × White Wool, String |
+| Flower Wreath | 2 | 14 | 2 × White Wool, String |
+| Hair Bow | 2 | 14 | 2 × White Wool, String |
+| Headscarf | 2 | 14 | 2 × White Wool, String |
+| Shoes | 2 | 14 | 2 × Leather |
+| Straw Boater | 2 | 14 | 3 × Wheat, String |
+| Tall Boots | 2 | 14 | 4 × Leather |
+| Work Boots | 2 | 14 | 3 × Leather |
+| Farmer Overalls | 3 | 16 | 3 × White Wool, String |
+| Knee Skirt | 3 | 16 | 3 × White Wool, String |
+| Long Skirt | 3 | 16 | 3 × White Wool, String |
+| Shorts | 3 | 16 | 3 × White Wool, String |
+| Trousers | 3 | 16 | 3 × White Wool, String |
+| Bounty Clerk Vest | 4 | 18 | 4 × White Wool, String |
+| Cardigan | 4 | 18 | 4 × White Wool, String |
+| Clerk Shirt | 4 | 18 | 4 × White Wool, String |
+| Craftsman Apron | 4 | 18 | 3 × Leather, White Wool, String |
+| Farmer Shirt | 4 | 18 | 4 × White Wool, String |
+| Fisherman Jumper | 4 | 18 | 4 × White Wool, String |
+| Girl Dress | 4 | 18 | 4 × White Wool, String |
+| Innkeeper Waistcoat | 4 | 18 | 4 × White Wool, String |
+| Peasant Blouse | 4 | 18 | 4 × White Wool, String |
+| Storekeeper Waistcoat | 4 | 18 | 4 × White Wool, String |
+| Striped Shirt | 4 | 18 | 4 × White Wool, String |
+| Townswoman Blouse | 4 | 18 | 4 × White Wool, String |
+| Bonnet | 8 | 26 | 2 × White Wool, String, 2 × Gold Nugget |
+| Bowler Hat | 8 | 26 | 2 × White Wool, String, 2 × Gold Nugget |
+| Breeches | 8 | 26 | 3 × White Wool, String, 2 × Gold Nugget |
+| Feathered Hat | 8 | 26 | 2 × White Wool, String, 2 × Gold Nugget |
+| Gown Skirt | 8 | 26 | 3 × White Wool, String, 2 × Gold Nugget |
+| Top Hat | 8 | 26 | 2 × White Wool, String, 2 × Gold Nugget |
+| Banker Waistcoat | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Frilled Bodice | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Gown Bodice | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Mayor Coat | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Old Noble Coat | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Ringmaster Coat | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
+| Tailcoat | 10 | 30 | 5 × White Wool, String, 2 × Gold Nugget |
 
 ## Talents
 

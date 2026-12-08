@@ -1,6 +1,6 @@
 # Clothes worn by NPCs
 
-A humanoid NPC wears armour and clothes as a player does: on the player's inner and outer armour models. Class: `api.renderers.NpcArmour` (client).
+A humanoid NPC wears armour and clothes as a player does: on the player's inner and outer armour models. Class: `api.renderers.NpcArmour`: `leaveAlone` may be called from common code (a dedicated server loads the class); `layer` is client only.
 
 ## What AkumaLib does by itself
 
@@ -51,3 +51,38 @@ public MyNpcRenderer(EntityRendererProvider.Context context) {
 ## With generated skins
 
 A [generated skin](npc-looks.md) paints the outfit on the skin's own layers (jacket at 0.25, hair on the hat layer at 0.5). Worn pieces sit above: the inner armour at 0.5 (trousers), the outer at 1.0 (top, boots, head). A worn top covers a painted outfit; hair stays under a worn hat (since #956 the band of `wizard_hat` no longer sinks into it).
+
+## Outfit pieces of your own (dyeable 3D clothes)
+
+An addon's clothes for its NPCs and players: worn 3D pieces, cloth (no armour, never wear out), dyed layer by layer like the base mod's clothes (its `IMultiChannelColorItem`, its `multi_channel_dye` recipe and dye screen). Classes: `api.outfits.OutfitPiece`, `OutfitItem`, `Outfits` (both sides), `api.renderers.OutfitModels` (client).
+
+1. Describe each piece and register it under its name:
+
+    ```java
+    OutfitPiece shirt = new OutfitPiece("skypiean_shirt", ArmorItem.Type.CHESTPLATE, new int[] {0xEDE3C8}, true, false);
+    RegistryObject<OutfitItem> SHIRT = ITEMS.register(shirt.name(), () -> new OutfitItem(MyMod.MODID, shirt));
+    ```
+
+    `defaults` gives one colour per dye layer. `dyeable` false: a uniform; a player cannot dye it, its NPC still shows the colours it was given. `tails` true: a chest piece whose boxes hang on the legs (coat, apron, robe).
+
+2. Textures, 128 x 64 UV space at any resolution (4 texels per pixel is the house rule): `assets/<modid>/textures/models/armor/<name>_<layer>.png`, light greys the dye multiplies, and `<name>.png`, the fixed details drawn untinted on top (optional).
+
+3. The model: a `LayerDefinition` per piece on the humanoid armour parts (`head`, `hat`, `body`, `right_arm`, `left_arm`, `right_leg`, `left_leg`), registered from a client mod-bus listener:
+
+    ```java
+    OutfitModels.registerLayers(event, MyMod.MODID, Map.of("skypiean_shirt", MyOutfitLayers::createShirt));   // RegisterLayerDefinitions
+    OutfitModels.registerColours(event, myOutfitItems);                                                     // RegisterColorHandlersEvent.Item
+    ```
+
+    The icon's tint index i takes dye layer i; a higher index (a fixed-detail layer) stays as drawn.
+
+4. Dress an NPC, server side:
+
+    ```java
+    if (Outfits.once(npc, MyMod.MODID + ":dressed")) {                       // once: a stripped NPC is not dressed again
+        int colour = Outfits.shifted(0xF2A7B8, npc.getRandom(), 0.035F, 0.12F); // a colour set, turned a little
+        Outfits.wear(npc, SHIRT.get(), colour);                                // its empty slot only, never drops
+    }
+    ```
+
+The same pieces are drawn on an NPC (by the layer above) and on a player.

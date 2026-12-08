@@ -126,7 +126,7 @@ if (AkumaStates.silenced(target)) {
 | In a silence | `akumalib:silenced` | the base mod's Silent (Nagi Nagi no Mi) | before anything that works by being heard, of the one who makes the sound and of the one it is for |
 | Soaked | `akumalib:soaked` | the base mod's Wet and Washed (Awa Awa no Mi). A body in water or in bubbles is soaked without any effect. Rain is not counted | `AkumaStates.soaked(entity)`, before keeping up what water washes off: ink, paint |
 | Metal | `akumalib:metal` | the library's `akumalib:metal_body` and `akumalib:gold_body`, laid by a power that makes its user steel or gold | `AkumaStates.metal(entity)`; `AkumaStates.rusts(entity)` is metal that is not in `akumalib:rustproof` (gold) |
-| Unsociable | `akumalib:unsociable` | nothing of the library's; an addon lists the hidden effect it lays (Race Race no Mi's modified humans: `racenomi:unsociable`) | `AkumaStates.unsociable(entity)`, before a trader opens his window or a village thinks better of someone |
+| Unsociable | `akumalib:unsociable` | nothing of the library's; an addon lists the hidden effect it lays (Race Race no Mi's modified humans: `racenomi:unsociable`) | `AkumaStates.unsociable(entity)`, when a trader sets a price or a village thinks better of someone: feared, not refused |
 
 A power that turns its user to metal lays the state itself, for as long as it holds: `AkumaStates.hold(entity, AkumaEffects.METAL_BODY.get(), 10)` in its tick. The effect is hidden and does nothing, it only answers the question. An effect of your own that already means "made of metal" can be listed in the tag instead.
 
@@ -148,7 +148,7 @@ The base mod names the element of every blow (`SourceElement`: fire, ice, lightn
 |---|---|---|
 | Lightning | soaked | the blow deals 25 % more (`AkumaReactions.SOAKED_LIGHTNING`). Any lightning: the Goro Goro no Mi, Electro, a weather tempo, a bolt from the sky |
 | Ice | soaked | the base mod's Frozen, if the blow leaves one, holds 40 ticks longer (`SOAKED_FREEZE`). Once per 100 ticks for one body |
-| Lightning | metal | the blow deals 25 % more (`METAL_LIGHTNING`). On a body both soaked and of metal the two add up |
+| Lightning | metal | the blow deals 25 % more (`METAL_LIGHTNING`). On a body both soaked and of metal the two multiply: x1.5625 |
 | Rust: the rust element, and the Sabi Sabi no Mi's Rust Touch | metal that rusts | the blow deals 25 % more (`METAL_RUST`). Not on gold |
 | Fire, magma | soaked | the blow deals 20 % less (`SOAKED_FIRE`) and the body is dry: the effects of `akumalib:soaked` come off it |
 

@@ -51,7 +51,7 @@ The way back up is the same, on foot, to the great gate of level 0. The guards' 
 The only level that is not a prison: the administration. The great gate on the south side opens on **the entrance hall** (a desk facing the gate, the registers, the stairs down), a safe place where no guard is posted.
 
 - **West**, the prisoners' intake: a search room with two transit cells, a boiling bath, a changing room, and **the depot**, where the guards keep what they take from prisoners.
-- **East**, the **surveillance room**: a wall of screens, **the great snail** that watches the whole tower, and **the control desk** that opens the cells of a level (it takes the [Master Key](keys.md#the-master-key-and-the-control-desk)).
+- **East**, the **surveillance room**: a wall of screens, **the great snail** that watches the whole tower (since 0.2.0 the base mod's den den mushi, as big as the room allows), and **the control desk** that opens the cells of a level (it takes the [Master Key](keys.md#the-master-key-and-the-control-desk)).
 - **North**, a gallery and a corridor to the lift, past an office, **the chief of the guard's office** (he waits there), a medical laboratory, **the armory**, the refectory and its kitchen, the dormitory, and the room of the gates' controls.
 
 Level 0's jailers are the weakest of the tower and use no haki. There is no head jailer on level 0.
@@ -212,7 +212,7 @@ A **snow** plain under a pale vault, in a white fog. **Towers of ice** on a ring
 
 A flagged hall in a dark blue light, and **four wide avenues** in a cross, lined with high cells behind dark iron grilles. Along each avenue, **giants' cells**, and at its end the great giants' cell. The warden's post is in the hall.
 
-Who is there: **the warden**, riflemen down the avenues, batons in the hall, and the head jailer. One of the level's depot chests always holds a **Devil Fruit box**.
+Who is there: **the warden**, riflemen down the avenues, batons in the hall, and the head jailer. One of the level's depot chests always holds a **Devil Fruit box**. Behind the warden's post, a stair goes down under the hall to **[the Devil Fruit vault](the-vault.md)**, shut by a seastone door that only the warden's key opens.
 
 
 <div class="mob-gallery" markdown>
@@ -244,7 +244,7 @@ The tower's people are put down by hidden **posts** when a player comes within *
 
 Who is an intruder: any player in survival or adventure, except a Marine who has struck nobody, a player in the entrance hall who has struck nobody, and a prisoner shut in his cell. Bounty hunters are intruders. Breaking the floor between two levels raises the alarm on both.
 
-**Break the great snail** of level 0's surveillance room (half of it is enough) and **the whole tower's alarm is cut**, until the tower mends.
+**Break the great snail** of level 0's surveillance room and **the whole tower's alarm is cut**, until the tower mends: since 0.2.0, breaking any part of it brings the whole snail down.
 
 ## Death in the tower
 

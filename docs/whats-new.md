@@ -9,6 +9,61 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
+## 2026-12-08: AkumaLib 7.1.0, Race Race no Mi 1.0.0, Missing Missing no Mi 9.1.0, Sky Island 1.1.0, Impel Down 0.2.0, Cruise Cruise no Mi 0.9.0, InoFruits 4.0.1 { #2026-12 }
+
+AkumaLib's network protocol is now 26: update the server and every player together, a 7.0.0 game cannot join a 7.1.0 server. Race Race no Mi 1.0.0, Missing Missing no Mi 9.1.0, Sky Island 1.1.0 and Impel Down 0.2.0 need AkumaLib 7.1.0; Cruise Cruise no Mi 0.9.0 and InoFruits 4.0.1 run on it as they are.
+
+### Race Race no Mi 1.0.0
+
+[Changelog](mods/race-race-no-mi/changelog.md#v1-0-0)
+
+- **Six new races**: the [Half Giant](mods/race-race-no-mi/half-giant.md), the [Kuja](mods/race-race-no-mi/kuja.md), the [Three-Eye Tribe](mods/race-race-no-mi/three-eye.md), the [Longarm](mods/race-race-no-mi/longarm.md), [Longleg](mods/race-race-no-mi/longleg.md) and [Snakeneck](mods/race-race-no-mi/snakeneck.md) tribes
+- **Taught arts**: the [Rokushiki](mods/race-race-no-mi/rokushiki.md) and [Fish-Man Karate](mods/race-race-no-mi/fishman-karate.md), their masters, trials and every technique's figures
+- **[NPCs](mods/race-race-no-mi/npcs.md)** of every race, their crews and teachers; **[Race and style](mods/race-race-no-mi/race-and-style.md)**; **[With other mods](mods/race-race-no-mi/other-mods.md)**
+- Every race page updated for the balance pass: [Oni](mods/race-race-no-mi/oni.md) and [Tontatta](mods/race-race-no-mi/tontatta.md) (new techniques), [Cyborgs](mods/race-race-no-mi/cyborgs.md) (the Green Blood Heart), [Modified Humans](mods/race-race-no-mi/modified-humans.md), [Giants](mods/race-race-no-mi/giants.md), [Lunarians](mods/race-race-no-mi/lunarians.md), [Minks](mods/race-race-no-mi/minks.md) and the others; the [all techniques](mods/race-race-no-mi/all-techniques.md) table and the [configuration](mods/race-race-no-mi/configuration.md)
+
+### Missing Missing no Mi 9.1.0
+
+[Changelog](mods/missing-missing-no-mi/changelog.md#v9-1-0)
+
+- **12 awakenings**, each with its awakening technique and the awakened figures of its kit: [Ami](mods/missing-missing-no-mi/fruits/ami-ami-no-mi.md), [Choki](mods/missing-missing-no-mi/fruits/choki-choki-no-mi.md), [Kama](mods/missing-missing-no-mi/fruits/kama-kama-no-mi.md), [Mori](mods/missing-missing-no-mi/fruits/mori-mori-no-mi.md), [Numa](mods/missing-missing-no-mi/fruits/numa-numa-no-mi.md), [Ame](mods/missing-missing-no-mi/fruits/ame-ame-no-mi.md), [Pasa](mods/missing-missing-no-mi/fruits/pasa-pasa-no-mi.md), [Gasha](mods/missing-missing-no-mi/fruits/gasha-gasha-no-mi.md), [Fuwa](mods/missing-missing-no-mi/fruits/fuwa-fuwa-no-mi.md), [Shiro](mods/missing-missing-no-mi/fruits/shiro-shiro-no-mi.md), [Juku](mods/missing-missing-no-mi/fruits/juku-juku-no-mi.md), [Soru](mods/missing-missing-no-mi/fruits/soru-soru-no-mi.md)
+- **[Logia lands](mods/missing-missing-no-mi/index.md#awakenings)**: forest, swamp, candy and paper spread round the user, and the four travel passives (Kodama, Numa Tsutai, Syrup Dive, Paper Dive)
+- The [all abilities](mods/missing-missing-no-mi/all-abilities.md) table, and small fixes on [Bijo Bijo](mods/missing-missing-no-mi/fruits/bijo-bijo-no-mi.md), [Nidhoggr](mods/missing-missing-no-mi/fruits/ryu-ryu-no-mi-model-nidhoggr.md) and the [bat forms](mods/missing-missing-no-mi/fruits/batto-batto-no-mi.md)
+
+### Sky Island 1.1.0
+
+[Changelog](mods/sky-island/changelog.md#v1-1-0)
+
+- **[Clothes](mods/sky-island/clothes.md)**: what the people of the sky wear, as items
+- [Dials in the hands of the sky people](mods/sky-island/dials.md#in-the-hands-of-the-sky-people) and [the waver](mods/sky-island/getting-around.md#the-waver) with Race Race no Mi; the sky's people on the [Angel Islands](mods/sky-island/angel-islands.md), the [Upper Yards](mods/sky-island/upper-yards.md), [Birka](mods/sky-island/birka.md) and [Weatheria](mods/sky-island/weatheria.md)
+
+### Impel Down 0.2.0
+
+[Changelog](mods/impel-down/changelog.md#v0-2-0)
+
+- New pages: **[Bounty and titles](mods/impel-down/renown.md)** (escapes, break-ins, freed prisoners) and **[The Devil Fruit vault](mods/impel-down/the-vault.md)**
+- Updated: [Prisoners](mods/impel-down/prisoners.md) (names, races, freed prisoners' tempers), [Beasts](mods/impel-down/beasts.md), [Keys](mods/impel-down/keys.md), [Staff](mods/impel-down/staff.md), [Jailed](mods/impel-down/jailed.md), [Configuration](mods/impel-down/configuration.md)
+
+### Cruise Cruise no Mi 0.9.0
+
+[Changelog](mods/cruise/changelog.md#v0-9-0)
+
+- **[Bodies of their own](mods/cruise/villages.md#bodies-of-their-own)** and **[their clothes](mods/cruise/villages.md#their-clothes)**: every villager, noble, guard and Revolutionary in worn clothes, sewn by the [Tailor](mods/cruise/trades/tailor.md) and dyeable
+- Seven new [race traits](mods/cruise/traits.md#traits-of-the-races) (85 traits in all), modified humans feared instead of refused, Lootr
+
+### InoFruits 4.0.1
+
+[Changelog](mods/inofruits/changelog.md#v4-0-1)
+
+- [Hydra](mods/inofruits/fruits/hebi-hebi-no-mi-model-hydra.md): the severed head is no longer saved with the world
+
+### AkumaLib 7.1.0
+
+[Changelog](akumalib/changelog.md#v7-1-0) (and the [7.0.0](akumalib/changelog.md#v7-0-0) entry)
+
+- New pages: [Taught arts](akumalib/utilities/taught-arts.md), [Second fruits](akumalib/utilities/second-fruits.md), [Form transformations](akumalib/utilities/morph-transitions.md), [Form tints](akumalib/utilities/form-tints.md), [Logia terrain](akumalib/ability-base-classes/logia-terrain.md), [NPC names](akumalib/entities/npc-names.md), [Dragon Number Thirteen](akumalib/entities/dragon-thirteen.md)
+- Every developer page brought up to 7.1.0 (the 6.9.0, 7.0.0 and 7.1.0 changes)
+
 ## 2026-12-06: Missing Missing no Mi 9.0.0 { #2026-12-06-missing }
 
 Missing Missing no Mi 9.0.0 needs AkumaLib 7.0.0 and Forge 47.4.2 or later.

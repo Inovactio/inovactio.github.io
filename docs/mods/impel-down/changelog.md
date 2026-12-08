@@ -2,6 +2,44 @@
 
 Every Impel Down release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down).
 
+## 0.2.0 (beta) { #v0-2-0 }
+
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/10138251)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Beat Impel Down: break in, rob the warden's vault, and get out alive.</strong> Escapes and break-ins now raise your
+bounty, the prisoners you free follow you, fight or run, and every prisoner has a name. Still a beta: please report
+bugs.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib 7.1.0</strong> or newer.
+Race Race no Mi is optional. Needed on both the client and the server.</p>
+<hr />
+<ul>
+<li><strong>Impel Down Beaten</strong>: a new challenge for reaching level 6, killing the warden and getting out alive in one trip.</li>
+<li><strong>Bounty and titles</strong>: escaping your cell pays much more (10,000 on level 1 up to 300,000 on level 6) with a new
+  wanted poster, the title Impel Down Escapee and the advancement Great Escape. Breaking in and getting out alive pays
+  the deepest level you reached, once a day, and from level 4 down the title Impel Down Raider.</li>
+<li><strong>The Devil Fruit vault</strong>: under level 6, behind the warden's post. The warden now drops the Vault Key; open its
+  seastone door (the alarm rings) for a Golden Box and two Iron Boxes, each with its key. Nothing else gets in. It
+  fills again at one reset in three.</li>
+<li><strong>Freed prisoners</strong> now follow their liberator, fight the guards around them, or flee straight for the gate; those
+  with a Devil Fruit fight or follow more often. A freed prisoner who gets out pays his liberator a fifth of his
+  level's escape bounty, five a day; if you are offline, you are paid at your next login. Freed prisoners in the lift's cabin ride along with you.</li>
+<li><strong>Every prisoner has a name</strong>, a woman's for the women, and the same person comes back in the same place after a
+  reset.</li>
+<li><strong>Prisoners' races</strong> (with Race Race no Mi) follow the story: fishmen everywhere, sky people and Tontattas on the
+  upper levels, Kuja women on levels 3 and 4, Oni, Buccaneers and Lunarians deeper, and rare traces of the rest. A big
+  body is only jailed in a cell it fits in: no more prisoners stuck in walls.</li>
+<li><strong>Level 2's puzzle scorpions join into a centipede</strong> when two or three hunt the same foe: the head pinches and runs
+  faster, the middle kicks, the tail stings over the body.</li>
+<li><strong>The beasts and demon guards have a new look</strong>: the Sphinx, Manticore, Basilisk, white wolf, venomous spider, puzzle
+  scorpion, Minotaurus, Minorhinoceros, Minokoala and Minozebra.</li>
+<li><strong>The staff lift</strong>: a riveted iron cabin, a parchment level board, the gate shutting behind you, a grinding ride with
+  a light shake, and fixes (every rider's screen fades, one ride at a time).</li>
+<li><strong>Level 0's great snail</strong> is now the base mod's den den mushi; break any part of it to cut the tower's alarm.</li>
+<li>New server settings: <code>vaultRefillEvery</code>, and the new escape bounty defaults.</li>
+</ul>
+</div>
+
 ## 0.1.0 (beta) { #v0-1-0 }
 
 <small>Released 2026-11-17 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/9671173)</small>

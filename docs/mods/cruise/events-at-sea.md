@@ -282,7 +282,7 @@ Climb aboard by its **ladders**. There is a **terrace**, a **lounge** under the 
 
 The house comes with its people:
 
-- about **ten guests**, nobles and well-off townsfolk in their best and a few ordinary folk: seven or eight seated at the tables of the dining room, the lounge and the terrace, two or three strolling on the terrace;
+- about **ten guests**, nobles and well-off townsfolk in their best and a few ordinary folk: seven or eight seated at the tables of the dining room, the lounge and the terrace, two or three strolling on the terrace. Since 0.9.0 each guest has a [body of their own](villages.md#bodies-of-their-own) and wears the nobles' or their trade's [clothes](villages.md#their-clothes); the pianist, the waiters and the kitchen hands keep their looks;
 - a **pianist** at a Grand Piano in the dining room, playing the [Musician](trades/musician.md)'s tunes for the pleasure of it. The piano is the house's: it cannot be taken;
 - **waiters** going from the counter to the tables with the dish of the day;
 - **kitchen hands** at work upstairs about the chef.

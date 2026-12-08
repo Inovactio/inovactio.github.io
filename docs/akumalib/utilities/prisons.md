@@ -68,6 +68,7 @@ Optional: `arrest(player, by)` (a player beaten and handed over, see below; by d
 ## Rules
 
 - **Two addons that register**: the last one wins, and the log names the one it replaced.
+- **The time left** (#1122): each second a prisoner's time runs (his `left` went down in `serve` and he is still held), `Prisons.serve` shows what is left in his action bar, in red: `Time left: 4:59`, `1:15:00` from an hour. Nothing while his time stands still (`left` unchanged), the second he is let out, or after. It gives its place for 3 seconds to any other message of his action bar. A prison has nothing to do for it: keep `left` true and do not send a minutes message of your own.
 - **A sentence begun before** an addon brought its prison runs on in the Marines' prison to its end: `Prisons.holding(player)` finds the prison that holds him.
 - The Marines' prison keeps its own protections (no block broken, laid or used in `akumalib:prison`, no handcuffs dropped on death); an addon's prison brings its own.
 

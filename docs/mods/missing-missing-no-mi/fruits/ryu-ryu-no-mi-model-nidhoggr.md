@@ -224,6 +224,8 @@ Requires Nidhoggr Fly Point to be active.
 
 The dragon gathers lightning in its mouth and breathes it out in a beam that bursts into a huge ball of lightning
 
+- The beam leaves from between the open jaws of the drawn dragon, as every player around sees it.
+
 With the Supreme King Haki infusion on, the lightning turns black, hits much harder, bursts wider and goes through Logia
 
 <div class="awk-n" markdown>
@@ -301,6 +303,8 @@ A thundercloud gathers over where the user aims and bolt after bolt of lightning
 ![](../abilities/nidhoggr-go-arrow.png){ .ability-icon } *Active*
 
 The dragon breathes lightning into a freezing cloud and a hail of frozen lightning arrows flies out of it
+
+- The breath leaves from between the open jaws of the drawn dragon.
 
 Needs a weapon that ate the Ratatoskr fruit in the inventory
 

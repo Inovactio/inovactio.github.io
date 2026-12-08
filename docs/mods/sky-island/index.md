@@ -14,7 +14,7 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **1.0.2** |
+| Version documented | **1.1.0** |
 | Mod id | `inosky` |
 | Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island) · [1.0.2](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/9517075) · [changelog](changelog.md) |
 | Languages | English, French |
@@ -29,7 +29,7 @@ tags:
 | Minecraft | 1.20.1 |
 | Forge | **47.4.2** or later |
 | [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | 0.11.6: an older one is refused at start, with its name |
-| [AkumaLib](../../akumalib/index.md) | **6.5.0** or later |
+| [AkumaLib](../../akumalib/index.md) | **7.1.0** or later |
 
 Client **and** server.
 
@@ -48,6 +48,7 @@ Client **and** server.
 | **[Weatheria](weatheria.md)** | the weather scientists' floating island: Haredas, the scientists, weather for sale |
 | **[Wildlife](wildlife.md)** | the South Bird, two flying mounts, the Cloud Fox and the Giant Dog; the fish of the cloud sea; the three predators of the Upper Yards |
 | **[Dials](dials.md)** | the eight dials the base mod does not have, and the Vision Photo |
+| **[Clothes](clothes.md)** | the sky peoples' clothes as items: 45 pieces, where to get them, which can be dyed; the people's generated looks |
 | **[Blocks](blocks.md)** | the clouds, the village blocks and the weather cloud in 3D, with their recipes; the conch lantern, the Vearth urn and its sherds |
 | **[Advancements](advancements.md)** | the Sky Island tab, a thread through Skypiea |
 | **[Configuration](configuration.md)** | the geyser's rhythm, the fall back, the dials, the Vision Photo's pictures; the `/geyser` command; the builders' tools |
@@ -60,6 +61,7 @@ Skypiea sits **above the overworld's deep oceans** and nowhere else: its islands
 - **Fishing mods**: a fishing rod works in the cloud sea, and what is caught is left to the game's own table or to any mod that listens to the fishing event. The cloud sea is still not water: it does not weaken a Devil Fruit user.
 - **Biome tags**, for other mods and datapacks: `inosky:is_skypiea`, `inosky:is_cloud_sea`, `inosky:is_angel_island`, `inosky:is_upper_yard`.
 - **Item tag `inosky:dials`** (since 1.0.2), for other mods, modpacks and datapacks: every dial, Sky Island's eight and Mine Mine no Mi's eight. Others can add theirs: [Cruise Cruise no Mi](../cruise/index.md) 0.7.0 adds its Thunder, Jet and Tone Dials, and its [Dial Tinkerer](../cruise/traits.md#traits-of-the-sky) trait keeps a used dial of the tag one time in five.
+- **[Race Race no Mi](../race-race-no-mi/index.md)** (optional, since 1.1.0): the sky's NPCs take their race from it (Skypieans, White Berets, dial merchants and the Waver Dealer are Skypieans; the Shandia are Shandia; Birka's people, the divine soldiers, the four priests, Enel and Haredas are Birkans; Weatheria's scientists stay human), its sky people master the Jet, Ball and Water Dials ([Dials](dials.md#in-the-hands-of-the-sky-people)) and ride the waver better ([Getting around](getting-around.md#the-waver)).
 - **Machines of other mods** (block breakers and the like) breaking a block or opening a chest do not raise the alarm in Birka or a Shandia camp.
 - **A future Mine Mine no Mi update** that moves what Sky Island hooks into for its Ordeals does not stop the game: that part is skipped and named in the log.
 - **[Valkyrien Skies 2](https://www.curseforge.com/minecraft/mc-mods/valkyrien-skies)** (optional, 2.4.11 or later): a ship sailed into an erupting Knock-Up Stream rises to Skypiea **with its crew**, lands on open cloud sea and floats on it. A ship that falls out of Skypiea goes back to the overworld with its crew — and **needs a balloon octopus**, clicked on any block of the ship, just as a boat does: without one it falls at full speed and everyone aboard takes the [hard landing](getting-there.md#the-way-back) (the ship itself stays whole). Anybody seated at the helm arrives standing on the deck. If Valkyrien Skies runs into an error, Sky Island turns its ship support off with one warning instead of breaking. Sky Island never requires Valkyrien Skies.

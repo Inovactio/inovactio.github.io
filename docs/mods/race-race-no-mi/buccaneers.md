@@ -66,6 +66,35 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the thr
 </div>
 <!-- /bodies -->
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Broad Buccaneer beside a villager, in game](ingame/body-buccaneer-broad-buccaneer.webp){ loading=lazy }
+      <figcaption>Broad Buccaneer</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Great Buccaneer beside a villager, in game](ingame/body-buccaneer-great-buccaneer.webp){ loading=lazy }
+      <figcaption>Great Buccaneer</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Stout Buccaneer beside a villager, in game](ingame/body-buccaneer-stout-buccaneer.webp){ loading=lazy }
+      <figcaption>Stout Buccaneer</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Buccaneer race](ingame/book-buccaneer.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Buccaneer](ingame/sheet-buccaneer.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Three busts { #busts }
 
 In the character creator a Buccaneer picks one of three busts. They change the look only: the same size, the same passive, the same techniques. Each has its own face in the creator's book.
@@ -78,7 +107,9 @@ In the character creator a Buccaneer picks one of three busts. They change the l
 
 ## In a man's house
 
-A Buccaneer is too tall for a door. **Hold sneak** to bend: they hunch and get through a 1 x 2 door, as the Oni do.
+A Buccaneer is too tall for a door. **Hold sneak** to bend: they hunch to a man's height with narrow shoulders, 0.625 wide since 1.0.0 (0.98 before), and get through a 1 x 2 door and down the middle of an open door, as the Oni do. A roof too low for them keeps the hunch on. The crawl is the game's own, with the same narrow shoulders; with [Auto-Crawl](giants.md#auto-crawl) OFF in Options > Controls, a Buccaneer steps up to 1 block aside to stand or hunch rather than crawl, and crawls only while holding Sneak.
+
+Hunched, a Buccaneer walks at half their speed, and their techniques reach and hit only as much as a man's.
 
 ## Buccaneer Blood { #buccaneer-blood }
 
@@ -145,7 +176,7 @@ The user seizes a body up to 0.6 of their own height against their chest and cru
 | Stat | Value |
 |---|---|
 | Cooldown | 18 s |
-| Hold | 4 s |
+| Hold | 4 s (an NPC drops it after 3 s) |
 | Damage | 3 at once, then 3 each second |
 
 ### Ground Breaker { #ground-breaker }

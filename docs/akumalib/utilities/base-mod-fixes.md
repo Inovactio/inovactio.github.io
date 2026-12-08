@@ -160,6 +160,13 @@ form stands". The slot always shows the mode the technique is really in.
 For an addon: a check about the mode chosen belongs in the technique's use checks (`addCanUseCheck`), not in the
 mode change.
 
+## Art of Weather techniques with a data-pack weapon
+
+`fixClimaTactTag`, on by default. Weather Ball, Weather Egg, Gust Sword and the tempos accept any item of the tag
+`mineminenomi:clima_tacts`, not only Mine Mine no Mi's three Clima-Tacts: a data pack lists its weapon in
+`data/mineminenomi/tags/items/clima_tacts.json` (with `"replace": false`), and that weapon stores weather balls and
+uses the techniques.
+
 ## Lower NPC bounties
 
 *Since 6.5.0.* One key in `akumalib-server.toml`, section `bounties`, `0.1` by default.

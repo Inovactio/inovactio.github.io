@@ -74,6 +74,9 @@ The user tears off one of their own heads and throws it, it bites what it hits a
 | Haki | Imbuing |
 | Cooldown | 12 s |
 | Projectile damage | 8 |
+| Pin | 2.5 s |
+
+- *Since 4.0.1.* The head left biting its target is never written to the save: leave the world while it bites and it is gone when you come back. One an older save still holds goes away at once.
 
 ## Diamondback Guard { #diamondback-guard }
 

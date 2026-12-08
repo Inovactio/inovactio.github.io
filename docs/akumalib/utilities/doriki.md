@@ -20,6 +20,21 @@ It goes through `IEntityStats.alterDoriki`, which, read from the base mod's byte
 - it clamps to the server's Doriki limit (`ServerConfig.getDorikiLimit`);
 - it does **not** sync the client, as with the Belly (see [Currency](currency.md)). `addDoriki` resyncs the player itself.
 
+## An NPC's strength, drawn once: `NpcStrength`
+
+A guard's Doriki in a range, its health = Doriki / 40 (never under 20), full, and both hakis' experience in their ranges, as the base mod's own NPCs have them (#903):
+
+```java
+public static final NpcStrength RECRUIT = new NpcStrength(1500, 2500, 0, 0, 30, 40);
+
+// from finalizeSpawn AND the first server tick, behind the entity's own saved flag
+if (!this.enlisted && RECRUIT.draw(this) >= 0) { this.enlisted = true; }
+```
+
+- `draw(npc, factor)` multiplies the Doriki drawn (a hood's surplus). It returns the Doriki drawn, or `-1` while the base mod has not given the NPC its stats yet.
+- The health follows the Doriki **drawn**, not the one held: the base mod caps what it holds at its Doriki limit, and a table past it still gives its health.
+- The "drawn already" flag stays the entity's, under its own key: the base mod gives every `OPEntity` a Doriki as it is made, and an existing world's guards must not draw again. Attack, armour and knockback stay the caller's.
+
 ## More Doriki from fights
 
 ```java

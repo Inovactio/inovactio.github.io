@@ -18,6 +18,7 @@ tags:
 | **Size** | 1, a man's; Polar Bear 1.5 (2.7 blocks), Bull 1.25 (2.25 blocks) |
 | **Passives** | the base mod's Mink Passive Bonuses, and one passive for each kind |
 | **Techniques** | 8 for every mink, and 1 or 2 for each kind |
+| **Fighting style** | a **Swordsman** or **Brawler** mink's techniques deal +25 % |
 | **Since** | 0.5.0: the minks are the base mod's race, taken over by this mod |
 
 The Mink is the base mod's race, with its three kinds (Dog, Lion, Bunny). Since 0.5.0 this mod draws them anew, adds four kinds, gives each kind a passive, and replaces the minks' techniques with a full kit of its own. Every mink keeps the base mod's **Mink Passive Bonuses** (+50 % speed, a higher jump, softer falls).
@@ -69,6 +70,51 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the sev
 <div class="model-viewer" data-models="../models/" data-ids="minks"></div>
 
 <!-- /models:0 -->
+
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Mink Bull beside a villager, in game](ingame/body-mink-mink-bull.webp){ loading=lazy }
+      <figcaption>Mink Bull</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Bunny beside a villager, in game](ingame/body-mink-mink-bunny.webp){ loading=lazy }
+      <figcaption>Mink Bunny</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Cat beside a villager, in game](ingame/body-mink-mink-cat.webp){ loading=lazy }
+      <figcaption>Mink Cat</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Dog beside a villager, in game](ingame/body-mink-mink-dog.webp){ loading=lazy }
+      <figcaption>Mink Dog</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Jaguar beside a villager, in game](ingame/body-mink-mink-jaguar.webp){ loading=lazy }
+      <figcaption>Mink Jaguar</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Lion beside a villager, in game](ingame/body-mink-mink-lion.webp){ loading=lazy }
+      <figcaption>Mink Lion</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Mink Polar Bear beside a villager, in game](ingame/body-mink-mink-polar-bear.webp){ loading=lazy }
+      <figcaption>Mink Polar Bear</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Mink race](ingame/book-mink.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Mink](ingame/sheet-mink.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
 
 ## The seven kinds { #kinds }
 
@@ -268,7 +314,9 @@ Every mink has the eight common techniques; each kind adds its own. In the abili
 
 **Electro charges.** Most techniques need [Electro](#electro) switched on and spend some of its 9 charges ("Electro must be on for that", "Not enough Electro charges left"). In [Sulong](#sulong) they spend none, but Electro must still be on.
 
-**In Sulong** every technique below deals x1.5 damage and comes back in half the time (except Bear Hug's cooldown), as written in the Sulong column.
+**In Sulong** every technique below deals x1.5 damage and comes back in half the time, as written in the Sulong column.
+
+**Swordsman or Brawler.** Electro runs through a blade as through fists and claws: a mink whose fighting style is Swordsman or Brawler deals **x1.25** with every technique below (Electro's own blow bonus excepted), on top of Sulong's x1.5: Eleclaw deals 12.5, or 18.75 in Sulong. The tables give the figures of any other style. Electro's page in the character creator book shows this bonus.
 
 | Technique | Who | Cost | Comes after |
 |---|---|---|---|
@@ -300,12 +348,12 @@ The user charges their fists, and whatever they hold, with electricity. The blow
 | Stat | Value |
 |---|---|
 | Charges | 9, all back when Electro ends |
-| Blows | +5 damage (base mod's punch value), +0.35 attack speed |
+| Blows | +2 damage on a fully charged swing, added to the blow's own (the base mod's punch bonus of 5, at its x0.4); +0.35 attack speed |
 | Paralysis | 1 blow in 10, 0.5 s |
 | Ends | switched off, out of charges, or with the eyes under water |
 | Cooldown | 2.5 to 9 s: 1 s for each charge spent |
 
-It shows Electrical Full Power's pose as it starts.
+The bonus follows the attack gauge, as the blow does: +0.4 on a swing at once, +2 on a full one. Since 1.0.0 it adds to the blow (before, it took the blow's place and every blow dealt 2). It shows Electrical Full Power's pose as it starts, with an electric crackle.
 
 ### Sulong { #sulong }
 
@@ -332,6 +380,16 @@ The minks' true form, under the full moon. After a 2 s cast the user grows, thei
 | Ends | pressed again, or the moon lost from sight |
 | Cooldown | twice the time held, 5 to 60 s |
 | Afterwards | Slowness II and Hunger II for a third of the time held, 5 to 30 s |
+
+**Below 4,000 Doriki, Sulong is poorly controlled**, for players and NPCs alike:
+
+| Stat | Below 4,000 Doriki |
+|---|---|
+| Ends | by itself after **250 s** (4 min 10 s, half a full-moon night), or the moon lost from sight |
+| Pressed again | does not end it: "Below 4000 Doriki, Sulong cannot be ended at will" |
+| Afterwards | twice as long: 10 to 60 s |
+
+From 4,000 Doriki it is as in the first table.
 
 ### Eleclaw { #eleclaw }
 
@@ -518,7 +576,7 @@ The bear seizes the enemy in sight and crushes it. Press again to let go.
 | Hold | 3 s | |
 | Paralysis | 0.75 s at each squeeze | |
 | Electro charges | 1, at the catch | none |
-| Cooldown | 15 s | 15 s |
+| Cooldown | 15 s | 7.5 s |
 
 It can only take a body no taller than four fifths of the bear, and not one more than twice its size; a raised shield, a guard or a dodge refuses it. The held enemy breaks free after dealing 8 damage to the bear.
 
@@ -535,6 +593,31 @@ A short lunge, head down: an electric headbutt on the first enemy met. The longe
 | Paralysis | 2.5 s | |
 | Electro charges | 1 | none |
 | Cooldown | 8 s | 4 s |
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Eleclaw](animations/mink-eleclaw.webp){ loading=lazy }
+      <figcaption>Eleclaw</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Electrical Luna](animations/mink-electrical-luna.webp){ loading=lazy }
+      <figcaption>Electrical Luna</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Electrical Tempesta](animations/mink-electrical-tempesta.webp){ loading=lazy }
+      <figcaption>Electrical Tempesta</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Electro](animations/mink-electro.webp){ loading=lazy }
+      <figcaption>Electro</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
 
 ## Minks from before 0.5.0 { #takeover }
 
@@ -553,8 +636,17 @@ A player who does not reach the new technique's Doriki keeps the points to spend
 
 ## In the character creator { #creator }
 
-The Mink page lists the eight common techniques, then the base mod's speed and jump perks. Each kind's page lists its own techniques, then the perks and its passive.
+The Mink page lists the eight common techniques, then the base mod's speed and jump perks; Electro's line shows the Swordsman's or Brawler's +25 %. Each kind's page lists its own techniques, then the perks and its passive.
 
 ## NPC minks { #npcs }
 
-The base mod's generic fighters may be born a Cat, Jaguar, Polar Bear or Bull mink: 0.5 % each among pirates and others, 0.1 % among the Marines ([chances and settings](configuration.md#npcs)).
+The base mod's generic fighters may be born a Cat, Jaguar, Polar Bear or Bull mink, each at its chance by faction ([chances and settings](configuration.md#npcs), times `npcRaceScale`):
+
+| Faction | Each of the four kinds |
+|---|---|
+| Pirates | 0.5 %, and 2 % of pirate groups are a **mink crew**: every member, captain included, a Cat, Jaguar, Polar Bear or Bull, one in four each |
+| Revolutionary Army | 0.25 % |
+| Marines, bandits | 0.02 % |
+| Any other faction | 0.5 % |
+
+NPC minks use the mink techniques of their kind, Electro and Sulong included. An NPC's Sulong needs the full moon in sight and room for its body to grow; from 4,000 Doriki it is put away when the target is gone or past 30 blocks, or after 60 s. Below 4,000 Doriki it is poorly controlled as a player's: it runs until the moon is lost or for 250 s, and tires twice as long.

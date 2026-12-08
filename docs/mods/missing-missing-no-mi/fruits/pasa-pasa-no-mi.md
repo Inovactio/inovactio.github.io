@@ -3,6 +3,7 @@
 tags:
   - "awakening"
   - "awakened"
+  - "Paper Land"
 ---
 
 # Pasa Pasa no Mi
@@ -15,7 +16,7 @@ tags:
 | **Theme** | Paper |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
 | **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
-| **Abilities** | 12: 10 active, 2 passive (1 hidden, not in the ability menu) |
+| **Abilities** | 14: 11 active, 3 passive (1 hidden, not in the ability menu) |
 | **Effects applied** | ![](../effect-icons/buried.png){ .effect-mini }[Buried](../effects.md#effect-buried), ![](../effect-icons/scattered.png){ .effect-mini }[Scattered](../effects.md#effect-scattered), ![](../effect-icons/warded.png){ .effect-mini }[Warded](../effects.md#effect-warded) |
 
 In 3D: drag to turn, scroll or pinch to zoom.
@@ -53,11 +54,39 @@ Allows the user to avoid attacks by instinctively transforming parts of their bo
 
 The user's body is made of sheets of paper, fire always hurts them and deals 50% more damage.
 
-A dye or an ink sac used on the user smudges their pages for 10 seconds, no Sefer and no Warding Page, and fire is deadly again.
+A dye or an ink sac used on the user smudges their pages for a while, no Sefer and no Warding Page, and fire is deadly again.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
 | Haki | Special |
+| Smudged | 10 s |
+| Smudge Immunity | 20 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Haki | Special |
+| Smudged | <span class="awk-v">5 s</span> |
+| Smudge Immunity | <span class="awk-v">30 s</span> |
+
+</div>
+
+- Smudge Immunity counts from the moment the pages are smudged: the same pages cannot be smudged again before it is over.
+
+## Paper Dive { #pasa-travel }
+
+![](../abilities/pasa-travel.png){ .ability-icon } *Passive*
+
+The user slips into paper: crouch on paper, a pile of sheets or a book to enter it, then move freely through it.
+
+- The blocks: paper (plain, written or crumpled), paper piles, loose sheets and book covers: the blocks of [Paper Land](#paper-land).
+- Crouch on one of them to slip in; once inside, the user moves through a row of them freely and is not hurt by being inside.
+- If the blocks around the user turn into blocks they cannot pass (a temporary land given back, for example) and there is no room left, the user is set in the first open space above.
 
 ## Paper Swarm { #paper-swarm }
 
@@ -71,6 +100,7 @@ The user scatters into a swarm of sheets of paper allowing them to fly, and the 
 |---|---|
 | Cooldown | 2 s |
 | Damage | 4 |
+| Range | 0.5 blocks (area) |
 
 </div>
 
@@ -80,6 +110,7 @@ The user scatters into a swarm of sheets of paper allowing them to fly, and the 
 |---|---|
 | Cooldown | 2 s |
 | Damage | <span class="awk-v">4 (+2)</span> |
+| Range | <span class="awk-v">1.5 blocks (area)</span> |
 
 </div>
 
@@ -90,7 +121,17 @@ The user scatters into a swarm of sheets of paper allowing them to fly, and the 
 !!! info "Hidden ability"
     It does not appear in the ability menu.
 
+<div class="awk-n" markdown>
+
 While scattered into a swarm of sheets with Paper Swarm the user can fly, until they have no more stamina.
+
+</div>
+
+<div class="awk-a" markdown>
+
+While scattered into a swarm of sheets with Paper Swarm the user can fly <span class="awk-v">about a quarter faster</span>, until they have no more stamina.
+
+</div>
 
 ## Paper Blades { #paper-blades }
 
@@ -120,9 +161,9 @@ The user throws a volley of sheets of paper as sharp as blades where they are lo
 | Damage type | Projectile |
 | Haki | Special |
 | Cooldown | 10 s |
-| Sheets | 12 |
+| Sheets | <span class="awk-v">18</span> |
 | Damage | <span class="awk-v">3 (+1.5)</span> |
-| Repeater | 12 projectiles |
+| Repeater | <span class="awk-v">18 projectiles</span> |
 
 </div>
 
@@ -154,9 +195,9 @@ Use the ability again to stop the storm.
 | Damage type | Slash, Indirect |
 | Haki | Special |
 | Cooldown | 16 s |
-| Duration | 5 s |
+| Duration | <span class="awk-v">8 s</span> |
 | Damage | <span class="awk-v">4 (+2)</span> |
-| Range | 3.5 blocks (area) |
+| Range | <span class="awk-v">5 blocks (area)</span> |
 
 </div>
 
@@ -190,9 +231,11 @@ Sheets of paper wrap the enemy the user is looking at like a mummy, they can't m
 | Damage type | Indirect |
 | Haki | Special |
 | Cooldown | 20 s |
-| Duration | 4 s |
+| Duration | <span class="awk-v">6 s</span> |
 | Damage | <span class="awk-v">2.5–5 (+1.25–+2.5)</span> |
-| Range | 14 blocks (line) |
+| Range | <span class="awk-v">20 blocks (line)</span> |
+
+- A player or a boss is held <span class="awk-v">3</span> seconds.
 
 </div>
 
@@ -204,10 +247,25 @@ Sheets of paper wrap the enemy the user is looking at like a mummy, they can't m
 
 Sheets of paper gather into a wall in front of the user that stops enemies and projectiles for a while. Fire burns the wall. Using the ability again brings the wall down.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 20 s |
 | Duration | 10 s |
+| Panels | 7 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 20 s |
+| Duration | <span class="awk-v">15 s</span> |
+| Panels | <span class="awk-v">11</span> |
+
+</div>
 
 ## Sefer Ha-Bahir { #sefer-ha-bahir }
 
@@ -244,10 +302,10 @@ Using it puts the other Sefer on a 10 seconds cooldown.
 | Haki | Special | Special |
 | Cooldown | 12 s | 16 s |
 | Damage | <span class="awk-v">8–18 (+4–+9)</span> | <span class="awk-v">6–12 (+3–+6)</span> |
-| Blast Radius | 3  blocks | 2  blocks |
-| Burn | 5 s | — |
-| Range | 20 blocks (line) | 20 blocks (line) |
-| Pages | — | 4 |
+| Blast Radius | <span class="awk-v">4.5  blocks</span> | 2  blocks |
+| Burn | <span class="awk-v">8 s</span> | — |
+| Range | <span class="awk-v">28 blocks (line)</span> | <span class="awk-v">28 blocks (line)</span> |
+| Pages | — | <span class="awk-v">6</span> |
 
 </div>
 
@@ -285,10 +343,10 @@ Using it puts the other Sefer on a 10 seconds cooldown.
 | Element | Poison | Poison |
 | Haki | Special | Special |
 | Cooldown | 16 s | 20 s |
-| Pages | 5 | 5 |
+| Pages | <span class="awk-v">7</span> | <span class="awk-v">7</span> |
 | Poison | 8 s | — |
 | Damage | <span class="awk-v">4 (+2)</span> | <span class="awk-v">3 (+1.5)</span> |
-| Range | 20 blocks (line) | 20 blocks (line) |
+| Range | <span class="awk-v">28 blocks (line)</span> | <span class="awk-v">28 blocks (line)</span> |
 | Paralysis | — | 3 s |
 
 </div>
@@ -301,12 +359,27 @@ The user marks a page with the symbol of creation that heals them, and keeps hea
 
 Using it puts the other Sefer on a 10 seconds cooldown.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 45 s |
 | Heal | +12 |
 | Regeneration | +4 |
 | Duration | 5 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | <span class="awk-v">30 s</span> |
+| Heal | <span class="awk-v">+18</span> |
+| Regeneration | <span class="awk-v">+6</span> |
+| Duration | 5 s |
+
+</div>
 
 ## Sefer Yetzirah { #sefer-yetzirah }
 
@@ -318,10 +391,23 @@ The user marks a page with the symbol of formation and scatters into loose sheet
 
 Using it puts the other Sefer on a 10 seconds cooldown.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 25 s |
 | Duration | 2.5 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 25 s |
+| Duration | <span class="awk-v">4 s</span> |
+
+</div>
 
 ## Warding Page { #warding-page }
 
@@ -331,7 +417,65 @@ Applies ![](../effect-icons/warded.png){ .effect-mini }[Warded](../effects.md#ef
 
 The user marks a page that protects their paper from fire for a while, fire deals its normal damage and doesn't stop the flight anymore.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 45 s |
 | Duration | 20 s |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 45 s |
+| Duration | <span class="awk-v">40 s</span> |
+
+</div>
+
+<div class="awk-only" markdown>
+
+## Paper Land { #paper-land }
+
+![](../abilities/paper-land.png){ .ability-icon } *Active · Awakening*
+
+Awakened. While it lasts, the land around the user turns to a world of paper that follows them, column by column, in three tiers. Depending on the server, it stays for good or goes away at the end.
+
+**Tier 1**, at once: the ground turns to paper.
+
+**Tier 2**, 3 seconds later: loose sheets on the ground, and the biome turns to paper. Every 4 seconds the sheets cut every enemy on it.
+
+**Tier 3**, 5 seconds later: piles and towers of paper and giant open books. Every 5 seconds the sheets wrap up to 3 enemies on it and hold them 1 second; as it ends, a last whirl of sheets strikes every enemy on it. Paper on fire or burnt does nothing.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 300 s |
+| Charge | 2 s |
+| Hold | 120 s |
+| Range | 24 blocks (area) |
+| Damage | 1–6 |
+| Tier 2 Cuts Every | 4 s |
+| Tier 3 Wraps Every | 5 s |
+
+- The damage above is what it really deals: 1 for each cut, 3 for a wrap, 6 to each enemy at the end.
+- **The land**: a disc of 24 blocks round the user (the server's `pasaLandRadius` in `inomissing-server.toml`, 8 to 64). It follows the user: as they move, new ground in the disc turns, and what already turned stays as it is. It turns ground from 16 blocks under the user's feet to 24 blocks over them; a cliff higher than that turns once the user has climbed.
+- **The wave**: the ground within 8 blocks of the user takes tier 1 at once. Farther out tier 1 runs from column to column at 2 blocks a second, faster the more land is already turned (up to 6 blocks a second): the whole land of radius 24 in about 12 seconds.
+- **The tiers**: a column takes tier 2 three seconds after it took tier 1, and tier 3 five seconds after tier 2, each time only once the four columns beside it hold the tier under. So the rim of the land stays at tier 1 and the next ring at tier 2: the land rises in steps from its edge.
+- **Tier 1, the ground**: every block of the natural relief with an open face (the floor, the side of a cliff, the underside of an overhang: dirt, grass, sand, gravel, rock, snow, ice, ores) and the block under it turn to paper: plain (about half), written or crumpled, mixed by place. A plant that cannot stand on paper goes.
+- **Tier 2**: loose sheets lie on about 40% of the floor. The biome turns to the paper land, from 8 blocks under the ground to 24 over it.
+- **Tier 3**: piles of paper 1 or 2 blocks high, towers of paper 5 to 8 blocks tall (one in most 6 by 6 squares), and one in three of them a giant open book instead, 3 by 2 blocks, lying flat on level paper. Sheets fly over the land. Piles, towers and books are placed whole or not at all: never into a block or a body.
+- **Trees** become, at tier 3, paper trees of the same shape: the trunk of book covers, the crown of paper piles. The other lands' decor turns too: mangrove roots to book covers, bushes of leaves to paper piles, lily pads to loose sheets. Water stays water.
+- **On the bodies**: every 4 seconds, every enemy on tier 2 or 3 is cut for 1 damage. Every 5 seconds, up to 3 enemies on tier 3, picked at random, are wrapped: 3 damage, then bound for 1 s (0.5 s for a boss) as by Paper Mummy ([Buried](../effects.md#effect-buried): no moving, striking or techniques) and thrown off their mount. When the land ends, every enemy on tier 3 takes 6 damage. A body more than 16 blocks under or 24 blocks over the ground is not on the land.
+- **Fire**: paper burns. An enemy standing on a column whose paper is on fire, or burnt away, takes nothing from the land. Paper that burns is not laid again during the same cast; with a land that stays, a later cast grows it again.
+- **What it never changes**: what somebody built, structures (in the base mod's structures, only their floors of soil), places where the user may not change blocks (protected areas, or the base mod's ability griefing rule off: the land then holds its tiers and changes nothing).
+- **Another awakening's land** (Syrup Land, Dai Numachi, Daishinrin...) is ground like any other: its ground turns to paper and its decor (candy canes, crystals...) is taken out. If both lands are temporary, whichever ends first, the right blocks come back.
+- **What it leaves** is the AkumaLib server setting `logiaAwakeningTerrain` in `akumalib-server.toml` (section `awakenedFruits`), read at each cast; a fruit can have its own mode in `logiaAwakeningTerrainFruits` (`"inomissing:pasa_pasa_no_mi=TEMPORARY"`):
+    - `PERMANENT` (default): the land stays paper for good, biome included. A later cast goes on from the tiers the land already holds; a column whose paper is gone or burning starts again from tier 1.
+    - `TEMPORARY`: every block and the biome come back when it ends (the grass under burnt paper too), also when the user dies, logs out or changes world, and when the server stops.
+    - `OFF`: the technique cannot be used ("Paper Land is turned off on this server.").
+- **Ends** after 120 s, when used again, or when the user dies or leaves the world. The cooldown of 300 s starts when it ends; a cast cut short gives a share of it. The other techniques can be used while it lasts.
+- Size: a smaller user's land is smaller; a giant's is not bigger than the setting. NPCs never use it.
+
+</div>

@@ -16,6 +16,7 @@ tags:
   - minorhinoceros
   - white wolf
   - wolf unit
+  - centipede
 ---
 
 # The beasts
@@ -43,7 +44,21 @@ Turn a beast round (drag), zoom (scroll or pinch), and pick another with the but
 - A foe it sees but cannot reach (beyond its post's reach, or with no way to him) gets a **Beast Roar**: a wave of sound that hits from afar, every five seconds.
 - It leaps at a foe standing above its way.
 
-Their strength follows the level, as the jailers' does. They drop nothing but the Blugori.
+Their strength follows the level, as the jailers' does: the smaller beasts have the numbers of [a jailer](staff.md#jailers-riflemen-and-hooded-guards) of a given level (Doriki drawn in its range, health = Doriki / 40), the great ones a row of their own in the [configuration](configuration.md#tower) (`beasts`, `bosses`). The blow is the whole hit of a plain strike; each move below says how it compares.
+
+| Beast | Numbers of | Doriki | Health | Blow | Armour |
+|---|---|---|---|---|---|
+| Venomous Spider | a level 1 jailer | 1,000 – 2,100 | 25 – 52 | 2 | 0 |
+| Manticore | a level 2 hooded guard (+30 % Doriki) | 2,340 – 4,160 | 58 – 104 | 3.5 | 1 |
+| Puzzle Scorpion | a level 2 jailer | 1,800 – 3,200 | 45 – 80 | 3.5 | 1 |
+| White Wolf | a level 4 jailer | 3,800 – 5,400 | 95 – 135 | 6 | 3 |
+| Basilisk | level 2's great beast | 8,800 | 220 | 16 | 10 |
+| Sphinx | level 2's boss | 24,000 | 600 | 14 | 14 |
+| each demon guard | level 4's great beast | 9,800 | 245 | 10 | 14 |
+
+They drop nothing but the Blugori, and the demon guards, who drop [the cell key](keys.md#cell-keys) of level 4 one time in fifty (2 %), as a jailer does.
+
+Since 0.2.0 every beast and demon guard has a **new, simpler look**: big blocks like vanilla's mobs, the roundness and patterns painted on. Their moves and sizes are the same; the venomous spider now has vanilla's spider shape, with the mod's own skin.
 
 ## The Blugori
 
@@ -63,6 +78,8 @@ The base mod's blue gorilla with its axe and its moves, here on the jailers' sid
 
 In the blade forest of level 1, one at each post. **Venomous Spider Bite** poisons for 7 seconds; **Venomous Spider Leap** jumps on a foe 3 to 6 blocks away, hits harder and poisons too.
 
+[![A venomous spider at its post in the blade forest of level 1](places/level-1-venomous-spider.webp)](places/level-1-venomous-spider.webp){ target="_blank" title="Open the picture full size" }
+
 ## The Basilisk
 
 <figure markdown>
@@ -78,6 +95,8 @@ One per tower, coiled at its post in the maze of level 2: a rooster's front and 
 
 A boss bar shows while it fights.
 
+[![The Basilisk at its post in the maze of level 2](places/level-2-basilisk.webp)](places/level-2-basilisk.webp){ target="_blank" title="Open the picture full size" }
+
 ## The Manticores
 
 <figure markdown>
@@ -89,6 +108,8 @@ A boss bar shows while it fights.
 
 **It talks**: when it spots a foe, and now and then while it sits near a player, it rears up and says something over its head — *"Pants! Pants!"*, *"My bounty was 30 million!"*, sixteen lines in all.
 
+[![A Manticore of a pack on level 2](places/level-2-manticore.webp)](places/level-2-manticore.webp){ target="_blank" title="Open the picture full size" }
+
 ## The puzzle scorpions
 
 <figure markdown>
@@ -96,7 +117,24 @@ A boss bar shows while it fights.
 <figcaption>Puzzle Scorpion</figcaption>
 </figure>
 
-**Swarms of three** in the maze of level 2. **Puzzle Scorpion Pinch** at close range; **Puzzle Scorpion Sting** hits harder and poisons (Poison II, 8 seconds).
+**Swarms of three** in the maze of level 2.
+
+- **Puzzle Scorpion Pinch**, on a foe within 2.5 blocks: both pincers snap shut before it, its blow (3.5), every second.
+- **Puzzle Scorpion Sting**, on a foe within 2.5 blocks: the tail whips over its head, 1.25 times its blow (about 4.4), and **Poison II for 8 seconds**, every 4 seconds.
+
+[![A swarm of puzzle scorpions in the maze of level 2](places/level-2-puzzle-scorpions.webp)](places/level-2-puzzle-scorpions.webp){ target="_blank" title="Open the picture full size" }
+
+### The centipede { #the-centipede }
+
+Since 0.2.0, **two or three scorpions after the same foe join into a centipede**, nose to tail, behind the one nearest to that foe, the head, when they are within 10 blocks of it. The others walk to their places on the head's path and keep there; each keeps its own health and can be struck on its own.
+
+- **The head** pincers, and runs **1.3 times as fast** as a scorpion.
+- **The last** stings over the body, onto the ground before the head.
+- **The middle one** kicks with its legs: **Puzzle Scorpion Legs**, half its blow (1.75) to whoever stands within 1.8 blocks of it, every 2 seconds.
+- Kill a segment and it drops off: the centipede goes on shorter (the head killed, the next one leads; one left alone is a scorpion again).
+- With **no foe for 10 seconds**, the centipede breaks back into scorpions, which walk home.
+
+It drops nothing.
 
 ## The Sphinx
 
@@ -140,7 +178,7 @@ A boss bar shows to those in its hall.
 
 </div>
 
-The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tall, in the hall around the stairs down to level 5. **9,800 Doriki, armour 14**, hard to push back. Each fights near its place and walks back to it after ten seconds with nobody to fight. A boss bar shows while one fights.
+The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tall, in the hall around the stairs down to level 5. **9,800 Doriki, 245 health, armour 14**, a blow of 10, hard to push back. Each fights near its place and walks back to it after ten seconds with nobody to fight. A boss bar shows while one fights.
 
 | Demon guard | Its blow | Its other move |
 |---|---|---|
@@ -148,6 +186,30 @@ The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tal
 | **Minorhinoceros**, a shy teal rhino who hides his face | **Minorhinoceros Clubs**, two clubs | **Demon Charge** |
 | **Minokoala**, a yellow koala who eats a leaf | **Minokoala Punch**, quick, with a knuckle-duster | — |
 | **Minozebra**, a zebra | **Minozebra Mace**, the heaviest | **Minozebra Push**: a shove that throws a foe far back |
+
+<div class="mob-gallery" markdown>
+
+<figure markdown>
+[![The Minotaurus at his place on level 4](places/level-4-minotaurus.webp)](places/level-4-minotaurus.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The Minotaurus on level 4</figcaption>
+</figure>
+
+<figure markdown>
+[![The Minorhinoceros at his place in the hall of level 4](places/level-4-minorhinoceros.webp)](places/level-4-minorhinoceros.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The Minorhinoceros in the hall of level 4</figcaption>
+</figure>
+
+<figure markdown>
+[![The Minokoala at his place in the hall of level 4](places/level-4-minokoala.webp)](places/level-4-minokoala.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The Minokoala</figcaption>
+</figure>
+
+<figure markdown>
+[![The Minozebra at his place in the hall of level 4, a jailer before him](places/level-4-minozebra.webp)](places/level-4-minozebra.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The Minozebra, a jailer before him</figcaption>
+</figure>
+
+</div>
 
 ## The white wolves
 
@@ -157,6 +219,8 @@ The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tal
 </figure>
 
 **The Wolf Unit**: six packs of four in the snowed-in forest of level 5, each following its leader. When one finds a foe, the pack joins in. **White Wolf Bite** at close range, **White Wolf Leap** on a foe 3 to 6 blocks away.
+
+[![A pack of white wolves in the snowed-in forest of level 5](places/level-5-white-wolves.webp)](places/level-5-white-wolves.webp){ target="_blank" title="Open the picture full size" }
 
 ## Spawn eggs
 

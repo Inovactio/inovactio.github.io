@@ -80,3 +80,25 @@ The direction is flattened and normalised for you. ⚠️ **A direction with no 
 ```java
 AkumaMotion.shoveAway(user, target, 0.8, 0.35);
 ```
+
+## A long leap and the "Flying is not enabled" kick
+
+*Since 7.0.0.* A server that does not allow flying kicks a player after 80 ticks off the ground, and no falling restarts that count in 1.20.1. A technique that throws its user for longer restarts it each tick of its own flight:
+
+```java
+AkumaMotion.restartFloatingCount(serverPlayer);
+```
+
+One call restarts the count once and keeps nothing. ⚠️ Bound the flight yourself: stop calling at the landing, in water, at death, when the form is lost and after a most time.
+
+## A blow that pushes further: `BlowPushes`
+
+*Since 7.1.0 (#992).* A passive whose blows throw further marks the target when the blow lands, in its `LivingHurtEvent`:
+
+```java
+BlowPushes.mark(target, 1.5F);   // every knockback target takes in this tick x1.5
+```
+
+Every knockback the target takes in that same tick (the hurt's own, a sprint's, an enchantment's) is multiplied by the
+factor, then the mark is forgotten. Two marks in one tick multiply. It adds to the size's push (`SizeKnockback`), it does
+not replace it.

@@ -2,6 +2,125 @@
 
 Every Missing Missing no Mi release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all).
 
+## 9.1.0 { #v9-1-0 }
+
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10137857)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>12 more awakenings, and Logia lands.</strong> Ami, Choki, Kama, Mori, Gasha, Fuwa, Numa, Pasa, Ame, Shiro, Juku and Soru
+get their awakening. Each has an awakening technique of its own, and its base techniques grow stronger once the fruit
+is awakened. The four Logia awakenings turn the land around the user into forest, swamp, candy or paper. Mori, Numa,
+Ame and Pasa users can also dive into their own matter and travel through it.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib 7.1.0</strong> or newer.
+Client and server. Curios is optional, 5.2.0 or newer.</p>
+<p>⚠️ <strong>Update AkumaLib to 7.1.0 on the server and on every client.</strong> Both sides need the same version.</p>
+<p>⚠️ <strong>The awakenings need the base mod's server option "Enable Awakenings"</strong>, which is off by default. Without it
+no fruit is awakened and the awakening techniques stay locked.</p>
+<p>⚠️ <strong>The Logia lands stay by default.</strong> Daishinrin, Dai Numachi, Syrup Land and Paper Land change the land for good
+unless the server sets AkumaLib's <code>logiaAwakeningTerrain</code> (in <code>akumalib-server.toml</code>) to bring it back at the end, or
+to turn these techniques off.</p>
+<hr />
+<h2>New awakenings</h2>
+<p>Each awakening technique is in the Awakening tab and needs the awakened fruit. Its values are in its tooltip and on the
+wiki, and the base techniques show their awakened values in gold.</p>
+<ul>
+<li><strong>Ami Ami no Mi.</strong> <strong>Mucho Tenmo</strong> lays a barbed web 12 blocks round on the ground for 12 s. Enemies on it are
+  slowed, hurt for 3 a second and wrapped for 1 s when they move, and their arrows and shots stop in the air.
+  Cooldown 60 s. Awakened, the nets need no material and each has its own cooldown. Mucho Neto Net throws a fan of 3
+  nets that hold 5 s, and Mucho Tetsujo Mo cages up to 4 enemies. Neto Net Hoso Mo's dome is 8 blocks wide for 10 s.
+  Mucho Cho Shi Mo, Mucho Kaji Mo and Millionet hold 4 s, the burning nets burn 8 s, and No Shock Taimo takes 85 % off blows, with Zenshin Taimo reaching 14 blocks.</li>
+<li><strong>Choki Choki no Mi.</strong> <strong>Dai Hasami</strong> raises two blades of the ground, 16 blocks long, where the user aims, up to
+  20 blocks away. They shut at once on every enemy between them for 30 and pinch them 2 s. No block is changed.
+  Cooldown 45 s. Awakened, Hasami cuts up to obsidian and Kamikiri cuts twice as fast. O Kanabashi dashes 36 blocks,
+  and Kirikabe's wall is 15 by 9 for 20 s. Dai Setsudan cuts every enemy in a 90° arc, and Kami Hashi's bridge is
+  48 blocks long. Keep Out, Kirisaki and more get stronger too.</li>
+<li><strong>Kama Kama no Mi.</strong> <strong>Kama Kama no Ryōiki</strong> turns the air 10 blocks around the user into sickles for 12 s. It
+  follows the user, cuts every enemy in it for 3 a second, cuts the enemy shots that come in, and cuts the grass and
+  leaves. Cooldown 60 s. Awakened, Kama Tsume has no time limit and all 8 techniques throw more blades, cut farther or
+  last longer.</li>
+<li><strong>Mori Mori no Mi.</strong> <strong>Daishinrin</strong> spreads a forest of the place's own trees up to 64 blocks around the user for
+  180 s, in three tiers. First grass and flowers, then young trees, moss and the forest biome after 5 s, where
+  enemies are slowed. 10 s after that come great trees, the trees already there grow into great trees of their own wood,
+  and roots seize up to 3 enemies every 4 s. Cooldown 300 s. Awakened, Jukon, Edayari, Senbon Kui, Konwan, Jurin Heki,
+  the golem, Wakagi, Bokarin, Hanaguruma, Hisho, Kogosei and Hosaku get stronger, and fire hurts the user less.</li>
+<li><strong>Numa Numa no Mi.</strong> <strong>Dai Numachi</strong> turns the land 24 blocks around the user into a bottomless swamp for 120 s,
+  in three tiers. At once the whole swamp is the user's own, for Hikizuri Komi, Numa no Te and Numa Kura. Pools and the
+  swamp biome come after 3 s, and enemies get Slowness II. After 5 s more, mangroves grow, the trees already there
+  turn to mangroves, and every 5 s each enemy is swallowed for a moment. Cooldown 300 s. Awakened, all 10 techniques
+  hold longer, reach farther or shoot more.</li>
+<li><strong>Ame Ame no Mi.</strong> <strong>Syrup Land</strong> turns the land 24 blocks around the user into a land of candy for 120 s. First
+  comes syrup that slows, then crystal sugar and syrup pools after 3 s, which stick the enemies. After 5 s more come
+  candy canes, and up to 3 enemies are hardened in syrup every 4 s, for 4. It ends with 8 to every enemy on it.
+  Cooldown 300 s. Awakened, Syrup Spear reaches 18 blocks, Spike Burst and Syrup Pool are 6 blocks wide, and Slingshot
+  recovers faster.</li>
+<li><strong>Pasa Pasa no Mi.</strong> <strong>Paper Land</strong> turns the land 24 blocks around the user into paper for 120 s. Loose sheets come
+  after 3 s and cut every enemy. After 5 s more come piles, towers and giant books, and up to 3 enemies are wrapped every
+  5 s. It ends with 6 to every enemy on it. Burnt paper does nothing. Cooldown 300 s. Awakened, every technique grows:
+  more sheets and pages, the Sefer reach 28 blocks, Paper Wall has 11 panels, and Sefer Briah heals more.</li>
+<li><strong>Gasha Gasha no Mi.</strong> <strong>Desmontaje Total</strong> sends out a wave 14 blocks around the user. It hits every enemy for 6
+  and takes apart their weapons and armor for 10 s (5 s on a boss). Then their gear comes back, and it is never lost.
+  The pieces fuse into an iron cage around the enemy with the most health. Cooldown 120 s. Awakened, every construction
+  is free. Muralla is 17 by 9, with two turrets and three soldiers, and Unión Armado and Blindado last twice as long and
+  hit harder.</li>
+<li><strong>Fuwa Fuwa no Mi.</strong> <strong>Ukishima</strong> tears out the ground where the user looks, 16 blocks round, 10 deep at the middle and
+  2 at the rim. It lifts it 25 blocks into the air with everyone on it, for up to 30 s. It then falls back into its
+  hole, the enemies still on it take 30 instead of fall damage, and the ground is whole again. Cooldown 60 s.
+  Awakened, Fuyu flies up to 120 blocks high, Shishi Odoshi makes 5 lion heads, Chimaki buries 8 enemies, and the
+  whole kit gets stronger.</li>
+<li><strong>Shiro Shiro no Mi.</strong> <strong>Fortress Rising</strong> raises a castle 24 blocks around the user for 120 s: a courtyard, then a
+  rampart with a gate after 3 s, then four towers after 8 s. The walls swallow the enemy nearest them every 4 s and a
+  tower spits it onto another enemy. At the end the gate throws out every enemy still inside for 8. Everything comes
+  back as it was. Cooldown 300 s. Awakened, Body Cannons, Big Volley, Portcullis, Drawbridge, Castle Tank, Big Father
+  and Open the Doors get stronger.</li>
+<li><strong>Juku Juku no Mi.</strong> <strong>Juku Juku: Sudden Ripening</strong> sends a wave of ripening every 6 s, 24 blocks around the user, for
+  30 s. The ground rots and crumbles, what is built falls into ruin, crops and young animals ripen, and enemies grow
+  old. Every crumbled block comes back at the end. Cooldown 180 s. Awakened, all 5 techniques reach farther, and the
+  rotting ones rot faster.</li>
+<li><strong>Soru Soru no Mi.</strong> <strong>The Land Comes Alive</strong> gives a soul to the land 32 blocks around the user for 60 s. A giant
+  tree rises at her side and strikes her enemies. Each enemy is fought by two homies made of the land, and living walls
+  rise at the edge to keep them in. Everything goes back at the end. Cooldown 180 s. Awakened, the homies have half
+  again as much health and hit half again as hard, a lost soul comes back after 30 s instead of 60, and every technique
+  gets stronger.</li>
+</ul>
+<h2>New techniques</h2>
+<ul>
+<li><strong>Soul Infusion (Soru Soru).</strong> The user puts a soul into a tree, rock or flower and it becomes a homie that follows
+  her and obeys Command, 3 at once (5 awakened). The block never comes back.</li>
+<li><strong>Kodama (Mori Mori), Numa Tsutai (Numa Numa), Syrup Dive (Ame Ame) and Paper Dive (Pasa Pasa).</strong> Crouch on wood
+  and leaves, mud, syrup and candy, or paper, and the user sinks in and travels through it.</li>
+</ul>
+<h2>Changes</h2>
+<ul>
+<li><strong>Keep Out (Choki Choki).</strong> Each press throws the next slab, and the slot counts the slabs left. After 10 s without a
+  press, the slabs left fall away.</li>
+<li><strong>Blindado (Gasha Gasha)</strong> now holds together with the Unión Armado colossus. Their fists and armor add up, and the
+  colossus turns the Haki blue.</li>
+<li><strong>Phantom Dragon (Bijo Bijo)</strong> rises 8 blocks ahead of the user and stands 10 blocks tall.</li>
+<li><strong>Thorheim and Ragna Go-Arrow (Nidhoggr)</strong> leave from the drawn dragon's mouth, for every player who sees them.</li>
+<li><strong>Batto Batto and its Vampire model.</strong> The bat forms are drawn after Minecraft's new bat.</li>
+<li><strong>Geburtstag</strong> no longer puts out the user's last own soul.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>The Ami Ami's thrown nets share their cooldown again for its whole length. Before, one net could follow another at
+  once.</li>
+<li>Millionet now burns its target for 4 s, as its description says.</li>
+<li>Hasami's punches get the awakened bonus.</li>
+<li>Tooltips: Syrup Land, Paper Land and the Giant Tree's branch show the damage they really deal; awakened, Sacrifice
+  says up to 8 souls, and the blows of the Thundercloud, the Sun, the Soul Sword, Misery and the infused homies show
+  the x1.5 they get.</li>
+</ul>
+<h2>For servers and modpacks</h2>
+<ul>
+<li>New options in <code>inomissing-server.toml</code> set how far each Logia land spreads, from 8 to 64 blocks: <code>moriForestRadius</code>
+  (64 by default), <code>numaSwampRadius</code>, <code>ameFloodRadius</code> and <code>pasaLandRadius</code> (24 by default).</li>
+<li>AkumaLib's <code>logiaAwakeningTerrain</code> decides for all four whether the land stays, comes back at the end, or cannot be
+  used. <code>logiaAwakeningTerrainFruits</code> sets it fruit by fruit.</li>
+<li>New block tags say which blocks each Logia travels through (<code>inomissing:logia_block_pass/...</code>), what Sudden Ripening
+  may rot and what Fortress Rising may push through.</li>
+</ul>
+</div>
+
 ## 9.0.0 { #v9-0-0 }
 
 <small>Released 2026-12-06 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/9973115)</small>

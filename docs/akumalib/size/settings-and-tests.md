@@ -30,7 +30,7 @@
 | `sprintExponent`, `sprintCeiling` | `0.5` (square root), `3.0` |
 | `sinkExponent`, `sinkCeiling` | `0.5` (square root: the sinking speed in water, idle, x2 at SIZE 4), `3.0` |
 | `liftRatio` | `2.0` (no grab of a body more than twice the grabber's size; 0: no limit) |
-| `mountMaxSize` | `2.0` (no vanilla mount over SIZE 2; 0: no limit) |
+| `mountMaxSize` | `2.125` (no vanilla mount over SIZE 2.125, the top of a SIZE 2 slider; 0: no limit) |
 | `sizeSlider` | `true` (false: no creator slider, its share ignored, each player's setting kept) |
 | `raceBaseSizes` | `true` (false: every race at a man's base 1, giants too) |
 | `sizeSliderUnderOne` | `true` (false: a body the slider made smaller than a man keeps a man's figures, only its body is smaller) |

@@ -1,6 +1,6 @@
 # Terrain
 
-Two classes that change the world around the user in one sweep: a wave that converts blocks outward, and a flood that covers the ground after a charge.
+Classes that change the world around the user in one sweep: a wave that converts blocks outward, an explosion that swells and carves a crater, and a flood that covers the ground after a charge.
 
 ## `BlockWaveAbility`
 
@@ -105,6 +105,30 @@ private void onChargeEnd(LivingEntity entity, IAbility ability) {
 
 !!! danger "Set the cancel flag before `stopCharging`"
     `stopCharging` fires the charge end event immediately, and that event also fires when the charge is interrupted from outside. Set `chargeWasCancelled` **before** calling `stopCharging`, or better, compare your own tick counter with the full charge time, which also catches stops you never see.
+
+## `SwellingBlastAbility`
+
+A `BlockWaveAbility` for an explosion that swells where a breath or a beam ends (Missing's Thorheim and Bolo Breath). The ball's radius goes as the square root of time, fast then slower. It carves a crater as it grows, column by column by the distance along the ground, and strikes a body in the tick its column is reached, if the body is in the ball: once per blast, before its floor goes, even well below or above the centre.
+
+```java
+// when the beam ends, at `end`: the beam's own targets are spared
+this.startBlast(entity, end, sizedRadius, 60, beamTargets);
+
+@Override
+protected void strikeInBlast(LivingEntity entity, LivingEntity target) {
+    this.dealDamageComponent.hurtTarget(entity, target, damage);
+}
+
+@Override
+protected void onBlastTick(ServerLevel level, LivingEntity entity, Vec3 centre, double reach) {
+    // particles and sounds on the front
+}
+```
+
+- **The radius you give is the final one.** Size it as your kit sizes its other areas; the wave's own size factor is taken back out of it, so it is not applied twice.
+- **The crater spares** air, liquids, `WITHER_IMMUNE` blocks, any block with a block entity, and what `AkumaProtection.canBreakBlocksAt` refuses. Override `canAffectBlock` / `processBlock` for another ground.
+- **One strike per blast.** The blast keeps its own register, seeded with the targets you spare; a new `startBlast` starts a new one. A body struck once is not struck again however the front passes it. Use a blow that lands even inside the target's hit frames if another hit may come just before (`AkumaAbilityHelper.hurtBurst`).
+- **What is seen of the ball** (an entity, a renderer) stays with the addon: only the logic is shared.
 
 ## `OceanAbility`
 

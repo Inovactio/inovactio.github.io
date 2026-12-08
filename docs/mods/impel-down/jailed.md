@@ -77,17 +77,17 @@ When your time is done you are set down where you were taken, **your gear back i
 
 Once your cell is open, your cuffs come off and your abilities come back; the chat says *"Your cell is open: get out of the prison to escape!"* — and from then on **the guards hunt you** like any intruder. Your gear is still in the depot: go and take it on your way.
 
-**Out through the great gate** of level 0 and you have escaped: your bounty grows.
+**Out through the great gate** of level 0 and you have escaped: your bounty grows, a **new wanted poster** is issued with it, and you earn the title **Impel Down Escapee** and the advancement **Great Escape** ([bounty and titles](renown.md)).
 
-| Level | 1 | 2 | 3 | 4 | 5 | 6 |
+| Level of your cell | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
-| Bounty for the escape | 1,000 | 3,000 | 6,000 | 10,000 | 20,000 | 35,000 |
+| Bounty for the escape | 10,000 | 25,000 | 50,000 | 75,000 | 150,000 | 300,000 |
 
-At most **one escape bounty a day** (a Minecraft day): after that, *"No more bounty for an escape today"*.
+At most **one escape bounty a day** (a Minecraft day): after that, *"No more bounty for an escape today"* (the title and the advancement come all the same). Only a player who may gain bounty is paid: a pirate or a revolutionary, never a Marine, a bounty hunter or a civilian.
 
 - **Back in your shut cell** (or killed, or beaten again while loose): you are a prisoner again, and your time goes on.
 - Leaving the tower **some other way** than the great gate: you are free, but with no bounty for it.
 
 ## Marines and bounty hunters who loot
 
-The Marines and bounty hunters may not loot the prison. Taking from a tower chest, breaking one, freeing prisoners, or striking a jailer counts. The first time, a warning; **the second time, you turn pirate**, with a bounty of at least that level's escape bounty. Taking back your own gear from a depot does not count.
+The Marines and bounty hunters may not loot the prison. Taking from a tower chest, breaking one, freeing prisoners, or striking a jailer counts. The first time, a warning; **the second time, you turn pirate**, with a bounty of at least that level's escape bounty (10,000 on level 1 to 300,000 on level 6). Taking back your own gear from a depot does not count.

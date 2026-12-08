@@ -118,7 +118,7 @@ He always drops the **Master Key** and the **Lift Key**.
 
 The master of the prison, at **his post in the hall of level 6**, in a black horned cap and a greatcoat. **7,500 Doriki, 1,500 health, armour 16**, a **Devil Fruit** of the third tier, and the same arts as the chief of the guard. A boss bar shows while he fights.
 
-He always drops the **Lift Key**. Beating him on level 6 is the challenge **Rock Bottom**.
+He always drops the **Lift Key** and the **Vault Key**, which opens [the Devil Fruit vault](the-vault.md) behind his post. Beating him on level 6 is the challenge **Rock Bottom**; beating him and getting out of the prison alive in the same trip is the challenge [**Impel Down Beaten**](renown.md#impel-down-beaten).
 
 ## What they drop
 

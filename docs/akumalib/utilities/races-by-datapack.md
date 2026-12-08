@@ -39,6 +39,14 @@ AkumaLib race file example:creator: no race racemod:wotan is registered (its mod
 AkumaLib race files: 1 added, 2 removed, 2 sized
 ```
 
+That line is a WARN, in every game without the addon. For an entry that is expected to be missing at times (an addon
+hiding another addon's race, say), name it `{ "id": "...", "required": false }`, in `remove` or `add`: absent, it is
+skipped with no WARN (#1149).
+
+```json
+"remove": [ { "id": "cartaddon:sky_folk", "required": false } ]
+```
+
 !!! warning "Never an empty creator"
     The base mod's random pick needs one race. Files that would remove every race are logged and their removals of
     main races dropped.

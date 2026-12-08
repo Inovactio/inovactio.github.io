@@ -38,10 +38,11 @@ Where the prisons are.
 | `mendIdleMinutes` | `10` | A player who has not moved for this long no longer holds the mending off. |
 | `mendCapHours` | `3` | Hours players inside can hold the mending off; then it comes anyway. |
 | `postRadius` | `48` | A guards' post puts its people down when a player is this close. |
-| `fruitBoxes` | `1.0` | The chances of a Devil Fruit box in the tower's chests, times this. `0` means no box at all, not even level 6's. |
+| `fruitBoxes` | `1.0` | The chances of a Devil Fruit box in the tower's chests, times this. `0` means no box at all, not even level 6's, and an empty [vault](the-vault.md). From `0` to `10`. |
+| `vaultRefillEvery` | `3` | [The Devil Fruit vault](the-vault.md) is filled again at one mending of its tower in this many, at random. `1`: at every mending. From `1` to `100`. |
 | `prisonerFruitChances` | `0.003, 0.015, 0.05, 0.08, 0.15, 0.25` | The chance that a prisoner holds a Devil Fruit, by level 1 to 6. |
 | `prisonerFruitTiers` | levels 1–2 tier 1; 3–4 mostly tier 2; 5–6 mostly tier 3 | The weights of the three fruit tiers, one row per level. |
-| `escapeBounty` | `1000, 3000, 6000, 10000, 20000, 35000` | The bounty an escaped player gains, by the level of his cell; also the least bounty of a Marine who [loots the prison](jailed.md#marines-and-bounty-hunters-who-loot). |
+| `escapeBounty` | `10000, 25000, 50000, 75000, 150000, 300000` | The bounty an escaped player gains, by the level of his cell, once a Minecraft day. Also what a break-in out alive pays for the deepest level reached, a fifth of it what a freed prisoner who gets out pays his liberator, and the least bounty of a Marine who [loots the prison](jailed.md#marines-and-bounty-hunters-who-loot). See [bounty and titles](renown.md). |
 | `jailers` | [the table on the staff page](staff.md#jailers-riflemen-and-hooded-guards) | One row per level, 0 to 6: the jailers' Doriki (from, to), blow, armour, haki and share of hoods. |
 | `hoodDoriki` | `0.3` | How much more Doriki a hooded guard has: 30 %. |
 | `chiefHealth` | `3.5, 3.0, 8.0` | The health of the head jailers, the chief of the guard and the warden, as times Doriki / 40. |
@@ -83,7 +84,8 @@ A datapack can replace:
 
 - `data/inoimpel/tags/worldgen/biome/gate_biomes.json`: where prisons may stand (deep oceans);
 - `data/inoimpel/arrest/level_bounties.json`: the bounties that send a prisoner to levels 2 to 6 (`15000, 50000, 75000, 100000, 250000`);
-- `data/inoimpel/prison_races/level1.json` to `level6.json`: the [prisoners' races](prisoners.md#races-and-giants) per level.
+- `data/inoimpel/prison_races/level1.json` to `level6.json`: the [prisoners' races](prisoners.md#races-and-giants) per level, in percent down to a hundredth, and the races only a woman draws (`women_only`);
+- `data/inoimpel/freed_tempers/plain.json` and `fruit.json`: the shares of [freed prisoners](prisoners.md#follow-fight-or-flee) who follow, fight or flee, without and with a Devil Fruit (`1, 2, 1` and `3, 4, 1`).
 
 ## The `/impel` command
 

@@ -135,7 +135,7 @@ Since 0.6.0 each land has its own tastes, the same in all its villages. A mercha
 
 The lists are item tags, `inocruise:regional/local/<land>` and `inocruise:regional/wanted/<land>` (`plains`, `desert`, `snowy`, `savanna`, `taiga`): a data pack can change them.
 
-What else moves a price: your [name in the village](villages.md#your-name-in-a-village) (5 to 15 % off for one it likes, 10 to 25 % more for one it distrusts), a [noble town](towns.md#the-noble-quarter) (25 % dearer) and a trader's traits.
+What else moves a price: your [name in the village](villages.md#your-name-in-a-village) (5 to 15 % off for one it likes, 10 to 25 % more for one it distrusts), a [noble town](towns.md#the-noble-quarter) (25 % dearer) and a trader's traits. Since 0.9.0 a [modified human](villages.md#the-people) of Race Race no Mi pays **25 % more** at every stall and gets **25 % less** for what they sell, and the price says why: "They fear you: dearer to buy, less for what you sell".
 
 ## The stall
 

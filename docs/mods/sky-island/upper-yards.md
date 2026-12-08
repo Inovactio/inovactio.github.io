@@ -64,7 +64,7 @@ The warriors of Shandora, and their chief, guarding their land. **They attack on
 
 <figure markdown>
 ![A Shandia warrior with wings and skates, a Shandia spear in his hand](mobs/shandia-warrior.png)
-<figcaption>A warrior with his spear (one of six looks)</figcaption>
+<figcaption>A warrior with his spear</figcaption>
 </figure>
 
 <figure markdown>
@@ -78,6 +78,9 @@ In 3D: drag to turn, scroll or pinch to zoom; the buttons change the look. The w
 
 <div class="model-viewer" data-models="../models/" data-ids="shandia-warrior shandia-chief"></div>
 
+- **Their looks** (since 1.1.0): every warrior has a face of its own, **one in four a woman**: tanned to dark skin, black hair mostly, **war paint** (stripes, dots or a band) on three in five, a **tattoo** on the arm or the chest on two in three. The chief, after Wyper, has his crest, his paint and his great tattoo.
+- **Their clothes are items** (since 1.1.0): feather headbands, a khaki cap or a striped turban (a third go bare-headed), the leather strap, a woman's chest band, the fibre skirt or a leopard loincloth, sandals, and now and then **Kamakiri's glasses and fur shawl** or **Braham's jacket**; the chief wears his regalia. See [Clothes](clothes.md#the-shandias).
+- **With [Race Race no Mi](../race-race-no-mi/sky-people.md)** (since 1.1.0), the warriors and the chief **are Shandias** of that mod: its Shandia passive (+3 attack damage and +2 toughness on the ground, +4.5 and +3 in Skypiea, where the sky people are always at full strength) and the techniques it gives an NPC.
 - Their skills, from dials: the burn bazooka, impact, a breath dash, a sky step, and the chief's reject.
 - Their arrows and bullets pass through other Shandias: they never hit their own.
 - Since 1.0.2 Marines, bounty hunters and revolutionaries can hurt a Shandia who attacks them or struck them; peaceful Shandias stay off-limits to them.
@@ -120,7 +123,7 @@ The spear, the bazooka and the shield have a 3D model of their own: turn them (d
 
 **The hidden village**: the Shandias' own village, in a **pocket of cloud on the sea at the island's foot**, its only opening facing the sea. Six tipis round a square, the **statue of Kalgara**, totems along the path, and the chief by the fire.
 
-There is **a chest in every tipi**: weapons, war dials, gold and emeralds, an extol pouch, food and arrows — and now and then a Wooden or an Iron Box.
+There is **a chest in every tipi**: weapons, war dials, gold and emeralds, an extol pouch, food and arrows — and now and then a Wooden or an Iron Box. Since 1.1.0 **one chest in three holds a piece of the Shandias' clothes**: Kamakiri's glasses, Kamakiri's shawl or Braham's jacket one chest in twenty-five each, any of the ten others about one in fifty (see [Clothes](clothes.md#the-shandias)).
 
 ## Sacrificial altars
 
@@ -139,8 +142,8 @@ The offerings are modest: Vearth, gold nuggets, fruit, now and then a pouch of e
 
 On the summit of an Upper Yard that has neither a Giant Jack nor the City of Gold — a little over one island in four — stands **Enel's residence**: a great stair of cloud up the flank, an esplanade, the hall with the red roof, the throne and its ring of **Thunder Drums**.
 
-- **Four divine soldiers** keep it, and their commander, the **Divine Soldier Commander**, a mountain of a man with three announced attacks. They fight empty-handed with their dials — the Axe Dial's blade, the Flash Dial that blinds whoever looks at it, the Breath Dial's gust, skates under their feet — and **attack on sight**.
-- **The treasure** lies at the foot of the throne, as rich as the chest under the Golden Bell: one or two boxes every time, gold, a heavy pouch of extol, dials.
+- **Four divine soldiers** keep it, and their commander, the **Divine Soldier Commander**, a mountain of a man with three announced attacks. Since 1.1.0 each soldier has a face of his own (bald, his horns matching his skin) and wears **the white uniform as items** (robe, trousers, sandals; see [Clothes](clothes.md#enels-divine-soldiers)); the commander keeps his own body. With [Race Race no Mi](../race-race-no-mi/sky-people.md), the soldiers and their commander **are Birkans** of that mod: Enel's army came with him from Birka. They fight empty-handed with their dials — the Axe Dial's blade, the Flash Dial that blinds whoever looks at it, the Breath Dial's gust, skates under their feet — and **attack on sight**.
+- **The treasure** lies at the foot of the throne, as rich as the chest under the Golden Bell: one or two boxes every time, gold, a heavy pouch of extol, dials — and since 1.1.0 a piece of the divine soldiers' uniform in about one chest in four.
 - Now and then **a patrol** of two or three divine soldiers walks the jungle.
 - Since 1.0.2 the divine soldiers and their commander are **bandits**, like Enel and his priests. **Marines, bounty hunters and revolutionaries** fight back here since 1.0.2: they can hurt Enel's divine soldiers, and the Shandias, Birka's guards and the White Berets who attack them or who struck them. Peaceful Shandias, guards and White Berets stay off-limits to them. Pirates change nothing.
 
@@ -178,6 +181,8 @@ Four challenges of Mine Mine no Mi's **challenges menu**, under a category of th
 | **Iron** — Ohm | crowns of barbed wire on the pillars | the **Iron Cloud**, and his giant dog **Holy** |
 
 A win pays as the base mod's challenges do, and now and then a dial: Impact, Breath or Flame from Satori, Axe, Breath or Flame from Shura, Milky or Breath from Gedatsu, Eisen or Milky from Ohm — more often in Hard, where an **ancient manual** may come too. The first Standard win opens the Hard version.
+
+With [Race Race no Mi](../race-race-no-mi/sky-people.md) installed (since 1.1.0), the four priests and Enel himself **are Birkans** of that mod, as they are in the story: they keep that race and its passive in their Ordeals instead of being plain humans.
 
 The priests' own weapons, Shura's **Heat Javelin** and Ohm's **Eisen Whip**, are never dropped: they are in the creative tab only.
 

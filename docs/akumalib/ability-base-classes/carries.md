@@ -6,7 +6,7 @@
 
 - **The seizing**, at once or after a wind-up. With a wind-up, the target named at the press is taken at its end only if it is still in reach and does not refuse it, which gives it time to step out or to guard.
 - **The hold:** every tick the body is taken to `holdPoint`, with the base mod's `GRABBED` effect, and its fall distance is cleared.
-- **The ways it ends**, told apart in `onCarryEnd`: `TIMED_OUT`, `LET_GO` (a second press), `LOST` (dead, gone or out of reach), `TAKEN` (another ability called `release`) and `BROKE_FREE`.
+- **The ways it ends**, told apart in `onCarryEnd`: `TIMED_OUT`, `LET_GO` (a second press), `LOST` (dead, gone or out of reach), `TAKEN` (another ability called `release`), `BROKE_FREE` and `CUT_SHORT` (the base mod stopped it from outside: the user died or left the game, or the technique left the bar).
 - **The way out for the body**, set by `getEscape()`: `Escape.anyBlow()` (the default: one blow landed on the carrier), `Escape.afterDamage(total)` or `Escape.none()`. Only the carried body's own blows count.
 - **The lines over the hotbar**, refreshed with the seconds left: one for the carrier, one for a carried player. Each ability writes its own text.
 - **The cooldowns:** the full one when the carry ends, `getMissCooldown()` when the target got out of the seizing, half a second when the press found nobody.
@@ -58,6 +58,7 @@ public class MyCarryAbility extends CarryAbility {
 | `getMissCooldown()` | the full cooldown | cooldown when the target got out of the seizing or refused it |
 | `getLostDistance()` | 6 | blocks from its place beyond which the body is let go |
 | `getEscape()` | `Escape.anyBlow()` | how the body frees itself |
+| `getNpcHold()` | -1 | *Since 6.9.0.* An NPC never presses a second time. With this set to 0 or more, an NPC lets go after this many ticks of holding, as a second press would (`End.LET_GO`: a throw, a drop). At -1 it holds until `getHoldTime()` runs out. |
 | `stillInReach(user, target)` | the target is still what `findTarget` returns | asked at the end of a wind-up |
 | `isRefused(user, target)` | never | asked when the body would be seized; `CarryAbility.isGuarding(target)` is true for a raised shield or a running guard ability |
 

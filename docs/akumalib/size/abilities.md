@@ -12,7 +12,7 @@ float damage = AkumaSize.factor(entity, ability, AkumaSize.Family.DAMAGE); // 1 
 Nothing has to be called for most abilities:
 
 - the range of a `RangeComponent` (area range, line distance and width) and the damage of a `ProjectileComponent` carry a size bonus on their own bonus managers, put on every ability of a big body each tick (`SizeBonuses`), so tooltips show it;
-- every hit through `DealDamageComponent.hurtTarget` is multiplied by the damage factor;
+- every hit through `DealDamageComponent.hurtTarget` is multiplied by the damage factor (and, for an awakened fruit's own abilities, by x1.5 on top: [Awakening abilities](../core-concepts/awakenings.md#an-awakened-fruit-hits-harder));
 - every ability projectile hits harder once: `getNewProjectile` applies the bonus manager, and a projectile made any other way gets its owner's damage factor when it joins the world (`SizeProjectiles`).
 - every ability projectile grows with its owner when it joins the world: its boxes against entities and blocks by the reach factor (square root, up to x3), and its drawing with them (the factor goes to the clients in its spawn data). It still starts from its owner's eyes, which are at a big body's real height.
 - every ability projectile flies as far as its owner reaches (#685): at its first server tick its life grows by the reach factor, and its speed makes up what air drag takes from the longer life, so it covers the factor times a man's distance (a 12-block giant's Hiken x2.58). A shot that sets its own speed every tick (homing) keeps its own speed and flies x the factor too (#703). Once, saved with it. Not grown: a projectile standing still at its first tick (held, placed: its life is a duration), beams (`NuLightningEntity`, next item), and the types of `akumalib:size_life_exempt` (the base mod's weather balls, which slow down and hover; a pack adds its own). An AkumaLib boomerang's outward leg is grown the same way, not its life: it turns back x the factor as far out.
@@ -40,3 +40,14 @@ AkumaSize.addFactorScale((entity, family) -> isHunchedGiant(entity) ? 0.5F : 1.0
 - Applies wherever an ability's factor is read: `factor`, `factorFor`, `cooldownFactor`, the searches of `AbilityContext` and the spawns' stamp (`AkumaSpawnSize.of`). Answer 1 for what the state does not touch; mind that `COOLDOWN` x0.5 is a shorter wait.
 - Never under a man's figures (1), nor under a small body's own factor below 1: a giant x4 at x0.5 is x1, a body x2 at x0.5 stays x1.
 - Scales multiply together. `removeFactorScale` takes one back. With none registered nothing is asked and nothing costs (`FactorScaleGameTests`).
+
+## Grown in flight, grown items (#853)
+
+- `AkumaSpawnSize.growInFlight(entity, factor)`: a spawn already in the world grows by `factor` on top of its stamp (a
+  giant's arrow x2, grown x2, is x4): box, drawing on every client that sees it (`SyncSpawnScalePacket` to its trackers),
+  and for a moving base-mod projectile its boxes and what is left of its flight. Once per spawn, server side. Living
+  bodies are left out.
+- `ItemDrawScale`: an item drawn bigger than it is. A scale saved on the stack (`ItemDrawScale.set(stack, 2)`, tag
+  `akumalib_item_scale`, 1 takes it off) is drawn in the hand (first and third person, around the grip), on the ground
+  and in a frame, never in a slot. A client source of its own (`ItemDrawScale.addHeld`) grows what a body holds for a
+  moment without touching the stack. Only the look: the kit gives the reach or the damage itself.

@@ -15,13 +15,13 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **0.1.0** (beta) |
+| Version documented | **0.2.0** (beta) |
 | Mod id | `inoimpel` |
 | Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down) · [changelog](changelog.md) |
 | Languages | English |
 
 !!! warning "Beta"
-    This is the first version. Things may still change and bugs are likely: please report them.
+    This is still a beta. Things may still change and bugs are likely: please report them.
 
 ## Requirements
 
@@ -30,7 +30,7 @@ tags:
 | Minecraft | 1.20.1 |
 | Forge | **47.4.2** or later |
 | [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | **0.11.6** or later |
-| [AkumaLib](../../akumalib/index.md) | **6.8.1** or later |
+| [AkumaLib](../../akumalib/index.md) | **7.1.0** or later |
 | [Race Race no Mi](../race-race-no-mi/index.md) | optional: prisoners of other races, giants included |
 
 Client **and** server.
@@ -46,6 +46,8 @@ Client **and** server.
 | **[The prisoners](prisoners.md)** | life in the cells, breakouts, their Devil Fruits, their races and the giants |
 | **[Keys, lifts and desks](keys.md)** | the cell keys of each level, the master key and the control desk, the lift key and the staff lift |
 | **[Jailed](jailed.md)** | the arrest, giving yourself up, your sentence, your gear in the depot, and the ways to escape |
+| **[Bounty and titles](renown.md)** | what an escape, a break-in and a freed prisoner who gets out pay; the titles Impel Down Escapee and Impel Down Raider; Impel Down Beaten |
+| **[The Devil Fruit vault](the-vault.md)** | under level 6, behind the warden's post: the Vault Key, the seastone door, the three fruit boxes |
 | **[Blocks and items](blocks-and-items.md)** | the tower's blocks, the uniforms, the hidden hook; the loot |
 | **[Advancements](advancements.md)** | the Impel Down tab, from the gate to the warden |
 | **[Configuration](configuration.md)** | how many prisons, the tower's mending, the guards' strength, the alarm, the arrest; the `/impel` command |
@@ -56,9 +58,9 @@ A tower does not stay broken. **30 minutes** after the last player leaves it, it
 
 ## Compatibility
 
-- **[Race Race no Mi](../race-race-no-mi/index.md)** (optional): with it, some prisoners are of other races (fishmen, Skypieans, minks, cyborgs...), more often the deeper, and the **giants' cells** of level 6 hold giants. Without it every prisoner is human and the giants' cells stay empty. See [the prisoners](prisoners.md#races-and-giants).
+- **[Race Race no Mi](../race-race-no-mi/index.md)** (optional): with it, prisoners are of other races as the story has it (fishmen everywhere, sky people and Tontattas on levels 1 and 2, Kuja women on 3 and 4, Oni from 4, Buccaneers from 5, Lunarians on 6, traces of the rest), and the **giants' cells** of level 6 hold giants. Without it every prisoner is human and the giants' cells stay empty. See [the prisoners](prisoners.md#races-and-giants).
 - **[Missing Missing no Mi](../missing-missing-no-mi/index.md)**: Impel Bricks count as stone for the Ishi Ishi no Mi.
 - **Fruits that go through blocks** (Nuke Nuke, the Dachshund, Shima Shima...): a player found outside a tower's walls is put back inside.
 - **The base mod's Marines** fight on the jailers' side, and its Marines, Pacifistas and bounty hunters can [arrest](jailed.md) a pirate instead of killing him.
 - **Other mods' structures** (the base mod's ships, vanilla's ruins, a worldgen mod's buildings) never generate inside a prison or its Gate of Justice.
-- **Datapacks**: where prisons may stand (the biome tag `inoimpel:gate_biomes`, deep oceans by default), the bounties that send a prisoner to each level (`data/inoimpel/arrest/level_bounties.json`) and the prisoners' races per level (`data/inoimpel/prison_races/`) can all be replaced.
+- **Datapacks**: where prisons may stand (the biome tag `inoimpel:gate_biomes`, deep oceans by default), the bounties that send a prisoner to each level (`data/inoimpel/arrest/level_bounties.json`), the prisoners' races per level (`data/inoimpel/prison_races/`) and how freed prisoners behave (follow, fight or flee: `data/inoimpel/freed_tempers/`) can all be replaced.

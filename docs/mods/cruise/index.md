@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Version documented | **0.8.0** (beta) |
+| Version documented | **0.9.0** (beta) |
 | Mod id | `inocruise` |
 | Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi) · [0.8.0](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi/files/9626153) · [changelog](changelog.md) |
 
@@ -21,9 +21,10 @@
 | JEI or EMI | optional, recommended: every workstation, fish, creature and find shows in them |
 | [Sky Island](../sky-island/index.md) | optional, **1.0.2** or later: five [traits of the sky](traits.md#traits-of-the-sky) |
 | [Race Race no Mi](../race-race-no-mi/index.md) | optional: the [traits of its races](traits.md#traits-of-the-races) |
+| Lootr | optional: village chests with loot for each player; buried treasures and stolen goods stay one for all (see [Villages](villages.md#villages-mend-themselves)) |
 | Valkyrien Skies 2 | optional: the Carpenter builds and mends its ships (see [Boats](boats.md#ships-of-valkyrien-skies-optional)) |
 
-Client **and** server, the same version on both: 0.8.0 has a new network protocol, so a 0.8.0 client cannot join a 0.7.0 server, nor the other way round.
+Client **and** server, the same version on both: 0.8.0 has a new network protocol, so a 0.8.0 client cannot join a 0.7.0 server, nor the other way round. 0.9.0 keeps that protocol but adds 52 worn clothes, so the server and the players must still update together.
 
 !!! note "A beta"
     Everything is playable, but numbers - how often the [village events](village-events.md) and the [events out in the world](events-at-sea.md) come, what they carry and pay - may still move with the players' feedback.
@@ -51,7 +52,7 @@ Since 0.8.0 some **Devil Fruits help a trade**: the Kuku Kuku the Cook, the Guts
 | ![](icons/trades/lumberjack.png){ .item-icon }**[Lumberjack](trades/lumberjack.md)** | - | The story's trees: the Kuuigosu, the Burning Tree, the colossal Treasure Tree Adam. |
 | ![](icons/trades/carpenter.png){ .item-icon }**[Carpenter](trades/carpenter.md)** | Shipyard | Boats of four hulls and four shapes, hull parts, lockers, the Auction House. |
 | ![](icons/trades/blacksmith.png){ .item-icon }**[Blacksmith](trades/blacksmith.md)** | Forge | The base mod's weapons nobody could make, up to Brook's Soul Solid. |
-| ![](icons/trades/tailor.png){ .item-icon }**[Tailor](trades/tailor.md)** | Sewing Table | A hundred hats, capes and masks, every character outfit, the boats' sails. |
+| ![](icons/trades/tailor.png){ .item-icon }**[Tailor](trades/tailor.md)** | Sewing Table | A hundred hats, capes and masks, every character outfit, the people's clothes (42 pieces), the boats' sails. |
 | ![](icons/trades/merchant.png){ .item-icon }**[Merchant](trades/merchant.md)** | - | Better prices, contracts, the Auction House, treasure hunts, a stall in a town's market hall. |
 | ![](icons/trades/navigator.png){ .item-icon }**[Navigator](trades/navigator.md)** | Chart Table | Log Pose, Barometer, Sounding Lead, Sea Charts, the Eternal Pose, a log book of the world. |
 | ![](icons/trades/musician.png){ .item-icon }**[Musician](trades/musician.md)** | Music Stand | Scores played on a flute, a violin, a guitar or a grand piano, to buff the whole crew. |
@@ -64,7 +65,7 @@ Every trade's combat technique has its own gesture since 0.6.0, and follows the 
 - **[Towns](towns.md)**: one place in three is a walled town, with its guards, a market hall where the merchants always are, an inn that lets rooms and a warehouse that buys in bulk; and since 0.6.0 a **bank** with accounts, loans and deposit boxes, a **colosseum** with its ladder of ten tiers, its bets and [six grounds](towns.md#the-six-grounds), a **black market** under the tavern, a **bounty office**, and a quarter of **plots** from 9 by 9 to 25 by 25, where the Carpenter's **house plans** raise a house. One town in three has a noble quarter, with its manor, its nobles, their orders and the Antiquarian.
 - **[Playing a civilian](villages.md#playing-a-civilian)**: everyone starts as one since 0.6.0, with no bounty and no side, and earns a side by what they do: a pirate by their crimes, a Bounty Hunter at a town's bounty office, a Revolutionary through a hooded contact.
 - **[Your name in a village](villages.md#your-name-in-a-village)**: seven steps from Sworn Enemy to Hero, for each village and each player; prices, loans and doors follow it. Since 0.8.0 there are [many ways to win it](villages.md#winning-a-village-over): a wish a day, cures, repairs, the night watch, feasts, lost villagers and castaways brought home, stolen goods brought back, sick villagers in bed, and lessons at the village [school](villages.md#the-school).
-- **[Traits](traits.md)**: every player is born with 2 to 5 qualities and flaws, out of 78, some of them only for a race or only with Sky Island.
+- **[Traits](traits.md)**: every player is born with 2 to 5 qualities and flaws, out of 85, some of them only for a race or only with Sky Island.
 - **[A village under your flag](village-flags.md)**: a crew, the Marines or the Revolutionaries win a village by trust, by fear or by force, collect its rent, and keep it against raids - and, on a server, against other players.
 - **[Village events](village-events.md)**: a concert on the square, a fever to cure with the Chemist's remedies, a swordsmith from Wano who forges the base mod's named blades, a fishing tournament on the quay. Announced in the chat, told on the notice boards and sold as rumours by the barkeepers.
 - **Five [merchants](merchants-and-contracts.md)** come to the villages' market squares, keep the towns' market halls and roam the wild - the Fishmonger, the Hunting Merchant, the Travelling Cook, the Prospector and the Materials Trader - and buy what the trades make, for Belly. Each brings **contracts** that pay above the market. Each land has its [local and wanted goods](merchants-and-contracts.md#regional-prices-and-trade-routes), cheap here and dear there.

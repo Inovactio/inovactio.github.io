@@ -88,6 +88,44 @@ Grunts spawn about 20 times as often as captains: 3 % already gives a few.
 
 From code: `NpcSmiles.draw(mob)` gives a mob a failed SMILE by the same draw, `NpcSmiles.give(mob, zoan, form)` a chosen form; `NpcStyles.takeFruit(mob)` takes it off.
 
+## An NPC with a fruit shows it
+
+*Since 7.1.0.* An NPC or a mob that has eaten a Devil Fruit (or a failed SMILE) shows it before the fight: a few faint specks on a ring around its body, about six a second, in the colour the base mod gives the fruit's type: red for a Paramecia, yellow for a Logia, green for a Zoan (ancient, mythical and artificial types count as theirs, a SMILE as a Zoan). The player sees that it has a fruit, not which one. Players never show it, nor an invisible mob. One key in `akumalib-server.toml`, section `npcFruitUsers`:
+
+| Key | Default | |
+|---|---|---|
+| `npcFruitAura` | `true` | `false`: no aura |
+
+- No packet of its own: the mark is read from the mob's fruit, which the base mod sends to each player once, as he starts to see the mob, and saves with it. It is right after a reload. A fruit given or taken while players see the mob (`NpcStyles.giveFruit`, `/akumalib npcfruit`) is sent to them once.
+- Drawn by the client only (`client/NpcFruitAuras`), within 24 blocks. From code: `NpcFruitAura.mark(entity)` gives the family shown, or null.
+
+## A fruit user is worth the fight
+
+*Since 7.1.0.* Killing an NPC or a mob that has eaten a Devil Fruit gives more than killing one without: the Doriki, the bounty and the belly Mine Mine no Mi gives for the kill are multiplied by the fruit's tier. The fruit is still never dropped. Keys in `akumalib-server.toml`, section `npcFruitUsers`:
+
+| Key | Default | |
+|---|---|---|
+| `npcFruitDorikiTier1` / `Tier2` / `Tier3` | 2.0 / 3.0 / 4.0 | the kill's Doriki for a tier 1 (wooden box), 2 (iron) or 3 (golden) fruit; 1: as any NPC |
+| `npcFruitBellyTier1` / `Tier2` / `Tier3` | 2.0 / 3.0 / 4.0 | the same for the belly |
+| `npcFruitBountyTier1` / `Tier2` / `Tier3` | 2.0 / 3.0 / 4.0 | the same for the bounty, for a killer who can have one |
+
+- What is multiplied is Mine Mine no Mi's own reward (`StatsGainHandler.giveStats`), with all its rules: the killer is a player (or the player behind an ability), a Marine who kills a Marine gets nothing, and so on. It gives 1 % of the victim's Doriki, only 0.01 % to a killer who already has more, so a fruit user still gives little to a much stronger player; a mob with no Doriki (`mobFruitChance`) gives none to multiply.
+- Every NPC fruit user counts: the base mod's captains and notorious NPCs, troops, mobs, and NPCs given a fruit by `/akumalib npcfruit`. Not a player who has eaten one, nor a failed SMILE user (a SMILE has no tier).
+- The fruit's tier is `AkumaNoMiItem.getTier()`, 1 to 3 (higher counts as 3). From code: `NpcFruitRewards.factor(victim, reward)`.
+
+## NPC fruit users keep out of water
+
+*Since 7.1.0.* A fruit user cannot swim, so a mob that holds a Devil Fruit (a captain, a notorious NPC, a troop, any mob given one, a SMILE eater) avoids water at all costs. Nothing to set, nothing asked of the addons.
+
+- **Pathing.** Water and the ground at its border are forbidden nodes for it. A target in water or across water is followed to the shore only: the NPC waits there, a step back from the water, or uses what it can throw. A one-block bridge over water is closed to it; a deck, a bank or a wide bridge is not.
+- **Dashes, leaps, dives and retreats.** A wrapped goal that would throw it into water (`DashAbilityWrapperGoal`, `JumpAbilityWrapperGoal`, `AboveTargetAbilityWrapperGoal` toward the target, `ReactiveRetreatAbilityWrapperGoal` away from it) does not start: Soru no longer flings a captain across a canal.
+- **Already in water** (knocked back, spawned there, the ground gone): it heads straight for the nearest dry ground within 12 blocks before anything else, and climbs the bank. The base mod holds a fruit user's own walking still in water, so it is pushed there.
+- **Flying NPCs** (`FlightAbilityWrapperGoal`) may fly over water but land on solid ground only: they never go farther from the last dry ground they flew over than half the way they can fly before their rest, and when they come down (the rest, the target gone, the form ended) over water they fly back to it first.
+- **A ship's deck is solid ground**: Marines and pirates keep fighting on their ship.
+- Set whatever gave the fruit (the base mod's draw, the troops, `/akumalib npcfruit`, an addon), checked once a second, and again after a reload. The fruit taken off (`/akumalib npcfruit <npc> clear`), the mob gets its own water cost back; a mob that never held a fruit is not touched.
+
+From code: `FruitUserWater.holdsFruit(mob)`, `FruitUserWater.dryGround(mob)`, `FruitUserWater.leapsIntoWater(mob, goal)`.
+
 ## Fewer Rokushiki for captains and notorious NPCs
 
 *Since 5.1.0.* The base mod gives every human captain 3 Rokushiki (2 for a bandit leader), Soru first, and a notorious NPC 3 to 5: fights with them are hard to read. Now a captain (pirate, Marine, bandit leader) or a human notorious NPC (vice admiral, notorious captain) draws how many it knows, and uses them from time to time. Section `npcRokushiki` of `akumalib-server.toml`:
@@ -105,6 +143,22 @@ From code: `NpcSmiles.draw(mob)` gives a mob a failed SMILE by the same draw, `N
 
 From code: `NpcRokushiki.known(npc)`, `NpcRokushiki.cooldown(entity, ability, cooldown)`.
 
+## Readable fights against NPCs
+
+*Since 7.1.0.* An NPC's techniques used through its AI (the wrapped goals, `AbilityWrapperGoal`) are paced so that a player can read the fight. Players, and what a player owns (a tamed creature, a clone), are never paced. Nothing is asked of the addons: it all happens in the base of the goals. Section `npcPacing` of `akumalib-server.toml`:
+
+| Key | Default | |
+|---|---|---|
+| `npcCooldownMultiplier` | `1.5` | an NPC's wrapped techniques' cooldowns against a player's; 1: the same |
+| `npcWindUpTicks` | `10` | the wind-up before a heavy technique, in ticks (20 = 1 s); 0: none |
+| `npcAbilityGapTicks` | `40` | the least time between the starts of two techniques of the same NPC; 0: none |
+
+- **Cooldowns.** Started that many times longer on the server, which sends the real length to the clients. A captain's Rokushiki keep `npcRokushikiCooldownMultiplier` instead, and a weapon technique (baton, spear) its own NPC cooldown (that multiplier, or a player's for an NPC armed with `playerCooldowns`): the two are not multiplied together.
+- **Wind-up.** A heavy technique is one whose goal is an area (`AreaAbilityWrapperGoal`), a leap (`JumpAbilityWrapperGoal`) or a dive from above (`AboveTargetAbilityWrapperGoal`), and that has no charge of its own: a charge warns already. Never a projectile. A data pack can force one with `data/<namespace>/tags/abilities/npc_wind_up.json`, or spare one with `npc_no_wind_up.json` (a list of ability ids, `"replace"` as in a tag); AkumaLib spares the base mod's 1 Kilo Press, a float through a leap goal. For the wind-up the NPC stops, faces its target and holds its arms out to it, with sparks and a sound; then the technique is used. It is dropped if the NPC or its target dies meanwhile.
+- **Gap.** Counted from the start of a technique (its wind-up included). Passives, haki and guards are not held back, nor an ability listed in `data/<namespace>/tags/abilities/npc_no_gap.json` (a list of ability ids, `"replace"` as in a tag): it neither waits for the gap nor opens it, for a take-off that the technique from the air must follow at once (Missing's Float, then Vise). Once the gap is over, a ready goal starts on a 1 in 4 draw at each check, so that the first goal of the list does not take every turn.
+
+From code: `NpcPacing.cooldown`, `NpcPacing.heavy(goal)`, `NpcPacing.mayStart(npc, goal)`.
+
 ## NPCs break no terrain
 
 *Since 5.0.0.* An NPC's abilities break or replace no block: captains, troops, notorious NPCs, any mob given a fruit. The ability still fires: it hurts, knocks back and applies its effects, and stays in the NPC's kit. One key in `akumalib-server.toml`, section `npcFruitUsers`:
@@ -119,3 +173,25 @@ From code: `NpcRokushiki.known(npc)`, `NpcRokushiki.cooldown(entity, ability, co
 - Not in a challenge arena: the base mod restores it.
 
 Who acts is the entity a block call names, else the entity the server is ticking: the base mod's placers and queues are handed only the level, and an NPC's abilities run in its own tick, its projectiles in theirs. A block queued by an NPC is checked when it lands. The base mod's tornado is the one ability entity with no traceable owner that breaks blocks: its caster is read from it. An addon that breaks blocks with its own calls asks `AkumaProtection.canBreakBlocksAt(entity, pos)` for a change that lasts (a block melted, carried off, turned to another for good), and keeps `canAlterBlocksAt` for one given back or that breaks nothing. An addon's own temporary change made through `NuWorld.setBlockState` on an NPC's behalf goes in `NpcGriefing.temporarily(() -> ...)`.
+
+## Ability goals that hold on an NPC
+
+*Since 6.9.0.* `api/entities/ai/NpcAbilityGoals` holds copies of the base mod's ability goals, made to hold on an NPC. Give them to `addGoalWrapper` in place of the base ones: `addGoalWrapper((mob, core) -> new NpcAbilityGoals.CloseMelee<>(mob, core).setActivationDistance(4.0F))`.
+
+| Copy | What it fixes |
+|---|---|
+| `CloseMelee`, `ActiveGuard`, `Area`, `Dash`, `Jump`, `Repeater`, `ActiveBuff`, `Morph` | The goal ends the tick after a one-blow ability. It also ends after a use the global cooldown dropped. Otherwise the base goal ran the whole fight for nothing. |
+| all of them | The goal ends after `LIMIT` (600 ticks), or after `limit(ticks)`, and its end stops the continuity. An NPC never keeps a form, a buff or a hold for good. |
+| `CloseMelee`, `ActiveGuard`, `Area`, `ActiveBuff` | The NPC turns to its target as the goal starts, before the use, as the base `Projectile`, `Dash`, `Jump` and `Repeater` goals do. A technique that takes the first body on its look then finds the target. |
+| `Area` | No least distance unless one is set. The base goal's default is 10 blocks, so a blast round the user never fired. |
+| `AntiProjectile` | Starts on one enemy shot within 8 blocks flying at the NPC. The base goal never started against a real bow. |
+
+- `NpcAbilityGoals.offGlobalCooldown(goal)` takes the ability off the global cooldown. Use it for an NPC technique that loses every window to the goals listed before it.
+- `NpcAbilityGoals.target(user, reach, fits)` gives the body a technique aims at:
+  - for a player, the first body on his look;
+  - for an NPC, its own target, within reach and in sight.
+- `NpcAbilityGoals.inSight(user, reach, core)` does the same as `AkumaAim.inSight`, and also works for an NPC.
+- `NpcAbilityGoals.aimPoint(user, range)` does the same as `AkumaTargeting.aimPoint`. For an NPC, it aims at the middle of its target. Use it for a throw at the end of a hold: a mob's look lags behind its head.
+- Base goals that never start on the base mod's NPCs:
+  - `Grab` and `ReactiveGuard` read the NPC's reach, which is 0. Use `CloseMelee` with the hold's reach, `ActiveGuard`, or `GuardWrapperGoal` instead.
+  - `ReactiveRetreat` wants a revenge meter.

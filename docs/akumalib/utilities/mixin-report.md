@@ -11,9 +11,10 @@ which is the same moment for the same result:
 
 ```java
 @Protection("a client can equip into a slot that does not exist")
-@Redirect(method = "handle", at = @At(value = "INVOKE", target = PacketChecks.ENQUEUE_WORK), require = 0)
-private static CompletableFuture<Void> mymod$check(NetworkEvent.Context context, Runnable work, MyPacket message, Supplier<NetworkEvent.Context> ctx) {
-    return context.enqueueWork(() -> {
+@WrapOperation(method = "handle", at = @At(value = "INVOKE", target = PacketChecks.ENQUEUE_WORK), require = 0)
+private static CompletableFuture<Void> mymod$check(NetworkEvent.Context context, Runnable work, Operation<CompletableFuture<Void>> original,
+        @Local(argsOnly = true) MyPacket message, @Local(argsOnly = true) Supplier<NetworkEvent.Context> ctx) {
+    return original.call(context, (Runnable) () -> {
         if (mayDoIt(ctx.get().getSender())) {
             work.run();
         }
@@ -60,18 +61,31 @@ jar: classes, methods, lambdas, ordinals, calls, constants, shadows and accessor
 an error when something is missing. `[required]` means the game will not start with that version; `[optional]` means one
 fix is lost, and the report will name it.
 
-Run it first at each new version of Mine Mine no Mi. It cannot see a lambda renumbered to another of the same shape, or a
-new call placed before an ordinal: those still look fine, so read the base mod's changes to the hooked methods too.
+Run it first at each new version of Mine Mine no Mi. `releaseJar` runs it too, against the base mod the library builds
+against.
+
+For AkumaLib itself it also compares, in `mixin-occurrences.txt`, how many times each hook's point occurs in each target
+method: every call, constant, field or store of the type, whatever the ordinal (#1133). One more `2.0D` or `Map.get` in
+the base mod moves an ordinal, or adds a spot to a hook that takes them all, and the game still starts: the count that
+moved is reported `MISSING [changed]`. Read the base mod's change at that spot, fix the hook if it needs it, then write
+the counts again:
+
+```bash
+./gradlew checkMixinTargets -PbaseModJar=<the new jar> -PwriteMixinReference
+```
+
+A new hook, or one removed, is only a note. It still cannot see a lambda renumbered to another of the same shape: read
+the base mod's changes to the hooked lambdas too.
 
 ## Other mods on the same calls
 
-Forge 47 does not ship MixinExtras (checked on 47.4.18 and 47.4.28), and AkumaLib does not carry it, so its mixins use
-plain Mixin injectors. Only its own game test server loads MixinExtras, for the report's test. A call takes one `@Redirect` among all mods, so three of AkumaLib's hooks can meet another mod.
+Forge 47 does not ship MixinExtras (checked on 47.4.18 and 47.4.28); AkumaLib carries it inside its jar since #1013, and
+its hooks on Minecraft classes chain with other mods' (`@WrapOperation`, `@ModifyReturnValue`). Three hooks can still meet another mod:
 They are optional: whichever of the two mods is skipped loses only that hook, and AkumaLib's is named in the report.
 
 | Mixin | Call | Who may hook it | Without it |
 | --- | --- | --- | --- |
-| `SoundEngineHearingMixin` | `Camera.getPosition` in `SoundEngine.updateSource` | sound mods | a big body hears from the camera |
+| `SoundEngineHearingMixin` | `Camera.getPosition` in `SoundEngine.updateSource` (a `@WrapOperation` since #1013: skipped only by a mod that replaces the method) | sound mods | a big body hears from the camera |
 | `ProjectileDrawSizeMixin` | `EntityRenderer.render` in `EntityRenderDispatcher.render` | render mods | what an ability spawned for a big body is drawn at its normal size |
 | `DeferredRegisterMixin` | `Map.putIfAbsent` in `DeferredRegister.register` | mods on Forge's registers | two mods registering at once can lose entries (a protection: the report says it loud) |
 

@@ -36,13 +36,17 @@ They are **furnished**: a table and chairs, a kitchen whose chimney smokes, beds
 
 ### The Skypieans
 
-The villagers are **sky people of this mod**: eight people, men and women, young and old, with small wings at the shoulders and their hair grown into **antennae**. The dial merchant, the **Skypiean Merchant**, is one of them, in a blue apron behind his counter; he sells the base mod's dials, [Sky Island's own](dials.md), and the **pottery sherds** of Skypiea for the [Vearth urn](blocks.md#the-vearth-urn-and-its-sherds). The White Berets protect them.
+The villagers are **sky people of this mod**, with small wings at the shoulders and their hair grown into **antennae**. Since 1.1.0 **every one has a face of its own**, drawn when it appears: half of them women, young and old, fair-skinned, with hair of fourteen colours (blond the commonest, pink, green, blue or purple now and then). They wear **their own clothes**, which are items: T-shirts, shirts and tank tops over shorts, trousers or skirts, the dress, Pagaya's tunic for one man in ten, sandals for all, in twelve pastel colour sets. See [Clothes](clothes.md#the-skypieans).
+
+The dial merchant, the **Skypiean Merchant**, is one of them, in his blue apron behind his counter; he sells the base mod's dials, [Sky Island's own](dials.md), the **pottery sherds** of Skypiea for the [Vearth urn](blocks.md#the-vearth-urn-and-its-sherds), and since 1.1.0 **two or three pieces of Skypiean clothing**, one or two of each, for 100,000 to 200,000 extol apiece. The White Berets protect them.
+
+With [Race Race no Mi](../race-race-no-mi/sky-people.md) installed, the villagers, the dial merchants and the Waver Dealer **are Skypieans of that mod** since 1.1.0: they get its Skypiean passive and the techniques it gives an NPC. Without it they are as before.
 
 <div class="mob-gallery" markdown>
 
 <figure markdown>
 ![A Skypiean villager, with wings at the shoulders and antennae of hair](mobs/skypiean.png)
-<figcaption>A Skypiean (one of eight looks)</figcaption>
+<figcaption>A Skypiean</figcaption>
 </figure>
 
 <figure markdown>
@@ -73,7 +77,7 @@ Every block the villages are built from can be crafted: cloud brick, cut cloud, 
 <figcaption>The White Berets' post.</figcaption>
 </figure>
 
-Skypiea's police. Every village has their **post** — a small tower of white stone with battlements, a cell and a bell — with a rare chest of seized goods, and the **White Beret Guards** (the recruits) and a **White Beret Captain** who keep order in the village. Under the same uniform there are **eight faces**: skin, hair, eyes, a moustache, a beard or a scar. They are calibrated against the base mod's own NPCs — the captain is the stronger, with Busoshoku Haki. Since 1.0.2 Marines, bounty hunters and revolutionaries can hurt a White Beret who attacks them or struck them; peaceful ones stay off-limits to them.
+Skypiea's police. Every village has their **post** — a small tower of white stone with battlements, a cell and a bell — with a rare chest of seized goods, and the **White Beret Guards** (the recruits) and a **White Beret Captain** who keep order in the village. Since 1.1.0 **every one has a face of its own** (all men: any skin, a beard now and then, a scar or a patch on some), and they wear **their uniform as items**: a white beret, a lilac shirt, light-blue trousers and dark boots; the captain **McKinley's pale mint coat** instead of the shirt. See [Clothes](clothes.md#the-white-berets). The post's chest of seized goods holds a piece of the uniform in one chest in four. With [Race Race no Mi](../race-race-no-mi/sky-people.md) they are **Skypieans** of that mod. They are calibrated against the base mod's own NPCs — the captain is the stronger, with Busoshoku Haki. Since 1.0.2 Marines, bounty hunters and revolutionaries can hurt a White Beret who attacks them or struck them; peaceful ones stay off-limits to them.
 
 <div class="mob-gallery" markdown>
 

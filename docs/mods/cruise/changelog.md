@@ -2,6 +2,89 @@
 
 Every Cruise Cruise no Mi release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi/files/all).
 
+## 0.9.0: beta { #v0-9-0 }
+
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi/files/10138254)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Faces of their own, clothes you can wear.</strong> Every villager, noble, Bounty Hunter and Revolutionary now has a body
+drawn for them alone, and wears their trade's clothes as real items, in their land's colours: 52 pieces you can find,
+sew, dye and wear. Every race Race Race no Mi adds, and the minks, now have a trait of their own, the modified humans are feared instead of
+turned away, and Cruise works beside Lootr.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi</strong> 0.11.6 and <strong>AkumaLib 6.7.0</strong> or newer,
+the same AkumaLib as 0.8.0. Client and server. Valkyrien Skies is never required.</p>
+<p>⚠️ <strong>Update the server and every player together.</strong> 0.9.0 adds 52 items: a 0.9.0 client and a 0.8.0 server (or the
+other way round) do not have the same ones.</p>
+<p>⚠️ <strong>Your worlds.</strong> A world played with 0.8.0 opens as it is. The hand-made skins of its villagers, guests, Bounty
+Hunters and Revolutionaries are gone: each one gets a body of their own once, as they are loaded, and keeps it, and is
+dressed in their trade's clothes. Characters already made keep the traits they have.</p>
+<p>⚠️ <strong>A beta</strong>: everything here is playable, but numbers may still move with your feedback.</p>
+<hr />
+<h2>New</h2>
+<h3>Bodies of their own</h3>
+<ul>
+<li>Every villager of every trade and land, the guards, the keepers and the one at a village's head, the nobles, the
+  arena masters, the floating restaurant's guests, the Bounty Hunters and the Revolutionaries now have a <strong>body drawn
+  for them alone</strong>: skin, face, eyes, hair, beard and marks. Two neighbours rarely look alike. Only the Revolutionaries'
+  hooded contact keeps his drawn skin.</li>
+<li><strong>Each land has its people</strong>: the fairest skins and the most blonds in the snow and the taiga, the deepest skins and
+  black hair in the savanna and the desert, every tone in the plains.</li>
+<li>The old are grey or white-haired and wrinkled; children have their own haircuts and only light marks (a mole,
+  freckles, a plaster); villagers never have scars, while Bounty Hunters and Revolutionaries may have a scar, a patch
+  or a tattoo.</li>
+<li>A villager given a new post (made a clerk, or a guard) keeps his face.</li>
+</ul>
+<h3>Clothes they wear, and you too</h3>
+<ul>
+<li>The people of Cruise now <strong>wear their clothes as items</strong>, in 3D: a hat, a shirt or a coat, trousers or a skirt, shoes
+  or boots. Each trade has its outfit, the same in every land, dyed in one of its land's sets of colours, shifted a little
+  at random. The guards, the nobles, the Bounty Hunters and the Revolutionaries have theirs. They never drop
+  them.</li>
+<li><strong>52 pieces</strong>, from the Farmer Straw Hat to the Revolutionary Greatcoat. They are cloth: no armour, and they never
+  wear out.</li>
+<li><strong>Dye them</strong> as leather is dyed, layer by layer, with Mine Mine no Mi's dye recipe. The guards' helmet and tunic and
+  the Revolutionaries' cap and coats keep their colours.</li>
+<li><strong>Sew them.</strong> The Tailor sews 42 of them at the Sewing Table, from level 2 to 10: the villagers', the keepers', the
+  head's, the arena master's and the nobles'. The Sewing Table now has 145 recipes.</li>
+<li><strong>Find them.</strong> A house's chest holds a piece about one time in eight; a sewing room's chest one or two pieces six
+  times in ten.</li>
+<li>A noble's order for an outfit may ask for a noble's piece, never for a villager's.</li>
+</ul>
+<h3>A trait for every race</h3>
+<ul>
+<li><strong>Seven new race traits</strong>: <strong>Huntress</strong> for the Kuja (shots and throws +10 %), <strong>Stone Reader</strong> for the three-eyes
+  (treasure maps read as a Treasure Nose reads them), <strong>Long Line</strong> for the longarms (fish bite 15 % sooner), <strong>Wader</strong>
+  for the longlegs (20 % faster in water up to two blocks deep), <strong>Lookout</strong> for the snakenecks (a hostile creature that
+  goes for them within 24 blocks glows for 3 seconds), and for the minks <strong>Keen Nose</strong> (rare creatures within 32 blocks
+  glow) and the flaw <strong>Thick Fur</strong> (10 % slower and 10 % hungrier in hot, dry places).</li>
+<li>The half giants can be <strong>Hearty Eaters</strong>, and the three-eyes <strong>Hunted</strong>.</li>
+<li>Stone Reader never comes with Treasure Nose, nor Keen Nose with Tracker. 85 traits in all.</li>
+<li>The minks' traits come with Mine Mine no Mi's minks too: Race Race no Mi is not needed for them. Of the races, only
+  Mine Mine no Mi's humans and cyborgs have no trait of their own.</li>
+</ul>
+<h3>Lootr</h3>
+<ul>
+<li>With <strong>Lootr</strong> installed, a village's chests become Lootr's, with loot for each player, and the village takes them as
+  its own: no damage to mend, and breaking one that still has loot is a theft, as before.</li>
+<li>A <strong>buried treasure</strong> stays a plain chest: one chest a map.</li>
+<li>A pirate chest gives its <strong>stolen goods</strong> to the first player who opens it only: one crate a chest, as without Lootr.</li>
+</ul>
+<h2>Changed</h2>
+<ul>
+<li><strong>Modified humans are feared, not refused.</strong> A player of Race Race no Mi's modified humans can now trade, talk to the
+  head of a village and win a name there, but coldly: merchants sell to them 25 % dearer and buy from them 25 % cheaper,
+  their reputation gains count for half (losses in full) and never pass Friend, and a village never passes under their
+  flag by trust (by fear it can). Their share of what their crew earns is halved too, online or not. The Bounty Clerk
+  signs them up from Liked instead of Friend.</li>
+<li><strong>Blind</strong> now lasts only until you have unlocked Observation Haki: from then on you see, whether the Haki is on or
+  off.</li>
+<li>The arena masters wear the Top Hat as an item.</li>
+<li>The old hand-made skins of the villagers, nobles, guests, Bounty Hunters and Revolutionaries are gone, and with them
+  the lands' painted dress (the desert's turbans, the snow's furs, the savanna's grass skirts, the taiga's horned
+  helmets): every land now wears its trades' clothes in its own colours.</li>
+</ul>
+</div>
+
 ## 0.8.0: beta { #v0-8-0 }
 
 <small>Released 2026-11-15 · [Download](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi/files/9626153)</small>

@@ -86,6 +86,6 @@ Three small functions:
 
 | Method | Does |
 |---|---|
-| `linearInterpollation(min, max, t)` | `min + (max - min) * t` |
+| `linearInterpollation(min, max, t)` | `min + (max - min) * t`; deprecated since 7.1.0, use `Mth.lerp(t, min, max)` |
 | `colorToHex(color)` | a `java.awt.Color` as `#RRGGBB` |
 | `calculateEffectDuration(user, target, min, max, dorikiThreshold)` | an effect duration from the Doriki gap: `min` at or below zero, `max` at or above the threshold, linear between. The same rule `TransmutationProjectile` uses |

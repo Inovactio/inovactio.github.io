@@ -10,14 +10,14 @@ tags:
 
 ![](icons/wotan.png){ .mod-icon }
 
-*Half giant and half fishman: a giant's body, strength and techniques, a fishman's breath and karate, and the gift of their fish.*
+*Half giant and half fishman: a giant's body, strength and techniques, a fishman's breath, the gift of their fish, and Fish-Man Karate to learn from a master like any student.*
 
 | | |
 |---|---|
 | **Size** | 3.5, about 6.3 blocks high (slider 3.28 to 3.72) |
 | **Sub-races** | seven fish species: Saw-shark, Ray, Garfish, Octopus, Whale Shark, Pufferfish, Hammerhead |
 | **Passives** | Pride of Elbaf and Shoulder Carry (the giants'), Fishman Body, and their fish's own |
-| **Techniques** | the giants' 6, and the base mod's whole Fishman Karate tree |
+| **Techniques** | the giants' 6; the whole of [Fish-Man Karate](fishman-karate.md) once a master taught him, at 1.5 times the points |
 | **In the abilities menu** | ![](icons/wotan-abilities.png){ .fruit-icon } their own category |
 
 <!-- models -->
@@ -65,7 +65,7 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the sev
 <div class="model-viewer" data-models="../models/" data-ids="wotan"></div>
 <!-- /models -->
 
-Since 0.4.0 the Wotan is a race of its own in the character creator, no longer a sub-race of the [giants](giants.md). Of the giants he has everything: the body, the postures, the hands, the couch and the techniques. Of the [fishmen](fishmen.md) he has the breath, the karate and the species. His size is 3.5 times a man's (it was 2.5 as a giant's sub-race): reach, blows, health, strides and techniques all grow with it, through [AkumaLib](../../akumalib/index.md)'s size system.
+Since 0.4.0 the Wotan is a race of its own in the character creator, no longer a sub-race of the [giants](giants.md). Of the giants he has everything: the body, the postures, the hands, the couch and the techniques. Of the [fishmen](fishmen.md) he has the breath and the species; their karate he must learn, as a student. His size is 3.5 times a man's (it was 2.5 as a giant's sub-race): reach, blows, health, strides and techniques all grow with it, through [AkumaLib](../../akumalib/index.md)'s size system.
 
 <div class="mob-gallery small" markdown>
 
@@ -111,6 +111,51 @@ Since 0.4.0 the Wotan is a race of its own in the character creator, no longer a
 
 </div>
 
+<!-- ingame -->
+??? example "In game"
+
+    Taken in game: each body beside a villager for the scale, then the creator book and the race sheet.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Wotan Garfish beside a villager, in game](ingame/body-wotan-wotan-garfish.webp){ loading=lazy }
+      <figcaption>Wotan Garfish</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Hammerhead beside a villager, in game](ingame/body-wotan-wotan-hammerhead.webp){ loading=lazy }
+      <figcaption>Wotan Hammerhead</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Octopus beside a villager, in game](ingame/body-wotan-wotan-octopus.webp){ loading=lazy }
+      <figcaption>Wotan Octopus</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Pufferfish beside a villager, in game](ingame/body-wotan-wotan-pufferfish.webp){ loading=lazy }
+      <figcaption>Wotan Pufferfish</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Ray beside a villager, in game](ingame/body-wotan-wotan-ray.webp){ loading=lazy }
+      <figcaption>Wotan Ray</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Sawshark beside a villager, in game](ingame/body-wotan-wotan-sawshark.webp){ loading=lazy }
+      <figcaption>Wotan Sawshark</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Wotan Whale Shark beside a villager, in game](ingame/body-wotan-wotan-whale-shark.webp){ loading=lazy }
+      <figcaption>Wotan Whale Shark</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The creator book on the Wotan race](ingame/book-wotan.webp){ loading=lazy }
+      <figcaption>In the creator book</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![The race sheet of a Wotan](ingame/sheet-wotan.webp){ loading=lazy }
+      <figcaption>The race sheet</figcaption>
+    </figure>
+    </div>
+<!-- /ingame -->
+
 ## Seven species { #species }
 
 Each Wotan is of one fish: he wears that fishman's features and skin colour (on a giant's shoulders), and holds [Fishman Body](fishmen.md#fishman-body) and his fish's own passive, the same as the fishman of that species. All seven are at the Wotan's size, 3.5: the Whale Shark Wotan is not bigger than the others, but he has the whale shark's broad chest.
@@ -131,11 +176,19 @@ Each species' page in the book shows the giants' two passives, then Fishman Body
 
 The Wotan counts as a giant for every rule of [the giants' page](giants.md#a-giant-in-a-human-world): he hunches under low roofs and goes on all fours under lower ones, breaks and places blocks by 3x3x3 (the **G** key for precision), walks through leaves, wades through water that leaves his eyes above it, sleeps on a couch of hay or wool, and reaches chests from outside. He steps a third of his height, about 2.1 blocks.
 
-He holds the giants' passives, [Pride of Elbaf](giants.md#elbaf-pride) and [Shoulder Carry](giants.md#shoulder-carry), and their six techniques, at the same costs and in the same order: [Stomp](giants.md#stomp), [Giant's Grip](giants.md#giants-grip), [Boulder Throw](giants.md#boulder-throw), [Hakoku](giants.md#hakoku), [Elbaf Charge](giants.md#elbaf-charge) and [Roar of Elbaf](giants.md#elbaf-roar). The giants' page gives their figures for a body of size 1: a Wotan's grow with his size. Continent Puller stays the Ancient giants'.
+He holds the giants' passives, [Pride of Elbaf](giants.md#elbaf-pride) and [Shoulder Carry](giants.md#shoulder-carry), and their six techniques, at the same costs and in the same order: [Stomp](giants.md#stomp), [Giant's Grip](giants.md#giants-grip), [Boulder Throw](giants.md#boulder-throw), [Hakoku](giants.md#hakoku), [Elbaf Charge](giants.md#elbaf-charge) and [Roar of Elbaf](giants.md#elbaf-roar). The giants' page gives their figures for a body of size 1: a Wotan's grow with his size. Continent Puller stays the Ancient giants'. As a **Swordsman** he deals x1.25 damage with them, as a giant does ([Giants and the Swordsman style](giants.md#swordsman)).
 
 ## A fishman's karate { #fishman }
 
-For the base mod the Wotan **counts as a fishman**: the whole Fishman Karate tree is his, as a fishman's. He swims fast and breathes and sees under water through [Fishman Body](fishmen.md#fishman-body), which a Devil Fruit user loses in the water, as a fishman does.
+He swims fast and breathes and sees under water through [Fishman Body](fishmen.md#fishman-body), which a Devil Fruit user loses in the water, as a fishman does. For the base mod he **counts as a fishman**, but since 1.0.0 he is **not born** to [Fish-Man Karate](fishman-karate.md): the art is taught to him as to any other race.
+
+- **Learning it.** A [Fishman Karate Master](fishman-karate.md#master) gives him the [trial](fishman-karate.md#trial) (1,000 Doriki, a fee of 5,000 belly), or a player who knows the art teaches him for free.
+- **Then all of it.** Unlike the other students, a taught Wotan may buy **every** technique of the art, the reserved ones included: Pack of Sharks, Yarinami, Yabusame, Kairyu Ipponzeoi, Uzushio Ipponzeoi and Buraikan. Untaught, none of them opens.
+- **At a student's price.** Every technique of the art costs him **1.5 times the points** a fishman pays (Buraikan 30 martial arts points against 20); the Doriki asked is the same. See [Prices](fishman-karate.md#prices).
+- **Half the water bonus** on Uchimizu, Kachiage Haisoku, Karakusagawara Seiken and Senmaigawara Seiken (x1.5 where a fishman gets x2, x1.75 for x2.5). See [Water bonus](fishman-karate.md#water-bonus).
+- **Two Fish Engine** he buys as a fishman does (2,000 Doriki, no points), after Pack of Sharks and Samehada Shotei. A **Saw-shark Wotan** buys [Shark on Tooth](fishman-karate.md#shark-on-tooth) at a fishman's price, art or not.
+- **Wotan NPCs** fight with the base mod's techniques of the art, as fishman NPCs do.
+- **Older saves.** A Wotan who had already bought any of the karate is taught the art at his first login, free, and keeps everything he bought, the reserved techniques included.
 
 ## From 0.3.0 { #from-030 }
 

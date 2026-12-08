@@ -26,6 +26,12 @@ NPCs of an addon get their look from the library:
 | `LookSet`, `AkumaLooks`, `AkumaNpcRaces` | skins generated from grey layers, an NPC drawn into a race | [NPC looks](npc-looks.md) |
 | `NpcArmour`, `NpcBack` | flat clothes drawn whole on an NPC, a cape on its back through Curios | [NPC clothes](npc-armour.md) |
 
+One model is ready to draw from your own renderer, its layer registered and its texture shipped by the library:
+
+| Class | For | Page |
+|---|---|---|
+| `DragonThirteenModel` | Dragon Number Thirteen of Punk Hazard, animated on its age with roar and strike weights, translucent for a phantom | [Dragon Number Thirteen](dragon-thirteen.md) |
+
 ## Registering an entity
 
 Every entity your addon spawns needs four things. Forgetting one fails in a different way each time.

@@ -2,6 +2,31 @@
 
 Every InoFruits release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/all).
 
+## 4.0.1 { #v4-0-1 }
+
+<small>Released 2026-12-08 · [Download](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/10138255)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>A small fix release.</strong> No fruit, ability or balance changes. Existing worlds and servers need nothing special.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib 6.1.0</strong> or newer,
+the same AkumaLib as 4.0.0.</p>
+<p>⚠️ <strong>Forge 47.4.2 or newer.</strong> InoFruits now asks for the Forge that AkumaLib already needs: with an older Forge, the
+game used to start and then crash when a chest was opened. Now the launcher says which Forge to install instead.</p>
+<hr />
+<h2>Fixes</h2>
+<ul>
+<li><strong>The Hydra's Severed Head no longer stays in the save.</strong> The head left biting its target was written to the world
+  when you left it, and on loading it stayed there, dead weight, until its area was unloaded. It is now never saved: leave while it bites and it is gone when you
+  come back. One that an older save still holds goes away at once.</li>
+<li><strong>No more refmap warning at start.</strong> The game log no longer warns about a missing InoFruits refmap each time the game
+  starts.</li>
+</ul>
+<h2>Other</h2>
+<ul>
+<li>Build and automated tests only: nothing a player sees.</li>
+</ul>
+</div>
+
 ## 4.0.0 { #v4-0-0 }
 
 <small>Released 2026-10-30 · [Download](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/9376690)</small>

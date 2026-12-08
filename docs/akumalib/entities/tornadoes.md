@@ -22,7 +22,7 @@ public class MyTornadoEntity extends TornadoEntity {
 }
 ```
 
-Register its entity type, and a renderer and model of your own: the library provides neither. See [Entities](index.md#registering-an-entity).
+Register its entity type and a renderer of your own. The library has a model, [below](#the-model), but no texture. See [Entities](index.md#registering-an-entity).
 
 ## Spawning and steering it
 
@@ -51,9 +51,9 @@ Let the ability own the lifetime: discard the funnel from the ability when its c
 
 | Effect | Details |
 |---|---|
-| **pull** | every entity within its box except the owner is drawn towards its centre and upward |
-| **contact damage** | an entity within 2 blocks takes `size / 3` from a vanilla "fly into wall" source |
-| **blocks torn loose** | when ability griefing is enabled and outside protected areas, a very small random share of exposed blocks the `CORE_FOLIAGE_ORE` rule allows are lifted as falling blocks, with no item drop |
+| **pull** | every entity within its box except the owner, spectators and flying creative players is drawn towards its centre and upward |
+| **contact damage** | a living entity within 2 blocks takes `size / 3` from a vanilla "fly into wall" source; items, XP orbs, frames and paintings are not hurt |
+| **blocks torn loose** | when ability griefing is enabled and the owner is not an NPC, a very small random share of exposed blocks (air above) are lifted as falling blocks, with no item drop. Never a block in a protected area (checked block by block), one that cannot be broken (`getDestroySpeed < 0`: bedrock, end portal frames, barriers, command blocks), one with a block entity (chests, shulker boxes, spawners, signs) or one in an unloaded chunk |
 | **steering** | moves **horizontally** towards `setVector`'s point, by about a twentieth of the remaining distance each tick, with no collision. Its height never changes, so spawn it at the height it should travel at |
 | **quench** | checked every 20 ticks: see below |
 
@@ -67,6 +67,9 @@ The block states of falling blocks inside the funnel are collected in `getBlocks
 !!! warning "The pull ignores factions"
     Allies, items and loose arrows are pulled like enemies. If the ability deals damage, filter its targets itself, for instance through a `RangeComponent`.
 
+!!! tip "A funnel that is only drawn (*since 7.0.0*)"
+    When the ability pulls and hurts by itself, override `stirsSurroundings()` to return `false`: the pull, the contact damage and the blocks torn loose all stop, and their searches are not made. The lifetime, the steering and the quench stay.
+
 ## Water and rain
 
 | Hook | Default | Meaning |
@@ -78,6 +81,22 @@ Water putting a funnel out is the universal Devil Fruit weakness, and returning 
 
 ??? note "Why the rain default changed"
     The class began as a copy of the base mod's sandstorm, which rain puts out. A subclass written against that behaviour must now opt back in with `isQuenchedByRain()`.
+
+## The model
+
+`TornadoModel` (`com.inovactio.akumalib.client.models`, *since 7.0.0*) is five stacked boxes widening upwards, each spinning against the one below it at the entity's `getSpeed()`. Its layer, `TornadoModel.LAYER_LOCATION` (`akumalib:tornado#main`), is registered by AkumaLib. Your renderer bakes it, gives it a texture (a 64 x 64 sheet, or a multiple) and sizes it:
+
+```java
+float wide = radius * 2.0F * 16.0F / TornadoModel.WIDTH_PX;
+float tall = height * 16.0F / TornadoModel.HEIGHT_PX;
+pose.scale(-wide, -tall, wide);
+// the ground is at y = 24, and the axis is off the middle
+pose.translate(-TornadoModel.AXIS_PX / 16.0F, -24.0F / 16.0F, -TornadoModel.AXIS_PX / 16.0F);
+model.setupAnim(funnel, 0.0F, 0.0F, funnel.tickCount + partialTick, 0.0F, 0.0F);
+model.renderToBuffer(pose, buffers.getBuffer(RenderType.entityTranslucent(TEXTURE)), light, OverlayTexture.NO_OVERLAY, 1.0F, 1.0F, 1.0F, 0.6F);
+```
+
+A second, smaller draw of the same model with its age run backwards gives the funnel depth.
 
 ## Traps
 

@@ -46,6 +46,8 @@ A slam is a flight still fast a tick ago (0.8 blocks a tick or more) that stops 
 - `wantsToAttack(owner, target, sameOwner)`: an enemy of the owner (`AkumaTargeting.isEnemy`), never the owner, never a summon of the same owner;
 - `shouldLeave(owner, lifeLeft)` and `leave(mob)`: time up, or the owner gone or dead, and it vanishes in a puff.
 
+A summon that extends an animal (`TamableAnimal` included) also implements `SummonedAlly`: without it, a server with `spawn-animals=false` removes it before its first tick, with whatever it carries. Real animals, a tamed wolf included, are still removed there.
+
 ## `AkumaRoom`
 
 Where a body fits, for a technique that leaves its user - or what it moved - somewhere the world may have filled: the end of a dive, a pit that closes.
