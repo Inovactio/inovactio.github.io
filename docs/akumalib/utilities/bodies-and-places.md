@@ -63,7 +63,7 @@ Where a body fits, for a technique that leaves its user - or what it moved - som
 - `Shots.turnBack(shot, by)`: sends it back the way it came as `by`'s own, fireballs included. A pearl, a fishing hook and the thrown weapons of the `akumalib:thrown_weapons` entity tag stay their thrower's.
 - `LeftInTheAir`: nothing to call. A player with a `TwoFormFlightAbility` passive who leaves the game in the air finds his first fall free when he comes back: the base mod ends his form before he is saved.
 
-An addon that had tags of its own for these can keep them alive by listing them in its own `data/akumalib/tags/entity_types/bosses.json` (`{"id": "#myaddon:bosses", "required": false}`).
+An addon that had tags of its own for these can keep them alive by listing them in its own `data/akumalib/tags/entity_types/bosses.json` (`tags/entity_type` on 1.21.1) (`{"id": "#myaddon:bosses", "required": false}`).
 
 ## `UnseenSeat`
 

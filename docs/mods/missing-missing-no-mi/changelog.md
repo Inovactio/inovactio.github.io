@@ -1,6 +1,57 @@
 # Changelog
 
-Every Missing Missing no Mi release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all).
+Every Missing Missing no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all).
+
+## 9.1.0 for Minecraft 1.21.1: beta { #v9-1-0-1-21-1 }
+
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all), file to come</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Missing Missing no Mi comes to Minecraft 1.21.1 and NeoForge.</strong> This is Missing 9.1.0, the same version as on
+1.20.1, with the same fruits, awakenings and Logia lands, rebuilt for the 1.21.1 port of Mine Mine no Mi. It is a
+<strong>beta</strong>: please report what goes wrong.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.x</strong> and
+<strong>AkumaLib 7.1.0 for 1.21.1</strong> or newer, the same AkumaLib on the server and on every client. Curios is optional.
+Servers: <code>allow-flight=true</code>, as before.</p>
+<p>⚠️ <strong>Start a new world.</strong> A 1.20.1 world is not converted: the 1.21.1 line starts on new worlds.</p>
+<hr />
+<h2>What is different from 1.20.1</h2>
+<ul>
+<li><strong>Damage follows the base mod's 1.21 calculation.</strong> The base mod now deals a blow in its own way, and some figures
+  move a little:<ul>
+<li><strong>Armour counts twice</strong>: the game's own armour lowers a blow first, then the base mod takes off its own
+protection. A body with 10 armour points takes about 20 % less than on 1.20.1.</li>
+<li><strong>A fruit's multiplier applies to the blow before the base mod's bonuses</strong>, which are added after it (your punch
+damage, a technique's weapon, Haki). A Spinosaurus blow lands 22.5 where it landed 25.</li>
+<li><strong>A guard that stops a whole blow lets 0.1 through</strong> (Goru, Big Father, Kagamiyama's ice).</li>
+<li><strong>Missing's own damage reductions come before the base mod's shells and guards</strong>, which see the reduced blow.
+Kuri's Cream Shell keeps its 1.20.1 share.</li>
+<li><strong>Jake relays the health really lost</strong> on a killing blow, not the whole blow, so he relays a little less then.</li>
+</ul>
+</li>
+<li><strong>Knockback follows 1.21.</strong> A blow pushes its target away from what hit it: a projectile pushes along its flight,
+  a summon that strikes from behind pushes towards its master. This touches the summons (Phantom Pack, Soot Crow,
+  Soul Homies, King Tree and Land Homies) and the projectiles of many fruits. A straight shot pushes almost as on
+  1.20.1; a curved or homing one may push another way. <strong>Cubooster</strong> (Kyubu) keeps pushing away from its user, so its
+  cubes stay on their line.</li>
+<li><strong>A rider's seat grows with the rider.</strong> On Guru's creatures, Nori's mounts, Jake's jacket, Kyubu's platform and
+  the Soul Homies, a giant rider sits lower, by the length of his seated body. On 1.20.1 the seat only changed below
+  size 1.</li>
+<li><strong>Changing form keeps your share of health.</strong> Entering a form, leaving it, or going straight from one to another:
+  at 75 % health you stay at 75 %.</li>
+<li><strong>Doron's outfits keep their 1.20.1 armour.</strong></li>
+<li><strong>No Infusion no Mi.</strong> That addon is not on 1.21.1, so the Nomi Nomi's infusion is the only one here. For datapack
+  authors: the infusion bonuses are now a data map, <code>data/inomissing/data_maps/item/infusion_bonuses.json</code>.</li>
+<li><strong>The base mod's Hasshoken and sword-style techniques are gone</strong> from its 1.21.1 version.</li>
+</ul>
+<h2>Base mod fixes from AkumaLib that Missing players will see</h2>
+<ul>
+<li>Kyubi's Vanish hides its user again.</li>
+<li>Nuke's Pass and the techniques that cross walls go through them again.</li>
+<li>After a death, your technique bar comes back with its cooldowns.</li>
+<li>Riding a base mod NPC puts you on top of it, and NPCs sit on mounts as players do.</li>
+</ul>
+</div>
 
 ## 9.1.0 { #v9-1-0 }
 

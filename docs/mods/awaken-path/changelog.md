@@ -1,6 +1,28 @@
 # Changelog
 
-Every Awaken Path release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/all). The Minecraft 1.16.5 release (1.0.0) is listed there too.
+Every Awaken Path release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/all). The Minecraft 1.16.5 release (1.0.0) is listed there too.
+
+## 2.4.0 for Minecraft 1.21.1: beta { #v2-4-0-1-21-1 }
+
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/all), file to come</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Awaken Path comes to Minecraft 1.21.1 and NeoForge.</strong> This is Awaken Path 2.4.0, the same version as on 1.20.1:
+your fruit still awakens on its own once you are strong enough and have kept it long enough. It is a <strong>beta</strong>: please
+report what goes wrong.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.0</strong> and
+<strong>AkumaLib 7.1.0 for 1.21.1</strong> or newer. Client and server.</p>
+<p>⚠️ <strong>Start a new world.</strong> A 1.20.1 world is not converted: the 1.21.1 line starts on new worlds.</p>
+<hr />
+<h2>What is different from 1.20.1</h2>
+<ul>
+<li><strong>Awaken Awaken no Mi stays on 1.20.1.</strong> On 1.21.1, an awakened fruit gets what the base mod and Missing Missing
+  no Mi give it.</li>
+<li>Your time with the fruit and the last milestone you were told are kept over a death and on the way back from the
+  End, as on 1.20.1.</li>
+<li>"Force Enable Awakenings" stays in the server config, as in 2.4.0.</li>
+</ul>
+</div>
 
 ## 2.3.0 { #v2-3-0 }
 

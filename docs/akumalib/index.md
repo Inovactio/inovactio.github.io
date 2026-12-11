@@ -2,7 +2,10 @@
 
 ![](../assets/icons/akumalib.png){ .mod-icon }
 
-**AkumaLib** is a shared ability framework for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) addons, on Minecraft 1.20.1 with Forge.
+**AkumaLib** is a shared ability framework for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) addons, on Minecraft 1.20.1 with Forge and, since 7.1.0, on Minecraft 1.21.1 with NeoForge (beta).
+
+!!! note "These pages describe the 1.20.1 code"
+    The code on these pages is the 1.20.1 line's. AkumaLib 7.1.0 for 1.21.1 has the same content; what an addon does differently there (NeoForge, ModDevGradle, `Holder<Attribute>`, data attachments, AkumaLib's `LivingAttackEvent`...) is summed up in [Moving to 1.21.1](../moving-to-1.21.1.md#addon-developers), and the dependency for each line is in [Getting started](getting-started.md#1-add-the-dependencies).
 
 The base mod gives an addon `Ability` and a set of components. Everything above that has to be written from scratch by each addon, and gets written slightly differently every time: a zone that charges and expands, a wave that converts terrain, a grab that holds its target, a passive that grants attribute bonuses under a condition. AkumaLib is that layer, extracted once and shared.
 
@@ -131,12 +134,16 @@ You get all of that by extending the class. Departing from one is fine, but read
 
 ## Requirements
 
-| | Version |
-|---|---|
-| Minecraft | 1.20.1 |
-| Forge | 47.4.2 or later (an older Forge crashes when a chest is opened) |
-| Mine Mine no Mi | 0.11.6 or newer (built against `1.20.1-0.11.6`) |
-| AkumaLib | 6.9.1 (network protocol 23, the same as 6.8.0, 6.8.1 and 6.9.0: a 6.7.0 game cannot join a 6.9.1 server) |
+| | 1.20.1 | 1.21.1 (beta) |
+|---|---|---|
+| Minecraft | 1.20.1 | 1.21.1 |
+| Loader | Forge 47.4.2 or later (an older Forge crashes when a chest is opened) | NeoForge 21.1.208 or later |
+| Java | 17 | 21 |
+| Mine Mine no Mi | 0.11.6 or newer (built against `1.20.1-0.11.6`) | 0.11.0 or newer of its 1.21.1 line (built against `1.21.1-0.11.0`) |
+| AkumaLib | 7.1.0 (network protocol 26: a 7.0.0 or older game cannot join a 7.1.0 server), `akumalib-7.1.0.jar` | 7.1.0, `akumalib-1.21.1-7.1.0.jar` |
+| Optional | JEI, EMI, Curios | JEI, EMI, Curios |
+
+A 1.20.1 world is not converted to 1.21.1: the 1.21.1 line starts on new worlds. On 1.21.1, AkumaLib also puts back what Mine Mine no Mi's 1.21.1 port lost: see [Base mod fixes on 1.21.1](../moving-to-1.21.1.md#base-mod-fixes).
 
 What each version added or changed, and what it requires: the [changelog](changelog.md).
 

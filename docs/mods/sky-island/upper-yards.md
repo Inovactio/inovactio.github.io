@@ -127,7 +127,7 @@ There is **a chest in every tipi**: weapons, war dials, gold and emeralds, an ex
 
 ## Sacrificial altars
 
-**Two or three altars** stand in clearings of an Upper Yard's jungle: a small court of stone, a table of offerings between two urns of Vearth, two braziers and a gate. A few gilded slabs leave each altar towards the next: **a trail** that ends at the City of Gold — or at the Giant Jack, or at the great altar, on an island with no city.
+**Two or three altars** stand in clearings of an Upper Yard's jungle: a small court of stone, a table of offerings between two urns of Vearth (on 1.21.1, decorated pots), two braziers and a gate. A few gilded slabs leave each altar towards the next: **a trail** that ends at the City of Gold — or at the Giant Jack, or at the great altar, on an island with no city.
 
 The offerings are modest: Vearth, gold nuggets, fruit, now and then a pouch of extol, never a box. They belong to the Shandias: take them with warriors nearby, and they turn on you.
 

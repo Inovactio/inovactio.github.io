@@ -2,10 +2,11 @@
 
 This page takes an empty Forge 1.20.1 mod to a registered ability built on AkumaLib. It assumes you already have a working Forge MDK project.
 
+For the **1.21.1 line** (NeoForge, beta), step 1 has [its own section](#on-1211-neoforge) and step 3 a note on the mod constructor. The rest of the page is the same on both lines, apart from what Minecraft 1.21 and NeoForge changed: see [Moving to 1.21.1](../moving-to-1.21.1.md#addon-developers).
+
 ## 1. Add the dependencies
 
 AkumaLib is published on CurseForge, and its base classes all extend Mine Mine no Mi types, so your addon needs **both** mods on its classpath.
-
 
 ```groovy title="build.gradle"
 repositories {
@@ -54,6 +55,51 @@ Then declare AkumaLib as a required dependency, so Forge shows its missing-mod s
     side = "BOTH"
 ```
 
+### On 1.21.1 (NeoForge) { #on-1211-neoforge }
+
+The 1.21.1 line is a NeoForge 1.21.1 project built with **ModDevGradle** (`net.neoforged.moddev`), NeoForge **21.1.208** or later and Java **21**. NeoForge runs on Mojang's names: there is no `fg.deobf`, no reobfuscation and no refmap.
+
+The jars of the 1.21.1 line carry Minecraft's version in their **maven version**: AkumaLib is `1.21.1-7.1.0` (`akumalib-1.21.1-7.1.0.jar`) and the base mod `1.21.1-0.11.0`. The game itself sees the **mod version**, without the prefix: `7.1.0` and `0.11.0`. That is the one a version range uses.
+
+```groovy title="build.gradle"
+plugins {
+    id 'net.neoforged.moddev' version '2.0.149'   // the version AkumaLib itself builds with
+}
+
+neoForge {
+    version = "21.1.208"
+}
+
+dependencies {
+    implementation "maven.modrinth:mine-mine-no-mi:1.21.1-0.11.0"
+    // AkumaLib 7.1.0 for 1.21.1: the file id of its 1.21.1 file on CurseForge
+    implementation "curse.maven:akumalib-1678152:<file id>"
+}
+```
+
+Keep the two maven repositories above. The 1.21.1 file of AkumaLib is on the same CurseForge page as the 1.20.1 one: its file id is found the same way, at the end of its URL. Take the file whose name has `1.21.1`.
+
+The dependency is declared in `neoforge.mods.toml`, with `type` instead of `mandatory`:
+
+```toml title="src/main/resources/META-INF/neoforge.mods.toml"
+[[dependencies.yourmodid]]
+    modId = "akumalib"
+    type = "required"
+    versionRange = "[7.1.0,)"
+    ordering = "AFTER"
+    side = "BOTH"
+
+[[dependencies.yourmodid]]
+    modId = "mineminenomi"
+    type = "required"
+    versionRange = "[0.11.0,)"
+    ordering = "AFTER"
+    side = "BOTH"
+```
+
+!!! warning "The mod version, not the maven version"
+    A version range is compared with the mod version the game sees: write `[7.1.0,)`, not `[1.21.1-7.1.0,)`.
+
 ## 2. Create your registry
 
 `AkumaRegistry` carries every deferred register a Mine Mine no Mi addon needs (abilities, items, effects, entity types, morphs, particles, sounds...) bound to **your** mod id. Create exactly one, and hold it in a constant:
@@ -90,6 +136,9 @@ public class MyMod {
     }
 }
 ```
+
+!!! note "On 1.21.1 (NeoForge)"
+    The mod constructor receives the mod event bus and the mod's container instead of asking for them: `public MyMod(IEventBus modEventBus, ModContainer container)`, with `IEventBus` from `net.neoforged.bus.api` and `ModContainer` from `net.neoforged.fml`. The `register(modEventBus)` lines and the `init()` calls stay the same.
 
 `AkumaRegistry` carries one deferred register per kind of entry an addon may add:
 

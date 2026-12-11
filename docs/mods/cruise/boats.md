@@ -125,6 +125,9 @@ Only a [Carpenter](trades/carpenter.md) can mend a hull on the water. Anyone els
 
 ## Ships of Valkyrien Skies (optional)
 
+!!! note "Minecraft 1.20.1"
+    Cruise is on 1.20.1 only for now, and Valkyrien Skies has no 1.21.1 version: this works on 1.20.1.
+
 Cruise needs no other mod for its boats. But with [Valkyrien Skies 2](https://www.curseforge.com/minecraft/mc-mods/valkyrien-skies) installed, the [Carpenter](trades/carpenter.md) also works on its ships of blocks, put together with Eureka's helm or any of Valkyrien Skies' own tools. Without Valkyrien Skies none of this is there.
 
 - **A plan of the ship.** When a ship is assembled, Cruise keeps the plan of its blocks, where each one stands.

@@ -8,11 +8,15 @@
 |---|---|
 | Version documented | **4.0.1** |
 | Mod id | `awakenawakennomi` |
+| Minecraft | 1.20.1 (Forge) only |
 | Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/awaken-awaken-no-mi) · [4.0.1](https://www.curseforge.com/minecraft/mc-mods/awaken-awaken-no-mi/files/9887867) |
 | Changelog | [Every release](changelog.md) |
 
 !!! danger "Do not use 3.0.0"
     Awaken 3.0.0 crashes the game while it loads, in every launcher, with a mixin error (`@Shadow field model was not located`). Replace that jar with **[3.0.2](https://www.curseforge.com/minecraft/mc-mods/awaken-awaken-no-mi/files/9523280)** or newer. See the [changelog](changelog.md#v3-0-1).
+
+!!! note "Minecraft 1.20.1 only"
+    Awaken Awaken no Mi stays on Minecraft 1.20.1: it is not ported to 1.21.1. Play it on 1.20.1. On 1.21.1, [Awaken Path](../awaken-path/index.md) still awakens a fruit, which then gets what the base mod and Missing Missing no Mi give it. See [Moving to 1.21.1](../../moving-to-1.21.1.md#not-ported).
 
 ## What it adds
 

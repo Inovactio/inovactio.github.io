@@ -17,6 +17,7 @@ tags:
 |---|---|
 | Version documented | **0.2.0** (beta) |
 | Mod id | `inoimpel` |
+| Minecraft | 1.20.1 (Forge) and 1.21.1 (NeoForge, beta, `inoimpel-1.21.1-0.2.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#impel-down) |
 | Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down) · [changelog](changelog.md) |
 | Languages | English |
 
@@ -25,15 +26,15 @@ tags:
 
 ## Requirements
 
-| Mod | Version |
-|---|---|
-| Minecraft | 1.20.1 |
-| Forge | **47.4.2** or later |
-| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | **0.11.6** or later |
-| [AkumaLib](../../akumalib/index.md) | **7.1.0** or later |
-| [Race Race no Mi](../race-race-no-mi/index.md) | optional: prisoners of other races, giants included |
+| Mod | On 1.20.1 | On 1.21.1 (beta) |
+|---|---|---|
+| Minecraft | 1.20.1 | 1.21.1 |
+| Loader | Forge **47.4.2** or later | NeoForge **21.1.208** or later, Java 21 |
+| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | **0.11.6** or later | **`1.21.1-0.11.0`** or later |
+| [AkumaLib](../../akumalib/index.md) | **7.1.0** or later | **7.1.0 for 1.21.1** or later |
+| [Race Race no Mi](../race-race-no-mi/index.md) | optional: prisoners of other races, giants included | optional (1.0.0 for 1.21.1), the same |
 
-Client **and** server.
+Client **and** server. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#impel-down).
 
 ## The prison
 

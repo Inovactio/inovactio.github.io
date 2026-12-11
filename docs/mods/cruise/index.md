@@ -8,7 +8,11 @@
 |---|---|
 | Version documented | **0.9.0** (beta) |
 | Mod id | `inocruise` |
+| Minecraft | 1.20.1 (Forge) only, for now |
 | Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi) · [0.8.0](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi/files/9626153) · [changelog](changelog.md) |
+
+!!! note "Minecraft 1.20.1 only, for now"
+    Cruise Cruise no Mi is not on Minecraft 1.21.1: play it on 1.20.1. See [Moving to 1.21.1](../../moving-to-1.21.1.md#not-ported).
 
 ## Requirements
 
@@ -22,7 +26,7 @@
 | [Sky Island](../sky-island/index.md) | optional, **1.0.2** or later: five [traits of the sky](traits.md#traits-of-the-sky) |
 | [Race Race no Mi](../race-race-no-mi/index.md) | optional: the [traits of its races](traits.md#traits-of-the-races) |
 | Lootr | optional: village chests with loot for each player; buried treasures and stolen goods stay one for all (see [Villages](villages.md#villages-mend-themselves)) |
-| Valkyrien Skies 2 | optional: the Carpenter builds and mends its ships (see [Boats](boats.md#ships-of-valkyrien-skies-optional)) |
+| Valkyrien Skies 2 | optional: the Carpenter builds and mends its ships (see [Boats](boats.md#ships-of-valkyrien-skies-optional)). Valkyrien Skies has no 1.21.1 version |
 
 Client **and** server, the same version on both: 0.8.0 has a new network protocol, so a 0.8.0 client cannot join a 0.7.0 server, nor the other way round. 0.9.0 keeps that protocol but adds 52 worn clothes, so the server and the players must still update together.
 

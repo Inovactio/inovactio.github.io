@@ -38,7 +38,7 @@ They are **furnished**: a table and chairs, a kitchen whose chimney smokes, beds
 
 The villagers are **sky people of this mod**, with small wings at the shoulders and their hair grown into **antennae**. Since 1.1.0 **every one has a face of its own**, drawn when it appears: half of them women, young and old, fair-skinned, with hair of fourteen colours (blond the commonest, pink, green, blue or purple now and then). They wear **their own clothes**, which are items: T-shirts, shirts and tank tops over shorts, trousers or skirts, the dress, Pagaya's tunic for one man in ten, sandals for all, in twelve pastel colour sets. See [Clothes](clothes.md#the-skypieans).
 
-The dial merchant, the **Skypiean Merchant**, is one of them, in his blue apron behind his counter; he sells the base mod's dials, [Sky Island's own](dials.md), the **pottery sherds** of Skypiea for the [Vearth urn](blocks.md#the-vearth-urn-and-its-sherds), and since 1.1.0 **two or three pieces of Skypiean clothing**, one or two of each, for 100,000 to 200,000 extol apiece. The White Berets protect them.
+The dial merchant, the **Skypiean Merchant**, is one of them, in his blue apron behind his counter; he sells the base mod's dials, [Sky Island's own](dials.md), the **pottery sherds** of Skypiea for the [Vearth urn](blocks.md#the-vearth-urn-and-its-sherds) (on 1.21.1, Minecraft's decorated pot), and since 1.1.0 **two or three pieces of Skypiean clothing**, one or two of each, for 100,000 to 200,000 extol apiece. The White Berets protect them.
 
 With [Race Race no Mi](../race-race-no-mi/sky-people.md) installed, the villagers, the dial merchants and the Waver Dealer **are Skypieans of that mod** since 1.1.0: they get its Skypiean passive and the techniques it gives an NPC. Without it they are as before.
 
@@ -68,7 +68,7 @@ A **hoe tills island cloud** into cloud farmland, and crops grow in it **exactly
 
 ### The village blocks
 
-Every block the villages are built from can be crafted: cloud brick, cut cloud, cloud pillars and walls, shell tiles in four colours, painted shutters and doors, awning cloth, cloud glass, conch lanterns and Vearth urns. Their recipes are on the [Blocks](blocks.md) page.
+Every block the villages are built from can be crafted: cloud brick, cut cloud, cloud pillars and walls, shell tiles in four colours, painted shutters and doors, awning cloth, cloud glass, conch lanterns and Vearth urns (on 1.21.1, decorated pots with Skypiea's sherds). Their recipes are on the [Blocks](blocks.md) page.
 
 ## The White Berets
 

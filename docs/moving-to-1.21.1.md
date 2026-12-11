@@ -1,0 +1,218 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - 1.21.1
+  - 1.21
+  - neoforge
+  - port
+  - version
+  - versions
+  - requirements
+  - beta
+---
+
+# Moving to 1.21.1
+
+Seven of the mods now have a version for **Minecraft 1.21.1** with **NeoForge**, beside their version for Minecraft 1.20.1 with Forge. The 1.21.1 files are **betas**: please report what goes wrong.
+
+**1.20.1 is not left behind.** It is still maintained (bug fixes), and it stays the main line of Mine Mine no Mi itself. Play the line you like: both have the same content, with the few differences listed below.
+
+This page is for:
+
+- **players**, to pick the right files and know what plays differently on 1.21.1;
+- **server owners and modpack authors**, to put the right versions together;
+- **datapack authors**, whose files move on 1.21.1 ([Datapacks](#datapacks));
+- **addon developers** building on AkumaLib ([Addon developers](#addon-developers)).
+
+## The files { #files }
+
+Each mod keeps its version number on 1.21.1: Missing Missing no Mi 9.1.0 for 1.21.1 is the 9.1.0 of 1.20.1, ported. The **file name** tells the two apart: the 1.21.1 jar has `1.21.1` before the version. Both files are on the same CurseForge page of each mod: take the one for your Minecraft version.
+
+| Mod | 1.20.1 (Forge) | 1.21.1 (NeoForge), beta |
+|---|---|---|
+| [AkumaLib](akumalib/index.md) | 7.1.0: `akumalib-7.1.0.jar` | 7.1.0: `akumalib-1.21.1-7.1.0.jar` |
+| [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.0: `inomissing-9.1.0.jar` | 9.1.0: `inomissing-1.21.1-9.1.0.jar` |
+| [Race Race no Mi](mods/race-race-no-mi/index.md) | 1.0.0: `racenomi-1.0.0.jar` | 1.0.0: `racenomi-1.21.1-1.0.0.jar` |
+| [Sky Island](mods/sky-island/index.md) | 1.1.0: `inosky-1.1.0.jar` | 1.1.0: `inosky-1.21.1-1.1.0.jar` |
+| [Impel Down](mods/impel-down/index.md) | 0.2.0: `inoimpel-0.2.0.jar` | 0.2.0: `inoimpel-1.21.1-0.2.0.jar` |
+| [InoFruits](mods/inofruits/index.md) | 4.0.1: `inofruits-4.0.1.jar` | 4.0.1: `inofruits-1.21.1-4.0.1.jar` |
+| [Awaken Path](mods/awaken-path/index.md) | 2.4.0: `mineminenomiawakenpath-2.4.0.jar` | 2.4.0: `mineminenomiawakenpath-1.21.1-2.4.0.jar` |
+| [Awaken Awaken no Mi](mods/awaken-awaken-no-mi/index.md) | 4.0.1 | **not on 1.21.1** |
+| [Cruise Cruise no Mi](mods/cruise/index.md) | 0.9.0 | **not on 1.21.1 yet** |
+
+Never mix the lines: a 1.21.1 addon needs the 1.21.1 AkumaLib and the 1.21.1 Mine Mine no Mi, and a 1.20.1 file does not load on 1.21.1, nor the other way round.
+
+## Requirements { #requirements }
+
+| | 1.20.1 | 1.21.1 (beta) |
+|---|---|---|
+| Minecraft | 1.20.1 | 1.21.1 |
+| Mod loader | Forge **47.4.2** or newer | NeoForge **21.1.208** or newer |
+| Java | 17, as Minecraft 1.20.1 | **21** |
+| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | **0.11.6** (`1.20.1-0.11.6`) | **0.11.0** or newer of its 1.21.1 line (`1.21.1-0.11.0`); Missing Missing no Mi takes any 0.11 (from 0.11.0, below 0.12) |
+| AkumaLib | see each mod below | **7.1.0 for 1.21.1** or newer, for every addon |
+
+Do not compare the two numbers: each line of Mine Mine no Mi has its own. 0.11.0 is a version of its 1.21.1 line, 0.11.6 one of its 1.20.1 line.
+
+What each mod needs:
+
+| Mod | On 1.20.1 | On 1.21.1 |
+|---|---|---|
+| AkumaLib 7.1.0 | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.0 or newer; JEI, EMI and Curios optional |
+| Missing Missing no Mi 9.1.0 | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.1.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 0.11.x; Curios optional |
+| Race Race no Mi 1.0.0 | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | AkumaLib 7.1.0 for 1.21.1 or newer; Sky Island 1.1.0 for 1.21.1 optional |
+| Sky Island 1.1.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional; no Valkyrien Skies |
+| Impel Down 0.2.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional |
+| InoFruits 4.0.1 | AkumaLib 6.1.0 or newer | AkumaLib 7.1.0 for 1.21.1 or newer |
+| Awaken Path 2.4.0 | AkumaLib 6.0.0 or newer; Awaken Awaken no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer |
+| Awaken Awaken no Mi 4.0.1 | AkumaLib 6.9.0 or newer | not on 1.21.1 |
+| Cruise Cruise no Mi 0.9.0 | AkumaLib 6.7.0 or newer; Valkyrien Skies 2 optional | not on 1.21.1 yet |
+
+Every mod goes on the client **and** on the server, on both lines. Missing Missing no Mi still needs `allow-flight=true` in a server's `server.properties`, as on 1.20.1.
+
+!!! warning "Update every addon together"
+    On 1.21.1, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0 all run on AkumaLib 7.1.0 for 1.21.1. Take the 1.21.1 file of each.
+
+## What is not on 1.21.1 { #not-ported }
+
+- **Awaken Awaken no Mi** stays on 1.20.1: it is not ported to 1.21.1. Play it on 1.20.1.
+- **Cruise Cruise no Mi** is on 1.20.1 only for now: it is not ported yet.
+- **Valkyrien Skies** has no 1.21.1 version yet, so nothing of ours works with it on 1.21.1: Sky Island's ships do not rise to Skypiea, and Cruise (1.20.1 only anyway) is the other mod that used it.
+- **Infusion no Mi** is not on 1.21.1, and Missing Missing no Mi's support for it is gone on that line: the Nomi Nomi no Mi's infusion is the only one there.
+- **The base mod's Hasshoken and sword-style techniques** are gone from Mine Mine no Mi's 1.21.1 version (they were unfinished), and with them AkumaLib's fixes for them.
+
+## Start a new world { #new-world }
+
+**A 1.20.1 world is not converted.** The 1.21.1 line starts on new worlds: do not open a 1.20.1 world, or a 1.20.1 server's world, with the 1.21.1 mods. Keep a 1.20.1 world on 1.20.1.
+
+## What plays differently { #differences }
+
+The 1.21.1 files have the same content as their 1.20.1 versions. What follows is everything that differs. Most of it comes from Minecraft 1.21 itself or from Mine Mine no Mi's 1.21.1 version.
+
+### In every mod { #all-mods }
+
+These come with Minecraft 1.21 and Mine Mine no Mi's 1.21.1 version, through AkumaLib, so they touch every addon:
+
+- **Armour counts twice, as in 1.21.** The game's own armour lowers a blow first, then the base mod takes off its own protection. A body with 10 armour points takes about **20 % less** than on 1.20.1. This is the 1.21 calculation, kept as it is.
+- **Knockback follows 1.21.** A blow pushes its target away from **what hit it**: a projectile pushes along its flight, a summon that strikes from behind pushes towards its master. On 1.20.1 the push always went away from the attacker.
+- **Changing form keeps your share of health.** Entering a form, leaving it, going straight from one form to another, with or without a size change: at 75 % health you stay at 75 %. Leaving a kept form and joining a world in a grown form give your share back too.
+- **A rider's seat grows with the rider.** A giant sitting on a mount sits lower, by the length of his seated body.
+- **The base mod's land structures keep off the water.** Bandit camps, forts and houses, marine bases and watch towers, the trainers' buildings and the tavern no longer stand on a lake or half in the sea: they move up to 32 blocks to firm ground. `/locate` and maps point where they really stand.
+- **No Valkyrien Skies**, and **no Hasshoken or sword-style techniques** in the base mod (see [above](#not-ported)).
+
+### AkumaLib 7.1.0 { #akumalib }
+
+All of [In every mod](#all-mods), and the [base mod fixes](#base-mod-fixes) below. JEI, EMI and Curios stay optional.
+
+### Missing Missing no Mi 9.1.0 { #missing }
+
+- **Damage follows the base mod's 1.21 calculation.** The base mod now deals a blow in its own way, and some figures move a little:
+    - **Armour counts twice**: the game's own armour lowers a blow first, then the base mod takes off its own protection. A body with 10 armour points takes about 20 % less than on 1.20.1.
+    - **A fruit's multiplier applies to the blow before the base mod's bonuses**, which are added after it (your punch damage, a technique's weapon, Haki). A Spinosaurus blow lands 22.5 where it landed 25.
+    - **A guard that stops a whole blow lets 0.1 through** (Goru, Big Father, Kagamiyama's ice).
+    - **Missing's own damage reductions come before the base mod's shells and guards**, which see the reduced blow. Kuri's Cream Shell keeps its 1.20.1 share.
+    - **Jake relays the health really lost** on a killing blow, not the whole blow, so he relays a little less then.
+- **Knockback follows 1.21.** A blow pushes its target away from what hit it: a projectile pushes along its flight, a summon that strikes from behind pushes towards its master. This touches the summons (Phantom Pack, Soot Crow, Soul Homies, King Tree and Land Homies) and the projectiles of many fruits. A straight shot pushes almost as on 1.20.1; a curved or homing one may push another way. **Cubooster** (Kyubu) keeps pushing away from its user, so its cubes stay on their line.
+- **A rider's seat grows with the rider.** On Guru's creatures, Nori's mounts, Jake's jacket, Kyubu's platform and the Soul Homies, a giant rider sits lower, by the length of his seated body. On 1.20.1 the seat only changed below size 1.
+- **Changing form keeps your share of health.** Entering a form, leaving it, or going straight from one to another: at 75 % health you stay at 75 %.
+- **Doron's outfits keep their 1.20.1 armour.**
+- **No Infusion no Mi.** That addon is not on 1.21.1, so the Nomi Nomi's infusion is the only one there. For datapack authors, the infusion bonuses are now a data map (see [Datapacks](#datapacks)).
+- **The base mod's Hasshoken and sword-style techniques are gone** from its 1.21.1 version.
+- Base mod fixes from AkumaLib that Missing players will see: Kyubi's Vanish hides its user again; Nuke's Pass and the techniques that cross walls go through them again; after a death, your technique bar comes back with its cooldowns; riding a base mod NPC puts you on top of it, and NPCs sit on mounts as players do.
+
+### Race Race no Mi 1.0.0 { #race }
+
+- **Armour counts twice, as in 1.21.** The game's own armour lowers a blow first, then the base mod takes off its own protection: a body with 10 armour points takes about 20 % less than on 1.20.1. Piercing techniques (Ultimate Hammer, Rokuogan) pierce the base mod's share only.
+- **Knockback follows 1.21.** A blow pushes its target away from what hit it, not always away from the attacker.
+- **Changing form keeps your share of health**, as every form of the 1.21.1 line does.
+- **A Buccaneer's will holds on the death itself.** A killing blow still leaves 1 health once every 5 minutes, and it now also saves a Buccaneer who was already at 1 health, as a Totem would.
+- **The base mod's Hasshoken and sword-style techniques are gone** from its 1.21.1 version.
+
+Kept as on 1.20.1:
+
+- **Stealth's ambush** still strikes twice as hard from hiding.
+- **Living Wall, Neck Sway, Foresight Counter and Third Eye Awakening** react to a blow on a player in Peaceful and in creative too.
+- **Rock Hurl** throws its rock forwards: the base mod's 1.21.1 aim no longer catches the rock in the user's hands.
+- **The Tontatta Lance** counts as a spear for other mods (common tag `c:tools/spear`).
+
+### Sky Island 1.1.0 { #sky-island }
+
+- **No Valkyrien Skies.** Valkyrien Skies has no 1.21.1 version yet: on this line a ship does not rise to Skypiea, and the balloon octopus has no ship to bring home.
+- **The Vearth urn is now Minecraft's decorated pot.** Our ten sherds go on the vanilla pot, with the same motifs.
+    - The recipe is the same: the Vearth (a block of Dirt) in the middle of the diamond, our sherds around it. Our sherds and vanilla's do not mix on one pot.
+    - The pots of the villages and ruins wear exactly the sides their urns wore, in the same places.
+- **Armour counts twice, as in 1.21**: a body with 10 armour points takes about 20 % less than on 1.20.1.
+- **Knockback follows 1.21**: a blow pushes its target away from what hit it.
+- The base mod's land structures now keep off the water (an AkumaLib fix). Skypiea's islands and buildings are not touched by it.
+
+### Impel Down 0.2.0 { #impel-down }
+
+- **Armour counts twice, as in 1.21**: a body with 10 armour points takes about 20 % less than on 1.20.1. The guards' blows and the prisoners' too.
+- **Knockback follows 1.21**: a blow pushes its target away from what hit it.
+- **What you keep over a death is the same as on 1.20.1**: your escape and raid bonuses and the head jailers you beat stay; your current trip, warmth and level title go with the body.
+- **The handcuffs, nets and leads of the base mod work again** on 1.21.1 (an AkumaLib fix): a blow wears handcuffs down, a key opens them, and only a handcuffed player can be led.
+
+### InoFruits 4.0.1 { #inofruits }
+
+- **Some abilities now react to real hits, as their descriptions say.** On 1.20.1 they never saw the hits of a fight.
+    - **Blood Reserve** fills with the health a blow really took from you, after armour and protection.
+    - **Retribution** (Oki Oki) sends back a share of the health you really lost.
+    - **The Hydra's heads** fall to the blows the base mod deals, once per blow.
+    - **Diamondback Guard** protects first, and only what gets past it reaches the Hydra's heads: a raised guard protects the necks again.
+- **Armour counts twice, as in 1.21**: a body with 10 armour points takes about 20 % less than on 1.20.1.
+- **Knockback follows 1.21**: a blow pushes its target away from what hit it.
+- **Changing form keeps your share of health.**
+
+Kept as on 1.20.1: **Oatari**'s Looting bonus still raises the chance that a mob drops its equipment.
+
+### Awaken Path 2.4.0 { #awaken-path }
+
+- **Awaken Awaken no Mi stays on 1.20.1.** On 1.21.1 an awakened fruit gets what the base mod and Missing Missing no Mi give it; the awakened abilities of Awaken Awaken no Mi are on 1.20.1 only.
+- Your time with the fruit and the last milestone you were told are kept over a death and on the way back from the End, as on 1.20.1.
+- "Force Enable Awakenings" stays in the server config, as in 2.4.0 on 1.20.1.
+
+## Base mod fixes on 1.21.1 { #base-mod-fixes }
+
+Mine Mine no Mi's 1.21.1 port lost some of what worked on 1.20.1. AkumaLib 7.1.0 for 1.21.1 puts it back. Each fix has its switch in the `baseModFixes` section of `akumalib-server.toml`, **on by default**.
+
+- **Vanishing works again.** Kyubi's Vanish, Suke's and Doa's invisibility hide the body again, and Doa leaves no sprint trail.
+- **Handcuffs**: a blow wears them down, a key opens them, and nobody gets a second pair. They are drawn on the body again, the kairoseki ones with their own look.
+- **Nets**: a blow wears a net down, and a second net thrown at someone already caught falls as an item.
+- **Leads**: only a handcuffed player can be put on a lead, and he stays on it.
+- **Bound bodies**: an NPC with bound hands uses no technique, an unconscious body has its abilities off, and a body held by a net, ice or a grab keeps its facing and its limbs still.
+- **Effects that hang on their kind work again**: smoke caught by touch reaches a rider, Noro's slowness slows swings, the Mummy virus and Ice Oni spread, screen colours and textures (unconscious, ice, nets) show in first person, quests count a cured effect, Haoshoku Haki shortens what it weakens, Koro leaves what cannot be taken off.
+- **Riding NPCs**: whoever rides a base mod NPC sits on top of it, and an NPC sits on a mount as a player does.
+- **Your technique bar after a death**: it comes back with its cooldowns.
+- **Passing through blocks**: Pass Through and the techniques that cross walls go through them again.
+- **Cola**: a cola or an ultra cola quenches dehydration again, and eating while dehydrated no longer throws an error.
+- **NPC outfits**: dressed NPCs show their clothes in their colours again, and the dye recipe takes outfit pieces.
+- **Doriki after a reload**: an NPC or a boss loaded from the save keeps its Doriki, fighting style, faction, fruit and techniques.
+- **Clima-Tact**: a Clima-Tact holding weather balls saves and syncs without an error, and a copy no longer shares its charges.
+- **Projectiles**: a projectile whose owner is gone or in another dimension no longer breaks on the client (it could disconnect a player).
+- **A bandit captain without a knife** no longer stops the server.
+- **A full form on fire** draws its flames instead of crashing.
+
+The fixes AkumaLib already made on 1.20.1 are described on [Mine Mine no Mi fixes](akumalib/utilities/base-mod-fixes.md).
+
+## Datapacks { #datapacks }
+
+A datapack written for the 1.20.1 versions needs a few changes on 1.21.1:
+
+- **Folders are singular.** Minecraft 1.21 names the folders of its registries in the singular: `structures` becomes `structure`, `loot_tables` becomes `loot_table`, `tags/items` becomes `tags/item`, `tags/blocks` becomes `tags/block`, `tags/entity_types` becomes `tags/entity_type`. For example AkumaLib's boss tag moves from `data/akumalib/tags/entity_types/bosses.json` to `data/akumalib/tags/entity_type/bosses.json`, and the base mod's Clima-Tact tag from `data/mineminenomi/tags/items/clima_tacts.json` to `data/mineminenomi/tags/item/clima_tacts.json`. Folders that were already singular, such as `tags/mob_effect` and `tags/worldgen/biome`, stay as they are, and so do the mods' own folders (`akumalib/dfboxes`, `npc_names`, Impel Down's `arrest` and `prison_races`...).
+- **`#forge:` tags become `#c:` tags**, the common tags NeoForge shares with other loaders. Some names change too: `#forge:glass` is `#c:glass_blocks`. Race Race no Mi's Tontatta Lance is in `c:tools/spear`.
+- **Global loot modifiers** are listed in `data/neoforge/loot_modifiers/global_loot_modifiers.json` instead of `data/forge/...`, and the condition that aims one at a table is `neoforge:loot_table_id` instead of `forge:loot_table_id`.
+- **Missing Missing no Mi's infusion bonuses** (which bonus a weapon gets from each Zoan fruit) are a data map on 1.21.1: `data/inomissing/data_maps/item/infusion_bonuses.json`, with an object `values` from a fruit's item id to its bonus, for example `"mineminenomi:zou_zou_no_mi": "knockback"`. On 1.20.1 they were files of `data/<namespace>/infusion_bonuses/`.
+
+## Addon developers { #addon-developers }
+
+An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.1.0 for 1.21.1. In short:
+
+- **Build**: ModDevGradle (`net.neoforged.moddev`) instead of ForgeGradle, NeoForge 21.1.208, Java 21. NeoForge runs on Mojang's names: no `fg.deobf`, no reobfuscation, no refmap.
+- **Versions**: the maven version of each jar carries Minecraft's version (`com.inovactio:akumalib:1.21.1-7.1.0`, `maven.modrinth:mine-mine-no-mi:1.21.1-0.11.0`), while the game sees the mod version (`7.1.0`, `0.11.0`). A version range in your mod file uses the mod version: `[7.1.0,)` for AkumaLib.
+- **Mod file**: `META-INF/neoforge.mods.toml` instead of `mods.toml`, with `type="required"` instead of `mandatory = true`. Your mod's constructor receives the mod event bus and its container: `MyMod(IEventBus modEventBus, ModContainer container)`.
+- **API**: what Minecraft 1.21 and NeoForge changed shows in your code: attributes and effects are `Holder<Attribute>` and `Holder<MobEffect>`, entity data lives in data attachments instead of capabilities (AkumaLib's own, such as `akumalib:form_tint`, `akumalib:traits` or `akumalib:player_stores`, are attachments), and packets are NeoForge's native payloads.
+- **A blow on a player, as struck**: on 1.21 the game scales a blow on a player by the difficulty before `LivingIncomingDamageEvent`, and does not post it at all in Peaceful or on a creative player. AkumaLib posts `com.inovactio.akumalib.api.events.combat.LivingAttackEvent` back, at the head of `Player.hurt`, server side, with the blow as struck: listen to it when a blow's own amount on a player matters.
+- **Size suspended**: `SizeScale.suspend(entity)` and `SizeScale.resume(entity)` replace the persistent-data flag `SizeScale.SUSPEND_FLAG`; `SizeScale.isSuspended(entity)` reads the mark.
+- **Size**: since 1.21.1, `SIZE` reaches the body through Minecraft's own scale (a modifier `akumalib:size` on `generic.scale`), which grows the box, eyes, drawing and camera; Minecraft's scale stops at 0.0625 and 16.
+
+How to declare the dependency on either line: [Getting started](akumalib/getting-started.md#1-add-the-dependencies). The other [AkumaLib pages](akumalib/index.md) describe the 1.20.1 code. Most of it is the same on 1.21.1, apart from what Minecraft 1.21 and NeoForge changed and the points above.

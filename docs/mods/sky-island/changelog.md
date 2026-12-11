@@ -1,6 +1,35 @@
 # Changelog
 
-Every Sky Island release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all).
+Every Sky Island release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all).
+
+## 1.1.0 for Minecraft 1.21.1: beta { #v1-1-0-1-21-1 }
+
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all), file to come</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Skypiea comes to Minecraft 1.21.1 and NeoForge.</strong> This is Sky Island 1.1.0, the same version as on 1.20.1, with
+the same islands, peoples, dials and clothes, rebuilt for the 1.21.1 port of Mine Mine no Mi. It is a <strong>beta</strong>:
+please report what goes wrong.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.0</strong> and
+<strong>AkumaLib 7.1.0 for 1.21.1</strong> or newer. Race Race no Mi 1.0.0 for 1.21.1 is optional. Client and server.</p>
+<p>⚠️ <strong>Start a new world.</strong> A 1.20.1 world is not converted: the 1.21.1 line starts on new worlds.</p>
+<hr />
+<h2>What is different from 1.20.1</h2>
+<ul>
+<li><strong>No Valkyrien Skies.</strong> Valkyrien Skies has no 1.21.1 version yet: on this line a ship does not rise to Skypiea,
+  and the balloon octopus has nothing to bring home.</li>
+<li><strong>The Vearth urn is now Minecraft's decorated pot.</strong> Our ten sherds go on the vanilla pot, with the same motifs.<ul>
+<li>The recipe is the same: the Vearth in the middle of the diamond, our sherds around it. Our sherds and vanilla's do
+not mix on one pot.</li>
+<li>The pots of the villages and ruins wear exactly the sides their urns wore, in the same places.</li>
+</ul>
+</li>
+<li><strong>Armour counts twice, as in 1.21</strong>: a body with 10 armour points takes about 20 % less than on 1.20.1.</li>
+<li><strong>Knockback follows 1.21</strong>: a blow pushes its target away from what hit it.</li>
+<li>The base mod's land structures now keep off the water (an AkumaLib fix). Skypiea's islands and buildings are not
+  touched by it.</li>
+</ul>
+</div>
 
 ## 1.1.0 { #v1-1-0 }
 
