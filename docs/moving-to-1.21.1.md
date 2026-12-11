@@ -49,7 +49,7 @@ Never mix the lines: a 1.21.1 addon needs the 1.21.1 AkumaLib and the 1.21.1 Min
 | Minecraft | 1.20.1 | 1.21.1 |
 | Mod loader | Forge **47.4.2** or newer | NeoForge **21.1.208** or newer |
 | Java | 17, as Minecraft 1.20.1 | **21** |
-| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | **0.11.6** (`1.20.1-0.11.6`) | **0.11.0** or newer of its 1.21.1 line (`1.21.1-0.11.0`); Missing Missing no Mi takes any 0.11 (from 0.11.0, below 0.12) |
+| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | **0.11.6** (`1.20.1-0.11.6`) | **0.11.0** or newer of its 1.21.1 line (`1.21.1-0.11.0`) |
 | AkumaLib | see each mod below | **7.1.0 for 1.21.1** or newer, for every addon |
 
 Do not compare the two numbers: each line of Mine Mine no Mi has its own. 0.11.0 is a version of its 1.21.1 line, 0.11.6 one of its 1.20.1 line.
