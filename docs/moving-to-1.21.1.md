@@ -15,7 +15,7 @@ tags:
 
 Seven of the mods now have a version for **Minecraft 1.21.1** with **NeoForge**, beside their version for Minecraft 1.20.1 with Forge. The 1.21.1 files are **betas**: please report what goes wrong.
 
-**1.20.1 is not left behind.** It is still maintained (bug fixes), and it stays the main line of Mine Mine no Mi itself. Play the line you like: both have the same content, with the few differences listed below.
+**1.20.1 is not left behind.** It is still maintained (bug fixes). Play the line you like: both have the same content, with the few differences listed below.
 
 This page is for:
 
@@ -139,7 +139,7 @@ Kept as on 1.20.1:
 
 - **No Valkyrien Skies.** Valkyrien Skies has no 1.21.1 version yet: on this line a ship does not rise to Skypiea, and the balloon octopus has no ship to bring home.
 - **The Vearth urn is now Minecraft's decorated pot.** Our ten sherds go on the vanilla pot, with the same motifs.
-    - The recipe is the same: the Vearth (a block of Dirt) in the middle of the diamond, our sherds around it. Our sherds and vanilla's do not mix on one pot.
+    - The recipe is the same: the Vearth in the middle of the diamond, our sherds around it. Our sherds and vanilla's do not mix on one pot.
     - The pots of the villages and ruins wear exactly the sides their urns wore, in the same places.
 - **Armour counts twice, as in 1.21**: a body with 10 armour points takes about 20 % less than on 1.20.1.
 - **Knockback follows 1.21**: a blow pushes its target away from what hit it.
