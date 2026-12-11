@@ -1,6 +1,41 @@
 # Changelog
 
-Every Race Race no Mi release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/all).
+Every Race Race no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/all).
+
+## 1.0.0 for Minecraft 1.21.1: beta { #v1-0-0-1-21-1 }
+
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/all), file to come</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Race Race no Mi comes to Minecraft 1.21.1 and NeoForge.</strong> This is Race Race no Mi 1.0.0, the same version as on
+1.20.1, with the same races, arts and techniques, rebuilt for the 1.21.1 port of Mine Mine no Mi. It is a <strong>beta</strong>:
+please report what goes wrong.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.0</strong> and
+<strong>AkumaLib 7.1.0 for 1.21.1</strong> or newer.
+<a href="https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island">Mine Mine no Mi: Sky Island</a> 1.1.0 for
+1.21.1 is optional. Install it on the client and on the server.</p>
+<p>⚠️ <strong>Start a new world.</strong> A 1.20.1 world is not converted: the 1.21.1 line starts on new worlds.</p>
+<hr />
+<h2>What is different from 1.20.1</h2>
+<ul>
+<li><strong>Armour counts twice, as in 1.21.</strong> The game's own armour lowers a blow first, then the base mod takes off its
+  own protection: a body with 10 armour points takes about 20 % less than on 1.20.1. Piercing techniques (Ultimate
+  Hammer, Rokuogan) pierce the base mod's share only.</li>
+<li><strong>Knockback follows 1.21.</strong> A blow pushes its target away from what hit it, not always away from the attacker.</li>
+<li><strong>Changing form keeps your share of health</strong>, as every form of the 1.21.1 line does.</li>
+<li><strong>A Buccaneer's will holds on the death itself.</strong> A killing blow still leaves 1 health once every 5 minutes, and it
+  now also saves a Buccaneer who was already at 1 health, as a Totem would.</li>
+<li><strong>The base mod's Hasshoken and sword-style techniques are gone</strong> from its 1.21.1 version.</li>
+</ul>
+<h2>Kept as on 1.20.1</h2>
+<ul>
+<li><strong>Stealth's ambush</strong> still strikes twice as hard from hiding.</li>
+<li><strong>Living Wall, Neck Sway, Foresight Counter and Third Eye Awakening</strong> react to a blow on a player in Peaceful and in
+  creative too.</li>
+<li><strong>Rock Hurl</strong> throws its rock forwards: the base mod's 1.21.1 aim no longer catches the rock in the user's hands.</li>
+<li><strong>The Tontatta Lance</strong> counts as a spear for other mods (common tag <code>c:tools/spear</code>).</li>
+</ul>
+</div>
 
 ## 1.0.0 { #v1-0-0 }
 

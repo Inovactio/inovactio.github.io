@@ -18,7 +18,7 @@ Everything in that package follows [semantic versioning](https://semver.org/); n
 |---|---|
 | Since | Missing **4.1.0** |
 | API version | `ZoanBeasts.API_VERSION` = `1.0.0` |
-| Needs | AkumaLib **5.0.0** or later, Mine Mine no Mi 0.11.6 or later |
+| Needs | On 1.20.1: AkumaLib **5.0.0** or later, Mine Mine no Mi 0.11.6 or later. On 1.21.1 (beta): AkumaLib **7.1.0 for 1.21.1** or later, Mine Mine no Mi `1.21.1-0.11.0` or later ([Moving to 1.21.1](../../moving-to-1.21.1.md#addon-developers)) |
 
 ## Zoan beasts
 

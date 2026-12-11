@@ -46,4 +46,4 @@ Sky Island has an advancement tab of its own, **Sky Island**: a thread through S
 
 | Advancement | How to get it |
 |---|---|
-| **Soft Landing** | Come down to the Blue Sea under a balloon octopus — one that left the sky with your boat or your ship. |
+| **Soft Landing** | Come down to the Blue Sea under a balloon octopus — one that left the sky with your boat or your ship (a ship of Valkyrien Skies, on 1.20.1 only). |

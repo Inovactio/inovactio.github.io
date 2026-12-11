@@ -1,6 +1,31 @@
 # Changelog
 
-Every Impel Down release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down).
+Every Impel Down release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down).
+
+## 0.2.0 for Minecraft 1.21.1: beta { #v0-2-0-1-21-1 }
+
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/all), file to come</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Impel Down comes to Minecraft 1.21.1 and NeoForge.</strong> This is Impel Down 0.2.0, the same version as on 1.20.1, with
+the same prison, guards, prisoners and escapes, rebuilt for the 1.21.1 port of Mine Mine no Mi. Still a <strong>beta</strong>:
+please report bugs.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.0</strong> and
+<strong>AkumaLib 7.1.0 for 1.21.1</strong> or newer. Race Race no Mi 1.0.0 for 1.21.1 is optional. Needed on both the client and
+the server.</p>
+<p>⚠️ <strong>Start a new world.</strong> A 1.20.1 world is not converted: the 1.21.1 line starts on new worlds.</p>
+<hr />
+<h2>What is different from 1.20.1</h2>
+<ul>
+<li><strong>Armour counts twice, as in 1.21</strong>: a body with 10 armour points takes about 20 % less than on 1.20.1. The guards'
+  blows and the prisoners' too.</li>
+<li><strong>Knockback follows 1.21</strong>: a blow pushes its target away from what hit it.</li>
+<li><strong>What you keep over a death is the same as on 1.20.1</strong>: your escape and raid bonuses and the head jailers you beat
+  stay; your current trip, warmth and level title go with the body.</li>
+<li><strong>The handcuffs, nets and leads of the base mod work again</strong> on 1.21.1 (an AkumaLib fix): a blow wears handcuffs
+  down, a key opens them, and only a handcuffed player can be led.</li>
+</ul>
+</div>
 
 ## 0.2.0 (beta) { #v0-2-0 }
 

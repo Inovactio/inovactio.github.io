@@ -47,7 +47,7 @@ Everything starts from **Island Cloud**. A **stonecutter** makes each block one 
 | ![](block-models/cloud-glass.png){ .block-icon } **Cloud Glass** | The windows: milky and barely see-through, but daylight passes. | Smelt Island Cloud in a furnace | — |
 | ![](block-models/awning-cloth.png){ .block-icon } **Awning Cloth** | The striped cloth over the market stalls: a slab, laid on posts. No creature spawns on it. | Red Wool, White Wool, Red Wool in a row → 6 | — |
 | ![](block-models/conch-lantern.png){ .block-icon } **Conch Lantern** | The village light: a conch lit by a Lamp Dial. It **stands on a block or hangs under one**, and gives a little less light than a lantern (12 instead of 15). **Dye it** in the crafting grid, in any of the sixteen colours. | 1 Conch and 1 [Lamp Dial](dials.md) → 1 | — |
-| ![](block-models/vearth-urn.png){ .block-icon } **Vearth Urn** | A pot of Vearth, the earth Skypieans treasure: a decoration set by the doors. Its four sides can bear [Skypiea's sherds](#the-vearth-urn-and-its-sherds). | 4 Brick or sherds of Skypiea round 1 Dirt, as the decorated pot → 1 | — |
+| ![](block-models/vearth-urn.png){ .block-icon } **Vearth Urn** | A pot of Vearth, the earth Skypieans treasure: a decoration set by the doors. Its four sides can bear [Skypiea's sherds](#the-vearth-urn-and-its-sherds). | 4 Brick or sherds of Skypiea round 1 Dirt, as the decorated pot → 1 (on 1.21.1 it is Minecraft's decorated pot: see below) | — |
 
 ### The other colours
 
@@ -95,6 +95,9 @@ The ground of a ruined [Birkan island](birka.md) is burnt cloud, and it fires in
 ## The Vearth urn and its sherds
 
 The **Vearth Urn** is made as vanilla's decorated pot is — four sides round a block of Dirt, the Vearth — and **each side shows a sherd of Skypiea**, or plain brick. Vanilla's sherds do not fit it: it takes the ten of this mod.
+
+!!! note "On Minecraft 1.21.1: Minecraft's decorated pot"
+    On 1.21.1 the Vearth urn is **Minecraft's own decorated pot**: Sky Island's ten sherds go on the vanilla pot, with the same motifs. The recipe is the same: the Vearth (the block of Dirt) in the middle of the diamond, the sherds of Skypiea around it. Sky Island's sherds and vanilla's do not mix on one pot. The pots of the villages and ruins wear exactly the sides their urns wore on 1.20.1, in the same places. Everything on this page about the urn, its sherds and where they are found holds for that pot.
 
 | Sherd | Where it is found |
 |---|---|

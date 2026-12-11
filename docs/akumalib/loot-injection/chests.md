@@ -49,6 +49,9 @@ This is the one file Forge **merges** across every installed mod.
 }
 ```
 
+!!! note "On 1.21.1 (NeoForge)"
+    The index is `data/neoforge/loot_modifiers/global_loot_modifiers.json`, the condition `neoforge:loot_table_id`, and your tables go in `loot_table`, singular. The rest is the same, `akumalib:roll_table` included. See [Datapacks](../../moving-to-1.21.1.md#datapacks).
+
 - `conditions` aims the modifier. `forge:loot_table_id` passes only while the named table is the one being rolled; without it, the modifier fires on every loot table in the game.
 - `table` is the table of yours to roll on top.
 - `mode` is optional; see below.

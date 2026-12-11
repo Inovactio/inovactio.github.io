@@ -1,6 +1,71 @@
 # Changelog
 
-Every AkumaLib release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+
+## 7.1.0 for Minecraft 1.21.1: beta { #v7-1-0-1-21-1 }
+
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all), file to come</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>AkumaLib comes to Minecraft 1.21.1 and NeoForge.</strong> This is AkumaLib 7.1.0, the same version as on 1.20.1, rebuilt
+for the 1.21.1 port of Mine Mine no Mi. It carries the same content as 7.1.0 on 1.20.1, plus the fixes the base mod's
+1.21.1 port needed. It is a <strong>beta</strong>: please report what goes wrong.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong> and <strong>Mine Mine no Mi 1.21.1-0.11.0</strong> or
+newer. JEI, EMI and Curios are optional. Install it on the client and on the server.</p>
+<p>⚠️ <strong>Start a new world.</strong> A 1.20.1 world is not converted: the 1.21.1 line starts on new worlds.</p>
+<p>⚠️ <strong>Update every addon together.</strong> On 1.21.1, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island
+1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0 run on this AkumaLib. Awaken Awaken no Mi stays on
+1.20.1, and Cruise Cruise no Mi is not ported yet.</p>
+<hr />
+<h2>What is different from 1.20.1</h2>
+<ul>
+<li><strong>No Valkyrien Skies.</strong> Valkyrien Skies has no 1.21.1 version yet, so nothing works with it on this line.</li>
+<li><strong>Hasshoken and Ryusoken are gone.</strong> The base mod's 1.21.1 version no longer has the unfinished Hasshoken and
+  sword-style techniques, so AkumaLib's fixes for them went with them.</li>
+<li><strong>Armour counts twice, as in 1.21.</strong> On 1.21 the game's own armour lowers a blow first, then the base mod takes off
+  its own protection. A body with 10 armour points takes about 20 % less than on 1.20.1. This is the 1.21 calculation,
+  kept as it is.</li>
+<li><strong>Knockback follows 1.21.</strong> A blow pushes its target away from what hit it: a projectile pushes along its flight, a
+  summon that strikes from behind pushes towards its master. On 1.20.1 the push always went away from the attacker.</li>
+<li><strong>Changing form keeps your share of health.</strong> Entering a form, leaving it, going straight from one form to another,
+  with or without a size change: at 75 % health you stay at 75 %. Leaving a kept form and joining a world in a grown
+  form give your share back too.</li>
+<li><strong>A rider's seat grows with the rider.</strong> A giant sitting on a mount sits lower, by the length of his seated body.</li>
+<li><strong>The base mod's land structures keep off the water.</strong> Bandit camps, forts and houses, marine bases and watch
+  towers, the trainers' buildings and the tavern no longer stand on a lake or half in the sea: they move up to 32
+  blocks to firm ground. <code>/locate</code> and maps point where they really stand.</li>
+</ul>
+<h2>Base mod fixes</h2>
+<p>The base mod's 1.21.1 port lost some of what worked on 1.20.1. AkumaLib puts it back. Each fix has its switch in the
+<code>baseModFixes</code> section of <code>akumalib-server.toml</code>, on by default.</p>
+<ul>
+<li><strong>Vanishing works again.</strong> Kyubi's Vanish, Suke's and Doa's invisibility hide the body again, and Doa leaves no
+  sprint trail.</li>
+<li><strong>Handcuffs</strong>: a blow wears them down, a key opens them, and nobody gets a second pair. They are drawn on the body
+  again, the kairoseki ones with their own look.</li>
+<li><strong>Nets</strong>: a blow wears a net down, and a second net thrown at someone already caught falls as an item.</li>
+<li><strong>Leads</strong>: only a handcuffed player can be put on a lead, and he stays on it.</li>
+<li><strong>Bound bodies</strong>: an NPC with bound hands uses no technique, an unconscious body has its abilities off, and a body
+  held by a net, ice or a grab keeps its facing and its limbs still.</li>
+<li><strong>Effects that hang on their kind work again</strong>: smoke caught by touch reaches a rider, Noro's slowness slows swings,
+  the Mummy virus and Ice Oni spread, screen colours and textures (unconscious, ice, nets) show in first person,
+  quests count a cured effect, Haoshoku Haki shortens what it weakens, Koro leaves what cannot be taken off.</li>
+<li><strong>Riding NPCs</strong>: whoever rides a base mod NPC sits on top of it, and an NPC sits on a mount as a player does.</li>
+<li><strong>Your technique bar after a death</strong>: it comes back with its cooldowns.</li>
+<li><strong>Passing through blocks</strong>: Pass Through and the techniques that cross walls go through them again.</li>
+<li><strong>Cola</strong>: a cola or an ultra cola quenches dehydration again, and eating while dehydrated no longer throws an error.</li>
+<li><strong>NPC outfits</strong>: dressed NPCs show their clothes in their colours again, and the dye recipe takes outfit pieces.</li>
+<li><strong>Doriki after a reload</strong>: an NPC or a boss loaded from the save keeps its Doriki, fighting style, faction, fruit
+  and techniques.</li>
+<li><strong>Clima-Tact</strong>: a Clima-Tact holding weather balls saves and syncs without an error, and a copy no longer shares its
+  charges.</li>
+<li><strong>Projectiles</strong>: a projectile whose owner is gone or in another dimension no longer breaks on the client (it could
+  disconnect a player).</li>
+<li><strong>A dedicated server starts.</strong> With the base mod 1.21.1-0.11.0 alone, a dedicated server stopped while loading, on client code. It now starts, and players can join it. This fix has no switch: the server needs it to start.</li>
+<li><strong>A bandit captain without a knife</strong> no longer stops the server.</li>
+<li><strong>A full form on fire</strong> draws its flames instead of crashing.</li>
+</ul>
+</div>
 
 ## 7.1.0 { #v7-1-0 }
 

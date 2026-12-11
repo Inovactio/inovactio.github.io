@@ -1,6 +1,38 @@
 # Changelog
 
-Every InoFruits release for Minecraft 1.20.1, newest first, as published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/all).
+Every InoFruits release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/all).
+
+## 4.0.1 for Minecraft 1.21.1: beta { #v4-0-1-1-21-1 }
+
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/all), file to come</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>InoFruits comes to Minecraft 1.21.1 and NeoForge.</strong> This is InoFruits 4.0.1, the same version as on 1.20.1, with the
+same fruits and abilities, rebuilt for the 1.21.1 port of Mine Mine no Mi. It is a <strong>beta</strong>: please report what goes
+wrong.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.0</strong> and
+<strong>AkumaLib 7.1.0 for 1.21.1</strong> or newer. Client and server.</p>
+<p>⚠️ <strong>Start a new world.</strong> A 1.20.1 world is not converted: the 1.21.1 line starts on new worlds.</p>
+<hr />
+<h2>What is different from 1.20.1</h2>
+<ul>
+<li><strong>Some abilities now react to real hits, as their descriptions say.</strong> On 1.20.1 they never saw the hits of a fight.<ul>
+<li><strong>Blood Reserve</strong> fills with the health a blow really took from you, after armour and protection.</li>
+<li><strong>Retribution</strong> (Oki Oki) sends back a share of the health you really lost.</li>
+<li><strong>The Hydra's heads</strong> fall to the blows the base mod deals, once per blow.</li>
+<li><strong>Diamondback Guard</strong> protects first, and only what gets past it reaches the Hydra's heads: a raised guard
+protects the necks again.</li>
+</ul>
+</li>
+<li><strong>Armour counts twice, as in 1.21</strong>: a body with 10 armour points takes about 20 % less than on 1.20.1.</li>
+<li><strong>Knockback follows 1.21</strong>: a blow pushes its target away from what hit it.</li>
+<li><strong>Changing form keeps your share of health.</strong></li>
+</ul>
+<h2>Kept as on 1.20.1</h2>
+<ul>
+<li><strong>Oatari</strong>'s Looting bonus still raises the chance that a mob drops its equipment.</li>
+</ul>
+</div>
 
 ## 4.0.1 { #v4-0-1 }
 

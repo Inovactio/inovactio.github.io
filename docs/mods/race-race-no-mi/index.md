@@ -30,6 +30,7 @@ tags:
 |---|---|
 | Version documented | **1.0.0** |
 | Mod id | `racenomi` |
+| Minecraft | 1.20.1 (Forge) and 1.21.1 (NeoForge, beta, `racenomi-1.21.1-1.0.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#race) |
 | Configuration | [Server and client settings, data packs](configuration.md) |
 | NPCs | [NPCs of the races, crews, teachers](npcs.md) |
 | With other mods | [Sky Island, Impel Down, Cruise, Missing, Awaken, Cart's Addons](other-mods.md) |
@@ -130,15 +131,15 @@ The techniques of the sky people, the giants and the Wotan, the Oni, the Tontatt
 
 ## Requirements
 
-| Mod | Version |
-|---|---|
-| Minecraft | 1.20.1 |
-| Forge | 47.4.2 or later (an older Forge crashes when a chest is opened) |
-| Mine Mine no Mi | 0.11.6 |
-| [AkumaLib](../../akumalib/index.md) | 7.1.0 or later (with an older AkumaLib the game stops at start-up) |
-| [Sky Island](../sky-island/index.md) | optional (1.1.0): Skypiea's people are born of a sky race, the dials and the Waver are stronger in a sky person's hands: [With other mods](other-mods.md#sky-island) |
-| [Impel Down](../impel-down/index.md) | optional (0.2.0): prisoners of every race: [With other mods](other-mods.md#impel-down) |
-| [Cruise Cruise no Mi](../cruise/index.md) | optional (0.9.0): race traits, feared modified humans, karate masters in its villages: [With other mods](other-mods.md#cruise) |
-| [Missing Missing no Mi](../missing-missing-no-mi/index.md) | optional (9.1.0): Lineage Factors grafted by the Nomi Nomi no Mi: [With other mods](other-mods.md#missing) |
+| Mod | On 1.20.1 | On 1.21.1 (beta) |
+|---|---|---|
+| Minecraft | 1.20.1 | 1.21.1 |
+| Loader | Forge 47.4.2 or later (an older Forge crashes when a chest is opened) | NeoForge 21.1.208 or later, Java 21 |
+| Mine Mine no Mi | 0.11.6 | `1.21.1-0.11.0` or later |
+| [AkumaLib](../../akumalib/index.md) | 7.1.0 or later (with an older AkumaLib the game stops at start-up) | 7.1.0 for 1.21.1 or later |
+| [Sky Island](../sky-island/index.md) | optional (1.1.0): Skypiea's people are born of a sky race, the dials and the Waver are stronger in a sky person's hands: [With other mods](other-mods.md#sky-island) | optional (1.1.0 for 1.21.1) |
+| [Impel Down](../impel-down/index.md) | optional (0.2.0): prisoners of every race: [With other mods](other-mods.md#impel-down) | optional (0.2.0 for 1.21.1) |
+| [Cruise Cruise no Mi](../cruise/index.md) | optional (0.9.0): race traits, feared modified humans, karate masters in its villages: [With other mods](other-mods.md#cruise) | not on 1.21.1 |
+| [Missing Missing no Mi](../missing-missing-no-mi/index.md) | optional (9.1.0): Lineage Factors grafted by the Nomi Nomi no Mi: [With other mods](other-mods.md#missing) | optional (9.1.0 for 1.21.1) |
 
-Needed on both the client and the server.
+Needed on both the client and the server. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#race).

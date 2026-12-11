@@ -9,6 +9,15 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
+## 2026-12-10: the 1.21.1 betas { #2026-12-10-1-21-1 }
+
+Seven mods come to **Minecraft 1.21.1** with **NeoForge**, as betas, beside their 1.20.1 versions, with the same version numbers: AkumaLib 7.1.0, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0. They need NeoForge 21.1.208 or newer, Java 21, Mine Mine no Mi 1.21.1-0.11.0 or newer and AkumaLib 7.1.0 for 1.21.1. A 1.20.1 world is not converted: start a new world. Awaken Awaken no Mi stays on 1.20.1, Cruise Cruise no Mi is on 1.20.1 only for now, and 1.20.1 stays maintained.
+
+- New page: **[Moving to 1.21.1](moving-to-1.21.1.md)**: the files and requirements of both lines, what is not ported, what plays differently mod by mod, the base mod fixes AkumaLib adds on 1.21.1, the datapack changes, and notes for addon developers
+- Every mod page's requirements now give both lines; [Getting started](akumalib/getting-started.md) shows how to depend on AkumaLib on each line
+- Changelogs: [AkumaLib](akumalib/changelog.md#v7-1-0-1-21-1), [Missing Missing no Mi](mods/missing-missing-no-mi/changelog.md#v9-1-0-1-21-1), [Race Race no Mi](mods/race-race-no-mi/changelog.md#v1-0-0-1-21-1), [Sky Island](mods/sky-island/changelog.md#v1-1-0-1-21-1), [Impel Down](mods/impel-down/changelog.md#v0-2-0-1-21-1), [InoFruits](mods/inofruits/changelog.md#v4-0-1-1-21-1), [Awaken Path](mods/awaken-path/changelog.md#v2-4-0-1-21-1)
+- On 1.20.1 only: Sky Island's ships with [Valkyrien Skies](mods/sky-island/index.md#compatibility), Missing's [Infusion no Mi](mods/missing-missing-no-mi/index.md#smiles-and-zoan-weapons) support, Cruise's [Valkyrien Skies ships](mods/cruise/boats.md#ships-of-valkyrien-skies-optional). On 1.21.1 the [Vearth urn](mods/sky-island/blocks.md#the-vearth-urn-and-its-sherds) is Minecraft's decorated pot
+
 ## 2026-12-08: AkumaLib 7.1.0, Race Race no Mi 1.0.0, Missing Missing no Mi 9.1.0, Sky Island 1.1.0, Impel Down 0.2.0, Cruise Cruise no Mi 0.9.0, InoFruits 4.0.1 { #2026-12 }
 
 AkumaLib's network protocol is now 26: update the server and every player together, a 7.0.0 game cannot join a 7.1.0 server. Race Race no Mi 1.0.0, Missing Missing no Mi 9.1.0, Sky Island 1.1.0 and Impel Down 0.2.0 need AkumaLib 7.1.0; Cruise Cruise no Mi 0.9.0 and InoFruits 4.0.1 run on it as they are.

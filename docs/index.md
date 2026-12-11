@@ -1,8 +1,11 @@
 # Inovactio's Minecraft Mods
 
-Player wikis and developer documentation for Inovactio's Minecraft mods. All of them are addons for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod), on **Minecraft 1.20.1** with **Forge**.
+Player wikis and developer documentation for Inovactio's Minecraft mods. All of them are addons for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod), on **Minecraft 1.20.1** with **Forge**, and seven of them also on **Minecraft 1.21.1** with **NeoForge**, in beta: AkumaLib, Missing Missing no Mi, Race Race no Mi, Sky Island, Impel Down, InoFruits and Awaken Path. Awaken Awaken no Mi stays on 1.20.1, and Cruise Cruise no Mi is on 1.20.1 only for now. Files, requirements and differences: [Moving to 1.21.1](moving-to-1.21.1.md).
 
-!!! tip "New on 2026-12-08"
+!!! tip "New on 2026-12-10"
+    The 1.21.1 betas: AkumaLib 7.1.0, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0 for Minecraft 1.21.1 and NeoForge, beside their 1.20.1 versions. Start a new world for them. See [Moving to 1.21.1](moving-to-1.21.1.md).
+
+!!! note "2026-12-08"
     Race Race no Mi 1.0.0, out of the beta (six new races, the Rokushiki and Fish-Man Karate taught by masters, NPCs of every race), Missing Missing no Mi 9.1.0, Sky Island 1.1.0, Impel Down 0.2.0, Cruise Cruise no Mi 0.9.0, InoFruits 4.0.1 and AkumaLib 7.1.0. See [what's new](whats-new.md#2026-12).
 
 <div class="grid cards" markdown>
@@ -13,7 +16,7 @@ Player wikis and developer documentation for Inovactio's Minecraft mods. All of 
 
     Awakened abilities and forms for 70 of the base mod's Devil Fruits.
 
-    **Needs:** Mine Mine no Mi, AkumaLib
+    **Needs:** Mine Mine no Mi, AkumaLib. **Minecraft 1.20.1 only.**
 
     [:octicons-arrow-right-24: Read the wiki](mods/awaken-awaken-no-mi/index.md)
 
@@ -83,7 +86,7 @@ Player wikis and developer documentation for Inovactio's Minecraft mods. All of 
 
     The professions and the island life of One Piece: Unlimited Cruise 2: fourteen trades, from the Fisher to the Musician, merchants, boats and treasure hunts.
 
-    **Needs:** Mine Mine no Mi, AkumaLib
+    **Needs:** Mine Mine no Mi, AkumaLib. **Minecraft 1.20.1 only** for now.
 
     [:octicons-arrow-right-24: Read the wiki](mods/cruise/index.md)
 

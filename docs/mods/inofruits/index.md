@@ -8,6 +8,7 @@
 |---|---|
 | Version documented | **4.0.0** (beta) |
 | Mod id | `inofruits` |
+| Minecraft | 1.20.1 (Forge) and 1.21.1 (NeoForge, beta, `inofruits-1.21.1-4.0.1.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#inofruits) |
 | Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/inofruits) · [4.0.0](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/9376690) |
 | Changelog | [Every release](changelog.md) |
 
@@ -23,15 +24,17 @@ The fruits behave like the base mod's own:
 
 ## Requirements
 
-| Mod | Version |
-|---|---|
-| Minecraft | 1.20.1 |
-| Forge | 47.4.2 or later |
-| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | 0.11.6 or newer (built against `1.20.1-0.11.6`) |
-| [AkumaLib](../../akumalib/index.md) | **6.1.0 or later** |
+| Mod | On 1.20.1 | On 1.21.1 (beta) |
+|---|---|---|
+| Minecraft | 1.20.1 | 1.21.1 |
+| Loader | Forge 47.4.2 or later | NeoForge 21.1.208 or later, Java 21 |
+| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | 0.11.6 or newer (built against `1.20.1-0.11.6`) | `1.21.1-0.11.0` or newer |
+| [AkumaLib](../../akumalib/index.md) | **6.1.0 or later** | **7.1.0 for 1.21.1** or later |
+
+Client and server. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#inofruits).
 
 !!! warning "Update AkumaLib first"
-    With an older AkumaLib the game refuses to start and says which version it needs. AkumaLib 6 does not play with 5.2.0 or older: update the server and every client together.
+    On 1.20.1, with an older AkumaLib the game refuses to start and says which version it needs. AkumaLib 6 does not play with 5.2.0 or older: update the server and every client together.
 
 ## Your size
 
@@ -53,7 +56,7 @@ These change even at normal size, and their numbers are first drafts.
 
 ## Getting started
 
-1. Install Forge for Minecraft 1.20.1, then put **Mine Mine no Mi**, **AkumaLib** and **InoFruits** in your `mods` folder.
+1. Install Forge for Minecraft 1.20.1 (or NeoForge for Minecraft 1.21.1), then put **Mine Mine no Mi**, **AkumaLib** and **InoFruits** for that Minecraft version in your `mods` folder.
 2. Find a fruit in a Devil Fruit box. Wooden, iron and golden boxes each hold the fruits of their tier, listed in [Fruits](fruits/index.md).
 3. Eat it. Its abilities appear in the base mod's ability menu, grouped under the fruit.
 

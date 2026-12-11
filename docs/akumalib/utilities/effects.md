@@ -83,7 +83,7 @@ List its members as data, so a data pack can change them:
 ```
 
 !!! danger "`mob_effect`, singular"
-    Effect tags live in `tags/mob_effect`. In 1.20.1 only blocks, items, fluids, entity types and game events use plural folders. A plural folder loads an empty tag without an error, and the group does nothing.
+    Effect tags live in `tags/mob_effect`. In 1.20.1 only blocks, items, fluids, entity types and game events use plural folders; on 1.21.1 every folder is singular. A plural folder loads an empty tag without an error, and the group does nothing.
 
 The effect added last stays. The others are removed at the start of the entity's next tick rather than inside `addEffect`, so an effect added while the entity's effects are being ticked cannot break that loop. For one tick, both effects are active.
 
@@ -177,7 +177,7 @@ Whoever uses a technique of the base mod's air element blows away the clouds in 
 What counts as a cloud is the entity type tag `akumalib:blown_away`. It holds the base mod's smoke star and chloro ball clouds. List your own from your own data:
 
 ```json
-// data/akumalib/tags/entity_types/blown_away.json
+// data/akumalib/tags/entity_types/blown_away.json (on 1.21.1: tags/entity_type)
 { "replace": false, "values": [ "mymod:spore_cloud" ] }
 ```
 
