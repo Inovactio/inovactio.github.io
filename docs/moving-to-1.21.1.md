@@ -118,6 +118,7 @@ All of [In every mod](#all-mods), and the [base mod fixes](#base-mod-fixes) belo
 - **Doron's outfits keep their 1.20.1 armour.**
 - **No Infusion no Mi.** That addon is not on 1.21.1, so the Nomi Nomi's infusion is the only one there. For datapack authors, the infusion bonuses are now a data map (see [Datapacks](#datapacks)).
 - **The base mod's Hasshoken and sword-style techniques are gone** from its 1.21.1 version.
+- **The creatures new in 1.21 give no Lineage Factor trait**: the armadillo, the bogged and the breeze.
 - Base mod fixes from AkumaLib that Missing players will see: Kyubi's Vanish hides its user again; Nuke's Pass and the techniques that cross walls go through them again; after a death, your technique bar comes back with its cooldowns; riding a base mod NPC puts you on top of it, and NPCs sit on mounts as players do.
 
 ### Race Race no Mi 1.0.0 { #race }

@@ -43,6 +43,7 @@ Kuri's Cream Shell keeps its 1.20.1 share.</li>
 <li><strong>No Infusion no Mi.</strong> That addon is not on 1.21.1, so the Nomi Nomi's infusion is the only one here. For datapack
   authors: the infusion bonuses are now a data map, <code>data/inomissing/data_maps/item/infusion_bonuses.json</code>.</li>
 <li><strong>The base mod's Hasshoken and sword-style techniques are gone</strong> from its 1.21.1 version.</li>
+<li><strong>The creatures new in 1.21 give no Lineage Factor trait</strong>: the armadillo, the bogged and the breeze.</li>
 </ul>
 <h2>Base mod fixes from AkumaLib that Missing players will see</h2>
 <ul>
