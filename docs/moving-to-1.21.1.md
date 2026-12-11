@@ -75,7 +75,7 @@ Every mod goes on the client **and** on the server, on both lines. Missing Missi
 
 ## What is not on 1.21.1 { #not-ported }
 
-- **Awaken Awaken no Mi** stays on 1.20.1: it is not ported to 1.21.1. Play it on 1.20.1.
+- **Awaken Awaken no Mi** is not ported to 1.21.1: play it on 1.20.1. Awaken Path is ported. Something else is coming for Awaken Awaken no Mi.
 - **Cruise Cruise no Mi** is on 1.20.1 only for now: it is not ported yet.
 - **Valkyrien Skies** has no 1.21.1 version yet, so nothing of ours works with it on 1.21.1: Sky Island's ships do not rise to Skypiea, and Cruise (1.20.1 only anyway) is the other mod that used it.
 - **Infusion no Mi** is not on 1.21.1, and Missing Missing no Mi's support for it is gone on that line: the Nomi Nomi no Mi's infusion is the only one there.
