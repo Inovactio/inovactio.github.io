@@ -190,6 +190,7 @@ Mine Mine no Mi's 1.21.1 port lost some of what worked on 1.20.1. AkumaLib 7.1.0
 - **Doriki after a reload**: an NPC or a boss loaded from the save keeps its Doriki, fighting style, faction, fruit and techniques.
 - **Clima-Tact**: a Clima-Tact holding weather balls saves and syncs without an error, and a copy no longer shares its charges.
 - **Projectiles**: a projectile whose owner is gone or in another dimension no longer breaks on the client (it could disconnect a player).
+- **A dedicated server starts.** With the base mod 1.21.1-0.11.0 alone, a dedicated server stopped while loading, on client code. It now starts, and players can join it. This fix has no switch: the server needs it to start.
 - **A bandit captain without a knife** no longer stops the server.
 - **A full form on fire** draws its flames instead of crashing.
 

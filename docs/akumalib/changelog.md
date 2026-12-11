@@ -61,6 +61,7 @@ newer. JEI, EMI and Curios are optional. Install it on the client and on the ser
   charges.</li>
 <li><strong>Projectiles</strong>: a projectile whose owner is gone or in another dimension no longer breaks on the client (it could
   disconnect a player).</li>
+<li><strong>A dedicated server starts.</strong> With the base mod 1.21.1-0.11.0 alone, a dedicated server stopped while loading, on client code. It now starts, and players can join it. This fix has no switch: the server needs it to start.</li>
 <li><strong>A bandit captain without a knife</strong> no longer stops the server.</li>
 <li><strong>A full form on fire</strong> draws its flames instead of crashing.</li>
 </ul>
