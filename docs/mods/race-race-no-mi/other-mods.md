@@ -16,13 +16,16 @@ tags:
 
 Race Race no Mi needs only Mine Mine no Mi and [AkumaLib](../../akumalib/index.md). The other addons below are optional: each reads Race Race no Mi's races through AkumaLib, so neither needs the other, and without Race Race no Mi they work as before.
 
+!!! note "On Minecraft 1.21.1"
+    Cruise Cruise no Mi is on 1.20.1 only for now, and Awaken Awaken no Mi stays on 1.20.1: what this page says about them holds on 1.20.1. Sky Island, Impel Down and Missing Missing no Mi have 1.21.1 files. See [Moving to 1.21.1](../../moving-to-1.21.1.md).
+
 | Mod | What the races change there |
 |---|---|
 | [Sky Island](#sky-island) | its people are of the sky people; Jet, Ball and Water Dials and the Waver obey the sky people better; the sky people are at their strongest in Skypiea |
 | [Impel Down](#impel-down) | prisoners of every race, the giants in their own cells, the Kuja women only |
-| [Cruise Cruise no Mi](#cruise) | the modified humans are feared at its markets and in its villages; a trait of their people for each race; the Fishman Karate Master in its villages |
+| [Cruise Cruise no Mi](#cruise) (1.20.1 only) | the modified humans are feared at its markets and in its villages; a trait of their people for each race; the Fishman Karate Master in its villages |
 | [Missing Missing no Mi](#missing) | a Lineage Factor for every race, grafted by the Nomi Nomi no Mi; the Oni's horns in a Zoan form; the Dalmatian's Rokushiki |
-| [Awaken Awaken no Mi](#awaken) | the leopard's awakened Rokushiki |
+| [Awaken Awaken no Mi](#awaken) (1.20.1 only) | the leopard's awakened Rokushiki |
 | [Cart's Addons](#carts-addons) | its Sky Folk leave the character creator |
 | AkumaLib's second fruit | the cyborgs' [Green Blood Heart](#green-blood-heart) holds any mod's Devil Fruit |
 

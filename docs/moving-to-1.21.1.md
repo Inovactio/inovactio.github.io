@@ -60,7 +60,7 @@ What each mod needs:
 |---|---|---|
 | AkumaLib 7.1.0 | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.0 or newer; JEI, EMI and Curios optional |
 | Missing Missing no Mi 9.1.0 | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.1.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 0.11.x; Curios optional |
-| Race Race no Mi 1.0.0 | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | AkumaLib 7.1.0 for 1.21.1 or newer; Sky Island 1.1.0 for 1.21.1 optional |
+| Race Race no Mi 1.0.0 | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | AkumaLib 7.1.0 for 1.21.1 or newer; Sky Island, Impel Down and Missing Missing no Mi optional (their 1.21.1 files); Cruise is not on 1.21.1 |
 | Sky Island 1.1.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional; no Valkyrien Skies |
 | Impel Down 0.2.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional |
 | InoFruits 4.0.1 | AkumaLib 6.1.0 or newer | AkumaLib 7.1.0 for 1.21.1 or newer |
@@ -79,7 +79,7 @@ Every mod goes on the client **and** on the server, on both lines. Missing Missi
 - **Cruise Cruise no Mi** is on 1.20.1 only for now: it is not ported yet.
 - **Valkyrien Skies** has no 1.21.1 version yet, so nothing of ours works with it on 1.21.1: Sky Island's ships do not rise to Skypiea, and Cruise (1.20.1 only anyway) is the other mod that used it.
 - **Infusion no Mi** is not on 1.21.1, and Missing Missing no Mi's support for it is gone on that line: the Nomi Nomi no Mi's infusion is the only one there.
-- **The base mod's Hasshoken and sword-style techniques** are gone from Mine Mine no Mi's 1.21.1 version (they were unfinished), and with them AkumaLib's fixes for them.
+- **Hasshoken and Ryusoken**: the base mod's unfinished Hasshoken and sword-style techniques are gone from Mine Mine no Mi's 1.21.1 version, and with them AkumaLib's fixes for them.
 
 ## Start a new world { #new-world }
 

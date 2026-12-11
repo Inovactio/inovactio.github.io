@@ -2,6 +2,9 @@
 
 Awaken Path's settings live in **`config/mineminenomiawakenpath-common.toml`**, created the first time the game starts with the mod.
 
+!!! note "Since 2.4.0: Force Enable Awakenings is a server setting"
+    Since 2.4.0, on Minecraft 1.20.1 and on 1.21.1, `"Force Enable Awakenings"` is no longer in the common file: it is in each world's **`serverconfig/mineminenomiawakenpath-server.toml`**, section `[Unlock]`, still `true` by default, and clients get the server's value when they join. If you had set it to `false`, set it again in the new file. The other settings stay where they are.
+
 ## Unlock
 
 | Setting | Default | What it does |
