@@ -14,11 +14,11 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **2.3.0** |
+| Version documented | **2.4.0** |
 | Mod id | `mineminenomiawakenpath` |
 | Minecraft | 1.20.1 (Forge) and 1.21.1 (NeoForge, beta, `mineminenomiawakenpath-1.21.1-2.4.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#awaken-path) |
 | Languages | English and French, following the game's language |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path) · [2.4.0](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/9971980) · [2.4.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/10216391) |
 | Changelog | [Every release](changelog.md) |
 
 It adds no abilities of its own: it decides **when** a fruit awakens. What an awakened fruit can do comes from the base mod and from addons such as [Awaken Awaken no Mi](../awaken-awaken-no-mi/index.md) (optional, on Minecraft 1.20.1 only), whose awakened abilities unlock the moment the fruit awakens. Awaken Awaken no Mi stays on 1.20.1: on 1.21.1, an awakened fruit gets what the base mod and [Missing Missing no Mi](../missing-missing-no-mi/index.md#awakenings) give it.
@@ -28,12 +28,12 @@ It adds no abilities of its own: it decides **when** a fruit awakens. What an aw
 | Mod | On 1.20.1 | On 1.21.1 (beta) |
 |---|---|---|
 | Minecraft | 1.20.1 | 1.21.1 |
-| Loader | Forge 47.4.2 or later (2.3.0: 47.4.18) | NeoForge 21.1.208 or later, Java 21 |
-| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | 0.11.6 (2.3.0: 0.11.5) | `1.21.1-0.11.0` or later |
-| [AkumaLib](../../akumalib/index.md) | 6.0.0 or later (2.3.0: 4.0.0) | 7.1.0 for 1.21.1 or later |
+| Loader | Forge 47.4.2 or later | NeoForge 21.1.208 or later, Java 21 |
+| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | 0.11.6 | `1.21.1-0.11.0` or later |
+| [AkumaLib](../../akumalib/index.md) | 6.0.0 or later | 7.1.0 for 1.21.1 or later |
 | [Awaken Awaken no Mi](../awaken-awaken-no-mi/index.md) | optional | not on 1.21.1 |
 
-Mine Mine no Mi and AkumaLib are both needed since 2.3.0, on the client and on the server. The 1.20.1 column is for 2.4.0, the version the 1.21.1 file is ported from. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#awaken-path).
+Mine Mine no Mi and AkumaLib are both needed since 2.3.0, on the client and on the server. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#awaken-path).
 
 ## How a fruit awakens
 
@@ -55,7 +55,7 @@ The mod checks a player whenever they **gain Doriki**, **eat a Devil Fruit** or 
 - It starts at **zero when a fruit is eaten**.
 - It is **kept through death and through the End**.
 - It **stops while the player is idle**: after 5 minutes without moving or looking around, it waits until they move again.
-- A new fruit starts from zero.
+- A new fruit starts from zero. A fruit item you only hold never touches your counter, and neither does eating the Yami Yami as a second fruit.
 - A player who already had a fruit before Awaken Path was installed gets a counter at their next login, **starting from zero**.
 
 ## Following your progress
@@ -77,7 +77,7 @@ Operators have five more commands:
 When a fruit awakens, each part of which can be turned off:
 
 - a **heartbeat** grows faster for three seconds, then the fruit awakens with a sound and a few particles;
-- a **shockwave** pushes back everything within 6 blocks, without hurting anyone;
+- a **shockwave** pushes back everything within 6 blocks, without hurting anyone: farther and harder for a [bigger player](../../akumalib/size/index.md);
 - the **chat** lists the awakened abilities the player just unlocked, or says that the fruit has none yet;
 - the player gets the **Awakened** advancement.
 

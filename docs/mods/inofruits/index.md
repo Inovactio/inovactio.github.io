@@ -6,10 +6,10 @@
 
 | | |
 |---|---|
-| Version documented | **4.0.0** (beta) |
+| Version documented | **4.0.1** |
 | Mod id | `inofruits` |
 | Minecraft | 1.20.1 (Forge) and 1.21.1 (NeoForge, beta, `inofruits-1.21.1-4.0.1.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#inofruits) |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/inofruits) · [4.0.0](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/9376690) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/inofruits) · [4.0.1](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/10138255) · [4.0.1 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/inofruits/files/10216393) · [changelog](changelog.md) |
 | Changelog | [Every release](changelog.md) |
 
 ## What it adds

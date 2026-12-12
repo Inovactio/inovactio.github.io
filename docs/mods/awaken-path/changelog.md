@@ -4,7 +4,7 @@ Every Awaken Path release, newest first: for Minecraft 1.20.1 (Forge) and, since
 
 ## 2.4.0 for Minecraft 1.21.1: beta { #v2-4-0-1-21-1 }
 
-<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/all), file to come</small>
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/10216391)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Awaken Path comes to Minecraft 1.21.1 and NeoForge.</strong> This is Awaken Path 2.4.0, the same version as on 1.20.1:
@@ -21,6 +21,48 @@ report what goes wrong.</p>
 <li>Your time with the fruit and the last milestone you were told are kept over a death and on the way back from the
   End, as on 1.20.1.</li>
 <li>"Force Enable Awakenings" stays in the server config, as in 2.4.0.</li>
+</ul>
+</div>
+
+## 2.4.0 { #v2-4-0 }
+
+<small>Released 2026-12-02 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/9971980)</small>
+
+<div class="changelog-body" markdown="0">
+<blockquote>
+<h3>⚠️ New requirements</h3>
+<p>This version needs <strong><a href="https://www.curseforge.com/minecraft/mc-mods/akumalib">AkumaLib</a> 6.0.0</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>Forge 47.4.2</strong> or newer. Without them the game stops on Forge's missing-dependency screen.</p>
+</blockquote>
+<p>Your time with the fruit no longer goes back to zero while you still have your fruit, and the awakening now grows with your size. Your progress is kept when you update.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib 6.0.0</strong> or newer. Client and server.</p>
+<hr />
+<h2>Fixes</h2>
+<ul>
+<li><strong>Your time with the fruit went back to zero while you still had your fruit.</strong> With One Fruit Per World on, the base mod says a fruit was lost in many cases where you keep yours. The curse of a second fruit, a fruit taken out of the creative inventory, a death you keep your fruit through, a death another mod cancels. Your counter stopped and started again from zero at your next login. It now stops only if you really have no fruit left.</li>
+<li><strong>A fruit item you only held could reset your time.</strong> Some mods make a devil fruit item expire or vanish from your inventory. When that happened to a fruit you held but did not eat, your own counter was reset. It is not touched any more.</li>
+<li><strong>Eating the Yami Yami as a second fruit reset your time</strong> with the Yami power option on. You keep your first fruit, so you keep its time too.</li>
+<li><strong>Client and server now agree on awakenings.</strong> The force option was read by each machine from its own file. A client could show awakened abilities the server refused, or the other way round. It is now a server option and clients get the server's value when they join.</li>
+<li>A player who left on the death screen and lost the fruit at respawn no longer has a time counting with no fruit.</li>
+</ul>
+<hr />
+<h2>Changed</h2>
+<h3>The awakening follows your size</h3>
+<p>A bigger player gets a bigger awakening. The shockwave reaches farther and pushes harder, the heartbeat and the awakening sound are louder and deeper, and the particles spread wider. At normal size nothing changes.</p>
+<h3>Force Enable Awakenings moved</h3>
+<p><code>"Force Enable Awakenings"</code> is now in each world's <code>serverconfig/mineminenomiawakenpath-server.toml</code>, no longer in <code>config/mineminenomiawakenpath-common.toml</code>. It starts at its default, <code>true</code>. <strong>If you had set it to <code>false</code>, set it again in the new file.</strong> The other options stay where they were.</p>
+</div>
+
+## 2.3.1 { #v2-3-1 }
+
+<small>Released 2026-10-18 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/9247094)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>A fix for 2.3.0.</strong> Awaken Path 2.3.0 refused to start with AkumaLib 5.0.0 or any later AkumaLib. It starts with them now. Nothing else changes: everything 2.3.0 brought is in 2.3.1, and your progress is kept.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47+</strong>, <strong>Mine Mine no Mi 0.11.5</strong> and <strong>AkumaLib 4.0.0</strong> or newer. Client and server.</p>
+<hr />
+<h2>Fixes</h2>
+<ul>
+<li><strong>The game starts with AkumaLib 5.0.0.</strong> With Awaken Path 2.3.0 and AkumaLib 5.0.0, Forge stopped the game on its missing-dependency screen. Awaken Path now accepts every AkumaLib from 4.0.0 up, and will not stop you at the next one either.</li>
 </ul>
 </div>
 

@@ -18,7 +18,7 @@ tags:
 | Version documented | **0.2.0** (beta) |
 | Mod id | `inoimpel` |
 | Minecraft | 1.20.1 (Forge) and 1.21.1 (NeoForge, beta, `inoimpel-1.21.1-0.2.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#impel-down) |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down) · [changelog](changelog.md) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down) · [0.2.0](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/10138251) · [0.2.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/10216392) · [changelog](changelog.md) |
 | Languages | English |
 
 !!! warning "Beta"

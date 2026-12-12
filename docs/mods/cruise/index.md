@@ -9,7 +9,7 @@
 | Version documented | **0.9.0** (beta) |
 | Mod id | `inocruise` |
 | Minecraft | 1.20.1 (Forge) only, for now |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi) · [0.8.0](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi/files/9626153) · [changelog](changelog.md) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi) · [0.9.0](https://www.curseforge.com/minecraft/mc-mods/cruise-cruise-no-mi/files/10138254) · [changelog](changelog.md) |
 
 !!! note "Minecraft 1.20.1 only, for now"
     Cruise Cruise no Mi is not on Minecraft 1.21.1: play it on 1.20.1. See [Moving to 1.21.1](../../moving-to-1.21.1.md#not-ported).
