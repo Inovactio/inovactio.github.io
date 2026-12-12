@@ -29,6 +29,16 @@ Since 0.6.0 every player is **born with 2 to 5 traits**, out of 85 (78 before 0.
 - **A server can turn any trait off**: list its id in `disabledTraits`, under `traits` in the world's `serverconfig/inocruise-server.toml` (in `config/inocruise-common.toml` before 0.7.0), for example `["inocruise:blind"]`. A trait turned off is never drawn for a new character and does nothing on one who has it; they keep it, and it works again once it is turned back on. An id that names no trait is written in the log. See [Configuration](configuration.md#traits).
 - **For operators**: `/traits get <player>`, `/traits set <player> <traits>` and `/traits reroll <player>`.
 
+## What does each trait do?
+
+Every trait is in one of these tables, with its effect and its id:
+
+- [Body and Haki](#body-and-haki): health, speed, strength, damage, Haki, sight and healing.
+- [The sea and the trades](#the-sea-and-the-trades): boats, weather, fishing, harvests, dishes, tools, prices and luck.
+- [Learning, reputation, crew, treasure and the hunt](#learning-reputation-crew-treasure-and-the-hunt): XP, reputation, crewmates, treasure maps, creatures and daily life.
+- [Traits of the races](#traits-of-the-races): drawn only for certain races.
+- [Traits of the sky](#traits-of-the-sky): only with Sky Island installed.
+
 ## Body and Haki
 
 | Trait | | What it does | Id |

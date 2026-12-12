@@ -87,6 +87,7 @@ nav:
   - Home: index.md
   - "What's new": whats-new.md
   - "Moving to 1.21.1": moving-to-1.21.1.md
+  - "Known incompatible mods": incompatible-mods.md
   - Awaken Awaken no Mi:
       - mods/awaken-awaken-no-mi/index.md
       - Fruits:

@@ -12,6 +12,8 @@ tags:
   - depot
   - confiscation
   - bounty
+  - nearest prison
+  - distance
 ---
 
 # Jailed
@@ -23,9 +25,17 @@ A player of the **pirates** or of the **Revolutionary Army** beaten by the Marin
 - **Who arrests**: the base mod's Marines (grunts, brutes, snipers, captains, vice admirals), Pacifistas, the tower's own guards, and **players of the Marines or bounty hunters** (that last one can be turned off: `arrest.pvp`).
 - **No arrest** for a death in the void, by `/kill`, or by your own hand; a totem saves you first as usual. Nobody is arrested again in the **10 minutes** after getting out.
 - Beaten by a guard **inside a tower**: jailed in that tower, on the level you fell on.
-- No prison near enough: you die as usual.
+- No prison [near enough](#how-far-is-the-nearest-prison): you die as usual.
 
 A civilian, a Marine or a bounty hunter beaten in the tower is not arrested: he simply dies.
+
+### How far is the nearest prison?
+
+It can be far: the mod looks for a prison up to **about 25,000 blocks** from where you were beaten, in every direction, and takes the nearest. When there is none that close, you die as usual.
+
+- **It follows the config.** The distance is a little over **8 times `cellSize`**, the size of the squares prisons are placed on (3,072 blocks by default, see [Configuration](configuration.md#gates)). With `cellSize` at 1,024 it is about 8,400 blocks. A world keeps the `cellSize` it was started with.
+- **The prison need not be found first**: one nobody has ever visited counts.
+- **The way back**: when your time is done, you are set down where you were taken. If you escape by the great gate, you come out at that prison, however far it is.
 
 ### Which level
 
