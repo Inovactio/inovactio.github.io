@@ -11,7 +11,7 @@ tags:
 
 # Clothes
 
-Since 0.9.0 the people of Cruise wear **their clothes as items**: 52 pieces, from the farmer's straw hat to the noblewoman's gown. Who wears what, and how they are dressed, is told in [the villages](villages.md#their-clothes); the [Tailor](trades/tailor.md#their-clothes) sews 42 of them.
+Since 0.9.0 the people of Cruise wear **their clothes as items**: 52 pieces, from the farmer's straw hat to the noblewoman's gown. Who wears what, and how they are dressed, is told in [the villages](village-people.md#their-clothes); the [Tailor](trades/tailor.md#their-clothes) sews 42 of them.
 
 - **Cloth**: worn in an armour slot, no armour, and they never wear out.
 - **Dyed** as leather is, layer by layer, with Mine Mine no Mi's dye recipe. Five keep their colours: the Guard Helmet and Tunic, the Goggles Cap and the two Revolutionary coats.

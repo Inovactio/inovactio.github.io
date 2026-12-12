@@ -54,7 +54,7 @@ tags:
 
 One new place in three is a **town** (one in four in a world made before 0.6.0): a [village](villages.md) with quarters round it, a wall, guards, and four buildings no village has. Everything a village does, a town does too; this page tells what it has more.
 
-Since 0.7.0 a village also **becomes a town** when its [prosperity](villages.md#prosperity-a-village-grows) reaches 150 points: its walls, bank, bounty office, colosseum and plots are built one by one before your eyes. A town that falls back under 150 is a village again by name: its bank, inn, warehouse, market hall, colosseum and bounty office close and their keepers leave, its barracks' guards too, but nothing is destroyed. A town the world made starts at 150.
+Since 0.7.0 a village also **becomes a town** when its [prosperity](village-growth.md#prosperity-a-village-grows) reaches 150 points: its walls, bank, bounty office, colosseum and plots are built one by one before your eyes. A town that falls back under 150 is a village again by name: its bank, inn, warehouse, market hall, colosseum and bounty office close and their keepers leave, its barracks' guards too, but nothing is destroyed. A town the world made starts at 150.
 
 !!! note "Only in new land"
     Towns came with 0.4.0 and stand in land that has not been explored yet. Villages already made stay as they are, and keep their names.
@@ -127,10 +127,10 @@ Each land has its own names for them; the one at the town's head says them.
 | **Manor** | manor | villa | manor house | estate house | lord's hall |
 | **Garden** | garden | oasis garden | winter garden | shade garden | walled garden |
 
-- **The nobles** live there: noblemen, noblewomen, old noblemen and young noblewomen, dressed as the floating restaurant's noble guests (since 0.9.0 in [clothes they wear as items](villages.md#their-clothes), alike in every land). A noble who dies is followed by another noble.
+- **The nobles** live there: noblemen, noblewomen, old noblemen and young noblewomen, dressed as the floating restaurant's noble guests (since 0.9.0 in [clothes they wear as items](village-people.md#their-clothes), alike in every land). A noble who dies is followed by another noble.
 - **They have their likes.** A Marine is welcome. A pirate with **any bounty at all** gets only a wary word and they step away from him, where the other townspeople wait for a bounty of 100 000 Belly. Anyone the town fears gets the same.
 - **The town hall** says it: the window of the one at the town's head has a line on its nobles and where they live.
-- **Their orders** (since 0.6.0). Up to **2 nobles** at a time have the exclamation mark. Each wants **one Superb dish** of the Cook or **one outfit** sewn by a Tailor (since 0.9.0, of the [people's clothes](villages.md#their-clothes) only the nobles' own pieces, never a villager's), and pays **2 to 2.5 times** what it is worth, the best paid errands of all, with the Cook's or the Tailor's XP. See [Errands](villages.md#errands).
+- **Their orders** (since 0.6.0). Up to **2 nobles** at a time have the exclamation mark. Each wants **one Superb dish** of the Cook or **one outfit** sewn by a Tailor (since 0.9.0, of the [people's clothes](village-people.md#their-clothes) only the nobles' own pieces, never a villager's), and pays **2 to 2.5 times** what it is worth, the best paid errands of all, with the Cook's or the Tailor's XP. See [Errands](village-reputation.md#errands).
 - **A noble town is dearer.** Every merchant of a town with a noble quarter buys and sells **25 % dearer**.
 - **The Antiquarian**, a merchant found nowhere else, keeps the manor's library. He buys only Fine and Superb dishes and harvests, dearer than anyone, and sells rarities of the trades: see [Merchants and contracts](merchants-and-contracts.md#the-antiquarian).
 
@@ -138,7 +138,7 @@ Each land has its own names for them; the one at the town's head says them.
 
 Guards live at the barracks and keep the town. Each is as strong as one of Mine Mine no Mi's brutes, and carries one of Mine Mine no Mi's plain weapons. Like everyone in a town, each has a name. No monster spawns within a town; the guards deal with those that walk in, and go round a wall to one they only hear.
 
-**Their dress** (since 0.9.0): every guard wears the Guard Helmet, the Guard Tunic, Trousers and Tall Boots as [items](villages.md#their-clothes), in one of his land's six sets of colours; a player cannot dye the helmet and the tunic. Before 0.9.0 each land had its own: a grey coat and a peaked cap in the plains, a gold collar and scale corselet in the desert, a green coat and fur cap in the snow, hide and grass in the savanna, a crested helmet and purple cape in the taiga.
+**Their dress** (since 0.9.0): every guard wears the Guard Helmet, the Guard Tunic, Trousers and Tall Boots as [items](village-people.md#their-clothes), in one of his land's six sets of colours; a player cannot dye the helmet and the tunic. Before 0.9.0 each land had its own: a grey coat and a peaked cap in the plains, a gold collar and scale corselet in the desert, a green coat and fur cap in the snow, hide and grass in the savanna, a crested helmet and purple cape in the taiga.
 
 **Their round.** One of them is always on his round of the gates, by the lanes, by day and by night, while the others stand at their posts. They take it in turns, a quarter of a day each.
 
@@ -150,9 +150,9 @@ Guards live at the barracks and keep the town. Each is as strong as one of Mine 
 
 They follow nobody far out of their town: a dozen blocks past its ground, and they let go.
 
-**A village's own guards.** Since 0.7.0 a town also has 2 guards of its own beside its barracks' own, posted round the square, like [every village](villages.md#a-village-defends-itself).
+**A village's own guards.** Since 0.7.0 a town also has 2 guards of its own beside its barracks' own, posted round the square, like [every village](village-crimes.md#a-village-defends-itself).
 
-**A blow on a guard costs double** what a blow on a townsman costs, as a blow on a child does: see [Hands off the villagers](villages.md#hands-off-the-villagers).
+**A blow on a guard costs double** what a blow on a townsman costs, as a blow on a child does: see [Hands off the villagers](village-crimes.md#hands-off-the-villagers).
 
 **In a raid or an assault.** When a town you hold is raided, or assaulted by other players on a server, what its guards do depends on how you hold it:
 
@@ -233,7 +233,7 @@ Since 0.6.0 every new town has a **bank** beside its town hall, kept by the **Ba
 | Account | no fees; safe from death and from raids |
 | Interest | **1 % a week**, on up to 1,000,000 Belly, paid on the least the account held during the week |
 | Crew account | every crewmate pays in; the captain and the crewmates he names take out. If the crew breaks up, the money goes to its last captain |
-| Loans | one at a time: **10,000** Belly for a town that likes you, **50,000** for a friend, **200,000** for a hero (see [Your name in a village](villages.md#your-name-in-a-village)) |
+| Loans | one at a time: **10,000** Belly for a town that likes you, **50,000** for a friend, **200,000** for a hero (see [Your name in a village](village-reputation.md#your-name-in-a-village)) |
 | Paying back | the loan and 10 % more, within **two weeks** (14 in-game days). Late, what is owed is taken from your account as far as it goes, and your name in that town falls **two steps** |
 | Deposit box | 9, 18 or 27 squares, **1,000 Belly per 9 squares a week**, taken from the account. Unpaid, the box locks and nothing in it is lost; it opens again once the weeks owed are paid |
 
@@ -296,11 +296,11 @@ Since 0.6.0 every new town hides a **smuggler's cellar** under its tavern, open 
 - **A Devil Fruit box**, now and then (about one night in 30, at one smuggler in the world), for **5,000,000 Belly**, sold once.
 - **Being seen.** Each purchase has a **1 in 10** chance to be seen: your name in that town falls by 30, and your bounty rises by 5 %. One with no bounty, such as a Marine, loses only the name.
 - **Finding it.** The barkeeper tells a pirate or a Revolutionary at once, anyone else once the town counts them as a **Friend**, and a Marine never.
-- The black market's cache hides the Revolutionary Army's contact: see [Joining the Revolutionary Army](villages.md#joining-the-revolutionary-army).
+- The black market's cache hides the Revolutionary Army's contact: see [Joining the Revolutionary Army](civilians-and-factions.md#joining-the-revolutionary-army).
 
 ## The bounty office
 
-Since 0.6.0 every new town has a **Bounty Clerk** by its notice board, where a civilian becomes a Bounty Hunter: see [Becoming a Bounty Hunter](villages.md#becoming-a-bounty-hunter). He signs up a civilian with no bounty whom the town counts as a **Friend**; since 0.9.0 a [modified human](villages.md#the-people) only needs to be **Liked**.
+Since 0.6.0 every new town has a **Bounty Clerk** by its notice board, where a civilian becomes a Bounty Hunter: see [Becoming a Bounty Hunter](civilians-and-factions.md#becoming-a-bounty-hunter). He signs up a civilian with no bounty whom the town counts as a **Friend**; since 0.9.0 a [modified human](village-people.md#the-people) only needs to be **Liked**.
 
 ## Plots for sale
 
