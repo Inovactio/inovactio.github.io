@@ -26,6 +26,7 @@ theme:
         name: Switch to light mode
   features:
     - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
     - navigation.top
     - navigation.footer
@@ -83,11 +84,15 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
+# The top bar (overrides/partials/tabs.html) holds the general pages, or on a mod's pages that mod's own sections:
+# keep each mod to eight entries at most at its first level, grouped in sections beyond that. The mods themselves are
+# in the bar's "Mods" menu, filled from this list: a top-level entry whose first page is under mods/.
 nav:
   - Home: index.md
   - "What's new": whats-new.md
-  - "Moving to 1.21.1": moving-to-1.21.1.md
-  - "Known incompatible mods": incompatible-mods.md
+  - Help:
+      - "Moving to 1.21.1": moving-to-1.21.1.md
+      - "Known incompatible mods": incompatible-mods.md
   - Awaken Awaken no Mi:
       - mods/awaken-awaken-no-mi/index.md
       - Fruits:
@@ -360,60 +365,68 @@ nav:
       - Changelog: mods/missing-missing-no-mi/changelog.md
   - Race Race no Mi:
       - mods/race-race-no-mi/index.md
-      - Sky People: mods/race-race-no-mi/sky-people.md
-      - Fishmen: mods/race-race-no-mi/fishmen.md
-      - Fish-Man Karate: mods/race-race-no-mi/fishman-karate.md
-      - Humans: mods/race-race-no-mi/humans.md
-      - Rokushiki: mods/race-race-no-mi/rokushiki.md
-      - Giants: mods/race-race-no-mi/giants.md
-      - Half Giant: mods/race-race-no-mi/half-giant.md
-      - Wotan: mods/race-race-no-mi/wotan.md
-      - Oni: mods/race-race-no-mi/oni.md
-      - Tontatta: mods/race-race-no-mi/tontatta.md
-      - Lunarians: mods/race-race-no-mi/lunarians.md
-      - Buccaneers: mods/race-race-no-mi/buccaneers.md
-      - Merfolk: mods/race-race-no-mi/merfolk.md
-      - Modified Humans: mods/race-race-no-mi/modified-humans.md
-      - Minks: mods/race-race-no-mi/minks.md
-      - Cyborgs: mods/race-race-no-mi/cyborgs.md
-      - Kuja: mods/race-race-no-mi/kuja.md
-      - Three-Eye Tribe: mods/race-race-no-mi/three-eye.md
-      - Longarm Tribe: mods/race-race-no-mi/longarm.md
-      - Longleg Tribe: mods/race-race-no-mi/longleg.md
-      - Snakeneck Tribe: mods/race-race-no-mi/snakeneck.md
+      - Races:
+          - Sky People: mods/race-race-no-mi/sky-people.md
+          - Fishmen: mods/race-race-no-mi/fishmen.md
+          - Humans: mods/race-race-no-mi/humans.md
+          - Giants: mods/race-race-no-mi/giants.md
+          - Half Giant: mods/race-race-no-mi/half-giant.md
+          - Wotan: mods/race-race-no-mi/wotan.md
+          - Oni: mods/race-race-no-mi/oni.md
+          - Tontatta: mods/race-race-no-mi/tontatta.md
+          - Lunarians: mods/race-race-no-mi/lunarians.md
+          - Buccaneers: mods/race-race-no-mi/buccaneers.md
+          - Merfolk: mods/race-race-no-mi/merfolk.md
+          - Modified Humans: mods/race-race-no-mi/modified-humans.md
+          - Minks: mods/race-race-no-mi/minks.md
+          - Cyborgs: mods/race-race-no-mi/cyborgs.md
+          - Kuja: mods/race-race-no-mi/kuja.md
+          - Three-Eye Tribe: mods/race-race-no-mi/three-eye.md
+          - Longarm Tribe: mods/race-race-no-mi/longarm.md
+          - Longleg Tribe: mods/race-race-no-mi/longleg.md
+          - Snakeneck Tribe: mods/race-race-no-mi/snakeneck.md
+      - Fighting styles:
+          - Fish-Man Karate: mods/race-race-no-mi/fishman-karate.md
+          - Rokushiki: mods/race-race-no-mi/rokushiki.md
+          - Race and style: mods/race-race-no-mi/race-and-style.md
+          - All techniques: mods/race-race-no-mi/all-techniques.md
       - NPCs: mods/race-race-no-mi/npcs.md
-      - Race and style: mods/race-race-no-mi/race-and-style.md
       - With other mods: mods/race-race-no-mi/other-mods.md
-      - All techniques: mods/race-race-no-mi/all-techniques.md
       - Configuration: mods/race-race-no-mi/configuration.md
       - Changelog: mods/race-race-no-mi/changelog.md
   - Sky Island:
       - mods/sky-island/index.md
-      - Getting there and back: mods/sky-island/getting-there.md
-      - Getting around: mods/sky-island/getting-around.md
-      - Angel Islands: mods/sky-island/angel-islands.md
-      - Upper Yards: mods/sky-island/upper-yards.md
-      - Birka: mods/sky-island/birka.md
-      - Weatheria: mods/sky-island/weatheria.md
-      - Wildlife: mods/sky-island/wildlife.md
-      - Dials: mods/sky-island/dials.md
-      - Clothes: mods/sky-island/clothes.md
-      - Blocks: mods/sky-island/blocks.md
+      - Travel:
+          - Getting there and back: mods/sky-island/getting-there.md
+          - Getting around: mods/sky-island/getting-around.md
+      - Islands:
+          - Angel Islands: mods/sky-island/angel-islands.md
+          - Upper Yards: mods/sky-island/upper-yards.md
+          - Birka: mods/sky-island/birka.md
+          - Weatheria: mods/sky-island/weatheria.md
+      - Wildlife and items:
+          - Wildlife: mods/sky-island/wildlife.md
+          - Dials: mods/sky-island/dials.md
+          - Clothes: mods/sky-island/clothes.md
+          - Blocks: mods/sky-island/blocks.md
       - Advancements: mods/sky-island/advancements.md
       - Configuration: mods/sky-island/configuration.md
       - Changelog: mods/sky-island/changelog.md
   - Impel Down:
       - mods/impel-down/index.md
-      - Getting there: mods/impel-down/getting-there.md
-      - The tower: mods/impel-down/the-tower.md
-      - The staff: mods/impel-down/staff.md
-      - The beasts: mods/impel-down/beasts.md
-      - The prisoners: mods/impel-down/prisoners.md
-      - Keys, lifts and desks: mods/impel-down/keys.md
-      - Jailed: mods/impel-down/jailed.md
-      - Bounty and titles: mods/impel-down/renown.md
-      - The Devil Fruit vault: mods/impel-down/the-vault.md
-      - Blocks and items: mods/impel-down/blocks-and-items.md
+      - The prison:
+          - Getting there: mods/impel-down/getting-there.md
+          - The tower: mods/impel-down/the-tower.md
+      - Who is inside:
+          - The staff: mods/impel-down/staff.md
+          - The beasts: mods/impel-down/beasts.md
+          - The prisoners: mods/impel-down/prisoners.md
+      - Play there:
+          - Keys, lifts and desks: mods/impel-down/keys.md
+          - Jailed: mods/impel-down/jailed.md
+          - Bounty and titles: mods/impel-down/renown.md
+          - The Devil Fruit vault: mods/impel-down/the-vault.md
+          - Blocks and items: mods/impel-down/blocks-and-items.md
       - Advancements: mods/impel-down/advancements.md
       - Configuration: mods/impel-down/configuration.md
       - Changelog: mods/impel-down/changelog.md

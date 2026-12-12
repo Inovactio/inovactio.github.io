@@ -1,106 +1,116 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Inovactio's Minecraft Mods
 
-Player wikis and developer documentation for Inovactio's Minecraft mods. All of them are addons for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod), on **Minecraft 1.20.1** with **Forge**, and seven of them also on **Minecraft 1.21.1** with **NeoForge**, in beta: AkumaLib, Missing Missing no Mi, Race Race no Mi, Sky Island, Impel Down, InoFruits and Awaken Path. Awaken Awaken no Mi stays on 1.20.1, and Cruise Cruise no Mi is on 1.20.1 only for now. Files, requirements and differences: [Moving to 1.21.1](moving-to-1.21.1.md).
+Player wikis and developer documentation for Inovactio's Minecraft mods, all addons for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod). Each one needs Mine Mine no Mi and [AkumaLib](akumalib/index.md). They run on **Minecraft 1.20.1** with **Forge**; the ones marked "1.21.1 beta" also run on **Minecraft 1.21.1** with **NeoForge**.
 
 !!! tip "New on 2026-12-10"
-    The 1.21.1 betas: AkumaLib 7.1.0, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0 for Minecraft 1.21.1 and NeoForge, beside their 1.20.1 versions. Start a new world for them. See [Moving to 1.21.1](moving-to-1.21.1.md).
+    Seven mods are in beta on Minecraft 1.21.1. Start a new world for them: [Moving to 1.21.1](moving-to-1.21.1.md). Everything else: [what's new](whats-new.md).
 
-!!! note "2026-12-08"
-    Race Race no Mi 1.0.0, out of the beta (six new races, the Rokushiki and Fish-Man Karate taught by masters, NPCs of every race), Missing Missing no Mi 9.1.0, Sky Island 1.1.0, Impel Down 0.2.0, Cruise Cruise no Mi 0.9.0, InoFruits 4.0.1 and AkumaLib 7.1.0. See [what's new](whats-new.md#2026-12).
+## Devil Fruits
 
 <div class="grid cards" markdown>
 
--   ![](assets/icons/awaken-awaken-no-mi.png){ .card-icon } **Awaken Awaken no Mi**
+-   ![](assets/icons/missing-missing-no-mi.png){ .card-icon } **[Missing Missing no Mi](mods/missing-missing-no-mi/index.md)**
 
-    ---
+    124 Devil Fruits of One Piece the base mod does not have yet, canon and non-canon.
 
-    Awakened abilities and forms for 70 of the base mod's Devil Fruits.
-
-    **Needs:** Mine Mine no Mi, AkumaLib. **Minecraft 1.20.1 only.**
-
-    [:octicons-arrow-right-24: Read the wiki](mods/awaken-awaken-no-mi/index.md)
-
--   ![](assets/icons/awaken-path.png){ .card-icon } **Awaken Path**
-
-    ---
-
-    A survival progression that awakens a player's Devil Fruit through Doriki and time.
-
-    **Needs:** Mine Mine no Mi, AkumaLib
-
-    [:octicons-arrow-right-24: Read the wiki](mods/awaken-path/index.md)
-
--   ![](assets/icons/inofruits.png){ .card-icon } **InoFruits**
-
-    ---
-
-    36 brand-new Devil Fruits the base mod does not have, found in its own Devil Fruit boxes.
-
-    **Needs:** Mine Mine no Mi, AkumaLib
-
-    [:octicons-arrow-right-24: Read the wiki](mods/inofruits/index.md)
-
--   ![](assets/icons/missing-missing-no-mi.png){ .card-icon } **Missing Missing no Mi**
-
-    ---
-
-    124 Devil Fruits of One Piece the base mod does not have yet, canon and non-canon, with their techniques.
-
-    **Needs:** Mine Mine no Mi, AkumaLib
+    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
 
     [:octicons-arrow-right-24: Read the wiki](mods/missing-missing-no-mi/index.md)
 
--   ![](assets/icons/race-race-no-mi.png){ .card-icon } **Race Race no Mi**
+-   ![](assets/icons/inofruits.png){ .card-icon } **[InoFruits](mods/inofruits/index.md)**
 
-    ---
+    36 brand-new Devil Fruits, found in the base mod's own boxes.
 
-    The races of One Piece: sky people, fishmen, humans, giants, Half Giants, Wotan, Oni, Tontatta, Lunarians, Buccaneers, merfolk, modified humans, cyborgs, minks, Kuja and the Three-Eye, Longarm, Longleg and Snakeneck tribes, each with its own body, passive and techniques, and the Rokushiki and Fish-Man Karate taught by masters.
+    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
 
-    **Needs:** Mine Mine no Mi, AkumaLib
+    [:octicons-arrow-right-24: Read the wiki](mods/inofruits/index.md)
 
-    [:octicons-arrow-right-24: Read the wiki](mods/race-race-no-mi/index.md)
+</div>
 
--   ![](assets/icons/sky-island.png){ .card-icon } **Sky Island**
+## Awakenings
 
-    ---
+<div class="grid cards" markdown>
 
-    Skypiea as a dimension of its own, reached by a Knock-Up Stream: the cloud sea, the Angel Islands, the Upper Yards and Shandora, and birds you can fly.
+-   ![](assets/icons/awaken-awaken-no-mi.png){ .card-icon } **[Awaken Awaken no Mi](mods/awaken-awaken-no-mi/index.md)**
 
-    **Needs:** Mine Mine no Mi, AkumaLib
+    Awakened abilities and forms for 70 of the base mod's Devil Fruits.
 
-    [:octicons-arrow-right-24: Read the wiki](mods/sky-island/index.md)
+    <span class="mc-version">1.20.1</span>
 
--   ![](assets/icons/impel-down.png){ .card-icon } **Impel Down**
+    [:octicons-arrow-right-24: Read the wiki](mods/awaken-awaken-no-mi/index.md)
 
-    ---
+-   ![](assets/icons/awaken-path.png){ .card-icon } **[Awaken Path](mods/awaken-path/index.md)**
 
-    The World Government's great prison under the sea: seven levels down to the Eternal Hell, its guards and beasts, its prisoners, and a cell of your own if the Marines beat you.
+    A survival progression that awakens a player's Devil Fruit through Doriki and time.
 
-    **Needs:** Mine Mine no Mi, AkumaLib
+    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
 
-    [:octicons-arrow-right-24: Read the wiki](mods/impel-down/index.md)
+    [:octicons-arrow-right-24: Read the wiki](mods/awaken-path/index.md)
 
--   ![](assets/icons/cruise.png){ .card-icon } **Cruise Cruise no Mi**
+</div>
 
-    ---
+## World and races
 
-    The professions and the island life of One Piece: Unlimited Cruise 2: fourteen trades, from the Fisher to the Musician, merchants, boats and treasure hunts.
+<div class="grid cards pairs" markdown>
 
-    **Needs:** Mine Mine no Mi, AkumaLib. **Minecraft 1.20.1 only** for now.
+-   ![](assets/icons/cruise.png){ .card-icon } **[Cruise Cruise no Mi](mods/cruise/index.md)**
+
+    Fourteen trades and the island life of One Piece: Unlimited Cruise 2: merchants, boats and treasure hunts.
+
+    <span class="mc-version">1.20.1</span>
 
     [:octicons-arrow-right-24: Read the wiki](mods/cruise/index.md)
 
--   ![](assets/icons/akumalib.png){ .card-icon } **AkumaLib**
+-   ![](assets/icons/race-race-no-mi.png){ .card-icon } **[Race Race no Mi](mods/race-race-no-mi/index.md)**
 
-    ---
+    The races of One Piece, each with its own body, passive and techniques, and masters who teach the Rokushiki and Fish-Man Karate.
 
-    The shared ability framework the addons are built on. A library for mod developers; for players, it corrects Mine Mine no Mi and gives every body its size.
+    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
 
-    **Needs:** Mine Mine no Mi
+    [:octicons-arrow-right-24: Read the wiki](mods/race-race-no-mi/index.md)
+
+-   ![](assets/icons/sky-island.png){ .card-icon } **[Sky Island](mods/sky-island/index.md)**
+
+    Skypiea as a dimension of its own, reached by a Knock-Up Stream, with the Upper Yards, Shandora and birds you can fly.
+
+    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
+
+    [:octicons-arrow-right-24: Read the wiki](mods/sky-island/index.md)
+
+-   ![](assets/icons/impel-down.png){ .card-icon } **[Impel Down](mods/impel-down/index.md)**
+
+    The World Government's prison under the sea: seven levels, its guards, beasts and prisoners, and a cell of your own.
+
+    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
+
+    [:octicons-arrow-right-24: Read the wiki](mods/impel-down/index.md)
+
+</div>
+
+## Needed by all of them
+
+<div class="grid cards" markdown>
+
+-   ![](assets/icons/akumalib.png){ .card-icon } **[AkumaLib](akumalib/index.md)**
+
+    The library the addons are built on. For players, it corrects Mine Mine no Mi and gives every body its size.
+
+    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
 
     [:octicons-arrow-right-24: Developer docs](akumalib/index.md)
 
 </div>
+
+## Help
+
+- [Moving to 1.21.1](moving-to-1.21.1.md): files, requirements and differences.
+- [Known incompatible mods](incompatible-mods.md): look here first when the game crashes or a fruit misbehaves.
 
 ## Credits
 

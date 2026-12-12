@@ -1,0 +1,45 @@
+{#-
+  The top bar. On a mod's pages it holds that mod's own sections only; elsewhere, the site's general pages.
+  The "Mods" menu, built from the nav, leads to every mod from any page. It is a popover: no script, and the
+  bar's own scrolling does not cut it.
+-#}
+{% import "partials/tabs-item.html" as item with context %}
+{% set ns = namespace(mods=[], current=none) %}
+{% for nav_item in nav.items if nav_item.children %}
+  {% set home = nav_item.children | first %}
+  {% if home.url and home.url.startswith("mods/") %}
+    {% set ns.mods = ns.mods + [nav_item] %}
+    {% if nav_item.active %}{% set ns.current = nav_item %}{% endif %}
+  {% endif %}
+{% endfor %}
+{% macro mod_icon(mod) -%}
+  <img alt="" src="{{ ("assets/icons/" ~ (mod.children | first).url.split("/")[1] ~ ".png") | url }}">
+{%- endmacro %}
+<nav class="md-tabs" aria-label="{{ lang.t('tabs') }}" data-md-component="tabs">
+  <div class="md-grid site-tabs">
+    <button class="mods-button" type="button" popovertarget="mods-menu">Mods</button>
+    <ul class="md-tabs__list">
+      {% if ns.current %}
+        {% set home = ns.current.children | first %}
+        <li class="md-tabs__item mod-tab{% if home.active %} md-tabs__item--active{% endif %}">
+          <a href="{{ home.url | url }}" class="md-tabs__link">{{ mod_icon(ns.current) }}{{ ns.current.title }}</a>
+        </li>
+        {% for nav_item in ns.current.children if nav_item != home %}
+          {{ item.render(nav_item) }}
+        {% endfor %}
+      {% else %}
+        {% for nav_item in nav.items if nav_item not in ns.mods %}
+          {{ item.render(nav_item) }}
+        {% endfor %}
+      {% endif %}
+    </ul>
+    <div id="mods-menu" class="mods-menu" popover>
+      <ul>
+        <li><a href="{{ nav.homepage.url | url }}"><strong>All the mods</strong></a></li>
+        {% for mod in ns.mods %}
+          <li><a href="{{ (mod.children | first).url | url }}"{% if mod == ns.current %} aria-current="true"{% endif %}>{{ mod_icon(mod) }}{{ mod.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</nav>
