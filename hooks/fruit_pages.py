@@ -55,7 +55,8 @@ def grid(match):
 def on_page_content(content, page, **kwargs):
     if FRUIT_LIST.match(page.url):
         return re.sub(r"<table>.*?</table>", grid, content, flags=re.S)
-    if FRUIT_PAGE.match(page.url):
+    # A renamed fruit's old page only redirects: it has no table.
+    if FRUIT_PAGE.match(page.url) and "<table>" in content:
         links = ability_row(content, page.markdown)
         if not links:
             log.warning("no ability found on %s", page.url)
