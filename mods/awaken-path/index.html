@@ -16954,7 +16954,7 @@
 <tbody>
 <tr>
 <td>Version documented</td>
-<td><strong>2.3.0</strong></td>
+<td><strong>2.4.0</strong></td>
 </tr>
 <tr>
 <td>Mod id</td>
@@ -16970,7 +16970,7 @@
 </tr>
 <tr>
 <td>Download</td>
-<td><a href="https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path">CurseForge</a></td>
+<td><a href="https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path">CurseForge</a> · <a href="https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/9971980">2.4.0</a> · <a href="https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path/files/10216391">2.4.0 for 1.21.1</a></td>
 </tr>
 <tr>
 <td>Changelog</td>
@@ -16996,17 +16996,17 @@
 </tr>
 <tr>
 <td>Loader</td>
-<td>Forge 47.4.2 or later (2.3.0: 47.4.18)</td>
+<td>Forge 47.4.2 or later</td>
 <td>NeoForge 21.1.208 or later, Java 21</td>
 </tr>
 <tr>
 <td><a href="https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod">Mine Mine no Mi</a></td>
-<td>0.11.6 (2.3.0: 0.11.5)</td>
+<td>0.11.6</td>
 <td><code>1.21.1-0.11.0</code> or later</td>
 </tr>
 <tr>
 <td><a href="../../akumalib/">AkumaLib</a></td>
-<td>6.0.0 or later (2.3.0: 4.0.0)</td>
+<td>6.0.0 or later</td>
 <td>7.1.0 for 1.21.1 or later</td>
 </tr>
 <tr>
@@ -17016,7 +17016,7 @@
 </tr>
 </tbody>
 </table>
-<p>Mine Mine no Mi and AkumaLib are both needed since 2.3.0, on the client and on the server. The 1.20.1 column is for 2.4.0, the version the 1.21.1 file is ported from. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: <a href="../../moving-to-1.21.1/#awaken-path">Moving to 1.21.1</a>.</p>
+<p>Mine Mine no Mi and AkumaLib are both needed since 2.3.0, on the client and on the server. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: <a href="../../moving-to-1.21.1/#awaken-path">Moving to 1.21.1</a>.</p>
 <h2 id="how-a-fruit-awakens">How a fruit awakens<a class="headerlink" href="#how-a-fruit-awakens" title="Permanent link">&para;</a></h2>
 <p>With the default settings, a player's fruit awakens once <strong>both</strong> conditions hold:</p>
 <table>
@@ -17048,7 +17048,7 @@
 <li>It starts at <strong>zero when a fruit is eaten</strong>.</li>
 <li>It is <strong>kept through death and through the End</strong>.</li>
 <li>It <strong>stops while the player is idle</strong>: after 5 minutes without moving or looking around, it waits until they move again.</li>
-<li>A new fruit starts from zero.</li>
+<li>A new fruit starts from zero. A fruit item you only hold never touches your counter, and neither does eating the Yami Yami as a second fruit.</li>
 <li>A player who already had a fruit before Awaken Path was installed gets a counter at their next login, <strong>starting from zero</strong>.</li>
 </ul>
 <h2 id="following-your-progress">Following your progress<a class="headerlink" href="#following-your-progress" title="Permanent link">&para;</a></h2>
@@ -17088,7 +17088,7 @@
 <p>When a fruit awakens, each part of which can be turned off:</p>
 <ul>
 <li>a <strong>heartbeat</strong> grows faster for three seconds, then the fruit awakens with a sound and a few particles;</li>
-<li>a <strong>shockwave</strong> pushes back everything within 6 blocks, without hurting anyone;</li>
+<li>a <strong>shockwave</strong> pushes back everything within 6 blocks, without hurting anyone: farther and harder for a <a href="../../akumalib/size/">bigger player</a>;</li>
 <li>the <strong>chat</strong> lists the awakened abilities the player just unlocked, or says that the fruit has none yet;</li>
 <li>the player gets the <strong>Awakened</strong> advancement.</li>
 </ul>
