@@ -20,7 +20,7 @@ tags:
 | Version documented | **9.1.0** |
 | Mod id | `inomissing` |
 | Minecraft | 1.20.1 (Forge) and 1.21.1 (NeoForge, beta, `inomissing-1.21.1-9.1.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#missing) |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [9.0.0](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/9973115) · [changelog](changelog.md) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [9.1.0](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10137857) · [9.1.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10216398) · [changelog](changelog.md) |
 
 ## What it adds
 

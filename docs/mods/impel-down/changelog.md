@@ -4,7 +4,7 @@ Every Impel Down release, newest first: for Minecraft 1.20.1 (Forge) and, since 
 
 ## 0.2.0 for Minecraft 1.21.1: beta { #v0-2-0-1-21-1 }
 
-<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/all), file to come</small>
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/10216392)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Impel Down comes to Minecraft 1.21.1 and NeoForge.</strong> This is Impel Down 0.2.0, the same version as on 1.20.1, with

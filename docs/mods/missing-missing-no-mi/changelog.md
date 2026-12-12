@@ -4,7 +4,7 @@ Every Missing Missing no Mi release, newest first: for Minecraft 1.20.1 (Forge) 
 
 ## 9.1.0 for Minecraft 1.21.1: beta { #v9-1-0-1-21-1 }
 
-<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all), file to come</small>
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10216398)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Missing Missing no Mi comes to Minecraft 1.21.1 and NeoForge.</strong> This is Missing 9.1.0, the same version as on

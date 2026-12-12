@@ -4,7 +4,7 @@ Every Sky Island release, newest first: for Minecraft 1.20.1 (Forge) and, since 
 
 ## 1.1.0 for Minecraft 1.21.1: beta { #v1-1-0-1-21-1 }
 
-<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all), file to come</small>
+<small>Beta for Minecraft 1.21.1 (NeoForge), 2026-12-10 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10216401)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Skypiea comes to Minecraft 1.21.1 and NeoForge.</strong> This is Sky Island 1.1.0, the same version as on 1.20.1, with

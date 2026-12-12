@@ -31,6 +31,7 @@ tags:
 | Version documented | **1.0.0** |
 | Mod id | `racenomi` |
 | Minecraft | 1.20.1 (Forge) and 1.21.1 (NeoForge, beta, `racenomi-1.21.1-1.0.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#race) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi) · [1.0.0](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/10137600) · [1.0.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/10216400) |
 | Configuration | [Server and client settings, data packs](configuration.md) |
 | NPCs | [NPCs of the races, crews, teachers](npcs.md) |
 | With other mods | [Sky Island, Impel Down, Cruise, Missing, Awaken, Cart's Addons](other-mods.md) |
