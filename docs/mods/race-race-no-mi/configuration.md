@@ -14,7 +14,7 @@ Race Race no Mi has two settings files:
 | `npcs.npcRaceScale` | `1.0` (0 to 10) | How often the base mod's generic fighters are born of one of this mod's races: each race's chance in the [tables below](#npcs) is multiplied by it, and so is each [crew of one race](#crews)'s chance. 2 doubles them, 0 turns both off. Addons that give their NPCs a race (Sky Island, Impel Down) use their own chances. |
 | `humans.hiddenModifiedHuman` | `DRAW` | The [hidden modified human](modified-humans.md), a Human who finds out late: with 5000 Doriki and 20 hours played, they get the modified humans' body, Raid Suit and techniques, and keep their emotions. `DRAW`: the first time a player is a Human, a secret draw makes them one. `CHOICE`: the player picks it in the character creator, as a sub-race of the Human. `OFF`: nobody is one (those already awakened stay so). |
 | `humans.hiddenModifiedChance` | `0.01` (0 to 1) | The chance of the `DRAW`: 0.01 is 1 Human in 100. |
-| `cyborgs.greenBloodHeart` | `true` | *Since 1.0.0.* Whether a cyborg wearing the [Green Blood Heart](cyborgs.md) may eat a second Devil Fruit (two powers at most, the Yami included). At `false`, the module takes no new fruit; a fruit it already holds stays, with its cola cost. |
+| `cyborgs.greenBloodHeart` | `true` | *Since 1.0.0.* Whether a cyborg wearing the [Green Blood Heart](cyborg-parts.md#green-blood-heart) may eat a second Devil Fruit (two powers at most, the Yami included). At `false`, the module takes no new fruit; a fruit it already holds stays, with its cola cost. |
 
 ## Client settings { #client }
 
