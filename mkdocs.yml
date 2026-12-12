@@ -49,6 +49,8 @@ hooks:
   - hooks/search_boost.py
   # A shared link's title, description and image, used by overrides/main.html.
   - hooks/link_previews.py
+  # The ability row and the fruit grids of the fruit pages. After link_previews, which reads the page as written.
+  - hooks/fruit_pages.py
 
 # Broken anchors fail the strict build too, not only broken pages.
 validation:
@@ -62,6 +64,7 @@ extra_javascript:
   - assets/javascripts/sortable.js
   - assets/javascripts/model-viewer.js
   - assets/javascripts/awakened.js
+  - assets/javascripts/fruit-finder.js
 
 # Unreleased mods: their pages stay in the repository but are not built or published.
 # Add a line here for one, and remove it (adding the page back to the nav and the home page) when it is released.

@@ -384,3 +384,125 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* Two-column tables written with an empty header line (a page's summary): no empty row above them. */
+.md-typeset table thead:not(:has(th:not(:empty))) {
+  display: none;
+}
+
+/* A fruit's abilities under its title, and the fruits of a fruit list (hooks/fruit_pages.py). */
+.md-typeset .ability-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1em;
+}
+
+.md-typeset .ability-row a,
+.md-typeset .fruit-grid a {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.2rem;
+  color: var(--md-typeset-color);
+}
+
+.md-typeset .ability-row a {
+  padding: 0.15rem 0.5rem 0.15rem 0.2rem;
+  font-size: 0.7rem;
+}
+
+.awk-js:not(.awk-on) .md-typeset .ability-row a.awk-toc {
+  display: none;
+}
+
+.md-typeset .ability-row a.awk-toc {
+  border-color: #ffb300;
+}
+
+.md-typeset .ability-row img {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+.md-typeset .ability-row a:hover,
+.md-typeset .ability-row a:focus-visible,
+.md-typeset .fruit-grid a:hover,
+.md-typeset .fruit-grid a:focus-visible {
+  border-color: var(--md-typeset-a-color);
+  color: var(--md-typeset-a-color);
+}
+
+.md-typeset ul.fruit-grid:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11.5rem), 1fr));
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset ul.fruit-grid li {
+  margin: 0;
+}
+
+.md-typeset .fruit-grid a {
+  height: 100%;
+  padding: 0.35rem 0.5rem;
+}
+
+.md-typeset .fruit-grid span {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.7rem;
+  line-height: 1.35;
+}
+
+.md-typeset .fruit-grid small,
+.md-typeset .fruit-grid em {
+  display: block;
+  font-size: 0.62rem;
+  opacity: 0.75;
+}
+
+.md-typeset .fruit-grid img.fruit-icon,
+.md-typeset .fruit-grid img.box-icon {
+  flex: none;
+  margin: 0;
+}
+
+.md-typeset .fruit-grid [hidden] {
+  display: none;
+}
+
+.md-typeset .fruit-finder > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.5rem;
+}
+
+.md-typeset .fruit-finder button {
+  padding: 0.2rem 0.7rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 1rem;
+  color: var(--md-typeset-color);
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+
+.md-typeset .fruit-finder button[aria-pressed="true"] {
+  border-color: var(--md-primary-fg-color);
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+
+.md-typeset .fruit-finder button:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+}
+
+.md-typeset .fruit-finder p {
+  min-height: 1.5em;
+  margin: 0.5rem 0 0;
+}
