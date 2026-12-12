@@ -13,7 +13,7 @@ Minecraft mods, built with [MkDocs Material](https://squidfunk.github.io/mkdocs-
 
 ```
 docs/
-├── index.md       home page, one card per mod
+├── index.md       home page, one card per mod, grouped by theme
 ├── mods/<mod>/    player wiki, one folder per mod
 └── akumalib/      AkumaLib developer documentation
 ```
