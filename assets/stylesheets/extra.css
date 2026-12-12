@@ -288,3 +288,99 @@
   outline: 2px solid var(--md-accent-fg-color);
   outline-offset: -2px;
 }
+
+/* The top bar (overrides/partials/tabs.html): the "Mods" menu, then the general pages or the mod's own sections. */
+.site-tabs {
+  display: flex;
+  align-items: center;
+}
+
+.mods-button {
+  flex: none;
+  margin: 0 0.4rem 0 0.6rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 0.2rem;
+  background: rgba(0, 0, 0, 0.26);
+  color: inherit;
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mods-button::after {
+  content: " \25BE";
+}
+
+.mods-button:hover,
+.mods-button:focus-visible {
+  background: rgba(0, 0, 0, 0.42);
+}
+
+.mod-tab {
+  font-weight: 700;
+}
+
+.mod-tab img,
+.mods-menu img {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-right: 0.35rem;
+  object-fit: contain;
+}
+
+.mod-tab .md-tabs__link {
+  align-items: center;
+  margin-top: 0.7rem;
+  opacity: 1;
+}
+
+/* Under the two lines of the header, which stay on screen, at the left edge of the page's grid. */
+.mods-menu {
+  position: fixed;
+  inset: 4.9rem auto auto calc(max(0px, (100vw - 61rem) / 2) + 0.6rem);
+  margin: 0;
+  padding: 0.3rem 0;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.2rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  box-shadow: var(--md-shadow-z3);
+  font-size: 0.75rem;
+}
+
+.mods-menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mods-menu a {
+  display: flex;
+  align-items: center;
+  min-width: 12rem;
+  padding: 0.35rem 0.8rem;
+}
+
+.mods-menu a:hover,
+.mods-menu a:focus-visible,
+.mods-menu a[aria-current] {
+  background: var(--md-default-fg-color--lightest);
+}
+
+/* The Minecraft versions a mod is out for, on its home page card. */
+.md-typeset .mc-version {
+  display: inline-block;
+  margin-right: 0.3em;
+  padding: 0.05em 0.55em;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 1em;
+  font-size: 0.8em;
+  white-space: nowrap;
+}
+
+/* Four cards as two rows of two, not three and one left over. */
+@media screen and (min-width: 60em) {
+  .md-typeset .grid.pairs {
+    grid-template-columns: 1fr 1fr;
+  }
+}
