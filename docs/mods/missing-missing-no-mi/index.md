@@ -55,10 +55,20 @@ Mine Mine no Mi's **captains, notorious NPCs and troops** can draw every fruit o
 
 ## SMILEs and Zoan weapons
 
-- **SMILEs.** The [Nomi Nomi no Mi](fruits/nomi-nomi-no-mi.md) samples Zoan users and makes SMILEs, artificial fruits that copy a Zoan. A success and a failure look the same until the fruit is eaten. A failed SMILE gives a body of its own, with its Zoan's hybrid stats and two techniques, for every Zoan of this addon and many of Mine Mine no Mi's. The Kibi Kibi's dango tames SMILE users, never real Zoans.
+- **SMILEs.** The [Nomi Nomi no Mi](fruits/nomi-nomi-no-mi.md) samples Zoan users and makes SMILEs, artificial fruits that copy a Zoan. A success and a failure look the same until the fruit is eaten. A failed SMILE gives a body of its own, with its Zoan's hybrid stats and two techniques, for 29 of this addon's 44 Zoans and many of Mine Mine no Mi's; the 15 Zoans added in 9.0.0 [have none](#which-zoans-have-no-failed-smile-form). The Kibi Kibi's dango tames SMILE users, never real Zoans.
 - **Pirate NPCs with SMILEs.** Captains, notorious pirates, grunts, brutes and snipers may spawn in a failed SMILE form and use its techniques. Off by default: set AkumaLib's server option [`npcSmileChance`](../../akumalib/utilities/npc-fruits.md) above 0. The Kibi Kibi's dango tames them, captains included.
 - **Zoan weapons.** The Nomi Nomi makes a weapon or a tool eat a Zoan fruit, as Funkfreed did. Whoever holds it calls out the Zoan's beast, rides it when the Zoan can be ridden, and gets a bonus of that animal while the item is in hand. One Fruit per World holds.
 - **Infusion no Mi** (Minecraft 1.20.1 only). With that addon installed, its own infusion applies and the Nomi Nomi's steps aside (a server option keeps both). Infusion no Mi has no 1.21.1 version: on 1.21.1 the Nomi Nomi's infusion is the only one.
+
+### Which Zoans have no failed SMILE form?
+
+The **15 Zoans added in 9.0.0**: [Batto Batto](fruits/batto-batto-no-mi.md), [Inu Inu, Model: Cerberus](fruits/inu-inu-no-mi-model-cerberus.md), [Inu Inu, Model: Chihuahua](fruits/inu-inu-no-mi-model-chihuahua.md), [Inu Inu, Model: Hound](fruits/inu-inu-no-mi-model-hound.md), [Kumo Kumo, Model: Onigumo](fruits/kumo-kumo-no-mi-model-onigumo.md), [Mushi Mushi, Model: Caterpillar](fruits/mushi-mushi-no-mi-model-caterpillar.md), [Rako Rako](fruits/rako-rako-no-mi.md), [Risu Risu, Model: Ratatoskr](fruits/risu-risu-no-mi-model-ratatoskr.md), [Ryu Ryu, Model: Kirin](fruits/ryu-ryu-no-mi-model-kirin.md), [Ryu Ryu, Model: Nidhoggr](fruits/ryu-ryu-no-mi-model-nidhoggr.md), [Saru Saru, Model: Shojo](fruits/saru-saru-no-mi-model-shojo.md), [Tori Tori, Model: Nue](fruits/tori-tori-no-mi-model-nue.md), [Uma Uma, Model: Zebra](fruits/uma-uma-no-mi-model-zebra.md), [Ushi Ushi, Model: Bull](fruits/ushi-ushi-no-mi-model-bull.md), [Yutai Yutai, Model: Koala](fruits/yutai-yutai-no-mi-model-koala.md).
+
+A SMILE of one of them can still be made, at the usual odds:
+
+- **A success** works as any other: the whole Zoan, in another colour.
+- **A failure gives nothing**: no strange body, no technique, no bonus. Whoever ate it is a Devil Fruit user all the same: they cannot swim, and a second fruit kills them.
+- **To know before eating**: hold the SMILE and use the Nomi Nomi's [Analysis](fruits/nomi-nomi-no-mi.md#nomi-analysis). Its tooltip then names its Zoan and says when that Zoan has no failure form. It never says whether the SMILE is a success.
 
 ## Requirements
 

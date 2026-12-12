@@ -6,6 +6,8 @@ tags:
   - missing missing no mi
   - awaken
   - compatibility
+  - incompatible
+  - reborn mmnm races
   - dials
   - waver
   - prisoners
@@ -28,6 +30,9 @@ Race Race no Mi needs only Mine Mine no Mi and [AkumaLib](../../akumalib/index.m
 | [Awaken Awaken no Mi](#awaken) (1.20.1 only) | the leopard's awakened Rokushiki |
 | [Cart's Addons](#carts-addons) | its Sky Folk leave the character creator |
 | AkumaLib's second fruit | the cyborgs' [Green Blood Heart](#green-blood-heart) holds any mod's Devil Fruit |
+
+!!! warning "Not with Reborn MMnM Races"
+    Both mods rework the same races' ability trees: play with one or the other. See [Known incompatible mods](../../incompatible-mods.md#reborn-mmnm-races).
 
 ## Sky Island { #sky-island }
 

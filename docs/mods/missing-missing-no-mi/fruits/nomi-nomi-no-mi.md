@@ -25,6 +25,23 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 The user's brain grows as they study the world, up to 300 knowledge, and never forgets. Sampling a Zoan, pricking an animal, analysing a creature or a Devil Fruit, entering a new biome, seeing or taking an ability, making SMILEs, grafting traits and infusing weapons teach them. The first time teaches most, each repeat half as much, down to nothing: a Zoan sampled gives 40, then 20, 10, 5... A Devil Fruit analysed on its user gives 10, a biome entered for the first time 3, a technique seen within 16 blocks or taken 2 (not the user's own), a trait grafted 15. At 100 they can make SMILEs and graft traits, and at 300 they can make a weapon eat a Zoan fruit and graft the rarest traits.
 
+### How much knowledge does each thing give?
+
+| What the user does | First time | Each repeat | Counted for each |
+|---|---|---|---|
+| Samples a Zoan with the Syringe | **40** | 20, 10, 5, 2, 1, then nothing | Zoan |
+| Makes a SMILE, a success or a failure | **15** | 7, 3, 1, then nothing | Zoan |
+| Grafts a trait | **15** | 7, 3, 1, then nothing | trait |
+| Pricks an animal with the Syringe | **10** | 5, 2, 1, then nothing | kind of animal |
+| Analyses a Devil Fruit on its user | **10** | 5, 2, 1, then nothing | fruit |
+| Enters a new biome | **3** | nothing | biome |
+| Analyses a creature | **2** | 1, then nothing | kind of creature |
+| Sees an ability used within 16 blocks, or takes it | **2** | 1, then nothing | ability |
+
+- **A repeat** is the same thing again: a second cow gives 5, a first pig still gives 10.
+- **An animal** is a land or sea animal, or a bat. Pricking a monster or a villager teaches nothing by itself.
+- **Infusing a weapon** is worth 20 in the same way, but adds nothing in practice: it needs 300 knowledge, which is already the most the user can have.
+
 ## Perfect Memory { #nomi-perfect-memory }
 
 ![](../abilities/nomi-perfect-memory.png){ .ability-icon } *Passive*
