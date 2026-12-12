@@ -51,6 +51,8 @@ hooks:
   - hooks/link_previews.py
   # The ability row and the fruit grids of the fruit pages. After link_previews, which reads the page as written.
   - hooks/fruit_pages.py
+  # The older versions of a changelog, folded.
+  - hooks/changelogs.py
 
 # Broken anchors fail the strict build too, not only broken pages.
 validation:
@@ -65,6 +67,7 @@ extra_javascript:
   - assets/javascripts/model-viewer.js
   - assets/javascripts/awakened.js
   - assets/javascripts/fruit-finder.js
+  - assets/javascripts/changelog.js
 
 # Unreleased mods: their pages stay in the repository but are not built or published.
 # Add a line here for one, and remove it (adding the page back to the nav and the home page) when it is released.
