@@ -57,7 +57,7 @@ AkumaLib's network protocol is now 26: update the server and every player togeth
 
 [Changelog](mods/cruise/changelog.md#v0-9-0)
 
-- **[Bodies of their own](mods/cruise/villages.md#bodies-of-their-own)** and **[their clothes](mods/cruise/villages.md#their-clothes)**: every villager, noble, guard and Revolutionary in worn clothes, sewn by the [Tailor](mods/cruise/trades/tailor.md) and dyeable
+- **[Bodies of their own](mods/cruise/village-people.md#bodies-of-their-own)** and **[their clothes](mods/cruise/village-people.md#their-clothes)**: every villager, noble, guard and Revolutionary in worn clothes, sewn by the [Tailor](mods/cruise/trades/tailor.md) and dyeable
 - Seven new [race traits](mods/cruise/traits.md#traits-of-the-races) (85 traits in all), modified humans feared instead of refused, Lootr
 
 ### InoFruits 4.0.1
@@ -134,10 +134,10 @@ Cruise Cruise no Mi 0.8.0 (beta) needs [AkumaLib 6.7.0](#2026-11-14). Its networ
 
 [Changelog](mods/cruise/changelog.md#v0-8-0)
 
-- **[Winning a village over](mods/cruise/villages.md#winning-a-village-over)**: a wish a day, cures, repairs, the night watch, feasts, [lost villagers and castaways](mods/cruise/villages.md#lost-villagers-and-castaways), [stolen goods](mods/cruise/villages.md#stolen-goods) and [sick villagers in bed](mods/cruise/villages.md#sick-in-bed)
-- **[The school](mods/cruise/villages.md#the-school)** of a Prosperous village, where a player teaches its children
-- **[Villages build on the water and on the hills](mods/cruise/villages.md#villages-build-on-the-water-and-on-the-hills)**: pontoons, bridges, a harbour with a lighthouse, terraces
-- **[What they ask for](mods/cruise/villages.md#what-they-ask-for)**: what their own land gives
+- **[Winning a village over](mods/cruise/village-reputation.md#winning-a-village-over)**: a wish a day, cures, repairs, the night watch, feasts, [lost villagers and castaways](mods/cruise/village-reputation.md#lost-villagers-and-castaways), [stolen goods](mods/cruise/village-reputation.md#stolen-goods) and [sick villagers in bed](mods/cruise/village-reputation.md#sick-in-bed)
+- **[The school](mods/cruise/village-growth.md#the-school)** of a Prosperous village, where a player teaches its children
+- **[Villages build on the water and on the hills](mods/cruise/village-growth.md#villages-build-on-the-water-and-on-the-hills)**: pontoons, bridges, a harbour with a lighthouse, terraces
+- **[What they ask for](mods/cruise/village-reputation.md#what-they-ask-for)**: what their own land gives
 - **[Several trades](mods/cruise/trades-and-levels.md#several-trades)** per player on a Crew server, a Potion of Forgetting that forgets one trade, and **[Devil Fruits that help a trade](mods/cruise/trades-and-levels.md#devil-fruits-that-help-a-trade)** (23 links)
 - The fourteen trade icons drawn again, on [the mod's page](mods/cruise/index.md#the-fourteen-trades) and on each trade's page
 - Fewer [creatures](mods/cruise/trades/hunter.md#the-creatures) and rarer [Explosive Rocks](mods/cruise/trades/miner.md#the-explosive-rock); new settings `spawnMultiplier`, `lostVillager`, and AkumaLib's `maxTrades` and `nextTradeLevel` in [Configuration](mods/cruise/configuration.md)
@@ -215,14 +215,14 @@ Both need AkumaLib 6.5.0 and Forge 47.4.2. Cruise 0.7.0 has a new network protoc
 
 [Changelog](mods/cruise/changelog.md#v0-7-0)
 
-- **[Villages grow into towns](mods/cruise/villages.md#prosperity-a-village-grows)**: a prosperity in four steps, gifts at the town hall, buildings that rise before your eyes, walls, and a town that falls back
-- **[A village defends itself](mods/cruise/villages.md#a-village-defends-itself)**: guards of its own, Marines who land to help, villagers who run
-- **[Village killers are hunted](mods/cruise/villages.md#village-killers-are-hunted)**: a bounty that doubles, towns closed for 30 days, bounty hunters or a vice admiral at dusk
-- **[A dead village lives again](mods/cruise/villages.md#a-dead-village-lives-again)**: with time, paid for at its board, or with the Carpenter's repopulation plan
+- **[Villages grow into towns](mods/cruise/village-growth.md#prosperity-a-village-grows)**: a prosperity in four steps, gifts at the town hall, buildings that rise before your eyes, walls, and a town that falls back
+- **[A village defends itself](mods/cruise/village-crimes.md#a-village-defends-itself)**: guards of its own, Marines who land to help, villagers who run
+- **[Village killers are hunted](mods/cruise/village-crimes.md#village-killers-are-hunted)**: a bounty that doubles, towns closed for 30 days, bounty hunters or a vice admiral at dusk
+- **[A dead village lives again](mods/cruise/village-growth.md#a-dead-village-lives-again)**: with time, paid for at its board, or with the Carpenter's repopulation plan
 - **[The colosseum's six grounds](mods/cruise/towns.md#the-six-grounds)**: sand, ship deck, jungle islet, glacier, volcano, ruins; one full prize a week across towns
 - **[20 new traits](mods/cruise/traits.md#traits-of-the-races)**: 15 of the races, 5 of the sky with Sky Island
-- **Townsfolk**: six faces for each kind of villager; modified humans turned away ([Villages](mods/cruise/villages.md#the-people))
-- **[Commands for operators](mods/cruise/villages.md#commands-for-operators)**: `/cruise village`, `bank`, `prices`, `trade`, `collection`, `clock`, `arena`
+- **Townsfolk**: six faces for each kind of villager; modified humans turned away ([Villages](mods/cruise/village-people.md#the-people))
+- **[Commands for operators](mods/cruise/village-commands.md#commands-for-operators)**: `/cruise village`, `bank`, `prices`, `trade`, `collection`, `clock`, `arena`
 - **Trades rebalanced**: talent webs, techniques and recipes on every [trade's page](mods/cruise/trades-and-levels.md); Merchant XP, tournament medals, events told within 1 000 blocks
 - **[World settings per world](mods/cruise/configuration.md)**: moved to `serverconfig/inocruise-server.toml`, with the new prosperity, punishment, defence and revival options
 

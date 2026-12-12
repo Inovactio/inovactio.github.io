@@ -193,7 +193,7 @@ These are all the Sewing Table's recipes:
 
 ## Their clothes { #their-clothes }
 
-Since 0.9.0 the people of Cruise wear their clothes as items: see [Their clothes](../villages.md#their-clothes). The Tailor sews 42 of the 52 pieces, all from White Wool, String, Leather, Wheat and Gold Nuggets; the other 10 (the guards' helmet and tunic, the Bounty Hunters' bandana, hat, vest and coats, the Revolutionaries' cap and coats) are never sewn.
+Since 0.9.0 the people of Cruise wear their clothes as items: see [Their clothes](../village-people.md#their-clothes). The Tailor sews 42 of the 52 pieces, all from White Wool, String, Leather, Wheat and Gold Nuggets; the other 10 (the guards' helmet and tunic, the Bounty Hunters' bandana, hat, vest and coats, the Revolutionaries' cap and coats) are never sewn.
 
 - **Dye them.** A piece comes off the table in its usual colours. It is dyed as leather is, layer by layer, with Mine Mine no Mi's dye recipe: one or two layers a piece (a coat and its trim, a hat and its band).
 - **No armour**: they protect nothing and never wear out.

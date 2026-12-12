@@ -455,12 +455,19 @@ nav:
           - Tailor: mods/cruise/trades/tailor.md
           - Navigator: mods/cruise/trades/navigator.md
           - Musician: mods/cruise/trades/musician.md
-      - Around the islands:
+      - Villages and towns:
           - Villages: mods/cruise/villages.md
+          - The people: mods/cruise/village-people.md
+          - Civilians and factions: mods/cruise/civilians-and-factions.md
+          - Errands and reputation: mods/cruise/village-reputation.md
+          - Growth and revival: mods/cruise/village-growth.md
+          - Crimes and punishment: mods/cruise/village-crimes.md
           - Towns: mods/cruise/towns.md
-          - Clothes: mods/cruise/clothes.md
           - A village under your flag: mods/cruise/village-flags.md
           - Village events: mods/cruise/village-events.md
+          - Clothes: mods/cruise/clothes.md
+          - Commands for operators: mods/cruise/village-commands.md
+      - Around the islands:
           - Merchants and contracts: mods/cruise/merchants-and-contracts.md
           - Auction House: mods/cruise/auction-house.md
           - Treasure hunts: mods/cruise/treasure-hunts.md

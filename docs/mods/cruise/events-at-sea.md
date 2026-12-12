@@ -282,7 +282,7 @@ Climb aboard by its **ladders**. There is a **terrace**, a **lounge** under the 
 
 The house comes with its people:
 
-- about **ten guests**, nobles and well-off townsfolk in their best and a few ordinary folk: seven or eight seated at the tables of the dining room, the lounge and the terrace, two or three strolling on the terrace. Since 0.9.0 each guest has a [body of their own](villages.md#bodies-of-their-own) and wears the nobles' or their trade's [clothes](villages.md#their-clothes); the pianist, the waiters and the kitchen hands keep their looks;
+- about **ten guests**, nobles and well-off townsfolk in their best and a few ordinary folk: seven or eight seated at the tables of the dining room, the lounge and the terrace, two or three strolling on the terrace. Since 0.9.0 each guest has a [body of their own](village-people.md#bodies-of-their-own) and wears the nobles' or their trade's [clothes](village-people.md#their-clothes); the pianist, the waiters and the kitchen hands keep their looks;
 - a **pianist** at a Grand Piano in the dining room, playing the [Musician](trades/musician.md)'s tunes for the pleasure of it. The piano is the house's: it cannot be taken;
 - **waiters** going from the counter to the tables with the dish of the day;
 - **kitchen hands** at work upstairs about the chef.
@@ -413,7 +413,7 @@ Her **Ship Captain** stands on what is left of her deck. Right click him to see 
 - **Each delivery is paid at once**: 1 312 Belly for the whole list.
 - The woods of the Carpenter's hulls (Kuuigosu, Burning Tree, Adam) are not taken: the captain wants ordinary timber.
 - Her hold is empty and nothing guards her: there is nothing to salvage.
-- **Castaways** (since 0.8.0): two or three of her people wait on board. Right click one and he follows you, onto your boat too; bring him to any village for +10 reputation there. See [Lost villagers and castaways](villages.md#lost-villagers-and-castaways).
+- **Castaways** (since 0.8.0): two or three of her people wait on board. Right click one and he follows you, onto your boat too; bring him to any village for +10 reputation there. See [Lost villagers and castaways](village-reputation.md#lost-villagers-and-castaways).
 
 **When all of it is there she is whole again** before your eyes, masts, sails and all, and her captain thanks those who delivered, **each in proportion to what he brought**:
 

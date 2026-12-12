@@ -48,13 +48,13 @@ Since 0.6.0 Cruise also has a file per world, **`serverconfig/inocruise-server.t
 
 | Section | Setting | Default | What it does |
 |---|---|---|---|
-| `factions` | `civilianStart` | `true` | Every new player starts as a [civilian](villages.md#playing-a-civilian) and earns a side by what they do; the character creator offers no side. `false` gives the choice of a side back to the character creator. |
+| `factions` | `civilianStart` | `true` | Every new player starts as a [civilian](civilians-and-factions.md#playing-a-civilian) and earns a side by what they do; the character creator offers no side. `false` gives the choice of a side back to the character creator. |
 | `villages` | `spacing` | `24` | How many chunks apart [villages and towns](villages.md#finding-one) stand (12 to 100). Saved with the world when it is made: changing it later does nothing to that world. A world made before 0.6.0 keeps 34. |
 | `villages` | `townShare` | `33` | Of every hundred places, how many are [towns](towns.md) (0 to 100). Saved with the world when it is made, like `spacing`. A world made before 0.6.0 keeps 25. |
 
 ### `prosperity`
 
-How the villages [grow with their prosperity](villages.md#prosperity-a-village-grows) (since 0.7.0).
+How the villages [grow with their prosperity](village-growth.md#prosperity-a-village-grows) (since 0.7.0).
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -73,7 +73,7 @@ How the villages [grow with their prosperity](villages.md#prosperity-a-village-g
 
 ### `punishment`
 
-How [village killers are hunted](villages.md#village-killers-are-hunted) (since 0.7.0).
+How [village killers are hunted](village-crimes.md#village-killers-are-hunted) (since 0.7.0).
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -89,7 +89,7 @@ How [village killers are hunted](villages.md#village-killers-are-hunted) (since 
 
 ### `defence`
 
-How [a village defends itself](villages.md#a-village-defends-itself) (since 0.7.0).
+How [a village defends itself](village-crimes.md#a-village-defends-itself) (since 0.7.0).
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -100,7 +100,7 @@ How [a village defends itself](villages.md#a-village-defends-itself) (since 0.7.
 
 ### `revival`
 
-How [a dead village lives again](villages.md#a-dead-village-lives-again) (since 0.7.0).
+How [a dead village lives again](village-growth.md#a-dead-village-lives-again) (since 0.7.0).
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -154,7 +154,7 @@ One section for each of the [village events](village-events.md), with the same f
 
 ### Lost villagers
 
-`lostVillager`, for the [lost villagers](villages.md#lost-villagers-and-castaways) (since 0.8.0):
+`lostVillager`, for the [lost villagers](village-reputation.md#lost-villagers-and-castaways) (since 0.8.0):
 
 | Setting | Default | What it does |
 |---|---|---|
