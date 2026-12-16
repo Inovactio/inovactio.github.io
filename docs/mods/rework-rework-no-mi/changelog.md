@@ -4,7 +4,7 @@ Every Rework Rework no Mi release, newest first. The mod is for Minecraft 1.21.1
 
 ## 1.0.0 for Minecraft 1.21.1 { #v1-0-0 }
 
-<small>For Minecraft 1.21.1 (NeoForge)</small>
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-16 · [Download](https://www.curseforge.com/minecraft/mc-mods/rework-rework-no-mi/files/10359439)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>The first version: six of Mine Mine no Mi's Devil Fruits made again from scratch.</strong> Each one has every technique its

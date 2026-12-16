@@ -20,7 +20,7 @@ tags:
 | Version documented | **1.0.0** |
 | Mod id | `inorework` |
 | Minecraft | 1.21.1 (NeoForge) only |
-| Changelog | [changelog](changelog.md) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rework-rework-no-mi) · [1.0.0](https://www.curseforge.com/minecraft/mc-mods/rework-rework-no-mi/files/10359439) · [changelog](changelog.md) |
 
 ## The fruits in 1.0.0
 
