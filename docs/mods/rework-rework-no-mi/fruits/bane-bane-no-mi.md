@@ -408,7 +408,7 @@ The finisher: the user bounces round an enemy, then throws themselves into it wi
 - **Needs a chain of 5**: under it the slot is grey and the press says "Needs a bounce chain of 5". With no enemy in reach it says "No enemy in reach".
 - **The target**: the enemy the user looks at within 8 blocks, or else the nearest one they can see.
 - **The run**: the user hops three times round the target, a third of a turn each, every 0.2 s (only to spots the target can see, never behind a wall), then throws themselves into it.
-- **The blow**: 2.4 damage for each bounce of the chain, counted as the user presses (the press itself adds 1). Chain 5 gives 14.4, a full chain of 10 gives 24, a full awakened chain of 15 gives 36 (+18). The chain's damage tiers do not add to it. The target is knocked back.
+- **The blow**: 2.4 damage for each bounce of the chain (the tooltip writes it 6, on the base mod's scale), counted as the user presses (the press itself adds 1). Chain 5 gives 14.4, a full chain of 10 gives 24, a full awakened chain of 15 gives 36 (+18). The chain's damage tiers do not add to it. The target is knocked back.
 - **Splash**: the other enemies within 3 blocks of the target take half the blow.
 - **Awakened**: the user ricochets between up to three enemies (the first, then up to two more within 12 blocks, the nearest to the first), three hops round each, and each one takes the whole blow (no splash then).
 - A target that went more than 2 blocks out of the range, or behind a block, is missed.
