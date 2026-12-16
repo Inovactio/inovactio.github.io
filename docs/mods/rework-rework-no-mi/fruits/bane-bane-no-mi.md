@@ -524,7 +524,7 @@ Awakened. The ground around the user turns to springs: everyone on it bounces, t
 | Stat | Value |
 |---|---|
 | Cooldown | 60 s |
-| Duration | 20 s |
+| Duration | 20 s, or until pressed again |
 | Radius (blocks) | 14 |
 | Bounce height (blocks) | 3.5 |
 
@@ -532,7 +532,7 @@ Awakened. The ground around the user turns to springs: everyone on it bounces, t
 - **Everyone on it bounces**: a body standing on the field's ground is thrown up about 3.5 blocks, again and again, and keeps the speed of its bounces. The user bounces on their own springs, so every bounce there adds to their chain; anyone else gets the field's own springs, which go off once they leave the field.
 - **Shift held**: one lands and stays down. Riders, spectators and flying players are left alone.
 - **No fall damage** inside the field, Shift held or not.
-- The field lasts its 20 s and is never saved with the world. The cooldown starts when it ends.
+- **Pressed again**, the field ends at once: its springs vanish and everyone on it lands. Ended early or after its 20 s, it costs the full 60 s cooldown, from when it ends. It is never saved with the world.
 - It unlocks once the fruit is awakened.
 
 </div>
