@@ -16,6 +16,7 @@ SECTIONS = [
     ("mods/awaken-path/", "Awaken Path", "assets/icons/awaken-path.png"),
     ("mods/inofruits/", "InoFruits", "assets/icons/inofruits.png"),
     ("mods/missing-missing-no-mi/", "Missing Missing no Mi", "assets/icons/missing-missing-no-mi.png"),
+    ("mods/rework-rework-no-mi/", "Rework Rework no Mi", "assets/icons/rework-rework-no-mi.png"),
     ("mods/sky-island/", "Sky Island", "assets/icons/sky-island.png"),
     ("mods/cruise/", "Cruise Cruise no Mi", "assets/icons/cruise.png"),
     ("mods/impel-down/", "Impel Down", "assets/icons/impel-down.png"),

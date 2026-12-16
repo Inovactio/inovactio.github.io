@@ -6,7 +6,7 @@ hide:
 
 # Inovactio's Minecraft Mods
 
-Player wikis and developer documentation for Inovactio's Minecraft mods, all addons for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod). Each one needs Mine Mine no Mi and [AkumaLib](akumalib/index.md). They run on **Minecraft 1.20.1** with **Forge**; the ones marked "1.21.1 beta" also run on **Minecraft 1.21.1** with **NeoForge**.
+Player wikis and developer documentation for Inovactio's Minecraft mods, all addons for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod). Each one needs Mine Mine no Mi and [AkumaLib](akumalib/index.md). They run on **Minecraft 1.20.1** with **Forge**; the ones marked "1.21.1 beta" also run on **Minecraft 1.21.1** with **NeoForge**, and the ones marked "1.21.1" alone run on it only.
 
 !!! tip "New on 2026-12-10"
     Seven mods are in beta on Minecraft 1.21.1. Start a new world for them: [Moving to 1.21.1](moving-to-1.21.1.md). Everything else: [what's new](whats-new.md).
@@ -30,6 +30,14 @@ Player wikis and developer documentation for Inovactio's Minecraft mods, all add
     <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
 
     [:octicons-arrow-right-24: Read the wiki](mods/inofruits/index.md)
+
+-   ![](assets/icons/rework-rework-no-mi.png){ .card-icon } **[Rework Rework no Mi](mods/rework-rework-no-mi/index.md)**
+
+    The base mod's own Devil Fruits made again from scratch, each taking the place of the original.
+
+    <span class="mc-version">1.21.1</span>
+
+    [:octicons-arrow-right-24: Read the wiki](mods/rework-rework-no-mi/index.md)
 
 </div>
 
