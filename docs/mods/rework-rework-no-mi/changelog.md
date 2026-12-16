@@ -23,8 +23,9 @@ and <strong>AkumaLib 7.2.0</strong> for 1.21.1 or newer. Needed on both the clie
   World.</li>
 <li><a href="../fruits/bane-bane-no-mi/"><strong>Bane Bane no Mi</strong></a> (Paramecia): spring legs and arms for hops, rebounds, pinball blows and Spring Death Knock.
   Awakened, Spring Field turns the ground to springs.</li>
-<li><a href="../fruits/ushi-ushi-no-mi-model-giraffe/"><strong>Ushi Ushi no Mi, Model: Giraffe</strong></a> (Zoan): Kaku's square giraffe, his Rankyaku and his long neck. A friend can
-  ride the whole giraffe. Awakened: Bigan: Kiriman-Gyro.</li>
+<li><a href="../fruits/ushi-ushi-no-mi-model-giraffe/"><strong>Ushi Ushi no Mi, Model: Giraffe</strong></a> (Zoan): Kaku's square giraffe, his Rankyaku and his long neck. Rankyaku: Amane Dachi grows a
+  ring blade around him that slices everything in its way and drops all it cuts; after it, every Rankyaku rests 25 s.
+  A friend can ride the whole giraffe. Awakened: Bigan: Kiriman-Gyro.</li>
 <li><a href="../fruits/neko-neko-no-mi-model-leopard/"><strong>Neko Neko no Mi, Model: Leopard</strong></a> (Zoan): Lucci's Rokushiki in a leopard's body, up to Rokuogan. Awakened: Shugan.</li>
 </ul>
 <h2>How it works</h2>

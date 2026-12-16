@@ -264,7 +264,7 @@ Hybrid form only. It cannot start while a neck technique is under way.
 
 </div>
 
-- **In the mode**: every Rankyaku reaches **25 % further** (Rodan flies 50 blocks, Neji Hakujin 25 blocks, Amane Dachi's ring 8.75 blocks, Kiri Shigure's rain 7.5 blocks), Rodan and Neji Hakujin cut wider through blocks, and [Yontoryu: Gekirin](#gekirin) can be used.
+- **In the mode**: every Rankyaku reaches **25 % further** (Rodan flies 50 blocks, Neji Hakujin 25 blocks, Amane Dachi's ring 20 blocks, Kiri Shigure's rain 7.5 blocks), Rodan and Neji Hakujin cut wider through blocks, and [Yontoryu: Gekirin](#gekirin) can be used.
 - **The drawback**: the neck techniques are blocked (greyed) while the neck is drawn in, except Kirin Hodai, the way out.
 - The hybrid's own stats stay. A bucket of milk does not take the bonuses off.
 - The Pasta Machine shows as an effect while it lasts.
@@ -533,7 +533,7 @@ Press **while in the [Tekkai: Mushikaku](#tekkai-mushikaku) cube** (greyed outsi
 
 Two of the hybrid's Rankyaku in one slot. Switch between them with the base mod's ALT mode key (the slot's name and icon change): **Rodan** (default) and **Amane Dachi**.
 
-Hybrid form. **Unlocked once the user has learnt Rankyaku**; both modes share the Rankyaku cooldown.
+Hybrid form. **Unlocked once the user has learnt Rankyaku**; both modes share the Rankyaku cooldown: Rodan spends 14 s of it, Amane Dachi 25 s.
 
 ### Rodan { #rodan }
 
@@ -574,20 +574,20 @@ A kick of the hind legs sends an air blade straight along the crosshair, through
 
 ![](../abilities/rankyaku-amane-dachi.png){ .ability-icon }
 
-Spinning on one hand with the neck's swing, a ring blade all around the user: it hits every enemy within the ring, slices everything round the user in a band over the ground (the Tower of Justice cut through), and gashes the ground along the ring.
+Spinning on one hand with the neck's swing, a ring blade that grows all around the user for one second. It slices everything in its way in a band over the ground: trees, houses, hills (the Tower of Justice cut through). Each enemy in the band is hit once, when the ring reaches it: one who runs from it soon enough gets out. The ground is gashed along the last circle.
 
 | Stat | Value |
 |---|---|
-| Cooldown | 14 s (shared with every Rankyaku) |
+| Cooldown | 25 s, for every Rankyaku: the whole family waits 25 s after it |
+| Growth | 1 s, from the user out to the ring's edge |
 
 <div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
-| Damage | 20, to every enemy within the ring |
-| Ring | 7 blocks (8.75 in the Pasta Machine) |
-| Band sliced | 2 blocks high, from a block over the feet |
-| Most blocks sliced | 400 |
+| Damage | 20, once, to every enemy the ring reaches in its band |
+| Ring | 16 blocks (20 in the Pasta Machine) |
+| Band sliced | 4 blocks high, from a block over the feet |
 | Gash along the ring | 1 block wide |
 
 </div>
@@ -596,13 +596,14 @@ Spinning on one hand with the neck's swing, a ring blade all around the user: it
 
 | Stat | Value |
 |---|---|
-| Damage | <span class="awk-v">20 (+10)</span>, to every enemy within the ring |
-| Ring | <span class="awk-v">10 blocks</span> (12.5 in the Pasta Machine) |
-| Band sliced | <span class="awk-v">3 blocks high</span> |
-| Most blocks sliced | <span class="awk-v">900</span> |
+| Damage | <span class="awk-v">20 (+10)</span>, once, to every enemy the ring reaches in its band |
+| Ring | <span class="awk-v">24 blocks</span> (30 in the Pasta Machine) |
+| Band sliced | <span class="awk-v">6 blocks high</span> |
 | Gash along the ring | <span class="awk-v">3 blocks wide</span> |
 
 </div>
+
+- **Loot**: every block it slices drops its loot, gathered in full stacks where it fell. With block drops off (the `doTileDrops` rule), it cuts and drops nothing.
 
 - **Blocks**: both modes break blocks through the base mod's own rules: the ability griefing option, protected areas, and the core, foliage and ore blocks only. A block it could not break still stops a Rodan blade. The ground the user stands on is never cut.
 - An NPC uses Amane Dachi when two enemies or more stand within 7 blocks, Rodan otherwise.
