@@ -172,12 +172,13 @@ A **permanent** land writes its tiers in the world's saved ones (`LogiaTerrainTi
 
 ## The library's lands: blocks and biomes
 
-Two lands come with the library, for any logia that wants them (Missing's Ame Ame no Mi, #1691, and Pasa Pasa no Mi, #1690). They hold no fruit's logic: what a land does to bodies stays its ability's, read from `land().tier(body)`.
+Three lands come with the library, for any logia that wants them (Missing's Ame Ame no Mi, #1691, and Pasa Pasa no Mi, #1690; the scorched land, #1303, for a fire or magma logia). They hold no fruit's logic: what a land does to bodies stays its ability's, read from `land().tier(body)`.
 
 | Land | Biome (`AkumaBiomes`) | Blocks (`AkumaBlocks`) |
 |---|---|---|
 | Green candy | `akumalib:green_candy_land` | `hardened_syrup`, `dark_hardened_syrup` (clear, as honey), `liquid_syrup` (sunk into to half its height and waded through slowly, as powder snow; never flows; no swimming, drowning or suffocating; a body marked `AkumaEffects.LIQUID_SYRUP_SPARED`, which the land lays on its user and allies, wades at full speed), `crystal_sugar`, `candy_cane` (a pillar on three axes), `sugar_crystals`, `syrup_pad` (lies on water as a lily pad: what this land makes of another land's lily pads) |
 | Paper | `akumalib:paper_land` | `paper_block`, `written_paper`, `crumpled_paper`, `paper_stack`, `paper_sheets` (a carpet), `book_cover` |
+| Scorched | `akumalib:scorched_land` (ash-grey grass and leaves, a smoky orange sky, no rain, ash and embers in the air: the particle `AkumaParticles.SCORCHED_ASH`) | `charred_ground`, `ash`, `embers` (a faint light), `charred_log` (a pillar on three axes, for the trees); none of them burns. Its small flames are the library's `still_flame` (`StillFlames`, see [blocks](../utilities/blocks.md)), decor to the other lands |
 
 - The biomes are data files (`data/akumalib/worldgen/biome/`) with the plains' creatures and no features: no world generation places them, only an ability does. `AkumaBiomes.holder(level, key)` gives the holder for `biome()`.
 - Every paper block burns as planks do (`BurningBlock`): fire spreads over a paper land and burns it, permanent or not. A temporary land still comes back whole: `TemporaryBlocks` gives a burnt swapped block its old block back at the end, though the game's fire tells no event.

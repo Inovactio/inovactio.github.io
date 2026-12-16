@@ -32,6 +32,12 @@ One model is ready to draw from your own renderer, its layer registered and its 
 |---|---|---|
 | `DragonThirteenModel` | Dragon Number Thirteen of Punk Hazard, animated on its age with roar and strike weights, translucent for a phantom | [Dragon Number Thirteen](dragon-thirteen.md) |
 
+One goal is ready to extend:
+
+| Class | For | Page |
+|---|---|---|
+| `WalkOntoGoal` | a mob that walks onto one block after another, and waits and tries again when its way is shut | [Walking onto blocks](walking-onto-blocks.md) |
+
 ## Registering an entity
 
 Every entity your addon spawns needs four things. Forgetting one fails in a different way each time.

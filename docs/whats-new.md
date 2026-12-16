@@ -9,6 +9,15 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
+## 2026-12-16: AkumaLib 7.2.0 for 1.21.1 { #2026-12-16-akumalib }
+
+AkumaLib 7.2.0 is published for **Minecraft 1.21.1** only, as a release: the 1.21.1 line of AkumaLib is no longer a beta. Its network protocol is 28, so the server and every player update together. Every published addon keeps running on it. The 1.20.1 line stays on 7.1.0.
+
+[Changelog](akumalib/changelog.md#v7-2-0-1-21-1)
+
+- New pages: [Replaced fruits](akumalib/utilities/replaced-fruits.md), [Springs](akumalib/core-concepts/springs.md), [Features that avoid each other](akumalib/utilities/footprints.md), [Does a body get out?](akumalib/utilities/getting-out.md), [Test players](akumalib/utilities/test-players.md), [A matter on the bare skin](akumalib/utilities/bare-skin-matter.md), [Walking onto blocks](akumalib/entities/walking-onto-blocks.md), [How long a form is held](akumalib/entities/form-hold.md)
+- The developer pages brought up to 7.2.0, and [Getting started](akumalib/getting-started.md#on-1211-neoforge) depends on its 1.21.1 file
+
 ## 2026-12-10: the 1.21.1 betas { #2026-12-10-1-21-1 }
 
 Seven mods come to **Minecraft 1.21.1** with **NeoForge**, as betas, beside their 1.20.1 versions, with the same version numbers: AkumaLib 7.1.0, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0. They need NeoForge 21.1.208 or newer, Java 21, Mine Mine no Mi 1.21.1-0.11.0 or newer and AkumaLib 7.1.0 for 1.21.1. A 1.20.1 world is not converted: start a new world. Awaken Awaken no Mi stays on 1.20.1, Cruise Cruise no Mi is on 1.20.1 only for now, and 1.20.1 stays maintained.

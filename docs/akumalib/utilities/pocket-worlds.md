@@ -69,7 +69,7 @@ WorldMending.watch(MY_WORLD, "mymod_world_mending", 600, (level, pos) -> MyGener
 - A shulker box taken away falls as an item, what it held inside, as when it is broken (#975). A chest, a barrel or a furnace spill what they hold by themselves, as vanilla does.
 - `WorldMending.waiting(level)` says how many places still wait.
 
-It hears every change through [`BlockWrites`](blocks.md#blockwrites), and takes the dimension's watcher: a mended dimension cannot have another one.
+It hears every change through [`BlockWrites`](blocks.md#blockwrites). Since 7.2.0 (#904) a mended dimension keeps other watchers beside it: a prison in it hears its cells opened.
 
 A dimension of several places that each live their own life - towers, arenas - is cut into [zones](mending-zones.md): each has its own clock and waits while a player is inside.
 

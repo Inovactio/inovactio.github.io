@@ -100,18 +100,47 @@ The place becomes a **pile**, this group on top:
 
 `cover` is refused for a block entity, a gap, a place the group holds already, and a body standing in a place that held no block for it (a body on mud or a slab is set on top of the new block). `TemporaryBlocks.release(level, pos)` gives a place up, pile and all: call it after a block set **for good** over a temporary one, which then stays.
 
+## `StillFlames`
+
+*Since 7.1.0.* Flames a power leaves on the ground for a while: a cross, a ring, the trail of a blow. They are
+`akumalib:still_flame` blocks: they burn what stands in them as fire does, and nothing else.
+
+```java
+List<BlockPos> places = new ArrayList<>();
+for (BlockPos near : ring) {
+    StillFlames.onFloor(level, near, 2).ifPresent(places::add);
+}
+TemporaryBlocks.Group flames = StillFlames.light(user, places, 160);
+// to put them out early
+flames.remove();
+```
+
+- **never spread, never burn a block, never age**: no block round them is lit, none is eaten, and no portal is lit by one;
+- **spare their owner**: the body that lit a flame walks through it unhurt (`StillFlames.owner(level, pos)` tells who);
+- **never stay**: each call is one [`TemporaryBlocks`](#temporaryblocks) group, so the flames go out after their time,
+  and before that with everything a group comes down by (the owner's death or leaving, the chunk unloading, the server stopping);
+- **into air and plants only**, whatever the griefing setting (`StillFlames.RULE`: a flame takes nothing and leaves nothing);
+  protected areas still refuse it, and a solid floor must hold it. A place where somebody stands is lit too: a flame shuts nobody in.
+  `light(owner, places, ticks, rule)` takes another rule;
+- `onFloor(level, near, reach)` gives the flame's place nearest to `near` within `reach` blocks up or down, so a ring follows a slope.
+
+A still flame set any other way (a command, a structure) burns until it is put out.
+
 ## `BlockWrites`
 
 *Since 4.6.0.* A mod watches a dimension and is told of every block that changes there, whoever changed it: a hand, a blast, a command, a creature, an ability of any mod.
 
 ```java
 // once, at mod construction
-BlockWrites.watch(MY_WORLD, (level, pos, before, now) -> changed.add(pos));
+BlockWrites.Watcher mine = (level, pos, before, now) -> changed.add(pos);
+BlockWrites.watch(MY_WORLD, mine);
+// and to stop: BlockWrites.unwatch(MY_WORLD, mine);
 ```
 
 Forge has no event for a block written without a neighbour update, and the base mod only knows the blocks its own abilities write. Here the word comes from the place where every change of a block in a loaded chunk ends, on the server, once the change is made.
 
-- One watcher a dimension: the last one set.
+- *Since 7.2.0 (#904):* a dimension has as many watchers as mods ask for, each told of every change in the order they asked: a [mended world](pocket-worlds.md#worldmending-a-world-that-comes-back-as-it-was) and a prison in it that frees whoever's cell is opened. Before, a dimension had one watcher, the last one set, and the mending held it.
+- A watcher given twice is told once. `unwatch(dimension, watcher)` stops it; the others go on.
 - A dimension nobody watches costs one look in an empty map per write.
 
 !!! warning "Note the place, act later"

@@ -51,6 +51,30 @@ Every tick, for a player with both equipped, when one is cooling down and the ot
 GatedUnlocks.recheck(player -> MyHelper.hasFruit(player), MyTechniqueAbility.INSTANCE);
 ```
 
+## `SixPowersTechniques`
+
+*Since 7.2.0 (#1301).* A fruit's own versions of the Six Powers: a Zoan's technique made out of a Rokushiki one with the animal body. It comes with the fruit only to a user who has learnt the Rokushiki technique it is built on (learnt from an instructor, see [taught arts](taught-arts.md)), goes when either is lost, and shares that technique's cooldown:
+
+```java
+// the variant's core
+new AbilityCore.Builder<>(id, name, AbilityCategory.DEVIL_FRUITS, MyVariantAbility::new)
+        .setUnlockCheck(SixPowersTechniques.afterSixPowers(MyFruit::hasFruit, ShiganAbility.INSTANCE))
+// one family per Rokushiki technique of the kit: the variants made from it, and itself
+public static final CooldownFamily SHIGAN = CooldownFamily.of(MyVariantAbility.INSTANCE, ShiganAbility.INSTANCE);
+// in the variant's constructor
+this.addCanUseCheck(MyEvents.SHIGAN::free);
+this.addCanUseCheck(SixPowersTechniques.knowsSixPowers(ShiganAbility.INSTANCE));
+// at its cast, with the cooldown it starts
+MyEvents.SHIGAN.spend(entity, this, cooldown);
+// once, at mod construction
+SixPowersTechniques.recheck(MyFruit::hasFruit, MyVariantAbility.INSTANCE);
+```
+
+- `afterSixPowers(hasFruit, base)` (or `(hasFruit, first, second)` for a technique built on two) is the unlock check: the fruit, and the base technique unlocked. The base mod gives the variant when it passes and takes back what it gave when it no longer does.
+- `recheck` asks it again every 100 ticks (`GatedUnlocks`), for the fruit's users and for whoever still holds a variant: learning the base technique gives the variant within 5 s, losing the fruit or the base technique takes it.
+- `knowsSixPowers(base)` is for NPCs: the base mod hands a fruit's NPC every technique of the fruit, so the variant is used only by an NPC that knows the base technique (drawn by the captains' and notorious NPCs' Rokushiki draw, or given by its kit).
+- The family (`CooldownFamily`) is the kit's: `free` refuses the variant while the base technique or another variant runs or cools down, `spend` puts the others on cooldown at the cast, and `SharedCooldowns` copies a player's running cooldown to the others every tick. An NPC has `free` and `spend` only.
+
 ## `FruitInjectionHelper`
 
 *Deprecated since 7.1.0, to go in a major version: no addon uses it.*
@@ -75,6 +99,32 @@ thunder, no fire, no harm, and no block changed. The game's own visual bolt (`se
 lightning rod under it and scraped the copper it fell on, past any protected area; `LightningBoltVisualMixin` holds
 both back for every visual bolt. For a technique that strikes with its own damage and wants the bolt drawn over it.
 Returns false when no bolt could be made.
+
+## `GuardBreaks`
+
+The base mod has no guard break: in `GuardAbility.onHurtEvent` a "break" only means one hit is not reduced, and the
+guard keeps running. `GuardBreaks.breakGuard(breaker, target, lockTicks)` (server side) breaks it for a blow that must:
+
+- a running `GuardAbility` (Tekkai, Soap Defense, ...) is stopped, and every guard ability the target holds is locked
+  for `lockTicks` (`AbilityHelper.disableAbilities`), on players and NPCs alike;
+- a player's raised vanilla shield goes on vanilla's own shield cooldown (5 s, as an axe does).
+
+```java
+// Before the hit: a guard only reduces a blow while it runs, so the blow then lands whole.
+boolean broke = GuardBreaks.breakGuard(user, target, 80);   // 4 s
+this.dealDamageComponent.hurtTarget(user, target, DAMAGE);
+```
+
+It returns whether a guard was broken; a target that was not guarding is untouched. Each break posts a
+`GuardBreakEvent` (`com.inovactio.akumalib.api.events.combat`, not cancellable) with the target, the breaker (may be
+null) and the lock time, for a kit that reacts to it.
+
+- Only `GuardAbility` guards: the base mod's Guard Point forms and Sables Guard are other classes, left alone.
+- A guard whose break limit is 0 (Tekkai's heavy guard, every simple `GuardValue`) is broken too: that limit resists
+  being out-damaged, and this interrupts rather than out-damages.
+- The guard is detected silently: the base mod's `isGuardBlocking` and `isShieldBlocking` play the guard sound.
+- A second break while the lock still has more than half its time left does not lengthen it (#341).
+- No reach and no damage: the size of the user plays no part.
 
 ## Small helpers moved from Missing Missing no Mi (4.4.0)
 

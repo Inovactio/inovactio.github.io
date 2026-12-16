@@ -497,6 +497,7 @@ nav:
           - Awakening abilities: akumalib/core-concepts/awakenings.md
           - Held inputs: akumalib/core-concepts/held-inputs.md
           - Double jumps: akumalib/core-concepts/double-jumps.md
+          - Springs: akumalib/core-concepts/springs.md
           - The civilian faction: akumalib/core-concepts/civilian-faction.md
       - Size system:
           - akumalib/size/index.md
@@ -522,10 +523,13 @@ nav:
           - Devil Fruits on NPCs: akumalib/utilities/npc-fruits.md
           - SMILEs: akumalib/utilities/smiles.md
           - Second fruits: akumalib/utilities/second-fruits.md
+          - Replaced fruits: akumalib/utilities/replaced-fruits.md
           - Taught arts: akumalib/utilities/taught-arts.md
           - Form transformations: akumalib/utilities/morph-transitions.md
           - Races by data pack: akumalib/utilities/races-by-datapack.md
           - Prisons: akumalib/utilities/prisons.md
+          - "Does a body get out?": akumalib/utilities/getting-out.md
+          - Test players: akumalib/utilities/test-players.md
       - Ability base classes:
           - akumalib/ability-base-classes/index.md
           - Zones: akumalib/ability-base-classes/zones.md
@@ -578,6 +582,8 @@ nav:
           - Torn ground: akumalib/entities/torn-ground.md
           - NPC looks: akumalib/entities/npc-looks.md
           - NPC clothes: akumalib/entities/npc-armour.md
+          - Walking onto blocks: akumalib/entities/walking-onto-blocks.md
+          - How long a form is held: akumalib/entities/form-hold.md
           - NPC names: akumalib/entities/npc-names.md
           - Dragon Number Thirteen: akumalib/entities/dragon-thirteen.md
       - Professions:
@@ -593,6 +599,7 @@ nav:
       - The world:
           - akumalib/worldgen/index.md
           - Cell grids: akumalib/utilities/cells.md
+          - Features that avoid each other: akumalib/utilities/footprints.md
           - Asking the overworld: akumalib/utilities/overworld-lookup.md
           - Dimension travel: akumalib/utilities/dimension-travel.md
           - Pocket worlds: akumalib/utilities/pocket-worlds.md
@@ -609,6 +616,7 @@ nav:
           - Lines: akumalib/utilities/lines.md
           - Shared particles: akumalib/utilities/particles.md
           - Form tints: akumalib/utilities/form-tints.md
+          - A matter on the bare skin: akumalib/utilities/bare-skin-matter.md
           - Tooltips: akumalib/utilities/tooltips.md
           - Screens: akumalib/utilities/screens.md
       - Fixes to the base mod: akumalib/utilities/base-mod-fixes.md

@@ -30,7 +30,7 @@ Each mod keeps its version number on 1.21.1: Missing Missing no Mi 9.1.0 for 1.2
 
 | Mod | 1.20.1 (Forge) | 1.21.1 (NeoForge), beta |
 |---|---|---|
-| [AkumaLib](akumalib/index.md) | 7.1.0: `akumalib-7.1.0.jar` | 7.1.0: `akumalib-1.21.1-7.1.0.jar` |
+| [AkumaLib](akumalib/index.md) | 7.1.0: `akumalib-7.1.0.jar` | 7.2.0: `akumalib-1.21.1-7.2.0.jar` (a release, no longer a beta) |
 | [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.0: `inomissing-9.1.0.jar` | 9.1.0: `inomissing-1.21.1-9.1.0.jar` |
 | [Race Race no Mi](mods/race-race-no-mi/index.md) | 1.0.0: `racenomi-1.0.0.jar` | 1.0.0: `racenomi-1.21.1-1.0.0.jar` |
 | [Sky Island](mods/sky-island/index.md) | 1.1.0: `inosky-1.1.0.jar` | 1.1.0: `inosky-1.21.1-1.1.0.jar` |
@@ -58,7 +58,7 @@ What each mod needs:
 
 | Mod | On 1.20.1 | On 1.21.1 |
 |---|---|---|
-| AkumaLib 7.1.0 | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.0 or newer; JEI, EMI and Curios optional |
+| AkumaLib (7.1.0 on 1.20.1, 7.2.0 on 1.21.1) | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.0 or newer; JEI, EMI and Curios optional |
 | Missing Missing no Mi 9.1.0 | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.1.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 0.11.x; Curios optional |
 | Race Race no Mi 1.0.0 | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | AkumaLib 7.1.0 for 1.21.1 or newer; Sky Island, Impel Down and Missing Missing no Mi optional (their 1.21.1 files); Cruise is not on 1.21.1 |
 | Sky Island 1.1.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional; no Valkyrien Skies |
@@ -207,10 +207,10 @@ A datapack written for the 1.20.1 versions needs a few changes on 1.21.1:
 
 ## Addon developers { #addon-developers }
 
-An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.1.0 for 1.21.1. In short:
+An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.2.0 for 1.21.1 (7.1.0 is enough for an addon that needs nothing newer). In short:
 
 - **Build**: ModDevGradle (`net.neoforged.moddev`) instead of ForgeGradle, NeoForge 21.1.208, Java 21. NeoForge runs on Mojang's names: no `fg.deobf`, no reobfuscation, no refmap.
-- **Versions**: the maven version of each jar carries Minecraft's version (`com.inovactio:akumalib:1.21.1-7.1.0`, `maven.modrinth:mine-mine-no-mi:1.21.1-0.11.0`), while the game sees the mod version (`7.1.0`, `0.11.0`). A version range in your mod file uses the mod version: `[7.1.0,)` for AkumaLib.
+- **Versions**: the maven version of each jar carries Minecraft's version (`com.inovactio:akumalib:1.21.1-7.2.0`, `maven.modrinth:mine-mine-no-mi:1.21.1-0.11.0`), while the game sees the mod version (`7.2.0`, `0.11.0`). A version range in your mod file uses the mod version: `[7.1.0,)` for AkumaLib.
 - **Mod file**: `META-INF/neoforge.mods.toml` instead of `mods.toml`, with `type="required"` instead of `mandatory = true`. Your mod's constructor receives the mod event bus and its container: `MyMod(IEventBus modEventBus, ModContainer container)`.
 - **API**: what Minecraft 1.21 and NeoForge changed shows in your code: attributes and effects are `Holder<Attribute>` and `Holder<MobEffect>`, entity data lives in data attachments instead of capabilities (AkumaLib's own, such as `akumalib:form_tint`, `akumalib:traits` or `akumalib:player_stores`, are attachments), and packets are NeoForge's native payloads.
 - **A blow on a player, as struck**: on 1.21 the game scales a blow on a player by the difficulty before `LivingIncomingDamageEvent`, and does not post it at all in Peaceful or on a creative player. AkumaLib posts `com.inovactio.akumalib.api.events.combat.LivingAttackEvent` back, at the head of `Player.hurt`, server side, with the blow as struck: listen to it when a blow's own amount on a player matters.

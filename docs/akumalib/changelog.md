@@ -1,6 +1,89 @@
 # Changelog
 
-Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). Up to 7.1.0, the 1.21.1 files kept the version number of the 1.20.1 version they were ported from; 7.2.0 is published for 1.21.1 only. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+
+## 7.2.0 for Minecraft 1.21.1 { #v7-2-0-1-21-1 }
+
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-16 · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/10358713)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Recreated fruits, springs, a scorched land and stronger NPC masters.</strong> An addon can now remake one of Mine Mine no
+Mi's fruits as a fruit of its own: AkumaLib hides the original everywhere and turns it into the new one, and a server
+keeps any original it prefers. Art teachers come through the base mod's trainers, a rare master knows Rokuogan, a
+Zoan NPC awakens its forms, and a few crashes are gone. Every published addon keeps running on it.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong> and <strong>Mine Mine no Mi 1.21.1-0.11.0</strong> or
+newer. JEI, EMI and Curios are optional. Install it on the client and on the server.</p>
+<p>⚠️ <strong>The network protocol is now 28</strong>: a 7.1.0 game cannot join a 7.2.0 server, nor the other way round. Update the
+server and every player together.</p>
+<p>⚠️ <strong>The published addons for 1.21.1</strong> (Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel
+Down 0.2.0, InoFruits 4.0.1, Awaken Path 2.4.0) run on it as they are.</p>
+<hr />
+<h2>New</h2>
+<ul>
+<li><strong>Recreated fruits</strong>: an addon can remake one of the base mod's fruits as a fruit of its own. The original is then
+  taken out of the fruit boxes, the chests, the creative tab, JEI and EMI, the NPCs' draws, the <code>/fruits</code> register and
+  the commands, and the new fruit takes its place. A player who ate the original gets the new one at login with its
+  techniques; an original fruit in an inventory, a chest or on the ground turns into the new one; One Fruit per World
+  follows; a failed SMILE of that Zoan keeps its form. A server can keep any original instead (see below).</li>
+<li><strong>Art teachers come with the base mod's trainers</strong>: the trainer spawner brings a teacher of a taught art (Rokushiki,
+  Fish-Man Karate) one time in two, with the base mod's own timer, chance and limit. A teacher no longer appears in
+  water, and a player deep underground no longer gets a new teacher at every visit.</li>
+<li><strong>Rokuogan, the master's technique</strong>: a captain or notorious NPC that knows all the Rokushiki it can learn has a
+  chance to know Rokuogan too (about 1 captain in 100, 1 notorious NPC in 25).</li>
+<li><strong>Zoan NPCs awaken</strong>: an NPC whose Zoan fruit is awakened takes its awakened forms as a player does, body, stats and
+  smoke. The awakening smoke follows a body that lowers its pose.</li>
+<li><strong>A Zoan NPC lets go of a target that runs away</strong>: past 64 blocks, it drops the form it held for the fight.</li>
+<li><strong>New pieces for the addons' techniques</strong>, seen in game once an addon uses them: a scorched land (charred ground,
+  ash, glowing embers, charred trees, a smoky orange sky, ash falling in the air), a flame left on the ground that
+  never spreads and spares its owner, springs that bounce a body off floors, walls and ceilings, and guard breaks that
+  stop a raised guard (Tekkai and the like) and put a raised shield on its cooldown, as an axe does.</li>
+<li><strong>Base mod women</strong> now wear every women's haircut, long hair down the back about two times in three.</li>
+<li><strong>NPCs can wear a piece in any Curios slot</strong>: a marine with a cigar shows it.</li>
+</ul>
+<h2>Changed</h2>
+<ul>
+<li><strong>Profession XP boosts</strong> now count on small gains: +10 % on 3 XP gives the extra point three times in ten, instead of
+  never.</li>
+<li><strong>Impel Down's jailers, prisoners and chiefs</strong>, and any NPC given the Rokushiki, wait the slower NPC cooldowns of the
+  Six Powers, as captains already did.</li>
+<li><strong>A full form drawn as a hybrid</strong> (a beast-man on a whole model) counts as a man's size for damage and reach.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>A server crash</strong> when a mob died while a fruit was hidden.</li>
+<li><strong>The Marines' prison</strong>: a world border far from the prison no longer kills its prisoners in their cells.</li>
+<li><strong>Size on other screens</strong>: an NPC's full form is drawn at its real size on every player's screen, not a man's size.</li>
+<li><strong>A sleeping NPC singer</strong> (Uta Uta no Mi) is no longer taken away by its spawn post while its listener dreams.</li>
+<li><strong>Ope Ope's Mes</strong> spares the holder of a straw doll made by a recreated fruit, as it spares the base one's.</li>
+</ul>
+<h2>For server operators</h2>
+<ul>
+<li><strong><code>akumalib-server.toml</code></strong>:</li>
+<li><code>replacedFruits.keptFruits</code>: a list of fruit ids. When an addon recreates a fruit, the recreated one is used by
+    default; put the original's id here (for example <code>"mineminenomi:kame_kame_no_mi"</code>) to keep the original instead,
+    and the recreated fruit is then the one hidden and converted. Read when the server starts.</li>
+<li><code>npcRokuoganChance</code> (default 20, in %): the chance that a master NPC knows Rokuogan. <code>0</code> turns it off.</li>
+</ul>
+<h2>For addon makers</h2>
+<ul>
+<li><strong>Recreated fruits</strong>: <code>FruitReplacements</code> (<code>declare</code>, <code>replacedBy</code>, <code>is</code>, <code>live</code>, <code>isHidden</code>, <code>convert</code>,
+  <code>declareItem</code> / <code>standsFor</code> for an item the base mod checks by name).</li>
+<li><strong>Bodies and forms</strong>: <code>RecolouredSkins.onBareSkin</code> (a matter on the bare skin only) and <code>RecolouredSkins.painted</code> (a
+  whole skin painted over), first-person Haki on a grafted arm, the base mod's coats on a broad chest,
+  <code>FormSizes.asMan</code>, <code>AutoAwakenedForms.raiseReach</code>, <code>AwakenSmoke.drop</code>, <code>FormHold.foe(mob, last, blocks)</code>.</li>
+<li><strong>Techniques</strong>: <code>Springs</code> and <code>SpringBounceEvent</code>, <code>GuardBreaks.breakGuard</code> and <code>GuardBreakEvent</code>,
+  <code>SixPowersTechniques</code> (a fruit's own versions of the Six Powers), <code>SolidPanelEntity</code> and new <code>WallAbility</code> hooks
+  (life, cooldown, ALT mode, animation), <code>StillFlames</code>, <code>AkumaUseChecks.ON_GROUND</code>.</li>
+<li><strong>World</strong>: <code>AkumaFootprints</code> (worldgen features of several addons avoid each other), <code>BlockWrites</code> takes several
+  watchers, <code>AkumaRoom.getsOut</code>, <code>WalkOntoGoal</code>, <code>SpawnPost.hold</code>, <code>NpcCurios</code>.</li>
+<li><strong>Traits</strong>: <code>AkumaTraits.share</code> and <code>Trait.moment</code> (a stat that counts only at a moment, with its own period).</li>
+<li><strong>Tests</strong>: public <code>TestPlayers</code> for an addon's game tests. <strong>Other</strong>: <code>AkumaAmounts.roundByChance</code>.</li>
+<li><strong>Art teachers</strong>: <code>ArtTeachers.visit(type, where)</code>; the four-argument <code>visit</code> is deprecated (its chance and radius
+  are no longer read), and <code>ArtTeachers.visitNow</code>, which no published addon used, is removed with the teachers' own
+  loop.</li>
+</ul>
+<p>An addon that uses any of the new pieces declares <code>versionRange = "[7.2.0,)"</code>. Leave the top of the range open.</p>
+</div>
 
 ## 7.1.0 for Minecraft 1.21.1: beta { #v7-1-0-1-21-1 }
 

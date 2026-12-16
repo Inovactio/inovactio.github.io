@@ -32,6 +32,7 @@ AkumaTraits.has(entity, id);                                        // both side
 | `nativeTo` | Races or sub-races that have it in their blood: never grafted on them. A race no mod registers is never met, so an addon may name another's. |
 | `shown` | A passive ability unlocked while the trait is held, kept through the base mod's checks at login and respawn. |
 | `tier` | 1 to 3, for the grafting ability to read. |
+| `moment` | A stat that counts only at a moment: `amount` x `strength` x `when(entity)` (0: not now, 1 whole, more for more). Put every 10 ticks as a transient modifier on a server body that holds the trait, taken off with the trait (`remove`, `clear`, a death that loses it). A fifth argument sets another period in ticks: 1 for a moment the bearer makes (crouching), so it comes at once. |
 
 Refusals: `UNKNOWN` (no such trait), `ALREADY`, `EXCLUDED`, `NATIVE`. A refusal changes nothing.
 
@@ -48,6 +49,21 @@ Server config, `[traits]`:
 
 `AkumaTraits.strength(entity)` is what every number is multiplied by (1 while stable); what a trait does beyond stats (a
 heal, an immunity) reads it too. `excess(entity)` is the count over.
+
+## A race's passive on a grafted body
+
+`AkumaTraits.share(entity, isNative, id)` is how much of a race's passive a body has: 1 when `isNative` holds (the
+race's own blood), `strength(entity)` on a body grafted with the trait `id`, 0 on anyone else. What a trait does beyond
+its stats (a heal, a damage cut, a bleed chance) is multiplied by it. A trait no race carries passes `e -> false`.
+
+```java
+float share = AkumaTraits.share(user, e -> isOni(e), ONI_TRAIT);
+if (share > 0.0F) event.setNewDamage(event.getNewDamage() * (1.0F + BONUS * share));
+
+// a stat only bare-handed, only in the sea, growing with the altitude
+AkumaTraits.register(AkumaTraits.Trait.of(ray).moment(Attributes.ATTACK_DAMAGE, 2.0D,
+        AttributeModifier.Operation.ADD_VALUE, e -> e.getMainHandItem().isEmpty() ? 1.0D : 0.0D));
+```
 
 ## Saved and seen
 

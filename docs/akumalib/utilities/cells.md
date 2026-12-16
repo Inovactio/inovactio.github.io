@@ -53,6 +53,8 @@ double strength = ISLANDS.mask(worldSeed, x, z, (cx, cz) -> isOcean(cx, cz));
 
 The grid applies it consistently, so a rejected cell is absent from `mask`, `featureAt` and the placement alike, and the several readers stay in agreement.
 
+To keep a feature clear of other addons' features, put the check in the filter: see [Features that avoid each other](footprints.md).
+
 ⚠️ **A filter must be a pure function of the position**, and give the same answer for the whole life of a world. One that consults something mutable — a loaded chunk, a config reloaded at runtime — makes the grid disagree with itself between two readers, which is the one failure this class exists to prevent.
 
 ## The nine-cell scan

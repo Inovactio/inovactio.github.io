@@ -54,6 +54,8 @@ The check is asked on the client, every frame the bar is drawn. It must answer f
 
 A gate combined with `.and(...)` or `.or(...)` is a new check and is not greyed by itself: hand the combined check to `GreyedSlots.unless`.
 
+**Feet on the ground** needs no check of its own: `AkumaUseChecks.ON_GROUND` asks the game's `onGround()` (the bed of a lake passes, swimming does not) and says AkumaLib's "You must be on the ground" message.
+
 **The grey instead of the message** (*since 6.7.0*): `GreyedSlots.silentlyUnless(this, check)` adds `check` as a use check of its own, asked before the technique's others, and greys the slot while it refuses. A press then fails in silence, for a failed press's cooldown. The check fails with a null message; do not also add it with `addCanUseCheck`.
 
 ```java

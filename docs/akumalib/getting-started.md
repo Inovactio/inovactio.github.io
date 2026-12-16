@@ -2,7 +2,7 @@
 
 This page takes an empty Forge 1.20.1 mod to a registered ability built on AkumaLib. It assumes you already have a working Forge MDK project.
 
-For the **1.21.1 line** (NeoForge, beta), step 1 has [its own section](#on-1211-neoforge) and step 3 a note on the mod constructor. The rest of the page is the same on both lines, apart from what Minecraft 1.21 and NeoForge changed: see [Moving to 1.21.1](../moving-to-1.21.1.md#addon-developers).
+For the **1.21.1 line** (NeoForge), step 1 has [its own section](#on-1211-neoforge) and step 3 a note on the mod constructor. The rest of the page is the same on both lines, apart from what Minecraft 1.21 and NeoForge changed: see [Moving to 1.21.1](../moving-to-1.21.1.md#addon-developers).
 
 ## 1. Add the dependencies
 
@@ -59,7 +59,7 @@ Then declare AkumaLib as a required dependency, so Forge shows its missing-mod s
 
 The 1.21.1 line is a NeoForge 1.21.1 project built with **ModDevGradle** (`net.neoforged.moddev`), NeoForge **21.1.208** or later and Java **21**. NeoForge runs on Mojang's names: there is no `fg.deobf`, no reobfuscation and no refmap.
 
-The jars of the 1.21.1 line carry Minecraft's version in their **maven version**: AkumaLib is `1.21.1-7.1.0` (`akumalib-1.21.1-7.1.0.jar`) and the base mod `1.21.1-0.11.0`. The game itself sees the **mod version**, without the prefix: `7.1.0` and `0.11.0`. That is the one a version range uses.
+The jars of the 1.21.1 line carry Minecraft's version in their **maven version**: AkumaLib is `1.21.1-7.2.0` (`akumalib-1.21.1-7.2.0.jar`) and the base mod `1.21.1-0.11.0`. The game itself sees the **mod version**, without the prefix: `7.2.0` and `0.11.0`. That is the one a version range uses.
 
 ```groovy title="build.gradle"
 plugins {
@@ -72,8 +72,8 @@ neoForge {
 
 dependencies {
     implementation "maven.modrinth:mine-mine-no-mi:1.21.1-0.11.0"
-    // AkumaLib 7.1.0 for 1.21.1: the file id of its 1.21.1 file on CurseForge
-    implementation "curse.maven:akumalib-1678152:<file id>"
+    // AkumaLib 7.2.0 for 1.21.1 on CurseForge: project 1678152, file 10358713
+    implementation "curse.maven:akumalib-1678152:10358713"
 }
 ```
 
@@ -85,7 +85,7 @@ The dependency is declared in `neoforge.mods.toml`, with `type` instead of `mand
 [[dependencies.yourmodid]]
     modId = "akumalib"
     type = "required"
-    versionRange = "[7.1.0,)"
+    versionRange = "[7.2.0,)"
     ordering = "AFTER"
     side = "BOTH"
 
@@ -98,7 +98,7 @@ The dependency is declared in `neoforge.mods.toml`, with `type` instead of `mand
 ```
 
 !!! warning "The mod version, not the maven version"
-    A version range is compared with the mod version the game sees: write `[7.1.0,)`, not `[1.21.1-7.1.0,)`.
+    A version range is compared with the mod version the game sees: write `[7.2.0,)`, not `[1.21.1-7.2.0,)`.
 
 ## 2. Create your registry
 

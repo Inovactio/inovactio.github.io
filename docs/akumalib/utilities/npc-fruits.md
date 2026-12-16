@@ -139,7 +139,8 @@ From code: `FruitUserWater.holdsFruit(mob)`, `FruitUserWater.dryGround(mob)`, `F
 
 - The techniques are the base mod's, with its AI wrappers: a captain draws from Soru, Shigan, Tekkai (7 each), Rankyaku (4, below 90 % health) and Kami-e (1); a notorious NPC from Soru, Shigan, Tekkai (5 each), Rankyaku, Geppo and Kami-e (4 each).
 - Kept after a reload: the ids drawn are in the NPC's persistent data (`NpcRokushiki.KEY`). The base mod draws again at a reload (a captain through `NpcStyles`, with `fixSaveLoad` on; a notorious NPC in its constructor): the saved ones are given back instead.
-- Only `CaptainEntity` and `NotoriousEntity` themselves: named bosses (Higuma, Morgan, Kuro, Jango, Sham, Buchi, Gin, Pearl, Don Krieg, Alvida, Cabaji, Miss Valentine, Mr. 0, 1, 3, 5) keep their kit and cooldowns, as do players and an addon's subclasses.
+- Only `CaptainEntity` and `NotoriousEntity` themselves: named bosses (Higuma, Morgan, Kuro, Jango, Sham, Buchi, Gin, Pearl, Don Krieg, Alvida, Cabaji, Miss Valentine, Mr. 0, 1, 3, 5) keep their kit and cooldowns, as do players.
+- The longer cooldowns also apply to any other NPC given the draw (`NpcRokushiki.giveCaptain` / `giveNotorious`): an addon's jailers, prisoners and chiefs, say.
 
 From code: `NpcRokushiki.known(npc)`, `NpcRokushiki.cooldown(entity, ability, cooldown)`.
 
