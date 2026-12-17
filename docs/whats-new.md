@@ -9,6 +9,14 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
+## 2026-12-16: Rework Rework no Mi 1.0.0 { #2026-12-16-rework }
+
+A new mod, for **Minecraft 1.21.1** only: **[Rework Rework no Mi](mods/rework-rework-no-mi/index.md)** makes six of Mine Mine no Mi's own Devil Fruits again from scratch, each taking the place of the original. It needs AkumaLib 7.2.0 for 1.21.1 or newer.
+
+[Changelog](mods/rework-rework-no-mi/changelog.md#v1-0-0)
+
+- A page for each fruit: [Bane Bane no Mi](mods/rework-rework-no-mi/fruits/bane-bane-no-mi.md), [Mera Mera no Mi](mods/rework-rework-no-mi/fruits/mera-mera-no-mi.md), [Wara Wara no Mi](mods/rework-rework-no-mi/fruits/wara-wara-no-mi.md), [Bari Bari no Mi](mods/rework-rework-no-mi/fruits/bari-bari-no-mi.md), [Ushi Ushi no Mi, Model: Giraffe](mods/rework-rework-no-mi/fruits/ushi-ushi-no-mi-model-giraffe.md), [Neko Neko no Mi, Model: Leopard](mods/rework-rework-no-mi/fruits/neko-neko-no-mi-model-leopard.md)
+
 ## 2026-12-16: AkumaLib 7.2.0 for 1.21.1 { #2026-12-16-akumalib }
 
 AkumaLib 7.2.0 is published for **Minecraft 1.21.1** only, as a release: the 1.21.1 line of AkumaLib is no longer a beta. Its network protocol is 28, so the server and every player update together. Every published addon keeps running on it. The 1.20.1 line stays on 7.1.0.
