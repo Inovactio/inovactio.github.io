@@ -9,7 +9,7 @@ hide:
 Player wikis and developer documentation for Inovactio's Minecraft mods, all addons for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod). Each one needs Mine Mine no Mi and [AkumaLib](akumalib/index.md). They run on **Minecraft 1.20.1** with **Forge**; the ones marked "1.21.1 beta" also run on **Minecraft 1.21.1** with **NeoForge**, and the ones marked "1.21.1" alone run on it only.
 
 !!! tip "New on 2026-12-10"
-    Seven mods are in beta on Minecraft 1.21.1. Start a new world for them: [Moving to 1.21.1](moving-to-1.21.1.md). Everything else: [what's new](whats-new.md).
+    On Minecraft 1.21.1, AkumaLib and Rework Rework no Mi are released and six more mods are in beta. Start a new world for them: [Moving to 1.21.1](moving-to-1.21.1.md). Everything else: [what's new](whats-new.md).
 
 ## Devil Fruits
 
@@ -109,7 +109,7 @@ Player wikis and developer documentation for Inovactio's Minecraft mods, all add
 
     The library the addons are built on. For players, it corrects Mine Mine no Mi and gives every body its size.
 
-    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
+    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1</span>
 
     [:octicons-arrow-right-24: Developer docs](akumalib/index.md)
 

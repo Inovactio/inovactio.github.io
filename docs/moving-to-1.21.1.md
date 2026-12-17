@@ -13,7 +13,7 @@ tags:
 
 # Moving to 1.21.1
 
-Seven of the mods now have a version for **Minecraft 1.21.1** with **NeoForge**, beside their version for Minecraft 1.20.1 with Forge. The 1.21.1 files are **betas**: please report what goes wrong.
+Seven of the mods now have a version for **Minecraft 1.21.1** with **NeoForge**, beside their version for Minecraft 1.20.1 with Forge, and [Rework Rework no Mi](mods/rework-rework-no-mi/index.md) is on 1.21.1 only. AkumaLib and Rework Rework no Mi are releases there; the other 1.21.1 files are **betas**: please report what goes wrong.
 
 **1.20.1 is not left behind.** It is still maintained (bug fixes). Play the line you like: both have the same content, with the few differences listed below.
 
@@ -37,6 +37,7 @@ Each mod keeps its version number on 1.21.1: Missing Missing no Mi 9.1.0 for 1.2
 | [Impel Down](mods/impel-down/index.md) | 0.2.0: `inoimpel-0.2.0.jar` | 0.2.0: `inoimpel-1.21.1-0.2.0.jar` |
 | [InoFruits](mods/inofruits/index.md) | 4.0.1: `inofruits-4.0.1.jar` | 4.0.1: `inofruits-1.21.1-4.0.1.jar` |
 | [Awaken Path](mods/awaken-path/index.md) | 2.4.0: `mineminenomiawakenpath-2.4.0.jar` | 2.4.0: `mineminenomiawakenpath-1.21.1-2.4.0.jar` |
+| [Rework Rework no Mi](mods/rework-rework-no-mi/index.md) | **not on 1.20.1** | 1.0.0: `inorework-1.21.1-1.0.0.jar` (a release) |
 | [Awaken Awaken no Mi](mods/awaken-awaken-no-mi/index.md) | 4.0.1 | **not on 1.21.1** |
 | [Cruise Cruise no Mi](mods/cruise/index.md) | 0.9.0 | **not on 1.21.1 yet** |
 
@@ -50,7 +51,7 @@ Never mix the lines: a 1.21.1 addon needs the 1.21.1 AkumaLib and the 1.21.1 Min
 | Mod loader | Forge **47.4.2** or newer | NeoForge **21.1.208** or newer |
 | Java | 17, as Minecraft 1.20.1 | **21** |
 | [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | **0.11.6** (`1.20.1-0.11.6`) | **0.11.0** or newer of its 1.21.1 line (`1.21.1-0.11.0`) |
-| AkumaLib | see each mod below | **7.1.0 for 1.21.1** or newer, for every addon |
+| AkumaLib | see each mod below | **7.1.0 for 1.21.1** or newer, **7.2.0** or newer with Rework Rework no Mi |
 
 Do not compare the two numbers: each line of Mine Mine no Mi has its own. 0.11.0 is a version of its 1.21.1 line, 0.11.6 one of its 1.20.1 line.
 
@@ -65,13 +66,14 @@ What each mod needs:
 | Impel Down 0.2.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional |
 | InoFruits 4.0.1 | AkumaLib 6.1.0 or newer | AkumaLib 7.1.0 for 1.21.1 or newer |
 | Awaken Path 2.4.0 | AkumaLib 6.0.0 or newer; Awaken Awaken no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer |
+| Rework Rework no Mi 1.0.0 | not on 1.20.1 | AkumaLib 7.2.0 for 1.21.1 or newer |
 | Awaken Awaken no Mi 4.0.1 | AkumaLib 6.9.0 or newer | not on 1.21.1 |
 | Cruise Cruise no Mi 0.9.0 | AkumaLib 6.7.0 or newer; Valkyrien Skies 2 optional | not on 1.21.1 yet |
 
 Every mod goes on the client **and** on the server, on both lines. Missing Missing no Mi still needs `allow-flight=true` in a server's `server.properties`, as on 1.20.1.
 
 !!! warning "Update every addon together"
-    On 1.21.1, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0 all run on AkumaLib 7.1.0 for 1.21.1. Take the 1.21.1 file of each.
+    On 1.21.1, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0 all run on AkumaLib 7.1.0 for 1.21.1 or newer, and Rework Rework no Mi 1.0.0 needs 7.2.0: with it, take AkumaLib 7.2.0 for all of them. Take the 1.21.1 file of each.
 
 ## What is not on 1.21.1 { #not-ported }
 
