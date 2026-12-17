@@ -15,7 +15,7 @@ tags:
 
 Seven of the mods now have a version for **Minecraft 1.21.1** with **NeoForge**, beside their version for Minecraft 1.20.1 with Forge, and [Rework Rework no Mi](mods/rework-rework-no-mi/index.md) is on 1.21.1 only. AkumaLib and Rework Rework no Mi are releases there; the other 1.21.1 files are **betas**: please report what goes wrong.
 
-**1.20.1 is not left behind.** It is still maintained (bug fixes). Play the line you like: both have the same content, with the few differences listed below.
+**1.20.1 is not left behind.** It is still maintained (bug fixes). Play the line you like: a mod that is on both has the same content, with the differences listed below. Only 1.21.1 has Rework Rework no Mi and what [AkumaLib 7.2.0](#akumalib) added.
 
 This page is for:
 
@@ -75,9 +75,11 @@ Every mod goes on the client **and** on the server, on both lines. Missing Missi
 !!! warning "Update every addon together"
     On 1.21.1, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0 all run on AkumaLib 7.1.0 for 1.21.1 or newer, and Rework Rework no Mi 1.0.0 needs 7.2.0: with it, take AkumaLib 7.2.0 for all of them. Take the 1.21.1 file of each.
 
+    **AkumaLib 7.1.0 and 7.2.0 do not connect to each other**: a 7.1.0 game cannot join a 7.2.0 server, nor the other way round. Update the server and every player together.
+
 ## What is not on 1.21.1 { #not-ported }
 
-- **Awaken Awaken no Mi** is not ported to 1.21.1: play it on 1.20.1. Awaken Path is ported. Something else is coming for Awaken Awaken no Mi.
+- **Awaken Awaken no Mi** is not ported to 1.21.1: play it on 1.20.1. Awaken Path is ported. On 1.21.1, new awakenings come with [Rework Rework no Mi](mods/rework-rework-no-mi/index.md#awakenings), fruit by fruit: each fruit it remakes has its own.
 - **Cruise Cruise no Mi** is on 1.20.1 only for now: it is not ported yet.
 - **Valkyrien Skies** has no 1.21.1 version yet, so nothing of ours works with it on 1.21.1: Sky Island's ships do not rise to Skypiea, and Cruise (1.20.1 only anyway) is the other mod that used it.
 - **Infusion no Mi** is not on 1.21.1, and Missing Missing no Mi's support for it is gone on that line: the Nomi Nomi no Mi's infusion is the only one there.
@@ -89,7 +91,7 @@ Every mod goes on the client **and** on the server, on both lines. Missing Missi
 
 ## What plays differently { #differences }
 
-The 1.21.1 files have the same content as their 1.20.1 versions. What follows is everything that differs. Most of it comes from Minecraft 1.21 itself or from Mine Mine no Mi's 1.21.1 version.
+Apart from AkumaLib 7.2.0, the 1.21.1 files have the same content as their 1.20.1 versions. What follows is everything that differs. Most of it comes from Minecraft 1.21 itself or from Mine Mine no Mi's 1.21.1 version.
 
 ### In every mod { #all-mods }
 
@@ -102,9 +104,11 @@ These come with Minecraft 1.21 and Mine Mine no Mi's 1.21.1 version, through Aku
 - **The base mod's land structures keep off the water.** Bandit camps, forts and houses, marine bases and watch towers, the trainers' buildings and the tavern no longer stand on a lake or half in the sea: they move up to 32 blocks to firm ground. `/locate` and maps point where they really stand.
 - **No Valkyrien Skies**, and **no Hasshoken or sword-style techniques** in the base mod (see [above](#not-ported)).
 
-### AkumaLib 7.1.0 { #akumalib }
+### AkumaLib 7.2.0 { #akumalib }
 
 All of [In every mod](#all-mods), and the [base mod fixes](#base-mod-fixes) below. JEI, EMI and Curios stay optional.
+
+Version 7.2.0 is on 1.21.1 only. What it adds there: the fruits an addon remakes take the place of the originals, art teachers come with the base mod's trainers, a rare master NPC knows Rokuogan, and an NPC whose Zoan fruit is awakened takes its awakened forms. All of it: [changelog](akumalib/changelog.md#v7-2-0-1-21-1).
 
 ### Missing Missing no Mi 9.1.0 { #missing }
 
@@ -170,7 +174,7 @@ Kept as on 1.20.1: **Oatari**'s Looting bonus still raises the chance that a mob
 
 ### Awaken Path 2.4.0 { #awaken-path }
 
-- **Awaken Awaken no Mi stays on 1.20.1.** On 1.21.1 an awakened fruit gets what the base mod and Missing Missing no Mi give it; the awakened abilities of Awaken Awaken no Mi are on 1.20.1 only.
+- **Awaken Awaken no Mi stays on 1.20.1.** On 1.21.1 an awakened fruit gets what the base mod, Missing Missing no Mi and [Rework Rework no Mi](mods/rework-rework-no-mi/index.md#awakenings) give it; the awakened abilities of Awaken Awaken no Mi are on 1.20.1 only.
 - Your time with the fruit and the last milestone you were told are kept over a death and on the way back from the End, as on 1.20.1.
 - "Force Enable Awakenings" stays in the server config, as in 2.4.0 on 1.20.1.
 
