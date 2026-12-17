@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -57,7 +57,7 @@
     
       <link rel="stylesheet" href="../../../assets/stylesheets/model-viewer.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -18676,7 +18676,7 @@
 </tr>
 <tr>
 <td><strong>Merchant</strong></td>
-<td>1 XP for every 10 Belly of sales to Cruise's merchants or at the Auction House; every treasure dug up (100, 400 or 1 200 by the map's grade)</td>
+<td>for each piece sold to Cruise's merchants or at the Auction House, a tenth of its price up to 100 Belly, then the square root of its price: 1 000 Belly give 32 XP, 60 000 give 245 (since 0.7.0); every treasure dug up (100, 400 or 1 200 by the map's grade)</td>
 </tr>
 <tr>
 <td><strong>Navigator</strong></td>
@@ -18711,7 +18711,7 @@
 <li>It opens again where you closed it.</li>
 <li>If you lose it, a Book and a sheet of Paper make another at a crafting table.</li>
 </ul>
-<p>A server can choose not to hand the guide out (<code>guide</code> in <code>inocruise-common.toml</code>, see <a href="../configuration/">Configuration</a>).</p>
+<p>A server can choose not to hand the guide out (<code>guide</code> in the world's <code>serverconfig/inocruise-server.toml</code>, see <a href="../configuration/">Configuration</a>).</p>
 <h2 id="solo-or-crew">Solo or Crew<a class="headerlink" href="#solo-or-crew" title="Permanent link">&para;</a></h2>
 <p>The mode is a server setting (<a href="../configuration/">Configuration</a>): <strong>Solo</strong> in single player and on LAN, <strong>Crew</strong> on a dedicated server, unless the server says otherwise.</p>
 <ul>
