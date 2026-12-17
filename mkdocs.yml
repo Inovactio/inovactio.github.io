@@ -369,6 +369,19 @@ nav:
       - Status effects: mods/missing-missing-no-mi/effects.md
       - For addon developers: mods/missing-missing-no-mi/developers.md
       - Changelog: mods/missing-missing-no-mi/changelog.md
+  - Rework Rework no Mi:
+      - mods/rework-rework-no-mi/index.md
+      - Fruits:
+          - Paramecia:
+              - "Bane Bane no Mi": mods/rework-rework-no-mi/fruits/bane-bane-no-mi.md
+              - "Bari Bari no Mi": mods/rework-rework-no-mi/fruits/bari-bari-no-mi.md
+              - "Wara Wara no Mi": mods/rework-rework-no-mi/fruits/wara-wara-no-mi.md
+          - Logia:
+              - "Mera Mera no Mi": mods/rework-rework-no-mi/fruits/mera-mera-no-mi.md
+          - Zoan:
+              - "Neko Neko no Mi, Model: Leopard": mods/rework-rework-no-mi/fruits/neko-neko-no-mi-model-leopard.md
+              - "Ushi Ushi no Mi, Model: Giraffe": mods/rework-rework-no-mi/fruits/ushi-ushi-no-mi-model-giraffe.md
+      - Changelog: mods/rework-rework-no-mi/changelog.md
   - Race Race no Mi:
       - mods/race-race-no-mi/index.md
       - Races:
