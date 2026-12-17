@@ -2,7 +2,7 @@
 
 A form is a `SIZE` modifier (maintainer, 2026-10-28): while a declared form is on, the user's `akumalib:size` carries the form's size, by the form's mode, so everything that follows the size follows the form by AkumaLib's curves, with no factor of the form's own: reach, damage, areas, cooldowns, and the body (walk, jump, fall, health, sturdiness; maintainer, 2026-10-28: the body too).
 
-- **Declare** each growing form once, at mod construction: `FormSizes.declare(MyMorphs.GIANT.getId(), 4.0F)` (four times a man; usually the form's standing height / 1.8). `declare(id, 1)` takes it back. Full forms only: a hybrid counts as a man.
+- **Declare** each growing form once, at mod construction: `FormSizes.declare(MyMorphs.GIANT.getId(), 4.0F)` (four times a man; usually the form's standing height / 1.8). `declare(id, 1)` takes it back. Full forms only: a hybrid counts as a man. A hybrid drawn on a whole model of its own (not parts over the player) is named once with `FormSizes.asMan(id)`: it then counts as a man too, its own box kept; otherwise its height counts, as for the base mod's forms (row 94 of the size defects).
 - **Modes** (`FormSizes.Mode`, maintainer 2026-10-28). A man (SIZE 1) is the form's size in all three:
 
   | Mode | What it does | For | Golem x2.5 on a man / slider +0.75 / a giant (race x4) |

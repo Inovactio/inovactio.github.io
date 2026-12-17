@@ -112,7 +112,7 @@ Both fire on the Forge event bus, server side.
 @SubscribeEvent
 public static void onProfessionXp(ProfessionXpEvent event) {
     if (event.getProfession() == MyProfessions.FISHER.get() && hasFishSoupBuff(event.getEntity())) {
-        event.setAmount(Math.round(event.getAmount() * 1.15));
+        event.setAmount(AkumaAmounts.roundByChance(event.getAmount() * 1.15, event.getEntity().getRandom()));
     }
 }
 ```

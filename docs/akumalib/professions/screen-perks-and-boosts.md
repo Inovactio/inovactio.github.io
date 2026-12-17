@@ -57,7 +57,7 @@ public static final RegistryObject<ProfessionXpBoostEffect> FISHERS_APPETITE = M
 | `profession` | the profession boosted, or `null` for every profession |
 | `bonusPerLevel` | the bonus per level of the effect: `0.15` is +15 % at amplifier 0, +30 % at amplifier 1 |
 
-The library applies it inside `ProfessionXpEvent`, so it multiplies whatever a source grants. Several boosts on the same profession add up: +15 % and +10 % make +25 %.
+The library applies it inside `ProfessionXpEvent`, so it multiplies whatever a source grants. Several boosts on the same profession add up: +15 % and +10 % make +25 %. A grant keeps its whole part and gets one more XP with the chance of the fraction (3 XP at +10 % is 3, and 4 three times in ten), so small grants are not lost to rounding. `AkumaAmounts.roundByChance` does the same for your own shares.
 
 !!! warning "A multiplier, never raw XP"
     Food should boost XP, not give it. Raw XP from eating would let a cook level forever by making and eating their own dishes.

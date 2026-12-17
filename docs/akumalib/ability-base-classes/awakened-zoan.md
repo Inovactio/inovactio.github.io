@@ -4,7 +4,7 @@ The base mod gives an awakened Zoan form a scarf of animated smoke. AkumaLib awa
 
 ## Automatic awakened forms
 
-Once a **player's** Zoan fruit is awakened (and the base mod's "Enable Awakenings" server option is on), the forms of that fruit's **Point abilities** become their awakened selves, from every mod: the base mod's, Missing's, InoFruits'. Nothing to write in the addon. `AutoAwakenedForms` does it.
+Once a **body's** Zoan fruit is awakened (a player's, or an NPC's: maintainer, 2026-12-14; no base command awakens an NPC, an addon's code does) (and the base mod's "Enable Awakenings" server option is on), the forms of that fruit's **Point abilities** become their awakened selves, from every mod: the base mod's, Missing's, InoFruits'. Nothing to write in the addon. `AutoAwakenedForms` does it.
 
 A Point ability is one of the fruit's own abilities whose id ends with `_point` and that is a plain `MorphAbility` (`AutoAwakenedForms.pointForms(fruit)` lists their forms). A form a technique puts on (a passing transformation, an object the user turns into) is never awakened (maintainer, 2026-11-22).
 
@@ -24,7 +24,6 @@ The raise is a set of transient modifiers with ids of its own, checked on the se
 
 Who is **never** awakened automatically:
 
-- an NPC: players only;
 - a SMILE eater (their fruit is the SMILE item, not the Zoan);
 - a Paramecia or Logia form (Gear Fourth, ...): Zoan, Ancient Zoan and Mythical Zoan fruits only;
 - a form no Point ability of the fruit puts on (Missing's Tama Tama egg and yolk, the Bake Danuki's umbrella and brush);
@@ -41,6 +40,13 @@ The other way round, a fruit whose animal forms come from another ability than a
 ```java
 // common setup
 AutoAwakenedForms.awakenAsPoints(MyItems.TAMA_TAMA_NO_MI, MyMorphs.CHICK, MyMorphs.ROOSTER);
+```
+
+The entity reach is not raised on every form. A form that strikes with something the awakening lengthens (the giraffe's neck) asks for it: its own entity reach bonus is raised x1.5 with the other stats, and the Point's tooltip shows it.
+
+```java
+// common setup
+AutoAwakenedForms.raiseReach(MyMorphs.HYBRID, MyMorphs.WHOLE);
 ```
 
 `AutoAwakenedForms.autoForm(entity)` gives the form a body is in when it is auto-awakened, null otherwise, on both sides (the base mod already syncs the awakened flag to every player who sees the body).
@@ -110,6 +116,12 @@ A form with no entry is placed automatically when it is auto-awakened: a whole f
 The automatic placement reads the head's own pivot, as if the head were a root part. A model whose `getHead()` is an empty root, a head hidden under a carapace or a frill, or a skull at the end of a neck chain needs an entry: Missing's `MissingSmoke` holds its own, tuned in game.
 
 The colour is `0xRRGGBB`. It multiplies the white frames like any entity tint, so the world's light still falls on the smoke. Without one it is `AwakenSmoke.DEFAULT_COLOR` (`0x050505`), the near-black of the base mod's awakened Zoans.
+
+A pose that lowers the body under a smoke placed from the origin (a guard folding a hybrid into a block) can take the smoke down with it. `AwakenSmoke.drop` gives, per body and per frame, how many model pixels it sinks, before any scale. Register it on the client, since it reads the pose:
+
+```java
+AwakenSmoke.drop(MyMorphs.WOLF_HEAVY, (entity, partialTick) -> 8.0F * MyPoses.folded(entity, partialTick));
+```
 
 ### The old markers
 

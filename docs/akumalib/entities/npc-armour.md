@@ -17,7 +17,7 @@ AkumaLib replaces that layer, at the same place, on **every entity type whose re
 An NPC has one chest slot. A captain's cape (or the fluffy cape) over a uniform goes in **Curios's back slot** (#954). Curios must be installed; without it there is no back slot and the cape can only replace the jacket.
 
 1. Give your NPC types the back slot with a Curios entities file in your mod, `data/<modid>/curios/entities/npc_back.json`
-   (the slot `back` is the base mod's; list the types one by one: Curios 5.14 crashes on an entity tag in this file):
+   (the slot `back` is the base mod's; an entity tag is written `#<modid>:<tag>`):
 
     ```json
     { "entities": ["impeldown:head_jailer"], "slots": ["back"] }
@@ -31,6 +31,21 @@ An NPC has one chest slot. A captain's cape (or the fluffy cape) over a uniform 
     ```
 
 The piece is saved with the NPC, and drawn over the jacket by every renderer of the base mod's kind (AkumaLib adds Curios's layer to them; Curios draws on players only). `NpcBack.worn(npc)` reads it back. Class: `api.entities.NpcBack` (both sides).
+
+## Any other Curios slot: a cigar at the mouth
+
+`NpcCurios` does the same for any slot (#983). The base mod's `cigar`, `cigarette` and `smoking_pipe` are in the Curios `face` tag: in that slot they leave the hat in its place. The base mod gives `face` to players and armour stands only, so give it to your NPC types, `data/<modid>/curios/entities/npc_face.json` (one file may list both slots):
+
+```json
+{ "entities": ["cruise:sailor"], "slots": ["face"] }
+```
+
+```java
+NpcCurios.wear(npc, "face", new ItemStack(ModItems.CIGAR.get()));   // server side; false: no such slot (no Curios, or not in the file)
+ItemStack smoke = NpcCurios.worn(npc, "face");                       // empty stack if none
+```
+
+An empty stack takes the piece off. Class: `api.entities.NpcCurios` (both sides); `NpcBack` is its `back` slot.
 
 ## An NPC with a renderer of its own
 

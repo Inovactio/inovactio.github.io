@@ -55,6 +55,7 @@ Where a body fits, for a technique that leaves its user - or what it moved - som
 - `fits(level, body, at)`: whether the body, set there, would be in no block; `fits(level, body, size, place)` for a body about to change size;
 - `nearest(level, body, place, far)`: `place` if it fits there, else the nearest place within `far` blocks where it does, one with a floor and no fire before any other, and only one a line from the body's middle reaches (no wall is gone through, #703): what "pushed out of the wall" means;
 - `firstRoomAbove(level, body, wanted)`: `wanted` if it fits there, else the first place straight above where it does - a cave on the way, else the ground. **However far**: a search of a few blocks left a body in the rock under a hill, smothered. What nothing passes is not climbed through (the bedrock over the Nether): the first room below is taken instead.
+- `getsOut(level, feet, max)`, `room`, `count`: whether a man gets out of where he stands, a prison's cell or a cage: see [Does a body get out?](getting-out.md).
 
 ## Strong bodies, turned shots, a flyer who left in the air
 

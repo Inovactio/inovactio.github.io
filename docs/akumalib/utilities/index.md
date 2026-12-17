@@ -30,10 +30,11 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 
 | Page | Helpers |
 |---|---|
-| [Blocks](blocks.md) | `TemporaryBlocks`, `PropagationHelper`, `BlockPlacingHelper`, `BlockHighlightManager`, `BlockOverlayManager`, `EntityHighlights`, `BlockWrites` |
+| [Blocks](blocks.md) | `TemporaryBlocks`, `StillFlames`, `PropagationHelper`, `BlockPlacingHelper`, `BlockHighlightManager`, `BlockOverlayManager`, `EntityHighlights`, `BlockWrites` |
 | [Lines](lines.md) | `AkumaLines`, `LineAnchor`, `LineStyle`: a rope or thread between two anchors, rendered on the client |
 | [Shared particles](particles.md) | `AkumaParticles`: a drop, a puff, a glint and a ring, white and tinted at sending; `AkumaParticleProviders`: gravity, pull and growth for a mod's own particles |
 | [Form tints](form-tints.md) | `/akumalib tint`, `FormTints`: a colour laid on a player's form or some of its parts, saved, seen by everyone |
+| [A matter on the bare skin](bare-skin-matter.md) | `RecolouredSkins.onBareSkin`: an addon's matter laid on a player's bare skin only, clothes and hair kept |
 | [Tooltips](tooltips.md) | `ToolTipHelper`, `AwakenTooltipHelper`, `AkumaSourceTooltip`, `AkumaI18n` |
 | [Mixins and new versions of the base mod](mixin-report.md) | `MixinReport`, `@Protection`, `checkMixinTargets`: what to do so a newer Mine Mine no Mi does not stop the game |
 
@@ -49,6 +50,7 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 | [Second fruits](second-fruits.md) | `SecondFruits`: a second Devil Fruit beside the main one, for a holder an addon names; two powers at most |
 | [Taught arts](taught-arts.md) | `Arts`, `ArtTeacherEntity`, `ArtTrialQuest`, `ArtTeachers`: a fighting style taught by a teacher after a trial, one mark per art that opens its techniques in the tree, and counted uses for a mastery |
 | [Prisons](prisons.md) | `Prisons`: the game's prison, `MarinePrison` unless an addon registers its own; `Arrests`: a player beaten by a faction handed to it |
+| [Does a body get out?](getting-out.md) | `AkumaRoom.getsOut`, `room`, `count`: the places a man fits in from where he stands, up to a bound; for any prison, cage or pocket |
 | [Titles](titles.md) | `AkumaTitles`: titles players earn and wear after their name, from code, professions or data packs |
 
 ## The world
@@ -56,6 +58,7 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 | Page | Helpers |
 |---|---|
 | [World events](world-events.md) | `AkumaWorldEvents`, `WorldEventType`: events that come near players now and then, announced in the chat and told by the base mod's barkeepers |
+| [Features that avoid each other](footprints.md) | `AkumaFootprints`: addons register their grids' overworld features, and one of two that meet gives way |
 | [Screens in the base mod's look](screens.md) | `BookScreen`, `NoteScreen`, `ParchmentNote`, `MmnmGui`: the base mod's open book and its parchment note as bases for a screen |
 | [Fixes to the base mod](base-mod-fixes.md) | what AkumaLib corrects in Mine Mine no Mi itself, and the server config to turn each fix off |
 | [Size defects register](size-defects.md) | every size defect found so far, its cause and the shared fix to reuse |
@@ -65,6 +68,7 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 | Page | Helpers |
 |---|---|
 | [Deferred work](tick-queue.md) | `AkumaTickQueue`: run something at the end of this server tick, or N ticks from now; `ServerScopedMap`: static state emptied when the server stops; `AbilityLifecycle`: abilities stopped on death, zero gravity and soft landings that clean up after themselves; `TimeMarks`: a continuity's moments passed once under 20 TPS |
+| [Test players](test-players.md) | `TestPlayers`: silent players for an addon's game tests, among the level's players or not |
 | [Other helpers](other-helpers.md) | four short pages: [for abilities](ability-helpers.md), [bodies, seats and places](bodies-and-places.md), [ammunition, stores, amounts and markers](ammo-stores-and-markers.md), [long rays and heavy work](rays-and-heavy-work.md): `FruitInjectionHelper`, `RandomTeleportHelper`, `InoHelper`, `AkumaAmounts`, `UnseenSeat`, `AkumaRoom`, `LoadedRay`, `SpreadWork`, `FruitRegister` and more |
 
 ## Documented elsewhere

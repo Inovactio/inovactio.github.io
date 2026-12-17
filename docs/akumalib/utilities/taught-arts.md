@@ -101,14 +101,18 @@ operator rights are needed, and a player can only teach an art they know.
 
 ```java
 ArtTeachers.visit(KARATE_MASTER, ArtTeachers.inBiome(BiomeTags.IS_BEACH)
-        .or(ArtTeachers.inStructure(new ResourceLocation("inocruise", "village"))), 0.25F, 96);
+        .or(ArtTeachers.inStructure(new ResourceLocation("inocruise", "village"))));
 ```
 
-Every 600 ticks, for each player standing where the rule holds, AkumaLib may place a teacher on the ground 12 to 24
-blocks away, out of the water. It does this only if no teacher of that type is within the radius, with the given chance.
+Teachers come out of the base mod's trainer spawner: same timer, same chance, same config options, same limit of 2
+trainers within 100 blocks (a teacher counts). When the spawner is about to place a trainer near a player for whom the
+rule holds, the teacher takes the trainer's place one time in two; if several teachers fit, one of them at random.
+A teacher is never placed in or on water, and is kept while a player is within 200 blocks. Use an `ArtTeacherEntity`:
+another type would not count in the limit.
+
+The older `visit(type, where, chance, radius)` still works but is deprecated: its chance and radius are ignored.
 
 `inStructure` takes a structure by id, so an addon needs no dependency on the mod that adds the structure. It is never
-true if that structure is not loaded. You can also write your own rule. `ArtTeachers.visitNow(player)` runs the
-check at once, for tests.
+true if that structure is not loaded. You can also write your own rule.
 
 The test is `ArtsGameTests` (batch `akumalib_arts`).
