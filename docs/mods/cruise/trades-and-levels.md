@@ -57,7 +57,7 @@ A server can change each trade's curve and set an XP multiplier: see [Configurat
 | **Farmer** | every ripe crop harvested (half of 5 + the crop's level), every fruit picked (half of 4 + the tree's level); a Fine or Superb harvest pays more, a plant far under your level pays less |
 | **Miner** | breaking ores with the right pickaxe, every find that turns up in the rock, the Masonry's recipes |
 | **Lumberjack** | every log felled from a standing, naturally grown tree (1 for ordinary wood, 2 for a fruit tree, 3 Kuuigosu, 4 Burning Tree, 6 Adam), 1 for planting a sapling; placed logs pay nothing |
-| **Merchant** | 1 XP for every 10 Belly of sales to Cruise's merchants or at the Auction House; every treasure dug up (100, 400 or 1 200 by the map's grade) |
+| **Merchant** | for each piece sold to Cruise's merchants or at the Auction House, a tenth of its price up to 100 Belly, then the square root of its price: 1 000 Belly give 32 XP, 60 000 give 245 (since 0.7.0); every treasure dug up (100, 400 or 1 200 by the map's grade) |
 | **Navigator** | 2 for each chunk never visited, 25 for each new biome in the Log Book, 50 for each new kind of place, 20 for drawing a Sea Chart, 40 for calibrating an Eternal Pose, the Chart Table's recipes |
 | **Musician** | writing scores, and playing them: 10 + the tune's level + 10 for each crewmate who hears it (up to 8) |
 
@@ -87,7 +87,7 @@ The **Cruise Guide** is a book that says where to start. Every player is handed 
 - It opens again where you closed it.
 - If you lose it, a Book and a sheet of Paper make another at a crafting table.
 
-A server can choose not to hand the guide out (`guide` in `inocruise-common.toml`, see [Configuration](configuration.md)).
+A server can choose not to hand the guide out (`guide` in the world's `serverconfig/inocruise-server.toml`, see [Configuration](configuration.md)).
 
 ## Solo or Crew
 

@@ -419,7 +419,7 @@ Her **Ship Captain** stands on what is left of her deck. Right click him to see 
 
 | The thanks | For the whole repair | Who has it |
 |---|---|---|
-| A bonus in Belly | 656 Belly, half of what the list pays | shared by what each brought |
+| A bonus in Belly | 8 000 Belly (since 0.7.0) | shared by what each brought |
 | A share of his hold | goods of the trades worth 1 640 Belly | shared by what each brought |
 | A torn map (Rumor) | certain for whoever did half of the repair or more | by your share |
 | A torn map (Old) | 3 times in 10 for whoever did all of it | by your share |
