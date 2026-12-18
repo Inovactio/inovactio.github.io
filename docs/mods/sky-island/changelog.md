@@ -4,7 +4,7 @@ Every Sky Island release, newest first: for Minecraft 1.20.1 (Forge) and, since 
 
 ## 1.1.1 for Minecraft 1.21.1 { #v1-1-1-1-21-1 }
 
-<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-18 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/CF_FILE_ID_SKY_1_1_1)</small>
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-19 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/CF_FILE_ID_SKY_1_1_1)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>The first stable version on 1.21.1.</strong> After the 1.1.0 beta, Sky Island moves to the release channel. Great serpent

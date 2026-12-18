@@ -9,7 +9,7 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
-## 2026-12-18: Sky Island 1.1.1 for 1.21.1 { #2026-12-18-sky-island }
+## 2026-12-19: Sky Island 1.1.1 for 1.21.1 { #2026-12-18-sky-island }
 
 Sky Island 1.1.1 is published for **Minecraft 1.21.1** only, as a release: Sky Island on 1.21.1 is no longer a beta. It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0 for 1.21.1, and does not start with Mine Mine no Mi 0.11.0: update them together, on the server and on every client. The 1.20.1 line stays on 1.1.0.
 
