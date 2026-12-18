@@ -134,7 +134,7 @@ There is one snake for all of them: it cannot bite or bind while it is a bow or 
 
 ![](abilities/serpent-call.png){ .ability-icon } *Active, Kuja*
 
-The user's snake leaves the body and follows them as a real creature, the **Kuja Serpent**, for as long as the technique is on: press again to put it away. Meanwhile Serpent Strike and Serpent Bind become orders to it, Kuja Volley aims at its prey, and Snake Bow calls it home to become the bow. Taking this technique is what gives a player the snake.
+The user's snake leaves the body and follows them as a real creature, the **Kuja Serpent**, for as long as the technique is on: press again to put it away. Meanwhile Serpent Strike and Serpent Bind become orders to it, Kuja Volley aims at its prey, and Snake Bow calls it home to become the bow. On Minecraft 1.21.1, since 1.1.0, it also bites on its own between orders, whoever hurts you, whoever you hit and whoever hurts it (see below). Taking this technique is what gives a player the snake.
 
 | Stat | Value |
 |---|---|
@@ -150,7 +150,9 @@ The serpent has its master's colours and grows with their Doriki, as a share of 
 | 5,000 | x1.75 | 30 | x1.5 |
 | 10,000 | x2.5 | 50 | x2 |
 
-- It **follows** its master, keeping within 2 blocks plus its size; further than 16 blocks, it slips back behind them at once. It does nothing on its own: it acts on orders only.
+- It **follows** its master, keeping within 2 blocks plus its size; further than 16 blocks, it slips back behind them at once.
+- **Between orders it fights at its master's side** (*since 1.1.0, on Minecraft 1.21.1*). Every **2 s** while it follows, it bites the first of these that is alive and within **16 blocks** of its master (the reach of an order, grown with the size): whoever hurt its master (the game remembers that body for 5 s), whoever its master hit in the last **5 s**, then whoever hurt the serpent. A body its master may not fight (an ally) is left alone. The bite is Serpent Strike's: 6 times its force (6 to 12 with the Doriki, x1.25 as a Sniper) and **Poison I** for 4 s. After the bite it comes back to following. A bite of its own is not an order: Serpent Strike, Serpent Bind, Snake Bow and Kuja Volley take it over at once. The tooltip says: "Between orders it bites whoever hurts the user, whoever the user hits and whoever hurts it".
+- On Minecraft 1.20.1 (Race Race no Mi 1.0.0) it does nothing on its own: it acts on orders only.
 - **On an order** it darts at the target, 0.6 block a tick at x1 (12 blocks a second, 30 at x2.5), and gives up after 3 s if it cannot reach it.
 - It can be hurt and killed by others, never by its master nor their arrows (the arrows of the master go through it). It takes no fall damage and gives no experience. It counts as an ally of its master and their allies.
 - It is not saved: at a logout, a death or a change of world it is gone and the technique ends (2 s of cooldown). Killed, the technique ends with 30 s of cooldown.
@@ -170,7 +172,7 @@ The snake lunges from the user's shoulder and bites the nearest enemy ahead, poi
 | Poison | Poison I, 4 s |
 | Range | 4 blocks (line) |
 
-- **With Serpent Call's serpent out**, an order instead: the serpent goes for the first enemy in sight within **16 blocks** and bites it there, for 6 times its force (6 to 12 with the Doriki, x1.25 as a Sniper), with the same Poison I for 4 s. With nobody in sight, half a second of cooldown. Refused with "Your snake is on another order" while it is busy (binding or biting).
+- **With Serpent Call's serpent out**, an order instead: the serpent goes for the first enemy in sight within **16 blocks** and bites it there, for 6 times its force (6 to 12 with the Doriki, x1.25 as a Sniper), with the same Poison I for 4 s. With nobody in sight, half a second of cooldown. Refused with "Your snake is on another order" while it is busy (binding or biting on an order). A bite of its own between orders (1.21.1, since 1.1.0) is not an order: Serpent Strike takes the serpent off it at once.
 - Refused while the snake is a bow or binds by Serpent Bind.
 - **NPCs** use it when their target is within 4 blocks.
 
@@ -267,7 +269,7 @@ They wear the snake from the start (every way and colour, as players), hold Kuja
 ## What follows the size
 
 - **Serpent Strike, Serpent Bind and Kuja Volley** reach and hit by the user's size, through [AkumaLib](../../akumalib/index.md); at size 1 the figures above are exact, and the Kuja's slider (0.94 to 1.06) moves them only a little.
-- **Serpent Call's serpent** grows with its master's Doriki, not their size; the range of its orders follows the size.
+- **Serpent Call's serpent** grows with its master's Doriki, not their size; the range of its orders, and on 1.21.1 of its own bites between orders, follows the size.
 - **Snake Bow** does not grow (`akumalib:size_exempt`).
 
 See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/abilities.md).

@@ -132,6 +132,8 @@ The four new sub-races are painted in their own colours, not tinted by the skin 
 
 The features take the skin colour picked in the character creator, if any. A slim (Alex) skin gets its arm fins moved onto its narrower arms. The pictures above are drawn on Steve's skin.
 
+**Under a Devil Fruit form** (*since 1.1.0, on Minecraft 1.21.1*): the fins, jaws, crest, lobes and tail stay under a hybrid that is a man with additions (the base mod's Hana Wings, Hana Calendula, Kame Walk, Punk Corna Dio) and under a size form such as Deka, unless the form's own model takes that spot (its own wings or shell on the back, a muzzle, a hood or animal ears, a tail of its own). More: [Under a Devil Fruit form](race-and-style.md#forms).
+
 ## Passives
 
 | Passive | Who | Bonus |

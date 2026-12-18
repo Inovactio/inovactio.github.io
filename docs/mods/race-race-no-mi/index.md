@@ -28,10 +28,10 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **1.0.0** |
+| Version documented | **1.1.0** on Minecraft 1.21.1, **1.0.0** on Minecraft 1.20.1 |
 | Mod id | `racenomi` |
-| Minecraft | 1.20.1 (Forge) and 1.21.1 (NeoForge, beta, `racenomi-1.21.1-1.0.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#race) |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi) · [1.0.0](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/10137600) · [1.0.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/10216400) |
+| Minecraft | 1.21.1 (NeoForge): 1.1.0, a release, `racenomi-1.21.1-1.1.0.jar`; 1.20.1 (Forge): 1.0.0, `racenomi-1.0.0.jar`. See [Moving to 1.21.1](../../moving-to-1.21.1.md#race) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi) · [1.1.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/CF_FILE_ID_RACE_1_1_0) · [1.0.0](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/10137600) (1.20.1) |
 | Configuration | [Server and client settings, data packs](configuration.md) |
 | NPCs | [NPCs of the races, crews, teachers](npcs.md) |
 | With other mods | [Sky Island, Impel Down, Cruise, Missing, Awaken, Cart's Addons](other-mods.md) |
@@ -132,15 +132,17 @@ The techniques of the sky people, the giants and the Wotan, the Oni, the Tontatt
 
 ## Requirements
 
-| Mod | On 1.20.1 | On 1.21.1 (beta) |
+1.1.0 is published for Minecraft 1.21.1 only; on 1.20.1 the current version stays 1.0.0. What 1.1.0 brings, and what is only on 1.21.1 therefore (the Kuja snake fighting between orders, Electro's sparks, a race's body under a hybrid form...): [changelog](changelog.md#v1-1-0-1-21-1).
+
+| Mod | On 1.20.1 (1.0.0) | On 1.21.1 (1.1.0) |
 |---|---|---|
 | Minecraft | 1.20.1 | 1.21.1 |
 | Loader | Forge 47.4.2 or later (an older Forge crashes when a chest is opened) | NeoForge 21.1.208 or later, Java 21 |
-| Mine Mine no Mi | 0.11.6 | `1.21.1-0.11.0` or later |
-| [AkumaLib](../../akumalib/index.md) | 7.1.0 or later (with an older AkumaLib the game stops at start-up) | 7.1.0 for 1.21.1 or later |
-| [Sky Island](../sky-island/index.md) | optional (1.1.0): Skypiea's people are born of a sky race, the dials and the Waver are stronger in a sky person's hands: [With other mods](other-mods.md#sky-island) | optional (1.1.0 for 1.21.1) |
-| [Impel Down](../impel-down/index.md) | optional (0.2.0): prisoners of every race: [With other mods](other-mods.md#impel-down) | optional (0.2.0 for 1.21.1) |
+| Mine Mine no Mi | 0.11.6 | `1.21.1-0.11.1` or later: 1.1.0 does not start with 0.11.0 |
+| [AkumaLib](../../akumalib/index.md) | 7.1.0 or later (with an older AkumaLib the game stops at start-up) | 7.3.0 for 1.21.1 or later (with an older AkumaLib the game stops at start-up) |
+| [Sky Island](../sky-island/index.md) | optional (1.1.0): Skypiea's people are born of a sky race, the dials and the Waver are stronger in a sky person's hands: [With other mods](other-mods.md#sky-island) | optional (1.1.1 for 1.21.1) |
+| [Impel Down](../impel-down/index.md) | optional (0.2.0): prisoners of every race: [With other mods](other-mods.md#impel-down) | optional (its 1.21.1 file) |
 | [Cruise Cruise no Mi](../cruise/index.md) | optional (0.9.0): race traits, feared modified humans, karate masters in its villages: [With other mods](other-mods.md#cruise) | not on 1.21.1 |
-| [Missing Missing no Mi](../missing-missing-no-mi/index.md) | optional (9.1.0): Lineage Factors grafted by the Nomi Nomi no Mi: [With other mods](other-mods.md#missing) | optional (9.1.0 for 1.21.1) |
+| [Missing Missing no Mi](../missing-missing-no-mi/index.md) | optional (9.1.0): Lineage Factors grafted by the Nomi Nomi no Mi: [With other mods](other-mods.md#missing) | optional (its 1.21.1 file) |
 
-Needed on both the client and the server. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#race).
+Needed on both the client and the server. Update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0 together with Race Race no Mi 1.1.0, on the server and on every client. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#race).

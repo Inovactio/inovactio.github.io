@@ -1,6 +1,58 @@
 # Changelog
 
-Every Race Race no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/all).
+Every Race Race no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 1.0.0 for 1.21.1, a beta, kept the version number of the 1.20.1 version it was ported from; 1.1.0, the first stable version on 1.21.1, is published for 1.21.1 only. Both lines are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/all).
+
+## 1.1.0 for Minecraft 1.21.1 { #v1-1-0-1-21-1 }
+
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-18 · [Download](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/CF_FILE_ID_RACE_1_1_0)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>The first stable version on 1.21.1.</strong> After the 1.0.0 beta, Race Race no Mi moves to the release channel. The Kuja
+snake now fights at your side, Electro crackles round a Mink's hands the whole time it is on, the Haki aura covers a
+cyborg arm again, and a long-bodied race keeps its body under a hybrid form.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.1</strong> and
+<strong>AkumaLib 7.3.0 for 1.21.1</strong> or newer.
+<a href="https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island">Mine Mine no Mi: Sky Island</a> 1.1.1 for
+1.21.1 is optional. Install it on the client and on the server.</p>
+<p>⚠️ <strong>Update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0 on the server and on every client</strong> together with
+Race: this version does not start with Mine Mine no Mi 0.11.0.</p>
+<hr />
+<h2>New</h2>
+<ul>
+<li><strong>The Kuja snake fights for you between orders.</strong> While it follows you, the snake from Serpent Call bites, every
+  2 seconds, whoever hurt you, whoever you hit in the last 5 seconds, or whoever hurt it, within 16 blocks, with
+  Serpent Strike's bite (Poison I). Your orders (Serpent Strike, Serpent Bind, Snake Bow, the Volley) still come first
+  and take it over at once.</li>
+<li><strong>Electro sparks the whole time it is on</strong>: white and cyan arcs crackle round a Mink's hands and along what they
+  hold, in first and third person, on players and Mink NPCs.</li>
+<li><strong>A long body keeps its race under a hybrid form</strong>: a Longleg keeps his long legs, a Longarm his long arms, a
+  Snakeneck his neck and a Buccaneer his broad chest in the hybrids that are a man with additions (wings, a flower, a
+  shell, horns), and a size form such as Deka makes the same body bigger. Sky wings, antennae, mink ears, fins and tails
+  stay under such a form unless the form takes that spot itself.</li>
+</ul>
+<h2>Changed</h2>
+<ul>
+<li><strong>Pirate NPCs no longer wear the base mod's three fishman pirate skins</strong> with Race installed: they get a pirate skin
+  of a normal tone instead. A base fishman stays a fishman; Race's own fishmen are unchanged.</li>
+<li><strong>The races' order in the Character Creator book</strong>: Wotan, then the Longarm Tribe, the Longleg Tribe, the Snakeneck
+  Tribe, the Half Giant, the Kuja and the Three-Eye Tribe, as on the site.</li>
+<li><strong>Dengeki Kick's path</strong> (Dengeki Blue) grows with your size as Mink lightning does: a giant Blue's path is a little
+  denser than before.</li>
+<li><strong>"You must be on the ground to use this ability."</strong>: the refusal of Electrical Shower, Mink Leap, Demon Leap, Demon
+  Quake and Tail Hammer is the one every mod now shares.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>The Armament Haki aura shows over a cyborg arm</strong> again, in the piece's shape, in first and third person.</li>
+<li><strong>A Mink whose connection drops mid-leap</strong> no longer lands the leap's blow.</li>
+<li><strong>A creature that loses its last lineage trait</strong> no longer keeps the trait's altitude, sea or bare-hands bonuses.</li>
+</ul>
+<p>Where each change is on this site: <a href="../kuja/#serpent-call">Serpent Call</a>, <a href="../minks/#electro">Electro</a>,
+<a href="../race-and-style/#forms">Under a Devil Fruit form</a>, <a href="../npcs/#born">NPCs born of a race</a>,
+<a href="../race-and-style/#creator-book">The creator book</a>, <a href="../modified-humans/#dengeki-blue">Dengeki Blue</a>,
+<a href="../cyborgs/#body">The cyborg body</a>, <a href="../minks/#eleclaw">Eleclaw</a> and <a href="../minks/#comet-rabbit">Comet Rabbit</a> (Mink Leap),
+<a href="../other-mods/#lineage-factor">Lineage Factor</a>.</p>
+</div>
 
 ## 1.0.0 for Minecraft 1.21.1: beta { #v1-0-0-1-21-1 }
 

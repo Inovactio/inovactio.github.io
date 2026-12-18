@@ -31,6 +31,7 @@ Race Race no Mi's races are not only the players': the base mod's NPCs are born 
 - **What it gets**: the race and sub-race, the race's size and look, its passives with their stats, and every technique of its race and sub-race that has an NPC use ([below](#techniques)). Its goals are given back each time it is loaded.
 - **A Half Giant** draws its size on the creator's slider, as a player could pick it (size 2 to 3, by steps of 0.125), then a smaller one while its body would not fit where it stands.
 - **The base mod's fishmen**: the base mod makes some of its pirate grunts, brutes and snipers fishmen. They keep that, unless their group is a crew of another race.
+- **No fishman pirate skins** (*since 1.1.0, on Minecraft 1.21.1*): with Race Race no Mi installed, no NPC wears the base mod's three fishman pirate skins any more (light blue, khaki and teal). It gets one of the base mod's pirate skins, of a normal skin tone, instead. This happens each time an NPC joins the world: new ones, those already saved in a world, in a crew or in none. A base fishman stays a fishman (with no sub-race), and now looks like a man; Race Race no Mi's own fishmen, with their sub-races, are unchanged. On Minecraft 1.20.1 a base fishman keeps those skins as long as it stays a fishman.
 
 <figure markdown="span">
   ![Pirate grunts of eight races](ingame/npc-row.webp){ loading=lazy }

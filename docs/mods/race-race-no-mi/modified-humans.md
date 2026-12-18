@@ -241,6 +241,8 @@ After a 1 s crouch, the user rushes 8 blocks ahead through every enemy on the wa
 | ![](abilities/henry-cracker.png){ .fruit-icon } **Henry Cracker** | 25 s | the user rises into a storm that strikes 6 times for 6 within 5 blocks, each strike paralysing 0.5 s |
 | ![](abilities/black-bug.png){ .fruit-icon } [Black Bug](#black-bug) | 15 s | |
 
+**Dengeki Kick's lightning path** (*since 1.1.0, on Minecraft 1.21.1*): the gold discharges drawn along the leap grow with the body's reach, as a mink's lightning does (x2 at size 4), instead of with its height (x4 at size 4). A big Dengeki Blue's path is a little denser than before: over 8 blocks at size 4, 4 discharges instead of 3. At size 1 nothing changes, and the kick's damage, reach and cooldown stay the same.
+
 ### Winch Green { #winch-green }
 
 | Technique | Cooldown | |
