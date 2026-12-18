@@ -9,7 +9,7 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
-## 2026-12-18: Missing Missing no Mi 9.2.0 for 1.21.1 { #2026-12-18-missing }
+## 2026-12-19: Missing Missing no Mi 9.2.0 for 1.21.1 { #2026-12-18-missing }
 
 Missing Missing no Mi 9.2.0 is the first stable version on **Minecraft 1.21.1**, for 1.21.1 only (1.20.1 stays at 9.1.0). It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0 for 1.21.1 or newer, and does not start with Mine Mine no Mi 1.21.1-0.11.0: update both on the server and on every client.
 
