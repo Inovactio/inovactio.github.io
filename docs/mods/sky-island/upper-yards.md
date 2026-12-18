@@ -216,6 +216,9 @@ His first defeat gives you his golden staff, the **Nonosama Bo**, beside a chall
 
 About **one Upper Yard in four** hides the lair of **the great serpent**: a stepped pit in the jungle, thirty blocks across, a carcass of one of its kind at the bottom — and the treasure under its ribs. The serpent lies coiled round it, and never strays far.
 
+!!! note "How many lairs"
+    **About one Upper Yard in four** holds a lair since **Sky Island 1.1.1 on Minecraft 1.21.1**. Before, half of the drawn lairs found no ground wide enough for the pit and were never dug, so barely **one Upper Yard in six** had one, and fewer on some worlds: that is still so with **1.1.0, on Minecraft 1.20.1 and on the 1.21.1 beta**. In a world played before 1.1.1, the lairs already there stay where they are, and the new ones appear only in land not yet explored: to find more, explore new Upper Yards.
+
 - **400 health**, armoured, and long: hit any part of its body. Touching its coils crushes and slows you.
 - **It swallows you whole.** Inside, you lose health every second; **strike it** — from inside, or have a friend strike it from outside — and it spits you out. It does so on its own after eight seconds, and cannot swallow again for a while.
 - **It never comes back**: there is one in each lair, and once killed it is gone. It drops **two Great Serpent Fangs**, a trophy.

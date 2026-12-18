@@ -87,7 +87,7 @@ Player wikis and developer documentation for Inovactio's Minecraft mods, all add
 
     Skypiea as a dimension of its own, reached by a Knock-Up Stream, with the Upper Yards, Shandora and birds you can fly.
 
-    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
+    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1</span>
 
     [:octicons-arrow-right-24: Read the wiki](mods/sky-island/index.md)
 
