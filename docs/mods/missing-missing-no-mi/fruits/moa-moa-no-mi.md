@@ -73,7 +73,7 @@ The user blows on specks of dust and enlarges them ten times, firing 8 pebbles i
 | Damage type | Projectile |
 | Haki | Imbuing |
 | Cooldown | 8 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Range | 18.7 blocks (cone) |
 | Damage | 32 |
 | Damage per Pebble | 4 |
@@ -87,7 +87,7 @@ The user blows on specks of dust and enlarges them ten times, firing 8 pebbles i
 | Damage type | Projectile |
 | Haki | Imbuing |
 | Cooldown | 8 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Range | 18.7 blocks (cone) |
 | Damage | <span class="awk-v">32 (+16)</span> |
 | Damage per Pebble | <span class="awk-v">4 (+2)</span> |
@@ -265,6 +265,7 @@ A target at least twice as big as the user is swung over their head, hits the gr
 | Range | 10 blocks (line) |
 | Damage | 26 |
 | Burst Damage | 10 |
+| Burst on a Big Target | 15 |
 | Damage on a Big Target | 39 |
 
 </div>
@@ -279,6 +280,7 @@ A target at least twice as big as the user is swung over their head, hits the gr
 | Range | 10 blocks (line) |
 | Damage | <span class="awk-v">26 (+13)</span> |
 | Burst Damage | <span class="awk-v">10 (+5)</span> |
+| Burst on a Big Target | <span class="awk-v">15 (+7.5)</span> |
 | Damage on a Big Target | <span class="awk-v">39 (+19.5)</span> |
 
 </div>

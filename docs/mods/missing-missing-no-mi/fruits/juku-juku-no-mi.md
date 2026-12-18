@@ -51,7 +51,7 @@ The block the user touches rots, and the rot spreads to the blocks around it. A 
 |---|---|
 | Cooldown | 6 s |
 | Range | 5 blocks (line) |
-| Range | 4 blocks (area) |
+| Range | 2 blocks (area) |
 
 </div>
 
@@ -61,7 +61,7 @@ The block the user touches rots, and the rot spreads to the blocks around it. A 
 |---|---|
 | Cooldown | 6 s |
 | Range | <span class="awk-v">8 blocks (line)</span> |
-| Range | <span class="awk-v">7 blocks (area)</span> |
+| Range | <span class="awk-v">3.5 blocks (area)</span> |
 | Rot Speed | <span class="awk-v">2 x</span> |
 
 - The rot spreads and crumbles twice as fast.
@@ -80,7 +80,7 @@ The ground the user looks at rots into a pit that goes on deepening for a while.
 |---|---|
 | Cooldown | 15 s |
 | Range | 8 blocks (line) |
-| Range | 4.6 blocks (area) |
+| Range | 2.3 blocks (area) |
 | Depth | 6 blocks |
 
 </div>
@@ -91,7 +91,7 @@ The ground the user looks at rots into a pit that goes on deepening for a while.
 |---|---|
 | Cooldown | 15 s |
 | Range | <span class="awk-v">12 blocks (line)</span> |
-| Range | <span class="awk-v">7 blocks (area)</span> |
+| Range | <span class="awk-v">3.5 blocks (area)</span> |
 | Depth | <span class="awk-v">10 blocks</span> |
 
 </div>
@@ -123,7 +123,7 @@ The harder the ceiling, the longer it takes to rot and the more it hurts.
 | Cooldown | 20 s |
 | Range | 16 blocks (line) |
 | Damage a Block, by Hardness | <span class="awk-v">2–40 (+1–+20)</span> |
-| Range | <span class="awk-v">10 blocks (area)</span> |
+| Range | <span class="awk-v">5 blocks (area)</span> |
 | Ceiling Searched Up To | <span class="awk-v">20 blocks</span> |
 | Rot Speed | <span class="awk-v">4.5 x</span> |
 
@@ -152,6 +152,7 @@ Aging Touch, the enemy the user touches grows old. A creature stays old until it
 | Health of the Aged | -25 % | — |
 | Jump of the Aged | -30 % | — |
 | Old Age on Players | 90 s | — |
+| Old Age on a Player with Haki | 45 s | — |
 | Durability Lost | — | -34 % |
 
 </div>
@@ -167,6 +168,7 @@ Aging Touch, the enemy the user touches grows old. A creature stays old until it
 | Health of the Aged | -25 % | — |
 | Jump of the Aged | -30 % | — |
 | Old Age on Players | <span class="awk-v">135 s</span> | — |
+| Old Age on a Player with Haki | <span class="awk-v">67 s</span> | — |
 | Durability Lost | — | <span class="awk-v">-50 %</span> |
 
 </div>

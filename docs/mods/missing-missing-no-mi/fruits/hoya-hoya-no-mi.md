@@ -172,7 +172,7 @@ The genie swings its halberd and sends a great flying slash at the enemy it is f
 
 ![](../abilities/hoya-grab.png){ .ability-icon } *Active*
 
-The genie seizes the enemy it is fighting in its hand and holds it. The enemy can't move or attack while held, and the genie can still take orders. Using it again lets go.
+The genie seizes the enemy it is fighting in its hand and holds it. The enemy can't move or attack while held, and the genie can still take orders. Using it again lets go. While the genie is a [Great Genie](#hoya-great-genie), the grab's blow takes its +25 %, like every other blow of the genie.
 
 <div class="awk-n" markdown>
 

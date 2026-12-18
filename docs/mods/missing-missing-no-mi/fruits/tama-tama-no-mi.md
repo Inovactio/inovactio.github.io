@@ -122,7 +122,7 @@ Applies ![](../effect-icons/yolk.png){ .effect-mini }[Yolk](../effects.md#effect
 
 The user is an egg with 3 lives. A blow that would kill them cracks them instead. They become a yolk for 5 seconds then are born again in the next form, first a fast chick then a strong rooster. Killed as a rooster the user dies for real
 
-The yolk can't move, attack or use abilities and any hit kills it for real
+The yolk can't move, attack or use abilities but nothing can hurt it
 
 The user can't choose their form. After 10 minutes without losing a life the user is an egg again with all 3 lives
 

@@ -236,7 +236,7 @@ With the Supreme King Haki infusion on, the lightning turns black, hits much har
 | Element | Lightning |
 | Haki | Special |
 | Cooldown | 30–60 s |
-| Charge | 2 s |
+| Charge | 1.5 s |
 | Damage | 60–130 |
 | Range | 56 blocks (line) |
 | Range | 24 blocks (area) |
@@ -251,7 +251,7 @@ With the Supreme King Haki infusion on, the lightning turns black, hits much har
 | Element | Lightning |
 | Haki | Special |
 | Cooldown | 30–60 s |
-| Charge | 2 s |
+| Charge | 1.5 s |
 | Damage | <span class="awk-v">60–130 (+30–+65)</span> |
 | Range | 56 blocks (line) |
 | Range | 24 blocks (area) |
@@ -316,7 +316,7 @@ Needs a weapon that ate the Ratatoskr fruit in the inventory
 | Element | Lightning |
 | Haki | Special |
 | Cooldown | 20 s |
-| Charge | 1 s |
+| Charge | 0.75 s |
 | Damage | 16 |
 | Range | 36 blocks (line) |
 
@@ -330,7 +330,7 @@ Needs a weapon that ate the Ratatoskr fruit in the inventory
 | Element | Lightning |
 | Haki | Special |
 | Cooldown | 20 s |
-| Charge | 1 s |
+| Charge | 0.75 s |
 | Damage | <span class="awk-v">16 (+8)</span> |
 | Range | 36 blocks (line) |
 

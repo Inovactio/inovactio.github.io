@@ -120,7 +120,12 @@ As Golden Tesoro the golem punches with Gon Inferno instead, a bigger exploding 
 | Cooldown | 12 s | 10 s |
 | Gold Held | <span class="stat-malus">18</span> | <span class="stat-malus">18</span> |
 | Damage | 16 | 22 |
+| Burst Damage | — | 10 |
 | Range | 8 blocks (cone) | 3 blocks (area) |
+| Golem Cooldown | 20 s | 20 s |
+| Golem Fist Damage | 26 | 26 |
+| Golem Burst Damage | 12 | 12 |
+| Golem Burst Range | 2.5 blocks | 2.5 blocks |
 
 </div>
 
@@ -134,7 +139,12 @@ As Golden Tesoro the golem punches with Gon Inferno instead, a bigger exploding 
 | Cooldown | 12 s | 10 s |
 | Gold Held | <span class="stat-malus">18</span> | <span class="stat-malus">18</span> |
 | Damage | <span class="awk-v">16 (+8)</span> | <span class="awk-v">22 (+11)</span> |
+| Burst Damage | — | <span class="awk-v">10 (+5)</span> |
 | Range | 8 blocks (cone) | 3 blocks (area) |
+| Golem Cooldown | 20 s | 20 s |
+| Golem Fist Damage | <span class="awk-v">26 (+13)</span> | <span class="awk-v">26 (+13)</span> |
+| Golem Burst Damage | <span class="awk-v">12 (+6)</span> | <span class="awk-v">12 (+6)</span> |
+| Golem Burst Range | 2.5 blocks | 2.5 blocks |
 
 </div>
 
@@ -224,7 +234,7 @@ Use the ability again to release the enemy
 | Haki | Special |
 | Cooldown | 16 s |
 | Gold Held | <span class="stat-malus">36</span> |
-| Hold | 6 s |
+| Hold | 5.5 s |
 | Damage | 2–12 |
 | Range | 14 blocks (line) |
 
@@ -238,7 +248,7 @@ Use the ability again to release the enemy
 | Haki | Special |
 | Cooldown | 16 s |
 | Gold Held | <span class="stat-malus">36</span> |
-| Hold | 6 s |
+| Hold | 5.5 s |
 | Damage | <span class="awk-v">2–12 (+1–+6)</span> |
 | Range | 14 blocks (line) |
 
@@ -370,6 +380,8 @@ Only as Golden Tesoro. The golem fires a beam from its eyes where the user is lo
 | Cooldown | 20 s |
 | Damage | 20 |
 | Range | 32 blocks (line) |
+| Burst Damage | 10 |
+| Burst Range | 4 blocks |
 
 </div>
 
@@ -383,5 +395,7 @@ Only as Golden Tesoro. The golem fires a beam from its eyes where the user is lo
 | Cooldown | 20 s |
 | Damage | <span class="awk-v">20 (+10)</span> |
 | Range | 32 blocks (line) |
+| Burst Damage | <span class="awk-v">10 (+5)</span> |
+| Burst Range | 4 blocks |
 
 </div>

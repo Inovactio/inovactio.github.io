@@ -147,7 +147,7 @@ A player is bound for 2 seconds
 | Cast Time | 0.3 s |
 | Range | 16 blocks (line) |
 | Damage | 8 |
-| Squeeze Damage | 7.5 |
+| Squeeze Damage | 3 |
 | Bound | 3  seconds |
 
 </div>
@@ -162,7 +162,7 @@ A player is bound for 2 seconds
 | Cast Time | 0.3 s |
 | Range | 16 blocks (line) |
 | Damage | <span class="awk-v">8 (+4)</span> |
-| Squeeze Damage | <span class="awk-v">7.5 (+3.75)</span> |
+| Squeeze Damage | <span class="awk-v">3 (+1.5)</span> |
 | Bound | 3  seconds |
 
 </div>
@@ -170,8 +170,6 @@ A player is bound for 2 seconds
 ## Mad Anchor { #mad-anchor }
 
 ![](../abilities/mad-anchor.png){ .ability-icon } *Active*
-
-Mad Anchor, the user shoots a chain with an anchor tip at what they are looking at. An enemy is hooked and dragged to the user, unless it is more than twice as big, then the user is dragged to it. A block pulls the user to it, and the fall right after does no damage
 
 Mad Anchor, the user shoots a chain with an anchor tip at what they are looking at. An enemy is hooked and dragged to the user, unless it is more than twice as big, then the user is dragged to it. A block pulls the user to it, and the fall right after does no damage
 

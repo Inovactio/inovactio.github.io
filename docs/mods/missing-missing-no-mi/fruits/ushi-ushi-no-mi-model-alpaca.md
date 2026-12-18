@@ -258,7 +258,7 @@ While in an alpaca form, the user chews for a moment, then sprays 5 globs of spi
 | Damage type | Projectile |
 | Haki | Imbuing |
 | Cooldown | 30 s |
-| Charge | 1 s |
+| Charge | 0.7 s |
 | Damage | 25 |
 
 </div>
@@ -270,7 +270,7 @@ While in an alpaca form, the user chews for a moment, then sprays 5 globs of spi
 | Damage type | Projectile |
 | Haki | Imbuing |
 | Cooldown | 30 s |
-| Charge | 1 s |
+| Charge | 0.7 s |
 | Damage | <span class="awk-v">25 (+12.5)</span> |
 
 </div>

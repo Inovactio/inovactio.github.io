@@ -72,10 +72,9 @@ With the **Alt key** it is **Giant Golem**: Giant Golem, the golems merge into o
 |---|---|---|
 | Cooldown | 30 s | 30 s |
 | Golem Health | 80 | 240 |
-| Damage | 10 | — |
 | Forms Again After | 10 s | 20 s |
 | After Haki, Water or Rain | 20 s | — |
-| Golem Damage | — | 22 |
+| Golem Damage | 10 | 22 |
 
 </div>
 
@@ -85,10 +84,9 @@ With the **Alt key** it is **Giant Golem**: Giant Golem, the golems merge into o
 |---|---|---|
 | Cooldown | 30 s | 30 s |
 | Golem Health | 80 | 240 |
-| Damage | <span class="awk-v">10 (+5)</span> | — |
 | Forms Again After | 10 s | 20 s |
 | After Haki, Water or Rain | 20 s | — |
-| Golem Damage | — | 22 |
+| Golem Damage | 10 | 22 |
 
 </div>
 
@@ -145,7 +143,7 @@ The morning star crumbles if it leaves the user's hands.
 | Stat | Value |
 |---|---|
 | Cooldown | 2 s |
-| Damage | <span class="awk-v">9 (+4.5)</span> |
+| Damage | 9 |
 
 </div>
 

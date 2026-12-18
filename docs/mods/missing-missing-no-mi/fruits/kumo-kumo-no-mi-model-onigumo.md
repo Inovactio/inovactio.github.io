@@ -251,6 +251,7 @@ While a spider-man, the user grabs the enemy in front with the six spider arms a
 | Stat | Value |
 |---|---|
 | Cooldown | 18 s |
+| Charge | 0.2 s |
 | Hold | 3 s |
 | Range | 3 blocks (line) |
 

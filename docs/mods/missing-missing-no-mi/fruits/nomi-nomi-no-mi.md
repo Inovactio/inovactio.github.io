@@ -75,6 +75,8 @@ The user pricks a creature within reach, without hurting it, and takes its blood
 
 From 100 knowledge, the user turns a Lineage Factor Sample and an apple into a SMILE of its Zoan. A SMILE is either a perfect copy of the Zoan in another colour or a failure that locks its eater in a strange body. A perfect copy comes out 50% of the time for a wooden box Zoan, 35% for an iron box one and 15% for a golden box one.
 
+A failed SMILE of a Zoan that another addon recreates gives the stats of the recreated fruit's own hybrid (since 9.2.0).
+
 | Stat | Value |
 |---|---|
 | Cooldown | 120 s |
@@ -105,9 +107,10 @@ One prick of the [Syringe](#nomi-syringe) takes one creature's blood. The Lineag
 - Up to 3 traits are stable. More make the body unstable, and every trait weaker; [Analysis](#nomi-analysis) lists a body's traits, in red when it is unstable.
 - With Race Race no Mi, a race keeps its race and gets the trait on top. A race's own trait cannot be grafted on it. The Lunarian Traits come only from a Lunarian of Race Race no Mi.
 - Villagers, illagers, the wandering trader, the allay and the vex give no trait.
+- On Minecraft 1.21.1 (since 9.2.0), the creatures Minecraft 1.21 added give traits too: the armadillo gives the Armadillo Lineage, the breeze the Breeze Lineage, and the bogged the Skeleton Lineage, like the skeleton, the stray and the skeleton horse.
 - Operators list, add, remove or clear the traits of players and creatures with `/missing nomi lineage <targets>`.
 
-50 traits, with the knowledge needed to graft each:
+52 traits (50 on Minecraft 1.20.1, which has no armadillo or breeze), with the knowledge needed to graft each:
 
 | Trait | What it does | Numbers | Knowledge |
 |---|---|---|---|
@@ -161,6 +164,8 @@ One prick of the [Syringe](#nomi-syringe) takes one creature's blood. The Lineag
 | ![](../abilities/lineage-warden-lineage.png){ .ability-mini }**Warden Lineage** | The Lineage Factor of a warden gives the bearer the might of the deep dark. | Damage +4, Max Health +10 %, Knockback Resistance +30 % | 300 |
 | ![](../abilities/lineage-wither-lineage.png){ .ability-mini }**Wither Lineage** | The Lineage Factor of the Wither gives the bearer its great body, which the Wither never takes. | Max Health +15 % | 300 |
 | ![](../abilities/lineage-dragon-lineage.png){ .ability-mini }**Dragon Lineage** | The Lineage Factor of the Ender Dragon gives the bearer a dragon's body and might. | Max Health +15 %, Damage +3, Knockback Resistance +50 % | 300 |
+| **Armadillo Lineage** | The Lineage Factor of an armadillo grows hard scutes under the bearer's skin. (Since 9.2.0, Minecraft 1.21.1 only.) | Armor +2, Toughness +1 | 100 |
+| **Breeze Lineage** | The Lineage Factor of a breeze gives the bearer a body light as the wind and blows that throw back. (Since 9.2.0, Minecraft 1.21.1 only.) | Attack Knockback +1, Jump +1 | 100 |
 
 <!-- /nomi-traits -->
 
@@ -185,6 +190,8 @@ With the **Alt key** it is **Purge Another**: From 100 knowledge, the user draws
 ![](../abilities/nomi-infusion.png){ .ability-icon } *Active*
 
 From 300 knowledge, with a Zoan fruit in one hand and a weapon or tool in the other, the user makes the weapon or tool eat the fruit and it gains a bonus from the animal while held. Whoever holds it then releases the Zoan's beast and calls it back.
+
+A Zoan that another addon recreates with a fruit of its own (the base Zoan hidden and turned into the new fruit) counts as a Zoan here (since 9.2.0): a weapon can eat the new fruit, and it releases that fruit's beast, with its own form and techniques, and gives the bonus of the Zoan it recreates.
 
 | Stat | Value |
 |---|---|

@@ -259,7 +259,7 @@ Works only in the rain or near a storm cloud
 | Haki | Special |
 | Cooldown | 25–45 s |
 | Damage | <span class="awk-v">26 (+13)</span> |
-| Lightning Burst | 10–20 |
+| Lightning Burst | <span class="awk-v">10–20 (+5–+10)</span> |
 | Infused Damage | <span class="awk-v">60 (+30)</span> |
 
 </div>
@@ -280,10 +280,11 @@ With an ally who has the Nidhoggr close by, the cloud fills with lightning and s
 | Element | Ice |
 | Haki | Special |
 | Cooldown | 20 s |
-| Charge | 1 s |
+| Charge | 0.6 s |
 | Hailstones | 8 |
 | Damage | 5 |
-| With Nidhoggr | 5–16 |
+| Arrows With Nidhoggr | 5 |
+| Arrow Damage With Nidhoggr | 16 |
 | Frozen (Doriki Gap) | 2–20 s |
 
 </div>
@@ -296,10 +297,11 @@ With an ally who has the Nidhoggr close by, the cloud fills with lightning and s
 | Element | Ice |
 | Haki | Special |
 | Cooldown | 20 s |
-| Charge | 1 s |
+| Charge | 0.6 s |
 | Hailstones | 8 |
 | Damage | <span class="awk-v">5 (+2.5)</span> |
-| With Nidhoggr | 5–16 |
+| Arrows With Nidhoggr | 5 |
+| Arrow Damage With Nidhoggr | <span class="awk-v">16 (+8)</span> |
 | Frozen (Doriki Gap) | 2–20 s |
 
 </div>

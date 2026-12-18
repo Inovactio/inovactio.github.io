@@ -26,12 +26,12 @@ This page is for:
 
 ## The files { #files }
 
-Each mod keeps its version number on 1.21.1: Missing Missing no Mi 9.1.0 for 1.21.1 is the 9.1.0 of 1.20.1, ported. The **file name** tells the two apart: the 1.21.1 jar has `1.21.1` before the version. Both files are on the same CurseForge page of each mod: take the one for your Minecraft version.
+Each mod keeps its version number on 1.21.1: Missing Missing no Mi 9.1.0 for 1.21.1 is the 9.1.0 of 1.20.1, ported; Missing Missing no Mi 9.2.0 is published for 1.21.1 only. The **file name** tells the two apart: the 1.21.1 jar has `1.21.1` before the version. Both files are on the same CurseForge page of each mod: take the one for your Minecraft version.
 
 | Mod | 1.20.1 (Forge) | 1.21.1 (NeoForge), beta |
 |---|---|---|
 | [AkumaLib](akumalib/index.md) | 7.1.0: `akumalib-7.1.0.jar` | 7.2.0: `akumalib-1.21.1-7.2.0.jar` (a release, no longer a beta) |
-| [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.0: `inomissing-9.1.0.jar` | 9.1.0: `inomissing-1.21.1-9.1.0.jar` |
+| [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.0: `inomissing-9.1.0.jar` | 9.2.0: `inomissing-1.21.1-9.2.0.jar` (a release, no longer a beta) |
 | [Race Race no Mi](mods/race-race-no-mi/index.md) | 1.0.0: `racenomi-1.0.0.jar` | 1.0.0: `racenomi-1.21.1-1.0.0.jar` |
 | [Sky Island](mods/sky-island/index.md) | 1.1.0: `inosky-1.1.0.jar` | 1.1.0: `inosky-1.21.1-1.1.0.jar` |
 | [Impel Down](mods/impel-down/index.md) | 0.2.0: `inoimpel-0.2.0.jar` | 0.2.0: `inoimpel-1.21.1-0.2.0.jar` |
@@ -60,7 +60,7 @@ What each mod needs:
 | Mod | On 1.20.1 | On 1.21.1 |
 |---|---|---|
 | AkumaLib (7.1.0 on 1.20.1, 7.2.0 on 1.21.1) | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.0 or newer; JEI, EMI and Curios optional |
-| Missing Missing no Mi 9.1.0 | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.1.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 0.11.x; Curios optional |
+| Missing Missing no Mi (9.1.0 on 1.20.1, 9.2.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.3.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 1.21.1-0.11.1 (9.2.0 does not start with 1.21.1-0.11.0); Curios optional |
 | Race Race no Mi 1.0.0 | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | AkumaLib 7.1.0 for 1.21.1 or newer; Sky Island, Impel Down and Missing Missing no Mi optional (their 1.21.1 files); Cruise is not on 1.21.1 |
 | Sky Island 1.1.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional; no Valkyrien Skies |
 | Impel Down 0.2.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional |
@@ -74,6 +74,8 @@ Every mod goes on the client **and** on the server, on both lines. Missing Missi
 
 !!! warning "Update every addon together"
     On 1.21.1, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0 all run on AkumaLib 7.1.0 for 1.21.1 or newer, and Rework Rework no Mi 1.0.0 needs 7.2.0: with it, take AkumaLib 7.2.0 for all of them. Take the 1.21.1 file of each.
+
+    Missing Missing no Mi 9.2.0 needs AkumaLib 7.3.0 for 1.21.1 and Mine Mine no Mi 1.21.1-0.11.1, and does not start with Mine Mine no Mi 1.21.1-0.11.0: with it, update both on the server and on every client.
 
     **AkumaLib 7.1.0 and 7.2.0 do not connect to each other**: a 7.1.0 game cannot join a 7.2.0 server, nor the other way round. Update the server and every player together.
 
@@ -110,7 +112,10 @@ All of [In every mod](#all-mods), and the [base mod fixes](#base-mod-fixes) belo
 
 Version 7.2.0 is on 1.21.1 only. What it adds there: the fruits an addon remakes take the place of the originals, art teachers come with the base mod's trainers, a rare master NPC knows Rokuogan, and an NPC whose Zoan fruit is awakened takes its awakened forms. All of it: [changelog](akumalib/changelog.md#v7-2-0-1-21-1).
 
-### Missing Missing no Mi 9.1.0 { #missing }
+### Missing Missing no Mi { #missing }
+
+On 1.21.1, Missing Missing no Mi 9.1.0 was a beta; 9.2.0 is the first stable version there, and is for 1.21.1 only (1.20.1 stays at 9.1.0). What 9.2.0 adds: [changelog](mods/missing-missing-no-mi/changelog.md#v9-2-0-1-21-1). What plays differently from 1.20.1:
+
 
 - **Damage follows the base mod's 1.21 calculation.** The base mod now deals a blow in its own way, and some figures move a little:
     - **Armour counts twice**: the game's own armour lowers a blow first, then the base mod takes off its own protection. A body with 10 armour points takes about 20 % less than on 1.20.1.
@@ -124,7 +129,7 @@ Version 7.2.0 is on 1.21.1 only. What it adds there: the fruits an addon remakes
 - **Doron's outfits keep their 1.20.1 armour.**
 - **No Infusion no Mi.** That addon is not on 1.21.1, so the Nomi Nomi's infusion is the only one there. For datapack authors, the infusion bonuses are now a data map (see [Datapacks](#datapacks)).
 - **The base mod's Hasshoken and sword-style techniques are gone** from its 1.21.1 version.
-- **The creatures new in 1.21 give no Lineage Factor trait**: the armadillo, the bogged and the breeze.
+- **The creatures new in 1.21 give Lineage Factor traits** (since 9.2.0): the armadillo the Armadillo Lineage, the breeze the Breeze Lineage, the bogged the Skeleton Lineage ([Lineage Factor traits](mods/missing-missing-no-mi/fruits/nomi-nomi-no-mi.md#lineage-factor-traits)). 9.1.0 for 1.21.1 gave none.
 - Base mod fixes from AkumaLib that Missing players will see: Kyubi's Vanish hides its user again; Nuke's Pass and the techniques that cross walls go through them again; after a death, your technique bar comes back with its cooldowns; riding a base mod NPC puts you on top of it, and NPCs sit on mounts as players do.
 
 ### Race Race no Mi 1.0.0 { #race }

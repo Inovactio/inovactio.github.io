@@ -62,7 +62,21 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 ![Puropera](../forms/puropera.png){ .form-picture }
 
+<div class="awk-n" markdown>
+
 Transforms the top of the user's head into a propeller allowing them to fly while it spins, their legs spins too. An ally can ride on their back. Taking a melee hit stops it
+
+</div>
+
+<div class="awk-a" markdown>
+
+Transforms the top of the user's head into a propeller allowing them to fly while it spins, their legs spins too. An ally can ride on their back. <span class="awk-v">Taking a melee hit does not stop it.</span>
+
+</div>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 2 s |
 
 ## Toppu: Matasaburo { #toppu-matasaburo }
 
@@ -78,7 +92,7 @@ The user spins with their arms spinning around them like a rotor, creating a str
 | Haki | Special |
 | Cooldown | 10 s |
 | Damage | 6 |
-| Range | 10 blocks (cone) |
+| Range | 10 blocks (cone) 70° |
 
 </div>
 
@@ -90,7 +104,7 @@ The user spins with their arms spinning around them like a rotor, creating a str
 | Haki | Special |
 | Cooldown | 10 s |
 | Damage | <span class="awk-v">12 (+6)</span> |
-| Range | <span class="awk-v">16 blocks (cone) 50°</span> |
+| Range | <span class="awk-v">16 blocks (cone) 100°</span> |
 
 </div>
 

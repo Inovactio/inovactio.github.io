@@ -110,6 +110,8 @@ An animal loses the look when it is hit.
 | Cooldown | 30 s |
 | Range | 12 blocks (line) |
 | Range | 10 blocks (area) |
+| Hold | 30 s |
+| Animals at Most | 8 |
 
 ## Ask the Mirrors { #mira-ask }
 

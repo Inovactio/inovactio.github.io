@@ -193,7 +193,7 @@ While the scissors are active, the user cuts the ground under them and raises it
 | Stat | Value |
 |---|---|
 | Cooldown | 15 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Hold | 10 s |
 
 </div>
@@ -205,7 +205,7 @@ While the scissors are active, the user cuts the ground under them and raises it
 | Stat | Value |
 |---|---|
 | Cooldown | 15 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Hold | <span class="awk-v">20 s</span> |
 
 </div>
@@ -314,7 +314,7 @@ While the scissors are active, the user cuts a strip of the ground and unrolls i
 | Stat | Value |
 |---|---|
 | Cooldown | 15 s |
-| Charge | 1 s |
+| Charge | 0.55 s |
 | Hold | 10 s |
 | Range | 24 blocks (line) |
 
@@ -329,7 +329,7 @@ While the scissors are active, the user cuts a strip of the ground <span class="
 | Stat | Value |
 |---|---|
 | Cooldown | 15 s |
-| Charge | 1 s |
+| Charge | 0.55 s |
 | Hold | <span class="awk-v">30 s</span> |
 | Range | <span class="awk-v">48 blocks (line)</span> |
 

@@ -77,6 +77,7 @@ With the **Alt key** it is **Scattered**: the balls scatter. Arrows and shots mi
 
 | Stat | Bunched | Scattered |
 |---|---|---|
+| Cooldown | 10 s | 10 s |
 | Time Lost per Dodge | <span class="stat-malus">1 s</span> | <span class="stat-malus">1 s</span> |
 | Duration | 20 s | 20 s |
 | Movement Speed | <span class="stat-malus">-30 %</span> | <span class="stat-malus">-50 %</span> |

@@ -160,7 +160,7 @@ Transforms the user into a big zebra that runs fast and can carry another player
 
 Allows another player to ride on the horse's back. The rider keeps fighting with their abilities and weapons and holds on at the gallop
 
-Requires Uma Walk Point to be active.
+Requires Zebra Walk Point to be active.
 
 ## Uma Kamitsuki { #uma-kamitsuki }
 

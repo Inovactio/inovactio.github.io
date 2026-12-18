@@ -187,7 +187,7 @@ Use the ability again for Kyusui, the roots drain the enemies every second, heal
 | Range | <span class="awk-v">8 blocks (area)</span> | — |
 | Range | <span class="awk-v">24 blocks (line)</span> | — |
 | Max Targets | <span class="awk-v">10</span> | — |
-| Kyusui Drain per Second | 5 | — |
+| Kyusui Drain per Second | <span class="awk-v">5 (+2.5)</span> | — |
 | Kyusui Heals | <span class="awk-v">100 %</span> | — |
 | Wave Length | — | <span class="awk-v">30 blocks</span> |
 | Wave Width | — | <span class="awk-v">6 blocks</span> |
@@ -312,7 +312,7 @@ Two arms of sharp roots grow out of the user's back. While active, each of their
 | Haki | Hardening |
 | Cooldown | 20 s |
 | Duration | <span class="awk-v">60 s</span> |
-| Root Arm Blow | 8 |
+| Root Arm Blow | <span class="awk-v">8 (+4)</span> |
 | Bleeding | <span class="awk-v">6 s</span> |
 
 </div>
@@ -380,7 +380,7 @@ The size can be changed before using it, the giant golem lasts less and has a lo
 | Size | x8 |
 | Fist Damage | +30 |
 | Armor | +14 |
-| Charge | 1 s |
+| Charge | 0.5 s |
 
 </div>
 
@@ -405,7 +405,7 @@ The size can be changed before using it, the giant golem lasts less and has a lo
 | Size | x8 |
 | Fist Damage | <span class="awk-v">+45</span> |
 | Armor | +14 |
-| Charge | 1 s |
+| Charge | 0.5 s |
 
 - The fruit is read as the golem rises: a golem that rose awakened keeps these values to its end. The cooldown still grows with the share of the hold spent as a golem, out of the longer hold.
 - The fighting golem's punches get +7 on top of the +14 below.

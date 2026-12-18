@@ -235,7 +235,7 @@ Thorns grow on the edge of the weapon the user holds and it becomes a saw, for a
 |---|---|
 | Cooldown | 30 s |
 | Hold | 20 s |
-| Damage | 10 |
+| Damage per Blow | +10 |
 
 </div>
 
@@ -245,7 +245,7 @@ Thorns grow on the edge of the weapon the user holds and it becomes a saw, for a
 |---|---|
 | Cooldown | 30 s |
 | Hold | 20 s |
-| Damage | <span class="awk-v">10 (+5)</span> |
+| Damage per Blow | +10 |
 
 </div>
 

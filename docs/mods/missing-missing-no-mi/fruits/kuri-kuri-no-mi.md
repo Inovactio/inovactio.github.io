@@ -133,6 +133,7 @@ A tentacle of cream shoots at the enemy the user looks at, burns it and pulls it
 | Enemies | <span class="awk-v">3</span> |
 | Damage, the Other Enemies | <span class="awk-v">50 %</span> |
 | Stuck | <span class="awk-v">1–1.5 s</span> |
+| Stuck, a Player or a Boss | <span class="awk-v">0.5–0.75 s</span> |
 
 </div>
 
@@ -206,6 +207,7 @@ The cream keeps spreading. Boiling, using it again hardens it into caramel inste
 | Range | <span class="awk-v">12 blocks (area)</span> |
 | Hardened | <span class="awk-v">4 s</span> |
 | Feet Held | <span class="awk-v">1.5 s</span> |
+| Feet Held, a Player or a Boss | <span class="awk-v">0.75 s</span> |
 | Cream Burn each Half Second | 1.5 s |
 
 </div>
@@ -312,7 +314,7 @@ Every blow it stops heats the cream. When the user comes out or the shell breaks
 
 The body of the user is always covered with cream. Whoever hits the user with a bare hand is burnt by the cream. Hitting the user with a weapon does not burn.
 
-The cream of every ability burns. The burn hurts 2 every second, each touch of cream makes it last longer up to 10 seconds and water washes it off. What fire can't hurt the cream can't burn.
+The cream of every ability burns. The burn hurts every second, more the hotter the cream, each touch of cream makes it last longer up to 10 seconds and water washes it off. What fire can't hurt the cream can't burn.
 
 <div class="awk-n" markdown>
 

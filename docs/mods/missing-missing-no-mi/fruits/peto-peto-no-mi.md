@@ -56,7 +56,7 @@ The **Alt key** picks: **Lie Down** or **Drop**
 | Stat | Lie Down | Drop |
 |---|---|---|
 | Cooldown | 6 s | 6 s |
-| Hold | 3 s | 4 s |
+| Hold | 2.5 s | 4 s |
 | Range | 20 blocks (line) | 20 blocks (line) |
 
 ## Full Strength { #full-strength }

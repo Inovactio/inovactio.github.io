@@ -49,7 +49,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 ![Kama Tsume](../forms/kama-tsume.png){ .form-picture }
 
-The user extends their nails into long sickles, increasing the damage of their punches while active. A bare hand with the nails out counts as a sword. A Black Leg user grows them on the feet instead.
+The user extends their nails into long sickles, increasing the damage of their punches while active. A bare hand with the nails out counts as a sword. A Black Leg user grows them on the feet instead. The longer the nails were out, the longer the cooldown after they go back in.
 
 <div class="awk-n" markdown>
 
@@ -281,7 +281,7 @@ The user sweeps the air with their nails for a short time, cutting all enemy pro
 | Stat | Value |
 |---|---|
 | Cooldown | 12 s |
-| Hold | 2 s |
+| Hold | 1.5 s |
 | Range | 3.5 blocks (area) |
 
 - The sweep lasts 1.5 s (the tooltip rounds it to 2 s).

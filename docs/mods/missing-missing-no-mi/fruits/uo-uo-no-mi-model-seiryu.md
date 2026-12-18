@@ -271,6 +271,8 @@ The user throws a fan of wind blades that cut the first enemy they meet. The dra
 
 The user wraps their tail around the enemy they look at and squeezes it. As the dragon it is Whisker Grab, a whisker catching the enemy from further away. Use the ability again to throw it, it gets hurt if it hits a wall
 
+The hybrid holds the prey in front of it, a little to the side of its tail, where the user sees it without it hiding the aim, and the coiled tail shows in first person too. When a wall leaves no room there, the prey is held beside the waist instead. The dragon holds it out beside its muzzle for 1.5 s, the hybrid for 3 s
+
 <div class="awk-n" markdown>
 
 | Stat | Value |
@@ -278,7 +280,7 @@ The user wraps their tail around the enemy they look at and squeezes it. As the 
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 15 s |
-| Hold | 3 s |
+| Hold | 1.5–3 s |
 | Damage | 26–22 |
 | Range | 6–18 blocks (line) |
 
@@ -291,7 +293,7 @@ The user wraps their tail around the enemy they look at and squeezes it. As the 
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 15 s |
-| Hold | 3 s |
+| Hold | 1.5–3 s |
 | Damage | <span class="awk-v">26–22 (+13–+11)</span> |
 | Range | 6–18 blocks (line) |
 
@@ -447,7 +449,7 @@ With the **Alt key** it is **Hail Storm**: With Hail Storm a storm cloud gathers
 | Element | Lightning | Lightning |
 | Haki | Special | Special |
 | Cooldown | 25 s | 25 s |
-| Damage | 32 | 48 |
+| Damage | 32 | 44 |
 | Range | 48 blocks (area) | 60 blocks (line) |
 | Bolts | 6 | — |
 | Hold | — | 6 s |
@@ -462,7 +464,7 @@ With the **Alt key** it is **Hail Storm**: With Hail Storm a storm cloud gathers
 | Element | Lightning | Lightning |
 | Haki | Special | Special |
 | Cooldown | 25 s | 25 s |
-| Damage | <span class="awk-v">32 (+16)</span> | <span class="awk-v">48 (+24)</span> |
+| Damage | <span class="awk-v">32 (+16)</span> | <span class="awk-v">44 (+22)</span> |
 | Range | 48 blocks (area) | 60 blocks (line) |
 | Bolts | 6 | — |
 | Hold | — | 6 s |

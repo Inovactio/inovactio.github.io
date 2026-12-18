@@ -188,9 +188,9 @@ The user takes the scent of the creature they look at, even through walls, or el
 
 ![](../abilities/hound-hunting-run.png){ .ability-icon } *Active*
 
-The user runs their prey down, they run much faster, even faster toward a marked prey, and their first hit on it strikes harder and ends the run. Use the ability again to stop.
-
 <div class="awk-n" markdown>
+
+The user runs their prey down, they run much faster, even faster toward a marked prey, and their first hit on it strikes harder and ends the run. Use the ability again to stop.
 
 | Stat | Value |
 |---|---|
@@ -203,6 +203,8 @@ The user runs their prey down, they run much faster, even faster toward a marked
 </div>
 
 <div class="awk-a" markdown>
+
+The user runs their prey down, they run much faster, even faster toward a marked prey, and <span class="awk-v">every hit on it strikes harder without ending the run</span>. Use the ability again to stop.
 
 | Stat | Value |
 |---|---|
@@ -244,7 +246,7 @@ The user bites the enemy in front and does not let go while the key is held, lon
 | Cooldown | 18 s |
 | Damage | <span class="awk-v">19 (+9.5)</span> |
 | Range | 3 blocks (line) |
-| Damage per Second | 3 |
+| Damage per Second | <span class="awk-v">3 (+1.5)</span> |
 | Hold | <span class="awk-v">5 s</span> |
 | Hold on the Prey | <span class="awk-v">6 s</span> |
 
@@ -261,7 +263,7 @@ The user bays like a hunting hound. The enemies in front are stunned for a momen
 | Stat | Value |
 |---|---|
 | Cooldown | 22 s |
-| Range | 8 blocks (line) |
+| Range | 8 blocks (cone) |
 | Stun | 1.5 s |
 | Glow | 6 s |
 
@@ -272,7 +274,7 @@ The user bays like a hunting hound. The enemies in front are stunned for a momen
 | Stat | Value |
 |---|---|
 | Cooldown | 22 s |
-| Range | <span class="awk-v">12 blocks (line)</span> |
+| Range | <span class="awk-v">12 blocks (cone)</span> |
 | Stun | <span class="awk-v">2.5 s</span> |
 | Glow | 6 s |
 

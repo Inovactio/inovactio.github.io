@@ -155,7 +155,7 @@ The user fires arrows from the hand one after the other like a gun. Each one goe
 
 ![Constriction](../objects/constriction.png){ .form-picture }
 
-Strips wrap round the target and up to 2 enemies next to it. They are held in place and crushed and can barely breathe.
+Strips wrap round the target and up to 2 enemies next to it. They are crushed, can barely move or breathe and cannot jump.
 
 ![](../abilities/carry.png){ .effect-mini }With the **Alt key** it is **Carry**: Strips bind the target and carry it in front of the user, whatever its size. Use again to throw it. A carried body breaks free if it lands a hit on the user.
 
@@ -254,7 +254,7 @@ A flat path of arrows unrolls from the user's feet. The user skates fast on it w
 
 ![](../abilities/acceleration.png){ .ability-icon } *Active*
 
-The user sets an arrow for the next blows to follow. Up to 3 hits, bare-handed or with the lance, are faster and stronger and throw enemies further. Using it again stops it, and the cooldown grows with the hits used.
+The user sets an arrow for the next blows to follow. Up to 3 hits, bare-handed or with the lance, are faster and stronger and throw enemies further. Using it again stops it, and the cooldown grows with the hits used. Only a bare blow or Arrow Lance spends a charge (the lance one, not two); the other techniques spend none.
 
 | Stat | Value |
 |---|---|
