@@ -8,6 +8,9 @@ A humanoid pose written against `HumanoidModel` shows on a player. Whether it sh
 | **full** morph whose model extends `HumanoidMorphModel` (a winged flyer, for instance) | plays on the model's arms, which may be wings |
 | **full** morph on a quadruped or other non-humanoid model | **nothing** |
 
+!!! note "A hybrid that is a human with additions keeps the race body"
+    The maintainer's rule (2026-12-17): such a hybrid (wings, ears, a tail, claws over the player, nothing of him hidden or reshaped) keeps a race's long legs, long arms, neck or broad chest, and its additions follow them. Build it as grafts on the player's parts and declare it with `DataMorphInfo.keepsBody()` or `AkumaBody.keptUnder`. Only a remade body keeps its own model on a man's limbs. See [Races, body shape](../utilities/races.md#body-shape).
+
 ## How a full morph renders an animation
 
 The base mod's `MorphRenderer.renderModel` runs, in this order:

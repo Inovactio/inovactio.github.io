@@ -41,6 +41,40 @@ public class SwoopAbility extends DiveStrikeAbility {
 !!! warning "The dive is driven where the body is simulated"
     A player's own client moves the player. Steered from the server, the dive was a velocity packet every tick and stuttered under latency. The target and the point are the server's, told to the player's client before the dive starts ([`ServerAim`](#serveraim)); the client flies him there, and the strike and the end stay the server's.
 
+## `LeapStrikeAbility`
+
+*Since 7.3.0 (#994, from Race's mink leaps and Demon Leap).* A leap at a quarry, then a strike. From the ground only (`AkumaUseChecks.ON_GROUND`), the server throws the user once at the press (`AkumaMotion.launch`) so that he lands where `leapTo` says, and the player's own client flies the throw. The fall is spared. After 3 ticks in the air it lands on the ground or in water; then `land` strikes, unless he died, left the game or struck already, and the cooldown starts.
+
+A `Leap(distance, up, longest, steer, inFlight)` gives the flight: `distance` and `up` (blocks a tick upward) are a man's and grow with his `REACH`; `steer` steers the fall onto the quarry (0.9 a tick for a man, grown with `MOVEMENT`) and lands it on an enemy under it; `inFlight` strikes the first enemy met on the way (`strike`), which ends the leap with no landing blow.
+
+```java
+public class PounceAbility extends LeapStrikeAbility {
+
+    private static final Leap LEAP = new Leap(16.0F, 1.0D, 100, false, false);
+
+    @Override protected Leap leap() { return LEAP; }
+    @Override protected float leapCooldown(LivingEntity user) { return 200.0F; }
+
+    @Override
+    protected void land(ServerLevel level, LivingEntity user) {
+        for (LivingEntity target : AkumaAim.around(user, 3.0F, this.getCore())) {
+            this.dealDamageComponent.hurtTarget(user, target, AkumaAbilityHelper.scaledDamage(10.0F));
+        }
+    }
+}
+```
+
+| Hook | For |
+|---|---|
+| `findQuarry(user)` | whom it leaps at; by default the body in sight within `distance` |
+| `leapTo(user, quarry)` | where it lands, from his feet; by default the quarry's feet, and with none the press fails |
+| `mayStrike(user, other)` | whom a steered leap lands on and an in-flight one strikes; an enemy by default |
+| `onLeap(user)`, `onFlight(level, user, airborne)` | pose, sound, what it shows in the air, server side |
+| `strike(level, user, target, way)` | an in-flight leap's blow |
+| `onLeapEnd(user)` | either side, however it ended, before the landing blows: stop a pose |
+
+`AkumaMotion.launch(to, up)` is the throw alone: the velocity that lands a body `to` away, counted tick by tick as the game moves it.
+
 ## `GustAbility`
 
 One great blow of air in front of its user: a beat of wings, a breath, a fan.

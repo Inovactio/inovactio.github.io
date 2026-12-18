@@ -128,7 +128,36 @@ Legs posed by another animation are not lowered. A man's legs take nothing.
 
 **First person.** The real arm, straight, with the hand where the game puts a hand: the added length goes towards the shoulder, off screen. A Black Leg's first-person leg stays a man's.
 
-**Forms.** Any full form or hybrid gives back a man's body at the entity's size until it ends: their models are made for a man's limbs (maintainer, 2026-11-01).
+**Forms** (*the maintainer's rule of 2026-12-17, replacing his rule of 2026-11-01*). A hybrid that is a human with additions keeps the body: Missing's Batto Batto bat hybrid is the player with two wings on his back, so a Longleg in it keeps his long legs, a Longarm his long arms, a Snakeneck his neck, a Buccaneer his chest, and so on for every race that changes the body. Its additions (wings, ears, a tail, claws) are drawn over that body and follow its parts. Only a form whose body is remade (a full form, or a hybrid that hides or reshapes the player's limbs or torso) keeps its own model on a man's body at the entity's size, as before.
+
+| Longleg | Longarm | Snakeneck | Buccaneer |
+|---|---|---|---|
+| ![A Longleg in a bat hybrid](../../assets/akumalib/races/kept-body-longleg.png){ width="200" loading="lazy" } | ![A Longarm in a bat hybrid](../../assets/akumalib/races/kept-body-longarm.png){ width="200" loading="lazy" } | ![A Snakeneck in a bat hybrid](../../assets/akumalib/races/kept-body-neck.png){ width="200" loading="lazy" } | ![A Buccaneer in a bat hybrid](../../assets/akumalib/races/kept-body-buccaneer.png){ width="200" loading="lazy" } |
+
+In each picture, before 7.3.0 on the left (a man's body under the hybrid) and since 7.3.0 on the right (the race body kept, the wings on it): plain, the hybrid from the front, the back and the side, flying, crouching, and for the Longarm first person, for the Buccaneer a coat on the broad chest.
+
+Every new hybrid model says which kind it is. A human with additions is built as grafts over the player's own parts (a partial morph that hides nothing and moves nothing of his), and declares it:
+
+```java
+new DataMorphInfo(BatAssaultPointAbility.INSTANCE).texture(TEXTURE).box(STANDING, CROUCHING).partial().keepsBody();
+AkumaBody.keptUnder(MyMorphs.MY_HYBRID);   // a form that is not a DataMorphInfo (a base mod MorphInfo), on both sides
+```
+
+Undeclared, a form keeps a man's body: nothing changes for the forms written before. An addon sorts every partial form of its own into one camp or the other in a GameTest, so a new one fails by name until it is sorted (Missing's `KeptBodyGameTests`). The base mod's human-with-additions hybrids (Hana Wings, Hana Calendula, Kame Walk, Punk Corna Dio) are declared by AkumaLib itself. The size forms, the player's own body larger or smaller and drawn by the player's renderer (Deka, Gomu Gigant, Mini, Inga Zarashi, Volt Amaru, an addon's form built the same way: `PlayerBodyMorphs`), keep the body with nothing to declare: a Longleg in Deka is a big Longleg (`LongBodies.kept`, on the client; a form with a model of its own, the Daibutsu's bulk, keeps its model). `AkumaBody.bodyKept(entity)` tells whether an entity's own body is drawn now (no form, or only partial forms that keep it), on either side; the body of a state (`declare(Function)`) holds under any form, being that form's own, and wins over the race's.
+
+Under a form that keeps the body, the base mod's partial layer draws the form's model on the real parts (`KeptBodyGrafts`), for that drawing only: its head, torso, arms and legs take the real ones' pose and girth (a long neck's head, shoulders set out by a broad chest, long legs' crawl), then its additions are anchored by where they are rooted on a man:
+
+| Rooted on | Follows |
+|---|---|
+| the torso, in the outer half of a man's back or front (\|z\| 1 or more of his 2) | moves out by the real chest's depth at its height (a wing stays on the back of a broad chest) |
+| the torso, in the outer quarter of a man's sides (\|x\| 3 or more of his 4) | moves out by the real chest's width at its height |
+| an arm, in its lower half (below a man's elbow, y over 4) | the hand, through the elbows: the same distance above the hand (claws, paws, a fur cuff) |
+| an arm's upper half, the head, the hat | their part, as on a man |
+| a leg, in its lower half (y over 6) | the foot, through the knee |
+
+**Race layers under a form** (*the maintainer's rule of 2026-12-17*). A form that keeps the body keeps every race layer (wings, antennae, horns, fins, a mink's or a Tontatta's looks). A layer on a part the form hides goes with that part, by itself: each race model takes its part's visibility with its pose (`this.head.visible = wearer.head.visible`), so a form that hides the arms hides the fishman's forearm fins. A layer on a spot the form's own model takes gives way to it: the form says which, in one word, `DataMorphInfo.covers(Cover...)` or `AkumaBody.covers(supplier, Cover...)`. `BACK`: the race's wings and a fishman's dorsal fin (under bat wings, a sail, a shell). `MUZZLE`: a fishman's jaws and saw, a Tontatta's nose (under a muzzle, a beak, a mask). `SKULL`: antennae, a mink's ears, a fishman's crest and head lobes (under a hood, animal ears, an animal on the head). `TAIL`: a mink's, a fishman's or a Tontatta's tail. A race model's parts find their spot by name (`RaceCovers`: `fin`, `muzzle`, `rostrum`, `jaw_base`, `upper_jaw`, `lower_jaw`, `crest`, `lobe_*`, `ear_*`, `tail`): a new race names its parts the same way and needs nothing else. The Oni's horns stay, the form making room for them. A whole beast drops them all, the Oni's horns excepted (Missing's `ZoanHorns`, one `Spot` per form).
+
+So an addition is modelled once, on a man's limbs, and placed where it belongs on any body. What runs along a whole limb (a sleeve of fur from shoulder to wrist) cannot bend at elbows and knees: keep such pieces short, at one end. The armour, the cape, the held items, first person and the size are the body's, as without a form: a hybrid that keeps the body must not refit them to its own parts (Missing's `ArmourFit` and `CapeFit` only act on graft parts bigger than a man's).
 
 `gradlew checkLayers` measures these bodies too: no two faces of a body or of its armour in one plane, the held item's point at the end of the arm, and the arm's two ends reading the skin where a man's do.
 ## Dwarves

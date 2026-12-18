@@ -19,6 +19,8 @@ One entity is ready to spawn as it is, registered and drawn by the library:
 |---|---|---|
 | `TornGroundEntity` | a mass of real ground torn out, carried over its owner's head, thrown, burst on what it meets | [Torn ground](torn-ground.md) |
 
+Six wild beasts are ready to spawn too, registered, drawn and animated by the library, and kept by an addon's `BeastKeeper` if it wants them for its own: the Sphinx, the Basilisk, the Manticore, the venomous spider, the puzzle scorpion and the white wolf ([Shared beasts](beasts.md)).
+
 NPCs of an addon get their look from the library:
 
 | Helper | For | Page |

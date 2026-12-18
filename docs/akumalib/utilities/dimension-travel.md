@@ -25,6 +25,8 @@ None of them looks like a bug until somebody is in the air.
 
 **Fall distance** is cleared on arrival, or a launch turns into a death.
 
+⚠️ **The block a player last stood on is forgotten** (*since 7.3.0*, #1340). A player keeps `mainSupportingBlockPos` across a change of world, and his next tick reads that block in the new world, at the old world's coordinates: a far chunk loaded, or generated, on the server thread. `send` and `place` clear it; his next tick on the ground sets it again.
+
 ## What `send` returns
 
 The entity as it exists in the destination — `changeDimension` returns a **new** instance, not the one you passed. Pass a rider or its vehicle; either way the whole stack moves, and you get back the counterpart of whatever you handed in.

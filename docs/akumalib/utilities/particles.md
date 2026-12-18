@@ -28,6 +28,19 @@ grown with the user (`REACH`; a `null` user keeps it as written), its frames run
 `null`. `ParticleBursts.onBody(entity, side, ahead, up)` gives a point on a body from a man's numbers, grown with its height
 and turned with it.
 
+*Since 7.3.0 (#993).* The base mod's lightning (`LightningDischargeEntity`) in a kit's own colours:
+`ParticleBursts.discharge(level, user, ability, at, length, bolts, life, core, glow)` sends `bolts` bolts every way round `at`,
+`length` blocks long for a man, seen `life` ticks; `ParticleBursts.dischargePath(level, user, ability, from, to, step, length, life, core, glow)`
+sends one of three bolts every `step` blocks from `from` to `to`. The user owns them, so a discharge grows with his size, and
+the path's step grows with his `REACH` as well: a big body's path has as many discharges a block as a man's has a block of his.
+The base mod adds a discharge's colour to what is behind it: a pale colour comes out white, give a deeper one (Race's minks:
+core `(40, 120, 220)`, glow `(20, 70, 200, 150)`).
+
+<figure markdown>
+![Discharges at SIZE 1 and SIZE 4](../../assets/akumalib/particles/discharges-by-size.png){ loading="lazy" }
+<figcaption>Race's mink discharges in blue: a man (SIZE 1) on top, a SIZE 4 body below; on the left a <code>dischargePath</code>, on the right a <code>discharge</code> round the user.</figcaption>
+</figure>
+
 A particle type is never written in a world or a player: it lives in packets and the `/particle` command only, so moving
 a mod's particle onto a shared one needs no remap.
 

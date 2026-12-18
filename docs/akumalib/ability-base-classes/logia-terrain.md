@@ -172,13 +172,35 @@ A **permanent** land writes its tiers in the world's saved ones (`LogiaTerrainTi
 
 ## The library's lands: blocks and biomes
 
-Three lands come with the library, for any logia that wants them (Missing's Ame Ame no Mi, #1691, and Pasa Pasa no Mi, #1690; the scorched land, #1303, for a fire or magma logia). They hold no fruit's logic: what a land does to bodies stays its ability's, read from `land().tier(body)`.
+Five lands come with the library, for any logia that wants them (Missing's Ame Ame no Mi, #1691, and Pasa Pasa no Mi, #1690; the scorched land, #1303, for a fire or magma logia; the darkness land, #1365, and the smoke land, #1371). They hold no fruit's logic: what a land does to bodies stays its ability's, read from `land().tier(body)`.
 
 | Land | Biome (`AkumaBiomes`) | Blocks (`AkumaBlocks`) |
 |---|---|---|
 | Green candy | `akumalib:green_candy_land` | `hardened_syrup`, `dark_hardened_syrup` (clear, as honey), `liquid_syrup` (sunk into to half its height and waded through slowly, as powder snow; never flows; no swimming, drowning or suffocating; a body marked `AkumaEffects.LIQUID_SYRUP_SPARED`, which the land lays on its user and allies, wades at full speed), `crystal_sugar`, `candy_cane` (a pillar on three axes), `sugar_crystals`, `syrup_pad` (lies on water as a lily pad: what this land makes of another land's lily pads) |
 | Paper | `akumalib:paper_land` | `paper_block`, `written_paper`, `crumpled_paper`, `paper_stack`, `paper_sheets` (a carpet), `book_cover` |
 | Scorched | `akumalib:scorched_land` (ash-grey grass and leaves, a smoky orange sky, no rain, ash and embers in the air: the particle `AkumaParticles.SCORCHED_ASH`) | `charred_ground`, `ash`, `embers` (a faint light), `charred_log` (a pillar on three axes, for the trees); none of them burns. Its small flames are the library's `still_flame` (`StillFlames`, see [blocks](../utilities/blocks.md)), decor to the other lands |
+| Darkness | `akumalib:darkness_land` (near-black grass and leaves, a black sky and a black fog that ends at 16 blocks ([`BiomeFog`](../utilities/sight-and-fog.md)), no rain, black smoke with a purple fringe in the air: the particle `AkumaParticles.DARKNESS_SMOKE`, which never glows) | `darkness_ground`, `deep_darkness`, `swallowing_darkness` (a black ground that ripples, deeper at each tier; the last one a whirl), `blackened_log` (a pillar on three axes, for the trees); none of them burns |
+| Smoke | `akumalib:smoke_land` (ash-grey grass and leaves through the biome's colours, a washed-out sky, a white-grey fog that ends at 24 blocks ([`BiomeFog`](../utilities/sight-and-fog.md)), the white ash of the basalt deltas in the air, a low wind and the hiss of fumaroles, no rain) | none: smoke smothers the land, it does not turn it. The land works through the biome (`biomeTier = 1`) and the `tree` hook (its leaves taken at `treeTier = 2`, bare trunks left); `turns` answers null. Its fumaroles are the addon's particles. Its `owns` answers the relief (`LogiaTerrainSpread.TERRAIN`), so that a permanent land's saved columns stay its own. A bare trunk is no tree to `NaturalTrees`: at a later cast its column is left as a build's |
+
+<figure markdown>
+![The darkness land](../../assets/akumalib/lands/darkness-land.png){ loading="lazy" }
+<figcaption>The darkness land: the plains before, the land after (blackened trees, black smoke with a purple fringe), the darkness ground close.</figcaption>
+</figure>
+
+<figure markdown>
+![The smoke land](../../assets/akumalib/lands/smoke-land.png){ loading="lazy" }
+<figcaption>The smoke land: the plains before, the land after, its fog ending at 24 blocks (the stands are 2, 6 and 12 blocks away). No block is turned but the leaves.</figcaption>
+</figure>
+
+<figure markdown>
+![The darkness land's blocks beside vanilla's](../../assets/akumalib/lands/land-blocks.png){ loading="lazy" }
+<figcaption>The new blocks beside vanilla's. Logs, left to right: mangrove, crimson stem, the charred log, dark oak, the blackened log (new). Back row (vanilla): mud, deepslate, sculk, coal block, blackstone, obsidian. Front row: the charred ground, then the swallowing darkness, the deep darkness and the darkness ground (new).</figcaption>
+</figure>
+
+<figure markdown>
+![The three darkness grounds rippling](../../assets/akumalib/lands/darkness-grounds-ripple.gif){ loading="lazy" }
+<figcaption>The darkness grounds ripple slowly, deeper at each tier; the swallowing darkness whirls.</figcaption>
+</figure>
 
 - The biomes are data files (`data/akumalib/worldgen/biome/`) with the plains' creatures and no features: no world generation places them, only an ability does. `AkumaBiomes.holder(level, key)` gives the holder for `biome()`.
 - Every paper block burns as planks do (`BurningBlock`): fire spreads over a paper land and burns it, permanent or not. A temporary land still comes back whole: `TemporaryBlocks` gives a burnt swapped block its old block back at the end, though the game's fire tells no event.
@@ -187,5 +209,7 @@ Three lands come with the library, for any logia that wants them (Missing's Ame 
 ## Tests
 
 `LogiaTerrainShellGameTests` drives two lands with a shell: a mountain higher than the land reaches, with a cliff and an overhang (no block of the old land left in sight, counted from the world), a hut and a post left alone, a tree given to the logia, a structure left or its ground taken, and the two lands over one another, temporary and for good, in both orders. Its ticks and its end are timed in the log (`[PERF-logia-shell]`).
+
+`DarknessSmokeLandsGameTests` drives a darkness land and a smoke land as an addon would write them, temporary then permanent: the darkness ground deeper at each tier, a tree blackened, the biome turned; the smoke land changing no block but the leaves; everything back, or kept. `logiaTerrainShellTakesADarknessLand` has another land take a darkness land.
 
 `LogiaTerrainSpreadGameTests` drives a logia of its own, frost (snow at tier 1, the snowy plains at tier 2, ice at tier 3), by hand: the wave and the slope, the waits, nothing grown over stone, everything given back when temporary, and when permanent the blocks and biome kept, the saved tiers only where it grew, and the ice grown again at a second cast. Daishinrin's own tests (`DaishinrinGameTests`, Missing) cover the rest at full size: the death, the logout, the size of the user, the cost of a tick at radius 64.

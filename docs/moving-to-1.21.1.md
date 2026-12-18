@@ -15,7 +15,7 @@ tags:
 
 Seven of the mods now have a version for **Minecraft 1.21.1** with **NeoForge**, beside their version for Minecraft 1.20.1 with Forge, and [Rework Rework no Mi](mods/rework-rework-no-mi/index.md) is on 1.21.1 only. AkumaLib and Rework Rework no Mi are releases there; the other 1.21.1 files are **betas**: please report what goes wrong.
 
-**1.20.1 is not left behind.** It is still maintained (bug fixes). Play the line you like: a mod that is on both has the same content, with the differences listed below. Only 1.21.1 has Rework Rework no Mi and what [AkumaLib 7.2.0](#akumalib) added.
+**1.20.1 is not left behind.** It is still maintained (bug fixes). Play the line you like: a mod that is on both has the same content, with the differences listed below. Only 1.21.1 has Rework Rework no Mi and what [AkumaLib 7.2.0 and 7.3.0](#akumalib) added.
 
 This page is for:
 
@@ -30,7 +30,7 @@ Each mod keeps its version number on 1.21.1: Missing Missing no Mi 9.1.0 for 1.2
 
 | Mod | 1.20.1 (Forge) | 1.21.1 (NeoForge), beta |
 |---|---|---|
-| [AkumaLib](akumalib/index.md) | 7.1.0: `akumalib-7.1.0.jar` | 7.2.0: `akumalib-1.21.1-7.2.0.jar` (a release, no longer a beta) |
+| [AkumaLib](akumalib/index.md) | 7.1.0: `akumalib-7.1.0.jar` | 7.3.0: `akumalib-1.21.1-7.3.0.jar` (a release, no longer a beta) |
 | [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.0: `inomissing-9.1.0.jar` | 9.1.0: `inomissing-1.21.1-9.1.0.jar` |
 | [Race Race no Mi](mods/race-race-no-mi/index.md) | 1.0.0: `racenomi-1.0.0.jar` | 1.0.0: `racenomi-1.21.1-1.0.0.jar` |
 | [Sky Island](mods/sky-island/index.md) | 1.1.0: `inosky-1.1.0.jar` | 1.1.0: `inosky-1.21.1-1.1.0.jar` |
@@ -59,7 +59,7 @@ What each mod needs:
 
 | Mod | On 1.20.1 | On 1.21.1 |
 |---|---|---|
-| AkumaLib (7.1.0 on 1.20.1, 7.2.0 on 1.21.1) | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.0 or newer; JEI, EMI and Curios optional |
+| AkumaLib (7.1.0 on 1.20.1, 7.3.0 on 1.21.1) | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.0 or newer; JEI, EMI and Curios optional |
 | Missing Missing no Mi 9.1.0 | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.1.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 0.11.x; Curios optional |
 | Race Race no Mi 1.0.0 | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | AkumaLib 7.1.0 for 1.21.1 or newer; Sky Island, Impel Down and Missing Missing no Mi optional (their 1.21.1 files); Cruise is not on 1.21.1 |
 | Sky Island 1.1.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional; no Valkyrien Skies |
@@ -73,9 +73,9 @@ What each mod needs:
 Every mod goes on the client **and** on the server, on both lines. Missing Missing no Mi still needs `allow-flight=true` in a server's `server.properties`, as on 1.20.1.
 
 !!! warning "Update every addon together"
-    On 1.21.1, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0 all run on AkumaLib 7.1.0 for 1.21.1 or newer, and Rework Rework no Mi 1.0.0 needs 7.2.0: with it, take AkumaLib 7.2.0 for all of them. Take the 1.21.1 file of each.
+    On 1.21.1, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel Down 0.2.0, InoFruits 4.0.1 and Awaken Path 2.4.0 all run on AkumaLib 7.1.0 for 1.21.1 or newer, and Rework Rework no Mi 1.0.0 needs 7.2.0: with it, take AkumaLib 7.2.0 or newer for all of them (7.3.0 is the current one). Take the 1.21.1 file of each.
 
-    **AkumaLib 7.1.0 and 7.2.0 do not connect to each other**: a 7.1.0 game cannot join a 7.2.0 server, nor the other way round. Update the server and every player together.
+    **AkumaLib 7.1.0 and 7.2.0 do not connect to each other**: a 7.1.0 game cannot join a 7.2.0 server, nor the other way round. **7.2.0 and 7.3.0** share protocol 28, but 7.3.0 adds blocks and creatures: the server and every player need the same version. Update the server and every player together.
 
 ## What is not on 1.21.1 { #not-ported }
 
@@ -91,7 +91,7 @@ Every mod goes on the client **and** on the server, on both lines. Missing Missi
 
 ## What plays differently { #differences }
 
-Apart from AkumaLib 7.2.0, the 1.21.1 files have the same content as their 1.20.1 versions. What follows is everything that differs. Most of it comes from Minecraft 1.21 itself or from Mine Mine no Mi's 1.21.1 version.
+Apart from AkumaLib 7.2.0 and 7.3.0, the 1.21.1 files have the same content as their 1.20.1 versions. What follows is everything that differs. Most of it comes from Minecraft 1.21 itself or from Mine Mine no Mi's 1.21.1 version.
 
 ### In every mod { #all-mods }
 
@@ -104,11 +104,13 @@ These come with Minecraft 1.21 and Mine Mine no Mi's 1.21.1 version, through Aku
 - **The base mod's land structures keep off the water.** Bandit camps, forts and houses, marine bases and watch towers, the trainers' buildings and the tavern no longer stand on a lake or half in the sea: they move up to 32 blocks to firm ground. `/locate` and maps point where they really stand.
 - **No Valkyrien Skies**, and **no Hasshoken or sword-style techniques** in the base mod (see [above](#not-ported)).
 
-### AkumaLib 7.2.0 { #akumalib }
+### AkumaLib 7.2.0 and 7.3.0 { #akumalib }
 
 All of [In every mod](#all-mods), and the [base mod fixes](#base-mod-fixes) below. JEI, EMI and Curios stay optional.
 
-Version 7.2.0 is on 1.21.1 only. What it adds there: the fruits an addon remakes take the place of the originals, art teachers come with the base mod's trainers, a rare master NPC knows Rokuogan, and an NPC whose Zoan fruit is awakened takes its awakened forms. All of it: [changelog](akumalib/changelog.md#v7-2-0-1-21-1).
+Versions 7.2.0 and 7.3.0 are on 1.21.1 only. What 7.2.0 adds there: the fruits an addon remakes take the place of the originals, art teachers come with the base mod's trainers, a rare master NPC knows Rokuogan, and an NPC whose Zoan fruit is awakened takes its awakened forms. All of it: [changelog](akumalib/changelog.md#v7-2-0-1-21-1).
+
+What 7.3.0 adds: six wild beasts with their spawn eggs (the Sphinx, the Basilisk, the Manticore, the venomous spider, the puzzle scorpion and the white wolf), blade trees, a darkness land and a smoke land with their thick fog, and a long-bodied race (Longleg, Longarm, Snakeneck, Buccaneer) that keeps its body under a hybrid that is a man with additions. All of it: [changelog](akumalib/changelog.md#v7-3-0-1-21-1).
 
 ### Missing Missing no Mi 9.1.0 { #missing }
 
@@ -213,10 +215,10 @@ A datapack written for the 1.20.1 versions needs a few changes on 1.21.1:
 
 ## Addon developers { #addon-developers }
 
-An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.2.0 for 1.21.1 (7.1.0 is enough for an addon that needs nothing newer). In short:
+An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.3.0 for 1.21.1 (7.1.0 is enough for an addon that needs nothing newer). In short:
 
 - **Build**: ModDevGradle (`net.neoforged.moddev`) instead of ForgeGradle, NeoForge 21.1.208, Java 21. NeoForge runs on Mojang's names: no `fg.deobf`, no reobfuscation, no refmap.
-- **Versions**: the maven version of each jar carries Minecraft's version (`com.inovactio:akumalib:1.21.1-7.2.0`, `maven.modrinth:mine-mine-no-mi:1.21.1-0.11.0`), while the game sees the mod version (`7.2.0`, `0.11.0`). A version range in your mod file uses the mod version: `[7.1.0,)` for AkumaLib.
+- **Versions**: the maven version of each jar carries Minecraft's version (`com.inovactio:akumalib:1.21.1-7.3.0`, `maven.modrinth:mine-mine-no-mi:1.21.1-0.11.0`), while the game sees the mod version (`7.3.0`, `0.11.0`). A version range in your mod file uses the mod version: `[7.1.0,)` for AkumaLib.
 - **Mod file**: `META-INF/neoforge.mods.toml` instead of `mods.toml`, with `type="required"` instead of `mandatory = true`. Your mod's constructor receives the mod event bus and its container: `MyMod(IEventBus modEventBus, ModContainer container)`.
 - **API**: what Minecraft 1.21 and NeoForge changed shows in your code: attributes and effects are `Holder<Attribute>` and `Holder<MobEffect>`, entity data lives in data attachments instead of capabilities (AkumaLib's own, such as `akumalib:form_tint`, `akumalib:traits` or `akumalib:player_stores`, are attachments), and packets are NeoForge's native payloads.
 - **A blow on a player, as struck**: on 1.21 the game scales a blow on a player by the difficulty before `LivingIncomingDamageEvent`, and does not post it at all in Peaceful or on a creative player. AkumaLib posts `com.inovactio.akumalib.api.events.combat.LivingAttackEvent` back, at the head of `Player.hurt`, server side, with the blow as struck: listen to it when a blow's own amount on a player matters.

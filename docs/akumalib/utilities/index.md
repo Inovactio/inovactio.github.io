@@ -15,6 +15,7 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 |---|---|
 | [Effects](effects.md) | `MarkerEffect`, `OverlayEffect`, `EffectsHelper`, `AkumaEffectGroups` |
 | [Effect owners](effect-owners.md) | `EffectOwners`: who applied an effect to whom, which a `MobEffectInstance` cannot say |
+| [Short sight and fog](sight-and-fog.md) | `ShortSight`: a body sees only N blocks for a while, Observation Haki piercing it or not; `BiomeFog`: a thick fog per biome, by data pack |
 | [Haki techniques](haki-cost.md) | `HakiCost`: a technique made with Armament Haki that pays the Haki gauge instead of needing the Haki on, and lands on a Logia |
 
 ## Bodies and movement
@@ -48,6 +49,7 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 | [Devil Fruits on NPCs](npc-fruits.md) | `/akumalib npcfruit`, troops and any mob with a Devil Fruit, fewer Rokushiki, NPCs that break no terrain |
 | [SMILEs](smiles.md) | `Smiles`, `SmileData`: artificial Zoan fruits, a copy or a failure, outside the One Fruit per World rule |
 | [Second fruits](second-fruits.md) | `SecondFruits`: a second Devil Fruit beside the main one, for a holder an addon names; two powers at most |
+| [Swallowed bodies](swallowed-bodies.md) | `SwallowedBodies`: a living body swallowed, carried, hidden, crushed and always given back, its fruit cut if asked; players and NPCs |
 | [Taught arts](taught-arts.md) | `Arts`, `ArtTeacherEntity`, `ArtTrialQuest`, `ArtTeachers`: a fighting style taught by a teacher after a trial, one mark per art that opens its techniques in the tree, and counted uses for a mastery |
 | [Prisons](prisons.md) | `Prisons`: the game's prison, `MarinePrison` unless an addon registers its own; `Arrests`: a player beaten by a faction handed to it |
 | [Does a body get out?](getting-out.md) | `AkumaRoom.getsOut`, `room`, `count`: the places a man fits in from where he stands, up to a bound; for any prison, cage or pocket |
@@ -59,6 +61,7 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 |---|---|
 | [World events](world-events.md) | `AkumaWorldEvents`, `WorldEventType`: events that come near players now and then, announced in the chat and told by the base mod's barkeepers |
 | [Features that avoid each other](footprints.md) | `AkumaFootprints`: addons register their grids' overworld features, and one of two that meet gives way |
+| [Blade trees](blade-trees.md) | `BladeForest`, `akumalib:blade_tree`: Impel Down's forest of blade trees, its blocks, its spacing and glades as settings, for a plan of your own or a world |
 | [Screens in the base mod's look](screens.md) | `BookScreen`, `NoteScreen`, `ParchmentNote`, `MmnmGui`: the base mod's open book and its parchment note as bases for a screen |
 | [Fixes to the base mod](base-mod-fixes.md) | what AkumaLib corrects in Mine Mine no Mi itself, and the server config to turn each fix off |
 | [Size defects register](size-defects.md) | every size defect found so far, its cause and the shared fix to reuse |
