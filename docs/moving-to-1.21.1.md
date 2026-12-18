@@ -13,9 +13,9 @@ tags:
 
 # Moving to 1.21.1
 
-Seven of the mods now have a version for **Minecraft 1.21.1** with **NeoForge**, beside their version for Minecraft 1.20.1 with Forge, and [Rework Rework no Mi](mods/rework-rework-no-mi/index.md) is on 1.21.1 only. Since 2026-12-18, every 1.21.1 file is a release except those of InoFruits and Awaken Path, which are still **betas**: please report what goes wrong.
+Seven of the mods now have a version for **Minecraft 1.21.1** with **NeoForge**, beside their version for Minecraft 1.20.1 with Forge, and [Rework Rework no Mi](mods/rework-rework-no-mi/index.md) is on 1.21.1 only. Since 2026-12-19, every 1.21.1 file is a release except those of InoFruits and Awaken Path, which are still **betas**: please report what goes wrong.
 
-**1.20.1 is not left behind.** It is still maintained (bug fixes). Play the line you like: a mod that is on both has the same content, with the differences listed below. Only 1.21.1 has Rework Rework no Mi and what [AkumaLib 7.2.0 and 7.3.0](#akumalib) added. Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 0.3.0 are on 1.21.1 only too: what they add is not on 1.20.1.
+**1.20.1 is not left behind.** It is still maintained (bug fixes). Play the line you like: a mod that is on both has the same content, with the differences listed below. Only 1.21.1 has Rework Rework no Mi and what [AkumaLib 7.2.0 and 7.3.0](#akumalib) added. Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 1.0.0 are on 1.21.1 only too: what they add is not on 1.20.1.
 
 This page is for:
 
@@ -26,7 +26,7 @@ This page is for:
 
 ## The files { #files }
 
-AkumaLib, Missing Missing no Mi, Race Race no Mi, Sky Island and Impel Down have their own version numbers on 1.21.1: AkumaLib 7.3.0, Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 0.3.0 are published for 1.21.1 only, while 1.20.1 stays on 7.1.0, 9.1.0, 1.0.0, 1.1.0 and 0.2.0. InoFruits and Awaken Path keep the number of the 1.20.1 version they were ported from: InoFruits 4.0.1 for 1.21.1 is the 4.0.1 of 1.20.1. The **file name** tells the two apart: the 1.21.1 jar has `1.21.1` before the version. Both files are on the same CurseForge page of each mod: take the one for your Minecraft version.
+AkumaLib, Missing Missing no Mi, Race Race no Mi, Sky Island and Impel Down have their own version numbers on 1.21.1: AkumaLib 7.3.0, Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 1.0.0 are published for 1.21.1 only, while 1.20.1 stays on 7.1.0, 9.1.0, 1.0.0, 1.1.0 and 0.2.0. InoFruits and Awaken Path keep the number of the 1.20.1 version they were ported from: InoFruits 4.0.1 for 1.21.1 is the 4.0.1 of 1.20.1. The **file name** tells the two apart: the 1.21.1 jar has `1.21.1` before the version. Both files are on the same CurseForge page of each mod: take the one for your Minecraft version.
 
 | Mod | 1.20.1 (Forge) | 1.21.1 (NeoForge) |
 |---|---|---|
@@ -34,7 +34,7 @@ AkumaLib, Missing Missing no Mi, Race Race no Mi, Sky Island and Impel Down have
 | [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.0: `inomissing-9.1.0.jar` | 9.2.0: `inomissing-1.21.1-9.2.0.jar` (a release, no longer a beta) |
 | [Race Race no Mi](mods/race-race-no-mi/index.md) | 1.0.0: `racenomi-1.0.0.jar` | 1.1.0: `racenomi-1.21.1-1.1.0.jar` (a release, no longer a beta; 1.1.0 is on 1.21.1 only) |
 | [Sky Island](mods/sky-island/index.md) | 1.1.0: `inosky-1.1.0.jar` | 1.1.1: `inosky-1.21.1-1.1.1.jar` (a release, no longer a beta; 1.1.1 is on 1.21.1 only) |
-| [Impel Down](mods/impel-down/index.md) | 0.2.0: `inoimpel-0.2.0.jar` | 0.3.0: `inoimpel-1.21.1-0.3.0.jar` (a release, 1.21.1 only) |
+| [Impel Down](mods/impel-down/index.md) | 0.2.0: `inoimpel-0.2.0.jar` | 1.0.0: `inoimpel-1.21.1-1.0.0.jar` (a release, 1.21.1 only) |
 | [InoFruits](mods/inofruits/index.md) | 4.0.1: `inofruits-4.0.1.jar` | 4.0.1: `inofruits-1.21.1-4.0.1.jar` (a beta) |
 | [Awaken Path](mods/awaken-path/index.md) | 2.4.0: `mineminenomiawakenpath-2.4.0.jar` | 2.4.0: `mineminenomiawakenpath-1.21.1-2.4.0.jar` (a beta) |
 | [Rework Rework no Mi](mods/rework-rework-no-mi/index.md) | **not on 1.20.1** | 1.0.0: `inorework-1.21.1-1.0.0.jar` (a release) |
@@ -51,7 +51,7 @@ Never mix the lines: a 1.21.1 addon needs the 1.21.1 AkumaLib and the 1.21.1 Min
 | Mod loader | Forge **47.4.2** or newer | NeoForge **21.1.208** or newer |
 | Java | 17, as Minecraft 1.20.1 | **21** |
 | [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | **0.11.6** (`1.20.1-0.11.6`) | **0.11.1** or newer of its 1.21.1 line (`1.21.1-0.11.1`; AkumaLib 7.3.0 needs it) |
-| AkumaLib | see each mod below | **7.3.0 for 1.21.1**, which needs Mine Mine no Mi 1.21.1-0.11.1: the 2026-12-18 versions need it, and the other 1.21.1 addons run on it (the oldest version each one accepts: below) |
+| AkumaLib | see each mod below | **7.3.0 for 1.21.1**, which needs Mine Mine no Mi 1.21.1-0.11.1: the 2026-12-19 versions need it, and the other 1.21.1 addons run on it (the oldest version each one accepts: below) |
 
 Do not compare the two numbers: each line of Mine Mine no Mi has its own. 0.11.1 is a version of its 1.21.1 line, 0.11.6 one of its 1.20.1 line.
 
@@ -61,9 +61,9 @@ What each mod needs:
 |---|---|---|
 | AkumaLib (7.1.0 on 1.20.1, 7.3.0 on 1.21.1) | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.1 or newer; JEI, EMI and Curios optional |
 | Missing Missing no Mi (9.1.0 on 1.20.1, 9.2.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.3.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 1.21.1-0.11.1 (9.2.0 does not start with 1.21.1-0.11.0); Curios optional |
-| Race Race no Mi (1.0.0 on 1.20.1, 1.1.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | Mine Mine no Mi 1.21.1-0.11.1 or newer (1.1.0 does not start with 0.11.0) and AkumaLib 7.3.0 for 1.21.1 or newer; Sky Island 1.1.1, Impel Down 0.3.0 and Missing Missing no Mi 9.2.0 optional (their 1.21.1 files); Cruise is not on 1.21.1 |
-| Sky Island 1.1.0 on 1.20.1, 1.1.1 on 1.21.1 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | Mine Mine no Mi **1.21.1-0.11.1** or newer (1.1.1 does not start with 0.11.0) and AkumaLib **7.3.0 for 1.21.1** or newer, on the server and on every client; Race Race no Mi 1.1.0 for 1.21.1 optional; Impel Down 0.3.0 for 1.21.1 optional; no Valkyrien Skies |
-| Impel Down (0.2.0 on 1.20.1, 0.3.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.3.0 for 1.21.1 or newer and Mine Mine no Mi 1.21.1-0.11.1 or newer; Race Race no Mi 1.1.0 for 1.21.1 and Lootr optional |
+| Race Race no Mi (1.0.0 on 1.20.1, 1.1.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | Mine Mine no Mi 1.21.1-0.11.1 or newer (1.1.0 does not start with 0.11.0) and AkumaLib 7.3.0 for 1.21.1 or newer; Sky Island 1.1.1, Impel Down 1.0.0 and Missing Missing no Mi 9.2.0 optional (their 1.21.1 files); Cruise is not on 1.21.1 |
+| Sky Island 1.1.0 on 1.20.1, 1.1.1 on 1.21.1 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | Mine Mine no Mi **1.21.1-0.11.1** or newer (1.1.1 does not start with 0.11.0) and AkumaLib **7.3.0 for 1.21.1** or newer, on the server and on every client; Race Race no Mi 1.1.0 for 1.21.1 optional; Impel Down 1.0.0 for 1.21.1 optional; no Valkyrien Skies |
+| Impel Down (0.2.0 on 1.20.1, 1.0.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.3.0 for 1.21.1 or newer and Mine Mine no Mi 1.21.1-0.11.1 or newer; Race Race no Mi 1.1.0 for 1.21.1 and Lootr optional |
 | InoFruits 4.0.1 | AkumaLib 6.1.0 or newer | AkumaLib 7.1.0 for 1.21.1 or newer |
 | Awaken Path 2.4.0 | AkumaLib 6.0.0 or newer; Awaken Awaken no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer |
 | Rework Rework no Mi 1.0.0 | not on 1.20.1 | AkumaLib 7.2.0 for 1.21.1 or newer |
@@ -73,7 +73,7 @@ What each mod needs:
 Every mod goes on the client **and** on the server, on both lines. Missing Missing no Mi still needs `allow-flight=true` in a server's `server.properties`, as on 1.20.1.
 
 !!! warning "Update every addon together"
-    On 1.21.1, take Mine Mine no Mi **1.21.1-0.11.1** and AkumaLib **7.3.0 for 1.21.1**, and the 1.21.1 file of each addon. Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 0.3.0 need them, and do not start with Mine Mine no Mi 0.11.0. InoFruits 4.0.1, Awaken Path 2.4.0 and the other 1.21.1 addons run on them as they are. AkumaLib 7.2.0 and earlier do not load with Mine Mine no Mi 0.11.1: move Mine Mine no Mi, AkumaLib and the addons together, on the server and on every client.
+    On 1.21.1, take Mine Mine no Mi **1.21.1-0.11.1** and AkumaLib **7.3.0 for 1.21.1**, and the 1.21.1 file of each addon. Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 1.0.0 need them, and do not start with Mine Mine no Mi 0.11.0. InoFruits 4.0.1, Awaken Path 2.4.0 and the other 1.21.1 addons run on them as they are. AkumaLib 7.2.0 and earlier do not load with Mine Mine no Mi 0.11.1: move Mine Mine no Mi, AkumaLib and the addons together, on the server and on every client.
 
     **The server and every player need the same AkumaLib.** 7.1.0 and 7.2.0 do not connect to each other: a 7.1.0 game cannot join a 7.2.0 server, nor the other way round. 7.2.0 and 7.3.0 share protocol 28, but 7.3.0 adds blocks and creatures. Update the server and every player together.
 
@@ -91,7 +91,7 @@ Every mod goes on the client **and** on the server, on both lines. Missing Missi
 
 ## What plays differently { #differences }
 
-InoFruits and Awaken Path have the same content on 1.21.1 as their 1.20.1 versions. AkumaLib 7.2.0 and 7.3.0, Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 0.3.0 are on 1.21.1 only: what each adds is in its section below and in its changelog. What follows is everything else that differs. Most of it comes from Minecraft 1.21 itself or from Mine Mine no Mi's 1.21.1 version.
+InoFruits and Awaken Path have the same content on 1.21.1 as their 1.20.1 versions. AkumaLib 7.2.0 and 7.3.0, Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 1.0.0 are on 1.21.1 only: what each adds is in its section below and in its changelog. What follows is everything else that differs. Most of it comes from Minecraft 1.21 itself or from Mine Mine no Mi's 1.21.1 version.
 
 ### In every mod { #all-mods }
 
@@ -164,11 +164,11 @@ On 1.21.1 Sky Island is **1.1.1**, a release (1.1.0 was the beta there), publish
 - **Knockback follows 1.21**: a blow pushes its target away from what hit it.
 - The base mod's land structures now keep off the water (an AkumaLib fix). Skypiea's islands and buildings are not touched by it.
 - **More great serpent lairs** (1.1.1): about one Upper Yard in four holds a lair, as intended; with 1.1.0, on 1.20.1, barely one in six. In a world played before, the lairs already there stay, and new ones appear only in land not yet explored. See [the great serpent](mods/sky-island/upper-yards.md#the-great-serpent).
-- **Geysers and Impel Down's prisons** (1.1.1, with Impel Down 0.3.0 for 1.21.1): in a world started with both mods, a geyser whose spot falls on a prison or its gate comes up a little further on the sea instead, and the island keeps its way up. A world started before keeps every geyser where it was. See [Getting there](mods/sky-island/getting-there.md#geysers-and-impel-downs-prisons).
+- **Geysers and Impel Down's prisons** (1.1.1, with Impel Down 1.0.0 for 1.21.1): in a world started with both mods, a geyser whose spot falls on a prison or its gate comes up a little further on the sea instead, and the island keeps its way up. A world started before keeps every geyser where it was. See [Getting there](mods/sky-island/getting-there.md#geysers-and-impel-downs-prisons).
 
 ### Impel Down { #impel-down }
 
-Impel Down 0.3.0 is on 1.21.1 only; 1.20.1 stays on 0.2.0. What 0.3.0 added (Newkama Land, the Marine's escort, the escape clues, the treasure in the depots, level 6's new cells, Lootr support...) is not on 1.20.1: see its [changelog](mods/impel-down/changelog.md#v0-3-0-1-21-1). Beside that, 1.21.1 plays differently:
+Impel Down 1.0.0 is on 1.21.1 only; 1.20.1 stays on 0.2.0. What 1.0.0 added (Newkama Land, the Marine's escort, the escape clues, the treasure in the depots, level 6's new cells, Lootr support...) is not on 1.20.1: see its [changelog](mods/impel-down/changelog.md#v1-0-0-1-21-1). Beside that, 1.21.1 plays differently:
 
 - **Armour counts twice, as in 1.21**: a body with 10 armour points takes about 20 % less than on 1.20.1. The guards' blows and the prisoners' too.
 - **Knockback follows 1.21**: a blow pushes its target away from what hit it.

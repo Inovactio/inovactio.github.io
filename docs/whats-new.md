@@ -9,7 +9,7 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
-## 2026-12-18: AkumaLib 7.3.0 for 1.21.1 { #2026-12-18-akumalib }
+## 2026-12-19: AkumaLib 7.3.0 for 1.21.1 { #2026-12-18-akumalib }
 
 AkumaLib 7.3.0 is published for **Minecraft 1.21.1** only. Six wild beasts come with their spawn eggs, blade trees and two new lands (darkness and smoke, with a thick fog) are ready for the addons, and a long-bodied race keeps its body under a hybrid form. The network protocol stays 28, but the new blocks and creatures mean the server and every player need the same version. Every published addon keeps running on it. The 1.20.1 line stays on 7.1.0.
 
@@ -19,7 +19,7 @@ AkumaLib 7.3.0 is published for **Minecraft 1.21.1** only. Six wild beasts come 
 - Changed pages: [Logia terrain](akumalib/ability-base-classes/logia-terrain.md#the-librarys-lands-blocks-and-biomes) (the darkness and smoke lands), [Dives and gusts](akumalib/ability-base-classes/dives-and-gusts.md#leapstrikeability) (`LeapStrikeAbility`), [Baton and spear techniques](akumalib/ability-base-classes/weapon-techniques.md#any-other-weapon-in-hand) (a weapon in hand), [Helpers for abilities](akumalib/utilities/ability-helpers.md#cutresistantbody) (bodies that resist cuts), [Effects](akumalib/utilities/effects.md) (the Power cut state), [Races](akumalib/utilities/races.md#body-shape) and [Animations on morphs](akumalib/animations/morphs.md) (hybrids that keep the race body), [Shared particles](akumalib/utilities/particles.md) (discharges), [Second fruits](akumalib/utilities/second-fruits.md#recreated-fruits), [NPC clothes](akumalib/entities/npc-armour.md), [Dimension travel](akumalib/utilities/dimension-travel.md), [Spawn posts](akumalib/utilities/spawn-posts.md)
 - [Getting started](akumalib/getting-started.md#on-1211-neoforge) depends on its 1.21.1 file
 
-## 2026-12-18: Sky Island 1.1.1 for 1.21.1 { #2026-12-18-sky-island }
+## 2026-12-19: Sky Island 1.1.1 for 1.21.1 { #2026-12-18-sky-island }
 
 Sky Island 1.1.1 is published for **Minecraft 1.21.1** only, as a release: Sky Island on 1.21.1 is no longer a beta. It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0 for 1.21.1, and does not start with Mine Mine no Mi 0.11.0: update them together, on the server and on every client. The 1.20.1 line stays on 1.1.0.
 
@@ -29,7 +29,7 @@ Sky Island 1.1.1 is published for **Minecraft 1.21.1** only, as a release: Sky I
 - **[Geysers and Impel Down's prisons](mods/sky-island/getting-there.md#geysers-and-impel-downs-prisons)**: in a world started with both mods, a geyser no longer comes up on a prison
 - [Sky Island](mods/sky-island/index.md#requirements) and [Moving to 1.21.1](moving-to-1.21.1.md#sky-island): the new requirements
 
-## 2026-12-18: Race Race no Mi 1.1.0 for 1.21.1 { #2026-12-18-race }
+## 2026-12-19: Race Race no Mi 1.1.0 for 1.21.1 { #2026-12-18-race }
 
 Race Race no Mi 1.1.0 is published for Minecraft 1.21.1 only, its first stable version there. It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0. The 1.20.1 line stays on 1.0.0.
 
@@ -38,7 +38,7 @@ Race Race no Mi 1.1.0 is published for Minecraft 1.21.1 only, its first stable v
 - Changed pages: [Kuja](mods/race-race-no-mi/kuja.md), [Minks](mods/race-race-no-mi/minks.md), [Oni](mods/race-race-no-mi/oni.md), [Tontatta](mods/race-race-no-mi/tontatta.md), [Modified Humans](mods/race-race-no-mi/modified-humans.md), [Cyborgs](mods/race-race-no-mi/cyborgs.md), [NPCs](mods/race-race-no-mi/npcs.md), [Race and style](mods/race-race-no-mi/race-and-style.md), [Longleg](mods/race-race-no-mi/longleg.md), [Longarm](mods/race-race-no-mi/longarm.md), [Snakeneck](mods/race-race-no-mi/snakeneck.md), [Buccaneers](mods/race-race-no-mi/buccaneers.md), [Sky People](mods/race-race-no-mi/sky-people.md), [Fishmen](mods/race-race-no-mi/fishmen.md), [With other mods](mods/race-race-no-mi/other-mods.md), [All techniques](mods/race-race-no-mi/all-techniques.md)
 - Requirements on the [mod page](mods/race-race-no-mi/index.md#requirements) and in [Moving to 1.21.1](moving-to-1.21.1.md#race)
 
-## 2026-12-18: Missing Missing no Mi 9.2.0 for 1.21.1 { #2026-12-18-missing }
+## 2026-12-19: Missing Missing no Mi 9.2.0 for 1.21.1 { #2026-12-18-missing }
 
 Missing Missing no Mi 9.2.0 is the first stable version on **Minecraft 1.21.1**, for 1.21.1 only (1.20.1 stays at 9.1.0). It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0 for 1.21.1 or newer, and does not start with Mine Mine no Mi 1.21.1-0.11.0: update both on the server and on every client.
 
@@ -49,11 +49,11 @@ Missing Missing no Mi 9.2.0 is the first stable version on **Minecraft 1.21.1**,
 - Some 120 corrected figures on the fruit pages and in the [all abilities](mods/missing-missing-no-mi/all-abilities.md) table; [Tail Grab](mods/missing-missing-no-mi/fruits/uo-uo-no-mi-model-seiryu.md#seiryu-tail-grab), [The Land Comes Alive](mods/missing-missing-no-mi/fruits/soru-soru-no-mi.md#soru-land-comes-alive) and [Pass Through](mods/missing-missing-no-mi/fruits/nuke-nuke-no-mi.md#pass-through) brought up to date
 - Requirements on the [mod page](mods/missing-missing-no-mi/index.md#requirements) and in [Moving to 1.21.1](moving-to-1.21.1.md#missing)
 
-## 2026-12-18: Impel Down 0.3.0 for 1.21.1 { #2026-12-18-impel }
+## 2026-12-19: Impel Down 1.0.0 for 1.21.1 { #2026-12-18-impel }
 
-Impel Down 0.3.0 is published for **Minecraft 1.21.1** only, as its first release there: a hidden refuge between levels 5 and 6, a Marine who takes a prisoner down to a cell himself, four great giants' cells on level 6, clues for an escape, and the treasure in the depots. It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0 for 1.21.1; Race Race no Mi and Lootr are optional. Worlds from 0.2.0 keep working. The 1.20.1 line stays on 0.2.0.
+Impel Down 1.0.0 is published for **Minecraft 1.21.1** only, as its first release there: a hidden refuge between levels 5 and 6, a Marine who takes a prisoner down to a cell himself, four great giants' cells on level 6, clues for an escape, and the treasure in the depots. It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0 for 1.21.1; Race Race no Mi and Lootr are optional. Worlds from 0.2.0 keep working. The 1.20.1 line stays on 0.2.0.
 
-[Changelog](mods/impel-down/changelog.md#v0-3-0-1-21-1)
+[Changelog](mods/impel-down/changelog.md#v1-0-0-1-21-1)
 
 - New page: [Newkama Land](mods/impel-down/newkama-land.md)
 - Changed pages: [Jailed](mods/impel-down/jailed.md) (the wait after an arrest, the [clues](mods/impel-down/jailed.md#clues), the release at the Gate of Justice, [a Marine's escort](mods/impel-down/jailed.md#a-marines-escort)), [The tower](mods/impel-down/the-tower.md) (level 6's cells, the fog, the alarm, old towers rebuilt), [The prisoners](mods/impel-down/prisoners.md) (the giants' cells, stooping through doors, 40 % fruits on level 6), [The staff](mods/impel-down/staff.md) (the warden's size, the World Government's side), [The beasts](mods/impel-down/beasts.md) (AkumaLib's creatures), [Blocks and items](mods/impel-down/blocks-and-items.md) (the [treasure in the depots](mods/impel-down/blocks-and-items.md#treasure), [Lootr](mods/impel-down/blocks-and-items.md#lootr)), [Keys, lifts and desks](mods/impel-down/keys.md), [Getting there](mods/impel-down/getting-there.md), [Configuration](mods/impel-down/configuration.md) (`treasureRefillEvery`, `toolSeconds`, `newGates`, `fixedPrison`), [The Devil Fruit vault](mods/impel-down/the-vault.md), [Bounty and titles](mods/impel-down/renown.md), and the [requirements](mods/impel-down/index.md#requirements)

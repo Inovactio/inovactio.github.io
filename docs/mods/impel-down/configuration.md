@@ -24,7 +24,7 @@ Where the prisons are.
 | Setting | Default | What it does |
 |---|---|---|
 | `enabled` | `true` | Whether new prisons are built in the overworld. Off: no new prison, the doors of those already built do nothing, and **nobody is arrested**. |
-| `newGates` | `true` | Whether new prisons are built in chunks generated from now on. Off: no new prison or Gate of Justice in new land, but those already built keep working and arrests go on. Off whenever `enabled` is. A change fully applies after a restart. *Since 0.3.0.* |
+| `newGates` | `true` | Whether new prisons are built in chunks generated from now on. Off: no new prison or Gate of Justice in new land, but those already built keep working and arrests go on. Off whenever `enabled` is. A change fully applies after a restart. *Since 1.0.0.* |
 | `cellSize` | `3072` | The size of the grid's squares, in blocks: at most one prison per square. From `512` to `16384`. |
 | `activeChance` | `0.5` | The share of the squares that hold a prison. |
 
@@ -44,8 +44,8 @@ Where the prisons are.
 | `postRadius` | `48` | A guards' post puts its people down when a player is this close. |
 | `fruitBoxes` | `1.0` | The chances of a Devil Fruit box in the tower's chests, times this. `0` means no box at all, not even level 6's, and an empty [vault](the-vault.md). From `0` to `10`. |
 | `vaultRefillEvery` | `3` | [The Devil Fruit vault](the-vault.md) is filled again at one mending of its tower in this many, at random. `1`: at every mending. From `1` to `100`. |
-| `treasureRefillEvery` | `3` | A level's [treasure in its depots](blocks-and-items.md#loot) comes back at one mending of its tower in this many, at random, each level on its own. `1`: at every mending. From `1` to `100`. The rest of a depot fills at every mending. *Since 0.3.0.* |
-| `prisonerFruitChances` | `0.003, 0.015, 0.05, 0.08, 0.15, 0.40` | The chance that a prisoner holds a Devil Fruit, by level 1 to 6. Level 6's default was `0.25` before 0.3.0: a config that already lists this setting keeps its own values. |
+| `treasureRefillEvery` | `3` | A level's [treasure in its depots](blocks-and-items.md#loot) comes back at one mending of its tower in this many, at random, each level on its own. `1`: at every mending. From `1` to `100`. The rest of a depot fills at every mending. *Since 1.0.0.* |
+| `prisonerFruitChances` | `0.003, 0.015, 0.05, 0.08, 0.15, 0.40` | The chance that a prisoner holds a Devil Fruit, by level 1 to 6. Level 6's default was `0.25` before 1.0.0: a config that already lists this setting keeps its own values. |
 | `prisonerFruitTiers` | levels 1–2 tier 1; 3–4 mostly tier 2; 5–6 mostly tier 3 | The weights of the three fruit tiers, one row per level. |
 | `escapeBounty` | `10000, 25000, 50000, 75000, 150000, 300000` | The bounty an escaped player gains, by the level of his cell, once a Minecraft day. Also what a break-in out alive pays for the deepest level reached, a fifth of it what a freed prisoner who gets out pays his liberator, and the least bounty of a Marine who [loots the prison](jailed.md#marines-and-bounty-hunters-who-loot). See [bounty and titles](renown.md). |
 | `jailers` | [the table on the staff page](staff.md#jailers-riflemen-and-hooded-guards) | One row per level, 0 to 6: the jailers' Doriki (from, to), blow, armour, haki and share of hoods. |
@@ -56,7 +56,7 @@ Where the prisons are.
 | `beasts` | one row per level | Each level's great beast. Used by the Basilisk (level 2) and the demon guards (level 4). |
 
 !!! note "A bad value in a list"
-    In a per-level list (`escapeBounty`, `jailers`, `prisonerFruitChances`...), a value that cannot be read takes its own level's default; the levels after it keep theirs (before 0.3.0 they shifted onto the next level's value). A config reload no longer resets how long a tower has been kept from its mending.
+    In a per-level list (`escapeBounty`, `jailers`, `prisonerFruitChances`...), a value that cannot be read takes its own level's default; the levels after it keep theirs (before 1.0.0 they shifted onto the next level's value). A config reload no longer resets how long a tower has been kept from its mending.
 
 ## `hardships`
 
@@ -86,7 +86,7 @@ Where the prisons are.
 | `roundMinutes` | `3` | About how many minutes between two rounds of a jailer past a jailed player's bars. |
 | `riotMinutes` | `20` | About how many minutes of a jailed player's time between two riots. With a sentence to serve, a riot comes at 40 to 80 % of it at the latest. `0`: no riots. |
 | `hiddenToolChance` | `0.1` | The chance that a jailed player finds a hidden hook in his cell; 2.5 times as much on levels 4 to 6 (25 % with the default). |
-| `toolSeconds` | `90` | Seconds the hook takes to force a door. From `5` to `3600`. *Since 0.3.0*, in place of `toolMinutes`: an old `toolMinutes` value is dropped, and the default applies. |
+| `toolSeconds` | `90` | Seconds the hook takes to force a door. From `5` to `3600`. *Since 1.0.0*, in place of `toolMinutes`: an old `toolMinutes` value is dropped, and the default applies. |
 
 ## Data
 

@@ -15,18 +15,18 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **0.3.0** for 1.21.1 |
+| Version documented | **1.0.0** for 1.21.1 |
 | Mod id | `inoimpel` |
-| Minecraft | 1.21.1 (NeoForge, `inoimpel-1.21.1-0.3.0.jar`) and 1.20.1 (Forge, 0.2.0 beta): see [Moving to 1.21.1](../../moving-to-1.21.1.md#impel-down) |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down) · [0.3.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/CF_FILE_ID_IMPEL_0_3_0) · [0.2.0 for 1.20.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/10138251) · [changelog](changelog.md) |
+| Minecraft | 1.21.1 (NeoForge, `inoimpel-1.21.1-1.0.0.jar`) and 1.20.1 (Forge, 0.2.0 beta): see [Moving to 1.21.1](../../moving-to-1.21.1.md#impel-down) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down) · [1.0.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/CF_FILE_ID_IMPEL_1_0_0) · [0.2.0 for 1.20.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/10138251) · [changelog](changelog.md) |
 | Languages | English |
 
-!!! note "0.3.0 is for 1.21.1 only"
-    Impel Down 0.3.0 is the first stable version on Minecraft 1.21.1. The 1.20.1 line stays on **0.2.0**, a beta: what came with 0.3.0 (marked *since 0.3.0* on these pages, all of it in the [changelog](changelog.md#v0-3-0-1-21-1)) is not there, among it [Newkama Land](newkama-land.md), the [Marine's escort](jailed.md#a-marines-escort), the [escape clues](jailed.md#clues), the [treasure in the depots](blocks-and-items.md#treasure), level 6's new cells and Lootr support.
+!!! note "1.0.0 is for 1.21.1 only"
+    Impel Down 1.0.0 is the first stable version on Minecraft 1.21.1. The 1.20.1 line stays on **0.2.0**, a beta: what came with 1.0.0 (marked *since 1.0.0* on these pages, all of it in the [changelog](changelog.md#v1-0-0-1-21-1)) is not there, among it [Newkama Land](newkama-land.md), the [Marine's escort](jailed.md#a-marines-escort), the [escape clues](jailed.md#clues), the [treasure in the depots](blocks-and-items.md#treasure), level 6's new cells and Lootr support.
 
 ## Requirements
 
-| Mod | On 1.21.1 (0.3.0) | On 1.20.1 (0.2.0, beta) |
+| Mod | On 1.21.1 (1.0.0) | On 1.20.1 (0.2.0, beta) |
 |---|---|---|
 | Minecraft | 1.21.1 | 1.20.1 |
 | Loader | NeoForge **21.1.208** or later, Java 21 | Forge **47.4.2** or later |
@@ -35,7 +35,7 @@ tags:
 | [Race Race no Mi](../race-race-no-mi/index.md) | optional (1.1.0 for 1.21.1): prisoners of other races, giants included | optional, the same |
 | Lootr | optional (1.21.1-1.11.38 or later): each player his own loot | — |
 
-Client **and** server. **Update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0** on the server and on every client together with Impel Down 0.3.0: it does not start with Mine Mine no Mi 0.11.0. A world from 0.2.0 for 1.21.1 keeps working: each tower is rebuilt to the new layout at its next [mending](the-tower.md#the-tower-mends-itself). On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#impel-down).
+Client **and** server. **Update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0** on the server and on every client together with Impel Down 1.0.0: it does not start with Mine Mine no Mi 0.11.0. A world from 0.2.0 for 1.21.1 keeps working: each tower is rebuilt to the new layout at its next [mending](the-tower.md#the-tower-mends-itself). On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#impel-down).
 
 ## The prison
 
@@ -62,11 +62,11 @@ A tower does not stay broken. **30 minutes** after the last player leaves it, it
 ## Compatibility
 
 - **[Race Race no Mi](../race-race-no-mi/index.md)** (optional): with it, prisoners are of other races as the story has it (fishmen everywhere, sky people and Tontattas on levels 1 and 2, Kuja women on 3 and 4, Oni from 4, Buccaneers from 5, Lunarians on 6, traces of the rest), and the **giants' cells** of level 6 hold giants. Without it every prisoner is human and the giants' cells stay empty. See [the prisoners](prisoners.md#races-and-giants).
-- **Lootr** (optional, 1.21.1 only, since 0.3.0): every loot chest and barrel of the tower gives each player his own loot, renewed for everyone at the mending. See [blocks and items](blocks-and-items.md#lootr).
-- **[Sky Island](../sky-island/index.md)** (1.1.1 for 1.21.1): in a world started with both mods, a geyser that would come up on a prison or its gate takes another way round its island (since 0.3.0).
+- **Lootr** (optional, 1.21.1 only, since 1.0.0): every loot chest and barrel of the tower gives each player his own loot, renewed for everyone at the mending. See [blocks and items](blocks-and-items.md#lootr).
+- **[Sky Island](../sky-island/index.md)** (1.1.1 for 1.21.1): in a world started with both mods, a geyser that would come up on a prison or its gate takes another way round its island (since 1.0.0).
 - **[Missing Missing no Mi](../missing-missing-no-mi/index.md)**: Impel Bricks count as stone for the Ishi Ishi no Mi.
 - **Fruits that go through blocks** (Nuke Nuke, the Dachshund, Shima Shima...): a player found outside a tower's walls is put back inside.
-- **The base mod's Marines** fight on the jailers' side, and its Marines, Pacifistas and bounty hunters can [arrest](jailed.md) a pirate instead of killing him. The guards let the whole World Government's side be: Marines, the base mod's World Government and any faction allied with it (since 0.3.0), but not bounty hunters. A Marine player can [escort](jailed.md#a-marines-escort) a prisoner down to a cell.
-- **[AkumaLib](../../akumalib/index.md)** holds the tower's beasts (the Sphinx, the Basilisk, the Manticores, the venomous spiders, the puzzle scorpions, the white wolves) and the blade trees since 0.3.0: see [the beasts](beasts.md).
+- **The base mod's Marines** fight on the jailers' side, and its Marines, Pacifistas and bounty hunters can [arrest](jailed.md) a pirate instead of killing him. The guards let the whole World Government's side be: Marines, the base mod's World Government and any faction allied with it (since 1.0.0), but not bounty hunters. A Marine player can [escort](jailed.md#a-marines-escort) a prisoner down to a cell.
+- **[AkumaLib](../../akumalib/index.md)** holds the tower's beasts (the Sphinx, the Basilisk, the Manticores, the venomous spiders, the puzzle scorpions, the white wolves) and the blade trees since 1.0.0: see [the beasts](beasts.md).
 - **Other mods' structures** (the base mod's ships, vanilla's ruins, a worldgen mod's buildings) never generate inside a prison or its Gate of Justice.
 - **Datapacks**: where prisons may stand (the biome tag `inoimpel:gate_biomes`, deep oceans by default), the bounties that send a prisoner to each level (`data/inoimpel/arrest/level_bounties.json`), the prisoners' races per level (`data/inoimpel/prison_races/`) and how freed prisoners behave (follow, fight or flee: `data/inoimpel/freed_tempers/`) can all be replaced.

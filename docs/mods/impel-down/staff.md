@@ -23,8 +23,8 @@ Turn a guard round (drag), zoom (scroll or pinch), and pick another with the but
 
 ## Who they go after
 
-- **Intruders**: any player in survival or adventure who is not shut in a cell. A player of the **World Government's side** who has struck no keeper is left alone: a Marine, and since 0.3.0 the base mod's World Government and any faction allied with it. So is a player in the **entrance hall** of level 0 who has struck no keeper, anybody in [Newkama Land](newkama-land.md), and a Marine with the prisoner he [escorts](jailed.md#a-marines-escort). Bounty hunters are intruders.
-- Whoever **strikes a keeper** (a jailer, the Blugori, a tower beast), himself or through his pet or summon: the jailers around join in, and he is an intruder until the tower mends. Since 0.3.0 a blow at anything else (a pig, an escaped prisoner) does not count.
+- **Intruders**: any player in survival or adventure who is not shut in a cell. A player of the **World Government's side** who has struck no keeper is left alone: a Marine, and since 1.0.0 the base mod's World Government and any faction allied with it. So is a player in the **entrance hall** of level 0 who has struck no keeper, anybody in [Newkama Land](newkama-land.md), and a Marine with the prisoner he [escorts](jailed.md#a-marines-escort). Bounty hunters are intruders.
+- Whoever **strikes a keeper** (a jailer, the Blugori, a tower beast), himself or through his pet or summon: the jailers around join in, and he is an intruder until the tower mends. Since 1.0.0 a blow at anything else (a pig, an escaped prisoner) does not count.
 - **Freed prisoners**.
 
 A jailer follows his foe anywhere, stairs included; one out of reach above him gets a leap, or the nearest idle rifleman is called. After ten seconds with nobody to fight, he walks back to his post; a jailer drawn off his round by a long fight walks back to his post too. When a [surveillance snail](the-tower.md#the-alarm) raises the alarm, the jailers of that level go to where the intruder was seen.
@@ -76,7 +76,7 @@ A jailer follows his foe anywhere, stairs included; one out of reach above him g
 
 The blow is the whole hit, weapon included. Every number here is in the [configuration](configuration.md#tower).
 
-**Their rounds.** When a player is [jailed](jailed.md), a jailer of his level walks past his bars every few minutes, his cell key on him. Since 0.3.0 he steps right up to the bars, **jingles his keys** and says a line over his head for 3.5 seconds (*"Back from the bars, scum!"*, *"Nobody gets out on my watch."*...), seen even through level 2's solid doors. A blow at the cell door from inside [snatches his key](jailed.md#escaping).
+**Their rounds.** When a player is [jailed](jailed.md), a jailer of his level walks past his bars every few minutes, his cell key on him. Since 1.0.0 he steps right up to the bars, **jingles his keys** and says a line over his head for 3.5 seconds (*"Back from the bars, scum!"*, *"Nobody gets out on my watch."*...), seen even through level 2's solid doors. A blow at the cell door from inside [snatches his key](jailed.md#escaping).
 
 ## The head jailers
 
@@ -118,7 +118,7 @@ He always drops the **Master Key** and the **Lift Key**.
 
 The master of the prison, at **his post in the hall of level 6**, in a black horned cap and a greatcoat. **7,500 Doriki, 1,500 health, armour 16**, a **Devil Fruit** of the third tier, and the same arts as the chief of the guard. A boss bar shows while he fights.
 
-Since 0.3.0 **he stands twice a man's size, 3.6 blocks tall**: his techniques reach about 1.4 times as far, his arm about 4.7 blocks, and his blows push harder. His health, blows, technique damage and cooldowns are a man's, as before.
+Since 1.0.0 **he stands twice a man's size, 3.6 blocks tall**: his techniques reach about 1.4 times as far, his arm about 4.7 blocks, and his blows push harder. His health, blows, technique damage and cooldowns are a man's, as before.
 
 He always drops the **Lift Key** and the **Vault Key**, which opens [the Devil Fruit vault](the-vault.md) behind his post. Beating him on level 6 is the challenge **Rock Bottom**; beating him and getting out of the prison alive in the same trip is the challenge [**Impel Down Beaten**](renown.md#impel-down-beaten).
 

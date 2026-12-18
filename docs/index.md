@@ -8,8 +8,8 @@ hide:
 
 Player wikis and developer documentation for Inovactio's Minecraft mods, all addons for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod). Each one needs Mine Mine no Mi and [AkumaLib](akumalib/index.md). Each card shows the Minecraft versions its mod runs on: **1.20.1** with **Forge**, **1.21.1** with **NeoForge**, or both. "1.21.1 beta" marks a 1.21.1 file that is still a beta.
 
-!!! tip "New on 2026-12-18"
-    On Minecraft 1.21.1, AkumaLib 7.3.0, Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 0.3.0 are released, and need Mine Mine no Mi 1.21.1-0.11.1; InoFruits and Awaken Path are still in beta there. Start a new world for them: [Moving to 1.21.1](moving-to-1.21.1.md). Everything else: [what's new](whats-new.md).
+!!! tip "New on 2026-12-19"
+    On Minecraft 1.21.1, AkumaLib 7.3.0, Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 1.0.0 are released, and need Mine Mine no Mi 1.21.1-0.11.1; InoFruits and Awaken Path are still in beta there. Start a new world for them: [Moving to 1.21.1](moving-to-1.21.1.md). Everything else: [what's new](whats-new.md).
 
 ## Devil Fruits
 

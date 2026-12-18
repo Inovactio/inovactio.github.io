@@ -1,10 +1,10 @@
 # Changelog
 
-Every Impel Down release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). The 0.2.0 file for 1.21.1 kept the version number of the 1.20.1 version it was ported from; 0.3.0 is published for 1.21.1 only, and 1.20.1 stays on 0.2.0. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down).
+Every Impel Down release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). The 0.2.0 file for 1.21.1 kept the version number of the 1.20.1 version it was ported from; 1.0.0 is published for 1.21.1 only, and 1.20.1 stays on 0.2.0. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down).
 
-## 0.3.0 for Minecraft 1.21.1 { #v0-3-0-1-21-1 }
+## 1.0.0 for Minecraft 1.21.1 { #v1-0-0-1-21-1 }
 
-<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-18 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/CF_FILE_ID_IMPEL_0_3_0)</small>
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-19 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-impel-down/files/CF_FILE_ID_IMPEL_1_0_0)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>The first stable version on 1.21.1.</strong> After the 0.2.0 beta, Impel Down moves to the release channel. A hidden

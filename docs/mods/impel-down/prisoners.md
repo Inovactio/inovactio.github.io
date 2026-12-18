@@ -34,7 +34,7 @@ They **wander** slowly about their cell, sit, lie down; half of them **sleep** a
 | Mood | When | For example |
 |---|---|---|
 | begging | at the bars | *"Hey! You! Got a key?"*, *"Take me with you!"* |
-| rumours | near a jailed player, one line in two (since 0.3.0) | *"Cells rattle every night now... a riot's coming, I tell ya."*: five rumours, [the clues to an escape](jailed.md#clues) |
+| rumours | near a jailed player, one line in two (since 1.0.0) | *"Cells rattle every night now... a riot's coming, I tell ya."*: five rumours, [the clues to an escape](jailed.md#clues) |
 | gloomy | anywhere | *"I counted the bricks. Twice."*, *"This bucket stinks."* |
 | hungry | level 3 | *"I'd eat a boot right now."* |
 | hot | level 4 | *"My feet are cooking!"* |
@@ -48,7 +48,7 @@ On level 5 the prisoners are white with frost, and some are frozen whole in bloc
 Open a cell, by any means — a [cell key](keys.md#cell-keys), the [control desk](keys.md#the-master-key-and-the-control-desk), or by breaking its door or bars — and its prisoners are **freed**, on the next tick; a blast that opens several cells frees them all at once. Their **liberator** is the player who opened the cell, with a key or a hook; the nearest player only when nobody opened it (a riot, a broken bar). He gets the advancement **Jailbreak**. A freed prisoner:
 
 - loses his cuffs and gets a jailer's strength for his level ([the table](staff.md#jailers-riflemen-and-hooded-guards));
-- **makes for the great gate** of level 0, walking the tower's way up, and is gone once through it. A body a little too big for the doors (a fishman of Race Race no Mi, an oni, any body made bigger) **stoops or crawls** through each door and stands up again, all the way to the gate (since 0.3.0);
+- **makes for the great gate** of level 0, walking the tower's way up, and is gone once through it. A body a little too big for the doors (a fishman of Race Race no Mi, an oni, any body made bigger) **stoops or crawls** through each door and stands up again, all the way to the gate (since 1.0.0);
 - **never strikes a player** nor another prisoner, nor a pet or a crew's NPC;
 - picks up a weapon of his style on his way (a jailer's he beat, one from a guards' table, one from an armory): a sword, a pistol or a rifle; he drops it now and then when a player kills him.
 
@@ -62,7 +62,7 @@ Since 0.2.0, as he is freed, each prisoner takes **a temper**:
 | **Fights** | goes for the guards and beasts within **12 blocks** of him that he can reach, then walks on to the gate | 1 in 2 | 1 in 2 |
 | **Flees** | runs straight for the gate and strikes nobody, not even those who go for him | 1 in 4 | 1 in 8 |
 
-Whatever his temper (but a fleer), he fights whoever goes for him. A prisoner freed while dying does not stand up again. **A giant never follows** (the stairs are a man's): he fights. A freed prisoner standing in [the staff lift](keys.md#the-lift-key)'s cabin with his liberator rides along. The shares are data: `data/inoimpel/freed_tempers/plain.json` (no fruit) and `fruit.json`, `{"follow": 1, "fight": 2, "flee": 1}` (read on any system language since 0.3.0: on a Turkish system, freed prisoners had no temper before).
+Whatever his temper (but a fleer), he fights whoever goes for him. A prisoner freed while dying does not stand up again. **A giant never follows** (the stairs are a man's): he fights. A freed prisoner standing in [the staff lift](keys.md#the-lift-key)'s cabin with his liberator rides along. The shares are data: `data/inoimpel/freed_tempers/plain.json` (no fruit) and `fruit.json`, `{"follow": 1, "fight": 2, "flee": 1}` (read on any system language since 1.0.0: on a Turkish system, freed prisoners had no temper before).
 
 The jailers go after freed prisoners. Freeing a prisoner pays nothing by itself, but **one who gets out pays his liberator** a fifth of his level's escape bounty ([bounty and titles](renown.md#freed-prisoners-who-get-out)). [The tower's mending](the-tower.md#the-tower-mends-itself) puts new prisoners in the empty cells.
 
@@ -75,7 +75,7 @@ Some prisoners hold a Devil Fruit, more often the deeper. They cannot use it whi
 | Chance of a fruit | 0.3 % | 1.5 % | 5 % | 8 % | 15 % | 40 % |
 | Its tier | 1 | 1 | 2 (sometimes 1) | 2 (sometimes 1) | 3 (sometimes 2) | 3 (sometimes 2) |
 
-Level 6 was 25 % before 0.3.0. Only the default changed: a server whose config already lists `tower.prisonerFruitChances` keeps its own values, and prisoners already in their cells keep what they drew.
+Level 6 was 25 % before 1.0.0. Only the default changed: a server whose config already lists `tower.prisonerFruitChances` keeps its own values, and prisoners already in their cells keep what they drew.
 
 ## Races and giants
 
@@ -108,7 +108,7 @@ Never drawn: the three-eyes and the merfolk.
 
 **Every body goes where it fits.** A body is put in a cell only if it has room there:
 
-- **The giants** (a Wotan or bigger) are jailed only in a cell tall enough for them: since 0.3.0, the **four giants' cells** of level 6, one at the end of each avenue, 35 blocks across, 14 deep and 16 high. Each holds **0 to 5 giants** of every kind (Elbaf giants, Wotans, ancient giants), drawn anew at the mendings. Levels 3 to 5 have no giants' cells, so they draw no giants and no Wotans.
+- **The giants** (a Wotan or bigger) are jailed only in a cell tall enough for them: since 1.0.0, the **four giants' cells** of level 6, one at the end of each avenue, 35 blocks across, 14 deep and 16 high. Each holds **0 to 5 giants** of every kind (Elbaf giants, Wotans, ancient giants), drawn anew at the mendings. Levels 3 to 5 have no giants' cells, so they draw no giants and no Wotans.
 - **The bigger races** on level 6: the last cell of each row (8 in all) holds the races bigger than a man but smaller than a giant: lunarians, whale shark fishmen, polar bear minks, oni, buccaneers, half giants. It is a man's cell with a man's door: freed, they leave it **bent over or crawling**. With none to draw, it holds men.
 - **Bigger men** elsewhere (an Oni, a Buccaneer, a Half Giant on levels 1 to 5) count as men but are put only in a man's cell with room for their body; where there is none, that prisoner is a human instead. Nobody is drawn inside a wall.
 
@@ -125,4 +125,4 @@ A whole datapack can change who is jailed where: `data/inoimpel/prison_races/lev
 
 ## Brought in by a Marine
 
-Since 0.3.0 a Marine player can [escort](jailed.md#a-marines-escort) a pirate or revolutionary NPC, or a loose prisoner, down to a free cell: an NPC becomes one of the tower's prisoners there, in stripes.
+Since 1.0.0 a Marine player can [escort](jailed.md#a-marines-escort) a pirate or revolutionary NPC, or a loose prisoner, down to a free cell: an NPC becomes one of the tower's prisoners there, in stripes.
