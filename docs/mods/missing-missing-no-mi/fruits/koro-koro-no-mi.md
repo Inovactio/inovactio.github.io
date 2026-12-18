@@ -141,7 +141,7 @@ On their wheels, the user takes off at full speed and comes down on the enemy th
 
 ![](../abilities/bakudan-ame.png){ .ability-icon } *Active*
 
-On their wheels, the user throws up to 3 explosives from their inventory where they are looking, gunpowder makes small bursts and TNT large ones. The bursts don't break blocks and don't hurt allies
+On their wheels, the user throws up to 3 explosives from their inventory where they are looking, gunpowder makes small bursts and TNT large ones. A burst hits hardest at its centre and a third as hard at its edge. The bursts don't break blocks and don't hurt allies
 
 <div class="awk-n" markdown>
 

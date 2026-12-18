@@ -73,7 +73,7 @@ The user touches a creature next to them and it flies at the mark of the hand in
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 15 s |
-| ability.inomissing.stat.name.mato_touch_reach | 3 blocks |
+| Touch Reach | 3 blocks |
 | Range | 64 blocks (line) |
 | Damage | 6 |
 
@@ -86,7 +86,7 @@ The user touches a creature next to them and it flies at the mark of the hand in
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 15 s |
-| ability.inomissing.stat.name.mato_touch_reach | 3 blocks |
+| Touch Reach | 3 blocks |
 | Range | 64 blocks (line) |
 | Damage | <span class="awk-v">6 (+3)</span> |
 
@@ -104,7 +104,7 @@ A block of the ground breaks off under the user or where they look, and they rid
 |---|---|
 | Cooldown | 30 s |
 | Hold | 8 s |
-| Range | 150 blocks (line) |
+| Range | 64 blocks (line) |
 
 ## Hakobune { #mato-hakobune }
 

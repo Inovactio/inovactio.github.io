@@ -211,7 +211,7 @@ The user swings all the way round: every enemy close is hit and thrown away. Str
 
 ![](abilities/demon-leap.png){ .ability-icon } *Active, Oni*
 
-A great jump onto the enemy in sight. Landing, the Oni hits whoever is under them, and a wave throws those around. No block breaks. It needs the ground under the user's feet, and with nobody in sight it does not go.
+A great jump onto the enemy in sight. Landing, the Oni hits whoever is under them, and a wave throws those around. No block breaks. It needs the ground under the user's feet, and with nobody in sight it does not go. In the air it is refused with "You must be on the ground to use this ability." (on Minecraft 1.21.1, since 1.1.0, the message every mod shares; "You need solid ground for that" on 1.20.1).
 
 | Stat | Value |
 |---|---|
@@ -256,7 +256,7 @@ The weapon counts only as the +20 % of [Oni Blood](#oni-blood): its own damage i
 
 ![](abilities/demon-quake.png){ .ability-icon } *Active, Oni*
 
-The user strikes the ground: everything around them is hit and thrown up. From the ground only.
+The user strikes the ground: everything around them is hit and thrown up. From the ground only. In the air it is refused with "You must be on the ground to use this ability." (on Minecraft 1.21.1, since 1.1.0, the message every mod shares; "You need solid ground for that" on 1.20.1).
 
 | Stat | Value |
 |---|---|

@@ -19,6 +19,8 @@ tags:
 | **Abilities** | 12: 11 active, 1 passive |
 | **Transformations** | [Unión Armado](#union-armado), [Blindado](#blindado) |
 
+**On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. Blindado, Det Sterkeste Strike and Ultimate Faust, unlocked by Armament Haki mastery, stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
+
 In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/canon-armado objects/torreta objects/soldado forms/union-armado forms/blindado objects/muralla"></div>
@@ -174,6 +176,8 @@ Making the cannon takes metal blocks near the user, or 2 iron ingots from the in
 | Cooldown | 2 s |
 | Reload | 1 s |
 | Shell Reload | 2 s |
+| TNT Shell Damage | 20 |
+| Gunpowder Shell Damage | 12 |
 
 </div>
 
@@ -185,6 +189,8 @@ Making the cannon takes metal blocks near the user, or 2 iron ingots from the in
 | Cooldown | 2 s |
 | Reload | <span class="awk-v">0.5 s</span> |
 | Shell Reload | <span class="awk-v">1 s</span> |
+| TNT Shell Damage | <span class="awk-v">20 (+10)</span> |
+| Gunpowder Shell Damage | <span class="awk-v">12 (+6)</span> |
 | Parts | <span class="awk-v">Free</span> |
 
 </div>
@@ -301,6 +307,12 @@ Building the mech takes metal blocks near the user, or 8 iron ingots and 2 coppe
 | Size | x8 |
 | Fist Damage | +22 |
 | Armor | +14 |
+| Colossus Extra Reach | +4 |
+| Colossus Extra Step Height | +1.5 |
+| Colossus Extra Knockback Resistance | +0.5 |
+| Colossus Extra Fall Resistance | +14 |
+| Colossus Attack Speed | <span class="stat-malus">-18 %</span> |
+| Colossus Walk Speed | <span class="stat-malus">-20 %</span> |
 
 </div>
 
@@ -327,6 +339,12 @@ Parts: <span class="awk-v">Free</span>
 | Size | x8 |
 | Fist Damage | <span class="awk-v">+33</span> |
 | Armor | +14 |
+| Colossus Extra Reach | +4 |
+| Colossus Extra Step Height | +1.5 |
+| Colossus Extra Knockback Resistance | +0.5 |
+| Colossus Extra Fall Resistance | +14 |
+| Colossus Attack Speed | <span class="stat-malus">-18 %</span> |
+| Colossus Walk Speed | <span class="stat-malus">-20 %</span> |
 
 - Each size lasts twice as long and its fists strike half again as hard; the armor stays the same. The hold and the fists are set as the mech is built: an awakening lost meanwhile does not change them.
 

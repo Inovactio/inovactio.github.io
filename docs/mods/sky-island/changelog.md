@@ -1,6 +1,31 @@
 # Changelog
 
-Every Sky Island release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all).
+Every Sky Island release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 1.1.0 for 1.21.1 was a beta and kept the version number of the 1.20.1 version it was ported from; 1.1.1 is published for 1.21.1 only, and is the first release (no longer a beta) there. Both lines are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all).
+
+## 1.1.1 for Minecraft 1.21.1 { #v1-1-1-1-21-1 }
+
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-19 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10424308)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>The first stable version on 1.21.1.</strong> After the 1.1.0 beta, Sky Island moves to the release channel. Great serpent
+lairs are now as common as they were meant to be, and with Mine Mine no Mi: Impel Down in the same world, a geyser
+no longer comes up on a prison.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.1</strong> and
+<strong>AkumaLib 7.3.0 for 1.21.1</strong> or newer. Race Race no Mi 1.1.0 for 1.21.1 is optional. Client and server.</p>
+<p>⚠️ <strong>Update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0 on the server and on every client</strong> together with
+Sky Island: this version does not start with Mine Mine no Mi 0.11.0.</p>
+<hr />
+<h2>Changed</h2>
+<ul>
+<li><strong>More great serpent lairs</strong>: about a quarter of the Upper Yards islands now hold a lair with its serpent and its
+  treasure, as intended. Before, half of the drawn lairs found no ground wide enough and were never dug, so barely one
+  island in six had one. The lairs already in your world stay where they are; new ones appear only in land not yet
+  explored.</li>
+<li><strong>Geysers and Impel Down's prisons</strong>: in a world started with both mods, a geyser whose spot falls on a prison or its
+  gate comes up a little further on the sea instead, and the island keeps its way up. A world started before keeps
+  every geyser where it was.</li>
+</ul>
+</div>
 
 ## 1.1.0 for Minecraft 1.21.1: beta { #v1-1-0-1-21-1 }
 

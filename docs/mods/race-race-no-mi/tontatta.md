@@ -21,6 +21,8 @@ tags:
 
 A Tontatta is the player's own body at a quarter of the size, with a bushy tail and a nose drawn over their skin: the tail takes the colour of the player's hair, and its shape and the nose are picked from the player's identity and the world, so they never change in that world. Since 1.0.0 there are **seven tails** (a ball, a cloud of three, a ball whose tip curls up, and the new two balls side by side, a snowman, a plume up the back, a bunch of five) and **seven noses**, each as likely (Leo's pointed one, none as Gancho, Rampo's long one, Nubon's round one, Bomba's big one, Daikon's drop, Chao's turned-up one; before, one Tontatta in two had the pointed nose and the others none). With the new shapes, most Tontatta got another tail or nose, once. Everything else is what [AkumaLib](../../akumalib/index.md)'s size system gives a body this small: a short reach, and a body that goes where a man cannot.
 
+**Under a Devil Fruit form** (*since 1.1.0, on Minecraft 1.21.1*): the tail and the nose stay under a hybrid that is a man with additions (the base mod's Hana Wings, Hana Calendula, Kame Walk, Punk Corna Dio) and under a size form, unless the form's own model takes that spot (a muzzle or a beak for the nose, a tail of its own). More: [Under a Devil Fruit form](race-and-style.md#forms).
+
 <!-- models -->
 <div class="mob-gallery" markdown>
 
@@ -197,7 +199,7 @@ A lightning run straight ahead, between the legs and under the bodies on the way
 
 ![](abilities/tail-hammer.png){ .ability-icon } *Active, Tontatta*
 
-The user jumps high over the enemy in sight and comes down on them tail first. Only that enemy is hit, and no block breaks. It needs the ground under the user's feet, and with nobody in sight it does not go. A body that has moved away is missed: only the wait is paid.
+The user jumps high over the enemy in sight and comes down on them tail first. Only that enemy is hit, and no block breaks. It needs the ground under the user's feet, and with nobody in sight it does not go. In the air it is refused with "You must be on the ground to use this ability." (on Minecraft 1.21.1, since 1.1.0, the message every mod shares; "You need solid ground for that" on 1.20.1). A body that has moved away is missed: only the wait is paid.
 
 | Stat | Value |
 |---|---|

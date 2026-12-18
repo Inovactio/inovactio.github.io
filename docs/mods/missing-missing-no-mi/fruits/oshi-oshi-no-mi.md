@@ -95,8 +95,8 @@ The slab stays where it fell
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 12 s |
-| Charge | 1 s |
-| Range | 14 blocks (area) |
+| Charge | 0.6 s |
+| Range | 14 blocks (line) |
 | Damage | 13 |
 
 </div>
@@ -108,8 +108,8 @@ The slab stays where it fell
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 12 s |
-| Charge | 1 s |
-| Range | 14 blocks (area) |
+| Charge | 0.6 s |
+| Range | 14 blocks (line) |
 | Damage | <span class="awk-v">13 (+6.5)</span> |
 
 </div>

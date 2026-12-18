@@ -17,6 +17,8 @@ tags:
 | **Abilities** | 11: 11 active, 0 passive |
 | **Transformations** | [Saber Tiger Heavy Point](#saber-tiger-heavy-point), [Saber Tiger Walk Point](#saber-tiger-walk-point) |
 
+**On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. The Rokushiki techniques (Gagan, Tekkai: Kibasen and Shigan: Madara) stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
+
 In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/saber-tiger-heavy-point forms/saber-tiger-walk-point"></div>
@@ -306,7 +308,7 @@ The user leaps backwards and can't be hit during the jump.
 | Stat | Value |
 |---|---|
 | Cooldown | 7 s |
-| Hold | 1 s |
+| Hold | 0.5 s |
 
 ## Gagan { #gagan }
 

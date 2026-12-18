@@ -1,6 +1,72 @@
 # Changelog
 
-Every Missing Missing no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge, beta; the entries say "for Minecraft 1.21.1"). The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all).
+Every Missing Missing no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 9.1.0 for 1.21.1 was a beta; 9.2.0, the first stable version on 1.21.1, is for 1.21.1 only, and 1.20.1 stays at 9.1.0. The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all).
+
+## 9.2.0 for Minecraft 1.21.1 { #v9-2-0-1-21-1 }
+
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-19 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10424303)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>The first stable version on 1.21.1.</strong> After the 9.1.0 beta, Missing moves to the release channel. Hybrids keep a
+long-bodied race's legs, arms, neck or chest, the mole really goes under the ground, three 1.21 creatures give a
+lineage, the Lineage Factor Sample shows again, capes keep their colour on whole forms, and some 120 tooltip figures
+now say exactly what the techniques do. This version is for Minecraft 1.21.1 only: on 1.20.1, Missing stays at 9.1.0.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.1</strong> and
+<strong>AkumaLib 7.3.0 for 1.21.1</strong> or newer, the same AkumaLib on the server and on every client. Curios is optional.
+Servers: <code>allow-flight=true</code>, as before.</p>
+<p>⚠️ <strong>Update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0 on the server and on every client</strong> together with
+Missing: this version does not start with Mine Mine no Mi 0.11.0.</p>
+<hr />
+<h2>New</h2>
+<ul>
+<li><strong>Hybrids keep the race body.</strong> With Race Race no Mi, a Longleg keeps his long legs, a Longarm his long arms, a
+  Snakeneck his neck and a Buccaneer his broad chest in Missing's forms that are a man with additions, and the
+  additions sit on the real limbs: Batto Batto Assault, Kumo Kumo Onigumo Heavy, Tama Tama Egg, the forms of Ame
+  Spikes, Buki Espada and Revolver, Choki Choki, Guru Propeller, Hira Corrida, Kama Tsume, Koro Wheels, Mori Flower and
+  Root Arms, Noko Drill, Shiro Body Cannons and Toge's Hands, Fingers, Feet, Step and Hair, and the failed SMILE forms
+  with wings, gills, a tail, a hump, horns, a frill and the like (22 of them). A form that replaces or redraws a part of
+  the body keeps a man's body, as before. A race's own wings, ears, antennae, fins or tail give way only where the
+  form's model takes that spot.</li>
+<li><strong>Zoan lineages for the 1.21 creatures</strong>: the <strong>armadillo</strong> gives the new Armadillo Lineage (+2 armour, +1
+  toughness), the <strong>breeze</strong> the new Breeze Lineage (+1 attack knockback, +1 jump), and the <strong>bogged</strong> the Skeleton
+  Lineage, as the stray does (+25 % arrow damage). Both new traits need 100 knowledge to graft.</li>
+<li><strong>A fruit's tooltip lists its own kit only</strong>: the techniques unlocked by Rokushiki or Haki stay off the fruit's
+  tooltip in the inventory, even once unlocked (Gasha Gasha, the Anaconda and the King Cobra, Mochi Mochi, the
+  Dalmatian, the Wolf, the Saber Tiger). Their own tooltip, the abilities screen and their unlocks do not change.</li>
+</ul>
+<h2>Changed</h2>
+<ul>
+<li><strong>Mole Burrow</strong> (the failed mole SMILE) <strong>really goes under the ground</strong>: you sink until you are all under, move
+  under the surface at a walking pace, hidden, and burst out throwing up what is around, with the same 6 damage, reach
+  and cooldown. It needs natural ground (dirt, sand, gravel, clay, stone, deepslate, the Nether's rocks); on planks or
+  bricks the press does nothing and costs no cooldown. A wall of other blocks stops you without ending the dive. Water
+  and lava are never entered. You are hidden as soon as you are all under, and a hit that lands before that ends it.</li>
+<li><strong>Seiryu hybrid's Tail Grab holds its prey in front of you</strong>, a little to the tail's side, in view, instead of beside
+  and behind you. In first person you see the tail coiled round it. Against a wall the prey is held beside you as
+  before. Damage, duration, reach and the throw are unchanged.</li>
+<li><strong>Soru Soru's The Land Comes Alive wakes under a roof</strong>, in a cave or under an overhang: it takes the ground nearest
+  your height instead of the top of the world. In the open nothing changes.</li>
+<li><strong>Some 120 tooltip figures corrected</strong>: charge and hold times in tenths of a second, damage lines with their awakened
+  bonus, cone hits called cones, missing cooldown, form and second-target lines added, a radius for every area. The
+  fruit pages and the all abilities table show the corrected figures.</li>
+<li><strong>Won't Let Go</strong> (Dachshund) lands its sixth bite, as its tooltip says.</li>
+<li><strong>Genie Grab</strong> takes the Great Genie's +25 %, like every other blow of the genie.</li>
+<li><strong>Acceleration</strong> (Aro Aro): only a bare blow or Arrow Lance spends a charge, and Arrow Lance spends one, not two.</li>
+<li><strong>"You must be on the ground to use this ability."</strong>: the same refusal for every technique that needs your feet on
+  the ground, now in French too.</li>
+<li><strong>A fruit an addon recreates</strong> is read as such by Missing: a weapon can eat a recreated Zoan and takes its kit and
+  form, and a failed SMILE of a recreated Zoan gives the recreated hybrid's stats.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>The Lineage Factor Sample is visible again</strong> in the inventory, in your hand and on the ground.</li>
+<li><strong>Capes keep their colour on whole forms</strong> (Onyudo, Cerberus, Koala, Ratatoskr, Gunyo's clay armour and the others):
+  they no longer turn white, dyed or not.</li>
+<li><strong>Pass Through</strong> (Nuke Nuke): a fast fall no longer leaves you a block inside the ground.</li>
+<li><strong>An NPC singer</strong> (Uta Uta no Mi) that sang you into its dream is no longer taken out of the world while you dream:
+  Impel Down's level 6 warden no longer vanishes, and the dream lasts its whole time.</li>
+</ul>
+</div>
 
 ## 9.1.0 for Minecraft 1.21.1: beta { #v9-1-0-1-21-1 }
 

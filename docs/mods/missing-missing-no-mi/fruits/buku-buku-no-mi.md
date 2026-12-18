@@ -85,7 +85,8 @@ The user throws a torn page as sharp as a blade where they look. It cuts the fir
 | Haki | Special |
 | Cooldown | 6 s |
 | Range | 78 blocks (line) |
-| Damage | 11.4 |
+| Damage | 9 |
+| Bleeding Damage | 2.4 |
 
 </div>
 
@@ -97,7 +98,8 @@ The user throws a torn page as sharp as a blade where they look. It cuts the fir
 | Haki | Special |
 | Cooldown | 6 s |
 | Range | 78 blocks (line) |
-| Damage | <span class="awk-v">11.4 (+5.7)</span> |
+| Damage | <span class="awk-v">9 (+4.5)</span> |
+| Bleeding Damage | 2.4 |
 
 </div>
 

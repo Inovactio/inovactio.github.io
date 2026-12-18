@@ -111,6 +111,10 @@ A Buccaneer is too tall for a door. **Hold sneak** to bend: they hunch to a man'
 
 Hunched, a Buccaneer walks at half their speed, and their techniques reach and hit only as much as a man's.
 
+## Under a Devil Fruit form { #forms }
+
+*Since 1.1.0, on Minecraft 1.21.1.* In a hybrid that is a man with additions (wings, a flower, a shell, horns: the base mod's Hana Wings, Hana Calendula, Kame Walk, Punk Corna Dio), a Buccaneer keeps his broad chest (his bust's shape), and the form's additions sit on the real body. A size form such as Deka makes the same body bigger: a Buccaneer in Deka is a big one. A whole beast, or a hybrid that remakes the body, keeps its own model on a man's body, as on Minecraft 1.20.1, where every form gives back a man's body. More: [Under a Devil Fruit form](race-and-style.md#forms).
+
 ## Buccaneer Blood { #buccaneer-blood }
 
 ![](abilities/buccaneer-blood.png){ .ability-icon } *Passive, Buccaneers*

@@ -40,4 +40,4 @@ Three Devil Fruit boxes of the base mod, each with the base mod's key that opens
 
 ## Filled again
 
-The vault is filled again at **one mending of its tower in three**, at random: its three chests together, or none of them. At the other mendings what is left in them stays, and the door shuts. The server can change it: `vaultRefillEvery` (`1` = at every mending), and `fruitBoxes = 0` leaves the vault **empty** ([configuration](configuration.md#tower)).
+The vault is filled again at **one mending of its tower in three**, at random: its three chests together, or none of them. At the other mendings what is left in them stays, and the door shuts. With [Lootr](blocks-and-items.md#lootr) (since 1.0.0), each player finds his own boxes and keys, renewed for everyone at a refill; the chests still stay shut while the door is. The server can change it: `vaultRefillEvery` (`1` = at every mending), and `fruitBoxes = 0` leaves the vault **empty** ([configuration](configuration.md#tower)).

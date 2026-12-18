@@ -307,8 +307,8 @@ With Frost Weapon the held weapon, or the bare hand, is coated in ice for a whil
 | Haki | Imbuing | Imbuing |
 | Cooldown | 15 s | 10 s |
 | Hold | 45 s | — |
-| Damage per Blow | +5 | — |
-| Charge | — | 1 s |
+| Damage per Blow | 5 | — |
+| Charge | — | 0.75 s |
 | Damage | — | 22 |
 | Frozen | — | 3 s |
 
@@ -323,8 +323,8 @@ With Frost Weapon the held weapon, or the bare hand, is coated in ice for a whil
 | Haki | Imbuing | Imbuing |
 | Cooldown | 15 s | 10 s |
 | Hold | 45 s | — |
-| Damage per Blow | +5 | — |
-| Charge | — | 1 s |
+| Damage per Blow | <span class="awk-v">5 (+2.5)</span> | — |
+| Charge | — | 0.75 s |
 | Damage | — | <span class="awk-v">22 (+11)</span> |
 | Frozen | — | 3 s |
 

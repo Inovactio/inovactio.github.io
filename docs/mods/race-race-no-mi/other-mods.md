@@ -95,7 +95,7 @@ The sky people grow stronger the higher they stand: their stats, their dial bonu
 | Ancient Giant | none | none | none | none | none | 1 % |
 | Lunarian | none | none | none | none | none | 0.01 % |
 
-- **The giants' cells.** A body of size 3 or more (a Wotan, a giant) is jailed only in a giants' cell, a cell 11 blocks high or more, and an ancient giant (size 6) only in a great giants' cell: a giants' cell holds only giants, and stays empty with none to draw. A man's cell draws among the others; a bigger body (an Oni, a Buccaneer) that does not fit in it gives its chance to the human.
+- **The giants' cells.** A body of size 3 or more (a Wotan, a giant) is jailed only in a giants' cell, a cell 11 blocks high or more: a giants' cell holds only giants, and stays empty with none to draw. A man's cell draws among the others; a bigger body (an Oni, a Buccaneer) that does not fit in it gives its chance to the human. Since Impel Down 1.0.0 (1.21.1), level 6 has four wide giants' cells, one at each avenue's end, each with 0 to 5 giants of every kind, and the last cell of each row holds the races between a man and a giant (lunarians, whale shark fishmen, polar bear minks, oni, buccaneers, half giants), who leave by its man's door bent over or crawling.
 - **The Kuja are women only**, as among the pirates: 6 prisoners in 30 are women, so a woman of levels 3 and 4 is a Kuja at 0.1 %, a man never.
 - A prisoner of a race holds its passives and uses its techniques ([NPCs](npcs.md#techniques)); a modified human wears a Raid Suit over the uniform, a cyborg its parts.
 - The weights are a data pack: `data/inoimpel/prison_races/level1.json` to `level6.json`. More in Impel Down's [prisoners](../impel-down/prisoners.md).
@@ -157,6 +157,7 @@ Every race and sub-race of Race Race no Mi, and each of the base mod's mink kind
 - Three races take Missing's own trait as theirs: the fishmen Missing's **Fish-Man Strength**, the giants Missing's **Giant Lineage**, the Lunarians Missing's **Lunarian Traits** (drawn with a Lunarian's skin, and found only on a Lunarian of Race Race no Mi).
 - A race's own trait is never grafted on that race. Cyborgs and modified humans have no blood, so no trait.
 - A vanilla **pufferfish** lends Race Race no Mi's Pufferfish Lineage.
+- Some traits give a bonus of the moment, put back every half second: the Skypiean, Birkan and Shandia traits grow with the altitude, the Ray's with bare hands, the Merfolk's and the Mermaid's in the sea, the Dog Mink's beside its pack. *Since 1.1.0, on Minecraft 1.21.1*, a creature that loses its last lineage trait loses those bonuses with it; before, a mob (not a player) could keep them.
 - The [race sheet](race-and-style.md#race-sheet) lists a player's traits, by birth or grafted.
 
 ### The Oni's horns in a Zoan form { #oni-horns }

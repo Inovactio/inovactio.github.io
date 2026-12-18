@@ -106,7 +106,7 @@ The user becomes the jacket of an ally, a crewmate who crouches to agree or one 
 | Cooldown | 60 s |
 | Range | 4 blocks (area) |
 | Worn For | <span class="awk-v">60 s</span> |
-| Ally Melee Damage | <span class="awk-v">22 %</span> |
+| Ally Melee Damage | <span class="awk-v">23 %</span> |
 | Ally Attack Speed | <span class="awk-v">15 %</span> |
 | Ally Speed | <span class="awk-v">8 %</span> |
 | Ally Knockback Taken | <span class="awk-v">-30 %</span> |
@@ -161,7 +161,7 @@ Awakened. The blocks around lend their shape to a big puppet that wears the user
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 60 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Hold | 20 s |
 | Damage | 7 |
 | Range | 3 blocks (line) |

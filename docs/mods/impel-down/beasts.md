@@ -23,6 +23,9 @@ tags:
 
 The prison keeps beasts as guards. They hunt intruders and freed prisoners near their post, never the jailers nor the prisoners shut in their cells.
 
+!!! note "AkumaLib's creatures since 1.0.0"
+    The Sphinx, the Basilisk, the Manticores, the venomous spiders, the puzzle scorpions and the white wolves are now **[AkumaLib](../../akumalib/index.md)'s creatures**, with their spawn eggs (in AkumaLib's Spawn Eggs tab). In Impel Down they take the jailers' side, with the tower's numbers below, as before; set down elsewhere, they are wild, with their own numbers. Those already in a world from 0.2.0, and their eggs in your inventories, are kept. **The four demon guards and the prison's Blugori stay Impel Down's.**
+
 | Beast | Level | What it is |
 |---|---|---|
 | **Blugori** | 1 and 2 | the base mod's blue gorilla, on the jailers' side |
@@ -178,7 +181,7 @@ A boss bar shows to those in its hall.
 
 </div>
 
-The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tall, in the hall around the stairs down to level 5. **9,800 Doriki, 245 health, armour 14**, a blow of 10, hard to push back. Each fights near its place and walks back to it after ten seconds with nobody to fight. A boss bar shows while one fights.
+The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tall, spread over the level: **the Minotaurus** in the demon guards' hall by the stairs down to level 5, **the Minorhinoceros** at the west end of the kitchens (since 1.0.0; a tower from 0.2.0 moves him there at its next mending), **the Minokoala** on the woodyard, **the Minozebra** in the warden's office. **9,800 Doriki, 245 health, armour 14**, a blow of 10, hard to push back. Each fights near its place and walks back to it after ten seconds with nobody to fight. A boss bar shows while one fights.
 
 | Demon guard | Its blow | Its other move |
 |---|---|---|
@@ -195,8 +198,8 @@ The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tal
 </figure>
 
 <figure markdown>
-[![The Minorhinoceros at his place in the hall of level 4](places/level-4-minorhinoceros.webp)](places/level-4-minorhinoceros.webp){ target="_blank" title="Open the picture full size" }
-<figcaption>The Minorhinoceros in the hall of level 4</figcaption>
+[![The Minorhinoceros on level 4](places/level-4-minorhinoceros.webp)](places/level-4-minorhinoceros.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The Minorhinoceros on level 4</figcaption>
 </figure>
 
 <figure markdown>
@@ -224,4 +227,4 @@ The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tal
 
 ## Spawn eggs
 
-In the **Impel Down** creative tab: the Sphinx, the Basilisk, the Manticore, the venomous spider, the puzzle scorpion, the white wolf and the four demon guards. The Blugori has none of its own (the base mod's egg makes the base mod's Blugori).
+In the **Impel Down** creative tab: the four demon guards. Since 1.0.0 the eggs of the Sphinx, the Basilisk, the Manticore, the venomous spider, the puzzle scorpion and the white wolf are AkumaLib's, in its Spawn Eggs tab: a beast from them is wild, not one of the tower's. The Blugori has none of its own (the base mod's egg makes the base mod's Blugori).

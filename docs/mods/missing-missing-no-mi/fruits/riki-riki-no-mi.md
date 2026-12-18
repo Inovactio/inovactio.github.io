@@ -252,7 +252,7 @@ The hole closes after a while
 | Cooldown | 16 s |
 | Damage | 35 |
 | Chunks | 7 |
-| Range | 30 blocks (line) |
+| Range | 46.38 blocks (line) |
 
 </div>
 
@@ -265,7 +265,7 @@ The hole closes after a while
 | Cooldown | 16 s |
 | Damage | <span class="awk-v">35 (+17.5)</span> |
 | Chunks | 7 |
-| Range | 30 blocks (line) |
+| Range | 46.38 blocks (line) |
 
 </div>
 
@@ -284,7 +284,7 @@ The user claps their hands and the shock goes out in front of them. The enemies 
 | Cooldown | 14 s |
 | Damage | 6 |
 | Stun | 1.5 s |
-| Range | 8 blocks (line) |
+| Range | 8 blocks (cone) |
 
 </div>
 
@@ -297,6 +297,6 @@ The user claps their hands and the shock goes out in front of them. The enemies 
 | Cooldown | 14 s |
 | Damage | <span class="awk-v">6 (+3)</span> |
 | Stun | 1.5 s |
-| Range | 8 blocks (line) |
+| Range | 8 blocks (cone) |
 
 </div>

@@ -126,6 +126,34 @@ null) and the lock time, for a kit that reacts to it.
 - A second break while the lock still has more than half its time left does not lengthen it (#341).
 - No reach and no damage: the size of the user plays no part.
 
+## `CutResistantBody`
+
+*Since 7.3.0 (#1375).* One rule for a body that is hard to cut, and for what cuts through it, so that every addon's hard bodies
+and every addon's blades meet the same way. The power declares the body while it holds, every tick or every few:
+
+```java
+CutResistantBody.hold(user, CutResistantBody.Guard.of(0.3F), 2);                              // cuts deal x0.3
+CutResistantBody.hold(user, CutResistantBody.Guard.of(0.0F).heavyAt(18F).through(0.5F), 2);  // a full guard
+CutResistantBody.hold(user, CutResistantBody.Guard.of(0.3F).hakiOnly(), 2);                   // only Haki cuts it
+```
+
+- **A cut** (`isCut`): a blow of the base mod's slash type, a blade in the main hand of the one who strikes (item tag
+  `akumalib:blades`: swords and axes; a pack adds its own), or bare hands made blades (`IBladedHandsAbility`). The hand
+  is read off the direct attacker: an arrow shot by a swordsman is no cut.
+- **A cut gets through** when it carries Armament Haki (`carriesArmament`: hardening, imbuing or advanced Armament on,
+  and a blow the base mod gives that Haki's bonus to), or when it is **heavy**: at least `heavyCut` real HP as it leaves
+  the attacker (12 by default: a great sword technique of the base mod, a netherite sword's critical), measured before
+  the body's share and before armour. A cut that gets through deals `through` (whole by default).
+- **Other blows** (fists, blunt weapons, arrows, fire, falls) are not touched.
+- A full guard (x0) stops the blow before the base mod deals anything. A guard broken by `GuardBreaks` drops the
+  declaration: the breaking blow lands.
+- Questions: `guard(body)`, `factor(body, source, amount)` (the share a blow would deal), `cutsThrough(...)`. Each cut
+  that meets such a body posts a `BodyCutEvent` (`api.events.combat`, not cancellable) with its share and whether it got
+  through: a spark on a stopped cut, another sound on one that passes.
+- Players and NPCs alike, as attacker and as defender. The threshold is in real HP: the size of neither side plays a part.
+- Not a state of matter: a body of steel also holds `AkumaStates.METAL`. The base mod's `SlashDamageImmunityAbility`
+  is left as it is.
+
 ## Small helpers moved from Missing Missing no Mi (4.4.0)
 
 | Class | What it is for |

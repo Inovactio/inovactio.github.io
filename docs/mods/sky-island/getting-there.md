@@ -7,6 +7,8 @@ tags:
   - geyser
   - way up
   - travel
+  - impel down
+  - prison
 ---
 
 # Getting there and back
@@ -48,6 +50,14 @@ You come down on the ground or on the cloud sea, **never inside a block**. On an
 </figure>
 
 **Sail up to Heaven's Gate** in a boat with a player aboard, and **the express shrimp** comes up under it: it takes the boat on its back, carries it through the Gate's tunnel and along the causeway, and **sets it down on the sea by the island's seafront**, crew still aboard. It is free, as the Gate is. A boat still in the air from the geyser is not taken: let it settle on the cloud sea first.
+
+### Geysers and Impel Down's prisons
+
+*Since Sky Island 1.1.1, on Minecraft 1.21.1, with [Impel Down](../impel-down/index.md) 1.0.0 for 1.21.1.* An island's geyser lies off its shore, under the open sea. In a world **started with both mods**, a geyser whose spot falls on one of Impel Down's prisons or on its gate (the Gate of Justice) **comes up a little further on the sea instead**: another way round its island, still on the deep ocean, clear of the prison. The prison stands as it is, and **the island keeps its way up**. `/locate structure inosky:knock_up_stream` finds the geyser where it now stands.
+
+- **Only in a world started with both mods**: it is settled the first time the world starts, before any of its overworld is generated. **A world started before keeps every geyser where it was**, and so does a world that Impel Down, or Sky Island, is added to later.
+- If no other spot round an island is clear, which is rare, its geyser falls back to the island's own centre, as it does when the island has no deep sea round it.
+- On Minecraft 1.20.1 (Sky Island 1.1.0) this does not apply.
 
 ## The way back
 

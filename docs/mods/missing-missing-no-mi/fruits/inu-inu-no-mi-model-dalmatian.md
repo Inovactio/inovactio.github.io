@@ -17,6 +17,8 @@ tags:
 | **Abilities** | 12: 12 active, 0 passive |
 | **Transformations** | [Dalmatian Heavy Point](#dalmatian-heavy-point), [Dalmatian Walk Point](#dalmatian-walk-point) |
 
+**On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. The Rokushiki techniques (Kiba Shigan, O Rankyaku, Tekkai: Kaeshi Kiba and Soru: Inazuma) stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
+
 In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/dalmatian-heavy-point forms/dalmatian-walk-point"></div>

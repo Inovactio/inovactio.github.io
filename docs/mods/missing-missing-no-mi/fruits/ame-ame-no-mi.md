@@ -68,7 +68,7 @@ A hit with wheat or bread in hand, or one of them thrown at the user, covers the
 |---|---|
 | Striker Stuck | 2 s |
 | Floured | 10 s |
-| Punch Damage on a Stuck Enemy | +4 |
+| Punch Damage on a Stuck Enemy | 4 |
 
 </div>
 
@@ -78,7 +78,7 @@ A hit with wheat or bread in hand, or one of them thrown at the user, covers the
 |---|---|
 | Striker Stuck | <span class="awk-v">3 s</span> |
 | Floured | <span class="awk-v">5 s</span> |
-| Punch Damage on a Stuck Enemy | +4 |
+| Punch Damage on a Stuck Enemy | <span class="awk-v">4 (+2)</span> |
 
 </div>
 

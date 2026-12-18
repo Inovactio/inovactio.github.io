@@ -61,7 +61,7 @@ Using it again while a phantom stands makes a second one if the user holds a pic
 | Stat | Value |
 |---|---|
 | Cooldown | 20 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Hold | 30 s |
 
 ## Portrait { #bijo-portrait }
@@ -73,7 +73,7 @@ The user draws the creature or player they look at, a sheet of paper from their 
 | Stat | Value |
 |---|---|
 | Cooldown | 5 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Range | 16 blocks (line) |
 
 ## Show Decoys { #bijo-show-decoys }
@@ -91,7 +91,7 @@ Using it again makes the phantoms vanish. The cooldown grows with the time they 
 | Stat | Value |
 |---|---|
 | Cooldown | 25 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Hold | 15 s |
 | Range | 12 blocks (area) |
 
@@ -114,7 +114,7 @@ Using it again makes the dragon vanish
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 90 s |
-| Charge | 1 s |
+| Charge | 0.8 s |
 | Hold | 10 s |
 | Range | 12 blocks (area) |
 | Damage | 10 |
@@ -128,7 +128,7 @@ Using it again makes the dragon vanish
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 90 s |
-| Charge | 1 s |
+| Charge | 0.8 s |
 | Hold | 10 s |
 | Range | 12 blocks (area) |
 | Damage | <span class="awk-v">10 (+5)</span> |

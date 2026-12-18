@@ -64,7 +64,7 @@ In water or rain the biscuit gets soft. A soft soldier takes double damage and a
 
 | Stat | Value |
 |---|---|
-| Charge | 1 s |
+| Charge | 0.6 s |
 | Cooldown | 30 s |
 | Hold | ∞ s |
 | Soldiers | 3 |
@@ -135,10 +135,22 @@ In water or rain the armour gets soft and breaks twice as fast.
 
 | Stat | Value |
 |---|---|
-| Charge | 1 s |
+| Charge | 0.6 s |
 | Cooldown | 20–60 s |
 | Armour Toughness | 120 |
 | Damage per Extra Pair of Arms | +4 |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +6 |
+| Armor | +8 |
+| Knockback Resistance | +0.6 |
+| Step Height | +1 |
+| Entity Reach | +1.5 |
+| Block Reach | +1.5 |
+| Fall Resistance | +6 |
 
 ## Double Roll Pretzel { #bisu-pretzel }
 

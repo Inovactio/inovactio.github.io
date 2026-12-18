@@ -209,7 +209,7 @@ Use the ability again to stop the storm.
 
 Applies ![](../effect-icons/buried.png){ .effect-mini }[Buried](../effects.md#effect-buried)
 
-Sheets of paper wrap the enemy the user is looking at like a mummy, they can't move, attack or use abilities and are damaged every second (2 seconds for a player or a boss). Fire on the enemy burns the sheets away.
+Sheets of paper wrap the enemy the user is looking at like a mummy, they can't move, attack or use abilities and are damaged every second. A player or a boss is held for a shorter time. Fire on the enemy burns the sheets away.
 
 <div class="awk-n" markdown>
 

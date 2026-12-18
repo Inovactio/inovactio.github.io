@@ -186,7 +186,7 @@ The user barks way too loud for their size at the enemies in front of them. Smal
 
 ![](../abilities/wont-let-go.png){ .ability-icon } *Active*
 
-The user jumps at the target and bites it and just won't let go, hanging on it and nibbling it. A strong enough hit shakes them off, use the ability again to let go
+The user jumps at the target and bites it and just won't let go, hanging on it and nibbling it. A strong enough hit shakes them off, use the ability again to let go. It bites once a second, six bites in all, the last one when the hold ends.
 
 <div class="awk-n" markdown>
 

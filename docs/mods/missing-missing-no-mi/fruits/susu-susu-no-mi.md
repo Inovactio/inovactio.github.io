@@ -214,7 +214,7 @@ The enemies hit are hurt and slowed a lot.
 | Haki | Special | Special |
 | Cooldown | 10 s | 16 s |
 | Damage | 14 | 16 |
-| Range | 4 blocks (area) | 10–5 blocks (cone) |
+| Range | 2 blocks (area) | 10–5 blocks (cone) |
 | Slowness IV | 3 s | 3 s |
 
 </div>
@@ -227,7 +227,7 @@ The enemies hit are hurt and slowed a lot.
 | Haki | Special | Special |
 | Cooldown | 10 s | 16 s |
 | Damage | <span class="awk-v">14 (+7)</span> | <span class="awk-v">16 (+8)</span> |
-| Range | 4 blocks (area) | 10–5 blocks (cone) |
+| Range | 2 blocks (area) | 10–5 blocks (cone) |
 | Slowness IV | 3 s | 3 s |
 
 </div>
@@ -252,7 +252,7 @@ The enemies hit are hurt and slowed a lot.
 | Damage | 16 | — |
 | Range | 16 blocks (line) | 6 blocks (area) |
 | Slowness IV | 3 s | 3 s |
-| Charge | — | 1 s |
+| Charge | — | 0.5 s |
 | Duration | — | 4.5 s |
 | Damage Every 0.5 s | — | 4 |
 
@@ -268,7 +268,7 @@ The enemies hit are hurt and slowed a lot.
 | Damage | <span class="awk-v">16 (+8)</span> | — |
 | Range | 16 blocks (line) | 6 blocks (area) |
 | Slowness IV | 3 s | 3 s |
-| Charge | — | 1 s |
+| Charge | — | 0.5 s |
 | Duration | — | 4.5 s |
 | Damage Every 0.5 s | — | <span class="awk-v">4 (+2)</span> |
 

@@ -52,7 +52,7 @@ The user sends threads from their palms to the enemies in front. The touched ene
 | Stat | Value |
 |---|---|
 | Cooldown | 14 s |
-| Range | 8 blocks (line) |
+| Range | 8 blocks (cone) |
 | Lost in Memories | 3 s |
 
 ## Cut { #memo-cut }

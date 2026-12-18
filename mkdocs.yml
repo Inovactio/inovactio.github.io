@@ -440,6 +440,7 @@ nav:
       - The prison:
           - Getting there: mods/impel-down/getting-there.md
           - The tower: mods/impel-down/the-tower.md
+          - Newkama Land: mods/impel-down/newkama-land.md
       - Who is inside:
           - The staff: mods/impel-down/staff.md
           - The beasts: mods/impel-down/beasts.md
@@ -508,6 +509,7 @@ nav:
           - Amplification: akumalib/core-concepts/amplification.md
           - Charges: akumalib/core-concepts/charges.md
           - Awakening abilities: akumalib/core-concepts/awakenings.md
+          - Secret abilities: akumalib/core-concepts/secret-abilities.md
           - Held inputs: akumalib/core-concepts/held-inputs.md
           - Double jumps: akumalib/core-concepts/double-jumps.md
           - Springs: akumalib/core-concepts/springs.md
@@ -541,6 +543,7 @@ nav:
           - Form transformations: akumalib/utilities/morph-transitions.md
           - Races by data pack: akumalib/utilities/races-by-datapack.md
           - Prisons: akumalib/utilities/prisons.md
+          - Swallowed bodies: akumalib/utilities/swallowed-bodies.md
           - "Does a body get out?": akumalib/utilities/getting-out.md
           - Test players: akumalib/utilities/test-players.md
       - Ability base classes:
@@ -551,6 +554,7 @@ nav:
           - Logia terrain: akumalib/ability-base-classes/logia-terrain.md
           - Passives: akumalib/ability-base-classes/passives.md
           - Movement: akumalib/ability-base-classes/movement.md
+          - Under the ground: akumalib/ability-base-classes/underground.md
           - Baton and spear techniques: akumalib/ability-base-classes/weapon-techniques.md
           - Grabs: akumalib/ability-base-classes/grabs.md
           - Carries: akumalib/ability-base-classes/carries.md
@@ -565,6 +569,7 @@ nav:
           - Protected areas: akumalib/utilities/protection.md
           - Effects: akumalib/utilities/effects.md
           - Effect owners: akumalib/utilities/effect-owners.md
+          - Short sight and fog: akumalib/utilities/sight-and-fog.md
           - Haki techniques: akumalib/utilities/haki-cost.md
           - Attribute bonuses: akumalib/utilities/attribute-bonuses.md
           - Pulls: akumalib/utilities/motion.md
@@ -599,6 +604,7 @@ nav:
           - How long a form is held: akumalib/entities/form-hold.md
           - NPC names: akumalib/entities/npc-names.md
           - Dragon Number Thirteen: akumalib/entities/dragon-thirteen.md
+          - Shared beasts: akumalib/entities/beasts.md
       - Professions:
           - akumalib/professions/index.md
           - Levels and XP: akumalib/professions/levels-and-xp.md
@@ -613,6 +619,7 @@ nav:
           - akumalib/worldgen/index.md
           - Cell grids: akumalib/utilities/cells.md
           - Features that avoid each other: akumalib/utilities/footprints.md
+          - Blade trees: akumalib/utilities/blade-trees.md
           - Asking the overworld: akumalib/utilities/overworld-lookup.md
           - Dimension travel: akumalib/utilities/dimension-travel.md
           - Pocket worlds: akumalib/utilities/pocket-worlds.md

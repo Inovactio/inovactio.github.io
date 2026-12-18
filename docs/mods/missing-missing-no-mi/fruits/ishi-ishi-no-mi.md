@@ -78,7 +78,7 @@ Creates stone tentacles around the location the user is looking at, that smash d
 | Haki | Special |
 | Cooldown | 10 s |
 | Damage | 8 |
-| Hold | 3 s |
+| Hold | 2.5 s |
 | Range | 16 blocks (line) |
 | Stone | <span class="stat-malus">8 blocks</span> |
 
@@ -92,7 +92,7 @@ Creates stone tentacles around the location the user is looking at, that smash d
 | Haki | Special |
 | Cooldown | 10 s |
 | Damage | <span class="awk-v">8 (+4)</span> |
-| Hold | 3 s |
+| Hold | 2.5 s |
 | Range | <span class="awk-v">32 blocks (line)</span> |
 | Stone | <span class="awk-v"><span class="stat-malus">4 blocks</span></span> |
 
@@ -281,6 +281,7 @@ The user creates a giant stone body around them, hits break the stone instead of
 | Stat | Value |
 |---|---|
 | Cooldown | 60 s |
+| Charge | 0.55 s |
 | Hold | ∞ s |
 
 **Stone Giant**
@@ -344,6 +345,7 @@ Awakened, each block of the giant takes 3 HP of blows instead of 2, and the ston
 | Stat | Value |
 |---|---|
 | Cooldown | 60 s |
+| Charge | 0.55 s |
 | Hold | ∞ s |
 
 **Stone Giant**

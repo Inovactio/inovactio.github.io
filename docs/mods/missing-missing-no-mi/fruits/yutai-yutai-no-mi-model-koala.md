@@ -285,7 +285,7 @@ The user sniffs the air and smells every creature around, which glow for them fo
 | Stat | Value |
 |---|---|
 | Cooldown | 30 s |
-| Charge | 1 s |
+| Charge | 0.6 s |
 | Range | 24 blocks (area) |
 
 ## Tree Climb { #koala-tree-climb }

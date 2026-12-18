@@ -333,7 +333,7 @@ Needs a brush in one hand
 |---|---|
 | Haki | Special |
 | Cooldown | 60 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Hold | 15 s |
 | Range | 24 blocks (area) |
 | Great Wave | 40 |

@@ -172,7 +172,7 @@ Swells the next projectile the user shoots, an arrow, a bullet, a cannonball or 
 | Element | Explosion |
 | Haki | Special |
 | Cooldown | 15 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Damage | 8 |
 | Burst Radius | 3 |
 
@@ -188,7 +188,7 @@ Swells the next 3 projectiles the user shoots, arrows, bullets, cannonballs or t
 | Element | Explosion |
 | Haki | Special |
 | Cooldown | 15 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Damage | <span class="awk-v">8 (+4)</span> |
 | Burst Radius | <span class="awk-v">3 x3 shots</span> |
 
@@ -209,7 +209,7 @@ Shoots multiple bullets from the launchers on the user's arms, that inflates whi
 | Haki | Special |
 | Damage | 6 |
 | Cooldown | 12 s |
-| Repeater | 6 projectiles |
+| Repeater | 5 projectiles |
 
 </div>
 
@@ -222,7 +222,7 @@ Shoots multiple bullets from the launchers on the user's arms, that inflates whi
 | Haki | Special |
 | Damage | <span class="awk-v">6 (+3) x8 bullets</span> |
 | Cooldown | 12 s |
-| Repeater | 6 projectiles |
+| Repeater | <span class="awk-v">8 projectiles</span> |
 
 </div>
 

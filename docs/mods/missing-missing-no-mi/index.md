@@ -17,10 +17,10 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **9.1.0** |
+| Version documented | **9.2.0** (Minecraft 1.21.1); 9.1.0 on Minecraft 1.20.1 |
 | Mod id | `inomissing` |
-| Minecraft | 1.20.1 (Forge) and 1.21.1 (NeoForge, beta, `inomissing-1.21.1-9.1.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#missing) |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [9.1.0](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10137857) · [9.1.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10216398) · [changelog](changelog.md) |
+| Minecraft | 1.21.1 (NeoForge, `inomissing-1.21.1-9.2.0.jar`, a release) and 1.20.1 (Forge, `inomissing-9.1.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#missing) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [9.2.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10424303) · [9.1.0 for 1.20.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10137857) · [changelog](changelog.md) |
 
 ## What it adds
 
@@ -48,7 +48,7 @@ Mine Mine no Mi's **captains, notorious NPCs and troops** can draw every fruit o
 
 - The weakest troops get the wooden box fruits.
 - A Zoan takes its fighting form up close and its other form further off, and switches form when a technique of the other form is ready. The flying fruits fly on an NPC: it circles over you, dives on you and comes down to rest. The other flights are a short hop for an attack from the air.
-- An Uta Uta NPC sings players into its dream, where its double fights them on the stage. A Hobi Hobi NPC makes toys that are free again after 2 minutes at most, or when it dies or leaves.
+- An Uta Uta NPC sings players into its dream, where its double fights them on the stage. Its body stays in the world, asleep where it sang, for the whole dream (since 9.2.0: before, a spawn post could take it out of the world, and Impel Down's level 6 warden vanished). A Hobi Hobi NPC makes toys that are free again after 2 minutes at most, or when it dies or leaves.
 - An NPC's summons fight for it, and what it leaves behind (servants, caught shots, a borrowed look) is let go when it dies or leaves.
 - Nothing of an NPC's fruit can be farmed: its gold, metal and turret bullets never run out, and its turret drops nothing.
 - NPCs with these fruits break no blocks, unless the server turns on `npcAbilityGriefing` in `akumalib-server.toml` (off by default). Players are not affected.
@@ -58,7 +58,18 @@ Mine Mine no Mi's **captains, notorious NPCs and troops** can draw every fruit o
 - **SMILEs.** The [Nomi Nomi no Mi](fruits/nomi-nomi-no-mi.md) samples Zoan users and makes SMILEs, artificial fruits that copy a Zoan. A success and a failure look the same until the fruit is eaten. A failed SMILE gives a body of its own, with its Zoan's hybrid stats and two techniques, for 29 of this addon's 44 Zoans and many of Mine Mine no Mi's; the 15 Zoans added in 9.0.0 [have none](#which-zoans-have-no-failed-smile-form). The Kibi Kibi's dango tames SMILE users, never real Zoans.
 - **Pirate NPCs with SMILEs.** Captains, notorious pirates, grunts, brutes and snipers may spawn in a failed SMILE form and use its techniques. Off by default: set AkumaLib's server option [`npcSmileChance`](../../akumalib/utilities/npc-fruits.md) above 0. The Kibi Kibi's dango tames them, captains included.
 - **Zoan weapons.** The Nomi Nomi makes a weapon or a tool eat a Zoan fruit, as Funkfreed did. Whoever holds it calls out the Zoan's beast, rides it when the Zoan can be ridden, and gets a bonus of that animal while the item is in hand. One Fruit per World holds.
+- **Fruits another addon recreates** (since 9.2.0). When an addon replaces one of the base mod's Zoans with a fruit of its own, Missing reads the new fruit as that Zoan: a weapon can eat it and releases its beast, with the new fruit's form and techniques and the bonus of the Zoan it recreates, and a failed SMILE of that Zoan gives the stats of the new fruit's hybrid.
 - **Infusion no Mi** (Minecraft 1.20.1 only). With that addon installed, its own infusion applies and the Nomi Nomi's steps aside (a server option keeps both). Infusion no Mi has no 1.21.1 version: on 1.21.1 the Nomi Nomi's infusion is the only one.
+
+### Mole Burrow, the failed mole SMILE { #mole-burrow }
+
+The failed SMILE of Mine Mine no Mi's Mole Zoan has **Burrow**. Since 9.2.0 it really goes under the ground:
+
+- You sink until you are all under, then move under the surface at a walking pace, hidden, for 3.8 s in all, and burst out throwing up everyone within 2.5 blocks: 6 damage, cooldown 15 s (the same numbers as before).
+- It needs natural ground under your feet: dirt, sand, gravel, clay, stone, deepslate and the Nether's rocks. On planks, bricks or other built blocks the press does nothing and costs no cooldown.
+- A wall of other blocks stops you without ending the dive. Water and lava are never entered.
+- You are hidden and cannot be hurt once you are all under; a hit that lands while you are still sinking ends it.
+- An NPC with this SMILE stays under the ground its whole time too, following its target.
 
 ### Which Zoans have no failed SMILE form?
 
@@ -70,17 +81,27 @@ A SMILE of one of them can still be made, at the usual odds:
 - **A failure gives nothing**: no strange body, no technique, no bonus. Whoever ate it is a Devil Fruit user all the same: they cannot swim, and a second fruit kills them.
 - **To know before eating**: hold the SMILE and use the Nomi Nomi's [Analysis](fruits/nomi-nomi-no-mi.md#nomi-analysis). Its tooltip then names its Zoan and says when that Zoan has no failure form. It never says whether the SMILE is a success.
 
+## With Race Race no Mi: hybrids keep the race body { #race-body }
+
+With [Race Race no Mi](../race-race-no-mi/index.md) (since 9.2.0), a Longleg keeps his long legs, a Longarm his long arms, a Snakeneck his neck and a Buccaneer his broad chest in the forms that are a man with additions, and the additions sit on the real limbs:
+
+- Batto Batto Assault, Kumo Kumo (Onigumo) Heavy and Tama Tama Egg;
+- the forms of Ame Spikes, Buki Espada and Revolver, Choki Choki, Guru Propeller, Hira Corrida, Kama Tsume, Koro Wheels, Mori Flower and Root Arms, Noko Drill, Shiro Body Cannons, and Toge's Hands, Fingers, Feet, Step and Hair;
+- 22 failed SMILE forms, the ones that add wings, gills, a tail, a hump, horns, a frill and the like to a man's body.
+
+A form that replaces or redraws a part of the body keeps a man's body, as before. A race's own wings, ears, antennae, fins or tail give way only where the form's model takes that spot.
+
 ## Requirements
 
-| Mod | On 1.20.1 | On 1.21.1 (beta) |
+| Mod | On 1.21.1 (9.2.0) | On 1.20.1 (9.1.0) |
 |---|---|---|
-| Minecraft | 1.20.1 | 1.21.1 |
-| Loader | Forge 47.4.2 or later (an older Forge crashes when a chest is opened) | NeoForge 21.1.208 or later, Java 21 |
-| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | 0.11.6 | 0.11 of its 1.21.1 line: `1.21.1-0.11.0` or a later 0.11 |
-| [AkumaLib](../../akumalib/index.md) | **7.1.0 or later** | **7.1.0 for 1.21.1** or later |
-| Curios | optional (5.2.0 or later) | optional |
+| Minecraft | 1.21.1 | 1.20.1 |
+| Loader | NeoForge 21.1.208 or later, Java 21 | Forge 47.4.2 or later (an older Forge crashes when a chest is opened) |
+| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | `1.21.1-0.11.1` (9.2.0 does not start with `1.21.1-0.11.0`) | 0.11.6 |
+| [AkumaLib](../../akumalib/index.md) | **7.3.0 for 1.21.1** or later | **7.1.0 or later** |
+| Curios | optional | optional (5.2.0 or later) |
 
-The same AkumaLib on the server and on every client. A server needs `allow-flight=true`, on both lines. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#missing).
+The same AkumaLib on the server and on every client. When you move to 9.2.0, update Mine Mine no Mi to `1.21.1-0.11.1` and AkumaLib to 7.3.0 for 1.21.1 on the server and on every client at the same time. A server needs `allow-flight=true`, on both lines. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#missing).
 
 ## Getting started
 

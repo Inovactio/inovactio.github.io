@@ -261,6 +261,7 @@ The user grabs the enemy in front of them, lifts it over themself and slams it d
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 12 s |
+| Charge | 0.3 s |
 | Damage | 26–30 |
 | Range | 3 blocks (line) |
 
@@ -273,6 +274,7 @@ The user grabs the enemy in front of them, lifts it over themself and slams it d
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 12 s |
+| Charge | 0.3 s |
 | Damage | <span class="awk-v">26–30 (+13–+15)</span> |
 | Range | 3 blocks (line) |
 
@@ -292,7 +294,7 @@ The user's hind hooves kick out behind them, throwing back every enemy there.
 | Haki | Hardening |
 | Cooldown | 8 s |
 | Damage | 22 |
-| Range | 3.5 blocks (line) |
+| Range | 3.5 blocks (cone) |
 
 </div>
 
@@ -304,7 +306,7 @@ The user's hind hooves kick out behind them, throwing back every enemy there.
 | Haki | Hardening |
 | Cooldown | 8 s |
 | Damage | <span class="awk-v">22 (+11)</span> |
-| Range | 3.5 blocks (line) |
+| Range | 3.5 blocks (cone) |
 
 </div>
 

@@ -28,3 +28,16 @@ WeaponTechniques.giveAll(npc, WeaponTechniques.Weapon.SPEAR, true);
 ```
 
 The goals go at priority 2. An NPC's cooldowns are `npcRokushikiCooldownMultiplier` (the Rokushiki's NPC multiplier, #598, x2 by default) times a player's, unless armed with `playerCooldowns` true; with `npcRokushiki` false, a player's. The goals are not saved: arm the NPC again when it is read back, from the same random seed.
+
+## Any other weapon in hand
+
+*Since 7.3.0 (#1377).* An ability outside these two families that needs a weapon checks any item tags, in its own `addCanUseCheck`:
+
+```java
+// refused without a sword or an axe in the main hand, with "You need a sword or an axe in hand!"
+this.addCanUseCheck((user, ability) -> WeaponTechniques.requires(user, WeaponTechniques.NEED_BLADE, ItemTags.SWORDS, ItemTags.AXES));
+// 0, 1 or 2: how many hands hold one (main hand first), to scale a blow on it
+int hands = WeaponTechniques.handsHolding(user, ItemTags.SWORDS, ItemTags.AXES);
+```
+
+Only the main hand passes the check: an item in the off hand alone is refused. Batons and spears use the same check.

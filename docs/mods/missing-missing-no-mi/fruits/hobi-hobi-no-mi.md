@@ -122,7 +122,7 @@ The user dashes around touching up to 8 nearby creatures and turns them into sma
 | Stat | Value |
 |---|---|
 | Cooldown | 45 s |
-| Charge | 1 s |
+| Charge | 0.8 s |
 | Range | 6 blocks (area) |
 
 </div>

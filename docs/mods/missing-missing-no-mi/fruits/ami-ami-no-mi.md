@@ -310,12 +310,37 @@ Mucho-Mucho Zenshin Taimo. While the body is a net, the ability mode key makes t
 
 </div>
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Indirect |
 | Haki | Special |
 | Cooldown | 5 s |
 | Hold | 30 s |
+| Cooldown Added per Second Held | 1 s |
+| Zenshin Taimo Cooldown | 10 s |
+| Zenshin Taimo Reach | 8 blocks |
+| Zenshin Taimo Damage per Second | 1 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Haki | Special |
+| Cooldown | 5 s |
+| Hold | 30 s |
+| Cooldown Added per Second Held | 1 s |
+| Zenshin Taimo Cooldown | 10 s |
+| Zenshin Taimo Reach | <span class="awk-v">14 blocks</span> |
+| Zenshin Taimo Damage per Second | 1 |
+
+</div>
+
+The cooldown grows with the time the net was held: 5 s, plus 1 s per second held, up to 35 s.
 
 <div class="awk-only" markdown>
 

@@ -67,6 +67,7 @@ The **Alt key** picks: **3,000 Degrees**, **5,500 Degrees** or **10,000 Degrees*
 |---|---|---|---|
 | Element | Fire | Fire | Fire |
 | Haki | Special | Special | Special |
+| Cooldown | 25 s | 25 s | 25 s |
 | Range | 2.5 blocks (area) | 2.5 blocks (area) | 4 blocks (area) |
 | Other Abilities' Damage | +25 % | +50 % | +100 % |
 | Melting | 3 | 5 | 8 |
@@ -83,6 +84,7 @@ The **Alt key** picks: **3,000 Degrees**, **5,500 Degrees** or **10,000 Degrees*
 |---|---|---|---|
 | Element | Fire | Fire | Fire |
 | Haki | Special | Special | Special |
+| Cooldown | 25 s | 25 s | 25 s |
 | Range | 2.5 blocks (area) | 2.5 blocks (area) | 4 blocks (area) |
 | Other Abilities' Damage | +25 % | +50 % | +100 % |
 | Melting | 3 | 5 | 8 |

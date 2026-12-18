@@ -76,7 +76,7 @@ With the **Alt key** it is **Musket Arms**
 | Damage type | Slash, Fist, Physical | Slash, Fist, Physical | Slash, Fist, Physical | Slash, Fist, Physical | Slash, Fist, Physical | Slash, Fist, Physical | Slash, Fist, Physical |
 | Haki | Hardening | Hardening | Hardening | Hardening | Hardening | Hardening | Hardening |
 | Cooldown | 1 s | 1 s | 1 s | 1 s | 1 s | 1 s | 1 s |
-| Damage | 20 | 20 | 20 | 20 | 20 | 20 | 20 |
+| Damage | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
 
 </div>
 
@@ -87,7 +87,7 @@ With the **Alt key** it is **Musket Arms**
 | Damage type | Slash, Fist, Physical | Slash, Fist, Physical | Slash, Fist, Physical | Slash, Fist, Physical | Slash, Fist, Physical | Slash, Fist, Physical | Slash, Fist, Physical |
 | Haki | Hardening | Hardening | Hardening | Hardening | Hardening | Hardening | Hardening |
 | Cooldown | 1 s | 1 s | 1 s | 1 s | 1 s | 1 s | 1 s |
-| Damage | <span class="awk-v">20 (+10)</span> | <span class="awk-v">20 (+10)</span> | <span class="awk-v">20 (+10)</span> | <span class="awk-v">20 (+10)</span> | <span class="awk-v">20 (+10)</span> | <span class="awk-v">20 (+10)</span> | <span class="awk-v">20 (+10)</span> |
+| Damage | <span class="awk-v">8 (+4)</span> | <span class="awk-v">8 (+4)</span> | <span class="awk-v">8 (+4)</span> | <span class="awk-v">8 (+4)</span> | <span class="awk-v">8 (+4)</span> | <span class="awk-v">8 (+4)</span> | <span class="awk-v">8 (+4)</span> |
 
 </div>
 
@@ -314,7 +314,7 @@ Turns the user into a spinning cutting disk that dashes forward, cutting and pus
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 12 s |
-| Hold | 2 s |
+| Hold | 1.5 s |
 | Damage | 7 |
 | Range | 27 blocks (line) |
 
@@ -327,7 +327,7 @@ Turns the user into a spinning cutting disk that dashes forward, cutting and pus
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 12 s |
-| Hold | 2 s |
+| Hold | 1.5 s |
 | Damage | <span class="awk-v">7 (+3.5)</span> |
 | Range | 27 blocks (line) |
 

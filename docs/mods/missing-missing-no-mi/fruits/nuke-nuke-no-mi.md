@@ -30,7 +30,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 The user walks through walls and floors. Crouching sinks into the ground and jumping rises through a ceiling
 
-The user cannot pass through water. If it ends inside a block, the user is pushed to the nearest free place
+The user cannot pass through water. If it ends inside a block, the user is pushed to the nearest free place. Without crouching, a fall stops on the surface of the ground, however fast it is
 
 | Stat | Value |
 |---|---|
