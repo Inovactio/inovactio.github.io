@@ -4,7 +4,7 @@ Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 20
 
 ## 7.3.0 for Minecraft 1.21.1 { #v7-3-0-1-21-1 }
 
-<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-18 · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/CF_FILE_ID_7_3_0)</small>
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-19 · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/CF_FILE_ID_7_3_0)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Wild beasts, new lands and bodies that keep their race.</strong> Six wild creatures come with their spawn eggs, a forest of

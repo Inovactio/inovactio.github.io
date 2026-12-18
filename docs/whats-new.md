@@ -9,7 +9,7 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
-## 2026-12-18: AkumaLib 7.3.0 for 1.21.1 { #2026-12-18-akumalib }
+## 2026-12-19: AkumaLib 7.3.0 for 1.21.1 { #2026-12-18-akumalib }
 
 AkumaLib 7.3.0 is published for **Minecraft 1.21.1** only. Six wild beasts come with their spawn eggs, blade trees and two new lands (darkness and smoke, with a thick fog) are ready for the addons, and a long-bodied race keeps its body under a hybrid form. The network protocol stays 28, but the new blocks and creatures mean the server and every player need the same version. Every published addon keeps running on it. The 1.20.1 line stays on 7.1.0.
 
