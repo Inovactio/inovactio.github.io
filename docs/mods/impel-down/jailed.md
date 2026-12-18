@@ -35,6 +35,8 @@ It can be far: the mod looks for a prison up to **about 25,000 blocks** from whe
 
 - **It follows the config.** The distance is a little over **8 times `cellSize`**, the size of the squares prisons are placed on (3,072 blocks by default, see [Configuration](configuration.md#gates)). With `cellSize` at 1,024 it is about 8,400 blocks. A world keeps the `cellSize` it was started with.
 - **The prison need not be found first**: one nobody has ever visited counts.
+- **Its Gate of Justice must stand**, or be due in chunks not generated yet: on a map generated before the mod, a prison nobody can walk into is skipped, unless none in reach has its gate (see [Configuration](configuration.md#gates)).
+- **A server can choose one prison** for everyone: `arrest.fixedPrison` in the [configuration](configuration.md#arrest).
 - **The way back**: when your time is done, you are set down where you were taken. If you escape by the great gate, you come out at that prison, however far it is.
 
 ### Which level

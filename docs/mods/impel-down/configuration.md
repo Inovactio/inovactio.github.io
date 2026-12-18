@@ -24,11 +24,15 @@ Where the prisons are.
 | Setting | Default | What it does |
 |---|---|---|
 | `enabled` | `true` | Whether new prisons are built in the overworld. Off: no new prison, the doors of those already built do nothing, and **nobody is arrested**. |
+| `newGates` | `true` | Whether new prisons are built in chunks generated from now on. Off: no new prison, but the doors already built keep working and arrests go on. Off whenever `enabled` is. |
 | `cellSize` | `3072` | The size of the grid's squares, in blocks: at most one prison per square. From `512` to `16384`. |
 | `activeChance` | `0.5` | The share of the squares that hold a prison. |
 
 !!! note "Fixed when the world is made"
     A world keeps the grid it was started with (`cellSize`, `activeChance`): changing them later does nothing but write a warning in the log, so that prisons already built stay where they are.
+
+!!! tip "A map generated before the mod"
+    A prison stands in the overworld only in chunks generated with the mod; on a map generated before (with Chunky, for instance), its tower is in the Impel Down dimension but nobody can walk in. An arrest **skips those prisons** and takes the nearest one whose Gate of Justice was built, or will be, in chunks not generated yet; with none in reach, the nearest still. To send everyone to one prison, set `arrest.fixedPrison`. To stop new prisons without stopping arrests, set `gates.newGates` to `false`: which prisons will get a gate is read again when the server restarts.
 
 ## `tower`
 
@@ -71,6 +75,8 @@ Where the prisons are.
 |---|---|---|
 | `enabled` | `true` | Whether a beaten pirate is jailed here. Off: beaten players die, and AkumaLib's own Marine prison takes those who give themselves up. |
 | `pvp` | `true` | Whether players of the Marines and bounty hunters arrest too, not only the Marines NPCs. |
+| `fixedPrison` | `false` | Whether every arrest, every [send by an operator](jailed.md#sent-by-an-operator) and every surrender at a Marines' desk goes to the one prison at `fixedPrisonX`, `fixedPrisonZ` instead of the nearest, whether its Gate of Justice stands or not. A player beaten by a guard inside a tower still stays in that tower. |
+| `fixedPrisonX`, `fixedPrisonZ` | `0`, `0` | Any place of the overworld in that prison's tower, its prison and Gate of Justice included. Where there is no prison, or past the world border, the log says so as the server starts and arrests take the nearest prison. |
 | `confiscate` | `ALL` | What the arrest takes to the depot: `ALL`, `ARMOUR_AND_HOTBAR` or `NONE`. |
 | `sentence` | `true` | Whether a jailed player is let out when his time is done. Off: only an escape gets him out. |
 | `roundMinutes` | `3` | About how many minutes between two rounds of a jailer past a jailed player's bars. |
