@@ -9,6 +9,16 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
+## 2026-12-18: AkumaLib 7.3.0 for 1.21.1 { #2026-12-18-akumalib }
+
+AkumaLib 7.3.0 is published for **Minecraft 1.21.1** only. Six wild beasts come with their spawn eggs, blade trees and two new lands (darkness and smoke, with a thick fog) are ready for the addons, and a long-bodied race keeps its body under a hybrid form. The network protocol stays 28, but the new blocks and creatures mean the server and every player need the same version. Every published addon keeps running on it. The 1.20.1 line stays on 7.1.0.
+
+[Changelog](akumalib/changelog.md#v7-3-0-1-21-1)
+
+- New pages: [Under the ground](akumalib/ability-base-classes/underground.md), [Swallowed bodies](akumalib/utilities/swallowed-bodies.md), [Short sight and fog](akumalib/utilities/sight-and-fog.md), [Shared beasts](akumalib/entities/beasts.md), [Blade trees](akumalib/utilities/blade-trees.md), [Secret abilities](akumalib/core-concepts/secret-abilities.md)
+- Changed pages: [Logia terrain](akumalib/ability-base-classes/logia-terrain.md#the-librarys-lands-blocks-and-biomes) (the darkness and smoke lands), [Dives and gusts](akumalib/ability-base-classes/dives-and-gusts.md#leapstrikeability) (`LeapStrikeAbility`), [Baton and spear techniques](akumalib/ability-base-classes/weapon-techniques.md#any-other-weapon-in-hand) (a weapon in hand), [Helpers for abilities](akumalib/utilities/ability-helpers.md#cutresistantbody) (bodies that resist cuts), [Effects](akumalib/utilities/effects.md) (the Power cut state), [Races](akumalib/utilities/races.md#body-shape) and [Animations on morphs](akumalib/animations/morphs.md) (hybrids that keep the race body), [Shared particles](akumalib/utilities/particles.md) (discharges), [Second fruits](akumalib/utilities/second-fruits.md#recreated-fruits), [NPC clothes](akumalib/entities/npc-armour.md), [Dimension travel](akumalib/utilities/dimension-travel.md), [Spawn posts](akumalib/utilities/spawn-posts.md)
+- [Getting started](akumalib/getting-started.md#on-1211-neoforge) depends on its 1.21.1 file
+
 ## 2026-12-16: Rework Rework no Mi 1.0.0 { #2026-12-16-rework }
 
 A new mod, for **Minecraft 1.21.1** only: **[Rework Rework no Mi](mods/rework-rework-no-mi/index.md)** makes six of Mine Mine no Mi's own Devil Fruits again from scratch, each taking the place of the original. It needs AkumaLib 7.2.0 for 1.21.1 or newer.

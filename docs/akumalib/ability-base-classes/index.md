@@ -29,11 +29,13 @@ Every class here extends a Mine Mine no Mi type and encodes a technique shape th
 | a giant body of stone, gold or another matter that takes the blows | `MatterGiantAbility` | [Giants of matter](giants.md) |
 | a form with a time limit that comes in several sizes | `TimedSizeFormAbility` | [Giants of matter](giants.md) |
 | passing through blocks: a dive, a walk through a wall | `BlockPassageAbility` | [Movement](movement.md) |
+| travelling under the ground: a dive through it, a dug tunnel, a burst out under a body | `BurrowAbility` | [Under the ground](underground.md) |
 | catching a target and holding it | `GrabAbility` | [Grabs](grabs.md) |
 | a technique of a held baton or spear, ready made | `WeaponTechniques` | [Baton and spear techniques](weapon-techniques.md) |
 | taking a target along while staying free to move | `CarryAbility` | [Carries](carries.md) |
 | a wave that runs ahead of the user, hitting each body once and carrying it along | `WaveAbility` | [Waves](waves.md) |
 | a dive on a quarry that ends in one blow | `DiveStrikeAbility` | [Dives and gusts](dives-and-gusts.md) |
+| a leap at a quarry from the ground, then a strike | `LeapStrikeAbility` | [Dives and gusts](dives-and-gusts.md) |
 | a blow of air in a cone that throws bodies back and can turn shots back | `GustAbility` | [Dives and gusts](dives-and-gusts.md) |
 | handing the user an item the fruit makes | `ProduceItemAbility` | [Items and blocks](items-and-blocks.md) |
 | turning materials into an item | `CraftingAbility` | [Items and blocks](items-and-blocks.md) |

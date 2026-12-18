@@ -80,7 +80,7 @@ An addon's clothes for its NPCs and players: worn 3D pieces, cloth (no armour, n
 
     `defaults` gives one colour per dye layer. `dyeable` false: a uniform; a player cannot dye it, its NPC still shows the colours it was given. `tails` true: a chest piece whose boxes hang on the legs (coat, apron, robe).
 
-2. Textures, 128 x 64 UV space at any resolution (4 texels per pixel is the house rule): `assets/<modid>/textures/models/armor/<name>_<layer>.png`, light greys the dye multiplies, and `<name>.png`, the fixed details drawn untinted on top (optional).
+2. Textures, 128 x 64 UV space at any resolution (4 texels per pixel is the house rule): `assets/<modid>/textures/models/armor/<name>_<layer>.png`, light greys the dye multiplies, and `<name>.png`, the fixed details drawn untinted on top (optional). Pieces modelled together may share one sheet (*since 7.3.0*): give `OutfitPiece` a sixth argument, the texture name (`new OutfitPiece("mymod_guard_boots", ArmorItem.Type.BOOTS, new int[0], false, false, "mymod_guard_outfit")` is drawn from `mymod_guard_outfit.png`).
 
 3. The model: a `LayerDefinition` per piece on the humanoid armour parts (`head`, `hat`, `body`, `right_arm`, `left_arm`, `right_leg`, `left_leg`), registered from a client mod-bus listener:
 

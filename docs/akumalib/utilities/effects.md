@@ -126,9 +126,12 @@ if (AkumaStates.silenced(target)) {
 | In a silence | `akumalib:silenced` | the base mod's Silent (Nagi Nagi no Mi) | before anything that works by being heard, of the one who makes the sound and of the one it is for |
 | Soaked | `akumalib:soaked` | the base mod's Wet and Washed (Awa Awa no Mi). A body in water or in bubbles is soaked without any effect. Rain is not counted | `AkumaStates.soaked(entity)`, before keeping up what water washes off: ink, paint |
 | Metal | `akumalib:metal` | the library's `akumalib:metal_body` and `akumalib:gold_body`, laid by a power that makes its user steel or gold | `AkumaStates.metal(entity)`; `AkumaStates.rusts(entity)` is metal that is not in `akumalib:rustproof` (gold) |
+| Power cut (*since 7.3.0*) | `akumalib:power_cut` | the base mod's sea water and sea-prism weaknesses, sea-prism handcuffs and net, Unconscious; the library's hidden `akumalib:nullified`, laid by `AkumaStates.cutPower` and for the base mod's Kurouzu hold and sea-prism bullet | `AkumaStates.powerCut(entity)`, before a power that is no ability: a passive made of events, an aura, a curse. Abilities are cut by the base mod's `AbilityHelper.disableAbilities` already |
 | Unsociable | `akumalib:unsociable` | nothing of the library's; an addon lists the hidden effect it lays (Race Race no Mi's modified humans: `racenomi:unsociable`) | `AkumaStates.unsociable(entity)`, when a trader sets a price or a village thinks better of someone: feared, not refused |
 
 A power that turns its user to metal lays the state itself, for as long as it holds: `AkumaStates.hold(entity, AkumaEffects.METAL_BODY.get(), 10)` in its tick. The effect is hidden and does nothing, it only answers the question. An effect of your own that already means "made of metal" can be listed in the tag instead.
+
+*Since 7.3.0.* A hold that cuts a fruit (a hand that grips, a body swallowed) calls `AkumaStates.cutPower(target, ticks)`, or `cutPower(target, ticks, which)` to choose the abilities (sparing an awakening, say): the abilities are stopped and disabled and the target is in Power cut as long. Called every tick with a short time, it stays cheap (a disable is renewed at half its time). A disable never gets shorter: a hold that lets go early calls `AbilityHelper.enableAbilities` first, then `cutPower` with its tail.
 
 A power that works by being heard hands `AkumaStates::canBeHeard` to `addCanUseCheck`: it is refused while its user is in a silence, with the library's message. Ask `AkumaStates.silenced(target)` of each target besides.
 

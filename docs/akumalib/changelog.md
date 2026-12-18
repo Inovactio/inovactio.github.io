@@ -1,6 +1,104 @@
 # Changelog
 
-Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). Up to 7.1.0, the 1.21.1 files kept the version number of the 1.20.1 version they were ported from; 7.2.0 is published for 1.21.1 only. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). Up to 7.1.0, the 1.21.1 files kept the version number of the 1.20.1 version they were ported from; 7.2.0 and 7.3.0 are published for 1.21.1 only. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+
+## 7.3.0 for Minecraft 1.21.1 { #v7-3-0-1-21-1 }
+
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-18 · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/CF_FILE_ID_7_3_0)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Wild beasts, new lands and bodies that keep their race.</strong> Six wild creatures come with their spawn eggs, a forest of
+blade trees and two new lands join the scorched one, and a long-bodied race keeps its long legs, arms, neck or chest
+under a hybrid form. Addons get new pieces for their techniques: travel under the ground, bodies swallowed whole, bodies
+that resist cuts, a cut fruit power and a short sight. A couple of server fixes too. It runs on Mine Mine no Mi
+0.11.1, out now, and needs it: earlier AkumaLib versions stop at load with 0.11.1.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong> and <strong>Mine Mine no Mi 1.21.1-0.11.1</strong> or
+newer. JEI, EMI and Curios are optional. Install it on the client and on the server.</p>
+<p>⚠️ <strong>New blocks and creatures</strong>: the network protocol stays 28, but the server and every player need the same
+version. Update them together.</p>
+<p>⚠️ <strong>Mine Mine no Mi 0.11.1 is required</strong>: AkumaLib 7.2.0 and earlier do not load with it, and 7.3.0 does not start
+with 0.11.0. Update Mine Mine no Mi, AkumaLib and its addons together, on the server and on every client.</p>
+<p>⚠️ <strong>The published addons for 1.21.1</strong> (Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel
+Down 0.2.0, InoFruits 4.0.1, Awaken Path 2.4.0) run on it as they are.</p>
+<hr />
+<h2>New</h2>
+<ul>
+<li><strong>Six wild beasts</strong>, each with its spawn egg in the Spawn Eggs tab: the <strong>Sphinx</strong> (claw, charge, ground slam, with a
+  boss bar), the <strong>Basilisk</strong> (bite, tail whip, cry, with a boss bar), the <strong>Manticore</strong> (claw and pounce, in packs, and
+  it talks), the <strong>venomous spider</strong> (bite and leap, Poison I), the <strong>puzzle scorpion</strong> (pincers and a Poison II sting;
+  scorpions join into a centipede) and the <strong>white wolf</strong> (bite and leap, in packs). A wild beast takes the spot it is
+  set down on as its home, hunts around it, answers whoever strikes it and goes for players in Survival or Adventure,
+  never on Peaceful. Its moves grow with its size. No biome spawns them by itself: an addon, a datapack or a spawn egg
+  puts them in the world.</li>
+<li><strong>Blade trees</strong>: the Blade Log and the Blade Leaves, in the Natural Blocks tab after the cherry tree. The leaves have no
+  collision, but they slow and cut a body that moves through them, like a sweet berry bush; only shears collect them.</li>
+<li><strong>A darkness land and a smoke land</strong>, seen in game once an addon uses them: three darkness grounds (Darkness Ground,
+  Deep Darkness and Swallowing Darkness, slowly rippling, the last one whirling), a Blackened Log, a near-black land with
+  rising dark smoke, and a grey land of falling white ash and smouldering sounds. Neither has rain. Both come back as they
+  were when the power ends, or stay for good, like the scorched land.</li>
+<li><strong>Thick fog in a land</strong>: the smoke land ends the view at 24 blocks and the darkness land at 16. The fog eases in and
+  out over a second as you walk in or out, so the edge of a land is no wall. A datapack can give such a fog to any biome.</li>
+<li><strong>A long body keeps its race under a hybrid form</strong>: a Longleg keeps his long legs, a Longarm his long arms, a
+  Snakeneck his neck and a Buccaneer his broad chest in a hybrid that is a man with additions (wings, a flower, a shell,
+  horns), and the additions sit on the real limbs. A size form (Deka, Gigant, Mini and the like) makes the same body
+  bigger or smaller: a Longleg in Deka is a big Longleg. Race marks (wings, antennae, ears, fins, tails) stay under such
+  a form unless the form covers that spot itself. A whole beast keeps its own body, as before.</li>
+<li><strong>A fruit's tooltip shows its own kit only</strong>: techniques that a fruit unlocks through Rokushiki or Haki can now stay off
+  its tooltip in the inventory, as awakened techniques already did. An addon chooses which.</li>
+<li><strong>Drinks from other mods can make you drunk</strong>: a datapack adds them to the item tag <code>akumalib:makes_drunk</code>, and
+  finishing one gives Mine Mine no Mi's Drunk, the same way its sake does (a drink that already makes drunk counts once).</li>
+</ul>
+<h2>Changed</h2>
+<ul>
+<li><strong>Mine Mine no Mi 0.11.1</strong>: AkumaLib runs on it and requires it. The fixes that 0.11.1 now makes itself are left to
+  it: a thrown item (the bandit leader&#39;s knife) no longer crashes, a dedicated server starts with the base mod alone,
+  large ships come in their biomes, and a Logia takes the void and <code>/kill</code>. The server option <code>fixLogiaAbsoluteDamage</code>
+  is gone with that last fix.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Changing worlds</strong> (the Marines' prison, a pocket world, an addon's dimension) no longer makes the server load the
+  ground at your old position in the new world.</li>
+<li><strong>An NPC post</strong> (a camp, a ship, a guard post) no longer brings one extra NPC when one of its people was taken to
+  another world for a while; the one who comes back is still one of its people.</li>
+</ul>
+<h2>For addon makers</h2>
+<ul>
+<li><strong>Underground</strong>: <code>BurrowAbility</code>, a technique that passes under the ground hidden (<code>Mode.PASS</code>) or digs a real tunnel
+  (<code>Mode.DIG</code>). The ground is a block tag (<code>akumalib:underground/soft</code>, <code>/hard</code>, <code>/never</code>). Size, protected areas, claims
+  and <code>npcAbilityGriefing</code> are followed, NPCs come up under their target.</li>
+<li><strong>Swallowed bodies</strong>: <code>SwallowedBodies.swallow(owner, body, Spec)</code> carries a player, creature or NPC inside a body,
+  hidden, with an optional blindness, crush or fruit cut, a time limit per kind, a size limit, <code>spit</code> / <code>free</code>, and an
+  automatic release when the owner dies, leaves or the server stops.</li>
+<li><strong>Bodies that resist cuts</strong>: <code>CutResistantBody.hold(body, Guard.of(share), ticks)</code>; Armament Haki or a heavy cut gets
+  through, <code>BodyCutEvent</code> tells. New item tag <code>akumalib:blades</code> (swords and axes).</li>
+<li><strong>A weapon in hand on any tag</strong>: <code>WeaponTechniques.requires(entity, refused, tags...)</code> and <code>handsHolding(...)</code>, with
+  the refusal "You need a sword or an axe in hand!".</li>
+<li><strong>Power cut</strong>: <code>AkumaStates.POWER_CUT</code> (sea water, kairoseki, Kurouzu, unconscious, the new effect
+  <code>akumalib:nullified</code>) and <code>AkumaStates.cutPower(entity, ticks)</code>.</li>
+<li><strong>Short sight</strong>: <code>ShortSight.apply(body, blocks, ticks[, observationPierces])</code>, the effects <code>akumalib:short_sight</code> and
+  <code>akumalib:pierceable_short_sight</code>; a player sees a fog and nothing beyond, a mob drops a target beyond it.</li>
+<li><strong>Lands and fog</strong>: the land biomes <code>akumalib:darkness_land</code> and <code>akumalib:smoke_land</code> for <code>LogiaTerrainSpread</code> (the
+  smoke land may turn only the biome), and the synced data map <code>akumalib:fog</code>
+  (<code>data/&lt;ns&gt;/data_maps/worldgen/biome/fog.json</code>, <code>{"end": 24, "start": 0.25}</code>, <code>start</code> optional). A fog that ends past
+  the view distance now ends at it instead of vanishing.</li>
+<li><strong>Recreated fruits</strong>: a recreated fruit stands for its original in the base mod's second-fruit option too (eating it,
+  the kit kept beside the main fruit, One Fruit per World, <code>/removedf</code>, the character screen).</li>
+<li><strong>Wild beasts</strong>: <code>akumalib:sphinx</code>, <code>basilisk</code>, <code>manticore</code>, <code>venomous_spider</code>, <code>puzzle_scorpion</code>, <code>white_wolf</code>; an
+  addon keeps its own with a <code>BeastKeeper</code>, and <code>WildBeast.renameSavedKey</code> reads old saved ids.</li>
+<li><strong>Blade trees</strong>: the blocks <code>akumalib:blade_log</code> and <code>akumalib:blade_leaves</code>, <code>BladeForest</code> (a whole forest from a seed)
+  and the feature <code>akumalib:blade_tree</code>.</li>
+<li><strong>Shared moves</strong>: <code>LeapStrikeAbility</code> (a leap onto a foe, then a strike) with <code>AkumaMotion.launch</code>, and
+  <code>ParticleBursts.discharge</code> / <code>dischargePath</code>, a small lightning sized by its user.</li>
+<li><strong>Bodies and forms</strong>: <code>DataMorphInfo.keepsBody()</code> / <code>AkumaBody.keptUnder(...)</code> (a hybrid that keeps the race body),
+  <code>covers(Cover...)</code> (a spot the form takes from the race marks), <code>AkumaBody.bodyKept</code>, <code>LongBodies.kept</code>.</li>
+<li><strong>Other</strong>: <code>SecretAbilities.mark</code> (a technique kept off its fruit's tooltip), <code>OutfitPiece</code> takes an optional texture
+  sheet shared by several pieces, <code>AkumaDimensionTravel</code> clears the old floor on every move.</li>
+</ul>
+<p>No API signature was removed or changed (the dedicated-server patch and the <code>fixLogiaAbsoluteDamage</code> option were
+internal). An addon that uses any of the new pieces declares <code>versionRange = "[7.3.0,)"</code>.
+Leave the top of the range open.</p>
+</div>
 
 ## 7.2.0 for Minecraft 1.21.1 { #v7-2-0-1-21-1 }
 
