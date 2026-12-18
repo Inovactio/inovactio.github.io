@@ -157,6 +157,7 @@ Every race and sub-race of Race Race no Mi, and each of the base mod's mink kind
 - Three races take Missing's own trait as theirs: the fishmen Missing's **Fish-Man Strength**, the giants Missing's **Giant Lineage**, the Lunarians Missing's **Lunarian Traits** (drawn with a Lunarian's skin, and found only on a Lunarian of Race Race no Mi).
 - A race's own trait is never grafted on that race. Cyborgs and modified humans have no blood, so no trait.
 - A vanilla **pufferfish** lends Race Race no Mi's Pufferfish Lineage.
+- Some traits give a bonus of the moment, put back every half second: the Skypiean, Birkan and Shandia traits grow with the altitude, the Ray's with bare hands, the Merfolk's and the Mermaid's in the sea, the Dog Mink's beside its pack. *Since 1.1.0, on Minecraft 1.21.1*, a creature that loses its last lineage trait loses those bonuses with it; before, a mob (not a player) could keep them.
 - The [race sheet](race-and-style.md#race-sheet) lists a player's traits, by birth or grafted.
 
 ### The Oni's horns in a Zoan form { #oni-horns }

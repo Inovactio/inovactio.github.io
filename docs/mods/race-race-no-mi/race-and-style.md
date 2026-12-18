@@ -10,11 +10,14 @@ tags:
   - race sheet
   - gauges
   - auto-crawl
+  - hybrid
+  - devil fruit form
+  - book order
 ---
 
 # Race and style
 
-How a race works with the base mod's fighting styles, and what Race Race no Mi shows a player about their race: the creator book's lines, the race sheet, the gauges on the HUD, and the two client settings.
+How a race works with the base mod's fighting styles, and what Race Race no Mi shows a player about their race: the creator book's lines and order, a race's body under a Devil Fruit form, the race sheet, the gauges on the HUD, and the two client settings.
 
 ## Race and fighting style { #style-links }
 
@@ -42,7 +45,20 @@ Other races work with an item or a body rather than a style: the Oni with a blun
   <figcaption>The Fishmen in the creator book, their stat lines in green</figcaption>
 </figure>
 
+**The order of the races** (*since 1.1.0, on Minecraft 1.21.1*): after the base mod's races (and Cart's Addons' own, when it is installed), the book shows the Sky People, the Giants, the Oni, the Tontatta, the Lunarians, the Merfolk, the Buccaneers, the Modified Humans, the Wotan, then the Longarm Tribe, the Longleg Tribe, the Snakeneck Tribe, the Half Giant, the Kuja and the Three-Eye Tribe: the order of this site's Races menu. In 1.0.0 the Wotan and the Longarm Tribe shared one place, so which of the two came first could change. Nothing saved depends on this order: a player's race is kept by its id.
+
 A node that asks a number of uses of other techniques shows each count on its tooltip, read again at every drawing, in green once reached. None of Race Race no Mi's nodes asks one now: Rokuogan opens once the six Rokushiki are bought ([Rokushiki](rokushiki.md)). The six's uses are still counted, and the race sheet shows them.
+
+## Under a Devil Fruit form { #forms }
+
+*Since 1.1.0, on Minecraft 1.21.1 (with AkumaLib 7.3.0).* A **hybrid that is a man with additions** keeps the race's body: wings, a flower, a shell or horns put over the player's own body, nothing of it hidden or reshaped. The base mod's Hana Wings, Hana Calendula, Kame Walk and Punk Corna Dio are of that kind.
+
+- **A long body stays long**: a [Longleg](longleg.md) keeps his long legs, a [Longarm](longarm.md) his long arms, a [Snakeneck](snakeneck.md) his neck and a [Buccaneer](buccaneers.md) his broad chest. The form's additions sit on the real limbs: wings on the back of a broad chest, what grows at a hand at the end of a long arm. Armour, a cape, held items, first person and the size stay the body's, as without a form.
+- **A size form** (the player's own body made bigger or smaller: Deka, Gomu Gigant, Mini, Inga Zarashi, Volt Amaru) makes the same body bigger or smaller: a Longleg in Deka is a big Longleg.
+- **The race's marks stay** under such a form: the [sky people](sky-people.md)'s wings and antennae, a [mink](minks.md)'s ears and tail, a [fishman](fishmen.md)'s fins, crest and tail, a [Tontatta](tontatta.md)'s tail and nose, the [Oni](oni.md)'s horns. A mark gives way only where the form's own model takes that spot: the back under the form's own wings or shell (Hana Wings, Kame Walk), the face under a muzzle or a beak, the skull under a hood or animal ears, the tail under a tail of the form's.
+- **A whole beast** (a full form), or a hybrid that hides or reshapes the body, keeps its own model, on a man's body at the player's size.
+
+This comes with AkumaLib 7.3.0, which Race Race no Mi 1.1.0 needs. On Minecraft 1.20.1, any form or hybrid gives back a man's body at the player's size until it ends.
 
 ## The race sheet { #race-sheet }
 

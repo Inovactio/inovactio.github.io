@@ -132,6 +132,8 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the sev
 
 Every mink wears ears, a muzzle in relief and a tail, drawn over the player's own skin: the Dog's pointed ears and curled tail that wags, the Lion's mane all round the head and its tufted tail, the Bunny's long ears that flop as it runs, the Cat's tail held up, the Jaguar's rosettes and spotted tail, the Polar Bear's round ears and broad muzzle, the Bull's horns with upturned tips. A helmet does not hide the ears or the horns. The Polar Bear and the Bull also have a broad chest.
 
+**Under a Devil Fruit form** (*since 1.1.0, on Minecraft 1.21.1*): the ears, muzzle and tail stay under a hybrid that is a man with additions (the base mod's Hana Wings, Hana Calendula, Kame Walk, Punk Corna Dio) and under a size form such as Deka, unless the form's own model takes that spot (its own wings or shell on the back, a muzzle, a hood or animal ears, a tail of its own). More: [Under a Devil Fruit form](race-and-style.md#forms).
+
 **The fur colour** is, in this order: white in [Sulong](#sulong); otherwise the skin tint chosen in the character creator; otherwise one of the kind's canon colourings, picked from the player's identity, so it never changes and every player sees the same. The skin-coloured pixels of the player's own skin take the fur's colour too (hair, eyes, mouth and clothes keep theirs), in first person as well. The Lion's mane and tail tuft take the colour of the skin's hair.
 
 | Kind | Canon fur colours |
@@ -355,6 +357,8 @@ The user charges their fists, and whatever they hold, with electricity. The blow
 
 The bonus follows the attack gauge, as the blow does: +0.4 on a swing at once, +2 on a full one. Since 1.0.0 it adds to the blow (before, it took the blow's place and every blow dealt 2). It shows Electrical Full Power's pose as it starts, with an electric crackle.
 
+**Sparks for as long as it is on** (*since 1.1.0, on Minecraft 1.21.1*): white and cyan arcs crackle round both hands and along whatever they hold (main hand and off hand: a sword, a stick, an apple...), forking, a longer one now and then, some fading while others appear. Every player sees them, in first and third person, on players and on Mink NPCs alike; they grow with the body, and go with Electro's end. An invisible mink shows none. On Minecraft 1.20.1 only the start's pose and crackle show.
+
 ### Sulong { #sulong }
 
 ![](abilities/sulong.png){ .ability-icon } *Cast, then held, every mink*
@@ -395,7 +399,7 @@ From 4,000 Doriki it is as in the first table.
 
 ![](abilities/eleclaw.png){ .ability-icon } *Leap, every mink*
 
-Carrot's leap: the user springs at the enemy under the crosshair (or the nearest one straight ahead), strikes the first enemy met with a charged claw, and paralyses it. No fall damage from the leap. Needs the ground underfoot.
+Carrot's leap: the user springs at the enemy under the crosshair (or the nearest one straight ahead), strikes the first enemy met with a charged claw, and paralyses it. No fall damage from the leap. Needs the ground underfoot: in the air it is refused with "You must be on the ground to use this ability." (on Minecraft 1.21.1, since 1.1.0, the message every mod shares; "You need solid ground for that" on 1.20.1). Standing on the bed of a lake counts as the ground, swimming does not. Since 1.1.0 on 1.21.1, a mink whose connection drops mid-leap no longer lands the leap's blow.
 
 | Stat | Value | In Sulong |
 |---|---|---|
@@ -453,7 +457,7 @@ After a short 0.5 s gathering, the user discharges all round the body.
 
 ![](abilities/electrical-shower.png){ .ability-icon } *Leap, every mink*
 
-The user leaps straight up and falls slowly, while bolts rain on the enemies below. Needs the ground underfoot; no fall damage after it.
+The user leaps straight up and falls slowly, while bolts rain on the enemies below. Needs the ground underfoot (in the air: "You must be on the ground to use this ability." on Minecraft 1.21.1 since 1.1.0, "You need solid ground for that" on 1.20.1); no fall damage after it.
 
 | Stat | Value | In Sulong |
 |---|---|---|
@@ -525,7 +529,7 @@ A long run with the claws out, striking everything on the way.
 
 ![](abilities/comet-rabbit.png){ .ability-icon } *Leap, Bunny minks*
 
-A high leap onto the enemy in sight, landing in a double kick that strikes all around.
+A high leap onto the enemy in sight, landing in a double kick that strikes all around. Like Eleclaw it needs the ground underfoot ("You must be on the ground to use this ability." on Minecraft 1.21.1 since 1.1.0, "You need solid ground for that" on 1.20.1), and since 1.1.0 on 1.21.1 a mink whose connection drops mid-leap no longer lands its blow.
 
 | Stat | Value | In Sulong |
 |---|---|---|

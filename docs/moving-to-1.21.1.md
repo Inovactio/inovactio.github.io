@@ -32,7 +32,7 @@ Each mod keeps its version number on 1.21.1: Missing Missing no Mi 9.1.0 for 1.2
 |---|---|---|
 | [AkumaLib](akumalib/index.md) | 7.1.0: `akumalib-7.1.0.jar` | 7.3.0: `akumalib-1.21.1-7.3.0.jar` (a release, no longer a beta) |
 | [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.0: `inomissing-9.1.0.jar` | 9.1.0: `inomissing-1.21.1-9.1.0.jar` |
-| [Race Race no Mi](mods/race-race-no-mi/index.md) | 1.0.0: `racenomi-1.0.0.jar` | 1.0.0: `racenomi-1.21.1-1.0.0.jar` |
+| [Race Race no Mi](mods/race-race-no-mi/index.md) | 1.0.0: `racenomi-1.0.0.jar` | 1.1.0: `racenomi-1.21.1-1.1.0.jar` (a release, no longer a beta; 1.1.0 is on 1.21.1 only) |
 | [Sky Island](mods/sky-island/index.md) | 1.1.0: `inosky-1.1.0.jar` | 1.1.1: `inosky-1.21.1-1.1.1.jar` (a release, no longer a beta; 1.1.1 is on 1.21.1 only) |
 | [Impel Down](mods/impel-down/index.md) | 0.2.0: `inoimpel-0.2.0.jar` | 0.2.0: `inoimpel-1.21.1-0.2.0.jar` |
 | [InoFruits](mods/inofruits/index.md) | 4.0.1: `inofruits-4.0.1.jar` | 4.0.1: `inofruits-1.21.1-4.0.1.jar` |
@@ -61,7 +61,7 @@ What each mod needs:
 |---|---|---|
 | AkumaLib (7.1.0 on 1.20.1, 7.3.0 on 1.21.1) | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.1 or newer; JEI, EMI and Curios optional |
 | Missing Missing no Mi 9.1.0 | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.1.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 0.11.x; Curios optional |
-| Race Race no Mi 1.0.0 | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | AkumaLib 7.1.0 for 1.21.1 or newer; Sky Island, Impel Down and Missing Missing no Mi optional (their 1.21.1 files); Cruise is not on 1.21.1 |
+| Race Race no Mi (1.0.0 on 1.20.1, 1.1.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | Mine Mine no Mi 1.21.1-0.11.1 or newer (1.1.0 does not start with 0.11.0) and AkumaLib 7.3.0 for 1.21.1 or newer; Sky Island (1.1.1), Impel Down and Missing Missing no Mi optional (their 1.21.1 files); Cruise is not on 1.21.1 |
 | Sky Island 1.1.0 on 1.20.1, 1.1.1 on 1.21.1 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | Mine Mine no Mi **1.21.1-0.11.1** or newer (1.1.1 does not start with 0.11.0) and AkumaLib **7.3.0 for 1.21.1** or newer, on the server and on every client; Race Race no Mi 1.1.0 for 1.21.1 optional; Impel Down 0.3.0 for 1.21.1 optional; no Valkyrien Skies |
 | Impel Down 0.2.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional |
 | InoFruits 4.0.1 | AkumaLib 6.1.0 or newer | AkumaLib 7.1.0 for 1.21.1 or newer |
@@ -129,7 +129,11 @@ What 7.3.0 adds: six wild beasts with their spawn eggs (the Sphinx, the Basilisk
 - **The creatures new in 1.21 give no Lineage Factor trait**: the armadillo, the bogged and the breeze.
 - Base mod fixes from AkumaLib that Missing players will see: Kyubi's Vanish hides its user again; Nuke's Pass and the techniques that cross walls go through them again; after a death, your technique bar comes back with its cooldowns; riding a base mod NPC puts you on top of it, and NPCs sit on mounts as players do.
 
-### Race Race no Mi 1.0.0 { #race }
+### Race Race no Mi { #race }
+
+On 1.21.1, Race Race no Mi is at **1.1.0**, a release published for 1.21.1 only; 1.20.1 stays on 1.0.0. What 1.1.0 adds there: the Kuja snake of Serpent Call bites on its own between orders, Electro's sparks crackle round a Mink's hands while it is on, the Armament Haki aura shows over a cyborg arm part, a Longleg, Longarm, Snakeneck or Buccaneer keeps the race's body under a hybrid that is a man with additions, pirate NPCs no longer wear the base mod's fishman pirate skins, and the races have a fixed order in the creator book. It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0. All of it: [changelog](mods/race-race-no-mi/changelog.md#v1-1-0-1-21-1).
+
+What plays differently from 1.20.1, since 1.0.0 for 1.21.1:
 
 - **Armour counts twice, as in 1.21.** The game's own armour lowers a blow first, then the base mod takes off its own protection: a body with 10 armour points takes about 20 % less than on 1.20.1. Piercing techniques (Ultimate Hammer, Rokuogan) pierce the base mod's share only.
 - **Knockback follows 1.21.** A blow pushes its target away from what hit it, not always away from the attacker.

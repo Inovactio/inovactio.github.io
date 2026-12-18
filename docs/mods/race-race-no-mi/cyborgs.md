@@ -124,6 +124,7 @@ The Doriki needed is a share of the server's Doriki limit (10,000 by default): a
 - **Kept over death**: the parts stay in the body. The hotbar slot of each part's technique is remembered.
 - A player who **stops being a cyborg** gets every part back in the inventory (at the feet if it is full), and loses the Green Blood Heart's fruit.
 - The parts are drawn on the body, tinted by tier (steel grey, diamond blue, netherite black); the jaws, forearms and legs that imitate the body are in the skin's own colour, as Franky's. In first person the arm shows the part fitted on that side, and the Black Leg leg its leg part.
+- **Armament Haki over an arm part** (*since 1.1.0, on Minecraft 1.21.1*): the base mod's Haki aura on the arms is drawn over the cyborg arm part again, in the part's own shape, in first and third person (before, the part hid it). Which arm wears it is the base mod's rule: the main arm for an arm aura (and for a limb aura, unless the user is a Black Leg, whose aura goes on the leg), both arms for a whole-body aura. Without an arm part, or without an aura, nothing changes.
 
 ## Tiers { #tiers }
 

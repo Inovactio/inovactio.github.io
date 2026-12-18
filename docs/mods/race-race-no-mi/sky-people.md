@@ -86,6 +86,8 @@ Each people has its own wings, drawn on the player's own skin:
 
 The wings fold back at rest, open as you walk and run, beat in the air (harder as you fall), sweep back for Divine Stride and beat once for Sky Leap. Every player sees them.
 
+**Under a Devil Fruit form** (*since 1.1.0, on Minecraft 1.21.1*): the wings and the Skypiean's antennae stay under a hybrid that is a man with additions (the base mod's Hana Wings, Hana Calendula, Kame Walk, Punk Corna Dio) and under a size form such as Deka, unless the form's own model takes that spot (its own wings or shell on the back, a muzzle, a hood or animal ears, a tail of its own). More: [Under a Devil Fruit form](race-and-style.md#forms).
+
 ## The sub-races
 
 | Sub-race | Passive | Bonus (on the ground) | Mantra | Dials |
