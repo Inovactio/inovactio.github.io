@@ -232,7 +232,7 @@ While flying with the frill, the user strikes the enemies in front of them 5 tim
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 14 s |
-| Damage | 15–30 |
+| Damage | 16.25–30 |
 | Range | 4 blocks (line) |
 
 </div>
@@ -244,7 +244,7 @@ While flying with the frill, the user strikes the enemies in front of them 5 tim
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 14 s |
-| Damage | <span class="awk-v">15–30 (+7.5–+15)</span> |
+| Damage | <span class="awk-v">16.25–30 (+8.12–+15)</span> |
 | Range | 4 blocks (line) |
 
 </div>
@@ -295,7 +295,7 @@ The user puts their horns under the enemies in front of them and throws them in 
 | Haki | Hardening |
 | Cooldown | 10 s |
 | Damage | 20 |
-| Range | 5 blocks (line) |
+| Range | 5 blocks (cone) |
 
 </div>
 
@@ -307,7 +307,7 @@ The user puts their horns under the enemies in front of them and throws them in 
 | Haki | Hardening |
 | Cooldown | 10 s |
 | Damage | <span class="awk-v">20 (+10)</span> |
-| Range | 5 blocks (line) |
+| Range | 5 blocks (cone) |
 
 </div>
 

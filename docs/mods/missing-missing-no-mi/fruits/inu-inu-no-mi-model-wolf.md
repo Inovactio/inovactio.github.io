@@ -17,6 +17,8 @@ tags:
 | **Abilities** | 13: 12 active, 1 passive |
 | **Transformations** | [Wolf Walk Point](#wolf-walk-point), [Wolf Heavy Point](#wolf-heavy-point) |
 
+**On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. The Rokushiki techniques (Jusshigan, Gekko Jusshigan, Rankyaku: Koro, Tekkai Kenpo: Roga no Kamae, Tekkai Kenpo: Don Poro and Rokaru Area Network) stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
+
 In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/wolf-walk-point forms/wolf-heavy-point objects/rankyaku-koro"></div>

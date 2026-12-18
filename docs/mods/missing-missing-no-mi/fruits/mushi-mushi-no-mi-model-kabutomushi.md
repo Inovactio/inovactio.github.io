@@ -424,7 +424,7 @@ Awakened. The user lowers their great horn and charges where they look. The enem
 | Damage type | Blunt, Physical |
 | Haki | Hardening |
 | Cooldown | 60 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Hold | 15 s |
 | In The Fork | 2 /s |
 | Thrown | 40 |

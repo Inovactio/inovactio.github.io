@@ -353,7 +353,7 @@ The user beats their wings and a fan of feathers flies where they look, each one
 | Cooldown | 12 s |
 | Damage | 36 |
 | Feathers | 9 |
-| Range | 30 blocks (line) |
+| Range | 48 blocks (line) |
 
 </div>
 
@@ -366,6 +366,6 @@ The user beats their wings and a fan of feathers flies where they look, each one
 | Cooldown | 12 s |
 | Damage | <span class="awk-v">36 (+18)</span> |
 | Feathers | 9 |
-| Range | 30 blocks (line) |
+| Range | 48 blocks (line) |
 
 </div>

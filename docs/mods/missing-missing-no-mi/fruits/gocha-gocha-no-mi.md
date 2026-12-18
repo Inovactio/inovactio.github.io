@@ -43,6 +43,16 @@ When the giant falls nobody dies, everyone comes out with one heart
 | Damage per Member | +3 |
 | Armor per Member | +2 |
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Knockback Resistance | +0.5 |
+| Step Height | +1 |
+| Entity Reach | +1.5 |
+| Block Reach | +1.5 |
+| Fall Resistance | +6 |
+
 ## Great Weapon { #gocha-great-weapon }
 
 ![](../abilities/gocha-great-weapon.png){ .ability-icon } *Active*
@@ -58,7 +68,7 @@ The giant sweeps everything in front with the weapons of all its members as one 
 | Cooldown | 8 s |
 | Damage | 10 |
 | Range | 5 blocks (area) |
-| Most Damage from Merged Weapons | +30 |
+| Most Damage from Merged Weapons | 30 |
 
 </div>
 
@@ -71,6 +81,6 @@ The giant sweeps everything in front with the weapons of all its members as one 
 | Cooldown | 8 s |
 | Damage | <span class="awk-v">10 (+5)</span> |
 | Range | 5 blocks (area) |
-| Most Damage from Merged Weapons | +30 |
+| Most Damage from Merged Weapons | <span class="awk-v">30 (+15)</span> |
 
 </div>

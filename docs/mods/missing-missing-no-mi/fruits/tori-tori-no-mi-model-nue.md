@@ -179,7 +179,7 @@ Transforms the user into a Nue, a tiger-bodied beast with a monkey face and a sn
 
 ![](../abilities/nue-tiger-claws.png){ .ability-icon } *Active*
 
-The user slashes twice with tiger claws at the enemies in front of them.
+The user slashes with tiger claws at the enemies in front of them.
 
 <div class="awk-n" markdown>
 
@@ -323,7 +323,7 @@ The user breathes a beam of yokai flames that burns every enemy in it and blows 
 | Element | Fire |
 | Haki | Special |
 | Cooldown | 15–20 s |
-| Hold | 2 s |
+| Hold | 1.5 s |
 | Damage | 30–44 |
 | Range | 20–32 blocks (line) |
 
@@ -337,7 +337,7 @@ The user breathes a beam of yokai flames that burns every enemy in it and blows 
 | Element | Fire |
 | Haki | Special |
 | Cooldown | 15–20 s |
-| Hold | 2 s |
+| Hold | 1.5 s |
 | Damage | <span class="awk-v">30–44 (+15–+22)</span> |
 | Range | 20–32 blocks (line) |
 

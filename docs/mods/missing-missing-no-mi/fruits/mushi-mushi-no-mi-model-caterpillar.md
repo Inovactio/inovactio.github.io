@@ -204,7 +204,7 @@ While a caterpillar-man, the user spins silk round the enemy in front. Wrapped, 
 | Stat | Value |
 |---|---|
 | Cooldown | 20 s |
-| Charge | 1 s |
+| Charge | 0.75 s |
 | Range | 3 blocks (line) |
 | Wrapped For | 3 s |
 | Wrapped For, Slowed by Silk | 4 s |
@@ -216,6 +216,7 @@ While a caterpillar-man, the user spins silk round the enemy in front. Wrapped, 
 | Stat | Value |
 |---|---|
 | Cooldown | 20 s |
+| Charge | <span class="awk-v">0 s</span> |
 | Range | 3 blocks (line) |
 | Wrapped For | <span class="awk-v">5 s</span> |
 | Wrapped For, Slowed by Silk | <span class="awk-v">6 s</span> |
@@ -265,7 +266,7 @@ While a whole caterpillar, the user bunches up and rushes straight ahead, throwi
 | Damage type | Blunt, Physical |
 | Haki | Hardening |
 | Cooldown | 16 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Damage | 14 |
 | Charge | 10  blocks |
 | Knocked Down | 1 s |
@@ -279,7 +280,7 @@ While a whole caterpillar, the user bunches up and rushes straight ahead, throwi
 | Damage type | Blunt, Physical |
 | Haki | Hardening |
 | Cooldown | 16 s |
-| Charge | 1 s |
+| Charge | 0.5 s |
 | Damage | <span class="awk-v">14 (+7)</span> |
 | Charge | <span class="awk-v">16  blocks</span> |
 | Knocked Down | <span class="awk-v">2 s</span> |

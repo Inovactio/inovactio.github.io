@@ -107,12 +107,27 @@ Applies [Shari Wheels](../effects.md#effect-shari-wheels)
 
 The user's feet spin like wheels and they glide fast over the ground for a while, up the steps of a block. Their kicks grind and hit harder
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 12 s |
 | Hold | 15 s |
 | Speed | +60 % |
-| Damage per Kick | +4 |
+| Damage per Kick | 4 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 12 s |
+| Hold | 15 s |
+| Speed | +60 % |
+| Damage per Kick | <span class="awk-v">4 (+2)</span> |
+
+</div>
 
 ## Wheel Roll { #shari-wheel-roll }
 

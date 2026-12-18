@@ -179,7 +179,7 @@ At night or in the dark, the cut makes them bleed
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 7 s |
-| Range | 4.5 blocks (area) |
+| Range | 4.5 blocks (cone) |
 | Damage | 14 |
 
 </div>

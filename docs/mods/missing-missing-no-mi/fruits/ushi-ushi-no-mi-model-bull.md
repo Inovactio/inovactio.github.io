@@ -260,7 +260,7 @@ The user lowers the head and charges horns first. The first enemy met is gored a
 
 ![](../abilities/bull-chokehold.png){ .ability-icon } *Active*
 
-While a bull-man, the user grabs the enemy in front by the throat, lifts it and chokes it for a few seconds before throwing it aside.
+While a bull-man, the user grabs the enemy in front by the throat, lifts it and chokes it for 3 seconds, six squeezes of 4, before throwing it aside.
 
 <div class="awk-n" markdown>
 
@@ -269,7 +269,8 @@ While a bull-man, the user grabs the enemy in front by the throat, lifts it and 
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 18 s |
-| Damage | 4 |
+| Hold | 3 s |
+| Damage | 24 |
 | Range | 3 blocks (line) |
 
 </div>
@@ -281,7 +282,8 @@ While a bull-man, the user grabs the enemy in front by the throat, lifts it and 
 | Damage type | Physical |
 | Haki | Hardening |
 | Cooldown | 18 s |
-| Damage | <span class="awk-v">4 (+2)</span> |
+| Hold | 3 s |
+| Damage | <span class="awk-v">24 (+12)</span> |
 | Range | 3 blocks (line) |
 
 </div>

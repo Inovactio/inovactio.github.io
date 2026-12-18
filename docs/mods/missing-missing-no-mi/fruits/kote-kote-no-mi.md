@@ -107,7 +107,7 @@ The user sends a giant gauntlet that punches where they are looking. It damages 
 | Cooldown | 5 s | 12 s |
 | Damage | 16 | 5 |
 | Range | 16 blocks (line) | 16 blocks (line) |
-| Duration | — | 1 s |
+| Duration | — | 1.2 s |
 
 </div>
 
@@ -120,7 +120,7 @@ The user sends a giant gauntlet that punches where they are looking. It damages 
 | Cooldown | 5 s | 12 s |
 | Damage | <span class="awk-v">16 (+8)</span> | <span class="awk-v">5 (+2.5)</span> |
 | Range | 16 blocks (line) | 16 blocks (line) |
-| Duration | — | 1 s |
+| Duration | — | 1.2 s |
 
 </div>
 
@@ -137,6 +137,7 @@ The user's two gauntlets, clasped, rise over the spot they are looking at and cr
 | Damage type | Blunt, Indirect |
 | Haki | Hardening |
 | Cooldown | 14 s |
+| Charge | 0.4 s |
 | Damage | 30 |
 | Range | 3 blocks (area) |
 
@@ -149,6 +150,7 @@ The user's two gauntlets, clasped, rise over the spot they are looking at and cr
 | Damage type | Blunt, Indirect |
 | Haki | Hardening |
 | Cooldown | 14 s |
+| Charge | 0.4 s |
 | Damage | <span class="awk-v">30 (+15)</span> |
 | Range | 3 blocks (area) |
 

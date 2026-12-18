@@ -18,6 +18,8 @@ tags:
 | **Transformations** | [Anaconda Heavy Point](#anaconda-heavy-point), [Anaconda Walk Point](#anaconda-walk-point) |
 | **Effects applied** | ![](../effect-icons/anaconda-digesting.png){ .effect-mini }[Anaconda Digesting](../effects.md#effect-anaconda-digesting), ![](../effect-icons/anaconda-dodge.png){ .effect-mini }[Anaconda Dodge](../effects.md#effect-anaconda-dodge), ![](../effect-icons/coiled.png){ .effect-mini }[Coiled](../effects.md#effect-coiled) |
 
+**On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. Heavy Slam and Snake Dance, unlocked by Haki, stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
+
 In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/anaconda-heavy-point forms/anaconda-walk-point"></div>
@@ -117,7 +119,7 @@ Transforms the user into a half-snake, their upper body on a long and heavy anac
 
 ![Anaconda Walk Point](../forms/anaconda-walk-point.png){ .form-picture }
 
-Transforms the user into a huge anaconda, fourteen blocks long and very heavy.
+Transforms the user into a huge anaconda, about thirteen blocks long and very heavy.
 
 | Stat | Value |
 |---|---|
@@ -309,7 +311,7 @@ The user coils their body into a huge ring around them, then tightens it more an
 | Haki | Hardening |
 | Cooldown | 40 s |
 | Damage | 30 |
-| Range | 4–7 blocks (area) |
+| Range | 4–6.3 blocks (area) |
 | Hold | 4 s |
 
 </div>
@@ -322,7 +324,7 @@ The user coils their body into a huge ring around them, then tightens it more an
 | Haki | Hardening |
 | Cooldown | 40 s |
 | Damage | <span class="awk-v">30 (+15)</span> |
-| Range | 4–7 blocks (area) |
+| Range | 4–6.3 blocks (area) |
 | Hold | 4 s |
 
 </div>

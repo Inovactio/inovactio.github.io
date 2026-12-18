@@ -191,7 +191,7 @@ A player let go by Chimaki or Zanpa can't be caught by any of them for 5 seconds
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 20 s |
-| Hold | 5 s |
+| Hold | 4.5 s |
 | Damage | 10–30 |
 | Range | 4 blocks (area) |
 
@@ -210,7 +210,7 @@ A player let go by Chimaki or Zanpa can't be caught by any of them for 5 seconds
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 20 s |
-| Hold | 5 s |
+| Hold | 4.5 s |
 | Damage | <span class="awk-v">10–30 (+5–+15)</span> |
 | Range | <span class="awk-v">6 blocks (area)</span> |
 
@@ -255,7 +255,7 @@ A player let go by Zanpa or Chimaki can't be caught by any of them for 5 seconds
 | Damage type | Indirect |
 | Haki | Special |
 | Cooldown | 25 s |
-| Damage | <span class="awk-v">1–6 (+0.5–+3)</span> |
+| Damage | 1–6 |
 | Drowning (Doriki Gap) | <span class="awk-v">1.5–7.5 s</span> |
 
 - The sphere holds every body half as long again, whatever the Doriki gap.
@@ -339,7 +339,7 @@ The user spins and rises into the air, taking all nearby enemies with them which
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 14 s |
-| Hold | 2 s |
+| Hold | 1.5 s |
 | Damage | 5 |
 | Range | 3 blocks (area) |
 

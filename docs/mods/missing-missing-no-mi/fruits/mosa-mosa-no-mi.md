@@ -94,7 +94,7 @@ Use the ability again to release the enemy
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 14 s |
-| Hold | 5 s |
+| Hold | 4.5 s |
 | Damage | 8 |
 | Range | 18 blocks (line) |
 
@@ -107,7 +107,7 @@ Use the ability again to release the enemy
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 14 s |
-| Hold | 5 s |
+| Hold | 4.5 s |
 | Damage | <span class="awk-v">8 (+4)</span> |
 | Range | 18 blocks (line) |
 

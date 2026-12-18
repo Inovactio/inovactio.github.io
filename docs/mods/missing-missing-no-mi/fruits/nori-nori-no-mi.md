@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Nori Nori no Mi
 
 ![](../fruit-icons/nori-nori-no-mi.png){ .mod-icon }
@@ -41,6 +48,7 @@ A player can be ridden too, for 3 to 12 seconds by the gap in Doriki, or for goo
 | Cooldown | 8 s |
 | Range | 4 blocks (line) |
 | Mount Speed | 120 % |
+| Mount Speed Is Kept Between | 4.32–12 blocks / s |
 | Player Ridden For | 3 -12s |
 
 ## The Mount's Weapons { #nori-mounts-weapons }
@@ -51,10 +59,27 @@ While riding, the user makes their mount attack what they look at with its own w
 
 The damage is the mount's own
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 3 s |
+| Cooldown with a Creeper Mount | 20 s |
 | Range | 16 blocks (line) |
+| Shove of a Mount With No Blow | 2 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 3 s |
+| Cooldown with a Creeper Mount | 20 s |
+| Range | 16 blocks (line) |
+| Shove of a Mount With No Blow | <span class="awk-v">2 (+1)</span> |
+
+</div>
 
 ## Squire Rider { #nori-squire-rider }
 

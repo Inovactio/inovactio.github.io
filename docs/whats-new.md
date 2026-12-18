@@ -29,6 +29,17 @@ Sky Island 1.1.1 is published for **Minecraft 1.21.1** only, as a release: Sky I
 - **[Geysers and Impel Down's prisons](mods/sky-island/getting-there.md#geysers-and-impel-downs-prisons)**: in a world started with both mods, a geyser no longer comes up on a prison
 - [Sky Island](mods/sky-island/index.md#requirements) and [Moving to 1.21.1](moving-to-1.21.1.md#sky-island): the new requirements
 
+## 2026-12-18: Missing Missing no Mi 9.2.0 for 1.21.1 { #2026-12-18-missing }
+
+Missing Missing no Mi 9.2.0 is the first stable version on **Minecraft 1.21.1**, for 1.21.1 only (1.20.1 stays at 9.1.0). It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0 for 1.21.1 or newer, and does not start with Mine Mine no Mi 1.21.1-0.11.0: update both on the server and on every client.
+
+[Changelog](mods/missing-missing-no-mi/changelog.md#v9-2-0-1-21-1)
+
+- [Hybrids keep the race body](mods/missing-missing-no-mi/index.md#race-body) with Race Race no Mi, and [Mole Burrow](mods/missing-missing-no-mi/index.md#mole-burrow) goes under the ground
+- Two new [Lineage Factor traits](mods/missing-missing-no-mi/fruits/nomi-nomi-no-mi.md#lineage-factor-traits), Armadillo and Breeze, and the bogged gives the Skeleton Lineage
+- Some 120 corrected figures on the fruit pages and in the [all abilities](mods/missing-missing-no-mi/all-abilities.md) table; [Tail Grab](mods/missing-missing-no-mi/fruits/uo-uo-no-mi-model-seiryu.md#seiryu-tail-grab), [The Land Comes Alive](mods/missing-missing-no-mi/fruits/soru-soru-no-mi.md#soru-land-comes-alive) and [Pass Through](mods/missing-missing-no-mi/fruits/nuke-nuke-no-mi.md#pass-through) brought up to date
+- Requirements on the [mod page](mods/missing-missing-no-mi/index.md#requirements) and in [Moving to 1.21.1](moving-to-1.21.1.md#missing)
+
 ## 2026-12-16: Rework Rework no Mi 1.0.0 { #2026-12-16-rework }
 
 A new mod, for **Minecraft 1.21.1** only: **[Rework Rework no Mi](mods/rework-rework-no-mi/index.md)** makes six of Mine Mine no Mi's own Devil Fruits again from scratch, each taking the place of the original. It needs AkumaLib 7.2.0 for 1.21.1 or newer.

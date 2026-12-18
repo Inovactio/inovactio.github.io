@@ -34,7 +34,7 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 Applies ![](../effect-icons/laundry.png){ .effect-mini }[Laundry](../effects.md#effect-laundry)
 
-The user grabs the one in front of them and washes them like laundry. Once washed through they come out flat and limp like cloth, they cant hit, cant use abilities and move slowly. Armament Haki makes it last half as long
+The user grabs the one in front of them and washes them like laundry. Once washed through they come out flat and limp like cloth, they cant hit, cant use abilities and move slowly. Armament Haki makes it last half as long, and so does being a boss
 
 | Stat | Value |
 |---|---|
@@ -51,7 +51,7 @@ The user grabs the one in front of them and washes them like laundry. Once washe
 
 Applies ![](../effect-icons/hung-out.png){ .effect-mini }[Hung Out](../effects.md#effect-hung-out)
 
-The user hangs the one in front of them out to dry on a clothesline. They stay stuck in the air until the time is out or the line breaks, every hit on the line wears it out, theirs too. [Laundry](../effects.md#effect-laundry) stays hung longer. Armament Haki makes it last half as long
+The user hangs the one in front of them out to dry on a clothesline. They stay stuck in the air until the time is out or the line breaks, every hit on the line wears it out, theirs too. [Laundry](../effects.md#effect-laundry) stays hung longer. Armament Haki makes it last half as long, and so does being a boss
 
 One body on the line.
 

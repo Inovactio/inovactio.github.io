@@ -27,6 +27,8 @@ tags:
 | **Abilities** | 23: 21 active, 2 passive |
 | **Effects applied** | ![](../effect-icons/stuck-in-mochi.png){ .effect-mini }[Stuck in Mochi](../effects.md#effect-stuck-in-mochi) |
 
+**On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. The techniques unlocked by Haki (Kaku Mochi, Naguri Mochi, Yaki Mochi, Mochi Hadan, Zan Giri Mochi and Mochi Body) stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
+
 In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/mochi-stretching-arm objects/mochi-lump objects/mochi-extra-arms forms/mochi-kaku objects/mochi-naguri objects/mochi-yaki objects/mochi-yanagi objects/mochi-tori forms/mochi-tsuki forms/mochi-hadan forms/mochi-zan-giri objects/mochi-wall objects/mochi-muso-donuts objects/mochi-chikara objects/mochi-ginchaku objects/mochi-kuzu objects/mochi-kashiwa objects/mochi-kuri"></div>
@@ -383,7 +385,7 @@ The user twists their arm of mochi tight and lets it go while it thrusts the wea
 | Cooldown | 10 s |
 | Damage | 12 |
 | Range | 7 blocks (line) |
-| Most Damage from the Weapon | +12 |
+| Most Damage from the Weapon | 12 |
 
 </div>
 
@@ -396,7 +398,7 @@ The user twists their arm of mochi tight and lets it go while it thrusts the wea
 | Cooldown | 10 s |
 | Damage | <span class="awk-v">12 (+6)</span> |
 | Range | 7 blocks (line) |
-| Most Damage from the Weapon | +12 |
+| Most Damage from the Weapon | <span class="awk-v">12 (+6)</span> |
 
 </div>
 
@@ -510,6 +512,7 @@ Awakened. The ground around the enemy the user looks at turns to mochi and seize
 | Damage | 25 |
 | Range | 28 blocks (line) |
 | Stuck | 5 s |
+| Stuck, Those Around It | 2.5 s |
 
 </div>
 

@@ -237,7 +237,7 @@ Only in the hybrid or the fox form
 | Haki | Hardening |
 | Cooldown | 40 s |
 | Damage | 54–63 |
-| Range | 4.5–6.5 blocks (line) |
+| Range | 4.5–6.5 blocks (cone) |
 
 </div>
 
@@ -249,7 +249,7 @@ Only in the hybrid or the fox form
 | Haki | Hardening |
 | Cooldown | 40 s |
 | Damage | <span class="awk-v">54–63 (+27–+31.5)</span> |
-| Range | 4.5–6.5 blocks (line) |
+| Range | 4.5–6.5 blocks (cone) |
 
 </div>
 

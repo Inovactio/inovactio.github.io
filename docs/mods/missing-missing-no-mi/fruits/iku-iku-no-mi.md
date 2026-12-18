@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Iku Iku no Mi
 
 ![](../fruit-icons/iku-iku-no-mi.png){ .mod-icon }
@@ -64,6 +71,8 @@ The block the user looks at grows into one big block, for 60 seconds or until us
 
 The weapon the user holds grows as big as a giant's for one blow, sweeping every enemy in front of them, then it comes back to its size. It needs something in the hand
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Damage type | Physical |
@@ -71,3 +80,17 @@ The weapon the user holds grows as big as a giant's for one blow, sweeping every
 | Cooldown | 12 s |
 | Range | 7.5 blocks (cone) |
 | Weapon Damage | 2 x |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Damage type | Physical |
+| Haki | Imbuing |
+| Cooldown | 12 s |
+| Range | 7.5 blocks (cone) |
+| Weapon Damage | <span class="awk-v">3 x</span> |
+
+</div>

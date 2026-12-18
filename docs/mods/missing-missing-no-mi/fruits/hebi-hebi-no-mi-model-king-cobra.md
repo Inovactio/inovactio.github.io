@@ -18,6 +18,8 @@ tags:
 | **Transformations** | [King Cobra Heavy Point](#king-cobra-heavy-point), [King Cobra Walk Point](#king-cobra-walk-point) |
 | **Effects applied** | ![](../effect-icons/coiled.png){ .effect-mini }[Coiled](../effects.md#effect-coiled), ![](../effect-icons/corroded.png){ .effect-mini }[Corroded](../effects.md#effect-corroded), ![](../effect-icons/frightened.png){ .effect-mini }[Frightened](../effects.md#effect-frightened) |
 
+**On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. Heavy Stick, unlocked by Armament Haki, stays off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
+
 In 3D: drag to turn, scroll or pinch to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/king-cobra-heavy-point forms/king-cobra-walk-point objects/modoku objects/hebigami-tsuki-salamander"></div>
