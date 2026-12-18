@@ -33,7 +33,7 @@ Each mod keeps its version number on 1.21.1: Missing Missing no Mi 9.1.0 for 1.2
 | [AkumaLib](akumalib/index.md) | 7.1.0: `akumalib-7.1.0.jar` | 7.2.0: `akumalib-1.21.1-7.2.0.jar` (a release, no longer a beta) |
 | [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.0: `inomissing-9.1.0.jar` | 9.1.0: `inomissing-1.21.1-9.1.0.jar` |
 | [Race Race no Mi](mods/race-race-no-mi/index.md) | 1.0.0: `racenomi-1.0.0.jar` | 1.0.0: `racenomi-1.21.1-1.0.0.jar` |
-| [Sky Island](mods/sky-island/index.md) | 1.1.0: `inosky-1.1.0.jar` | 1.1.0: `inosky-1.21.1-1.1.0.jar` |
+| [Sky Island](mods/sky-island/index.md) | 1.1.0: `inosky-1.1.0.jar` | 1.1.1: `inosky-1.21.1-1.1.1.jar` (a release, no longer a beta; 1.1.1 is on 1.21.1 only) |
 | [Impel Down](mods/impel-down/index.md) | 0.2.0: `inoimpel-0.2.0.jar` | 0.2.0: `inoimpel-1.21.1-0.2.0.jar` |
 | [InoFruits](mods/inofruits/index.md) | 4.0.1: `inofruits-4.0.1.jar` | 4.0.1: `inofruits-1.21.1-4.0.1.jar` |
 | [Awaken Path](mods/awaken-path/index.md) | 2.4.0: `mineminenomiawakenpath-2.4.0.jar` | 2.4.0: `mineminenomiawakenpath-1.21.1-2.4.0.jar` |
@@ -62,7 +62,7 @@ What each mod needs:
 | AkumaLib (7.1.0 on 1.20.1, 7.2.0 on 1.21.1) | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.0 or newer; JEI, EMI and Curios optional |
 | Missing Missing no Mi 9.1.0 | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.1.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 0.11.x; Curios optional |
 | Race Race no Mi 1.0.0 | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | AkumaLib 7.1.0 for 1.21.1 or newer; Sky Island, Impel Down and Missing Missing no Mi optional (their 1.21.1 files); Cruise is not on 1.21.1 |
-| Sky Island 1.1.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional; no Valkyrien Skies |
+| Sky Island 1.1.0 on 1.20.1, 1.1.1 on 1.21.1 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | Mine Mine no Mi **1.21.1-0.11.1** or newer (1.1.1 does not start with 0.11.0) and AkumaLib **7.3.0 for 1.21.1** or newer, on the server and on every client; Race Race no Mi 1.1.0 for 1.21.1 optional; Impel Down 0.3.0 for 1.21.1 optional; no Valkyrien Skies |
 | Impel Down 0.2.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional |
 | InoFruits 4.0.1 | AkumaLib 6.1.0 or newer | AkumaLib 7.1.0 for 1.21.1 or newer |
 | Awaken Path 2.4.0 | AkumaLib 6.0.0 or newer; Awaken Awaken no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer |
@@ -142,7 +142,10 @@ Kept as on 1.20.1:
 - **Rock Hurl** throws its rock forwards: the base mod's 1.21.1 aim no longer catches the rock in the user's hands.
 - **The Tontatta Lance** counts as a spear for other mods (common tag `c:tools/spear`).
 
-### Sky Island 1.1.0 { #sky-island }
+### Sky Island 1.1.0 and 1.1.1 { #sky-island }
+
+On 1.21.1 Sky Island is **1.1.1**, a release (1.1.0 was the beta there), published for 1.21.1 only: it needs Mine Mine no Mi **1.21.1-0.11.1** and AkumaLib **7.3.0 for 1.21.1**, and does not start with Mine Mine no Mi 0.11.0. On 1.20.1 it stays 1.1.0. All of it: [changelog](mods/sky-island/changelog.md#v1-1-1-1-21-1).
+
 
 - **No Valkyrien Skies.** Valkyrien Skies has no 1.21.1 version yet: on this line a ship does not rise to Skypiea, and the balloon octopus has no ship to bring home.
 - **The Vearth urn is now Minecraft's decorated pot.** Our ten sherds go on the vanilla pot, with the same motifs.
@@ -151,6 +154,8 @@ Kept as on 1.20.1:
 - **Armour counts twice, as in 1.21**: a body with 10 armour points takes about 20 % less than on 1.20.1.
 - **Knockback follows 1.21**: a blow pushes its target away from what hit it.
 - The base mod's land structures now keep off the water (an AkumaLib fix). Skypiea's islands and buildings are not touched by it.
+- **More great serpent lairs** (1.1.1): about one Upper Yard in four holds a lair, as intended; with 1.1.0, on 1.20.1, barely one in six. In a world played before, the lairs already there stay, and new ones appear only in land not yet explored. See [the great serpent](mods/sky-island/upper-yards.md#the-great-serpent).
+- **Geysers and Impel Down's prisons** (1.1.1, with Impel Down 0.3.0 for 1.21.1): in a world started with both mods, a geyser whose spot falls on a prison or its gate comes up a little further on the sea instead, and the island keeps its way up. A world started before keeps every geyser where it was. See [Getting there](mods/sky-island/getting-there.md#geysers-and-impel-downs-prisons).
 
 ### Impel Down 0.2.0 { #impel-down }
 

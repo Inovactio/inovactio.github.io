@@ -9,6 +9,16 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
+## 2026-12-18: Sky Island 1.1.1 for 1.21.1 { #2026-12-18-sky-island }
+
+Sky Island 1.1.1 is published for **Minecraft 1.21.1** only, as a release: Sky Island on 1.21.1 is no longer a beta. It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0 for 1.21.1, and does not start with Mine Mine no Mi 0.11.0: update them together, on the server and on every client. The 1.20.1 line stays on 1.1.0.
+
+[Changelog](mods/sky-island/changelog.md#v1-1-1-1-21-1)
+
+- **[More great serpent lairs](mods/sky-island/upper-yards.md#the-great-serpent)**: about one Upper Yard in four, as intended, instead of barely one in six
+- **[Geysers and Impel Down's prisons](mods/sky-island/getting-there.md#geysers-and-impel-downs-prisons)**: in a world started with both mods, a geyser no longer comes up on a prison
+- [Sky Island](mods/sky-island/index.md#requirements) and [Moving to 1.21.1](moving-to-1.21.1.md#sky-island): the new requirements
+
 ## 2026-12-16: Rework Rework no Mi 1.0.0 { #2026-12-16-rework }
 
 A new mod, for **Minecraft 1.21.1** only: **[Rework Rework no Mi](mods/rework-rework-no-mi/index.md)** makes six of Mine Mine no Mi's own Devil Fruits again from scratch, each taking the place of the original. It needs AkumaLib 7.2.0 for 1.21.1 or newer.
