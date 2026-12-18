@@ -5,6 +5,11 @@
 
 *Since 7.3.0 (#1342).* The blade trees of Impel Down's level 1, the Crimson Hell, shared: red conifers of steel whose needles cut what moves through them. Spaced apart, with glades and a ragged edge, their needles starting two or three blocks up so that one walks under them.
 
+<figure markdown>
+[![The blade forest of Impel Down's level 1](../../mods/impel-down/places/level-1.webp){ loading="lazy" }](../../mods/impel-down/places/level-1.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The blade forest of Impel Down's level 1, grown by <code>BladeForest.KENJU</code>.</figcaption>
+</figure>
+
 ## The blocks
 
 - `akumalib:blade_log`: a black trunk, a pillar on three axes (axe, `minecraft:logs`).

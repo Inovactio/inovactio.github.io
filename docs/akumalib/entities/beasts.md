@@ -14,6 +14,14 @@
 | `akumalib:puzzle_scorpion` | a big round scorpion; two or three after one quarry join into a centipede | pincers, sting (Poison II), legs |
 | `akumalib:white_wolf` | a white wolf in packs of `WhiteWolfEntity.PACK_SIZE` | bite, leap |
 
+| Sphinx | Basilisk | Manticore |
+|---|---|---|
+| ![The Sphinx](../../mods/impel-down/mobs/sphinx.png){ width="240" loading="lazy" } | ![The Basilisk](../../mods/impel-down/mobs/basilisk.png){ width="240" loading="lazy" } | ![A Manticore](../../mods/impel-down/mobs/manticore.png){ width="240" loading="lazy" } |
+| **Venomous spider** | **Puzzle scorpion** | **White wolf** |
+| ![A venomous spider](../../mods/impel-down/mobs/venomous-spider.png){ width="240" loading="lazy" } | ![A puzzle scorpion](../../mods/impel-down/mobs/puzzle-scorpion.png){ width="240" loading="lazy" } | ![A white wolf](../../mods/impel-down/mobs/white-wolf.png){ width="240" loading="lazy" } |
+
+The pictures are Impel Down's, whose beasts these are ([Impel Down's beasts](../../mods/impel-down/beasts.md)).
+
 Each has its spawn egg (`akumalib:<id>_spawn_egg`, in the Spawn Eggs tab), its attributes and its spawn placement (on the ground, `Mob::checkMobSpawnRules`). Their moves are hidden base-mod abilities (`ability.akumalib.<move>`), each a cast of the charge component, so they scale with `SIZE` like any ability. A beast also roars at one out of its reach, heals slowly with nobody to fight, and leaps at a quarry up where no path leads (`BeastLeash`).
 
 **No biome spawns them.** To put them in the world, use a [`creature_spawns`](writing-a-creature.md#spawning) file, a biome modifier, a structure's `SpawnPost`, or spawn them from code:

@@ -38,7 +38,7 @@ core `(40, 120, 220)`, glow `(20, 70, 200, 150)`).
 
 <figure markdown>
 ![Discharges at SIZE 1 and SIZE 4](../../assets/akumalib/particles/discharges-by-size.png){ loading="lazy" }
-<figcaption>Race's mink discharges in blue: a man (SIZE 1) on top, a SIZE 4 body below; on the left a <code>dischargePath</code>, on the right a <code>discharge</code> round the user.</figcaption>
+<figcaption>The discharges of one of Race's mink techniques: a man (SIZE 1) on top, a SIZE 4 body below; on the left a <code>dischargePath</code>, on the right a <code>discharge</code> round the user.</figcaption>
 </figure>
 
 A particle type is never written in a world or a player: it lives in packets and the `/particle` command only, so moving

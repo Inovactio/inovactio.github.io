@@ -26,13 +26,14 @@ World record as the base mod claims a main fruit (refused, with its message, whe
 mod lets in beside the main one (the Yami with its option on) still goes the base mod's way. The base mod's own curse
 rules are copied in `SecondFruits.baseCurses`; a test compares them with the base mod's eating.
 
-### The Yami recreated
+### A recreated fruit and the "Yami power" option { #recreated-fruits }
 
-When an addon recreates the Yami ([replaced fruits](replaced-fruits.md)), its fruit is the Yami for the "Yami power"
-option: eating it sets the power, a fruit eaten after it goes beside it, the kit kept beside the main fruit is the
-recreated one (the hidden Yami's is not), and its One Fruit per World record is the one lost at death and `/removedf`
-and refreshed at logout. The character screen names it. `SecondFruits.liveYami(ModFruits.YAMI_YAMI_NO_MI)` is the
-Yami as the base mod names it, or the fruit that replaces it.
+*Since 7.3.0.* A fruit an addon recreates ([replaced fruits](replaced-fruits.md)) stands for its original in the
+base mod's second-fruit option too. Should the original be the fruit that option names, the recreated one takes its
+place there: eating it sets the power, a fruit eaten after it goes beside it, the kit kept beside the main fruit is the
+recreated one (the hidden original's is not), and its One Fruit per World record is the one lost at death and
+`/removedf` and refreshed at logout. The character screen names it. `SecondFruits.liveYami(ModFruits.YAMI_YAMI_NO_MI)`
+is the fruit as the base mod names it, or the fruit that replaces it.
 
 ## Abilities
 
