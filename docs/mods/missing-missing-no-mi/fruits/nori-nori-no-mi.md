@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Nori Nori no Mi
 
 ![](../fruit-icons/nori-nori-no-mi.png){ .mod-icon }

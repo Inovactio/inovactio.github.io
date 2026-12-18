@@ -1,3 +1,10 @@
+---
+# Hidden search keywords: the search weighs them heavily; the page does not show them.
+tags:
+  - "awakening"
+  - "awakened"
+---
+
 # Iku Iku no Mi
 
 ![](../fruit-icons/iku-iku-no-mi.png){ .mod-icon }

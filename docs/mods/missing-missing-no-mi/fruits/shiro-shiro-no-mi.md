@@ -229,7 +229,7 @@ It lasts a while, shorter as Big Father, use it again to stop sooner
 
 The user becomes a giant walking fortress covered with cannons, the fortress takes the hits instead of the user and its cannons fire by themselves at enemies nearby
 
-The cannons reach 16 blocks (24 awakened) for a body of size 1, counted from the edge of the body, and their reach grows with the fortress: since 9.2.0 the tooltip shows it as it is played for the one who reads it, so it reads more than 16 (or 24) inside the fortress.
+The cannons reach 16 blocks (24 awakened) for a body of size 1, counted from the edge of the body, and their reach grows with the size of the body, so with the fortress. Since 9.2.0 the tooltip shows the reach as it is played for the one who reads it, from the middle of their body: a little more than 16 (or 24) at size 1, much more inside the fortress.
 
 Use it again to stop. The less is left of the fortress the longer the cooldown, if it is destroyed everyone inside the castle is thrown out next to the user
 
