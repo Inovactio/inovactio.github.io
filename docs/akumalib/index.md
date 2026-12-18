@@ -139,7 +139,7 @@ You get all of that by extending the class. Departing from one is fine, but read
 | Minecraft | 1.20.1 | 1.21.1 |
 | Loader | Forge 47.4.2 or later (an older Forge crashes when a chest is opened) | NeoForge 21.1.208 or later |
 | Java | 17 | 21 |
-| Mine Mine no Mi | 0.11.6 or newer (built against `1.20.1-0.11.6`) | 0.11.0 or newer of its 1.21.1 line (built against `1.21.1-0.11.0`) |
+| Mine Mine no Mi | 0.11.6 or newer (built against `1.20.1-0.11.6`) | 0.11.1 or newer of its 1.21.1 line (built against `1.21.1-0.11.1`) |
 | AkumaLib | 7.1.0 (network protocol 26: a 7.0.0 or older game cannot join a 7.1.0 server), `akumalib-7.1.0.jar` | 7.3.0 (network protocol 28: a 7.1.0 or older game cannot join it, and the server and every player need the same version), `akumalib-1.21.1-7.3.0.jar` |
 | Optional | JEI, EMI, Curios | JEI, EMI, Curios |
 

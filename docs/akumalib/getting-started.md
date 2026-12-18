@@ -59,7 +59,7 @@ Then declare AkumaLib as a required dependency, so Forge shows its missing-mod s
 
 The 1.21.1 line is a NeoForge 1.21.1 project built with **ModDevGradle** (`net.neoforged.moddev`), NeoForge **21.1.208** or later and Java **21**. NeoForge runs on Mojang's names: there is no `fg.deobf`, no reobfuscation and no refmap.
 
-The jars of the 1.21.1 line carry Minecraft's version in their **maven version**: AkumaLib is `1.21.1-7.3.0` (`akumalib-1.21.1-7.3.0.jar`) and the base mod `1.21.1-0.11.0`. The game itself sees the **mod version**, without the prefix: `7.3.0` and `0.11.0`. That is the one a version range uses.
+The jars of the 1.21.1 line carry Minecraft's version in their **maven version**: AkumaLib is `1.21.1-7.3.0` (`akumalib-1.21.1-7.3.0.jar`) and the base mod `1.21.1-0.11.1`. The game itself sees the **mod version**, without the prefix: `7.3.0` and `0.11.1`. That is the one a version range uses.
 
 ```groovy title="build.gradle"
 plugins {
@@ -71,7 +71,7 @@ neoForge {
 }
 
 dependencies {
-    implementation "maven.modrinth:mine-mine-no-mi:1.21.1-0.11.0"
+    implementation "maven.modrinth:mine-mine-no-mi:1.21.1-0.11.1"
     // AkumaLib 7.3.0 for 1.21.1 on CurseForge: project 1678152, file CF_FILE_ID_7_3_0
     implementation "curse.maven:akumalib-1678152:CF_FILE_ID_7_3_0"
 }
@@ -92,7 +92,7 @@ The dependency is declared in `neoforge.mods.toml`, with `type` instead of `mand
 [[dependencies.yourmodid]]
     modId = "mineminenomi"
     type = "required"
-    versionRange = "[0.11.0,)"
+    versionRange = "[0.11.1,)"
     ordering = "AFTER"
     side = "BOTH"
 ```

@@ -50,16 +50,16 @@ Never mix the lines: a 1.21.1 addon needs the 1.21.1 AkumaLib and the 1.21.1 Min
 | Minecraft | 1.20.1 | 1.21.1 |
 | Mod loader | Forge **47.4.2** or newer | NeoForge **21.1.208** or newer |
 | Java | 17, as Minecraft 1.20.1 | **21** |
-| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | **0.11.6** (`1.20.1-0.11.6`) | **0.11.0** or newer of its 1.21.1 line (`1.21.1-0.11.0`) |
+| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | **0.11.6** (`1.20.1-0.11.6`) | **0.11.1** or newer of its 1.21.1 line (`1.21.1-0.11.1`; AkumaLib 7.3.0 needs it) |
 | AkumaLib | see each mod below | **7.1.0 for 1.21.1** or newer, **7.2.0** or newer with Rework Rework no Mi |
 
-Do not compare the two numbers: each line of Mine Mine no Mi has its own. 0.11.0 is a version of its 1.21.1 line, 0.11.6 one of its 1.20.1 line.
+Do not compare the two numbers: each line of Mine Mine no Mi has its own. 0.11.1 is a version of its 1.21.1 line, 0.11.6 one of its 1.20.1 line.
 
 What each mod needs:
 
 | Mod | On 1.20.1 | On 1.21.1 |
 |---|---|---|
-| AkumaLib (7.1.0 on 1.20.1, 7.3.0 on 1.21.1) | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.0 or newer; JEI, EMI and Curios optional |
+| AkumaLib (7.1.0 on 1.20.1, 7.3.0 on 1.21.1) | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.1 or newer; JEI, EMI and Curios optional |
 | Missing Missing no Mi 9.1.0 | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.1.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 0.11.x; Curios optional |
 | Race Race no Mi 1.0.0 | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | AkumaLib 7.1.0 for 1.21.1 or newer; Sky Island, Impel Down and Missing Missing no Mi optional (their 1.21.1 files); Cruise is not on 1.21.1 |
 | Sky Island 1.1.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional; no Valkyrien Skies |
@@ -110,7 +110,7 @@ All of [In every mod](#all-mods), and the [base mod fixes](#base-mod-fixes) belo
 
 Versions 7.2.0 and 7.3.0 are on 1.21.1 only. What 7.2.0 adds there: the fruits an addon remakes take the place of the originals, art teachers come with the base mod's trainers, a rare master NPC knows Rokuogan, and an NPC whose Zoan fruit is awakened takes its awakened forms. All of it: [changelog](akumalib/changelog.md#v7-2-0-1-21-1).
 
-What 7.3.0 adds: six wild beasts with their spawn eggs (the Sphinx, the Basilisk, the Manticore, the venomous spider, the puzzle scorpion and the white wolf), blade trees, a darkness land and a smoke land with their thick fog, and a long-bodied race (Longleg, Longarm, Snakeneck, Buccaneer) that keeps its body under a hybrid that is a man with additions. All of it: [changelog](akumalib/changelog.md#v7-3-0-1-21-1).
+What 7.3.0 adds: six wild beasts with their spawn eggs (the Sphinx, the Basilisk, the Manticore, the venomous spider, the puzzle scorpion and the white wolf), blade trees, a darkness land and a smoke land with their thick fog, and a long-bodied race (Longleg, Longarm, Snakeneck, Buccaneer) that keeps its body under a hybrid that is a man with additions. It needs Mine Mine no Mi 1.21.1-0.11.1, and AkumaLib 7.2.0 and earlier do not load with 0.11.1. All of it: [changelog](akumalib/changelog.md#v7-3-0-1-21-1).
 
 ### Missing Missing no Mi 9.1.0 { #missing }
 
@@ -198,7 +198,7 @@ Mine Mine no Mi's 1.21.1 port lost some of what worked on 1.20.1. AkumaLib 7.1.0
 - **Doriki after a reload**: an NPC or a boss loaded from the save keeps its Doriki, fighting style, faction, fruit and techniques.
 - **Clima-Tact**: a Clima-Tact holding weather balls saves and syncs without an error, and a copy no longer shares its charges.
 - **Projectiles**: a projectile whose owner is gone or in another dimension no longer breaks on the client (it could disconnect a player).
-- **A dedicated server starts.** With the base mod 1.21.1-0.11.0 alone, a dedicated server stopped while loading, on client code. It now starts, and players can join it. This fix has no switch: the server needs it to start.
+- **A dedicated server starts.** With the base mod 1.21.1-0.11.0 alone, a dedicated server stopped while loading, on client code. It now starts, and players can join it. Mine Mine no Mi 0.11.1 now does this itself, and AkumaLib 7.3.0 leaves it to it. This fix had no switch: the server needed it to start.
 - **A bandit captain without a knife** no longer stops the server.
 - **A full form on fire** draws its flames instead of crashing.
 
@@ -218,7 +218,7 @@ A datapack written for the 1.20.1 versions needs a few changes on 1.21.1:
 An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.3.0 for 1.21.1 (7.1.0 is enough for an addon that needs nothing newer). In short:
 
 - **Build**: ModDevGradle (`net.neoforged.moddev`) instead of ForgeGradle, NeoForge 21.1.208, Java 21. NeoForge runs on Mojang's names: no `fg.deobf`, no reobfuscation, no refmap.
-- **Versions**: the maven version of each jar carries Minecraft's version (`com.inovactio:akumalib:1.21.1-7.3.0`, `maven.modrinth:mine-mine-no-mi:1.21.1-0.11.0`), while the game sees the mod version (`7.3.0`, `0.11.0`). A version range in your mod file uses the mod version: `[7.1.0,)` for AkumaLib.
+- **Versions**: the maven version of each jar carries Minecraft's version (`com.inovactio:akumalib:1.21.1-7.3.0`, `maven.modrinth:mine-mine-no-mi:1.21.1-0.11.1`), while the game sees the mod version (`7.3.0`, `0.11.0`). A version range in your mod file uses the mod version: `[7.1.0,)` for AkumaLib.
 - **Mod file**: `META-INF/neoforge.mods.toml` instead of `mods.toml`, with `type="required"` instead of `mandatory = true`. Your mod's constructor receives the mod event bus and its container: `MyMod(IEventBus modEventBus, ModContainer container)`.
 - **API**: what Minecraft 1.21 and NeoForge changed shows in your code: attributes and effects are `Holder<Attribute>` and `Holder<MobEffect>`, entity data lives in data attachments instead of capabilities (AkumaLib's own, such as `akumalib:form_tint`, `akumalib:traits` or `akumalib:player_stores`, are attachments), and packets are NeoForge's native payloads.
 - **A blow on a player, as struck**: on 1.21 the game scales a blow on a player by the difficulty before `LivingIncomingDamageEvent`, and does not post it at all in Peaceful or on a creative player. AkumaLib posts `com.inovactio.akumalib.api.events.combat.LivingAttackEvent` back, at the head of `Player.hurt`, server side, with the blow as struck: listen to it when a blow's own amount on a player matters.

@@ -10,12 +10,14 @@ Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 20
 <p><strong>Wild beasts, new lands and bodies that keep their race.</strong> Six wild creatures come with their spawn eggs, a forest of
 blade trees and two new lands join the scorched one, and a long-bodied race keeps its long legs, arms, neck or chest
 under a hybrid form. Addons get new pieces for their techniques: travel under the ground, bodies swallowed whole, bodies
-that resist cuts, a cut fruit power and a short sight. A couple of server fixes too. Every published addon keeps running
-on it.</p>
-<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong> and <strong>Mine Mine no Mi 1.21.1-0.11.0</strong> or
+that resist cuts, a cut fruit power and a short sight. A couple of server fixes too. It runs on Mine Mine no Mi
+0.11.1, out now, and needs it: earlier AkumaLib versions stop at load with 0.11.1.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong> and <strong>Mine Mine no Mi 1.21.1-0.11.1</strong> or
 newer. JEI, EMI and Curios are optional. Install it on the client and on the server.</p>
 <p>⚠️ <strong>New blocks and creatures</strong>: the network protocol stays 28, but the server and every player need the same
 version. Update them together.</p>
+<p>⚠️ <strong>Mine Mine no Mi 0.11.1 is required</strong>: AkumaLib 7.2.0 and earlier do not load with it, and 7.3.0 does not start
+with 0.11.0. Update Mine Mine no Mi, AkumaLib and its addons together, on the server and on every client.</p>
 <p>⚠️ <strong>The published addons for 1.21.1</strong> (Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, Impel
 Down 0.2.0, InoFruits 4.0.1, Awaken Path 2.4.0) run on it as they are.</p>
 <hr />
@@ -45,6 +47,13 @@ Down 0.2.0, InoFruits 4.0.1, Awaken Path 2.4.0) run on it as they are.</p>
   its tooltip in the inventory, as awakened techniques already did. An addon chooses which.</li>
 <li><strong>Drinks from other mods can make you drunk</strong>: a datapack adds them to the item tag <code>akumalib:makes_drunk</code>, and
   finishing one gives Mine Mine no Mi's Drunk, the same way its sake does (a drink that already makes drunk counts once).</li>
+</ul>
+<h2>Changed</h2>
+<ul>
+<li><strong>Mine Mine no Mi 0.11.1</strong>: AkumaLib runs on it and requires it. The fixes that 0.11.1 now makes itself are left to
+  it: a thrown item (the bandit leader&#39;s knife) no longer crashes, a dedicated server starts with the base mod alone,
+  large ships come in their biomes, and a Logia takes the void and <code>/kill</code>. The server option <code>fixLogiaAbsoluteDamage</code>
+  is gone with that last fix.</li>
 </ul>
 <h2>Fixes</h2>
 <ul>
@@ -86,7 +95,8 @@ Down 0.2.0, InoFruits 4.0.1, Awaken Path 2.4.0) run on it as they are.</p>
 <li><strong>Other</strong>: <code>SecretAbilities.mark</code> (a technique kept off its fruit's tooltip), <code>OutfitPiece</code> takes an optional texture
   sheet shared by several pieces, <code>AkumaDimensionTravel</code> clears the old floor on every move.</li>
 </ul>
-<p>No signature was removed or changed. An addon that uses any of the new pieces declares <code>versionRange = "[7.3.0,)"</code>.
+<p>No API signature was removed or changed (the dedicated-server patch and the <code>fixLogiaAbsoluteDamage</code> option were
+internal). An addon that uses any of the new pieces declares <code>versionRange = "[7.3.0,)"</code>.
 Leave the top of the range open.</p>
 </div>
 
