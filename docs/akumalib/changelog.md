@@ -43,6 +43,8 @@ Down 0.2.0, InoFruits 4.0.1, Awaken Path 2.4.0) run on it as they are.</p>
   a form unless the form covers that spot itself. A whole beast keeps its own body, as before.</li>
 <li><strong>A fruit's tooltip shows its own kit only</strong>: techniques that a fruit unlocks through Rokushiki or Haki can now stay off
   its tooltip in the inventory, as awakened techniques already did. An addon chooses which.</li>
+<li><strong>Drinks from other mods can make you drunk</strong>: a datapack adds them to the item tag <code>akumalib:makes_drunk</code>, and
+  finishing one gives Mine Mine no Mi's Drunk, the same way its sake does (a drink that already makes drunk counts once).</li>
 </ul>
 <h2>Fixes</h2>
 <ul>
