@@ -30,7 +30,7 @@ Jailed, then out **through the great gate** of level 0 ([escaping](jailed.md#esc
 - your bounty grows by **your cell's level's escape bounty**, at most once a Minecraft day, and a **new wanted poster** is issued;
 - you earn the title **Impel Down Escapee** (*"Escape from Impel Down through the great gate"*) and the advancement **Great Escape**, every time, paid or not.
 
-Out of the prison some other way, or let out at the end of your sentence: nothing.
+Out of the prison some other way, or let out at the end of your sentence: nothing. Taken out by a Marine's [escort](jailed.md#a-marines-escort), through the great gate or not: no escape either, unless the escort breaks off outside.
 
 ## Breaking in
 

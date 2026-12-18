@@ -11,6 +11,9 @@ tags:
   - loot
   - chests
   - fruit box
+  - treasure
+  - lootr
+  - hidden wall
 ---
 
 # Blocks and items
@@ -24,7 +27,7 @@ Everything Impel Down adds that has an item is in its own creative tab, **Impel 
 | **Impel Wall** | The tower's shell. **Unbreakable**, and no Devil Fruit goes through it. |
 | **Impel Bricks**, **Slab**, **Stairs**, **Wall** | The floors between levels and the inner walls. A pickaxe breaks them; an explosion does not. |
 | **Cell Door**, **Dark Cell Door** | Iron doors: a hand does not open them, redstone does, and so does the [cell key](keys.md#cell-keys) of their level. The dark ones are level 2's. |
-| **Blade Log**, **Blade Leaves** | Level 1's blade trees. The leaves cut you while you move through them; they never decay, and only shears take them. |
+| **Blade Log**, **Blade Leaves** | Level 1's blade trees. The leaves cut you while you move through them; they never decay, and only shears take them. Since 0.3.0 they are **[AkumaLib](../../akumalib/index.md)'s blocks** (in its Natural Blocks tab), in the same forest; those in your world and inventories from 0.2.0 are kept. |
 | **Crimson Grass** | Level 1's red grass: it pricks you while you walk on it. The tower's people are not hurt. |
 
 The tower also has blocks with no item, placed only by the tower:
@@ -34,13 +37,18 @@ The tower also has blocks with no item, placed only by the tower:
 | **Giants' Cell Grille** | A grille 4 wide and 11 high, the front of a giants' cell. The cell key of its level or the control desk opens it, until the tower mends. |
 | **Great Gate Leaf**, **Great Gate Iron** | The great gate of level 0, always shut. Walk against it to go out. Unbreakable. |
 | **Icicle** | Level 5's icicles: they never melt. |
-| **Lift Gate**, **Lift Desk** | The [staff lift](keys.md#the-lift-key)'s grille and its desk. |
+| **Lift Gate**, **Lift Desk** | The [staff lift](keys.md#the-lift-key)'s grille and its desk. A shut gate is no way through for creatures. |
+| **Hidden Bricks**, **Hidden Ice** | The hidden walls into [Newkama Land](newkama-land.md), like the wall around them: use one and the whole wall swings open, then shuts after 3 seconds. Unbreakable. *Since 0.3.0.* |
 | **Lift Wall**, **Lift Floor**, **Lift Post**, **Lift Beam** | The lift cabin's riveted iron: wall plates, tread-plate floor, corner posts, beams (since 0.2.0). |
 | **Control Desk** | Level 0's desk that [opens the cells of a level](keys.md#the-master-key-and-the-control-desk). |
 | **Surveillance Snail** | A den den mushi on the wall that [raises the alarm](the-tower.md#the-alarm). Easy to break. |
 | **Great Surveillance Snail** | Level 0's great den den mushi. Break any part of it and the whole snail goes, and with it [the tower's alarm](the-tower.md#the-alarm). |
 | **Vault Door** | The seastone door of [the Devil Fruit vault](the-vault.md): unbreakable; only the warden's Vault Key opens it. |
 | **Weapon on a Table** | A sword or a pistol on a guards' table: freed prisoners take them. |
+
+The lift gate, the lift desk, the giants' cell grille and the control desk break at a pickaxe's speed (since 0.3.0).
+
+Since 0.3.0 the textures are redrawn in vanilla 1.21.1's style: the blade leaves and logs, the crimson grass, the dark cell doors, the vault door, and the staff lift's floor, lever, walls, posts, beams and desk. Seen from the side, the lift desk no longer shows a large dark plate.
 
 **Blocks the tower laid drop nothing** when broken, whatever breaks them: the [mending](the-tower.md#the-tower-mends-itself) puts them back. The ones you place yourself drop as usual.
 
@@ -76,8 +84,31 @@ Click a piece: it shows below, worn alone over Steve (drag to turn, scroll or pi
 
 The tower's chests are in its armories, depots, offices, laboratory, refectory and quarters. **The deeper, the richer**: more items, more Belly, rarer things, and each level has a few things of its own.
 
+### The treasure in the depots { #treasure }
+
+Since 0.3.0 the depots of levels 1 to 6 also hold **a share of the prison's seized treasure**: Belly pouches, gold, the trophies of its famous prisoners, and the rare pieces (**captain's capes** on levels 4 to 6, **level 6's uniques**), shared among that level's depot chests.
+
+| Level | Trophies of its famous prisoners and rare pieces |
+|---|---|
+| 1 | Buggy's red nose |
+| 2 | Mr. 3's glasses and outfit |
+| 3 | dials (Impact, Flame, Eisen, Axe), rarely a Reject Dial |
+| 4 | Mr. 1's outfit; a captain's cape |
+| 5 | Inazuma's scissors; the swords Nidai Kitetsu, Sandai Kitetsu and Kiribachi; a Reject Dial; a captain's cape |
+| 6 | Crocodile's hook and outfit; Ace's hat and knife; the swords Shusui, Enma and Yoru; a Reject Dial; a captain's cape; and level 6's uniques: the Perfect Clima-Tact, the wootz steel armour, the Devil Fruit encyclopedia, the golden den den mushi. Its gold comes in blocks. |
+
+Each trophy is rare, a chance of its own spread over the level's depots. **The treasure comes back at one mending of the tower in three**, for the whole level at once; the rest of a depot still fills at every mending. The server setting `treasureRefillEvery` (default 3) sets it: the treasure comes back at one mending in this many ([configuration](configuration.md#tower)).
+
+### Stashes, remains and fruit boxes
+
 Two more kinds of chest: **a prisoner's stash**, hidden in one cell in eight on levels 1 to 6, and **the remains** in the beasts' lairs of levels 1, 2 and 5.
 
 **Devil Fruit boxes** may be in the tower's chests (not in a stash or the remains), more often the deeper. And every tower keeps **one box for certain on level 6**, always in the same depot chest. The server can change these chances (`fruitBoxes` in the [configuration](configuration.md#tower)). Chests fill again after each [mending](the-tower.md#the-tower-mends-itself).
 
-Under level 6, **[the Devil Fruit vault](the-vault.md)** holds three more boxes of its own (a Golden Box and two Iron Boxes, each with its Key), behind a door only the warden's key opens; it fills again at one mending in three.
+Under level 6, **[the Devil Fruit vault](the-vault.md)** holds three more boxes of its own (a Golden Box and two Iron Boxes, each with its Key), behind a door only the warden's key opens; it fills again at one mending in three. It is unchanged by the treasure.
+
+[Newkama Land](newkama-land.md)'s bar and kitchen have chests of their own: drinks, sweets and food.
+
+### With Lootr { #lootr }
+
+*Since 0.3.0.* With **Lootr** installed (1.21.1-1.11.38 or newer), every loot chest and barrel of the tower (levels, depots, caches, lairs, the Devil Fruit vault) gives **each player his own loot**, renewed for everyone at the mending. The vault stays shut while its door is. Lootr has no double chests, so a double loot chest becomes two single ones. A depot chest that keeps a jailed player's gear still opens only for him.
