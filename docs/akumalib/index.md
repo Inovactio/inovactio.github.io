@@ -134,7 +134,7 @@ You get all of that by extending the class. Departing from one is fine, but read
 
 ## Requirements
 
-| | 1.20.1 | 1.21.1 (beta) |
+| | 1.20.1 | 1.21.1 |
 |---|---|---|
 | Minecraft | 1.20.1 | 1.21.1 |
 | Loader | Forge 47.4.2 or later (an older Forge crashes when a chest is opened) | NeoForge 21.1.208 or later |

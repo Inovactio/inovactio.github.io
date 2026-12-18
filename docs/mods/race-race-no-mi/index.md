@@ -143,6 +143,6 @@ The techniques of the sky people, the giants and the Wotan, the Oni, the Tontatt
 | [Sky Island](../sky-island/index.md) | optional (1.1.0): Skypiea's people are born of a sky race, the dials and the Waver are stronger in a sky person's hands: [With other mods](other-mods.md#sky-island) | optional (1.1.1 for 1.21.1) |
 | [Impel Down](../impel-down/index.md) | optional (0.2.0): prisoners of every race: [With other mods](other-mods.md#impel-down) | optional (0.3.0 for 1.21.1) |
 | [Cruise Cruise no Mi](../cruise/index.md) | optional (0.9.0): race traits, feared modified humans, karate masters in its villages: [With other mods](other-mods.md#cruise) | not on 1.21.1 |
-| [Missing Missing no Mi](../missing-missing-no-mi/index.md) | optional (9.1.0): Lineage Factors grafted by the Nomi Nomi no Mi: [With other mods](other-mods.md#missing) | optional (its 1.21.1 file) |
+| [Missing Missing no Mi](../missing-missing-no-mi/index.md) | optional (9.1.0): Lineage Factors grafted by the Nomi Nomi no Mi: [With other mods](other-mods.md#missing) | optional (9.2.0 for 1.21.1) |
 
 Needed on both the client and the server. Update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0 together with Race Race no Mi 1.1.0, on the server and on every client. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#race).
