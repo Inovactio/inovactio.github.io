@@ -27,7 +27,7 @@ finds the nearest one in the overworld: the prison and its Gate of Justice are o
 !!! note "Since 0.3.0"
     - **Monuments**: in a world started with 0.3.0, no ocean monument reaches into a prison or its gate. A world from 0.2.0 keeps its prisons where they are.
     - **The stone facing** of a new prison no longer gets an odd gravel, dirt, granite or ore block where a neighbouring chunk's vein ran into it. Prisons already built keep what they have.
-    - **With [Sky Island](../sky-island/index.md)**, in a world started with both mods, a geyser that would come up on a prison or its gate takes another way round its island.
+    - **With [Sky Island](../sky-island/index.md)** 1.1.1 for 1.21.1, in a world started with both mods, a geyser that would come up on a prison or its gate takes another way round its island.
 
 **The prison** is a great round drum of stone in the sea, about 65 blocks across, with a second storey and three small towers on its roof. It is solid: there is no inside to break into, its hidden stone is unbreakable.
 

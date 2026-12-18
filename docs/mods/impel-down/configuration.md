@@ -55,6 +55,9 @@ Where the prisons are.
 | `bosses` | one row per level | Each level's boss: Doriki, blow, armour, haki. Used by the Sphinx (level 2), the chief of the guard (row 5) and the warden (row 6). |
 | `beasts` | one row per level | Each level's great beast. Used by the Basilisk (level 2) and the demon guards (level 4). |
 
+!!! note "A bad value in a list"
+    In a per-level list (`escapeBounty`, `jailers`, `prisonerFruitChances`...), a value that cannot be read takes its own level's default; the levels after it keep theirs (before 0.3.0 they shifted onto the next level's value). A config reload no longer resets how long a tower has been kept from its mending.
+
 ## `hardships`
 
 | Setting | Default | What it does |
@@ -84,9 +87,6 @@ Where the prisons are.
 | `riotMinutes` | `20` | About how many minutes of a jailed player's time between two riots. With a sentence to serve, a riot comes at 40 to 80 % of it at the latest. `0`: no riots. |
 | `hiddenToolChance` | `0.1` | The chance that a jailed player finds a hidden hook in his cell; 2.5 times as much on levels 4 to 6 (25 % with the default). |
 | `toolSeconds` | `90` | Seconds the hook takes to force a door. From `5` to `3600`. *Since 0.3.0*, in place of `toolMinutes`: an old `toolMinutes` value is dropped, and the default applies. |
-
-!!! note "A bad value in a list"
-    In a per-level list (`escapeBounty`, `jailers`, `prisonerFruitChances`...), a value that cannot be read takes its own level's default; the levels after it keep theirs (before 0.3.0 they shifted onto the next level's value). A config reload no longer resets how long a tower has been kept from its mending.
 
 ## Data
 

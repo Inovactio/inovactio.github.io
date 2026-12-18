@@ -121,8 +121,8 @@ Freed, a giant walks to his level's hall and is gone in a cloud of dust: giants 
 
 **Without Race Race no Mi**, every prisoner is human, and the giants' cells stay empty.
 
+A whole datapack can change who is jailed where: `data/inoimpel/prison_races/level1.json` to `level6.json`, each race (or sub-race) with its chance in percent, down to a hundredth (`0.05`); humans have the rest. A file's `"women_only": ["racenomi:kuja"]` names the races only a woman draws.
+
 ## Brought in by a Marine
 
 Since 0.3.0 a Marine player can [escort](jailed.md#a-marines-escort) a pirate or revolutionary NPC, or a loose prisoner, down to a free cell: an NPC becomes one of the tower's prisoners there, in stripes.
-
-A whole datapack can change who is jailed where: `data/inoimpel/prison_races/level1.json` to `level6.json`, each race (or sub-race) with its chance in percent, down to a hundredth (`0.05`); humans have the rest. A file's `"women_only": ["racenomi:kuja"]` names the races only a woman draws.

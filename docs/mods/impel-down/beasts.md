@@ -181,7 +181,7 @@ A boss bar shows to those in its hall.
 
 </div>
 
-The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tall: three in the hall around the stairs down to level 5, and **the Minorhinoceros at the west end of the kitchens** (since 0.3.0; a tower from 0.2.0 moves him there at its next mending). **9,800 Doriki, 245 health, armour 14**, a blow of 10, hard to push back. Each fights near its place and walks back to it after ten seconds with nobody to fight. A boss bar shows while one fights.
+The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tall, spread over the level: **the Minotaurus** in the demon guards' hall by the stairs down to level 5, **the Minorhinoceros** at the west end of the kitchens (since 0.3.0; a tower from 0.2.0 moves him there at its next mending), **the Minokoala** on the woodyard, **the Minozebra** in the warden's office. **9,800 Doriki, 245 health, armour 14**, a blow of 10, hard to push back. Each fights near its place and walks back to it after ten seconds with nobody to fight. A boss bar shows while one fights.
 
 | Demon guard | Its blow | Its other move |
 |---|---|---|
@@ -198,8 +198,8 @@ The four jailer beasts of level 4, **one of each per tower**, about 5 blocks tal
 </figure>
 
 <figure markdown>
-[![The Minorhinoceros at his place in the hall of level 4](places/level-4-minorhinoceros.webp)](places/level-4-minorhinoceros.webp){ target="_blank" title="Open the picture full size" }
-<figcaption>The Minorhinoceros in the hall of level 4</figcaption>
+[![The Minorhinoceros on level 4](places/level-4-minorhinoceros.webp)](places/level-4-minorhinoceros.webp){ target="_blank" title="Open the picture full size" }
+<figcaption>The Minorhinoceros on level 4</figcaption>
 </figure>
 
 <figure markdown>
