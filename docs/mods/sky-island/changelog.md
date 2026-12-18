@@ -14,7 +14,6 @@ no longer comes up on a prison.</p>
 <strong>AkumaLib 7.3.0 for 1.21.1</strong> or newer. Race Race no Mi 1.1.0 for 1.21.1 is optional. Client and server.</p>
 <p>⚠️ <strong>Update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0 on the server and on every client</strong> together with
 Sky Island: this version does not start with Mine Mine no Mi 0.11.0.</p>
-<p>Published for Minecraft 1.21.1 only: on 1.20.1, Sky Island stays 1.1.0.</p>
 <hr />
 <h2>Changed</h2>
 <ul>
