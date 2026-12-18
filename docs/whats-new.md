@@ -9,11 +9,11 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
-## 2026-12-18: Impel Down 0.3.0 for 1.21.1 { #2026-12-18-impel }
+## 2026-12-18: Impel Down 1.0.0 for 1.21.1 { #2026-12-18-impel }
 
-Impel Down 0.3.0 is published for **Minecraft 1.21.1** only, as its first release there: a hidden refuge between levels 5 and 6, a Marine who takes a prisoner down to a cell himself, four great giants' cells on level 6, clues for an escape, and the treasure in the depots. It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0 for 1.21.1; Race Race no Mi and Lootr are optional. Worlds from 0.2.0 keep working. The 1.20.1 line stays on 0.2.0.
+Impel Down 1.0.0 is published for **Minecraft 1.21.1** only, as its first release there: a hidden refuge between levels 5 and 6, a Marine who takes a prisoner down to a cell himself, four great giants' cells on level 6, clues for an escape, and the treasure in the depots. It needs Mine Mine no Mi 1.21.1-0.11.1 and AkumaLib 7.3.0 for 1.21.1; Race Race no Mi and Lootr are optional. Worlds from 0.2.0 keep working. The 1.20.1 line stays on 0.2.0.
 
-[Changelog](mods/impel-down/changelog.md#v0-3-0-1-21-1)
+[Changelog](mods/impel-down/changelog.md#v1-0-0-1-21-1)
 
 - New page: [Newkama Land](mods/impel-down/newkama-land.md)
 - Changed pages: [Jailed](mods/impel-down/jailed.md) (the wait after an arrest, the [clues](mods/impel-down/jailed.md#clues), the release at the Gate of Justice, [a Marine's escort](mods/impel-down/jailed.md#a-marines-escort)), [The tower](mods/impel-down/the-tower.md) (level 6's cells, the fog, the alarm, old towers rebuilt), [The prisoners](mods/impel-down/prisoners.md) (the giants' cells, stooping through doors, 40 % fruits on level 6), [The staff](mods/impel-down/staff.md) (the warden's size, the World Government's side), [The beasts](mods/impel-down/beasts.md) (AkumaLib's creatures), [Blocks and items](mods/impel-down/blocks-and-items.md) (the [treasure in the depots](mods/impel-down/blocks-and-items.md#treasure), [Lootr](mods/impel-down/blocks-and-items.md#lootr)), [Keys, lifts and desks](mods/impel-down/keys.md), [Getting there](mods/impel-down/getting-there.md), [Configuration](mods/impel-down/configuration.md) (`treasureRefillEvery`, `toolSeconds`, `newGates`, `fixedPrison`), [The Devil Fruit vault](mods/impel-down/the-vault.md), [Bounty and titles](mods/impel-down/renown.md), and the [requirements](mods/impel-down/index.md#requirements)

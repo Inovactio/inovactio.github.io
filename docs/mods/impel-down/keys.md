@@ -34,7 +34,7 @@ Everyone inside a cell you open is [freed](prisoners.md#breakouts). A Marine [es
 
 [![The surveillance room of level 0: the wall of screens, and the control desk](places/level-0-surveillance.webp)](places/level-0-surveillance.webp){ target="_blank" title="Open the picture full size" }
 
-The **control desk** stands in the surveillance room of level 0. Use it with the Master Key in hand and pick a level, 1 to 6, on its parchment (since 0.3.0 the base mod's parchment, with plank buttons and the title in ink; it was white text over the darkened world): **every cell of that level opens at once** and all its prisoners are freed — but **that level's alarm goes off**.
+The **control desk** stands in the surveillance room of level 0. Use it with the Master Key in hand and pick a level, 1 to 6, on its parchment (since 1.0.0 the base mod's parchment, with plank buttons and the title in ink; it was white text over the darkened world): **every cell of that level opens at once** and all its prisoners are freed — but **that level's alarm goes off**.
 
 ## The lift key
 

@@ -17,7 +17,7 @@ tags:
 
 # Newkama Land
 
-*Since 0.3.0, on Minecraft 1.21.1.* Between levels 5 and 6, hidden in the rock the jailers never dug, lies **Newkama Land**, the escaped prisoners' refuge: **level 5.5**. The jailers do not know it is there.
+*Since 1.0.0, on Minecraft 1.21.1.* Between levels 5 and 6, hidden in the rock the jailers never dug, lies **Newkama Land**, the escaped prisoners' refuge: **level 5.5**. The jailers do not know it is there.
 
 ## Finding it
 

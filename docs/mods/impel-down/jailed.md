@@ -32,7 +32,7 @@ A player of the **pirates** or of the **Revolutionary Army** beaten by the Marin
 - **No arrest** for a death in the void, by `/kill`, or by your own hand; a totem saves you first as usual. Nobody is arrested again in the **10 minutes** after getting out.
 - Beaten by a guard **inside a tower**: jailed in that tower, on the level you fell on, at once.
 - No prison [near enough](#how-far-is-the-nearest-prison): you die as usual.
-- **Beaten outside** a tower, you are not thrown into your cell on the spot (since 0.3.0): **cuffed**, with **Slowness X** and **Resistance V**, you wait where you were beaten, under *"Arrested!"* and *"You are being taken to Impel Down..."*, until your cell is ready: **30 seconds at most**. Your gear is already safe in your prison record meanwhile, even if you log out.
+- **Beaten outside** a tower, you are not thrown into your cell on the spot (since 1.0.0): **cuffed**, with **Slowness X** and **Resistance V**, you wait where you were beaten, under *"Arrested!"* and *"You are being taken to Impel Down..."*, until your cell is ready: **30 seconds at most**. Your gear is already safe in your prison record meanwhile, even if you log out.
 - A Marine player may also [take you down himself](#a-marines-escort), cuffed and on a leash.
 
 A civilian, a Marine or a bounty hunter beaten in the tower is not arrested: he simply dies.
@@ -43,7 +43,7 @@ It can be far: the mod looks for a prison up to **about 25,000 blocks** from whe
 
 - **It follows the config.** The distance is a little over **8 times `cellSize`**, the size of the squares prisons are placed on (3,072 blocks by default, see [Configuration](configuration.md#gates)). With `cellSize` at 1,024 it is about 8,400 blocks. A world keeps the `cellSize` it was started with.
 - **The prison need not be found first**: one nobody has ever visited counts.
-- **Only prisons standing fully inside the world border** count (since 0.3.0). With none, a defeat by the Marines is a normal death.
+- **Only prisons standing fully inside the world border** count (since 1.0.0). With none, a defeat by the Marines is a normal death.
 - **Sent from the Nether**, you go to the prison of your overworld place (your Nether coordinates times 8), not to the one nearest your raw Nether coordinates.
 - **Its Gate of Justice must stand**, or be due in chunks not generated yet: on a map generated before the mod, a prison nobody can walk into is skipped, unless none in reach has its gate (see [Configuration](configuration.md#gates)).
 - **A server can choose one prison** for everyone: `arrest.fixedPrison` in the [configuration](configuration.md#arrest).
@@ -83,7 +83,7 @@ On arrival the chat says: *"Arrested! Jailed on level N of Impel Down for M minu
 - **Your gear** goes to **the depot of your level**: only you, or an operator, can open its chest. Where it is, the chat tells you **when your cell opens**, as a reminder to fetch it on your way out: *"Your gear is in the level's depot, (way) of your cell: only you can open its chest"*. It cannot be broken, blown up or emptied by a hopper. The server may take only your armour and hotbar, or nothing (`arrest.confiscate`).
 - **Kairoseki cuffs** hold you while your cell is shut: **no abilities**, and if you get out of the cell some other way you are put back.
 - Shut in your cell, the guards leave you alone, and you neither starve faster on level 3 nor freeze on level 5.
-- **Always a real cell**: since 0.3.0 a player is never set down in level 4's pens of hung prisoners or in level 5's blocks of ice, where he used to be put in the bricks and suffocate. A player jailed in such a place by 0.2.0 is moved to a real cell of his level.
+- **Always a real cell**: since 1.0.0 a player is never set down in level 4's pens of hung prisoners or in level 5's blocks of ice, where he used to be put in the bricks and suffocate. A player jailed in such a place by 0.2.0 is moved to a real cell of his level.
 - **A cell left open** is shut for its next prisoner.
 - **Die in the tower while jailed** and what you drop is kept with your gear in your record, given back at your release.
 
@@ -98,8 +98,8 @@ When your time is done (or an operator lifts your sentence), you come out **in f
 | Way | How |
 |---|---|
 | **Snatch a key** | Every few minutes (about 3) a jailer of your level comes to your bars on his round, for about 10 seconds; he steps right up to the bars. **Hit the cell door** (your hands are cuffed): the blow reaches the jailer behind it and you snatch his **cell key**: *"You snatched the jailer's key!"*. A blow at a jailer who is not on his round does nothing. |
-| **A riot** | About every 20 minutes of your time, the prisoners riot: every cell around yours opens, yours too, and the level's alarm goes off. Since 0.3.0 a riot comes **at 40 to 80 % of your sentence at the latest**. |
-| **The hidden hook** | Searching your cell, you may find a **hook** under a flagstone: one time in ten on levels 1 to 3, **one in four on levels 4 to 6** (one in ten everywhere before 0.3.0). Hold it by your door for **90 seconds** (3 minutes before 0.3.0) and the lock gives way (*"Forcing the lock... N%"*). Only an arrested prisoner can, not one who gave himself up. |
+| **A riot** | About every 20 minutes of your time, the prisoners riot: every cell around yours opens, yours too, and the level's alarm goes off. Since 1.0.0 a riot comes **at 40 to 80 % of your sentence at the latest**. |
+| **The hidden hook** | Searching your cell, you may find a **hook** under a flagstone: one time in ten on levels 1 to 3, **one in four on levels 4 to 6** (one in ten everywhere before 1.0.0). Hold it by your door for **90 seconds** (3 minutes before 1.0.0) and the lock gives way (*"Forcing the lock... N%"*). Only an arrested prisoner can, not one who gave himself up. |
 | **A friend** | Someone opens your cell from outside: a cell key, the control desk, a pickaxe. |
 
 Once your cell is open, your cuffs come off and your abilities come back; the chat says *"Your cell is open: get out of the prison to escape!"* — and from then on **the guards hunt you** like any intruder. Your gear is still in the depot, and the chat now says which way: go and take it on your way. Newkama Land, [the hidden refuge](newkama-land.md) between levels 5 and 6, is a place the guards leave you alone.
@@ -117,7 +117,7 @@ At most **one escape bounty a day** (a Minecraft day): after that, *"No more bou
 
 ### Clues { #clues }
 
-Since 0.3.0 a jailed player hears how to get out:
+Since 1.0.0 a jailed player hears how to get out:
 
 - **The jailer at your bars** jingles his keys and says a line over his head for 3.5 seconds, seen even through level 2's solid doors: *"Keys, keys... all here. Nobody's going anywhere."*, *"Back from the bars, scum!"*, *"Lights out in there!"*, *"Nobody gets out on my watch."*
 - **The other prisoners whisper rumours** to a jailed player near them (one line in two, when the nearest player is jailed):
@@ -129,7 +129,7 @@ Since 0.3.0 a jailed player hears how to get out:
 
 ## A Marine's escort { #a-marines-escort }
 
-*Since 0.3.0.* A player on the **World Government's side** (a Marine, the base mod's World Government, or a faction allied with it; not a bounty hunter) can take a prisoner down to a cell himself.
+*Since 1.0.0.* A player on the **World Government's side** (a Marine, the base mod's World Government, or a faction allied with it; not a bounty hunter) can take a prisoner down to a cell himself.
 
 1. **Cuff him.** Beat him down and put the base mod's **handcuffs** on him, normal or kairoseki (explosive ones do not count). Who can be taken: a freed or escaped player, a pirate or revolutionary player (when `arrest.pvp` is on), a loose prisoner of the tower, or a pirate or revolutionary NPC. The Marine reads *"You escort (name): take them to a free cell of Impel Down and use its door"*, the prisoner *"Cuffed: (name) takes you to Impel Down"*.
 2. **Take him down.** The prisoner is cuffed in kairoseki and **pulled on a leash**; if he falls behind he is caught up. He goes along through the prison's door and in [the staff lift](keys.md#the-lift-key). The guards let the pair pass.
@@ -141,4 +141,4 @@ If a player cannot be taken (the arrest of players is off, or he just got out), 
 
 ## The World Government's side, who loot { #marines-and-bounty-hunters-who-loot }
 
-The Marines, the whole World Government's side (since 0.3.0: the base mod's World Government and any faction allied with it) and the bounty hunters may not loot the prison. Taking from a tower chest, breaking one, freeing prisoners, or striking a jailer counts. The first time, a warning; **the second time, you turn pirate**, with a bounty of at least that level's escape bounty (10,000 on level 1 to 300,000 on level 6). Taking back your own gear from a depot does not count.
+The Marines, the whole World Government's side (since 1.0.0: the base mod's World Government and any faction allied with it) and the bounty hunters may not loot the prison. Taking from a tower chest, breaking one, freeing prisoners, or striking a jailer counts. The first time, a warning; **the second time, you turn pirate**, with a bounty of at least that level's escape bounty (10,000 on level 1 to 300,000 on level 6). Taking back your own gear from a depot does not count.

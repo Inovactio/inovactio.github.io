@@ -20,12 +20,12 @@ Prisons stand in the **deep oceans** of the overworld, never on land and never n
 /locate structure inoimpel:gate_of_justice
 ```
 
-finds the nearest one in the overworld: the prison and its Gate of Justice are one structure. Since 0.3.0, `/locate`, explorer maps and dolphins no longer lead to a structure a prison kept from being built.
+finds the nearest one in the overworld: the prison and its Gate of Justice are one structure. Since 1.0.0, `/locate`, explorer maps and dolphins no longer lead to a structure a prison kept from being built.
 
 [![A prison in the deep ocean, behind its Gate of Justice](places/prison-high.webp)](places/prison-high.webp){ target="_blank" title="Open the picture full size" }
 
-!!! note "Since 0.3.0"
-    - **Monuments**: in a world started with 0.3.0, no ocean monument reaches into a prison or its gate. A world from 0.2.0 keeps its prisons where they are.
+!!! note "Since 1.0.0"
+    - **Monuments**: in a world started with 1.0.0, no ocean monument reaches into a prison or its gate. A world from 0.2.0 keeps its prisons where they are.
     - **The stone facing** of a new prison no longer gets an odd gravel, dirt, granite or ore block where a neighbouring chunk's vein ran into it. Prisons already built keep what they have.
     - **With [Sky Island](../sky-island/index.md)** 1.1.1 for 1.21.1, in a world started with both mods, a geyser that would come up on a prison or its gate takes another way round its island.
 

@@ -34,7 +34,7 @@ Each mod keeps its version number on 1.21.1: Missing Missing no Mi 9.1.0 for 1.2
 | [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.0: `inomissing-9.1.0.jar` | 9.1.0: `inomissing-1.21.1-9.1.0.jar` |
 | [Race Race no Mi](mods/race-race-no-mi/index.md) | 1.0.0: `racenomi-1.0.0.jar` | 1.0.0: `racenomi-1.21.1-1.0.0.jar` |
 | [Sky Island](mods/sky-island/index.md) | 1.1.0: `inosky-1.1.0.jar` | 1.1.0: `inosky-1.21.1-1.1.0.jar` |
-| [Impel Down](mods/impel-down/index.md) | 0.2.0: `inoimpel-0.2.0.jar` | 0.3.0: `inoimpel-1.21.1-0.3.0.jar` (a release, 1.21.1 only) |
+| [Impel Down](mods/impel-down/index.md) | 0.2.0: `inoimpel-0.2.0.jar` | 1.0.0: `inoimpel-1.21.1-1.0.0.jar` (a release, 1.21.1 only) |
 | [InoFruits](mods/inofruits/index.md) | 4.0.1: `inofruits-4.0.1.jar` | 4.0.1: `inofruits-1.21.1-4.0.1.jar` |
 | [Awaken Path](mods/awaken-path/index.md) | 2.4.0: `mineminenomiawakenpath-2.4.0.jar` | 2.4.0: `mineminenomiawakenpath-1.21.1-2.4.0.jar` |
 | [Rework Rework no Mi](mods/rework-rework-no-mi/index.md) | **not on 1.20.1** | 1.0.0: `inorework-1.21.1-1.0.0.jar` (a release) |
@@ -63,7 +63,7 @@ What each mod needs:
 | Missing Missing no Mi 9.1.0 | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib 7.1.0 for 1.21.1 or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 0.11.x; Curios optional |
 | Race Race no Mi 1.0.0 | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | AkumaLib 7.1.0 for 1.21.1 or newer; Sky Island, Impel Down and Missing Missing no Mi optional (their 1.21.1 files); Cruise is not on 1.21.1 |
 | Sky Island 1.1.0 | AkumaLib 7.1.0 or newer; Race Race no Mi optional; Valkyrien Skies 2 optional | AkumaLib 7.1.0 for 1.21.1 or newer; Race Race no Mi 1.0.0 for 1.21.1 optional; no Valkyrien Skies |
-| Impel Down (0.2.0 on 1.20.1, 0.3.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.3.0 for 1.21.1 or newer and Mine Mine no Mi 1.21.1-0.11.1 or newer; Race Race no Mi 1.1.0 for 1.21.1 and Lootr optional |
+| Impel Down (0.2.0 on 1.20.1, 1.0.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.3.0 for 1.21.1 or newer and Mine Mine no Mi 1.21.1-0.11.1 or newer; Race Race no Mi 1.1.0 for 1.21.1 and Lootr optional |
 | InoFruits 4.0.1 | AkumaLib 6.1.0 or newer | AkumaLib 7.1.0 for 1.21.1 or newer |
 | Awaken Path 2.4.0 | AkumaLib 6.0.0 or newer; Awaken Awaken no Mi optional | AkumaLib 7.1.0 for 1.21.1 or newer |
 | Rework Rework no Mi 1.0.0 | not on 1.20.1 | AkumaLib 7.2.0 for 1.21.1 or newer |
@@ -73,7 +73,7 @@ What each mod needs:
 Every mod goes on the client **and** on the server, on both lines. Missing Missing no Mi still needs `allow-flight=true` in a server's `server.properties`, as on 1.20.1.
 
 !!! warning "Update every addon together"
-    On 1.21.1, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, InoFruits 4.0.1 and Awaken Path 2.4.0 all run on AkumaLib 7.1.0 for 1.21.1 or newer, Rework Rework no Mi 1.0.0 needs 7.2.0, and Impel Down 0.3.0 needs 7.3.0 with Mine Mine no Mi 1.21.1-0.11.1: with it, take AkumaLib 7.2.0 for all of them. Take the 1.21.1 file of each.
+    On 1.21.1, Missing Missing no Mi 9.1.0, Race Race no Mi 1.0.0, Sky Island 1.1.0, InoFruits 4.0.1 and Awaken Path 2.4.0 all run on AkumaLib 7.1.0 for 1.21.1 or newer, Rework Rework no Mi 1.0.0 needs 7.2.0, and Impel Down 1.0.0 needs 7.3.0 with Mine Mine no Mi 1.21.1-0.11.1: with it, take AkumaLib 7.2.0 for all of them. Take the 1.21.1 file of each.
 
     **AkumaLib 7.1.0 and 7.2.0 do not connect to each other**: a 7.1.0 game cannot join a 7.2.0 server, nor the other way round. Update the server and every player together.
 
@@ -154,7 +154,7 @@ Kept as on 1.20.1:
 
 ### Impel Down { #impel-down }
 
-Impel Down 0.3.0 is on 1.21.1 only; 1.20.1 stays on 0.2.0. What 0.3.0 added (Newkama Land, the Marine's escort, the escape clues, the treasure in the depots, level 6's new cells, Lootr support...) is not on 1.20.1: see its [changelog](mods/impel-down/changelog.md#v0-3-0-1-21-1). Beside that, 1.21.1 plays differently:
+Impel Down 1.0.0 is on 1.21.1 only; 1.20.1 stays on 0.2.0. What 1.0.0 added (Newkama Land, the Marine's escort, the escape clues, the treasure in the depots, level 6's new cells, Lootr support...) is not on 1.20.1: see its [changelog](mods/impel-down/changelog.md#v1-0-0-1-21-1). Beside that, 1.21.1 plays differently:
 
 - **Armour counts twice, as in 1.21**: a body with 10 armour points takes about 20 % less than on 1.20.1. The guards' blows and the prisoners' too.
 - **Knockback follows 1.21**: a blow pushes its target away from what hit it.
