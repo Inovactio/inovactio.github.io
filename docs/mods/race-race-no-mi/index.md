@@ -141,7 +141,7 @@ The techniques of the sky people, the giants and the Wotan, the Oni, the Tontatt
 | Mine Mine no Mi | 0.11.6 | `1.21.1-0.11.1` or later: 1.1.0 does not start with 0.11.0 |
 | [AkumaLib](../../akumalib/index.md) | 7.1.0 or later (with an older AkumaLib the game stops at start-up) | 7.3.0 for 1.21.1 or later (with an older AkumaLib the game stops at start-up) |
 | [Sky Island](../sky-island/index.md) | optional (1.1.0): Skypiea's people are born of a sky race, the dials and the Waver are stronger in a sky person's hands: [With other mods](other-mods.md#sky-island) | optional (1.1.1 for 1.21.1) |
-| [Impel Down](../impel-down/index.md) | optional (0.2.0): prisoners of every race: [With other mods](other-mods.md#impel-down) | optional (its 1.21.1 file) |
+| [Impel Down](../impel-down/index.md) | optional (0.2.0): prisoners of every race: [With other mods](other-mods.md#impel-down) | optional (0.3.0 for 1.21.1) |
 | [Cruise Cruise no Mi](../cruise/index.md) | optional (0.9.0): race traits, feared modified humans, karate masters in its villages: [With other mods](other-mods.md#cruise) | not on 1.21.1 |
 | [Missing Missing no Mi](../missing-missing-no-mi/index.md) | optional (9.1.0): Lineage Factors grafted by the Nomi Nomi no Mi: [With other mods](other-mods.md#missing) | optional (its 1.21.1 file) |
 

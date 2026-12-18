@@ -95,7 +95,7 @@ Player wikis and developer documentation for Inovactio's Minecraft mods, all add
 
     The World Government's prison under the sea: seven levels, its guards, beasts and prisoners, and a cell of your own.
 
-    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1 beta</span>
+    <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1</span>
 
     [:octicons-arrow-right-24: Read the wiki](mods/impel-down/index.md)
 
