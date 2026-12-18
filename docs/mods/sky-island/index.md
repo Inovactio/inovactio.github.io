@@ -17,7 +17,7 @@ tags:
 | Version documented | **1.1.1** on Minecraft 1.21.1, **1.1.0** on Minecraft 1.20.1 |
 | Mod id | `inosky` |
 | Minecraft | 1.20.1 (Forge, 1.1.0, `inosky-1.1.0.jar`) and 1.21.1 (NeoForge, 1.1.1, `inosky-1.21.1-1.1.1.jar`, a release since 1.1.1, no longer a beta): see [Moving to 1.21.1](../../moving-to-1.21.1.md#sky-island) |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island) · [1.1.0](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10138250) · [1.1.1 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/CF_FILE_ID_SKY_1_1_1) · [changelog](changelog.md) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island) · [1.1.0](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10138250) · [1.1.1 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10424308) · [changelog](changelog.md) |
 | Languages | English, French |
 
 !!! note "Worlds"

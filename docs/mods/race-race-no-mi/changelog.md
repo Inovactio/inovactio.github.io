@@ -4,7 +4,7 @@ Every Race Race no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, s
 
 ## 1.1.0 for Minecraft 1.21.1 { #v1-1-0-1-21-1 }
 
-<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-19 · [Download](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/CF_FILE_ID_RACE_1_1_0)</small>
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-19 · [Download](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/10424305)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>The first stable version on 1.21.1.</strong> After the 1.0.0 beta, Race Race no Mi moves to the release channel. The Kuja
