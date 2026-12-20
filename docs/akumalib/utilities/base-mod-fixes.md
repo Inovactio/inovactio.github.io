@@ -12,6 +12,10 @@ AkumaLib corrects faults of Mine Mine no Mi itself, for every mod that uses it a
     `[baseModFixes]`. Set one to `false` and the base mod's own behaviour is back for that group. Each switch's comment
     in the file says what it covers.
 
+    **On 1.21.1, since AkumaLib 7.3.0**, some of these fixes are left to Mine Mine no Mi 0.11.1, which makes them itself:
+    the thrown knife that crashed the game, the dedicated server, the large ships' biomes, and a Logia in the void and
+    under `/kill`. The option `fixLogiaAbsoluteDamage` no longer exists there. It still does on 1.20.1 (AkumaLib 7.1.0).
+
     4.1.0 adds three: a Logia in the void and under `/kill` (`fixLogiaAbsoluteDamage`), a refused press that stopped the
     running technique (`fixRefusedPress`), and chest windows counted as thefts (`fixChestTheft`). See the
     [4.1.0 changelog](../changelog.md#v4-1-0).

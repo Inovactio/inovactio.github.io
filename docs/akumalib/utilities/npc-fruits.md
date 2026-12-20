@@ -134,10 +134,12 @@ From code: `FruitUserWater.holdsFruit(mob)`, `FruitUserWater.dryGround(mob)`, `F
 |---|---|---|
 | `npcRokushiki` | `true` | `false`: Mine Mine no Mi's own draw and cooldowns, all the keys below ignored |
 | `npcRokushikiNone` / `One` / `Two` / `Three` | 25 / 55 / 15 / 5 | weights of knowing 0, 1, 2 or 3 techniques; a notorious NPC knows 2 at most (the weight of 3 goes to 2) |
+| `npcRokuoganChance` (since 7.2.0, on 1.21.1) | 20 | the chance, in percent, that an NPC that drew all it can know (3 for a captain, 2 for a notorious NPC) knows Rokuogan too; `0`: never |
 | `npcSoruCooldown` | 15.0 | least seconds between two Soru (a player's Soru has 5 dashes in a row) |
 | `npcRokushikiCooldownMultiplier` | 2.0 | their Rokushiki cooldowns against a player's |
 
 - The techniques are the base mod's, with its AI wrappers: a captain draws from Soru, Shigan, Tekkai (7 each), Rankyaku (4, below 90 % health) and Kami-e (1); a notorious NPC from Soru, Shigan, Tekkai (5 each), Rankyaku, Geppo and Kami-e (4 each).
+- *Since 7.2.0, on 1.21.1 only.* **Rokuogan, the master's technique**: it comes on top of the others, only to an NPC that drew all it can know, and changes none of their odds. With the default settings about 1 captain in 100 and 1 notorious NPC in 25 know it.
 - Kept after a reload: the ids drawn are in the NPC's persistent data (`NpcRokushiki.KEY`). The base mod draws again at a reload (a captain through `NpcStyles`, with `fixSaveLoad` on; a notorious NPC in its constructor): the saved ones are given back instead.
 - Only `CaptainEntity` and `NotoriousEntity` themselves: named bosses (Higuma, Morgan, Kuro, Jango, Sham, Buchi, Gin, Pearl, Don Krieg, Alvida, Cabaji, Miss Valentine, Mr. 0, 1, 3, 5) keep their kit and cooldowns, as do players.
 - The longer cooldowns also apply to any other NPC given the draw (`NpcRokushiki.giveCaptain` / `giveNotorious`): an addon's jailers, prisoners and chiefs, say.

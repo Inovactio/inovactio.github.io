@@ -84,6 +84,9 @@ Awakened, the damage of the fruit's techniques is also x1.5, as for every fruit 
 | [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | `1.21.1-0.11.0` or later |
 | [AkumaLib](../../akumalib/index.md) | **7.2.0 for 1.21.1** or later |
 
+!!! warning "On 1.21.1, take Mine Mine no Mi 0.11.1 with AkumaLib 7.3.0"
+    The table gives the oldest versions Rework Rework no Mi accepts. The two go together: AkumaLib 7.2.0 and earlier do not load with Mine Mine no Mi `1.21.1-0.11.1`, and AkumaLib 7.3.0 does not start with `1.21.1-0.11.0`. The simplest is the latest of both: Mine Mine no Mi **1.21.1-0.11.1** and AkumaLib **7.3.0 for 1.21.1**.
+
 Install it on the client **and** on the server: both sides need the mod.
 
 ## Getting started
