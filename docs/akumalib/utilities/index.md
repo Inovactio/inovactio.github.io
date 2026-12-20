@@ -13,7 +13,7 @@ Small helpers that encode a decision easy to get wrong once per fruit.
 
 | Page | Helpers |
 |---|---|
-| [Effects](effects.md) | `MarkerEffect`, `OverlayEffect`, `EffectsHelper`, `AkumaEffectGroups` |
+| [Effects](effects.md) | `MarkerEffect`, `OverlayEffect`, `EffectsHelper`, `AkumaEffectGroups`, the `akumalib:makes_drunk` tag |
 | [Effect owners](effect-owners.md) | `EffectOwners`: who applied an effect to whom, which a `MobEffectInstance` cannot say |
 | [Short sight and fog](sight-and-fog.md) | `ShortSight`: a body sees only N blocks for a while, Observation Haki piercing it or not; `BiomeFog`: a thick fog per biome, by data pack |
 | [Haki techniques](haki-cost.md) | `HakiCost`: a technique made with Armament Haki that pays the Haki gauge instead of needing the Haki on, and lands on a Logia |

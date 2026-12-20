@@ -33,6 +33,9 @@ It adds no abilities of its own: it decides **when** a fruit awakens. What an aw
 | [AkumaLib](../../akumalib/index.md) | 6.0.0 or later | 7.1.0 for 1.21.1 or later |
 | [Awaken Awaken no Mi](../awaken-awaken-no-mi/index.md) | optional | not on 1.21.1 |
 
+!!! warning "On 1.21.1, take Mine Mine no Mi 0.11.1 with AkumaLib 7.3.0"
+    The table gives the oldest versions Awaken Path accepts. The two go together: AkumaLib 7.2.0 and earlier do not load with Mine Mine no Mi `1.21.1-0.11.1`, and AkumaLib 7.3.0 does not start with `1.21.1-0.11.0`. The simplest is the latest of both: Mine Mine no Mi **1.21.1-0.11.1** and AkumaLib **7.3.0 for 1.21.1**.
+
 Mine Mine no Mi and AkumaLib are both needed since 2.3.0, on the client and on the server. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#awaken-path).
 
 ## How a fruit awakens

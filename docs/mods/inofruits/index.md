@@ -33,6 +33,9 @@ The fruits behave like the base mod's own:
 
 Client and server. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#inofruits).
 
+!!! warning "On 1.21.1, take Mine Mine no Mi 0.11.1 with AkumaLib 7.3.0"
+    The table gives the oldest versions InoFruits accepts. The two go together: AkumaLib 7.2.0 and earlier do not load with Mine Mine no Mi `1.21.1-0.11.1`, and AkumaLib 7.3.0 does not start with `1.21.1-0.11.0`. The simplest is the latest of both: Mine Mine no Mi **1.21.1-0.11.1** and AkumaLib **7.3.0 for 1.21.1**.
+
 !!! warning "Update AkumaLib first"
     On 1.20.1, with an older AkumaLib the game refuses to start and says which version it needs. AkumaLib 6 does not play with 5.2.0 or older: update the server and every client together.
 

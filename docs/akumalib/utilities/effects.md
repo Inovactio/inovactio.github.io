@@ -89,6 +89,36 @@ The effect added last stays. The others are removed at the start of the entity's
 
 `groupsOf(effect)` and `isIn(effect, tag)` read the groups, for a tooltip that says "replaces your current meal".
 
+## Drinks that make drunk: `akumalib:makes_drunk`
+
+*Since 7.3.0, on 1.21.1 only.* Finishing an item of the item tag `akumalib:makes_drunk` (drinking or eating it) gives the base mod's Drunk effect, the way its sake does: Drunk I for 20 s the first time, then one level more (up to V) and 10 s more with each drink. Anything that reads the base mod's Drunk then works with these drinks too, with nothing more to write.
+
+The tag is **empty**: a datapack, a modpack or an addon fills it. Another mod's item goes in as optional (`"required": false`), so the tag still loads when that mod is missing:
+
+```json title="data/akumalib/tags/item/makes_drunk.json"
+{
+  "replace": false,
+  "values": [
+    { "id": "othermod:rice_wine", "required": false }
+  ]
+}
+```
+
+```json title="pack.mcmeta"
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Rice wine makes drunk"
+  }
+}
+```
+
+The file's path is the tag's name: it goes in `data/akumalib/...` whatever the pack is called. A file under the pack's own namespace makes another tag, which does nothing.
+
+- An item that already gives Drunk by itself, such as the base mod's sake or rum, may be in the tag: it still counts as one drink, not two.
+- Only an item finished by hand counts (the game's end of eating or drinking). A drink placed as a block and drunk from the world is not seen.
+- `MakesDrunk.drink(entity)` gives one drink in code; `MakesDrunk.TAG` is the tag.
+
 ## Slower hunger: `SatietyEffect`
 
 ```java
