@@ -15980,6 +15980,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#drinks-that-make-drunk-akumalibmakes_drunk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drinks that make drunk: akumalib:makes_drunk
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#slower-hunger-satietyeffect" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -18446,6 +18457,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#drinks-that-make-drunk-akumalibmakes_drunk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drinks that make drunk: akumalib:makes_drunk
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#slower-hunger-satietyeffect" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -18666,10 +18688,33 @@
 </div>
 <p>The effect added last stays. The others are removed at the start of the entity's next tick rather than inside <code>addEffect</code>, so an effect added while the entity's effects are being ticked cannot break that loop. For one tick, both effects are active.</p>
 <p><code>groupsOf(effect)</code> and <code>isIn(effect, tag)</code> read the groups, for a tooltip that says "replaces your current meal".</p>
+<h2 id="drinks-that-make-drunk-akumalibmakes_drunk">Drinks that make drunk: <code>akumalib:makes_drunk</code><a class="headerlink" href="#drinks-that-make-drunk-akumalibmakes_drunk" title="Permanent link">&para;</a></h2>
+<p><em>Since 7.3.0, on 1.21.1 only.</em> Finishing an item of the item tag <code>akumalib:makes_drunk</code> (drinking or eating it) gives the base mod's Drunk effect, the way its sake does: Drunk I for 20 s the first time, then one level more (up to V) and 10 s more with each drink. Anything that reads the base mod's Drunk then works with these drinks too, with nothing more to write.</p>
+<p>The tag is <strong>empty</strong>: a datapack, a modpack or an addon fills it. Another mod's item goes in as optional (<code>"required": false</code>), so the tag still loads when that mod is missing:</p>
+<div class="highlight"><span class="filename">data/akumalib/tags/item/makes_drunk.json</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">{</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="nt">"replace"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">  </span><span class="nt">"values"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"othermod:rice_wine"</span><span class="p">,</span><span class="w"> </span><span class="nt">"required"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">  </span><span class="p">]</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="p">}</span>
+</code></pre></div>
+<div class="highlight"><span class="filename">pack.mcmeta</span><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="p">{</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">  </span><span class="nt">"pack"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="nt">"pack_format"</span><span class="p">:</span><span class="w"> </span><span class="mi">48</span><span class="p">,</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">    </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rice wine makes drunk"</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">  </span><span class="p">}</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="p">}</span>
+</code></pre></div>
+<p>The file's path is the tag's name: it goes in <code>data/akumalib/...</code> whatever the pack is called. A file under the pack's own namespace makes another tag, which does nothing.</p>
+<ul>
+<li>An item that already gives Drunk by itself, such as the base mod's sake or rum, may be in the tag: it still counts as one drink, not two.</li>
+<li>Only an item finished by hand counts (the game's end of eating or drinking). A drink placed as a block and drunk from the world is not seen.</li>
+<li><code>MakesDrunk.drink(entity)</code> gives one drink in code; <code>MakesDrunk.TAG</code> is the tag.</li>
+</ul>
 <h2 id="slower-hunger-satietyeffect">Slower hunger: <code>SatietyEffect</code><a class="headerlink" href="#slower-hunger-satietyeffect" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c1">// -25 % hunger drain per level of the effect</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">SatietyEffect</span><span class="o">&gt;</span><span class="w"> </span><span class="n">WELL_FED</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MyRegistry</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerEffect</span><span class="p">(</span>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">        </span><span class="s">"Well Fed"</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">SatietyEffect</span><span class="p">(</span><span class="mh">0xE0B060</span><span class="p">,</span><span class="w"> </span><span class="mf">0.25</span><span class="p">));</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="c1">// -25 % hunger drain per level of the effect</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">SatietyEffect</span><span class="o">&gt;</span><span class="w"> </span><span class="n">WELL_FED</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MyRegistry</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerEffect</span><span class="p">(</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">        </span><span class="s">"Well Fed"</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">SatietyEffect</span><span class="p">(</span><span class="mh">0xE0B060</span><span class="p">,</span><span class="w"> </span><span class="mf">0.25</span><span class="p">));</span>
 </code></pre></div>
 <p>While the effect is on a player, the exhaustion they build up by running, jumping, fighting or mining is cut by its share. Several such effects add up, to at most -90 % (<code>SatietyEffect.MAX_REDUCTION</code>).</p>
 <p>Vanilla caps what a single meal can give: a full hunger bar, and as much saturation as there is hunger. Past that cap, a hearty meal can only last longer by slowing the drain, which this effect does.</p>
@@ -18677,13 +18722,13 @@
 <h2 id="shared-states-akumastates">Shared states: <code>AkumaStates</code><a class="headerlink" href="#shared-states-akumastates" title="Permanent link">&para;</a></h2>
 <p>Some powers answer to what another power did, without the two knowing each other. A silence stops a song. The one who silences gives an effect, the one who sings asks a question: is this body in a silence?</p>
 <p><code>AkumaStates</code> holds those questions. A state is a mob effect tag: the list of the effects that put a body in it. The list is data, so an addon adds its own effect to the state from its own files, and every power that asks the state answers to it at once.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="c1">// a song, a shout, anything that has to be heard</span>
-<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">AkumaStates</span><span class="p">.</span><span class="na">silenced</span><span class="p">(</span><span class="n">target</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="k">return</span><span class="p">;</span>
-<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="c1">// a song, a shout, anything that has to be heard</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">AkumaStates</span><span class="p">.</span><span class="na">silenced</span><span class="p">(</span><span class="n">target</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="p">}</span>
 </code></pre></div>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="c1">// data/akumalib/tags/mob_effect/silenced.json, in the addon whose effect silences</span>
-<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="p">{</span><span class="w"> </span><span class="nt">"replace"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="nt">"values"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="s2">"mymod:deaf"</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="c1">// data/akumalib/tags/mob_effect/silenced.json, in the addon whose effect silences</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="p">{</span><span class="w"> </span><span class="nt">"replace"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="nt">"values"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="s2">"mymod:deaf"</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div>
 <table>
 <thead>
@@ -18775,7 +18820,7 @@
 <p>Each reaction of the library shows on the body: a puff of particles and a short sound. <code>AkumaReactions.show(target, particle, sound, pitch)</code> does the same for yours, ten ticks apart at most for one body.</p>
 <p>The library runs the reactions on every blow dealt, on the server, before armour. Nothing to call.</p>
 <p>Declare one of your own once, from a static initialiser or your mod's constructor:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">AkumaReactions</span><span class="p">.</span><span class="na">on</span><span class="p">(</span><span class="n">SourceElement</span><span class="p">.</span><span class="na">FIRE</span><span class="p">,</span><span class="w"> </span><span class="n">MyStates</span><span class="p">::</span><span class="n">oiled</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">amount</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">amount</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">1.5F</span><span class="p">);</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="n">AkumaReactions</span><span class="p">.</span><span class="na">on</span><span class="p">(</span><span class="n">SourceElement</span><span class="p">.</span><span class="na">FIRE</span><span class="p">,</span><span class="w"> </span><span class="n">MyStates</span><span class="p">::</span><span class="n">oiled</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">amount</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">amount</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">1.5F</span><span class="p">);</span>
 </code></pre></div>
 <p>A technique the base mod gave no element is named by itself: <code>AkumaReactions.on(AkumaReactions.by(RustTouchAbility.INSTANCE), state, reaction)</code>.</p>
 <p>A technique that is of an element in name only is spared the reactions to it: <code>AkumaReactions.spare(SourceElement.FIRE, ScaldingJetAbility.INSTANCE)</code>. Steam and boiling water are fire by the base mod's list, and the water on a body does not put them out.</p>
@@ -18784,8 +18829,8 @@
 <h2 id="wind-blows-clouds-away-winds">Wind blows clouds away: <code>Winds</code><a class="headerlink" href="#wind-blows-clouds-away-winds" title="Permanent link">&para;</a></h2>
 <p>Whoever uses a technique of the base mod's air element blows away the clouds in front of him: within 12 blocks in the cone he faces, or within 3 blocks of him. The library does it for every air technique of any mod. Nothing to call.</p>
 <p>What counts as a cloud is the entity type tag <code>akumalib:blown_away</code>. It holds the base mod's smoke star and chloro ball clouds. List your own from your own data:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="c1">// data/akumalib/tags/entity_types/blown_away.json (on 1.21.1: tags/entity_type)</span>
-<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="p">{</span><span class="w"> </span><span class="nt">"replace"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="nt">"values"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="s2">"mymod:spore_cloud"</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1">// data/akumalib/tags/entity_types/blown_away.json (on 1.21.1: tags/entity_type)</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="p">{</span><span class="w"> </span><span class="nt">"replace"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="nt">"values"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="s2">"mymod:spore_cloud"</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div>
 <p>A listed cloud is taken out of the world. One that has an end of its own to play implements <code>Winds.Blown</code>. A wind technique that is not of the air element calls <code>Winds.blow(user)</code> itself.</p>
 <p>The clouds are blown as the technique is used, in front of its user, not along the flight of what it throws.</p>
