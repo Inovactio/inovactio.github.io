@@ -77,6 +77,8 @@ From 100 knowledge, the user turns a Lineage Factor Sample and an apple into a S
 
 A failed SMILE of a Zoan that another addon recreates gives the stats of the recreated fruit's own hybrid (since 9.2.0).
 
+SMILEs are artificial copies, made in numbers as in the manga: any number of them can exist, they can be kept in chests, and they stay outside the One Fruit per World rule. They never block, take or free the real fruit. Whoever eats one is still a Devil Fruit user: no second fruit, no swimming.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 120 s |
