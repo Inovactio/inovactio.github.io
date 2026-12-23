@@ -4,6 +4,10 @@ tags:
   - doriki
   - awakening
   - awaken
+  - awaken path
+# First for its own name, before "Awaken your fruit".
+search:
+  boost: 6
 ---
 
 # Awaken Path

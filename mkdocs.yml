@@ -49,7 +49,7 @@ hooks:
   - hooks/search_boost.py
   # A shared link's title, description and image, used by overrides/main.html.
   - hooks/link_previews.py
-  # The ability row and the fruit grids of the fruit pages. After link_previews, which reads the page as written.
+  # The ability row and the fruit grids of the fruit pages, and the list the home page searches. After link_previews, which reads the page as written.
   - hooks/fruit_pages.py
   # The older versions of a changelog, folded.
   - hooks/changelogs.py
@@ -61,12 +61,14 @@ validation:
 extra_css:
   - assets/stylesheets/extra.css
   - assets/stylesheets/model-viewer.css
+  - assets/stylesheets/home.css
 
 extra_javascript:
   - assets/javascripts/sortable.js
   - assets/javascripts/model-viewer.js
   - assets/javascripts/awakened.js
   - assets/javascripts/fruit-finder.js
+  - assets/javascripts/home.js
   - assets/javascripts/changelog.js
 
 # Unreleased mods: their pages stay in the repository but are not built or published.
@@ -95,6 +97,11 @@ markdown_extensions:
 # in the bar's "Mods" menu, filled from this list: a top-level entry whose first page is under mods/.
 nav:
   - Home: index.md
+  - First steps:
+      - "Install the mods": first-steps/install.md
+      - "Get a Devil Fruit": first-steps/get-a-devil-fruit.md
+      - "Awaken your fruit": first-steps/awaken-your-fruit.md
+      - "Questions and problems": first-steps/questions.md
   - "What's new": whats-new.md
   - Help:
       - "Moving to 1.21.1": moving-to-1.21.1.md
