@@ -1,0 +1,274 @@
+/* The home page (docs/index.md): the banner and its search (assets/javascripts/home.js), the first steps, the mods. */
+.md-typeset .home-hero {
+  margin: -0.6rem 0 1.2rem;
+  padding: 2.6rem 1.4rem 1.4rem;
+  border-radius: 0.6rem;
+  color: #fff;
+  background: linear-gradient(180deg, rgba(20, 14, 45, 0.45), rgba(20, 14, 45, 0.85)), #2a2050 url("../home/hero.webp") center 40% / cover;
+}
+
+.md-typeset .home-hero h1 {
+  margin: 0;
+  color: #fff;
+  font-size: 1.9rem;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.md-typeset .home-hero p {
+  margin: 0.3rem 0 0.9rem;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.md-typeset .home-hero a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.md-typeset .home-hero a:focus-visible,
+.md-typeset .home-hero input:focus-visible {
+  outline: 3px solid #ffc107;
+  outline-offset: 2px;
+}
+
+/* No jump when the script adds the search box. */
+.js .md-typeset .home-search {
+  min-height: 6.4rem;
+}
+
+.md-typeset .home-search input {
+  width: 100%;
+  max-width: 34rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: 0.4rem;
+  background: #fff;
+  color: #222;
+  font-size: 0.85rem;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.4);
+}
+
+.md-typeset .home-search input::placeholder {
+  color: #5f5f5f;
+}
+
+.md-typeset .home-search p {
+  min-height: 1.2em;
+  margin: 0.5rem 0 0;
+  font-size: 0.7rem;
+}
+
+.md-typeset .home-search ul:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: 0.35rem;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .home-search > ul > li {
+  margin: 0;
+}
+
+.md-typeset .home-search li a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 100%;
+  padding: 0.35rem 0.5rem;
+  border-radius: 0.35rem;
+  background: rgba(255, 255, 255, 0.96);
+  color: #222;
+  font-size: 0.7rem;
+  line-height: 1.3;
+  text-decoration: none;
+  text-shadow: none;
+}
+
+.md-typeset .home-search li a:hover {
+  background: #fff3cd;
+}
+
+.md-typeset .home-search li img {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+}
+
+.md-typeset .home-search small {
+  display: block;
+  color: #555;
+}
+
+/* The cards: a plain list, each one a link as a whole. */
+.md-typeset .steps > ul,
+.md-typeset .mods > ul {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .steps > ul {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.md-typeset .mods > ul {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.md-typeset .steps > ul > li,
+.md-typeset .mods > ul > li {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.5rem;
+  font-size: 0.7rem;
+  line-height: 1.45;
+}
+
+.md-typeset .steps > ul > li {
+  padding: 0.7rem 0.8rem;
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .steps > ul > li p,
+.md-typeset .mods > ul > li p {
+  margin: 0;
+}
+
+.md-typeset .steps > ul > li strong,
+.md-typeset .mods > ul > li strong {
+  font-size: 0.82rem;
+}
+
+.md-typeset .steps > ul > li strong a::after,
+.md-typeset .mods > ul > li strong a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.md-typeset .steps > ul > li:hover,
+.md-typeset .mods > ul > li:hover,
+.md-typeset .steps > ul > li:has(a:focus-visible),
+.md-typeset .mods > ul > li:has(a:focus-visible) {
+  border-color: var(--md-typeset-a-color);
+}
+
+.md-typeset .steps > ul > li:has(a:focus-visible),
+.md-typeset .mods > ul > li:has(a:focus-visible) {
+  box-shadow: 0 0 0 2px var(--md-typeset-a-color);
+}
+
+.md-typeset .mods > ul > li {
+  padding-bottom: 0.7rem;
+}
+
+.md-typeset .mods > ul > li p:not(:first-child) {
+  padding: 0 0.7rem;
+}
+
+.md-typeset .mods > ul > li p:nth-child(2) {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0.55rem 0 0.15rem;
+}
+
+.md-typeset .mods > ul > li .card-icon {
+  width: 1.4rem;
+  height: 1.4rem;
+  margin: 0;
+  object-fit: contain;
+}
+
+.md-typeset .mods > ul > li p:last-child {
+  margin-top: 0.35rem;
+}
+
+.md-typeset .mods > ul > li p:first-child {
+  display: grid;
+  place-items: center;
+  height: 7.2rem;
+  background: linear-gradient(135deg, #4b3a86, #221a44);
+}
+
+.md-typeset .mods img.shot {
+  width: 100%;
+  height: 7.2rem;
+  object-fit: cover;
+}
+
+.md-typeset .mods img.model {
+  width: auto;
+  height: 6.6rem;
+}
+
+.md-typeset .mods img.fruit {
+  height: 5.6rem;
+}
+
+.md-typeset .home-news {
+  margin: 1.2rem 0;
+  padding: 0.5rem 0.8rem;
+  border-left: 0.2rem solid #00bfa5;
+  border-radius: 0.2rem;
+  background: var(--md-code-bg-color);
+  font-size: 0.72rem;
+}
+
+.md-typeset .home-news p {
+  margin: 0;
+}
+
+@media screen and (max-width: 59.9375em) {
+  .md-typeset .steps > ul,
+  .md-typeset .mods > ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 37.5em) {
+  .md-typeset .home-hero {
+    padding: 1.4rem 0.9rem 1rem;
+    background-image: linear-gradient(180deg, rgba(20, 14, 45, 0.45), rgba(20, 14, 45, 0.85)), url("../home/hero-phone.webp");
+  }
+
+  .md-typeset .home-hero h1 {
+    font-size: 1.4rem;
+  }
+
+  .js .md-typeset .home-search {
+    min-height: 7.6rem;
+  }
+
+  .md-typeset .mods > ul > li p:first-child,
+  .md-typeset .mods img.shot {
+    height: 5.2rem;
+  }
+
+  .md-typeset .mods img.model {
+    height: 4.8rem;
+  }
+
+  .md-typeset .mods img.fruit {
+    height: 4rem;
+  }
+
+  /* The fighter, not the empty field between the two. */
+  .md-typeset .mods #world-and-races {
+    object-position: 0;
+  }
+
+  .md-typeset .mods > ul > li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .md-typeset .mods > ul > li p:not(:first-child) {
+    padding: 0 0.55rem;
+  }
+}
