@@ -19,7 +19,7 @@ tags:
 | **Transformations** | [Metal Coat](#metal-coat), [Overfed](#overfed) |
 | **Effects applied** | ![](../effect-icons/cased-in-metal.png){ .effect-mini }[Cased in Metal](../effects.md#effect-cased-in-metal) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/molten-shot objects/molten-stream objects/molten-sphere forms/metal-coat forms/overfed"></div>
 

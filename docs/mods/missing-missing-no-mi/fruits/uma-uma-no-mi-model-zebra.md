@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 6: 5 active, 1 passive |
 | **Transformations** | [Zebra Heavy Point](#zebra-heavy-point), [Zebra Walk Point](#zebra-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/zebra-heavy-point forms/zebra-walk-point"></div>
 

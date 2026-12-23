@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 10: 9 active, 1 passive |
 | **Transformations** | [Orochi Heavy Point](#orochi-heavy-point), [Orochi Guard Point](#orochi-guard-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/orochi-heavy-point forms/orochi-guard-point"></div>
 

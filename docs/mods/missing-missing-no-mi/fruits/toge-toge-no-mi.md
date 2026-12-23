@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 8: 8 active, 0 passive |
 | **Transformations** | [Stinger Hedgehog](#toge-stinger-hedgehog) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/toge-stinger-hedgehog"></div>
 

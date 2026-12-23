@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Onigumo Heavy Point](#onigumo-heavy-point), [Onigumo Walk Point](#onigumo-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/onigumo-heavy-point forms/onigumo-walk-point"></div>
 

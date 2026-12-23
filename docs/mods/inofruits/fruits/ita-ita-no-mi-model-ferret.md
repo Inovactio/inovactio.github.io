@@ -10,7 +10,7 @@
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Ita Ita Walk Point](#ita-ita-walk-point), [Ita Ita Heavy Point](#ita-ita-heavy-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/ita-ita-walk-point forms/ita-ita-heavy-point"></div>
 

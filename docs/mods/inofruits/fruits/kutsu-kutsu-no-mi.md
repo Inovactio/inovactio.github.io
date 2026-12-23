@@ -10,7 +10,7 @@
 | **Chance per opening** | wooden **2.32%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 7: 7 active, 0 passive |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/water-soles objects/wall-soles objects/silent-soles objects/weighted-soles objects/spring-soles objects/skate-soles"></div>
 

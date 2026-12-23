@@ -48,7 +48,7 @@ Now and then something happens in a [village](villages.md) near you. Three **eve
 | [A fishing tournament](#a-fishing-tournament) | every 6 to 9 days | 1 day | medals for the biggest catch of the day, paid in Belly and Fisher XP, and a trophy |
 | [A feast day](#a-feast-day) | every 30 days | told 3 days ahead, 1 day of feast | everyone on the square, the five merchants, a concert, a contest, better prices and more XP |
 
-The three visitors of the square, in 3D (drag to turn, scroll or pinch to zoom):
+The three visitors of the square, in 3D (drag to turn, pinch or click then scroll to zoom):
 
 <div class="model-viewer" data-models="../models/" data-ids="travelling-musician village-doctor wano-swordsmith"></div>
 

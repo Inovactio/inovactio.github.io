@@ -11,7 +11,7 @@
 | **Transformations** | [Nezu Nezu Walk Point](#nezu-nezu-walk-point), [Nezu Nezu Heavy Point](#nezu-nezu-heavy-point) |
 | **Effects applied** | ![](../effect-icons/ekibyo.png){ .effect-mini }[Ekibyo](../effects.md#effect-ekibyo) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/nezu-nezu-walk-point forms/nezu-nezu-heavy-point"></div>
 

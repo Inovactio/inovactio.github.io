@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 11: 9 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Nue Heavy Point](#nue-heavy-point), [Nue Walk Point](#nue-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/nue-heavy-point forms/nue-walk-point objects/nue-thunder-of-the-nue"></div>
 

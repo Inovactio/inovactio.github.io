@@ -60,7 +60,7 @@ tags:
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the seven species.
+In 3D: drag to turn, pinch or click then scroll to zoom. The buttons switch between the seven species.
 
 <div class="model-viewer" data-models="../models/" data-ids="wotan"></div>
 <!-- /models -->

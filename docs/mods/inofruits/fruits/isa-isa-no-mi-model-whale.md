@@ -11,7 +11,7 @@
 | **Transformations** | [Isa Isa Guard Point](#isa-isa-guard-point), [Isa Isa Heavy Point](#isa-isa-heavy-point) |
 | **Amplified by Isa Isa Guard Point** | [Taiatari](#taiatari), [Shiofuki](#shiofuki), [Utagoe](#utagoe) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/isa-isa-guard-point forms/isa-isa-heavy-point"></div>
 

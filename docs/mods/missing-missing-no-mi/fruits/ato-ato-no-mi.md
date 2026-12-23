@@ -20,7 +20,7 @@ tags:
 | **Transformations** | [Heaven's Do Art](#heavens-do-art) |
 | **Effects applied** | ![](../effect-icons/art.png){ .effect-mini }[Art](../effects.md#effect-art) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/dying-art objects/readymade-art forms/heavens-do-art objects/mosaic-art"></div>
 

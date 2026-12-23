@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 8: 8 active, 0 passive |
 | **Transformations** | [Caterpillar Heavy Point](#caterpillar-heavy-point), [Caterpillar Walk Point](#caterpillar-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/caterpillar-heavy-point forms/caterpillar-walk-point objects/caterpillar-silk-prison"></div>
 

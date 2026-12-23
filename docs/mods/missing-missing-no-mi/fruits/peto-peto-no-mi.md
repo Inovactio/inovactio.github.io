@@ -12,7 +12,7 @@
 | **Transformations** | [Red Collar](#red-collar) |
 | **Effects applied** | ![](../effect-icons/collared.png){ .effect-mini }[Collared](../effects.md#effect-collared), ![](../effect-icons/lowered.png){ .effect-mini }[Lowered](../effects.md#effect-lowered) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/collar forms/red-collar"></div>
 

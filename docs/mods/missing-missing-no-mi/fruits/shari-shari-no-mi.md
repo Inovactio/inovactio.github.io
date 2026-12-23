@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 5: 5 active, 0 passive |
 | **Effects applied** | [Shari Wheels](../effects.md#effect-shari-wheels) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/shari-wheel-arms forms/shari-wheel-feet forms/shari-wheel-roll forms/shari-spinning-top objects/shari-great-wheel"></div>
 

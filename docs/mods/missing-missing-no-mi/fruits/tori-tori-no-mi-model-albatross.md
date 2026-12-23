@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 6: 4 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Albatross Assault Point](#albatross-assault-point), [Albatross Fly Point](#albatross-fly-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/albatross-assault-point forms/albatross-fly-point"></div>
 

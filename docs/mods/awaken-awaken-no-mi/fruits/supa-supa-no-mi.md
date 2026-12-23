@@ -6,7 +6,7 @@
 | **Abilities** | 3: 3 active, 0 passive |
 | **Zones** | [Kenzan World](#kenzan-world) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/razor-cyclone"></div>
 

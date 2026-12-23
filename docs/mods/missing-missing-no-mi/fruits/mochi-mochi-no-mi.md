@@ -29,7 +29,7 @@ tags:
 
 **On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. The techniques unlocked by Haki (Kaku Mochi, Naguri Mochi, Yaki Mochi, Mochi Hadan, Zan Giri Mochi and Mochi Body) stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/mochi-stretching-arm objects/mochi-lump objects/mochi-extra-arms forms/mochi-kaku objects/mochi-naguri objects/mochi-yaki objects/mochi-yanagi objects/mochi-tori forms/mochi-tsuki forms/mochi-hadan forms/mochi-zan-giri objects/mochi-wall objects/mochi-muso-donuts objects/mochi-chikara objects/mochi-ginchaku objects/mochi-kuzu objects/mochi-kashiwa objects/mochi-kuri"></div>
 

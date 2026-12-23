@@ -6,7 +6,7 @@
 | **Abilities** | 3: 3 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/candy-transmutation.png){ .effect-mini .pixelated }[Candy Transmutation](../effects.md#effect-candy-transmutation), ![](../effect-icons/sugar-coffin.png){ .effect-mini .pixelated }[Sugar Coffin](../effects.md#effect-sugar-coffin), ![](../effect-icons/sugar-shell.png){ .effect-mini .pixelated }[Sugar Shell](../effects.md#effect-sugar-shell) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/candy-transmutation"></div>
 

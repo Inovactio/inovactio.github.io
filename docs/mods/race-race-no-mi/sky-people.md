@@ -42,7 +42,7 @@ Three sub-races to pick in the character creator: **Skypiean**, **Birkan** and *
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the three peoples.
+In 3D: drag to turn, pinch or click then scroll to zoom. The buttons switch between the three peoples.
 
 <div class="model-viewer" data-models="../models/" data-ids="sky-people"></div>
 

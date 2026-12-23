@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 12: 12 active, 0 passive |
 | **Transformations** | [Netsuryo Up](#netsuryo-up) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/atsuyaki-tamago objects/net-tire objects/atsu-atsu-no-gatling forms/netsuryo-up objects/atsu-gesho"></div>
 

@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 11: 9 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Kabutomushi Heavy Point](#kabutomushi-heavy-point), [Kabutomushi Walk Point](#kabutomushi-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/kabutomushi-heavy-point forms/kabutomushi-heavy-point-awakened forms/kabutomushi-walk-point forms/kabutomushi-walk-point-awakened"></div>
 

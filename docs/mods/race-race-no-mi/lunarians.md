@@ -33,7 +33,7 @@ A Lunarian is the player's own body at one and a half times the size: reach, blo
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../models/" data-ids="lunarians"></div>
 <!-- /models -->

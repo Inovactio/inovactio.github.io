@@ -22,6 +22,15 @@ docs/
 └── akumalib/      AkumaLib developer documentation
 ```
 
+## 3D models
+
+A page shows models with `<div class="model-viewer" data-models="..." data-ids="..."></div>`; the build
+(`hooks/model_viewers.py`) adds their pictures and names, so the page reads without JavaScript too. With a new model:
+
+- its small picture goes in `thumbs/<id>.webp` beside it (240 x 180, transparent, the viewer's start view);
+- its size in the game and its see-through or glowing textures go in `hooks/model_viewers.json`, read from the mod's
+  released code. A model without a size there shows none: never guess one.
+
 ## Building locally
 
 ```bash

@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 11: 10 active, 1 passive |
 | **Transformations** | [Flat Hiding](#flat-hiding) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/nuke-suzume objects/nobori-ryu objects/kazenbo objects/ink-snakes objects/ink-double objects/sumigumo forms/flat-hiding objects/ukiyo-e-no-kuni"></div>
 

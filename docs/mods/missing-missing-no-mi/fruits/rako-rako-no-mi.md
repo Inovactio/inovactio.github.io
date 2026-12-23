@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 5: 4 active, 1 passive |
 | **Transformations** | [Rako Heavy Point](#rako-heavy-point), [Rako Walk Point](#rako-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/rako-heavy-point forms/rako-walk-point"></div>
 

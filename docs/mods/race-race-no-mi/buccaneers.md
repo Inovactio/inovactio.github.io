@@ -42,7 +42,7 @@ A Buccaneer is the player's own skin on a bigger body, with a broad chest: reach
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the three busts.
+In 3D: drag to turn, pinch or click then scroll to zoom. The buttons switch between the three busts.
 
 <div class="model-viewer" data-models="../models/" data-ids="buccaneers"></div>
 

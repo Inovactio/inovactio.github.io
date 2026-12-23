@@ -63,7 +63,7 @@ The base mod's fishmen and their three sub-races, **Saw-shark**, **Ray** and **G
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the seven sub-races.
+In 3D: drag to turn, pinch or click then scroll to zoom. The buttons switch between the seven sub-races.
 
 <div class="model-viewer" data-models="../models/" data-ids="fishmen"></div>
 

@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 6: 5 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/giro-sight.png){ .effect-mini }[Giro Sight](../effects.md#effect-giro-sight) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/mekujira objects/peeping-mind-kioku"></div>
 

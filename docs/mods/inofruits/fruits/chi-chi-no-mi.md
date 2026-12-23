@@ -11,7 +11,7 @@
 | **Abilities** | 9: 8 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/blood-shell.png){ .effect-mini }[Blood Shell](../effects.md#effect-blood-shell) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/blood-spear"></div>
 

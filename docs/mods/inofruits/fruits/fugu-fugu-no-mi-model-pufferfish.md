@@ -11,7 +11,7 @@
 | **Transformations** | [Fugu Fugu Guard Point](#fugu-fugu-guard-point), [Fugu Fugu Heavy Point](#fugu-fugu-heavy-point) |
 | **Amplified by Fugu Fugu Heavy Point** | [Bocho](#bocho), [Togeuchi](#togeuchi) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/fugu-fugu-guard-point forms/fugu-fugu-heavy-point objects/togeuchi"></div>
 

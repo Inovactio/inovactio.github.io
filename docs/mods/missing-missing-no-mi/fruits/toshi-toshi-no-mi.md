@@ -22,7 +22,7 @@ tags:
 | **Transformations** | [Distortion Future](#distortion-future), [Distortion Future: Nika Mitaina Mirai](#nika-mitaina-mirai), [Atashi Ga Ichiban Jiyuna Mirai](#atashi-ga-ichiban-jiyuna-mirai), [Child Self](#child-self) |
 | **Effects applied** | ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), ![](../effect-icons/exhausted-future.png){ .effect-mini }[Exhausted Future](../effects.md#effect-exhausted-future), ![](../effect-icons/near-death-experience.png){ .effect-mini }[Near Death Experience](../effects.md#effect-near-death-experience), [Rotting Gear](../effects.md#effect-rotting-gear), ![](../effect-icons/younger.png){ .effect-mini }[Younger](../effects.md#effect-younger) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/old-self forms/nika-mitaina-mirai forms/nika-mitaina-mirai-awakened forms/distortion-future forms/distortion-future-awakened forms/atashi-ga-ichiban-jiyuna-mirai forms/child-self"></div>
 

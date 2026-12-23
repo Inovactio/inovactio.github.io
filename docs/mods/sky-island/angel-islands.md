@@ -56,7 +56,7 @@ With [Race Race no Mi](../race-race-no-mi/sky-people.md) installed, the villager
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom; the buttons change the look.
+In 3D: drag to turn, pinch or click then scroll to zoom; the buttons change the look.
 
 <div class="model-viewer" data-models="../models/" data-ids="skypiean skypiean-merchant"></div>
 
@@ -93,7 +93,7 @@ Skypiea's police. Every village has their **post** — a small tower of white st
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom; the buttons change the look.
+In 3D: drag to turn, pinch or click then scroll to zoom; the buttons change the look.
 
 <div class="model-viewer" data-models="../models/" data-ids="white-beret-guard white-beret-captain"></div>
 

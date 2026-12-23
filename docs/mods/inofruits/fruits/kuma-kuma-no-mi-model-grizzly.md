@@ -10,7 +10,7 @@
 | **Abilities** | 8: 6 active, 2 passive |
 | **Transformations** | [Kuma Kuma Walk Point](#kuma-kuma-walk-point), [Kuma Kuma Heavy Point](#kuma-kuma-heavy-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/kuma-kuma-walk-point forms/kuma-kuma-heavy-point"></div>
 

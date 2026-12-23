@@ -19,7 +19,7 @@ tags:
 | **Transformations** | [Clay Armour](#gunyo-clay-armour) |
 | **Effects applied** | ![](../effect-icons/buried-in-clay.png){ .effect-mini }[Buried in Clay](../effects.md#effect-buried-in-clay) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/gunyo-golems objects/gunyo-no-su objects/gunyo-clay-wall forms/gunyo-clay-armour objects/gunyo-giant-golem"></div>
 

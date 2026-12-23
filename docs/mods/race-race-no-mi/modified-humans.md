@@ -53,7 +53,7 @@ A modified human has no Human Will: their growth is a man's.
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the five suits.
+In 3D: drag to turn, pinch or click then scroll to zoom. The buttons switch between the five suits.
 
 <div class="model-viewer" data-models="../models/" data-ids="raid-suits"></div>
 

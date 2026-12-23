@@ -19,7 +19,7 @@ tags:
 | **Transformations** | [Wheels](#wheels) |
 | **Effects applied** | ![](../effect-icons/rolling-low.png){ .effect-mini }[Rolling Low](../effects.md#effect-rolling-low) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/wheels"></div>
 

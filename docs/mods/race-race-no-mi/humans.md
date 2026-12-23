@@ -26,7 +26,7 @@ The base mod's humans, with a passive of their own. Humans have no body bonus as
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../models/" data-ids="humans"></div>
 <!-- /models -->

@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Kyubi Heavy Point](#kyubi-heavy-point), [Kyubi Walk Point](#kyubi-walk-point) |
 | **Effects applied** | ![](../effect-icons/vanished.png){ .effect-mini }[Vanished](../effects.md#effect-vanished) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/kyubi-heavy-point forms/kyubi-walk-point objects/kyubi-fox-fire objects/kyubi-fox-fire-ring objects/kyubi-vanish"></div>
 

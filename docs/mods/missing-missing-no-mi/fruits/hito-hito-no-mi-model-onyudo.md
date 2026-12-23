@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Onyudo Heavy Point](#onyudo-heavy-point), [Onyudo Guard Point](#onyudo-guard-point) |
 | **Effects applied** | [Stomped Flat](../effects.md#effect-stomped-flat) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/onyudo-heavy-point forms/onyudo-guard-point"></div>
 

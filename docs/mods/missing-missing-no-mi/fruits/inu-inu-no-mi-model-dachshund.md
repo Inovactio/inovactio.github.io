@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 6: 6 active, 0 passive |
 | **Transformations** | [Dachshund Heavy Point](#dachshund-heavy-point), [Dachshund Walk Point](#dachshund-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/dachshund-heavy-point forms/dachshund-walk-point"></div>
 

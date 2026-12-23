@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 10: 9 active, 1 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Suzumebachi Heavy Point](#suzumebachi-heavy-point), [Suzumebachi Walk Point](#suzumebachi-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/suzumebachi-heavy-point forms/suzumebachi-heavy-point-awakened forms/suzumebachi-walk-point forms/suzumebachi-walk-point-awakened objects/pink-hornets objects/suzumebachi-su"></div>
 

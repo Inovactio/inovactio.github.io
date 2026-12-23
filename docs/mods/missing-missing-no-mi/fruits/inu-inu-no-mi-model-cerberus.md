@@ -20,7 +20,7 @@ tags:
 | **Abilities** | 10: 10 active, 0 passive |
 | **Transformations** | [Cerberus Heavy Point](#cerberus-heavy-point), [Cerberus Walk Point](#cerberus-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/cerberus-heavy-point forms/cerberus-heavy-point-awakened forms/cerberus-walk-point forms/cerberus-walk-point-awakened objects/flying-pack"></div>
 

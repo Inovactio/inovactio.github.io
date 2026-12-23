@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 8: 8 active, 0 passive |
 | **Transformations** | [Hound Heavy Point](#hound-heavy-point), [Hound Walk Point](#hound-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/hound-heavy-point forms/hound-walk-point objects/hound-phantom-pack"></div>
 

@@ -3,13 +3,21 @@
  * <div class="model-viewer" data-models="models/" data-ids="south-bird cloud-fox ..."></div>
  * loads each <id>.json from data-models (made by the wiki tools' modelrender scripts: the model's faces in each
  * pose, and its texture variants) and shows one at a time, with buttons for the model, its variant and its pose.
+ * hooks/model_viewers.py completes the element when the site is built: the list of its models (a small picture and a
+ * name each: all a reader without JavaScript or without 3D gets, and the buttons of the others), data-player (the player
+ * to compare with), data-scales (id: the model's size in the game over its size in its file; only those known show a
+ * size in blocks and the player) and data-layers (texture: how the game draws it, see `render` below).
+ * Nothing is loaded before the viewer comes near the screen.
  * An id may start with a sub-folder ("forms/kuma-kuma-walk-point"); a model's textures sit beside its file.
- * Drag to turn it, scroll or pinch to zoom; it turns slowly on its own until touched.
+ * Drag to turn it (or the arrow keys), pinch, + and - to zoom, or the wheel once clicked (the page scrolls until then);
+ * it turns slowly on its own until touched.
  *
  * A pose is either one list of faces (drawn with the chosen variant's texture) or `layers`, each {texture, size,
  * faces}: a partial form is the player's model and the form's own, each with its texture. A layer's texture may be
  * "$variant": the variant chosen (a boat's hull under its sail). A layer may have a `tint` [r, g, b] (0 to 1) that
  * multiplies its texture, as the game's vertex colour does (an Oni's horns, from the root's colour to the tip's).
+ * A layer's `render` is "translucent" (its see-through texels are blended, the faces sorted from far to near) or "glow"
+ * (its light is added to what is behind it); without it, a texel is drawn or it is not. "bright" is lit by itself.
  *
  * A model may have `choices`: rows of options, [{label, options: [{label, swatch?}]}], and each pose a `pick`, one
  * option index per row; the viewer then shows one row of buttons per choice in place of the poses' (a horn's shape,
@@ -19,8 +27,8 @@
  * `along` (0 at the root, 1 at the tip) as the game does, root + (tip - root) * along; its pick in a pose is null.
  *
  * A face is [ox, oy, oz, ux, uy, uz, vx, vy, vz, tu, tv, tw, th, nx, ny, nz] in Minecraft model space (y down, head
- * towards -z): corners O, O+U, O+U+V, O+V, texture rectangle (tu, tv, tw, th) in texels. The shading matches the
- * static pictures on the page: 0.55 + 0.45 * max(0, n.l).
+ * towards -z): corners O, O+U, O+U+V, O+V, texture rectangle (tu, tv, tw, th) in texels. The shading is the
+ * game's own for entities.
  *
  * A list of many models (a page of clothes): data-list="1" hides the row of model buttons and loads each model only
  * when it is shown; any element of the page with data-model="<id>" (a link in a table) shows that model in the
@@ -29,24 +37,34 @@
  */
 (function () {
   const VERTEX = `
-    attribute vec3 position; attribute vec2 uv; attribute vec3 normal;
-    uniform mat4 view; uniform vec2 scale; uniform float depth;
-    varying vec2 vUv; varying float vShade;
+    attribute vec3 position; attribute vec2 uv; attribute vec3 normal; attribute vec4 part;
+    uniform mat4 view; uniform mat4 turn; uniform vec2 scale; uniform float depth; uniform float bright;
+    varying vec2 vUv; varying vec4 vPart; varying float vShade;
     void main() {
       vec4 p = view * vec4(position, 1.0);
-      vec3 n = normalize((view * vec4(normal, 0.0)).xyz);
-      vShade = 0.55 + 0.45 * max(0.0, dot(n, normalize(vec3(0.35, 0.8, 0.5))));
-      vUv = uv;
+      // the game's own entity lighting: two lamps from above, front and back, 0.6 of light over 0.4 of ambient
+      vec3 w = normalize((turn * vec4(normal, 0.0)).xyz);
+      float lit = max(0.0, dot(w, normalize(vec3(0.2, 1.0, 0.7)))) + max(0.0, dot(w, normalize(vec3(-0.2, 1.0, -0.7))));
+      vShade = mix(min(1.0, lit * 0.6 + 0.4), 1.0, bright);
+      vUv = uv; vPart = part;
       // depth spans the model's own size: a 45-block dragon is not cut as it turns
       gl_Position = vec4(p.x * scale.x, p.y * scale.y, -p.z * depth, 1.0);
     }`;
   const FRAGMENT = `
+    #ifdef GL_FRAGMENT_PRECISION_HIGH
+    precision highp float;
+    #else
     precision mediump float;
-    uniform sampler2D skin; uniform vec3 tint; varying vec2 vUv; varying float vShade;
+    #endif
+    uniform sampler2D skin; uniform vec3 tint; uniform float alpha; uniform float blend; varying vec2 vUv; varying vec4 vPart; varying float vShade;
     void main() {
-      vec4 c = texture2D(skin, vUv);
-      if (c.a < 0.5) discard;
-      gl_FragColor = vec4(c.rgb * tint * vShade, 1.0);
+      // a smoothed edge reads a little past its face: kept to the face's own part of the texture
+      vec4 c = texture2D(skin, clamp(vUv, vPart.xy, vPart.zw));
+      if (c.a < 0.1) discard;
+      float a = mix(1.0, c.a * alpha, blend);
+      // blend 2: a glow adds its light to what is behind it
+      if (blend > 1.5) { gl_FragColor = vec4(c.rgb * tint * c.a * alpha, 0.0); return; }
+      gl_FragColor = vec4(c.rgb * tint * vShade * a, a);
     }`;
 
   function compile(gl, type, source) {
@@ -71,16 +89,22 @@
       M[0][2], M[1][2], M[2][2], 0, t[0], t[1], t[2], 1]);
   }
 
-  function buildMesh(faces, tex) {
-    const pos = [], uv = [], nor = [], idx = [];
+  const PX = 16, GROUND = 24;   // model units in a block; an entity's feet
+
+  function buildMesh(faces, tex, scale) {
+    const pos = [], uv = [], nor = [], part = [], idx = [], k = scale || 1;
     faces.forEach(function (f) {
-      const O = f.slice(0, 3), U = f.slice(3, 6), V = f.slice(6, 9);
+      // scaled about the feet, as the game does
+      const O = [f[0] * k, GROUND + (f[1] - GROUND) * k, f[2] * k], U = f.slice(3, 6).map(v => v * k), V = f.slice(6, 9).map(v => v * k);
       const [tu, tv, tw, th] = f.slice(9, 13), N = f.slice(13, 16);
       const base = pos.length / 3;
+      const within = (a, d, size) => { const e = Math.min(0.01, Math.abs(d) / 2); return [(Math.min(a, a + d) + e) / size, (Math.max(a, a + d) - e) / size]; };
+      const [u0, u1] = within(tu, tw, tex[0]), [v0, v1] = within(tv, th, tex[1]);
       [[0, 0], [1, 0], [1, 1], [0, 1]].forEach(function ([a, b]) {
         pos.push(O[0] + a * U[0] + b * V[0], O[1] + a * U[1] + b * V[1], O[2] + a * U[2] + b * V[2]);
         uv.push((tu + a * tw) / tex[0], (tv + b * th) / tex[1]);
         nor.push(N[0], N[1], N[2]);
+        part.push(u0, v0, u1, v1);
       });
       idx.push(base, base + 1, base + 2, base, base + 2, base + 3);
     });
@@ -88,8 +112,36 @@
     for (let i = 0; i < pos.length; i += 3) for (let k = 0; k < 3; k++) {
       lo[k] = Math.min(lo[k], pos[i + k]); hi[k] = Math.max(hi[k], pos[i + k]);
     }
-    return { pos: new Float32Array(pos), uv: new Float32Array(uv), nor: new Float32Array(nor),
+    return { pos: new Float32Array(pos), uv: new Float32Array(uv), nor: new Float32Array(nor), part: new Float32Array(part),
       idx: new Uint16Array(idx), lo: lo, hi: hi };
+  }
+
+  // the cells of the ground, one block each, as lines
+  function gridMesh(lo, hi) {
+    const x0 = Math.floor(lo[0] / PX) - 1, x1 = Math.ceil(hi[0] / PX) + 1, z0 = Math.floor(lo[2] / PX) - 1, z1 = Math.ceil(hi[2] / PX) + 1;
+    const pos = [];
+    for (let x = x0; x <= x1; x++) pos.push(x * PX, GROUND, z0 * PX, x * PX, GROUND, z1 * PX);
+    for (let z = z0; z <= z1; z++) pos.push(x0 * PX, GROUND, z * PX, x1 * PX, GROUND, z * PX);
+    const n = pos.length / 3;
+    return { pos: new Float32Array(pos), uv: new Float32Array(n * 2), part: new Float32Array(n * 4), nor: new Float32Array(pos.length).map((_, i) => i % 3 === 1 ? -1 : 0),
+      idx: new Uint16Array([...Array(n).keys()]), lo: lo, hi: hi };
+  }
+
+  const ICONS = {
+    player: 'M12 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6M8 9h8v7h-2v6h-4v-6H8z',
+    more: 'M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z',
+    less: 'M5 11h14v2H5z',
+    reset: 'M12 5V1L7 6l5 5V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7',
+    full: 'M5 5h5v2H7v3H5zm9 0h5v5h-2V7h-3zM5 14h2v3h3v2H5zm12 0h2v5h-5v-2h3z'
+  };
+  function tool(name, label, onClick) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.title = label;
+    b.setAttribute('aria-label', label);
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="' + ICONS[name] + '"/></svg>';
+    b.addEventListener('click', onClick);
+    return b;
   }
 
   function button(label, onClick) {
@@ -103,17 +155,27 @@
 
   function setup(root) {
     const base = root.dataset.models, ids = root.dataset.ids.split(/\s+/);
+    const scales = JSON.parse(root.dataset.scales || '{}'), drawn = JSON.parse(root.dataset.layers || '{}');
+    // the still pictures and names the page was built with
+    const still = root.querySelector('.model-list'), items = still ? [...still.children] : [];
+    const picture = i => items[i] && items[i].querySelector('img'), nameOf = i => items[i] ? items[i].textContent.trim() : '';
     const canvas = document.createElement('canvas');
+    const gl = canvas.getContext('webgl', { alpha: true, antialias: true, premultipliedAlpha: true });
+    // no 3D here: the pictures stay
+    if (!gl) return;
+    canvas.tabIndex = 0;
     canvas.setAttribute('role', 'img');
     const bar = document.createElement('div'), variants = document.createElement('div'), poses = document.createElement('div');
     const choices = document.createElement('div');
     bar.className = variants.className = poses.className = 'model-viewer-buttons';
-    root.append(bar, canvas, variants, poses, choices);
-    const gl = canvas.getContext('webgl', { alpha: true, antialias: true, premultipliedAlpha: false });
-    if (!gl) {
-      root.textContent = 'This browser cannot show the 3D view (WebGL is off).';
-      return;
-    }
+    const stage = document.createElement('div'), tools = document.createElement('div'), size = document.createElement('span');
+    stage.className = 'model-stage'; tools.className = 'model-tools'; size.className = 'model-size';
+    stage.append(canvas, tools, size);
+    if (still) still.remove();
+    root.append(stage, bar, variants, poses, choices);
+    // the model's still picture until it is loaded
+    const poster = i => { stage.style.setProperty('--poster', picture(i) ? 'url("' + picture(i).src + '")' : 'none'); };
+    poster(0);
     const prog = gl.createProgram();
     gl.attachShader(prog, compile(gl, gl.VERTEX_SHADER, VERTEX));
     gl.attachShader(prog, compile(gl, gl.FRAGMENT_SHADER, FRAGMENT));
@@ -123,14 +185,74 @@
     // As the game draws entities: of two faces in one plane (a flat wing's two sides) the later one covers the other.
     gl.depthFunc(gl.LEQUAL);
     const attr = n => gl.getAttribLocation(prog, n);
-    const textures = {};
+    const textures = {}, waited = new Set();   // loaded once each; those on their way
+    let player = null, beside = false, seen = false, last = 0;
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const zoomBy = k => { zoom = Math.min(3, Math.max(0.4, zoom * k)); };
+    const front = function () { yaw = -2.5; pitch = 0.3; zoom = 1; spinning = !calm; };
+    const playerButton = tool('player', 'Next to a player', function () {
+      beside = !beside;
+      playerButton.setAttribute('aria-pressed', String(beside));
+      // seen from the front, one beside the other: neither hides the other
+      if (beside) { yaw = -2.9; pitch = 0.2; spinning = false; }
+      if (!player) fetch(root.dataset.player).then(r => r.json()).then(function (p) {
+        p.url = root.dataset.player.replace(/[^/]*$/, '') + p.texture;
+        player = p;
+        upload();
+      });
+      upload();
+    });
+    playerButton.setAttribute('aria-pressed', 'false');
+    tools.append(playerButton, tool('more', 'Zoom in', () => zoomBy(1.25)), tool('less', 'Zoom out', () => zoomBy(0.8)), tool('reset', 'Start view', front));
+    if (stage.requestFullscreen) {
+      tools.append(tool('full', 'Full screen', function () { document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen(); }));
+    }
+    // drawn only while it is on the screen
+    new IntersectionObserver(function (e) {
+      const now = e[e.length - 1].isIntersecting;
+      if (now && !seen) { last = 0; requestAnimationFrame(draw); }
+      seen = now;
+    }).observe(canvas);
 
-    let models = [], data = null, meshes = [], frame = null, animal = 0, variant = 0, pose = 0, picks = [];
-    let yaw = -2.5, pitch = 0.45, zoom = 1.4, spinning = true;
+    let wanted = 0, models = ids.map(() => null), data = null, meshes = [], frame = null, animal = 0, variant = 0, pose = 0, picks = [];
+    let yaw = -2.5, pitch = 0.3, zoom = 1, spinning = !calm;
+
+    // a model's button: its still picture over its name
+    function thumb(i) {
+      const b = document.createElement('button'), name = document.createElement('span');
+      b.type = 'button'; b.className = 'model-thumb';
+      name.textContent = nameOf(i) || ids[i].replace(/.*\//, '').replace(/-/g, ' ');
+      if (picture(i)) b.append(picture(i).cloneNode());
+      b.append(name);
+      b.addEventListener('click', function () { show(i); });
+      return b;
+    }
 
     function highlight(row, i) {
-      [...row.children].forEach((b, k) => b.classList.toggle('md-button--primary', k === i));
+      [...row.children].forEach((b, k) => { b.classList.toggle('md-button--primary', k === i && b.classList.contains('md-button')); b.setAttribute('aria-pressed', String(k === i)); });
     }
+
+    function white() {
+      const t = gl.createTexture();
+      gl.bindTexture(gl.TEXTURE_2D, t);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([255, 255, 255, 255]));
+      return t;
+    }
+
+    // see-through faces are drawn from the farthest to the nearest, as the game sorts them
+    function sortFaces(m, view) {
+      const p = m.mesh.pos, n = p.length / 12, z = new Float32Array(n), order = [...Array(n).keys()];
+      for (let f = 0; f < n; f++) for (let c = 0; c < 4; c++) {
+        const k = f * 12 + c * 3;
+        z[f] += view[2] * p[k] + view[6] * p[k + 1] + view[10] * p[k + 2];
+      }
+      order.sort((a, b) => z[a] - z[b]);
+      const idx = new Uint16Array(n * 6);
+      order.forEach((f, i) => idx.set([0, 1, 2, 0, 2, 3].map(v => f * 4 + v), i * 6));
+      return idx;
+    }
+
+    const ready = function () { if (frame && !waited.size) stage.classList.add('ready'); };
 
     // One texture per image, loaded once; transparent until it arrives.
     function glTexture(url) {
@@ -145,12 +267,16 @@
       gl.bindTexture(gl.TEXTURE_2D, t);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4));
       params();
+      waited.add(url);
       const img = new Image();
       img.onload = function () {
         gl.bindTexture(gl.TEXTURE_2D, t);
         gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
         params();
+        waited.delete(url);
+        ready();
       };
+      img.onerror = function () { waited.delete(url); };
       img.src = url;
       return t;
     }
@@ -179,21 +305,45 @@
 
     function upload() {
       meshes.forEach(m => Object.values(m.buf).forEach(b => gl.deleteBuffer(b)));
-      const built = layers().map(l => ({ mesh: buildMesh(l.faces, l.size), url: data.folder + l.texture, tint: l.tint || [1, 1, 1] }));
+      const scale = scales[ids[animal]];
+      const built = layers().map(function (l) {
+        // how the game draws this texture: "translucent", "translucent 0.7 bright", "glow"
+        const how = (drawn[ids[animal].replace(/[^/]*$/, '') + l.texture] || '').split(' '), alpha = how.find(h => h > 0);
+        return { mesh: buildMesh(l.faces, l.size, scale), url: data.folder + l.texture, tint: l.tint || [1, 1, 1],
+          render: how[0], alpha: alpha ? Number(alpha) : 1, bright: how.includes('bright') || how[0] === 'glow' ? 1 : 0 };
+      });
+      const own = [0, 1].map(k => built.map(b => b.mesh[k ? 'hi' : 'lo']).reduce((a, b) => a.map((v, c) => Math[k ? 'max' : 'min'](v, b[c]))));
+      const grounded = Math.abs(own[1][1] - GROUND) < 6, tall = ((grounded ? GROUND : own[1][1]) - own[0][1]) / PX;
+      const long = Math.max(own[1][0] - own[0][0], own[1][2] - own[0][2]) / PX, most = Math.max(tall, long);
+      const blocks = v => (v < 10 ? Number(v.toFixed(1)) : Math.round(v)) + (v.toFixed(1) === '1.0' ? ' block ' : ' blocks ');
+      playerButton.hidden = !scale || !root.dataset.player;
+      const compared = beside && player && !playerButton.hidden;
+      size.textContent = !scale ? '' : (long > 2 * tall ? blocks(most) + 'long' : blocks(tall) + 'tall') + (compared ? ' · player: 1.9' : '');
+      if (compared) {
+        const at = own[0][0] - 20;
+        const mesh = buildMesh(player.faces.map(f => [f[0] + at, ...f.slice(1)]), player.size);
+        built.push({ mesh: mesh, url: player.url, tint: [1, 1, 1], alpha: 1, bright: 0 });
+      }
       const lo = [0, 1, 2].map(k => Math.min(...built.map(b => b.mesh.lo[k])));
       const hi = [0, 1, 2].map(k => Math.max(...built.map(b => b.mesh.hi[k])));
-      frame = { centre: lo.map((l, k) => (l + hi[k]) / 2),
+      if (compared) {
+        const g = gridMesh(lo, hi);
+        hi[1] = Math.max(hi[1], GROUND);
+        built.push({ mesh: g, url: null, tint: [0.55, 0.55, 0.6], alpha: 0.55, bright: 1, render: 'grid' });
+      }
+      frame = { centre: lo.map((l, k) => (l + hi[k]) / 2), half: (hi[1] - lo[1]) / 2, round: Math.hypot(hi[0] - lo[0], hi[2] - lo[2]) / 2,
         radius: Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 2 };
-      meshes = built.map(function ({ mesh, url, tint }) {
-        const buf = { pos: gl.createBuffer(), uv: gl.createBuffer(), nor: gl.createBuffer(), idx: gl.createBuffer() };
-        ['pos', 'uv', 'nor'].forEach(function (k) {
+      meshes = built.map(function ({ mesh, url, tint, render, alpha, bright }) {
+        const buf = { pos: gl.createBuffer(), uv: gl.createBuffer(), nor: gl.createBuffer(), part: gl.createBuffer(), idx: gl.createBuffer() };
+        ['pos', 'uv', 'nor', 'part'].forEach(function (k) {
           gl.bindBuffer(gl.ARRAY_BUFFER, buf[k]);
           gl.bufferData(gl.ARRAY_BUFFER, mesh[k], gl.STATIC_DRAW);
         });
         gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, buf.idx);
         gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, mesh.idx, gl.STATIC_DRAW);
-        return { buf: buf, count: mesh.idx.length, texture: glTexture(url), tint: tint };
+        return { buf: buf, mesh: mesh, count: mesh.idx.length, texture: url ? glTexture(url) : white(), tint: tint, render: render, alpha: alpha, bright: bright };
       });
+      ready();
     }
 
     // the pose whose pick is `want`, or -1
@@ -247,43 +397,61 @@
 
     function show(i) {
       if (!models[i]) {
-        load(i).then(function () { show(i); });
+        // its still picture, alone, until it is there
+        frame = null; stage.classList.remove('ready'); poster(i); highlight(bar, i);
+        wanted = i;
+        load(i).then(function () { if (wanted === i) show(i); });
         return;
       }
-      animal = i; variant = 0; pose = 0;
+      animal = wanted = i; variant = 0; pose = 0;
       picks = models[i].poses[0].pick ? models[i].poses[0].pick.map(o => o === null ? 0 : o) : [];
       highlight(bar, i);
       data = models[i];
       // a list has no model buttons: its name says which piece is shown
       if (root.dataset.list) bar.textContent = data.name;
-      canvas.setAttribute('aria-label', data.name + ', a 3D model you can turn');
+      canvas.setAttribute('aria-label', data.name + ', 3D model. Arrow keys turn it, plus and minus zoom.');
       rows(); upload();
     }
 
-    function draw() {
+    function draw(now) {
+      if (!seen) return;
       const w = canvas.clientWidth, h = canvas.clientHeight, dpr = window.devicePixelRatio || 1;
       if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
         canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
       }
       gl.viewport(0, 0, canvas.width, canvas.height);
       gl.clearColor(0, 0, 0, 0);
+      gl.depthMask(true);
       gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
       if (frame) {
-        if (spinning) yaw += 0.006;
-        const s = zoom / (frame.radius * 1.05);
-        gl.uniformMatrix4fv(gl.getUniformLocation(prog, 'view'), false, viewMatrix(yaw, pitch, frame.centre));
-        gl.uniform2f(gl.getUniformLocation(prog, 'scale'), s * Math.min(1, h / w), s * Math.min(1, w / h));
-        gl.uniform1f(gl.getUniformLocation(prog, 'depth'), 1 / (frame.radius * 1.1));
-        meshes.forEach(function (m) {
-          [['pos', 3, 'position'], ['uv', 2, 'uv'], ['nor', 3, 'normal']].forEach(function ([k, n, name]) {
+        // the same pace on every screen
+        if (spinning && last) yaw += 0.36 * Math.min(0.1, (now - last) / 1000);
+        last = now;
+        // at the start view the whole model stays in the picture, all the way round
+        const reach = Math.max((frame.half * Math.cos(0.3) + frame.round * Math.sin(0.3)) * Math.min(1, w / h), frame.round * Math.min(1, h / w));
+        const s = 0.92 * zoom / reach, view = viewMatrix(yaw, pitch, frame.centre), u = n => gl.getUniformLocation(prog, n);
+        gl.uniformMatrix4fv(u('view'), false, view);
+        gl.uniformMatrix4fv(u('turn'), false, viewMatrix(yaw, 0, [0, 0, 0]));
+        gl.uniform2f(u('scale'), s * Math.min(1, h / w), s * Math.min(1, w / h));
+        gl.uniform1f(u('depth'), 1 / (frame.radius * 1.1));
+        const pass = m => m.render === 'translucent' ? 1 : m.render === 'glow' ? 2 : m.render === 'grid' ? 0.5 : 0;
+        meshes.slice().sort((a, b) => pass(a) - pass(b)).forEach(function (m) {
+          [['pos', 3, 'position'], ['uv', 2, 'uv'], ['nor', 3, 'normal'], ['part', 4, 'part']].forEach(function ([k, n, name]) {
             gl.bindBuffer(gl.ARRAY_BUFFER, m.buf[k]);
             gl.enableVertexAttribArray(attr(name));
             gl.vertexAttribPointer(attr(name), n, gl.FLOAT, false, 0, 0);
           });
           gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, m.buf.idx);
+          const mode = pass(m);
+          if (mode === 1) gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, sortFaces(m, view), gl.DYNAMIC_DRAW);
+          if (mode) { gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); } else gl.disable(gl.BLEND);
+          gl.depthMask(mode < 2);
           gl.bindTexture(gl.TEXTURE_2D, m.texture);
-          gl.uniform3fv(gl.getUniformLocation(prog, 'tint'), m.tint);
-          gl.drawElements(gl.TRIANGLES, m.count, gl.UNSIGNED_SHORT, 0);
+          gl.uniform3fv(u('tint'), m.tint);
+          gl.uniform1f(u('alpha'), m.alpha);
+          gl.uniform1f(u('bright'), m.bright);
+          gl.uniform1f(u('blend'), mode === 2 ? 2 : mode ? 1 : 0);
+          gl.drawElements(m.render === 'grid' ? gl.LINES : gl.TRIANGLES, m.count, gl.UNSIGNED_SHORT, 0);
         });
       }
       requestAnimationFrame(draw);
@@ -291,35 +459,52 @@
 
     // turning and zooming, with a mouse, a pen or fingers
     const pointers = new Map();
-    let pinch = 0;
+    // the wheel zooms a viewer the reader has clicked, until the pointer leaves it: the page still scrolls over the others
+    let held = false, pinch = 0;
+    canvas.addEventListener('pointerleave', function () { held = false; });
     canvas.addEventListener('pointerdown', function (e) {
-      spinning = false;
+      spinning = false; held = true;
       canvas.setPointerCapture(e.pointerId);
       pointers.set(e.pointerId, [e.clientX, e.clientY]);
     });
+    const KEYS = { ArrowLeft: [-0.2, 0], ArrowRight: [0.2, 0], ArrowUp: [0, -0.15], ArrowDown: [0, 0.15] };
+    canvas.addEventListener('keydown', function (e) {
+      if (e.ctrlKey || e.altKey || e.metaKey) return;
+      if (KEYS[e.key]) turn(...KEYS[e.key]);
+      else if (e.key === '+' || e.key === '=') zoomBy(1.15);
+      else if (e.key === '-') zoomBy(0.87);
+      else if (e.key === 'Home') front();
+      else return;
+      e.preventDefault();
+    });
+    function turn(dx, dy) {
+      spinning = false;
+      yaw += dx;
+      pitch = Math.min(1.5, Math.max(-1.5, pitch + dy));
+    }
     canvas.addEventListener('pointermove', function (e) {
       if (!pointers.has(e.pointerId)) return;
       const [x, y] = pointers.get(e.pointerId);
       pointers.set(e.pointerId, [e.clientX, e.clientY]);
       if (pointers.size === 2) {
         const [a, b] = [...pointers.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-        if (pinch) zoom = Math.min(3, Math.max(0.4, zoom * d / pinch));
+        if (pinch) zoomBy(d / pinch);
         pinch = d;
         return;
       }
-      yaw += (e.clientX - x) * 0.01;
-      pitch = Math.min(1.5, Math.max(-1.5, pitch + (e.clientY - y) * 0.01));
+      turn((e.clientX - x) * 0.01, (e.clientY - y) * 0.01);
     });
     const up = function (e) { pointers.delete(e.pointerId); pinch = 0; };
     canvas.addEventListener('pointerup', up);
     canvas.addEventListener('pointercancel', up);
     canvas.addEventListener('wheel', function (e) {
+      if (!held && !e.ctrlKey && !document.fullscreenElement) return;
       e.preventDefault();
       spinning = false;
-      zoom = Math.min(3, Math.max(0.4, zoom * Math.exp(-e.deltaY * 0.001)));
+      zoomBy(Math.exp(-e.deltaY * 0.001));
     }, { passive: false });
 
-    // the models are small (a few kilobytes each): load them all, then name the buttons after them
+    // a model is a few kilobytes: loaded when it is shown
     // An id may name a sub-folder ("forms/kuma-kuma-walk-point"): a model's textures sit beside its file.
     function load(i) {
       return fetch(base + ids[i] + '.json').then(r => r.json()).then(function (m) {
@@ -332,25 +517,19 @@
       if (i >= 0) show(i);
       return i >= 0;
     };
-    if (root.dataset.list) {
-      models = ids.map(() => null);
-      show(0);
-      requestAnimationFrame(draw);
-      return;
-    }
-    Promise.all(ids.map((id, i) => load(i))).then(function () {
-      models.forEach(function (m, i) { bar.append(button(m.name, function () { show(i); })); });
-      show(0);
-      requestAnimationFrame(draw);
-    });
+    if (root.dataset.list) bar.setAttribute('aria-live', 'polite');
+    else if (ids.length > 1) bar.append(...ids.map((id, i) => thumb(i)));
+    show(0);
   }
 
   // a link with data-model="<id>": that model in the viewer of the page that has it
   document.addEventListener('click', function (e) {
     const link = e.target.closest && e.target.closest('[data-model]');
     if (!link) return;
-    const viewer = [...document.querySelectorAll('.model-viewer')].find(v => v.showModel && v.dataset.ids.split(/\s+/).includes(link.dataset.model));
+    const viewer = [...document.querySelectorAll('.model-viewer')].find(v => v.dataset.ids.split(/\s+/).includes(link.dataset.model));
     if (!viewer) return;
+    start(viewer);
+    if (!viewer.showModel) return;
     e.preventDefault();
     // a slot of an inventory of clothes stays marked as the one shown
     link.parentElement.querySelectorAll('[data-model]').forEach(x => x.classList.toggle('selected', x === link));
@@ -358,12 +537,17 @@
     viewer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   });
 
+  // a viewer is set up when it comes near the screen
+  const near = new IntersectionObserver(function (entries) {
+    entries.filter(e => e.isIntersecting).forEach(function (e) { near.unobserve(e.target); start(e.target); });
+  }, { rootMargin: '300px' });
+  function start(root) {
+    if (root.dataset.ready) return;
+    root.dataset.ready = '1';
+    setup(root);
+  }
   function init() {
-    document.querySelectorAll('.model-viewer').forEach(function (root) {
-      if (root.dataset.ready) return;
-      root.dataset.ready = '1';
-      setup(root);
-    });
+    document.querySelectorAll('.model-viewer').forEach(root => near.observe(root));
   }
 
   if (typeof document$ !== 'undefined') document$.subscribe(init);

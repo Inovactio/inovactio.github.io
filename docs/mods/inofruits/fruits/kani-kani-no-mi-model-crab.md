@@ -11,7 +11,7 @@
 | **Transformations** | [Kani Kani Guard Point](#kani-kani-guard-point), [Kani Kani Heavy Point](#kani-kani-heavy-point) |
 | **Amplified by Kani Kani Heavy Point** | [Hasamikomi](#hasamikomi) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/kani-kani-guard-point forms/kani-kani-heavy-point"></div>
 

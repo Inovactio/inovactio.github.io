@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 10: 10 active, 0 passive |
 | **Transformations** | [Bake-danuki Heavy Point](#bake-danuki-heavy-point), [Bake-danuki Walk Point](#bake-danuki-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/bake-danuki-walk-point forms/bake-danuki-heavy-point"></div>
 

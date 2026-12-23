@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 15: 10 active, 5 passive |
 | **Transformations** | [Kinniku Mori Mori](#kinniku-mori-mori) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/jukon forms/edayari forms/konwan forms/kinniku-mori-mori forms/wakagi forms/hanaguruma objects/senbon-kui objects/jurin-heki"></div>
 

@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 10: 8 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Triceratops Heavy Point](#triceratops-heavy-point), [Triceratops Guard Point](#triceratops-guard-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/triceratops-heavy-point forms/triceratops-guard-point"></div>
 

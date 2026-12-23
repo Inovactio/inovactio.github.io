@@ -44,7 +44,7 @@ tags:
 | ![](items/iron-tank-legs.png){ .fruit-icon } [Tank Legs](#tank-legs) | legs | Franky Tank |
 
 <!-- models:1 -->
-In 3D: drag to turn, scroll or pinch to zoom. Every part alone, iron, on the body.
+In 3D: drag to turn, pinch or click then scroll to zoom. Every part alone, iron, on the body.
 
 <div class="model-viewer" data-models="../models/" data-ids="cyborg-parts"></div>
 

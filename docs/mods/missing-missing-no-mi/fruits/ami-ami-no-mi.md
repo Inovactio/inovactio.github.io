@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 8: 8 active, 0 passive |
 | **Transformations** | [No Shock Taimo](#no-shock-taimo) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/mucho-neto-net objects/neto-net-hoso-mo objects/mucho-cho-shi-mo objects/mucho-tetsujo-mo objects/mucho-kaji-mo objects/millionet forms/no-shock-taimo"></div>
 

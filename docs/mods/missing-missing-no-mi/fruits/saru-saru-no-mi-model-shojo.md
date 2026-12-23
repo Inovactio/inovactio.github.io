@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 9: 9 active, 0 passive |
 | **Transformations** | [Shojo Heavy Point](#shojo-heavy-point), [Shojo Walk Point](#shojo-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/shojo-heavy-point forms/shojo-walk-point"></div>
 

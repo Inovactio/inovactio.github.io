@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 7: 5 active, 2 passive |
 | **Effects applied** | ![](../effect-icons/floured.png){ .effect-mini }[Floured](../effects.md#effect-floured), [Held in the Syrup](../effects.md#effect-held-in-the-syrup) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/syrup-spear forms/spike-burst objects/syrup-pool"></div>
 
