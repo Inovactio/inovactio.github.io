@@ -32,6 +32,10 @@ tags:
 | **Abilities** | 15, all active: 13 with the fruit, of which 6 also need a Rokushiki technique, and 2 that unlock once the fruit is awakened |
 | **Transformations** | [Leopard Heavy Point](#leopard-heavy-point), [Leopard Walk Point](#leopard-walk-point), [Kami-e: Bushin](#kamie-bushin) |
 
+In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrids are shown on the default skin; in the game they keep the player's own hair and clothes. The size shown on a model is the whole drawing's, ears and awakened smoke included; the heights in the text below are the body's box, the part that can be hit.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/leopard-heavy-point forms/leopard-walk-point forms/kamie-bushin"></div>
+
 Rob Lucci's fruit, made again from scratch: the hunt of a leopard and the Rokushiki of CP9 in a leopard's body. The whole leopard runs its prey down, leaps on it and pins it; the towering leopard-man holds it with his tail and finishes it with the Rokushiki the form changes, up to **Sai Dai Rin: Rokuogan**. Every claw or bite that lands brings the next leap sooner.
 
 The user's own Rokushiki matter: the six techniques of the hybrid made from the Rokushiki (Kami-e: Bushin, Tobu Shigan: Bachi, Shigan: Madara, Rankyaku: Hyobi, Tekkai: Utsugi, Sai Dai Rin: Rokuogan) come only to a user who has learnt the base mod's Rokushiki technique each one is built on, and go if it is lost. Each shares the cooldown of that technique. Awakened, the fruit gives **Shugan**, the whole hand driven through the enemy, and its flurries.
