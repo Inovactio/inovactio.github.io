@@ -35,3 +35,10 @@ commit must not say `[skip ci]`, in its title or its body: GitHub then skips the
 stays on the previous version.
 
 © Inovactio. All Rights Reserved.
+
+## Fruit pages
+
+The Markdown of a fruit page stays plain: a table of facts, then `## Ability { #id }` with its icon, its kind, its text and
+its `Stat | Value` tables. The build (`hooks/fruit_cards.py`) lays it out as cards. An animation of the page's "Animations"
+gallery goes to the ability its caption names; when it names none, the build warns, and `hooks/fruit_animations.json` says
+which ability it belongs to.

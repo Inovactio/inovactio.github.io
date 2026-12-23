@@ -4,7 +4,7 @@ tags:
   - "awakening"
   - "awakened"
   - "Distortion Future: Nika Mitaina Mirai"
-  - "Tokudai!! "Nika no Punch""
+  - 'Tokudai!! "Nika no Punch"'
   - "Atashi Ga Ichiban Jiyuna Mirai"
 ---
 

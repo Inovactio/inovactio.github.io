@@ -53,6 +53,8 @@ hooks:
   - hooks/fruit_pages.py
   # The older versions of a changelog, folded.
   - hooks/changelogs.py
+  # The fruit pages laid out as cards. It runs after the others, wherever it stands.
+  - hooks/fruit_cards.py
 
 # Broken anchors fail the strict build too, not only broken pages.
 validation:
@@ -60,11 +62,13 @@ validation:
 
 extra_css:
   - assets/stylesheets/extra.css
+  - assets/stylesheets/fruit-page.css
   - assets/stylesheets/model-viewer.css
   - assets/stylesheets/home.css
 
 extra_javascript:
   - assets/javascripts/sortable.js
+  - assets/javascripts/still-animations.js
   - assets/javascripts/model-viewer.js
   - assets/javascripts/awakened.js
   - assets/javascripts/fruit-finder.js
