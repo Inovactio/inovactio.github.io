@@ -28,6 +28,10 @@ tags:
 | **Abilities** | 17: 16 active, 1 passive, of which 1 unlocks once awakened |
 | **Transformations** | [Giraffe Heavy Point](#giraffe-heavy-point), [Giraffe Walk Point](#giraffe-walk-point), and the [Pasta Machine](#pasta-machine) inside the hybrid |
 
+In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrids are shown on the default skin; in the game they keep the player's own clothes. The size shown on a model is the whole drawing's, horns and awakened smoke included; the heights in the text below are the body's box, the part that can be hit.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/giraffe-heavy-point forms/giraffe-walk-point forms/pasta-machine"></div>
+
 Kaku's fruit: the square-nosed giraffe of CP9. The kit is built on **the neck**, a weapon in both forms (Bigan, Kirin Hodai, Kama Kirin, Henchi Kirin, Mouchi Kirin, Necking), on **Kaku's Rokushiki** made by the hybrid's long legs and neck (Tekkai: Mushikaku, Rankyaku: Kiri Shigure, Rodan, Amane Dachi, Neji Hakujin, and Yontoryu: Gekirin from the Pasta Machine), and on **the whole giraffe**, fast, with a kick for whoever stands behind it and room on its back for an ally.
 
 Found in the base mod's **wooden Devil Fruit box**, in place of the original. Eat it and its abilities appear in the ability menu, grouped under the fruit.

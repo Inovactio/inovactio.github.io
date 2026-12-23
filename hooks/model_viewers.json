@@ -224,6 +224,12 @@
     "race-race-no-mi/models/sky-people": 1,
     "race-race-no-mi/models/tontatta": 1,
     "race-race-no-mi/models/wotan": 1,
+    "rework-rework-no-mi/forms/giraffe-heavy-point": 1,
+    "rework-rework-no-mi/forms/giraffe-walk-point": 1,
+    "rework-rework-no-mi/forms/kamie-bushin": 1,
+    "rework-rework-no-mi/forms/leopard-heavy-point": 1,
+    "rework-rework-no-mi/forms/leopard-walk-point": 1,
+    "rework-rework-no-mi/forms/pasta-machine": 1,
     "sky-island/models/balloon-sky-fish": 1,
     "sky-island/models/cloud-fox": 1,
     "sky-island/models/cloud-wolf": 1,
@@ -326,6 +332,7 @@
     "race-race-no-mi/models/head-lamp-glow.png": "glow",
     "race-race-no-mi/models/heel-boosters-glow.png": "glow",
     "race-race-no-mi/models/vegapunk-arms-glow.png": "glow",
+    "rework-rework-no-mi/forms/giraffe-shoulders-shade.png": "translucent",
     "sky-island/block-models/cloud_glass.png": "translucent",
     "sky-island/block-models/sea_cloud.png": "translucent"
   }
