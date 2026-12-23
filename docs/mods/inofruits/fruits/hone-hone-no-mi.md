@@ -19,7 +19,7 @@ In 3D: drag to turn, scroll or pinch to zoom.
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Hone Hone Point { #hone-hone-point }
 
@@ -28,6 +28,15 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 ![Hone Hone Point](../forms/hone-hone-point.png){ .form-picture }
 
 The user wears their skeleton on the outside, which makes the other bone abilities stronger while active
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +8 |
+| Toughness | +2 |
+| Punch Damage | +4 |
+| Speed | <span class="stat-malus">-0.07</span> |
 
 ## Bone Throw { #bone-throw }
 

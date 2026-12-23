@@ -18,7 +18,7 @@ In 3D: drag to turn, scroll or pinch to zoom.
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Isa Isa Guard Point { #isa-isa-guard-point }
 
@@ -28,6 +28,21 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a whale, which focuses on defense, barely moving on land but very fast in water.
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | x2 |
+| Armor | +12 |
+| Toughness | +4 |
+| Punch Damage | +4 |
+| Attack Speed | <span class="stat-malus">-0.5</span> |
+| Speed | <span class="stat-malus">-0.63</span> |
+| Jump Height | <span class="stat-malus">-0.9</span> |
+| Step Height | +1.4 |
+| Swim Speed | +2 |
+| Knockback Resistance | +0.8 |
+
 ## Isa Isa Heavy Point { #isa-isa-heavy-point }
 
 ![](../abilities/isa-isa-heavy-point.png){ .ability-icon } *Active · Transformation*
@@ -35,6 +50,19 @@ Transforms the user into a whale, which focuses on defense, barely moving on lan
 ![Isa Isa Heavy Point](../forms/isa-isa-heavy-point.png){ .form-picture }
 
 Transforms the user into a whale hybrid that can still walk at normal speed.
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | x1.5 |
+| Armor | +9 |
+| Toughness | +3.5 |
+| Punch Damage | +5 |
+| Attack Speed | <span class="stat-malus">-0.2</span> |
+| Speed | <span class="stat-malus">-0.07</span> |
+| Swim Speed | +1 |
+| Knockback Resistance | +0.6 |
 
 ## Taiatari { #taiatari }
 

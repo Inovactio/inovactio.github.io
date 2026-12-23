@@ -17,6 +17,13 @@ These abilities unlock once the fruit is **awakened**: see [Awakening](../index.
 
 The user heals a target with a single touch, restoring a huge amount of health.
 
+The healer is then slowed, tired, weakened and hungry for 15 seconds.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 150 s |
+| Heal | 100 health points |
+
 ## Cellular Overgrowth { #cellular-overgrowth }
 
 ![](../abilities/cellular-overgrowth.png){ .ability-icon } *Active · Punch*
@@ -29,6 +36,7 @@ The target can't be healed by anything for a while.
 
 | Stat | Value |
 |---|---|
+| Cooldown | 30 s |
 | Damage | 40–100 |
 
 ## Overflow { #overflow }

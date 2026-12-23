@@ -101,10 +101,10 @@ The **Vearth Urn** is made as vanilla's decorated pot is — four sides round a 
 
 | Sherd | Where it is found |
 |---|---|
-| **Shandia**, **Bell**, **Serpent**, **Beanstalk** | the chests of Shandora, ruined or golden; brushing the gravel of its small ruins |
-| **Serpent** | the great serpent's lair, one chest in two; the Shandia camps |
-| **Thunder**, **Ark** | the sacrificial altars, the great altar and the Sanctuary of God |
-| **Cloud**, **Conch**, **Bird**, **Geyser** | sold by the Skypiean merchants, and nowhere else |
+| ![](items/shandia-pottery-sherd.png){ .block-icon .pixelated } **Shandia Pottery Sherd**<br>![](items/bell-pottery-sherd.png){ .block-icon .pixelated } **Bell Pottery Sherd**<br>![](items/serpent-pottery-sherd.png){ .block-icon .pixelated } **Serpent Pottery Sherd**<br>![](items/beanstalk-pottery-sherd.png){ .block-icon .pixelated } **Beanstalk Pottery Sherd** | the chests of Shandora, ruined or golden; brushing the gravel of its small ruins |
+| ![](items/serpent-pottery-sherd.png){ .block-icon .pixelated } **Serpent Pottery Sherd** | the great serpent's lair, one chest in two; the Shandia camps |
+| ![](items/thunder-pottery-sherd.png){ .block-icon .pixelated } **Thunder Pottery Sherd**<br>![](items/ark-pottery-sherd.png){ .block-icon .pixelated } **Ark Pottery Sherd** | the sacrificial altars, the great altar and the Sanctuary of God |
+| ![](items/cloud-pottery-sherd.png){ .block-icon .pixelated } **Cloud Pottery Sherd**<br>![](items/conch-pottery-sherd.png){ .block-icon .pixelated } **Conch Pottery Sherd**<br>![](items/bird-pottery-sherd.png){ .block-icon .pixelated } **Bird Pottery Sherd**<br>![](items/geyser-pottery-sherd.png){ .block-icon .pixelated } **Geyser Pottery Sherd** | sold by the Skypiean merchants, and nowhere else |
 
 The **Conch** itself washes up on [Angel Beach](angel-islands.md#angel-beach) with the dials. Set down, it is a plain shell; with a Lamp Dial it becomes a Conch Lantern.
 

@@ -17,7 +17,7 @@ In 3D: drag to turn, scroll or pinch to zoom.
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Ita Ita Walk Point { #ita-ita-walk-point }
 
@@ -27,6 +27,20 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Transforms the user into a ferret, which focuses on speed and staying low to the ground
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +3 |
+| Toughness | +1 |
+| Punch Damage | +4 |
+| Attack Speed | +0.35 |
+| Speed | +0.385 |
+| Jump Height | +1.8 |
+| Step Height | +0.5 |
+| Mining Speed | +2.5 |
+| Fall Resistance | +2.5 |
+
 ## Ita Ita Heavy Point { #ita-ita-heavy-point }
 
 ![](../abilities/ita-ita-heavy-point.png){ .ability-icon } *Active · Transformation*
@@ -34,6 +48,20 @@ Transforms the user into a ferret, which focuses on speed and staying low to the
 ![Ita Ita Heavy Point](../forms/ita-ita-heavy-point.png){ .form-picture }
 
 Transforms the user into a ferret hybrid, which focuses on speed and claw attacks.
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +5 |
+| Toughness | +1.5 |
+| Punch Damage | +6 |
+| Attack Speed | +0.2 |
+| Speed | +0.238 |
+| Jump Height | +1.4 |
+| Step Height | +0.5 |
+| Mining Speed | +1.5 |
+| Fall Resistance | +2 |
 
 ## Weasel Bound { #weasel-bound }
 

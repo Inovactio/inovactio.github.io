@@ -38,6 +38,8 @@ Each hit burns a quarter of the Netsuryo gauge so the first punch hits the harde
 
 | Stat | Value |
 |---|---|
+| Cooldown | 45 s |
+| Hold | 30 s |
 | Attack Damage | 15–110 |
 | Heat Burned Per Hit | 25 |
 

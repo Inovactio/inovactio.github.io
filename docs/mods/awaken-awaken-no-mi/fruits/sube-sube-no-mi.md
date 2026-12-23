@@ -36,6 +36,11 @@ Enemies inside can't jump, hit half as hard and fly further when hit, and slidin
 
 Punches the target with slippery fists, making them drop whatever they hold in both hands
 
+| Stat | Value |
+|---|---|
+| Cooldown | 15 s |
+| Damage | 75 |
+
 ## Frictionless { #frictionless }
 
 ![](../abilities/frictionless.png){ .ability-icon } *Passive*

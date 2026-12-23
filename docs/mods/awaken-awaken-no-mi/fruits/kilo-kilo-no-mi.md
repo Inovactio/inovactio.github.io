@@ -40,6 +40,11 @@ Punches with infinite weight, dealing massive damage and launching the target re
 
 The target gets heavy in the air and slams back down after it reaches the top.
 
+| Stat | Value |
+|---|---|
+| Cooldown | 75 s |
+| Damage | 375 |
+
 **Stats while active**
 
 | Stat | Value |

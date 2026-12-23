@@ -55,4 +55,5 @@ The target is left with several [Inferno](../effects.md#effect-inferno) stacks.
 
 | Stat | Value |
 |---|---|
+| Cooldown | 45 s |
 | Damage | 40–90 |

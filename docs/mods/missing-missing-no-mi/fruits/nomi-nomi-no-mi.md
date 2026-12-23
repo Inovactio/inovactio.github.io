@@ -75,6 +75,8 @@ The user pricks a creature within reach, without hurting it, and takes its blood
 
 From 100 knowledge, the user turns a Lineage Factor Sample and an apple into a SMILE of its Zoan. A SMILE is either a perfect copy of the Zoan in another colour or a failure that locks its eater in a strange body. A perfect copy comes out 50% of the time for a wooden box Zoan, 35% for an iron box one and 15% for a golden box one.
 
+[Every failed SMILE and its two techniques](../failed-smiles.md).
+
 A failed SMILE of a Zoan that another addon recreates gives the stats of the recreated fruit's own hybrid (since 9.2.0).
 
 SMILEs are artificial copies, made in numbers as in the manga: any number of them can exist, they can be kept in chests, and they stay outside the One Fruit per World rule. They never block, take or free the real fruit. Whoever eats one is still a Devil Fruit user: no second fruit, no swimming.

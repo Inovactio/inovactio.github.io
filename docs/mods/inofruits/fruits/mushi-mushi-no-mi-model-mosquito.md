@@ -18,7 +18,7 @@ In 3D: drag to turn, scroll or pinch to zoom.
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Mushi Mushi Fly Point { #mushi-mushi-fly-point }
 
@@ -28,6 +28,16 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Transforms the user into a mosquito, the smallest and weakest form there is.
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +1 |
+| Attack Speed | +0.9 |
+| Speed | +0.07 |
+| Jump Height | +1 |
+| Fall Resistance | +500 |
+
 ## Mushi Mushi Heavy Point { #mushi-mushi-heavy-point }
 
 ![](../abilities/mushi-mushi-heavy-point.png){ .ability-icon } *Active · Transformation*
@@ -35,6 +45,16 @@ Transforms the user into a mosquito, the smallest and weakest form there is.
 ![Mushi Mushi Heavy Point](../forms/mushi-mushi-heavy-point.png){ .form-picture }
 
 Transforms the user into a mosquito hybrid with big eyes, a proboscis and wings
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +1 |
+| Punch Damage | +4 |
+| Attack Speed | +0.7 |
+| Jump Height | +1.2 |
+| Fall Resistance | +500 |
 
 ## Mushi Mushi Flight { #mushi-mushi-flight }
 

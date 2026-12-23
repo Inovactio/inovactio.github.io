@@ -23,6 +23,10 @@ Use while crouching to send yourself away instead.
 
 Can only send them to places that were already explored
 
+| Stat | Value |
+|---|---|
+| Cooldown | 360 s |
+
 ## Nikyu no Itami { #nikyu-no-itami }
 
 ![](../abilities/nikyu-no-itami.png){ .ability-icon } *Passive*

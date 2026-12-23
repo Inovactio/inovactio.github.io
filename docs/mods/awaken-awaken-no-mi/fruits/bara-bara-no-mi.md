@@ -17,6 +17,11 @@ These abilities unlock once the fruit is **awakened**: see [Awakening](../index.
 
 Applies ![](../effect-icons/dismember-arm.png){ .effect-mini .pixelated }[Dismember Arm](../effects.md#effect-dismember-arm), ![](../effect-icons/dismember-leg.png){ .effect-mini .pixelated }[Dismember Leg](../effects.md#effect-dismember-leg)
 
+| Stat | Value |
+|---|---|
+| Cooldown | 100 s |
+| Duration | 25 s |
+
 **Modes**
 
 - **Dislocation Punch : Arm**: Dislocates the target's arm so they can't use it

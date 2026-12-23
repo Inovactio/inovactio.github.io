@@ -16,6 +16,12 @@ These abilities unlock once the fruit is **awakened**: see [Awakening](../index.
 
 Fuses obsidian, diamond, gold and iron inside the user's body into a Bakumetal ingot
 
+| Stat | Value |
+|---|---|
+| Uses | 1 obsidian, 1 diamond, 1 gold ingot, 1 iron ingot |
+| Makes | 1 Bakumetal ingot |
+| Charge | 2 s |
+
 ## Armor Munch { #armor-munch }
 
 ![](../abilities/armor-munch.png){ .ability-icon } *Active*

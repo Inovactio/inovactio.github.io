@@ -19,6 +19,13 @@ Applies ![](../effect-icons/ability-seal.png){ .effect-mini .pixelated }[Ability
 
 Hits the target and seals them, stopping them from using any abilities for a while.
 
+The seal lasts longer the more doriki the user has over the target: 30 seconds with 10,000 more, 3 seconds with less than the target.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 40 s |
+| Duration | 3–30 s |
+
 ## Iron Tether { #iron-tether }
 
 ![](../abilities/iron-tether.png){ .ability-icon } *Active*

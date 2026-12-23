@@ -33,6 +33,7 @@ Fires a bunch of venom hydras one after another from different spots, poisoning 
 
 | Stat | Value |
 |---|---|
+| Cooldown | 45 s |
 | Damage per Hydra | 30–40 |
 
 ## Virulence { #virulence }

@@ -18,7 +18,7 @@ In 3D: drag to turn, scroll or pinch to zoom.
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Neji Neji Point { #neji-neji-point }
 
@@ -27,6 +27,15 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 ![Neji Neji Point](../forms/neji-neji-point.png){ .form-picture }
 
 Turns both of the user's forearms into spinning drills, hitting hard but slowly and breaking through stone
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +6 |
+| Attack Speed | <span class="stat-malus">-0.35</span> |
+| Speed | <span class="stat-malus">-0.014</span> |
+| Mining Speed | +3 |
 
 ## Rasen { #rasen }
 

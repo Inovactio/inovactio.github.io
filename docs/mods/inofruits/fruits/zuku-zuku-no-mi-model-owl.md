@@ -17,7 +17,7 @@ In 3D: drag to turn, scroll or pinch to zoom.
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Zuku Zuku Fly Point { #zuku-zuku-fly-point }
 
@@ -27,6 +27,17 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Transforms the user into an owl, which is bad on foot but light as a feather when falling
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +2 |
+| Punch Damage | +3 |
+| Attack Speed | +0.55 |
+| Speed | +0.175 |
+| Jump Height | +1.1 |
+| Fall Resistance | +500 |
+
 ## Zuku Zuku Assault Point { #zuku-zuku-assault-point }
 
 ![](../abilities/zuku-zuku-assault-point.png){ .ability-icon } *Active · Transformation*
@@ -34,6 +45,17 @@ Transforms the user into an owl, which is bad on foot but light as a feather whe
 ![Zuku Zuku Assault Point](../forms/zuku-zuku-assault-point.png){ .form-picture }
 
 Transforms the user into an owl hybrid with talons, a beak and wings for arms.
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +3 |
+| Toughness | +1.5 |
+| Punch Damage | +5 |
+| Attack Speed | +0.35 |
+| Speed | +0.14 |
+| Jump Height | +0.9 |
 
 ## Zuku Zuku Flight { #zuku-zuku-flight }
 

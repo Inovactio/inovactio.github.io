@@ -30,6 +30,8 @@ Blows up the ground under the user's feet, launching them high into the air
 
 | Stat | Value |
 |---|---|
+| Cooldown | 10 s per jump used |
+| Cooldown Between Jumps | 0.5 s |
 | Stacks | 10 |
 | Explosion power | 2 |
 | Explosion size | 10 |

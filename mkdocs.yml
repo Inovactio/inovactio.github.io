@@ -365,6 +365,7 @@ nav:
               - "Ushi Ushi no Mi, Model: Alpaca": mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-alpaca.md
               - "Ushi Ushi no Mi, Model: Bull": mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-bull.md
               - "Yutai Yutai no Mi, Model: Koala": mods/missing-missing-no-mi/fruits/yutai-yutai-no-mi-model-koala.md
+      - Failed SMILEs: mods/missing-missing-no-mi/failed-smiles.md
       - All abilities: mods/missing-missing-no-mi/all-abilities.md
       - Status effects: mods/missing-missing-no-mi/effects.md
       - For addon developers: mods/missing-missing-no-mi/developers.md
