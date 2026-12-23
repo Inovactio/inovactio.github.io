@@ -1,0 +1,423 @@
+/* A fruit's page (hooks/fruit_cards.py): the fruit and its facts, its abilities beside its 3D models, a card per ability. */
+@media (min-width: 76.25em) {
+  body:has(.fruit-head) .md-grid {
+    max-width: 68rem;
+  }
+
+  /* under both rows of the top bar */
+  .md-typeset .awk-switch {
+    top: 5.2rem;
+  }
+
+  .md-typeset .ability > h2[id] {
+    scroll-margin-top: 8.6rem;
+  }
+}
+
+.md-typeset h1:has(+ .fruit-head) {
+  position: relative;
+  margin: 0 0 0.3rem;
+  color: var(--md-typeset-color);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.md-typeset .fruit-head {
+  margin-bottom: 0.8rem;
+}
+
+/* the sprite stands left of the name and of the chips */
+.md-typeset h1 > .fruit-sprite {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4rem;
+  height: 4rem;
+  object-fit: contain;
+}
+
+.md-typeset h1:has(> .fruit-sprite),
+.md-typeset h1:has(> .fruit-sprite) + .fruit-head > .fruit-chips {
+  padding-left: 4.9rem;
+}
+
+.md-typeset h1:has(> .fruit-sprite) + .fruit-head > .fruit-chips {
+  min-height: 1.8rem;
+}
+
+.md-typeset .fruit-chips,
+.md-typeset .fruit-chips > dl,
+.md-typeset .fruit-chips > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0;
+}
+
+.md-typeset .fruit-chips > dl > div,
+.md-typeset .fruit-chips > p > span {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.1rem 0.55rem;
+  border-radius: 1rem;
+  background: var(--md-default-fg-color--lightest);
+  font-size: 0.68rem;
+}
+
+.md-typeset .fruit-chips > dl > div:first-child {
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  font-weight: 700;
+}
+
+.md-typeset .fruit-chips dd {
+  margin: 0;
+}
+
+/* the chip says it by itself; read out in full */
+.md-typeset .fruit-chips dt {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.md-typeset .fruit-chips .box-icon {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+.md-typeset .fruit-facts {
+  margin: 0.3rem 0 0;
+  font-size: 0.68rem;
+  line-height: 1.55;
+}
+
+.md-typeset .fruit-facts dt,
+.md-typeset .fruit-facts dd {
+  display: inline;
+  margin: 0;
+}
+
+.md-typeset .fruit-facts dt {
+  font-weight: 700;
+}
+
+.md-typeset .fruit-facts dt::after {
+  content: ":";
+}
+
+.md-typeset .fruit-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 1rem;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.md-typeset .fruit-side > :last-child {
+  margin-bottom: 0;
+}
+
+.md-typeset .fruit-side > p {
+  font-size: 0.74rem;
+}
+
+.md-typeset .fruit-head ~ .ability-row,
+.md-typeset .fruit-side .ability-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: 0.3rem;
+  margin: 0 0 0.8rem;
+}
+
+.md-typeset .fruit-head ~ .ability-row a,
+.md-typeset .fruit-side .ability-row a {
+  line-height: 1.2;
+}
+
+.md-typeset .fruit-models .model-viewer {
+  margin: 0;
+}
+
+.md-typeset .fruit-models > p {
+  margin: 0.3rem 0 0;
+  font-size: 0.62rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* ---- an ability ---- */
+.md-typeset .ability {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: "icon name keys" "icon kind keys" "body body body";
+  column-gap: 0.6rem;
+  margin: 1rem 0;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.5rem;
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .ability.awk-only {
+  border-color: #d4a017;
+}
+
+.md-typeset .ability > .ability-icon {
+  grid-area: icon;
+  width: 2.4rem;
+  height: 2.4rem;
+  margin: 0;
+}
+
+.md-typeset .ability > h2 {
+  grid-area: name;
+  align-self: end;
+  margin: 0;
+  color: var(--md-typeset-color);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.md-typeset .ability > .ability-kind {
+  grid-area: kind;
+  margin: 0;
+  font-size: 0.65rem;
+  color: var(--md-default-fg-color--light);
+}
+
+@media (max-width: 76.2344em) {
+  .md-typeset .ability > h2[id] {
+    scroll-margin-top: 6.8rem;
+  }
+}
+
+/* the link of a name takes no room: hidden, it would still send a long name to a second line */
+.md-typeset .ability > h2 > .headerlink {
+  position: absolute;
+}
+
+/* no icon: the name starts at the edge */
+.md-typeset .ability:not(:has(> .ability-icon)) {
+  grid-template-areas: "name name keys" "kind kind keys" "body body body";
+}
+
+.md-typeset .ability > .main-figures {
+  grid-area: keys;
+  display: flex;
+  gap: 0.35rem;
+  align-self: center;
+  margin: 0;
+}
+
+.md-typeset .ability > .main-figures.awk-a,
+.awk-on .md-typeset .ability > .main-figures.awk-n {
+  display: none;
+}
+
+.awk-on .md-typeset .ability > .main-figures.awk-a {
+  display: flex;
+}
+
+.md-typeset .main-figures > div {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  min-width: 3.4rem;
+  padding: 0.15rem 0.5rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.35rem;
+  background: var(--md-default-bg-color);
+  line-height: 1.25;
+}
+
+.md-typeset .main-figures dt {
+  font-size: 0.55rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .main-figures dd {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.md-typeset .ability .awk-v {
+  color: #8a6400;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .ability .awk-v {
+  color: #f0c419;
+}
+
+.md-typeset .ability-body {
+  grid-area: body;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 17rem);
+  gap: 1rem;
+  margin-top: 0.6rem;
+}
+
+.md-typeset .ability-body:not(:has(> .ability-media)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.md-typeset .ability-text,
+.md-typeset .ability-wide {
+  min-width: 0;
+  font-size: 0.74rem;
+}
+
+.md-typeset .ability-wide {
+  grid-column: 1 / -1;
+}
+
+.md-typeset .ability-text > :first-child {
+  margin-top: 0;
+}
+
+.md-typeset .ability-text p,
+.md-typeset .ability-wide p {
+  margin: 0 0 0.5rem;
+}
+
+.md-typeset .ability-text .admonition {
+  margin: 0 0 0.6rem;
+}
+
+.md-typeset .stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0.3rem 0 0.6rem;
+}
+
+.md-typeset .stats > div {
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.25rem;
+  background: var(--md-default-bg-color);
+  font-size: 0.64rem;
+}
+
+.md-typeset .stats dt,
+.md-typeset .stats dd {
+  display: inline;
+  margin: 0;
+}
+
+.md-typeset .stats dd {
+  margin-left: 0.15rem;
+  font-weight: 700;
+}
+
+.md-typeset .ability-media {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.md-typeset .ability-media figure {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.md-typeset .ability-media img {
+  display: block;
+  width: 100%;
+  max-height: 11rem;
+  object-fit: cover;
+  border-radius: 0.35rem;
+}
+
+.md-typeset .ability-media img.still {
+  object-fit: contain;
+  background: radial-gradient(#fff, #dcd9ea);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .ability-media img.still {
+  background: radial-gradient(#6b6f86, #2b2e3d);
+}
+
+/* still-animations.js: the first picture of an animation, which plays once pressed */
+.md-typeset .still-animation {
+  position: relative;
+  display: block;
+  width: 100%;
+  cursor: pointer;
+}
+
+.md-typeset .still-animation canvas {
+  display: block;
+  width: 100%;
+  max-height: 11rem;
+  object-fit: cover;
+  border-radius: 0.35rem;
+}
+
+.md-typeset .still-animation::after {
+  content: "\25B6";
+  position: absolute;
+  right: 0.4rem;
+  bottom: 0.4rem;
+  padding: 0 0.5rem;
+  border-radius: 1rem;
+  background: rgba(20, 20, 35, 0.6);
+  color: #fff;
+  font-size: 0.7rem;
+  line-height: 1.6;
+}
+
+.md-typeset .still-animation:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+
+.md-typeset .ability-media figcaption {
+  max-width: none;
+  margin: 0.1rem 0 0;
+  font-size: 0.6rem;
+}
+
+@media (max-width: 44.9em) {
+  .md-typeset .fruit-lead,
+  .md-typeset .ability-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .md-typeset .fruit-models {
+    order: -1;
+  }
+
+  .md-typeset h1:has(+ .fruit-head) {
+    font-size: 1.25rem;
+  }
+
+  .md-typeset .ability {
+    grid-template-areas: "icon name name" "icon kind kind" "keys keys keys" "body body body";
+    padding: 0.7rem;
+  }
+
+  .md-typeset .ability:not(:has(> .ability-icon)) {
+    grid-template-areas: "name name name" "kind kind kind" "keys keys keys" "body body body";
+  }
+
+  .md-typeset .ability > .main-figures {
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+  }
+
+  .md-typeset .main-figures > div {
+    flex: 1 1 auto;
+  }
+
+  .md-typeset .ability-media {
+    order: -1;
+  }
+}

@@ -55,6 +55,8 @@
     
       <link rel="stylesheet" href="../../../../assets/stylesheets/extra.css">
     
+      <link rel="stylesheet" href="../../../../assets/stylesheets/fruit-page.css">
+    
       <link rel="stylesheet" href="../../../../assets/stylesheets/model-viewer.css">
     
       <link rel="stylesheet" href="../../../../assets/stylesheets/home.css">
@@ -18724,65 +18726,25 @@
 
 
 
-<h1 id="batto-batto-no-mi">Batto Batto no Mi<a class="headerlink" href="#batto-batto-no-mi" title="Permanent link">&para;</a></h1>
-<p><img alt="" class="mod-icon" src="../../fruit-icons/batto-batto-no-mi.png" /></p>
+<h1 id="batto-batto-no-mi"><img alt="" class="fruit-sprite" src="../../fruit-icons/batto-batto-no-mi.png" />Batto Batto no Mi<a class="headerlink" href="#batto-batto-no-mi" title="Permanent link">&para;</a></h1>
+<div class="fruit-head">
+<div class="fruit-chips">
+<dl>
+<div><dt>Type</dt> <dd>Zoan</dd></div>
+<div><dt>Box</dt> <dd><img alt="Iron box" class="box-icon" src="../../../../assets/mineminenomi/iron_box.png" title="Iron box: texture from Mine Mine no Mi" /> Iron</dd></div>
+</dl>
+<p data-search-exclude aria-hidden="true"><span>1.18% per iron box</span><span>6 abilities</span></p>
+</div>
+<dl class="fruit-facts">
+<div><dt>Chance per opening</dt> <dd>iron <strong>1.18%</strong>, wooden <strong>0.059%</strong> (<a href="../#box-odds">how it works</a>)</dd></div>
+<div><dt>Abilities</dt> <dd>6: 5 active, 1 passive (1 hidden, not in the ability menu)</dd></div>
+<div><dt>Transformations</dt> <dd><a href="#bat-assault-point">Bat Assault Point</a>, <a href="#bat-fly-point">Bat Fly Point</a></dd></div>
+<div><dt>Effects applied</dt> <dd><img alt="" class="effect-mini" src="../../effect-icons/asleep.png" /><a href="../../effects/#effect-asleep">Asleep</a>, <img alt="" class="effect-mini" src="../../effect-icons/memories-taken.png" /><a href="../../effects/#effect-memories-taken">Memories Taken</a>, <img alt="" class="effect-mini" src="../../effect-icons/nemu-memories.png" /><a href="../../effects/#effect-nemu-memories">Nemu Memories</a></dd></div>
+</dl>
+</div>
+<div class="fruit-lead">
+<div class="fruit-side">
 <nav class="ability-row" aria-label="Abilities" data-search-exclude><a href="#bat-assault-point"><img alt="" src="../../abilities/bat-assault-point.png">Bat Assault Point</a><a href="#bat-fly-point"><img alt="" src="../../abilities/bat-fly-point.png">Bat Fly Point</a><a href="#sleep-bite"><img alt="" src="../../abilities/sleep-bite.png">Sleep Bite</a><a href="#thermal-vision"><img alt="" src="../../abilities/thermal-vision.png">Thermal Vision</a><a href="#bat-dive"><img alt="" src="../../abilities/bat-dive.png">Dive</a></nav>
-<table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Type</strong></td>
-<td>Zoan</td>
-</tr>
-<tr>
-<td><strong>Box</strong></td>
-<td><img alt="Iron box" class="box-icon" src="../../../../assets/mineminenomi/iron_box.png" title="Iron box: texture from Mine Mine no Mi" /> Iron</td>
-</tr>
-<tr>
-<td><strong>Chance per opening</strong></td>
-<td>iron <strong>1.18%</strong>, wooden <strong>0.059%</strong> (<a href="../#box-odds">how it works</a>)</td>
-</tr>
-<tr>
-<td><strong>Abilities</strong></td>
-<td>6: 5 active, 1 passive (1 hidden, not in the ability menu)</td>
-</tr>
-<tr>
-<td><strong>Transformations</strong></td>
-<td><a href="#bat-assault-point">Bat Assault Point</a>, <a href="#bat-fly-point">Bat Fly Point</a></td>
-</tr>
-<tr>
-<td><strong>Effects applied</strong></td>
-<td><img alt="" class="effect-mini" src="../../effect-icons/asleep.png" /><a href="../../effects/#effect-asleep">Asleep</a>, <img alt="" class="effect-mini" src="../../effect-icons/memories-taken.png" /><a href="../../effects/#effect-memories-taken">Memories Taken</a>, <img alt="" class="effect-mini" src="../../effect-icons/nemu-memories.png" /><a href="../../effects/#effect-nemu-memories">Nemu Memories</a></td>
-</tr>
-</tbody>
-</table>
-<p>In 3D: drag to turn, scroll or pinch to zoom.</p>
-<div class="model-viewer" data-models="../../" data-ids="forms/bat-assault-point forms/bat-fly-point"></div>
-
-<!-- animations -->
-<details class="example">
-<summary>Animations</summary>
-<p>Taken in game, at size 1, third person.</p>
-<p><div class="mob-gallery" markdown>
-<figure markdown="span">
-  <img alt="Bat Assault Point" loading="lazy" src="../../animations/bat-assault-point-900.webp" />
-  <figcaption>Bat Assault Point</figcaption>
-</figure>
-<figure markdown="span">
-  <img alt="Bat Fly Point" loading="lazy" src="../../animations/bat-fly-point-900.webp" />
-  <figcaption>Bat Fly Point</figcaption>
-</figure>
-<figure markdown="span">
-  <img alt="Thermal Vision" loading="lazy" src="../../animations/thermal-vision-900.webp" />
-  <figcaption>Thermal Vision</figcaption>
-</figure>
-</div></p>
-</details>
 <!-- /animations -->
 
 <p>Found in the base mod's <strong>iron Devil Fruit box</strong>. Eat it and its abilities appear in the ability menu, grouped under the fruit.</p>
@@ -18790,416 +18752,205 @@
 <summary>About the values</summary>
 <p>The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
 <strong>Awakened</strong> shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written <code>18 (+9)</code> deals 18, plus 9 for the awakened fruit.</p>
+<p>Animations: taken in game, at size 1, third person.</p>
 </details>
+</div>
+<div class="fruit-models">
+<div class="model-viewer" data-models="../../" data-ids="forms/bat-assault-point forms/bat-fly-point"></div>
+<p>In 3D: drag to turn, scroll or pinch to zoom.</p>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/bat-assault-point.png" />
 <h2 id="bat-assault-point">Bat Assault Point<a class="headerlink" href="#bat-assault-point" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/bat-assault-point.png" /> <em>Active · Transformation</em></p>
-<p><img alt="Bat Assault Point" class="form-picture" src="../../forms/bat-assault-point.png" /></p>
+<p class="ability-kind"><em>Active · Transformation</em></p>
+<dl class="main-figures">
+<div><dt>Cooldown</dt> <dd>1 s</dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>The user grows two big bat wings on their back, they can fly and still use their hands and weapons.</p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>1 s</td>
-</tr>
-<tr>
-<td>Hold</td>
-<td>∞ s</td>
-</tr>
-</tbody>
-</table>
+
 <div class="awk-n">
 <p><strong>Stats while active</strong></p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Max Health</td>
-<td>x1.2</td>
-</tr>
-<tr>
-<td>Toughness</td>
-<td>+2</td>
-</tr>
-<tr>
-<td>Fall Resistance</td>
-<td>+500</td>
-</tr>
-<tr>
-<td>Attack Speed</td>
-<td>+0.2</td>
-</tr>
-<tr>
-<td>Armor</td>
-<td>+5</td>
-</tr>
-<tr>
-<td>Jump Height</td>
-<td>+1.5</td>
-</tr>
-<tr>
-<td>Punch Damage</td>
-<td>+6</td>
-</tr>
-<tr>
-<td>Speed</td>
-<td>+0.14</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Max Health</dt> <dd>x1.2</dd></div>
+<div><dt>Toughness</dt> <dd>+2</dd></div>
+<div><dt>Fall Resistance</dt> <dd>+500</dd></div>
+<div><dt>Attack Speed</dt> <dd>+0.2</dd></div>
+<div><dt>Armor</dt> <dd>+5</dd></div>
+<div><dt>Jump Height</dt> <dd>+1.5</dd></div>
+<div><dt>Punch Damage</dt> <dd>+6</dd></div>
+<div><dt>Speed</dt> <dd>+0.14</dd></div>
+</dl>
 </div>
 <div class="awk-a">
 <p><strong>Stats while active</strong></p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Max Health</td>
-<td><span class="awk-v">x1.32</span></td>
-</tr>
-<tr>
-<td>Toughness</td>
-<td><span class="awk-v">+4</span></td>
-</tr>
-<tr>
-<td>Fall Resistance</td>
-<td>+500</td>
-</tr>
-<tr>
-<td>Attack Speed</td>
-<td>+0.2</td>
-</tr>
-<tr>
-<td>Armor</td>
-<td><span class="awk-v">+9</span></td>
-</tr>
-<tr>
-<td>Jump Height</td>
-<td>+1.5</td>
-</tr>
-<tr>
-<td>Punch Damage</td>
-<td><span class="awk-v">+9</span></td>
-</tr>
-<tr>
-<td>Speed</td>
-<td>+0.14</td>
-</tr>
-<tr>
-<td>Regen Rate</td>
-<td><span class="awk-v">+0.5</span></td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Max Health</dt> <dd><span class="awk-v">x1.32</span></dd></div>
+<div><dt>Toughness</dt> <dd><span class="awk-v">+4</span></dd></div>
+<div><dt>Fall Resistance</dt> <dd>+500</dd></div>
+<div><dt>Attack Speed</dt> <dd>+0.2</dd></div>
+<div><dt>Armor</dt> <dd><span class="awk-v">+9</span></dd></div>
+<div><dt>Jump Height</dt> <dd>+1.5</dd></div>
+<div><dt>Punch Damage</dt> <dd><span class="awk-v">+9</span></dd></div>
+<div><dt>Speed</dt> <dd>+0.14</dd></div>
+<div><dt>Regen Rate</dt> <dd><span class="awk-v">+0.5</span></dd></div>
+</dl>
 </div>
+</div>
+<div class="ability-media">
+<figure><img alt="Bat Assault Point" loading="lazy" src="../../animations/bat-assault-point-900.webp" /></figure>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/bat-fly-point.png" />
 <h2 id="bat-fly-point">Bat Fly Point<a class="headerlink" href="#bat-fly-point" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/bat-fly-point.png" /> <em>Active · Transformation</em></p>
-<p><img alt="Bat Fly Point" class="form-picture" src="../../forms/bat-fly-point.png" /></p>
+<p class="ability-kind"><em>Active · Transformation</em></p>
+<dl class="main-figures">
+<div><dt>Cooldown</dt> <dd>1 s</dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>Transforms the user into a bat, quick and nimble in the air</p>
 <ul>
 <li>The bat is drawn after Minecraft's new bat (the 1.20.3 look), in the colours of Stussy's wings: about 2.6 blocks of wingspan at size 1.</li>
 </ul>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>1 s</td>
-</tr>
-<tr>
-<td>Hold</td>
-<td>∞ s</td>
-</tr>
-</tbody>
-</table>
+
 <div class="awk-n">
 <p><strong>Stats while active</strong></p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Max Health</td>
-<td>x1.1</td>
-</tr>
-<tr>
-<td>Toughness</td>
-<td>+1</td>
-</tr>
-<tr>
-<td>Fall Resistance</td>
-<td>+500</td>
-</tr>
-<tr>
-<td>Attack Speed</td>
-<td>+0.3</td>
-</tr>
-<tr>
-<td>Armor</td>
-<td>+2</td>
-</tr>
-<tr>
-<td>Jump Height</td>
-<td>+1</td>
-</tr>
-<tr>
-<td>Punch Damage</td>
-<td>+4</td>
-</tr>
-<tr>
-<td>Speed</td>
-<td>+0.28</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Max Health</dt> <dd>x1.1</dd></div>
+<div><dt>Toughness</dt> <dd>+1</dd></div>
+<div><dt>Fall Resistance</dt> <dd>+500</dd></div>
+<div><dt>Attack Speed</dt> <dd>+0.3</dd></div>
+<div><dt>Armor</dt> <dd>+2</dd></div>
+<div><dt>Jump Height</dt> <dd>+1</dd></div>
+<div><dt>Punch Damage</dt> <dd>+4</dd></div>
+<div><dt>Speed</dt> <dd>+0.28</dd></div>
+</dl>
 </div>
 <div class="awk-a">
 <p><strong>Stats while active</strong></p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Max Health</td>
-<td><span class="awk-v">x1.15</span></td>
-</tr>
-<tr>
-<td>Toughness</td>
-<td><span class="awk-v">+3</span></td>
-</tr>
-<tr>
-<td>Fall Resistance</td>
-<td>+500</td>
-</tr>
-<tr>
-<td>Attack Speed</td>
-<td>+0.3</td>
-</tr>
-<tr>
-<td>Armor</td>
-<td><span class="awk-v">+6</span></td>
-</tr>
-<tr>
-<td>Jump Height</td>
-<td>+1</td>
-</tr>
-<tr>
-<td>Punch Damage</td>
-<td><span class="awk-v">+6</span></td>
-</tr>
-<tr>
-<td>Speed</td>
-<td>+0.28</td>
-</tr>
-<tr>
-<td>Regen Rate</td>
-<td><span class="awk-v">+0.5</span></td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Max Health</dt> <dd><span class="awk-v">x1.15</span></dd></div>
+<div><dt>Toughness</dt> <dd><span class="awk-v">+3</span></dd></div>
+<div><dt>Fall Resistance</dt> <dd>+500</dd></div>
+<div><dt>Attack Speed</dt> <dd>+0.3</dd></div>
+<div><dt>Armor</dt> <dd><span class="awk-v">+6</span></dd></div>
+<div><dt>Jump Height</dt> <dd>+1</dd></div>
+<div><dt>Punch Damage</dt> <dd><span class="awk-v">+6</span></dd></div>
+<div><dt>Speed</dt> <dd>+0.28</dd></div>
+<div><dt>Regen Rate</dt> <dd><span class="awk-v">+0.5</span></dd></div>
+</dl>
 </div>
+</div>
+<div class="ability-media">
+<figure><img alt="Bat Fly Point" loading="lazy" src="../../animations/bat-fly-point-900.webp" /></figure>
+</div>
+</div>
+</div>
+<div class="ability">
+
 <h2 id="bat-flight">Bat Flight<a class="headerlink" href="#bat-flight" title="Permanent link">&para;</a></h2>
-<p><em>Passive</em></p>
+<p class="ability-kind"><em>Passive</em></p>
+
+<div class="ability-body">
+<div class="ability-text">
 <div class="admonition info">
 <p class="admonition-title">Hidden ability</p>
 <p>It does not appear in the ability menu.</p>
 </div>
 <p>Requires Bat Assault Point or Bat Fly Point to be active.</p>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/sleep-bite.png" />
 <h2 id="sleep-bite">Sleep Bite<a class="headerlink" href="#sleep-bite" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/sleep-bite.png" /> <em>Active</em></p>
+<p class="ability-kind"><em>Active</em></p>
+<dl class="main-figures awk-n">
+<div><dt>Cooldown</dt> <dd>16 s</dd></div>
+<div><dt>Damage</dt> <dd>8</dd></div>
+<div><dt>Range</dt> <dd>2.5 blocks (line)</dd></div>
+</dl>
+<dl class="main-figures awk-a">
+<div><dt>Cooldown</dt> <dd>16 s</dd></div>
+<div><dt>Damage</dt> <dd><span class="awk-v">8 (+4)</span></dd></div>
+<div><dt>Range</dt> <dd>2.5 blocks (line)</dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>Applies <img alt="" class="effect-mini" src="../../effect-icons/asleep.png" /><a href="../../effects/#effect-asleep">Asleep</a>, <img alt="" class="effect-mini" src="../../effect-icons/memories-taken.png" /><a href="../../effects/#effect-memories-taken">Memories Taken</a>, <img alt="" class="effect-mini" src="../../effect-icons/nemu-memories.png" /><a href="../../effects/#effect-nemu-memories">Nemu Memories</a></p>
 <p>The user grabs the enemy in front of them and bites to suck their blood, both stay still while they drink, then the enemy falls asleep. A hit wakes them up. Players and bosses dont sleep but they are slowed and dizzy. A strong hit on the user breaks the grab, and a body more than twice their size is bitten but not held</p>
 <div class="awk-n">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage type</td>
-<td>Fist, Physical</td>
-</tr>
-<tr>
-<td>Haki</td>
-<td>Hardening</td>
-</tr>
-<tr>
-<td>Cooldown</td>
-<td>16 s</td>
-</tr>
-<tr>
-<td>Damage</td>
-<td>8</td>
-</tr>
-<tr>
-<td>Range</td>
-<td>2.5 blocks (line)</td>
-</tr>
-<tr>
-<td>Sleep</td>
-<td>6 s</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Damage type</dt> <dd>Fist, Physical</dd></div>
+<div><dt>Haki</dt> <dd>Hardening</dd></div>
+<div><dt>Sleep</dt> <dd>6 s</dd></div>
+</dl>
 </div>
 <div class="awk-a">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage type</td>
-<td>Fist, Physical</td>
-</tr>
-<tr>
-<td>Haki</td>
-<td>Hardening</td>
-</tr>
-<tr>
-<td>Cooldown</td>
-<td>16 s</td>
-</tr>
-<tr>
-<td>Damage</td>
-<td><span class="awk-v">8 (+4)</span></td>
-</tr>
-<tr>
-<td>Range</td>
-<td>2.5 blocks (line)</td>
-</tr>
-<tr>
-<td>Sleep</td>
-<td>6 s</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Damage type</dt> <dd>Fist, Physical</dd></div>
+<div><dt>Haki</dt> <dd>Hardening</dd></div>
+<div><dt>Sleep</dt> <dd>6 s</dd></div>
+</dl>
 </div>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/thermal-vision.png" />
 <h2 id="thermal-vision">Thermal Vision<a class="headerlink" href="#thermal-vision" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/thermal-vision.png" /> <em>Active</em></p>
+<p class="ability-kind"><em>Active</em></p>
+<dl class="main-figures">
+<div><dt>Cooldown</dt> <dd>40 s</dd></div>
+<div><dt>Range</dt> <dd>32 blocks (area)</dd></div>
+<div><dt>Duration</dt> <dd>20 s</dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>The user sees the heat of the blood, all the living beings around are shown through walls. Undead are cold and cant be seen</p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>40 s</td>
-</tr>
-<tr>
-<td>Range</td>
-<td>32 blocks (area)</td>
-</tr>
-<tr>
-<td>Duration</td>
-<td>20 s</td>
-</tr>
-</tbody>
-</table>
+
+</div>
+<div class="ability-media">
+<figure><img alt="Thermal Vision" loading="lazy" src="../../animations/thermal-vision-900.webp" /></figure>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/bat-dive.png" />
 <h2 id="bat-dive">Dive<a class="headerlink" href="#bat-dive" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/bat-dive.png" /> <em>Active</em></p>
+<p class="ability-kind"><em>Active</em></p>
+<dl class="main-figures awk-n">
+<div><dt>Cooldown</dt> <dd>10 s</dd></div>
+<div><dt>Damage</dt> <dd>18</dd></div>
+<div><dt>Range</dt> <dd>20 blocks (line)</dd></div>
+</dl>
+<dl class="main-figures awk-a">
+<div><dt>Cooldown</dt> <dd>10 s</dd></div>
+<div><dt>Damage</dt> <dd><span class="awk-v">18 (+9)</span></dd></div>
+<div><dt>Range</dt> <dd>20 blocks (line)</dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>While in the air, the user dives at the target claws first and throws it back.</p>
 <div class="awk-n">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage type</td>
-<td>Physical</td>
-</tr>
-<tr>
-<td>Haki</td>
-<td>Hardening</td>
-</tr>
-<tr>
-<td>Cooldown</td>
-<td>10 s</td>
-</tr>
-<tr>
-<td>Damage</td>
-<td>18</td>
-</tr>
-<tr>
-<td>Range</td>
-<td>20 blocks (line)</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Damage type</dt> <dd>Physical</dd></div>
+<div><dt>Haki</dt> <dd>Hardening</dd></div>
+</dl>
 </div>
 <div class="awk-a">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage type</td>
-<td>Physical</td>
-</tr>
-<tr>
-<td>Haki</td>
-<td>Hardening</td>
-</tr>
-<tr>
-<td>Cooldown</td>
-<td>10 s</td>
-</tr>
-<tr>
-<td>Damage</td>
-<td><span class="awk-v">18 (+9)</span></td>
-</tr>
-<tr>
-<td>Range</td>
-<td>20 blocks (line)</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Damage type</dt> <dd>Physical</dd></div>
+<div><dt>Haki</dt> <dd>Hardening</dd></div>
+</dl>
+</div>
+</div>
+</div>
 </div>
 
 
@@ -19309,6 +19060,8 @@
       <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../../../assets/javascripts/sortable.js"></script>
+      
+        <script src="../../../../assets/javascripts/still-animations.js"></script>
       
         <script src="../../../../assets/javascripts/model-viewer.js"></script>
       

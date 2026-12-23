@@ -55,6 +55,8 @@
     
       <link rel="stylesheet" href="../../../../assets/stylesheets/extra.css">
     
+      <link rel="stylesheet" href="../../../../assets/stylesheets/fruit-page.css">
+    
       <link rel="stylesheet" href="../../../../assets/stylesheets/model-viewer.css">
     
       <link rel="stylesheet" href="../../../../assets/stylesheets/home.css">
@@ -18897,35 +18899,21 @@
 
 
 
-<h1 id="wara-wara-no-mi">Wara Wara no Mi<a class="headerlink" href="#wara-wara-no-mi" title="Permanent link">&para;</a></h1>
-<p><img alt="" class="mod-icon" src="../../fruit-icons/wara-wara-no-mi.png" /></p>
+<h1 id="wara-wara-no-mi"><img alt="" class="fruit-sprite" src="../../fruit-icons/wara-wara-no-mi.png" />Wara Wara no Mi<a class="headerlink" href="#wara-wara-no-mi" title="Permanent link">&para;</a></h1>
+<div class="fruit-head">
+<div class="fruit-chips">
+<dl>
+<div><dt>Type</dt> <dd>Paramecia</dd></div>
+<div><dt>Box</dt> <dd><img alt="Golden box" class="box-icon" src="../../../../assets/mineminenomi/golden_box.png" title="Golden box: texture from Mine Mine no Mi" /> Golden</dd></div>
+</dl>
+<p data-search-exclude aria-hidden="true"><span>10 abilities</span></p>
+</div>
+<dl class="fruit-facts">
+<div><dt>Replaces</dt> <dd>the base mod's Wara Wara no Mi (<code>mineminenomi:wara_wara_no_mi</code>)</dd></div>
+<div><dt>Abilities</dt> <dd>10: 9 active, 1 passive, of which 1 unlocks once awakened</dd></div>
+</dl>
+</div>
 <nav class="ability-row" aria-label="Abilities" data-search-exclude><a href="#straw-man"><img alt="" src="../../abilities/straw-man.png">Straw Man</a><a href="#warabide-sword"><img alt="" src="../../abilities/warabide-sword.png">Warabide Sword</a><a href="#life-minus"><img alt="" src="../../abilities/life-minus.png">Life Minus</a><a href="#warabideto"><img alt="" src="../../abilities/warabideto.png">Warabide-to</a><a href="#goma-no-so"><img alt="" src="../../abilities/goma-no-so.png">Goma no So</a><a href="#straw-man-giant"><img alt="" src="../../abilities/straw-man-giant.png">Straw Man Giant</a><a href="#straw-man-card"><img alt="" src="../../abilities/straw-man-card.png">Straw Man Card</a><a href="#straw-bind"><img alt="" src="../../abilities/straw-bind.png">Straw Bind</a><a href="#straw-spikes"><img alt="" src="../../abilities/straw-spikes.png">Straw Spikes</a><a class="awk-toc" href="#life-harvest"><img alt="" src="../../abilities/life-harvest.png">Life Harvest</a></nav>
-<table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Type</strong></td>
-<td>Paramecia</td>
-</tr>
-<tr>
-<td><strong>Box</strong></td>
-<td><img alt="Golden box" class="box-icon" src="../../../../assets/mineminenomi/golden_box.png" title="Golden box: texture from Mine Mine no Mi" /> Golden</td>
-</tr>
-<tr>
-<td><strong>Replaces</strong></td>
-<td>the base mod's Wara Wara no Mi (<code>mineminenomi:wara_wara_no_mi</code>)</td>
-</tr>
-<tr>
-<td><strong>Abilities</strong></td>
-<td>10: 9 active, 1 passive, of which 1 unlocks once awakened</td>
-</tr>
-</tbody>
-</table>
 <p>The straw fruit of Basil Hawkins. Its user keeps a stock of <strong>borrowed lives</strong>: Straw Man takes a body's life as a straw doll, and with Life Minus every blow the user takes goes to one of those bodies instead. Around that stock the kit gives the straw sword and its whip, the giant scarecrow form Goma no So and its Straw Spikes, the floating Straw Man Giant with its 22 tarot cards, Straw Bind, and once awakened, Life Harvest.</p>
 <p>Straw fears fire: in Goma no So the user takes more fire damage, the giant burns, and a straw bind comes undone in fire, unless Armament Haki says otherwise (see <a href="#haki">Haki</a> and <a href="#fire">Fire</a>).</p>
 <p>Found in the base mod's <strong>golden Devil Fruit box</strong>, in place of the original. Eat it and its abilities appear in the ability menu, grouped under the fruit.</p>
@@ -18934,8 +18922,20 @@
 <p>The values are those of the ability in game, with the default settings, for a user of a man's size: every ability follows its user's size, so a bigger body reaches farther and hits harder. Damage is given in health points (2 are one heart), as the ability screen shows it.
 <strong>Awakened</strong> shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): its awakening techniques, and in gold the values the awakening changes. A damage written <code>18 (+9)</code> deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5, on every technique of the fruit but its awakening techniques).</p>
 </details>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/straw-man.png" />
 <h2 id="straw-man">Straw Man<a class="headerlink" href="#straw-man" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/straw-man.png" /> <em>Active · Punch</em></p>
+<p class="ability-kind"><em>Active · Punch</em></p>
+<dl class="main-figures awk-n">
+<div><dt>Cooldown</dt> <dd>20 s</dd></div>
+<div><dt>Damage</dt> <dd>0.8</dd></div>
+</dl>
+<dl class="main-figures awk-a">
+<div><dt>Cooldown</dt> <dd><span class="awk-v">14 s</span></dd></div>
+<div><dt>Damage</dt> <dd><span class="awk-v">0.8 (+0.4)</span></dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>Press to ready the fist, then strike a body with an empty hand: the punch takes that body's life as a <strong>straw doll</strong>. It works when one of these is true:</p>
 <ul>
 <li>the user's Doriki is above the target's;</li>
@@ -18943,44 +18943,10 @@
 <li>the target is a player of the user's own crew (taken with no other condition).</li>
 </ul>
 <div class="awk-n">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>20 s</td>
-</tr>
-<tr>
-<td>Damage</td>
-<td>0.8</td>
-</tr>
-</tbody>
-</table>
+
 </div>
 <div class="awk-a">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td><span class="awk-v">14 s</span></td>
-</tr>
-<tr>
-<td>Damage</td>
-<td><span class="awk-v">0.8 (+0.4)</span></td>
-</tr>
-</tbody>
-</table>
+
 </div>
 <ul>
 <li><strong>Refused</strong>: the cooldown is only <strong>3 s</strong>. The user is told why: "This body's life is already held", "Your stock of lives is full", "Their Doriki is not under yours, and they are not weakened", or "Cannot be taken" (the user himself, a body with no stats, or a player struck by an NPC).</li>
@@ -19001,80 +18967,53 @@
 <li>An offline victim whose doll is used up gets his life back at his next login.</li>
 <li>The base mod's straw dolls become this mod's, with the same victim, stored health, dye and name. Ope Ope no Mi's Mes treats this doll as the base mod's.</li>
 </ul>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/warabide-sword.png" />
 <h2 id="warabide-sword">Warabide Sword<a class="headerlink" href="#warabide-sword" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/warabide-sword.png" /> <em>Active · Weapon</em></p>
+<p class="ability-kind"><em>Active · Weapon</em></p>
+<dl class="main-figures awk-n">
+<div><dt>Damage</dt> <dd>8</dd></div>
+</dl>
+<dl class="main-figures awk-a">
+<div><dt>Damage</dt> <dd><span class="awk-v">10</span></dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>Press: a sword of straw wound over a real blade comes to the user's hand. Press again to put it away; the sword is gone as soon as the ability ends.</p>
 <div class="awk-n">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage</td>
-<td>8</td>
-</tr>
-</tbody>
-</table>
+
 </div>
 <div class="awk-a">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage</td>
-<td><span class="awk-v">10</span></td>
-</tr>
-</tbody>
-</table>
+
 </div>
 <ul>
 <li>The sword's blows are melee blows of a weapon: AkumaLib's awakened x1.5 does not apply to them; the awakened fruit gives the +2 above instead.</li>
 <li><strong>Hardened</strong> <img alt="" class="fruit-icon" src="../../abilities/warabide-sword-haki.png" title="Hardened icon" />: with Armament Haki on, the blade turns black, ignores <strong>a quarter of the armour</strong> and touches a Logia. The ability's icon turns black too.</li>
 <li>The base mod's own Warabide Sword item disappears from a converted player's inventory: this one comes out at the press.</li>
 </ul>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/life-minus.png" />
 <h2 id="life-minus">Life Minus<a class="headerlink" href="#life-minus" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/life-minus.png" /> <em>Passive</em></p>
+<p class="ability-kind"><em>Passive</em></p>
+
+<div class="ability-body">
+<div class="ability-text">
 <p>Every blow the user takes goes <strong>whole</strong> to one of his lives, drawn at random: the body bound to it takes the blow in his place, with its own armour, wherever it is in a loaded world. The user takes nothing.</p>
 <div class="awk-n">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Lives</td>
-<td>10</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Lives</dt> <dd>10</dd></div>
+</dl>
 </div>
 <div class="awk-a">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Lives</td>
-<td><span class="awk-v">12</span></td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Lives</dt> <dd><span class="awk-v">12</span></dd></div>
+</dl>
 </div>
 <ul>
 <li><strong>What is sent</strong>: the blow as it lands on the user after his invulnerability frames but before his armour, potions and enchantments. The victim's own armour then lowers it.</li>
@@ -19085,62 +19024,31 @@
 <li><strong>The gauge</strong>: the lives held show as "held/most" beside the passive, red at 1 life or less. The tarot card drawn last shows under it.</li>
 <li>A victim killed by a sent blow "took a blow meant for a straw man", says the death message.</li>
 </ul>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/warabideto.png" />
 <h2 id="warabideto">Warabide-to<a class="headerlink" href="#warabideto" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/warabideto.png" /> <em>Active · Line</em></p>
+<p class="ability-kind"><em>Active · Line</em></p>
+<dl class="main-figures">
+<div><dt>Cooldown</dt> <dd>8 s</dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>Press: the straw of the blade unwinds into a whip that lashes along the user's look, at once (no wind-up), and strikes <strong>every body on the line</strong>. The first wall stops it. It works with the sword in hand or not.</p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>8 s</td>
-</tr>
-</tbody>
-</table>
+
 <div class="awk-n">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage</td>
-<td>12</td>
-</tr>
-<tr>
-<td>Range</td>
-<td>10 blocks (line)</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Damage</dt> <dd>12</dd></div>
+<div><dt>Range</dt> <dd>10 blocks (line)</dd></div>
+</dl>
 </div>
 <div class="awk-a">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage</td>
-<td><span class="awk-v">12 (+6)</span></td>
-</tr>
-<tr>
-<td>Range</td>
-<td><span class="awk-v">14 blocks (line)</span></td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Damage</dt> <dd><span class="awk-v">12 (+6)</span></dd></div>
+<div><dt>Range</dt> <dd><span class="awk-v">14 blocks (line)</span></dd></div>
+</dl>
 </div>
 <ul>
 <li>The line meets a body up to about 0.6 block past its edge.</li>
@@ -19148,102 +19056,42 @@
 <li><strong>Hardened</strong> <img alt="" class="fruit-icon" src="../../abilities/warabideto-haki.png" title="Hardened icon" />: with Armament Haki on, the whip turns black, ignores <strong>a quarter of the armour</strong> and touches a Logia.</li>
 <li>Slash and physical damage.</li>
 </ul>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/goma-no-so.png" />
 <h2 id="goma-no-so">Goma no So<a class="headerlink" href="#goma-no-so" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/goma-no-so.png" /> <em>Active · Form</em></p>
+<p class="ability-kind"><em>Active · Form</em></p>
+
+<div class="ability-body">
+<div class="ability-text">
 <p>Press: after a 1-second cast, straw wraps the user into a <strong>giant scarecrow</strong> with long metal nails for claws: his own body grown, straw on his skin and straw shedding round him. Press again to end it early.</p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>40 s, less when ended early</td>
-</tr>
-<tr>
-<td>Charge</td>
-<td>1 s</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Cooldown</dt> <dd>40 s, less when ended early</dd></div>
+<div><dt>Charge</dt> <dd>1 s</dd></div>
+</dl>
 <div class="awk-n">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Hold</td>
-<td>30 s</td>
-</tr>
-<tr>
-<td>Size</td>
-<td>x2.5</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Hold</dt> <dd>30 s</dd></div>
+<div><dt>Size</dt> <dd>x2.5</dd></div>
+</dl>
 </div>
 <div class="awk-a">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Hold</td>
-<td><span class="awk-v">45 s</span></td>
-</tr>
-<tr>
-<td>Size</td>
-<td><span class="awk-v">x3</span></td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Hold</dt> <dd><span class="awk-v">45 s</span></dd></div>
+<div><dt>Size</dt> <dd><span class="awk-v">x3</span></dd></div>
+</dl>
 </div>
 <p><strong>Stats while active</strong></p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Punch Damage</td>
-<td>+10 (the nail claws)</td>
-</tr>
-<tr>
-<td>Reach</td>
-<td>+1.75 blocks</td>
-</tr>
-<tr>
-<td>Speed</td>
-<td>x0.85</td>
-</tr>
-<tr>
-<td>Straw Bind's hold</td>
-<td>x1.5</td>
-</tr>
-<tr>
-<td>Straw Bind's bodies</td>
-<td>+1</td>
-</tr>
-<tr>
-<td>Fire damage taken</td>
-<td>x1.5</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Punch Damage</dt> <dd>+10 (the nail claws)</dd></div>
+<div><dt>Reach</dt> <dd>+1.75 blocks</dd></div>
+<div><dt>Speed</dt> <dd>x0.85</dd></div>
+<div><dt>Straw Bind's hold</dt> <dd>x1.5</dd></div>
+<div><dt>Straw Bind's bodies</dt> <dd>+1</dd></div>
+<div><dt>Fire damage taken</dt> <dd>x1.5</dd></div>
+</dl>
 <ul>
 <li><strong>The size</strong>: the form raises the user's size, so his health and his blows grow with the bigger body by AkumaLib's size rules. His reach grows only by the 1.75 blocks above, whatever the size would give.</li>
 <li><strong>No damage cut</strong>: the dolls keep him alive.</li>
@@ -19252,70 +19100,33 @@
 <li><strong>Fire</strong>: fire hurts him half again as much in this form, unless his whole body is hardened or The Sun shines (see <a href="#fire">Fire</a>).</li>
 <li><a href="#straw-spikes">Straw Spikes</a> work only in this form, and <a href="#straw-bind">Straw Bind</a> is stronger in it.</li>
 </ul>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/straw-man-giant.png" />
 <h2 id="straw-man-giant">Straw Man Giant<a class="headerlink" href="#straw-man-giant" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/straw-man-giant.png" /> <em>Active · Summon</em></p>
+<p class="ability-kind"><em>Active · Summon</em></p>
+
+<div class="ability-body">
+<div class="ability-text">
 <p>Press: a big straw man comes out of the user's sword (the sword need not be out), <strong>floats</strong> and fights for him. While it stands it is <strong>one of his lives</strong>. A <a href="#straw-man-card">tarot card</a> is drawn as it comes out. Press again to send it back: it falls into straw.</p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>90 s, less when sent back early</td>
-</tr>
-<tr>
-<td>Flies up to, above the ground</td>
-<td>5 blocks</td>
-</tr>
-<tr>
-<td>Its blows</td>
-<td>4.8</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Cooldown</dt> <dd>90 s, less when sent back early</dd></div>
+<div><dt>Flies up to, above the ground</dt> <dd>5 blocks</dd></div>
+<div><dt>Its blows</dt> <dd>4.8</dd></div>
+</dl>
 <div class="awk-n">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Stands</td>
-<td>60 s</td>
-</tr>
-<tr>
-<td>Its health</td>
-<td>60, up to 180 with the user's Doriki</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Stands</dt> <dd>60 s</dd></div>
+<div><dt>Its health</dt> <dd>60, up to 180 with the user's Doriki</dd></div>
+</dl>
 </div>
 <div class="awk-a">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Stands</td>
-<td><span class="awk-v">120 s</span></td>
-</tr>
-<tr>
-<td>Its health</td>
-<td><span class="awk-v">90, up to 270 with the user's Doriki</span></td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Stands</dt> <dd><span class="awk-v">120 s</span></dd></div>
+<div><dt>Its health</dt> <dd><span class="awk-v">90, up to 270 with the user's Doriki</span></dd></div>
+</dl>
 </div>
 <ul>
 <li><strong>Its blows</strong> take 4.8 health each (the tooltip writes them 12, on the base mod's scale). They are its own attacks: AkumaLib's awakened x1.5 does not apply to them. The Chariot and Judgement, dealt as the technique's own hits, get it.</li>
@@ -19328,23 +19139,20 @@
 <li>It leaves when its master leaves or dies, gives no loot, and does not survive a world reload (it falls apart).</li>
 <li>The first card drawn as it comes out is never The Tower.</li>
 </ul>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/straw-man-card.png" />
 <h2 id="straw-man-card">Straw Man Card<a class="headerlink" href="#straw-man-card" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/straw-man-card.png" /> <em>Active · Card</em></p>
+<p class="ability-kind"><em>Active · Card</em></p>
+<dl class="main-figures">
+<div><dt>Cooldown</dt> <dd>10 s</dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>Press while the user's Straw Man Giant stands: draws a <strong>tarot card</strong> on it, one of the 22 major arcana at random. Each card has its effect, <strong>not always in the user's favour</strong>. Greyed while no giant of his stands.</p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>10 s</td>
-</tr>
-</tbody>
-</table>
+
 <p>The card floats above the giant for 2 s and stays under Life Minus's gauge until the next draw. Three cards are against the user (IX, XII and XVIII). Every reach below grows with the user's size.</p>
 <table>
 <thead>
@@ -19448,78 +19256,36 @@
 <li>A Straw Man Giant called out by an NPC draws a card every 30 s while it fights.</li>
 <li>A Wara Wara user who ate the fruit before this ability existed gets it within seconds.</li>
 </ul>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/straw-bind.png" />
 <h2 id="straw-bind">Straw Bind<a class="headerlink" href="#straw-bind" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/straw-bind.png" /> <em>Active · Bind</em></p>
+<p class="ability-kind"><em>Active · Bind</em></p>
+<dl class="main-figures">
+<div><dt>Cooldown</dt> <dd>14 s</dd></div>
+<div><dt>Range</dt> <dd>8 blocks (line)</dd></div>
+<div><dt>Hold</dt> <dd>2 s</dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>Press: straw shoots at the enemy in sight and wraps him, at once (no wind-up): he can <strong>neither strike nor move</strong> for 2 seconds. Fire frees him.</p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>14 s</td>
-</tr>
-<tr>
-<td>Range</td>
-<td>8 blocks (line)</td>
-</tr>
-<tr>
-<td>Hold</td>
-<td>2 s</td>
-</tr>
-<tr>
-<td>In Goma no So, its hold</td>
-<td>x1.5</td>
-</tr>
-<tr>
-<td>In Goma no So, its bodies</td>
-<td>+1</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>In Goma no So, its hold</dt> <dd>x1.5</dd></div>
+<div><dt>In Goma no So, its bodies</dt> <dd>+1</dd></div>
+</dl>
 <div class="awk-n">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage</td>
-<td>3.2</td>
-</tr>
-<tr>
-<td>Bodies</td>
-<td>1</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Damage</dt> <dd>3.2</dd></div>
+<div><dt>Bodies</dt> <dd>1</dd></div>
+</dl>
 </div>
 <div class="awk-a">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage</td>
-<td><span class="awk-v">3.2 (+1.6)</span></td>
-</tr>
-<tr>
-<td>Bodies</td>
-<td><span class="awk-v">2</span></td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Damage</dt> <dd><span class="awk-v">3.2 (+1.6)</span></dd></div>
+<div><dt>Bodies</dt> <dd><span class="awk-v">2</span></dd></div>
+</dl>
 </div>
 <ul>
 <li><strong>The bind</strong>: the base mod's Bind and a full stop of movement, for the hold.</li>
@@ -19529,103 +19295,62 @@
 <li><strong>In Goma no So</strong>: it holds half as long again (3 s; 4.5 s hardened) and takes one more body.</li>
 <li>No enemy in sight: "needs a target", and only a short cooldown.</li>
 </ul>
+</div>
+</div>
+</div>
+<div class="ability">
+<img alt="" class="ability-icon" src="../../abilities/straw-spikes.png" />
 <h2 id="straw-spikes">Straw Spikes<a class="headerlink" href="#straw-spikes" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/straw-spikes.png" /> <em>Active · Area</em></p>
+<p class="ability-kind"><em>Active · Area</em></p>
+<dl class="main-figures">
+<div><dt>Cooldown</dt> <dd>12 s</dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>Press, <strong>in Goma no So</strong> only: the user's straw bristles into spikes all round him, at once, and strikes every body near. A wall between him and a body stops its spike. Greyed outside the form.</p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>12 s</td>
-</tr>
-</tbody>
-</table>
+
 <div class="awk-n">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage</td>
-<td>14</td>
-</tr>
-<tr>
-<td>Range</td>
-<td>3 blocks (area)</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Damage</dt> <dd>14</dd></div>
+<div><dt>Range</dt> <dd>3 blocks (area)</dd></div>
+</dl>
 </div>
 <div class="awk-a">
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Damage</td>
-<td><span class="awk-v">14 (+7)</span></td>
-</tr>
-<tr>
-<td>Range</td>
-<td><span class="awk-v">5 blocks (area)</span></td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Damage</dt> <dd><span class="awk-v">14 (+7)</span></dd></div>
+<div><dt>Range</dt> <dd><span class="awk-v">5 blocks (area)</span></dd></div>
+</dl>
 </div>
 <ul>
 <li>The radius is taken from the edge of his body and grows with his size, so in Goma no So's big body it reaches much farther than 3 blocks from his centre.</li>
 <li>Physical damage, which Armament Haki hardens.</li>
 </ul>
-<div class="awk-only">
+</div>
+</div>
+</div>
+<div class="ability awk-only">
+<img alt="" class="ability-icon" src="../../abilities/life-harvest.png" />
 <h2 id="life-harvest">Life Harvest<a class="headerlink" href="#life-harvest" title="Permanent link">&para;</a></h2>
-<p><img alt="" class="ability-icon" src="../../abilities/life-harvest.png" /> <em>Active · Awakening</em></p>
+<p class="ability-kind"><em>Active · Awakening</em></p>
+<dl class="main-figures">
+<div><dt>Cooldown</dt> <dd>90 s</dd></div>
+<div><dt>Range</dt> <dd>12 blocks (area)</dd></div>
+</dl>
+<div class="ability-body">
+<div class="ability-text">
 <p>Awakened. Press: after a 2-second cast, straw bursts from the ground all round the user. <strong>Every body Straw Man could take becomes a doll at once</strong>, within his stock; the others are bound for 2 seconds. All take damage.</p>
-<table>
-<thead>
-<tr>
-<th>Stat</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cooldown</td>
-<td>90 s</td>
-</tr>
-<tr>
-<td>Charge</td>
-<td>2 s</td>
-</tr>
-<tr>
-<td>Damage</td>
-<td>4 (an awakening technique: no x1.5)</td>
-</tr>
-<tr>
-<td>Range</td>
-<td>12 blocks (area)</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats">
+<div><dt>Charge</dt> <dd>2 s</dd></div>
+<div><dt>Damage</dt> <dd>4 (an awakening technique: no x1.5)</dd></div>
+</dl>
 <ul>
 <li><strong>A doll</strong>: a body that meets Straw Man's conditions (Doriki under the user's, under 30 % of its health, or a crew mate), while the stock has room.</li>
 <li><strong>Bound</strong>: every other body hit is bound 2 s, as by Straw Bind; fire frees them unless his Armament Haki is on.</li>
 <li>A cast cut short pays a share of the cooldown.</li>
 <li>Needs the awakened fruit. Played again by the giant through The Magician, the lives it takes go to the giant's master.</li>
 </ul>
+</div>
+</div>
 </div>
 <h2 id="haki">Haki<a class="headerlink" href="#haki" title="Permanent link">&para;</a></h2>
 <p>Armament and Observation Haki change the straw:</p>
@@ -19761,6 +19486,8 @@
       <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../../../assets/javascripts/sortable.js"></script>
+      
+        <script src="../../../../assets/javascripts/still-animations.js"></script>
       
         <script src="../../../../assets/javascripts/model-viewer.js"></script>
       
