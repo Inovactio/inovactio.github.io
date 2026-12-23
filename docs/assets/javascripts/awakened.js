@@ -55,7 +55,8 @@
       return b;
     });
     var title = document.querySelector(".md-content h1");
-    if (title) title.insertAdjacentElement("afterend", bar);
+    // outside the head of the page: it stays in sight while the page scrolls
+    if (title) (document.querySelector(".fruit-head") || title).insertAdjacentElement("afterend", bar);
 
     apply(load() || hiddenTarget(), buttons);
     // a link to an awakening technique opens the awakened page
