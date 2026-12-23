@@ -44,7 +44,7 @@
 }
 
 /* Keep a fruit's sprite and name, and a box icon and its name, on one line. */
-.md-typeset td:has(> img.fruit-icon),
+.md-typeset td:has(> img.fruit-icon:first-child):not(:has(> br)),
 .md-typeset td:has(> img.box-icon) {
   white-space: nowrap;
 }
@@ -117,8 +117,121 @@
   vertical-align: middle;
   margin-right: 0.3em;
 }
-.md-typeset .sortable-table td:first-child {
-  white-space: nowrap;
+
+/* Wide tables (hooks/light_pages.py). On a computer, closer cells. */
+.md-typeset table[data-wide]:not([class]) :is(th, td) {
+  min-width: 0;
+  padding: 0.5em 0.6em;
+}
+.md-typeset .sortable-table table[data-wide]:not([class]) {
+  font-size: 0.6rem;
+}
+.md-typeset .sortable-table table[data-wide]:not([class]) :is(th, td) {
+  min-width: 4em;
+  padding: 0.35em 0.5em;
+}
+.md-typeset .sortable-table table[data-wide]:not([class]) :is(th, td):first-child { min-width: 15em; }
+
+/* A table read across keeps its first column in sight while it scrolls. */
+.md-typeset table[data-across] :is(th, td):first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--md-default-bg-color);
+}
+
+/* Several blocks or items in one cell, a line each. */
+@media screen and (min-width: 45em) {
+  .md-typeset td:has(> img.block-icon ~ br) { white-space: nowrap; }
+}
+
+/* The box that sorts the cards on a phone, where the headers are not shown (sortable.js). */
+.md-typeset .table-sort { display: none; }
+
+/* On a phone, a list is a card per row: the name first, then each figure under its column's name. */
+@media screen and (max-width: 44.984375em) {
+  .md-typeset .md-typeset__scrollwrap:has(table[data-cards]) { margin: 0.8rem 0; }
+  .md-typeset .md-typeset__table:has(> table[data-cards]) {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+  .md-typeset table[data-cards]:not([class]) {
+    display: block;
+    overflow: visible;
+    border: 0;
+    font-size: 0.7rem;
+  }
+  .md-typeset table[data-cards] thead { display: none; }
+  .md-typeset table[data-cards] tbody { display: block; }
+  .md-typeset table[data-cards] tr:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.1rem;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem 0.7rem;
+    border: 0.05rem solid var(--md-typeset-table-color);
+    border-radius: 0.2rem;
+  }
+  .md-typeset table[data-cards]:not([class]) td {
+    min-width: 0;
+    max-width: 100%;
+    padding: 0;
+    border: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .md-typeset table[data-cards]:not([class]) td:first-child {
+    flex: 0 0 100%;
+    font-weight: 700;
+  }
+  .md-typeset table[data-cards] td:empty { display: none; }
+  .md-typeset table[data-cards] td:not(:first-child)::before {
+    display: block;
+    color: var(--md-default-fg-color--light);
+    font-size: 0.6rem;
+    font-weight: 400;
+  }
+  .md-typeset table[data-cards] td:nth-child(2)::before { content: var(--h2, none); }
+  .md-typeset table[data-cards] td:nth-child(3)::before { content: var(--h3, none); }
+  .md-typeset table[data-cards] td:nth-child(4)::before { content: var(--h4, none); }
+  .md-typeset table[data-cards] td:nth-child(5)::before { content: var(--h5, none); }
+  .md-typeset table[data-cards] td:nth-child(6)::before { content: var(--h6, none); }
+  .md-typeset table[data-cards] td:nth-child(7)::before { content: var(--h7, none); }
+  .md-typeset table[data-cards] td:nth-child(8)::before { content: var(--h8, none); }
+  .md-typeset table[data-cards] td:nth-child(9)::before { content: var(--h9, none); }
+  /* The tables of every technique: closer cards, drawn when the reader comes near (up to a thousand rows). */
+  .md-typeset .sortable-table table[data-cards]:not([class]) tr:not([hidden]) {
+    gap: 0.1rem 0.8rem;
+    margin-bottom: 0.35rem;
+    padding: 0.35rem 0.6rem;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 4rem;
+  }
+  .md-typeset .sortable-table table[data-cards]:not([class]) :is(th, td) { min-width: 0; }
+  .md-typeset .sortable-table table[data-cards]:not([class]) td:not(:first-child)::before {
+    display: inline;
+    margin-right: 0.35em;
+  }
+  .md-typeset .sortable-table table[data-cards]:not([class]) td:is(:nth-child(2), :nth-child(3))::before { content: none; }
+  .md-typeset table[data-across]:not([class]) :is(th, td) {
+    min-width: 0;
+    padding: 0.5em;
+  }
+  .md-typeset td:has(> img.fruit-icon:first-child):not(:has(> br)) { white-space: normal; }
+  .md-typeset .table-sort {
+    display: block;
+    margin: 0.6rem 0;
+    font-size: 0.7rem;
+  }
+  .md-typeset .table-sort select {
+    padding: 0.3rem;
+    border: 1px solid var(--md-default-fg-color--lighter);
+    border-radius: 0.2rem;
+    background: var(--md-default-bg-color);
+    color: var(--md-default-fg-color);
+    font-size: 0.7rem;
+  }
 }
 
 /* Pictures of a mod's mobs (cut out of screenshots, or rendered from their models), side by side with a caption each. */

@@ -1,4 +1,6 @@
 ---
+hide:
+  - toc
 tags:
   - techniques
   - abilities
@@ -7,7 +9,7 @@ tags:
 
 # All techniques
 
-Every technique of the races and of the two taught arts, [Rokushiki](rokushiki.md) and [Fish-Man Karate](fishman-karate.md), in one table (the Wotan's are the giants', the Half Giant's the giants' first two): **click a column** to sort it, **type in the box** to keep only the rows that match. Values are those of each race's page (a cyborg's at the iron tier): damage is what the target really loses, for a body of size 1, except the Tontatta and the Lunarians, at their own size. A taught art's cost is a human's (Rokushiki) or a born fishman's (Fish-Man Karate); other bodies pay 1.5 times the points. A suit's techniques, listed in short on the Modified Humans page, have the values of their tooltip in game. A technique with an Alt mode shows each mode's value, separated by `/`.
+Every technique of the races and of the two taught arts, [Rokushiki](rokushiki.md) and [Fish-Man Karate](fishman-karate.md), in one table (the Wotan's are the giants', the Half Giant's the giants' first two): **click a column** to sort it (on a phone, choose it in **Sort by**), **type in the box** to keep only the rows that match. Values are those of each race's page (a cyborg's at the iron tier): damage is what the target really loses, for a body of size 1, except the Tontatta and the Lunarians, at their own size. A taught art's cost is a human's (Rokushiki) or a born fishman's (Fish-Man Karate); other bodies pay 1.5 times the points. A suit's techniques, listed in short on the Modified Humans page, have the values of their tooltip in game. A technique with an Alt mode shows each mode's value, separated by `/`.
 
 <input class="table-filter" type="search" placeholder="Filter by technique, race or type" aria-label="Filter the techniques">
 

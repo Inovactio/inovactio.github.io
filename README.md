@@ -30,4 +30,14 @@ Pull requests run `mkdocs build --strict`; merging to `main` deploys to the `gh-
 commit must not say `[skip ci]`, in its title or its body: GitHub then skips the deploy and the live site
 stays on the previous version.
 
+## Tables, pictures and search
+
+- `hooks/light_pages.py` gives every picture its size and loads it when the reader comes near, and turns a table of four
+  columns or more into cards on a phone. A table read across (a column per level, per tier) stays a table: name its first
+  column in `ACROSS` if the figures in the other names do not tell.
+- `hooks/search_words.json` holds the words players search for: the characters of each fruit, and the search tags of pages.
+- The search data loads when the reader comes to the search box (`overrides/main.html`).
+- Some generated pages carry hand additions that a new generation must keep: "Stats while active" on the InoFruits
+  fruits, the figures Awaken's tooltips leave out, and the whole "Failed SMILEs" page of Missing.
+
 © Inovactio. All Rights Reserved.
