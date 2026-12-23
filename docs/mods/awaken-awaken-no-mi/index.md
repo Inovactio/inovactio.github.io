@@ -20,7 +20,7 @@
 
 ## What it adds
 
-- **239 awakened abilities across 71 of the base mod's Devil Fruits** (see [Fruits](fruits/index.md)).
+- **213 awakened abilities across 71 of the base mod's Devil Fruits** (see [Fruits](fruits/index.md)).
 - **Awakened Zoan forms**: since 4.0.0, a Zoan fruit's own forms become their awakened selves once the fruit is awakened (smoke, stats ×1.5), and every technique works in them. The awakened human form of the Hito Hito no Mi, Gear Fifth, Gigant and Deka keep forms of their own.
 - **Domains**: area abilities that change the ground around the user, such as *Kenzan World*, *Smooth World* or *Sabaku no Okoku*.
 - **BakuMetal gear**: a BakuMetal Ingot and a full set of BakuMetal tools and armour, each with a crafting recipe.
@@ -80,7 +80,7 @@ Without `targets`, it applies to the player running it. It needs the command's p
 
 | Page | What you'll find |
 |---|---|
-| **[Fruits](fruits/index.md)** | the 70 awakened fruits, one page each, with every ability's description and values |
+| **[Fruits](fruits/index.md)** | the 71 awakened fruits, one page each, with every ability's description and values |
 | **[All abilities](all-abilities.md)** | every ability in one table you can sort and filter: cooldown, charge, hold, damage, range |
 | **[Status effects](effects.md)** | the effects the awakenings inflict or grant, and what applies each one |
 | **[Items](items.md)** | BakuMetal ingot, tools and armour, with their recipes, and Candy |

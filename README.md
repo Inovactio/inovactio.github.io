@@ -13,7 +13,11 @@ Minecraft mods, built with [MkDocs Material](https://squidfunk.github.io/mkdocs-
 
 ```
 docs/
-├── index.md       home page, one card per mod, grouped by theme
+├── index.md       home page: a search over every Devil Fruit, the first steps, one card per mod
+├── first-steps/   the four pages for players: install, get a fruit, awaken it, questions and problems.
+│                  The versions, the chests' odds and the options they give come from the base mod: check them
+│                  when Mine Mine no Mi or AkumaLib moves on
+├── assets/home/   the home page's pictures, reduced from the mods' own (keep them light: 560 x 260 at most for a card)
 ├── mods/<mod>/    player wiki, one folder per mod
 └── akumalib/      AkumaLib developer documentation
 ```
