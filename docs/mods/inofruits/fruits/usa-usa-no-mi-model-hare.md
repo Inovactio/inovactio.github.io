@@ -18,7 +18,7 @@ In 3D: drag to turn, pinch or click then scroll to zoom.
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Usa Usa Walk Point { #usa-usa-walk-point }
 
@@ -28,6 +28,17 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a hare, which focuses on speed and being small
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +1 |
+| Attack Speed | <span class="stat-malus">-0.1</span> |
+| Speed | +0.7 |
+| Jump Height | +3.5 |
+| Step Height | +1 |
+| Fall Resistance | +6 |
+
 ## Usa Usa Heavy Point { #usa-usa-heavy-point }
 
 ![](../abilities/usa-usa-heavy-point.png){ .ability-icon } *Active · Transformation*
@@ -35,6 +46,18 @@ Transforms the user into a hare, which focuses on speed and being small
 ![Usa Usa Heavy Point](../forms/usa-usa-heavy-point.png){ .form-picture }
 
 Transforms the user into a hare hybrid with long ears and hind legs, slower than the full hare.
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +2 |
+| Punch Damage | +4 |
+| Attack Speed | +0.1 |
+| Speed | +0.42 |
+| Jump Height | +2.4 |
+| Step Height | +0.8 |
+| Fall Resistance | +5 |
 
 ## Ushiro Geri { #ushiro-geri }
 

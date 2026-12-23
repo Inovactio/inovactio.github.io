@@ -18,7 +18,7 @@ In 3D: drag to turn, pinch or click then scroll to zoom.
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Kani Kani Guard Point { #kani-kani-guard-point }
 
@@ -28,6 +28,20 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a crab, which focuses on defense, can breathe underwater and walk on the sea floor.
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +5 |
+| Toughness | +2 |
+| Punch Damage | +3 |
+| Attack Speed | <span class="stat-malus">-0.2</span> |
+| Speed | <span class="stat-malus">-0.175</span> |
+| Jump Height | <span class="stat-malus">-0.6</span> |
+| Step Height | +0.4 |
+| Swim Speed | <span class="stat-malus">-0.5</span> |
+| Knockback Resistance | +0.5 |
+
 ## Kani Kani Heavy Point { #kani-kani-heavy-point }
 
 ![](../abilities/kani-kani-heavy-point.png){ .ability-icon } *Active · Transformation*
@@ -35,6 +49,19 @@ Transforms the user into a crab, which focuses on defense, can breathe underwate
 ![Kani Kani Heavy Point](../forms/kani-kani-heavy-point.png){ .form-picture }
 
 Grows a shell over the chest and a pincer on each arm, making the user hard to push and slow
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +9 |
+| Toughness | +3 |
+| Punch Damage | +6 |
+| Attack Speed | <span class="stat-malus">-0.35</span> |
+| Speed | <span class="stat-malus">-0.315</span> |
+| Jump Height | <span class="stat-malus">-0.4</span> |
+| Knockback Resistance | +1 |
+| Fall Resistance | +2 |
 
 ## Yokobashiri { #yokobashiri }
 

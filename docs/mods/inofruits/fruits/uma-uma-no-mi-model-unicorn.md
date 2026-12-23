@@ -18,7 +18,7 @@ In 3D: drag to turn, pinch or click then scroll to zoom.
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Uma Uma Walk Point { #uma-uma-walk-point }
 
@@ -28,6 +28,19 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a unicorn, which focuses on speed and can carry allies.
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | x1.25 |
+| Armor | +4 |
+| Toughness | +2 |
+| Speed | +0.49 |
+| Jump Height | +1.5 |
+| Step Height | +1 |
+| Knockback Resistance | +0.3 |
+| Fall Resistance | +500 |
+
 ## Uma Uma Heavy Point { #uma-uma-heavy-point }
 
 ![](../abilities/uma-uma-heavy-point.png){ .ability-icon } *Active · Transformation*
@@ -35,6 +48,19 @@ Transforms the user into a unicorn, which focuses on speed and can carry allies.
 ![Uma Uma Heavy Point](../forms/uma-uma-heavy-point.png){ .form-picture }
 
 Transforms the user into a unicorn hybrid, which focuses on strength and the horn.
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | x1.5 |
+| Armor | +8 |
+| Toughness | +4 |
+| Punch Damage | +10 |
+| Speed | +0.105 |
+| Step Height | +0.5 |
+| Knockback Resistance | +0.5 |
+| Fall Resistance | +500 |
 
 ## Horn Thrust { #horn-thrust }
 

@@ -9,13 +9,18 @@
 These abilities unlock once the fruit is **awakened**: see [Awakening](../index.md#getting-started).
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen. The figures a tooltip leaves out come from the mod itself.
 
 ## Dislocation Punch { #dislocation-punch }
 
 ![](../abilities/dislocation-punch.png){ .ability-icon } *Active · Punch*
 
 Applies ![](../effect-icons/dismember-arm.png){ .effect-mini .pixelated }[Dismember Arm](../effects.md#effect-dismember-arm), ![](../effect-icons/dismember-leg.png){ .effect-mini .pixelated }[Dismember Leg](../effects.md#effect-dismember-leg)
+
+| Stat | Value |
+|---|---|
+| Cooldown | 100 s |
+| Duration | 25 s |
 
 **Modes**
 

@@ -18,7 +18,7 @@ In 3D: drag to turn, pinch or click then scroll to zoom.
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Fugu Fugu Guard Point { #fugu-fugu-guard-point }
 
@@ -28,6 +28,20 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a pufferfish, which focuses on defense, good underwater but too round for most doors.
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +3 |
+| Toughness | +1 |
+| Punch Damage | +2 |
+| Attack Speed | <span class="stat-malus">-0.25</span> |
+| Speed | <span class="stat-malus">-0.21</span> |
+| Jump Height | <span class="stat-malus">-0.45</span> |
+| Step Height | +0.3 |
+| Swim Speed | +0.35 |
+| Knockback Resistance | +0.3 |
+
 ## Fugu Fugu Heavy Point { #fugu-fugu-heavy-point }
 
 ![](../abilities/fugu-fugu-heavy-point.png){ .ability-icon } *Active · Transformation*
@@ -35,6 +49,20 @@ Transforms the user into a pufferfish, which focuses on defense, good underwater
 ![Fugu Fugu Heavy Point](../forms/fugu-fugu-heavy-point.png){ .form-picture }
 
 Covers the user's chest, arms and legs in spiky pufferfish skin
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +6 |
+| Toughness | +2 |
+| Punch Damage | +4 |
+| Attack Speed | <span class="stat-malus">-0.15</span> |
+| Speed | <span class="stat-malus">-0.245</span> |
+| Jump Height | <span class="stat-malus">-0.35</span> |
+| Swim Speed | <span class="stat-malus">-0.2</span> |
+| Knockback Resistance | +0.55 |
+| Fall Resistance | +2 |
 
 ## Bocho { #bocho }
 

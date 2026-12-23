@@ -10,7 +10,7 @@
 These abilities unlock once the fruit is **awakened**: see [Awakening](../index.md#getting-started).
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen. The figures a tooltip leaves out come from the mod itself.
 
 ## Smooth World { #smooth-world }
 
@@ -35,6 +35,11 @@ Enemies inside can't jump, hit half as hard and fly further when hit, and slidin
 ![](../abilities/slick-disarm.png){ .ability-icon } *Active · Punch*
 
 Punches the target with slippery fists, making them drop whatever they hold in both hands
+
+| Stat | Value |
+|---|---|
+| Cooldown | 15 s |
+| Damage | 75 |
 
 ## Frictionless { #frictionless }
 

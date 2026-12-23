@@ -17,7 +17,7 @@ In 3D: drag to turn, pinch or click then scroll to zoom.
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Kero Kero Walk Point { #kero-kero-walk-point }
 
@@ -27,6 +27,17 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Transforms the user into a frog, which focuses on jumping and staying low
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +1 |
+| Attack Speed | <span class="stat-malus">-0.1</span> |
+| Speed | <span class="stat-malus">x0.2</span> |
+| Jump Height | +4 |
+| Step Height | +1 |
+| Fall Resistance | +8 |
+
 ## Kero Kero Heavy Point { #kero-kero-heavy-point }
 
 ![](../abilities/kero-kero-heavy-point.png){ .ability-icon } *Active · Transformation*
@@ -34,6 +45,16 @@ Transforms the user into a frog, which focuses on jumping and staying low
 ![Kero Kero Heavy Point](../forms/kero-kero-heavy-point.png){ .form-picture }
 
 Transforms the user into a frog hybrid with human hands, a frog head and frog legs.
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Punch Damage | +3 |
+| Speed | +0.014 |
+| Jump Height | +1.6 |
+| Step Height | +0.6 |
+| Fall Resistance | +5 |
 
 ## Shita { #shita }
 

@@ -20,7 +20,7 @@ In 3D: drag to turn, pinch or click then scroll to zoom.
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Suji Suji Upper Point { #suji-suji-upper-point }
 
@@ -30,6 +30,17 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Muscle fibers grow over the chest and arms, hitting extremely hard but very slowly
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +4 |
+| Toughness | +1.5 |
+| Punch Damage | +12 |
+| Attack Speed | <span class="stat-malus">-0.55</span> |
+| Speed | <span class="stat-malus">-0.105</span> |
+| Knockback Resistance | +0.4 |
+
 ## Suji Suji Lower Point { #suji-suji-lower-point }
 
 ![](../abilities/suji-suji-lower-point.png){ .ability-icon } *Active · Transformation*
@@ -38,6 +49,15 @@ Muscle fibers grow over the chest and arms, hitting extremely hard but very slow
 
 Muscle fibers grow over the legs, making the user run faster and jump higher without hitting harder.
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +1 |
+| Speed | +0.63 |
+| Jump Height | +3 |
+| Fall Resistance | +3 |
+
 ## Suji Suji Full Point { #suji-suji-full-point }
 
 ![](../abilities/suji-suji-full-point.png){ .ability-icon } *Active · Transformation*
@@ -45,6 +65,19 @@ Muscle fibers grow over the legs, making the user run faster and jump higher wit
 ![Suji Suji Full Point](../forms/suji-suji-full-point.png){ .form-picture }
 
 Muscle fibers grow over the whole body, hitting harder and moving faster but less than the other two forms
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +3 |
+| Toughness | +1 |
+| Punch Damage | +7 |
+| Attack Speed | <span class="stat-malus">-0.3</span> |
+| Speed | +0.315 |
+| Jump Height | +1.6 |
+| Knockback Resistance | +0.25 |
+| Fall Resistance | +1.5 |
 
 ## Hasai { #hasai }
 

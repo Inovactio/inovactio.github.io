@@ -19,3 +19,30 @@
     <meta name="theme-color" content="#7e56c2">
   {% endif %}
 {% endblock %}
+
+{#- The search data (1.2 MB) waits for the reader to come to the search box: Material asks for it on every first
+    visit. A page opened from a search result (?h=) or with a search (?q=) loads it at once. -#}
+{% block config %}
+  {{ super() }}
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open, send = XMLHttpRequest.prototype.send, waiting = [];
+      var wanted = /[?&][hq]=/.test(location.search), events = ["pointerover", "pointerdown", "focusin"];
+      function want(event) {
+        if (!(event.target.closest && event.target.closest(".md-search, [for=__search]"))) return;
+        wanted = true;
+        events.forEach(function (name) { document.removeEventListener(name, want, true); });
+        waiting.splice(0).forEach(function (request) { send.call(request); });
+      }
+      XMLHttpRequest.prototype.open = function (method, url) {
+        this.searchData = /search_index\.json$/.test(url);
+        return open.apply(this, arguments);
+      };
+      XMLHttpRequest.prototype.send = function () {
+        if (this.searchData && !wanted) waiting.push(this);
+        else send.apply(this, arguments);
+      };
+      events.forEach(function (name) { document.addEventListener(name, want, true); });
+    })();
+  </script>
+{% endblock %}

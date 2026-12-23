@@ -45,6 +45,10 @@ plugins:
       separator: '[\s\-,:;!=\[\]()"/]+|\.(?!\d)'
 
 hooks:
+  # The words players search for: characters on their fruits, everyday words on the pages that answer them.
+  - hooks/search_words.py
+  # Pictures loaded when needed, and wide tables that fit a phone. Runs last, whatever its place here.
+  - hooks/light_pages.py
   # Search ranking: the mod wikis before the developer pages, the changelogs last.
   - hooks/search_boost.py
   # A shared link's title, description and image, used by overrides/main.html.
@@ -378,6 +382,7 @@ nav:
               - "Ushi Ushi no Mi, Model: Alpaca": mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-alpaca.md
               - "Ushi Ushi no Mi, Model: Bull": mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-bull.md
               - "Yutai Yutai no Mi, Model: Koala": mods/missing-missing-no-mi/fruits/yutai-yutai-no-mi-model-koala.md
+      - Failed SMILEs: mods/missing-missing-no-mi/failed-smiles.md
       - All abilities: mods/missing-missing-no-mi/all-abilities.md
       - Status effects: mods/missing-missing-no-mi/effects.md
       - For addon developers: mods/missing-missing-no-mi/developers.md

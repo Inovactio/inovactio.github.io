@@ -1,6 +1,11 @@
+---
+hide:
+  - toc
+---
+
 # All abilities
 
-Every ability of the 71 fruits in one table: **click a column** to sort it, **type in the box** to keep only the rows that match. Values are those of the ability's tooltip in game; an ability with several modes shows each mode's value, separated by `/`. Hidden abilities are left out.
+Every ability of the 71 fruits in one table: **click a column** to sort it (on a phone, choose it in **Sort by**), **type in the box** to keep only the rows that match. Values are those of the ability's tooltip in game, or of the mod itself where the tooltip leaves one out; an ability with several modes shows each mode's value, separated by `/`. Hidden abilities are left out.
 
 <input class="table-filter" type="search" placeholder="Filter by ability, fruit or type" aria-label="Filter the abilities">
 
@@ -11,13 +16,13 @@ Every ability of the 71 fruits in one table: **click a column** to sort it, **ty
 | ![](abilities/world-wash.png){ .ability-mini }[World Wash](fruits/awa-awa-no-mi.md#world-wash) | [Awa Awa no Mi](fruits/awa-awa-no-mi.md) | Active · Zone | 120 s | 3–12 s |  |  | 128 blocks (zone) |
 | ![](abilities/bubble-cage.png){ .ability-mini }[Bubble Cage](fruits/awa-awa-no-mi.md#bubble-cage) | [Awa Awa no Mi](fruits/awa-awa-no-mi.md) | Active | 45 s | 1 s | 10 s | 120 |  |
 | ![](abilities/squeaky-clean.png){ .ability-mini }[Squeaky Clean](fruits/awa-awa-no-mi.md#squeaky-clean) | [Awa Awa no Mi](fruits/awa-awa-no-mi.md) | Passive |  |  |  |  |  |
-| ![](abilities/bakumetal-genesis.png){ .ability-mini }[Bakumetal Genesis](fruits/baku-baku-no-mi.md#bakumetal-genesis) | [Baku Baku no Mi](fruits/baku-baku-no-mi.md) | Active |  |  |  |  |  |
+| ![](abilities/bakumetal-genesis.png){ .ability-mini }[Bakumetal Genesis](fruits/baku-baku-no-mi.md#bakumetal-genesis) | [Baku Baku no Mi](fruits/baku-baku-no-mi.md) | Active |  | 2 s |  |  |  |
 | ![](abilities/armor-munch.png){ .ability-mini }[Armor Munch](fruits/baku-baku-no-mi.md#armor-munch) | [Baku Baku no Mi](fruits/baku-baku-no-mi.md) | Active | 30 s |  | 60 s | 80 | 6 blocks |
 | ![](abilities/iron-stomach.png){ .ability-mini }[Iron Stomach](fruits/baku-baku-no-mi.md#iron-stomach) | [Baku Baku no Mi](fruits/baku-baku-no-mi.md) | Passive |  |  |  |  |  |
 | ![](abilities/spring-domain.png){ .ability-mini }[Spring Domain](fruits/bane-bane-no-mi.md#spring-domain) | [Bane Bane no Mi](fruits/bane-bane-no-mi.md) | Active · Zone | 120 s | 3–12 s |  |  | 128 blocks (zone) |
 | ![](abilities/spring-fajin.png){ .ability-mini }[Spring Fajin](fruits/bane-bane-no-mi.md#spring-fajin) | [Bane Bane no Mi](fruits/bane-bane-no-mi.md) | Active | 30 s | 3 s |  | 90 | 2.6 blocks (line) |
 | ![](abilities/ricochet.png){ .ability-mini }[Ricochet](fruits/bane-bane-no-mi.md#ricochet) | [Bane Bane no Mi](fruits/bane-bane-no-mi.md) | Passive |  |  |  | 30 | 12 blocks |
-| ![](abilities/dislocation-punch.png){ .ability-mini }[Dislocation Punch](fruits/bara-bara-no-mi.md#dislocation-punch) | [Bara Bara No Mi](fruits/bara-bara-no-mi.md) | Active · Punch |  |  |  |  |  |
+| ![](abilities/dislocation-punch.png){ .ability-mini }[Dislocation Punch](fruits/bara-bara-no-mi.md#dislocation-punch) | [Bara Bara No Mi](fruits/bara-bara-no-mi.md) | Active · Punch | 100 s |  |  |  |  |
 | ![](abilities/bara-bara-parade.png){ .ability-mini }[Bara Bara Parade](fruits/bara-bara-no-mi.md#bara-bara-parade) | [Bara Bara No Mi](fruits/bara-bara-no-mi.md) | Active | 60 s |  |  | 60 | 32 blocks (area) |
 | ![](abilities/severed-grip.png){ .ability-mini }[Severed Grip](fruits/bara-bara-no-mi.md#severed-grip) | [Bara Bara No Mi](fruits/bara-bara-no-mi.md) | Passive |  |  | 5 s |  |  |
 | ![](abilities/gods-bulwark.png){ .ability-mini }[God's Bulwark](fruits/bari-bari-no-mi.md#gods-bulwark) | [Bari Bari no Mi](fruits/bari-bari-no-mi.md) | Active | 45–180 s |  | 10 s |  |  |
@@ -27,10 +32,10 @@ Every ability of the 71 fruits in one table: **click a column** to sort it, **ty
 | ![](abilities/beta-beta-surge.png){ .ability-mini }[Beta Beta Surge](fruits/beta-beta-no-mi.md#beta-beta-surge) | [Beta Beta no Mi](fruits/beta-beta-no-mi.md) | Active | 45 s |  |  | 120 | 24 blocks (line) |
 | ![](abilities/slick-passage.png){ .ability-mini }[Slick Passage](fruits/beta-beta-no-mi.md#slick-passage) | [Beta Beta no Mi](fruits/beta-beta-no-mi.md) | Passive |  |  |  |  |  |
 | ![](abilities/airburst.png){ .ability-mini }[Airburst](fruits/bomu-bomu-no-mi.md#airburst) | [Bomu Bomu no Mi](fruits/bomu-bomu-no-mi.md) | Active | 90 s |  |  | 30 |  |
-| ![](abilities/blast-jump.png){ .ability-mini }[Blast Jump](fruits/bomu-bomu-no-mi.md#blast-jump) | [Bomu Bomu no Mi](fruits/bomu-bomu-no-mi.md) | Active |  |  |  | 40 |  |
+| ![](abilities/blast-jump.png){ .ability-mini }[Blast Jump](fruits/bomu-bomu-no-mi.md#blast-jump) | [Bomu Bomu no Mi](fruits/bomu-bomu-no-mi.md) | Active | 10 s per jump used |  |  | 40 |  |
 | ![](abilities/piercing-blast.png){ .ability-mini }[Piercing Blast](fruits/bomu-bomu-no-mi.md#piercing-blast) | [Bomu Bomu no Mi](fruits/bomu-bomu-no-mi.md) | Active | 10–120 s | 0–60 s |  | 1–300 |  |
-| ![](abilities/word-of-recovery.png){ .ability-mini }[Word of Recovery](fruits/chiyu-chiyu-no-mi.md#word-of-recovery) | [Chiyu Chiyu no Mi](fruits/chiyu-chiyu-no-mi.md) | Active · Punch |  |  |  |  |  |
-| ![](abilities/cellular-overgrowth.png){ .ability-mini }[Cellular Overgrowth](fruits/chiyu-chiyu-no-mi.md#cellular-overgrowth) | [Chiyu Chiyu no Mi](fruits/chiyu-chiyu-no-mi.md) | Active · Punch |  |  |  | 40–100 |  |
+| ![](abilities/word-of-recovery.png){ .ability-mini }[Word of Recovery](fruits/chiyu-chiyu-no-mi.md#word-of-recovery) | [Chiyu Chiyu no Mi](fruits/chiyu-chiyu-no-mi.md) | Active · Punch | 150 s |  |  |  |  |
+| ![](abilities/cellular-overgrowth.png){ .ability-mini }[Cellular Overgrowth](fruits/chiyu-chiyu-no-mi.md#cellular-overgrowth) | [Chiyu Chiyu no Mi](fruits/chiyu-chiyu-no-mi.md) | Active · Punch | 30 s |  |  | 40–100 |  |
 | ![](abilities/overflow.png){ .ability-mini }[Overflow](fruits/chiyu-chiyu-no-mi.md#overflow) | [Chiyu Chiyu no Mi](fruits/chiyu-chiyu-no-mi.md) | Passive |  |  |  |  |  |
 | ![](abilities/titan.png){ .ability-mini }[Titan](fruits/deka-deka-no-mi.md#titan) | [Deka Deka no Mi](fruits/deka-deka-no-mi.md) | Active · Transformation | 1 s |  | ∞ s |  |  |
 | ![](abilities/titan-trample.png){ .ability-mini }[Titan Trample](fruits/deka-deka-no-mi.md#titan-trample) | [Deka Deka no Mi](fruits/deka-deka-no-mi.md) | Passive |  |  |  | 7.2 | 10 blocks (area) |
@@ -39,7 +44,7 @@ Every ability of the 71 fruits in one table: **click a column** to sort it, **ty
 | ![](abilities/living-gate.png){ .ability-mini }[Living Gate](fruits/doa-doa-no-mi.md#living-gate) | [Doa Doa no Mi](fruits/doa-doa-no-mi.md) | Active | 30 s |  | 10 s |  |  |
 | ![](abilities/backdoor.png){ .ability-mini }[Backdoor](fruits/doa-doa-no-mi.md#backdoor) | [Doa Doa no Mi](fruits/doa-doa-no-mi.md) | Passive |  |  |  |  | 32 blocks |
 | ![](abilities/venom-world.png){ .ability-mini }[Venom World](fruits/doku-doku-no-mi.md#venom-world) | [Doku Doku no Mi](fruits/doku-doku-no-mi.md) | Active | 50 s | 1 s |  |  | 40 blocks (area) |
-| ![](abilities/compound-hydra.png){ .ability-mini }[Compound Hydra](fruits/doku-doku-no-mi.md#compound-hydra) | [Doku Doku no Mi](fruits/doku-doku-no-mi.md) | Active |  |  |  |  |  |
+| ![](abilities/compound-hydra.png){ .ability-mini }[Compound Hydra](fruits/doku-doku-no-mi.md#compound-hydra) | [Doku Doku no Mi](fruits/doku-doku-no-mi.md) | Active | 45 s |  |  |  |  |
 | ![](abilities/virulence.png){ .ability-mini }[Virulence](fruits/doku-doku-no-mi.md#virulence) | [Doku Doku no Mi](fruits/doku-doku-no-mi.md) | Passive |  |  |  |  |  |
 | ![](abilities/candle-world.png){ .ability-mini }[Candle World](fruits/doru-doru-no-mi.md#candle-world) | [Doru Doru no Mi](fruits/doru-doru-no-mi.md) | Active · Zone | 120 s | 3–12 s |  |  | 50 blocks (area) |
 | ![](abilities/wax-master.png){ .ability-mini }[Wax Master](fruits/doru-doru-no-mi.md#wax-master) | [Doru Doru no Mi](fruits/doru-doru-no-mi.md) | Passive |  |  |  |  |  |
@@ -101,7 +106,7 @@ Every ability of the 71 fruits in one table: **click a column** to sort it, **ty
 | ![](abilities/inga-impact.png){ .ability-mini }[Inga Impact](fruits/karu-karu-no-mi.md#inga-impact) | [Karu Karu no Mi](fruits/karu-karu-no-mi.md) | Active | 60 s | 2 s |  | 12.75–225 |  |
 | ![](abilities/karmic-return.png){ .ability-mini }[Karmic Return](fruits/karu-karu-no-mi.md#karmic-return) | [Karu Karu no Mi](fruits/karu-karu-no-mi.md) | Passive |  |  |  |  |  |
 | ![](abilities/gravity-zone.png){ .ability-mini }[Gravity Zone](fruits/kilo-kilo-no-mi.md#gravity-zone) | [Kilo Kilo no Mi](fruits/kilo-kilo-no-mi.md) | Active · Zone | 120 s | 3–12 s |  | 10 | 128 blocks (zone) |
-| ![](abilities/infinity-kilo-punch.png){ .ability-mini }[Infinity Kilo Punch](fruits/kilo-kilo-no-mi.md#infinity-kilo-punch) | [Kilo Kilo no Mi](fruits/kilo-kilo-no-mi.md) | Active · Punch |  |  |  |  |  |
+| ![](abilities/infinity-kilo-punch.png){ .ability-mini }[Infinity Kilo Punch](fruits/kilo-kilo-no-mi.md#infinity-kilo-punch) | [Kilo Kilo no Mi](fruits/kilo-kilo-no-mi.md) | Active · Punch | 75 s |  |  | 375 |  |
 | ![](abilities/weight-shift.png){ .ability-mini }[Weight Shift](fruits/kilo-kilo-no-mi.md#weight-shift) | [Kilo Kilo no Mi](fruits/kilo-kilo-no-mi.md) | Passive |  |  |  |  |  |
 | ![](abilities/glittering-storm.png){ .ability-mini }[Glittering Storm](fruits/kira-kira-no-mi.md#glittering-storm) | [Kira Kira no Mi](fruits/kira-kira-no-mi.md) | Active | 60 s |  | 8 s | 15 |  |
 | ![](abilities/brilliant-meteor.png){ .ability-mini }[Brilliant Meteor](fruits/kira-kira-no-mi.md#brilliant-meteor) | [Kira Kira no Mi](fruits/kira-kira-no-mi.md) | Active | 30 s | 2 s |  | 70 | 6 blocks (area) |
@@ -113,7 +118,7 @@ Every ability of the 71 fruits in one table: **click a column** to sort it, **ty
 | ![](abilities/cake-transmutation.png){ .ability-mini }[Cake Transmutation](fruits/kuku-kuku-no-mi.md#cake-transmutation) | [Kuku Kuku no Mi](fruits/kuku-kuku-no-mi.md) | Active | 20 s |  |  | 40 |  |
 | ![](abilities/gourmet-metabolism.png){ .ability-mini }[Gourmet Metabolism](fruits/kuku-kuku-no-mi.md#gourmet-metabolism) | [Kuku Kuku no Mi](fruits/kuku-kuku-no-mi.md) | Passive |  |  |  |  |  |
 | ![](abilities/meigo-no-jidai.png){ .ability-mini }[Meigo no Jidai](fruits/magu-magu-no-mi.md#meigo-no-jidai) | [Magu Magu no Mi](fruits/magu-magu-no-mi.md) | Active | 240 s | 10 s |  | 60 | 120 blocks (area) |
-| ![](abilities/kagutsuchi.png){ .ability-mini }[Kagutsuchi](fruits/magu-magu-no-mi.md#kagutsuchi) | [Magu Magu no Mi](fruits/magu-magu-no-mi.md) | Active · Punch |  |  |  |  |  |
+| ![](abilities/kagutsuchi.png){ .ability-mini }[Kagutsuchi](fruits/magu-magu-no-mi.md#kagutsuchi) | [Magu Magu no Mi](fruits/magu-magu-no-mi.md) | Active · Punch | 45 s |  | 30 s |  |  |
 | ![](abilities/netsuryo.png){ .ability-mini }[Netsuryo](fruits/magu-magu-no-mi.md#netsuryo) | [Magu Magu no Mi](fruits/magu-magu-no-mi.md) | Passive |  |  |  |  |  |
 | ![](abilities/crown-of-flames.png){ .ability-mini }[Crown of Flames](fruits/mera-mera-no-mi.md#crown-of-flames) | [Mera Mera no Mi](fruits/mera-mera-no-mi.md) | Active | 10–120 s | 3 s | 60 s |  |  |
 | ![](abilities/homura.png){ .ability-mini }[Homura](fruits/mera-mera-no-mi.md#homura) | [Mera Mera no Mi](fruits/mera-mera-no-mi.md) | Passive · Aura |  |  |  | 1–10 | 6 blocks (area) |
@@ -128,8 +133,8 @@ Every ability of the 71 fruits in one table: **click a column** to sort it, **ty
 | ![](abilities/white-night.png){ .ability-mini }[White Night](fruits/moku-moku-no-mi.md#white-night) | [Moku Moku no Mi](fruits/moku-moku-no-mi.md) | Active · Zone | 120 s | 3–9 s |  | 6–14 | 128 blocks (zone) |
 | ![](abilities/white-ash.png){ .ability-mini }[White Ash](fruits/moku-moku-no-mi.md#white-ash) | [Moku Moku no Mi](fruits/moku-moku-no-mi.md) | Active | 30 s | 3 s |  | 30–130 | 100 blocks (area) |
 | ![](abilities/white-plague.png){ .ability-mini }[White Plague](fruits/moku-moku-no-mi.md#white-plague) | [Moku Moku no Mi](fruits/moku-moku-no-mi.md) | Passive |  |  |  |  | 48 blocks |
-| ![](abilities/total-isolation.png){ .ability-mini }[Total Isolation](fruits/nagi-nagi-no-mi.md#total-isolation) | [Nagi Nagi no Mi](fruits/nagi-nagi-no-mi.md) | Active · Punch |  |  |  |  |  |
-| ![](abilities/soundless-step.png){ .ability-mini }[Soundless Step](fruits/nagi-nagi-no-mi.md#soundless-step) | [Nagi Nagi no Mi](fruits/nagi-nagi-no-mi.md) | Active · Punch |  |  |  |  |  |
+| ![](abilities/total-isolation.png){ .ability-mini }[Total Isolation](fruits/nagi-nagi-no-mi.md#total-isolation) | [Nagi Nagi no Mi](fruits/nagi-nagi-no-mi.md) | Active · Punch | 30 s |  |  |  |  |
+| ![](abilities/soundless-step.png){ .ability-mini }[Soundless Step](fruits/nagi-nagi-no-mi.md#soundless-step) | [Nagi Nagi no Mi](fruits/nagi-nagi-no-mi.md) | Active · Punch | 60 s |  | 90 s | 300 |  |
 | ![](abilities/dead-air.png){ .ability-mini }[Dead Air](fruits/nagi-nagi-no-mi.md#dead-air) | [Nagi Nagi no Mi](fruits/nagi-nagi-no-mi.md) | Passive |  |  |  |  | 30 blocks (area) |
 | ![](abilities/shugan.png){ .ability-mini }[Shugan](fruits/neko-neko-no-mi-model-leopard.md#shugan) | [Neko Neko no Mi, Model: Leopard](fruits/neko-neko-no-mi-model-leopard.md) | Active | 25 s |  |  | 55 | 8 blocks |
 | ![](abilities/shugan-madara.png){ .ability-mini }[Shugan: Madara](fruits/neko-neko-no-mi-model-leopard.md#shugan-madara) | [Neko Neko no Mi, Model: Leopard](fruits/neko-neko-no-mi-model-leopard.md) | Active | 30 s |  |  | 9 | 3.5 blocks |
@@ -142,8 +147,8 @@ Every ability of the 71 fruits in one table: **click a column** to sort it, **ty
 | ![](abilities/tail-hold.png){ .ability-mini }[Tail Hold](fruits/neko-neko-no-mi-model-leopard.md#tail-hold) | [Neko Neko no Mi, Model: Leopard](fruits/neko-neko-no-mi-model-leopard.md) | Active | 3–20 s |  | 3 s |  | 4 blocks |
 | ![](abilities/netto-jigoku.png){ .ability-mini }[Netto Jigoku](fruits/netsu-netsu-no-mi.md#netto-jigoku) | [Netsu Netsu no Mi](fruits/netsu-netsu-no-mi.md) | Active · Zone | 120 s | 3–12 s |  |  | 128 blocks (zone) |
 | ![](abilities/melting-point.png){ .ability-mini }[Melting Point](fruits/netsu-netsu-no-mi.md#melting-point) | [Netsu Netsu no Mi](fruits/netsu-netsu-no-mi.md) | Active | 60 s |  |  | 0–16 | 24 blocks (area) |
-| ![](abilities/scorching-fist.png){ .ability-mini }[Scorching Fist](fruits/netsu-netsu-no-mi.md#scorching-fist) | [Netsu Netsu no Mi](fruits/netsu-netsu-no-mi.md) | Active · Punch |  |  |  | 40–90 |  |
-| ![](abilities/dai-hanpatsu.png){ .ability-mini }[Dai Hanpatsu](fruits/nikyu-nikyu-no-mi.md#dai-hanpatsu) | [Nikyu Nikyu no Mi](fruits/nikyu-nikyu-no-mi.md) | Active · Punch |  |  |  |  |  |
+| ![](abilities/scorching-fist.png){ .ability-mini }[Scorching Fist](fruits/netsu-netsu-no-mi.md#scorching-fist) | [Netsu Netsu no Mi](fruits/netsu-netsu-no-mi.md) | Active · Punch | 45 s |  |  | 40–90 |  |
+| ![](abilities/dai-hanpatsu.png){ .ability-mini }[Dai Hanpatsu](fruits/nikyu-nikyu-no-mi.md#dai-hanpatsu) | [Nikyu Nikyu no Mi](fruits/nikyu-nikyu-no-mi.md) | Active · Punch | 360 s |  |  |  |  |
 | ![](abilities/ursus-calamiti.png){ .ability-mini }[Ursus Calamiti](fruits/nikyu-nikyu-no-mi.md#ursus-calamiti) | [Nikyu Nikyu no Mi](fruits/nikyu-nikyu-no-mi.md) | Active | 60 s | 2 s |  |  |  |
 | ![](abilities/reverse-slow.png){ .ability-mini }[Reverse Slow](fruits/noro-noro-no-mi.md#reverse-slow) | [Noro Noro no Mi](fruits/noro-noro-no-mi.md) | Active | 20 s / 40 s / 60 s / 80 s | 1 s / 2 s / 4 s | 60 s | 20 / 40 / 70 / 120 |  |
 | ![](abilities/reverse-slow-smash.png){ .ability-mini }[Reverse Slow : Smash](fruits/noro-noro-no-mi.md#reverse-slow-smash) | [Noro Noro no Mi](fruits/noro-noro-no-mi.md) | Passive |  |  |  |  |  |
@@ -152,7 +157,7 @@ Every ability of the 71 fruits in one table: **click a column** to sort it, **ty
 | ![](abilities/shock-wille.png){ .ability-mini }[Shock Wille](fruits/ope-ope-no-mi.md#shock-wille) | [Ope Ope no Mi](fruits/ope-ope-no-mi.md) | Active | 60 s |  | 10 s | 180 |  |
 | ![](abilities/puncture-wille.png){ .ability-mini }[Puncture Wille](fruits/ope-ope-no-mi.md#puncture-wille) | [Ope Ope no Mi](fruits/ope-ope-no-mi.md) | Active | 60 s | 2 s |  |  |  |
 | ![](abilities/anesthesia.png){ .ability-mini }[Anesthesia](fruits/ope-ope-no-mi.md#anesthesia) | [Ope Ope no Mi](fruits/ope-ope-no-mi.md) | Passive |  |  |  |  |  |
-| ![](abilities/spirit-seal.png){ .ability-mini }[Spirit Seal](fruits/ori-ori-no-mi.md#spirit-seal) | [Ori Ori no Mi](fruits/ori-ori-no-mi.md) | Active · Punch |  |  |  |  |  |
+| ![](abilities/spirit-seal.png){ .ability-mini }[Spirit Seal](fruits/ori-ori-no-mi.md#spirit-seal) | [Ori Ori no Mi](fruits/ori-ori-no-mi.md) | Active · Punch | 40 s |  |  |  |  |
 | ![](abilities/iron-tether.png){ .ability-mini }[Iron Tether](fruits/ori-ori-no-mi.md#iron-tether) | [Ori Ori no Mi](fruits/ori-ori-no-mi.md) | Active | 90 s |  | 90 s | 60 |  |
 | ![](abilities/bound-hands.png){ .ability-mini }[Bound Hands](fruits/ori-ori-no-mi.md#bound-hands) | [Ori Ori no Mi](fruits/ori-ori-no-mi.md) | Passive |  |  |  |  | 30 blocks (area) |
 | ![](abilities/rhythmic-purgatory.png){ .ability-mini }[Rhythmic Purgatory](fruits/oto-oto-no-mi.md#rhythmic-purgatory) | [Oto Oto no Mi](fruits/oto-oto-no-mi.md) | Active · Zone | 120 s | 3–12 s |  | 48 | 128 blocks (zone) |
@@ -179,7 +184,7 @@ Every ability of the 71 fruits in one table: **click a column** to sort it, **ty
 | ![](abilities/toxic-bloom.png){ .ability-mini }[Toxic Bloom](fruits/sara-sara-no-mi-model-axolotl.md#toxic-bloom) | [Sara Sara no Mi, Model: Axolotl](fruits/sara-sara-no-mi-model-axolotl.md) | Active | 15–45 s |  |  | 15–150 | 12 blocks (area) |
 | ![](abilities/toxic-reserve.png){ .ability-mini }[Toxic Reserve](fruits/sara-sara-no-mi-model-axolotl.md#toxic-reserve) | [Sara Sara no Mi, Model: Axolotl](fruits/sara-sara-no-mi-model-axolotl.md) | Passive |  |  |  |  |  |
 | ![](abilities/smooth-world.png){ .ability-mini }[Smooth World](fruits/sube-sube-no-mi.md#smooth-world) | [Sube Sube No Mi](fruits/sube-sube-no-mi.md) | Active · Zone | 120 s | 3–12 s |  | 8–25 | 128 blocks (zone) |
-| ![](abilities/slick-disarm.png){ .ability-mini }[Slick Disarm](fruits/sube-sube-no-mi.md#slick-disarm) | [Sube Sube No Mi](fruits/sube-sube-no-mi.md) | Active · Punch |  |  |  |  |  |
+| ![](abilities/slick-disarm.png){ .ability-mini }[Slick Disarm](fruits/sube-sube-no-mi.md#slick-disarm) | [Sube Sube No Mi](fruits/sube-sube-no-mi.md) | Active · Punch | 15 s |  |  | 75 |  |
 | ![](abilities/frictionless.png){ .ability-mini }[Frictionless](fruits/sube-sube-no-mi.md#frictionless) | [Sube Sube No Mi](fruits/sube-sube-no-mi.md) | Passive |  |  |  |  |  |
 | ![](abilities/waterpool-domain.png){ .ability-mini }[Waterpool Domain](fruits/sui-sui-no-mi.md#waterpool-domain) | [Sui Sui no Mi](fruits/sui-sui-no-mi.md) | Active · Zone | 120 s | 3–12 s |  |  | 128 blocks (zone) |
 | ![](abilities/undertow.png){ .ability-mini }[Undertow](fruits/sui-sui-no-mi.md#undertow) | [Sui Sui no Mi](fruits/sui-sui-no-mi.md) | Active | 30 s |  | 4 s | 40 | 4 blocks (line) |

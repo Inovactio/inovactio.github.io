@@ -10,7 +10,7 @@
 These abilities unlock once the fruit is **awakened**: see [Awakening](../index.md#getting-started).
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen. The figures a tooltip leaves out come from the mod itself.
 
 ## Gravity Zone { #gravity-zone }
 
@@ -39,6 +39,11 @@ Applies ![](../effect-icons/heavy-weight.png){ .effect-mini .pixelated }[Heavy W
 Punches with infinite weight, dealing massive damage and launching the target really far away.
 
 The target gets heavy in the air and slams back down after it reaches the top.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 75 s |
+| Damage | 375 |
 
 **Stats while active**
 

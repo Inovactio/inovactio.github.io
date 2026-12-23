@@ -17,7 +17,7 @@ In 3D: drag to turn, pinch or click then scroll to zoom. The pictures show all n
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Hydra Heavy Point { #hydra-heavy-point }
 
@@ -27,6 +27,23 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a hydra hybrid, which focuses on speed and reach.
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | x1.2 |
+| Armor | +8 |
+| Toughness | +3 |
+| Punch Damage | +7 |
+| Attack Speed | +0.2 |
+| Entity Reach | +1 |
+| Block Reach | +1 |
+| Speed | +0.21 |
+| Jump Height | +1 |
+| Step Height | +0.5 |
+| Knockback Resistance | +0.3 |
+| Fall Resistance | +6 |
+
 ## Hydra Guard Point { #hydra-guard-point }
 
 ![](../abilities/hydra-guard-point.png){ .ability-icon } *Active · Transformation*
@@ -34,6 +51,22 @@ Transforms the user into a hydra hybrid, which focuses on speed and reach.
 ![Hydra Guard Point](../forms/hydra-guard-point.png){ .form-picture }
 
 Transforms the user into a hydra, which focuses on defense and holding its ground.
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | x1.6 |
+| Armor | +18 |
+| Toughness | +8 |
+| Punch Damage | +8 |
+| Attack Speed | <span class="stat-malus">-0.15</span> |
+| Entity Reach | +1.5 |
+| Block Reach | +1.5 |
+| Speed | <span class="stat-malus">-0.105</span> |
+| Step Height | +1 |
+| Knockback Resistance | +1 |
+| Fall Resistance | +10 |
 
 ## King Cobra Strike { #king-cobra-strike }
 

@@ -24,7 +24,7 @@ Five are **used in your hand**: right-click to use one, and it is gone. Sneak an
 | **Lamp Dial** | set down | Light, as bright as a torch can be (level 15). |
 | **Heat Dial** | used | Cooks **the whole stack of raw food in your other hand** at once. In a furnace it is a fuel that burns as long as a bucket of lava. |
 | **Jet Dial** | used | **Throws you far along where you look.** Your next landing does you no harm, if it comes within ten seconds. |
-| **Ball Dial** | used | **A ball of cloud under your feet**, 3 by 3, for five seconds. It stops a fall, and only fills air where you may build. |
+| **Ball Dial** | used | **A ball of cloud under your feet**, 3 by 3 of **Ball Cloud**, for five seconds. It stops a fall, and only fills air where you may build. |
 | **Tone Dial** | set down | **An alarm**: it rings when a hostile mob or a player comes within 6 blocks. |
 | **Water Dial** | used | **A jet of water**, 6 blocks long: it puts out the fire on you and the fire it meets, and pushes back whoever stands in it. Other players are pushed only where PvP is on. |
 | **Flavor Dial** | set down | **Bait**: animals within 16 blocks come to it as they would to their food. Tamed animals are left alone. |

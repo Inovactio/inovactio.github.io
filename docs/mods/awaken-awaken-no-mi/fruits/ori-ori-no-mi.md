@@ -9,7 +9,7 @@
 These abilities unlock once the fruit is **awakened**: see [Awakening](../index.md#getting-started).
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen. The figures a tooltip leaves out come from the mod itself.
 
 ## Spirit Seal { #spirit-seal }
 
@@ -18,6 +18,13 @@ These abilities unlock once the fruit is **awakened**: see [Awakening](../index.
 Applies ![](../effect-icons/ability-seal.png){ .effect-mini .pixelated }[Ability Seal](../effects.md#effect-ability-seal)
 
 Hits the target and seals them, stopping them from using any abilities for a while.
+
+The seal lasts longer the more doriki the user has over the target: 30 seconds with 10,000 more, 3 seconds with less than the target.
+
+| Stat | Value |
+|---|---|
+| Cooldown | 40 s |
+| Duration | 3–30 s |
 
 ## Iron Tether { #iron-tether }
 

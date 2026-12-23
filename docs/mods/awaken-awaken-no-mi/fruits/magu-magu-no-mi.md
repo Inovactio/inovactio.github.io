@@ -9,7 +9,7 @@
 These abilities unlock once the fruit is **awakened**: see [Awakening](../index.md#getting-started).
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen. The figures a tooltip leaves out come from the mod itself.
 
 ## Meigo no Jidai { #meigo-no-jidai }
 
@@ -38,6 +38,8 @@ Each hit burns a quarter of the Netsuryo gauge so the first punch hits the harde
 
 | Stat | Value |
 |---|---|
+| Cooldown | 45 s |
+| Hold | 30 s |
 | Attack Damage | 15–110 |
 | Heat Burned Per Hit | 25 |
 

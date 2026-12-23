@@ -1,6 +1,11 @@
+---
+hide:
+  - toc
+---
+
 # All abilities
 
-Every ability of the 124 fruits in one table: **click a column** to sort it, **type in the box** to keep only the rows that match. Values are those of the ability's tooltip in game; an ability with several modes shows each mode's value, separated by `/`. **When awakened** lists the values the fruit's awakening changes (a damage written `18 (+9)` deals 18, plus 9 for the awakened fruit), and the awakening techniques are marked *Awakening*. Hidden abilities are left out.
+Every ability of the 124 fruits in one table: **click a column** to sort it (on a phone, choose it in **Sort by**), **type in the box** to keep only the rows that match. Values are those of the ability's tooltip in game; an ability with several modes shows each mode's value, separated by `/`. **When awakened** lists the values the fruit's awakening changes (a damage written `18 (+9)` deals 18, plus 9 for the awakened fruit), and the awakening techniques are marked *Awakening*. Hidden abilities are left out.
 
 <input class="table-filter" type="search" placeholder="Filter by ability, fruit or type" aria-label="Filter the abilities">
 

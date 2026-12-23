@@ -17,7 +17,7 @@ In 3D: drag to turn, pinch or click then scroll to zoom.
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Griffon Fly Point { #griffon-fly-point }
 
@@ -27,6 +27,20 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a griffon, which flies, can carry an ally on its back and focuses on mobility.
 
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | x1.4 |
+| Armor | +10 |
+| Toughness | +4 |
+| Punch Damage | +8 |
+| Speed | +0.28 |
+| Jump Height | +1.2 |
+| Step Height | +1 |
+| Knockback Resistance | +0.5 |
+| Fall Resistance | +500 |
+
 ## Griffon Assault Point { #griffon-assault-point }
 
 ![](../abilities/griffon-assault-point.png){ .ability-icon } *Active · Transformation*
@@ -34,6 +48,21 @@ Transforms the user into a griffon, which flies, can carry an ally on its back a
 ![Griffon Assault Point](../forms/griffon-assault-point.png){ .form-picture }
 
 Transforms the user into a griffon hybrid, which flies and focuses on strength and its talons.
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Max Health | x1.3 |
+| Armor | +8 |
+| Toughness | +4 |
+| Punch Damage | +12 |
+| Attack Speed | +0.15 |
+| Entity Reach | +0.5 |
+| Speed | +0.14 |
+| Step Height | +0.5 |
+| Knockback Resistance | +0.3 |
+| Fall Resistance | +500 |
 
 ## Talon Grab { #talon-grab }
 

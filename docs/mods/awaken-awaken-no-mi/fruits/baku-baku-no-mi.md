@@ -8,13 +8,19 @@
 These abilities unlock once the fruit is **awakened**: see [Awakening](../index.md#getting-started).
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen. The figures a tooltip leaves out come from the mod itself.
 
 ## Bakumetal Genesis { #bakumetal-genesis }
 
 ![](../abilities/bakumetal-genesis.png){ .ability-icon } *Active*
 
 Fuses obsidian, diamond, gold and iron inside the user's body into a Bakumetal ingot
+
+| Stat | Value |
+|---|---|
+| Uses | 1 obsidian, 1 diamond, 1 gold ingot, 1 iron ingot |
+| Makes | 1 Bakumetal ingot |
+| Charge | 2 s |
 
 ## Armor Munch { #armor-munch }
 

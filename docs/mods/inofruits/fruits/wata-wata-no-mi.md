@@ -19,7 +19,7 @@ In 3D: drag to turn, pinch or click then scroll to zoom.
 Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
 !!! note "About the values"
-    The values are those of the ability's tooltip in game, with the base mod's default settings. Damage is shown on the base mod's scale, as in the ability screen.
+    The values are those of the ability's tooltip in game, with the base mod's default settings. A form's "Stats while active" are not in its tooltip. Damage is shown on the base mod's scale, as in the ability screen.
 
 ## Wata Yoroi { #wata-yoroi }
 
@@ -28,6 +28,17 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 ![Wata Yoroi](../forms/wata-yoroi.png){ .form-picture }
 
 Covers the chest, shoulders and arms in cotton, reducing damage from hits and falls.
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Armor | +4 |
+| Toughness | +1 |
+| Attack Speed | <span class="stat-malus">-0.2</span> |
+| Speed | <span class="stat-malus">-0.084</span> |
+| Knockback Resistance | +0.6 |
+| Fall Resistance | +6 |
 
 ## Watagumo { #watagumo }
 
