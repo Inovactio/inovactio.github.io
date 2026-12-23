@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 8: 7 active, 1 passive (1 hidden, not in the ability menu) |
 | **Effects applied** | ![](../effect-icons/shut-in-a-book.png){ .effect-mini }[Shut in a Book](../effects.md#effect-shut-in-a-book), ![](../effect-icons/world-of-books.png){ .effect-mini }[World of Books](../effects.md#effect-world-of-books) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/buku-page objects/buku-barrage objects/buku-flying-book objects/buku-wall objects/buku-swallow objects/buku-sekai"></div>
 

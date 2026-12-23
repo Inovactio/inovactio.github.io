@@ -62,7 +62,7 @@ Between the buildings: trimmed trees and **cloud trees**, blue and white flower 
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom; the buttons change the look. The Weather Vendor is one of the scientists.
+In 3D: drag to turn, pinch or click then scroll to zoom; the buttons change the look. The Weather Vendor is one of the scientists.
 
 <div class="model-viewer" data-models="../models/" data-ids="weather-master weatheria-scientist"></div>
 

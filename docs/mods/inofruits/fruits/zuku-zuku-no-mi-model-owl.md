@@ -10,7 +10,7 @@
 | **Abilities** | 7: 5 active, 2 passive |
 | **Transformations** | [Zuku Zuku Fly Point](#zuku-zuku-fly-point), [Zuku Zuku Assault Point](#zuku-zuku-assault-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/zuku-zuku-fly-point forms/zuku-zuku-assault-point objects/kazakiribane"></div>
 

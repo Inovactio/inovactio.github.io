@@ -19,7 +19,7 @@ tags:
 | **Transformations** | [Golden Armour](#golden-armour), [Golden Tesoro](#golden-tesoro) |
 | **Effects applied** | ![](../effect-icons/gold-dust.png){ .effect-mini }[Gold Dust](../effects.md#effect-gold-dust), ![](../effect-icons/golden-statue.png){ .effect-mini }[Golden Statue](../effects.md#effect-golden-statue) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/gon-bomba objects/gon-lancia objects/gon-incantesimo forms/golden-armour forms/golden-tesoro"></div>
 

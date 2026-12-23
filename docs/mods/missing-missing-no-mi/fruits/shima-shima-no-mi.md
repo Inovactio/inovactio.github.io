@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 8: 7 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/island-spirit.png){ .effect-mini }[Island Spirit](../effects.md#effect-island-spirit) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/shima-island-arm objects/shima-island-hand objects/shima-arm-swarm objects/shima-rising-ground objects/shima-island-face objects/shima-merge"></div>
 

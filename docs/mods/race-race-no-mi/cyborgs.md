@@ -71,7 +71,7 @@ The Cyborg is the base mod's race (its NPCs, its cola and its weakness to magnet
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. A full set at each tier (Fire Jaw, Striking Arms and Armed Arm, Armored Chest, Cannon Shoulders, Tank Legs, five accessories), Franky Tank, and the bare body.
+In 3D: drag to turn, pinch or click then scroll to zoom. A full set at each tier (Fire Jaw, Striking Arms and Armed Arm, Armored Chest, Cannon Shoulders, Tank Legs, five accessories), Franky Tank, and the bare body.
 
 <div class="model-viewer" data-models="../models/" data-ids="cyborgs"></div>
 

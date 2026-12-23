@@ -19,7 +19,7 @@ tags:
 | **Transformations** | [Jackal Heavy Point](#jackal-heavy-point), [Jackal Walk Point](#jackal-walk-point) |
 | **Effects applied** | ![](../effect-icons/hamstrung.png){ .effect-mini }[Hamstrung](../effects.md#effect-hamstrung) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/jackal-heavy-point forms/jackal-walk-point"></div>
 

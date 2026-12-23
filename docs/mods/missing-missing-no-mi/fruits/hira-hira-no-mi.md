@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 8: 7 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/softened.png){ .effect-mini }[Softened](../effects.md#effect-softened) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/vipera-glaive objects/steel-cape objects/gran-bandera"></div>
 

@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 10: 9 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/buried.png){ .effect-mini }[Buried](../effects.md#effect-buried) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/shishi-odoshi objects/chimaki objects/zanpa objects/shishi-odoshi-colossal"></div>
 

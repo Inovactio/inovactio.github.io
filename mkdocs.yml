@@ -51,6 +51,8 @@ hooks:
   - hooks/link_previews.py
   # The ability row and the fruit grids of the fruit pages. After link_previews, which reads the page as written.
   - hooks/fruit_pages.py
+  # The 3D viewers: their models' pictures and names, how the game draws them.
+  - hooks/model_viewers.py
   # The older versions of a changelog, folded.
   - hooks/changelogs.py
 

@@ -36,7 +36,7 @@ The [Carpenter](trades/carpenter.md)'s boats look and steer like vanilla boats. 
 
 </div>
 
-In 3D: the four shapes, each in its four hulls and with or without a sail (drag to turn, scroll or pinch to zoom):
+In 3D: the four shapes, each in its four hulls and with or without a sail (drag to turn, pinch or click then scroll to zoom):
 
 <div class="model-viewer" data-models="../models/" data-ids="boat longboat cargo-boat fishing-boat"></div>
 

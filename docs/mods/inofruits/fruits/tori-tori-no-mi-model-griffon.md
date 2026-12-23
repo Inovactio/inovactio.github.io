@@ -10,7 +10,7 @@
 | **Abilities** | 12: 9 active, 3 passive |
 | **Transformations** | [Griffon Fly Point](#griffon-fly-point), [Griffon Assault Point](#griffon-assault-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/griffon-fly-point forms/griffon-assault-point"></div>
 

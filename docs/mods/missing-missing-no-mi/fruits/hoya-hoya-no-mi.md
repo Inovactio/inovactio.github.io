@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 9: 8 active, 1 passive (1 hidden, not in the ability menu) |
 | **Effects applied** | ![](../effect-icons/genie-master.png){ .effect-mini }[Genie Master](../effects.md#effect-genie-master) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/hoya-genie objects/hoya-majin-saidan"></div>
 

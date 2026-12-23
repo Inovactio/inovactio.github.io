@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Alpaca Heavy Point](#alpaca-heavy-point), [Alpaca Walk Point](#alpaca-walk-point) |
 | **Effects applied** | ![](../effect-icons/spat-on.png){ .effect-mini }[Spat On](../effects.md#effect-spat-on) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/alpaca-walk-point forms/alpaca-heavy-point"></div>
 

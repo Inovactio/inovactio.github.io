@@ -10,7 +10,7 @@
 | **Abilities** | 16: 14 active, 2 passive |
 | **Transformations** | [Hydra Heavy Point](#hydra-heavy-point), [Hydra Guard Point](#hydra-guard-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom. The pictures show all nine heads: the hydra starts with three.
+In 3D: drag to turn, pinch or click then scroll to zoom. The pictures show all nine heads: the hydra starts with three.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/hydra-heavy-point forms/hydra-guard-point"></div>
 

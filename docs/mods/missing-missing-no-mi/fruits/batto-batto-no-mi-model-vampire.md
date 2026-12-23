@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Vampire Assault Point](#vampire-assault-point), [Vampire Fly Point](#vampire-fly-point) |
 | **Effects applied** | ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), ![](../effect-icons/in-his-darkness.png){ .effect-mini }[In His Darkness](../effects.md#effect-in-his-darkness), ![](../effect-icons/swarm-of-bats.png){ .effect-mini }[Swarm of Bats](../effects.md#effect-swarm-of-bats) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/vampire-assault-point forms/vampire-fly-point objects/dark-shot"></div>
 

@@ -6,7 +6,7 @@
 | **Abilities** | 3: 2 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/cake-transmutation.png){ .effect-mini .pixelated }[Cake Transmutation](../effects.md#effect-cake-transmutation) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/living-feast objects/cake-transmutation"></div>
 

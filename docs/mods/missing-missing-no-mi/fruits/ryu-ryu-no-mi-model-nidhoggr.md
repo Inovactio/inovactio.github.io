@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Nidhoggr Heavy Point](#nidhoggr-heavy-point), [Nidhoggr Fly Point](#nidhoggr-fly-point) |
 | **Effects applied** | ![](../effect-icons/nidhoggr-wound.png){ .effect-mini }[Nidhoggr Wound](../effects.md#effect-nidhoggr-wound) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/nidhoggr-heavy-point forms/nidhoggr-fly-point objects/ragna-jinheim"></div>
 

@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 13: 11 active, 2 passive |
 | **Effects applied** | [In the Swamp](../effects.md#effect-in-the-swamp) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/numa-numa-no-gatling-gun objects/numachi objects/numa-kyu objects/doro-nami objects/numa-no-te objects/sokonashi-numa"></div>
 

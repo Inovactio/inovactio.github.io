@@ -74,7 +74,7 @@ The warriors of Shandora, and their chief, guarding their land. **They attack on
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom; the buttons change the look. The warrior is shown with the spear, the commonest of his six weapons.
+In 3D: drag to turn, pinch or click then scroll to zoom; the buttons change the look. The warrior is shown with the spear, the commonest of his six weapons.
 
 <div class="model-viewer" data-models="../models/" data-ids="shandia-warrior shandia-chief"></div>
 

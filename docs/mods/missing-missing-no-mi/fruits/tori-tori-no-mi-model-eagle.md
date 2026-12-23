@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 7: 6 active, 1 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Eagle Assault Point](#eagle-assault-point), [Eagle Fly Point](#eagle-fly-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/eagle-assault-point forms/eagle-fly-point"></div>
 

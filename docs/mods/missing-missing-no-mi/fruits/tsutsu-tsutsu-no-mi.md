@@ -18,7 +18,7 @@ tags:
 | **Chance per opening** | wooden **1.37%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 6: 5 active, 1 passive |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/tsutsu-cannon-shot objects/tsutsu-cannon-field"></div>
 

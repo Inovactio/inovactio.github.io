@@ -11,7 +11,7 @@
 | **Abilities** | 2: 2 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/devoted.png){ .effect-mini }[Devoted](../effects.md#effect-devoted) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/kibi-dango"></div>
 

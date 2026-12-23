@@ -20,7 +20,7 @@ tags:
 | **Abilities** | 9: 7 active, 2 passive |
 | **Effects applied** | ![](../effect-icons/cream-burn.png){ .effect-mini }[Cream Burn](../effects.md#effect-cream-burn) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/cream-ball objects/cream-grab objects/cream-monster objects/cream-shell forms/cream-monster"></div>
 

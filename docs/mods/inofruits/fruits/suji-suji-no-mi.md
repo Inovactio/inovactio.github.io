@@ -13,7 +13,7 @@
 | **Amplified by Suji Suji Upper Point** | [Hasai](#hasai) |
 | **Amplified by Suji Suji Lower Point** | [Choyaku](#choyaku) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/suji-suji-upper-point forms/suji-suji-lower-point forms/suji-suji-full-point"></div>
 

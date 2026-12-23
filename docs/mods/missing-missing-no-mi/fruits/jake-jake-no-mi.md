@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 4: 4 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/jake-possessed.png){ .effect-mini }[Possessed](../effects.md#effect-jake-possessed) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/jake-ningyo"></div>
 

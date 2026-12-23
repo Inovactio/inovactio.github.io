@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 5: 5 active, 0 passive |
 | **Transformations** | [Grape](#beri-grape) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/beri-grape objects/beri-cannonball"></div>
 

@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Seiryu Heavy Point](#seiryu-heavy-point), [Seiryu Fly Point](#seiryu-fly-point) |
 | **Effects applied** | [Kaen Daiko](../effects.md#effect-kaen-daiko) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/seiryu-heavy-point forms/seiryu-fly-point forms/seiryu-kaen-daiko objects/seiryu-bolo-breath objects/seiryu-tatsumaki"></div>
 

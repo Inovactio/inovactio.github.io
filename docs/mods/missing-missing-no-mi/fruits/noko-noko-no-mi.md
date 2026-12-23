@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/spores.png){ .effect-mini }[Spores](../effects.md#effect-spores) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/spin-drill objects/run-hypha objects/fatal-bomb objects/lot-stiffen"></div>
 

@@ -35,7 +35,7 @@ tags:
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the two peoples.
+In 3D: drag to turn, pinch or click then scroll to zoom. The buttons switch between the two peoples.
 
 <div class="model-viewer" data-models="../models/" data-ids="giants"></div>
 <!-- /models -->
@@ -60,7 +60,7 @@ In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the two
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons pick the Ancient Giant's skin (red, green or the player's own, a third each) and the horns' shape, the swatches their colour, from the root to the tip.
+In 3D: drag to turn, pinch or click then scroll to zoom. The buttons pick the Ancient Giant's skin (red, green or the player's own, a third each) and the horns' shape, the swatches their colour, from the root to the tip.
 
 <div class="model-viewer" data-models="../models/" data-ids="ancient-giants"></div>
 <!-- /models2 -->

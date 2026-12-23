@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 9: 8 active, 1 passive |
 | **Transformations** | [Koala Heavy Point](#koala-heavy-point), [Koala Walk Point](#koala-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/koala-heavy-point forms/koala-walk-point"></div>
 

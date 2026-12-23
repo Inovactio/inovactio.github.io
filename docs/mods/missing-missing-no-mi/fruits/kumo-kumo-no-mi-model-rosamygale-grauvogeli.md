@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 10: 9 active, 1 passive |
 | **Transformations** | [Rosamygale Heavy Point](#rosamygale-heavy-point), [Rosamygale Walk Point](#rosamygale-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/rosamygale-heavy-point forms/rosamygale-walk-point"></div>
 

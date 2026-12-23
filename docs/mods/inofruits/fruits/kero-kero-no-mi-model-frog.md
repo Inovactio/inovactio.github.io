@@ -10,7 +10,7 @@
 | **Abilities** | 7: 6 active, 1 passive |
 | **Transformations** | [Kero Kero Walk Point](#kero-kero-walk-point), [Kero Kero Heavy Point](#kero-kero-heavy-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/kero-kero-walk-point forms/kero-kero-heavy-point"></div>
 

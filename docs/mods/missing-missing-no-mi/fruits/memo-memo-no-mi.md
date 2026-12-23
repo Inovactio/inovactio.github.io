@@ -11,7 +11,7 @@
 | **Abilities** | 5: 5 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/flashback.png){ .effect-mini }[Flashback](../effects.md#effect-flashback), ![](../effect-icons/forgotten-quarrel.png){ .effect-mini }[Forgotten Quarrel](../effects.md#effect-forgotten-quarrel) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/memo-cut objects/memo-paste objects/memo-forgotten-skill"></div>
 

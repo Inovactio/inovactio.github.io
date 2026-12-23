@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 8: 6 active, 2 passive |
 | **Effects applied** | ![](../effect-icons/launched.png){ .effect-mini }[Launched](../effects.md#effect-launched) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/puropera forms/suketo forms/senpu objects/guru-taifu"></div>
 

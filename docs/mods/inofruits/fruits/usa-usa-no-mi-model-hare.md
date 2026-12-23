@@ -11,7 +11,7 @@
 | **Transformations** | [Usa Usa Walk Point](#usa-usa-walk-point), [Usa Usa Heavy Point](#usa-usa-heavy-point) |
 | **Amplified by Usa Usa Heavy Point** | [Ushiro Geri](#ushiro-geri), [Datto](#datto), [Usagitobi](#usagitobi) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/usa-usa-walk-point forms/usa-usa-heavy-point"></div>
 

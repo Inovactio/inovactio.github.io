@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Okuchi Heavy Point](#okuchi-heavy-point), [Okuchi Walk Point](#okuchi-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/okuchi-heavy-point forms/okuchi-walk-point objects/namuji-hyoga objects/okuchi-ice-wall"></div>
 

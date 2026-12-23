@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Chihuahua Heavy Point](#chihuahua-heavy-point), [Chihuahua Walk Point](#chihuahua-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/chihuahua-heavy-point forms/chihuahua-walk-point"></div>
 

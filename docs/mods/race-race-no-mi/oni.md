@@ -76,7 +76,7 @@ An Oni is the player's own body at 1.75 times the size: reach, blows, health, st
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons pick the horns' shape, the swatches their colour, from the root to the tip: one shape and one of the eight colours for each player, from their identity. The pictures show the ten shapes, each in another of the eight colours.
+In 3D: drag to turn, pinch or click then scroll to zoom. The buttons pick the horns' shape, the swatches their colour, from the root to the tip: one shape and one of the eight colours for each player, from their identity. The pictures show the ten shapes, each in another of the eight colours.
 
 <div class="model-viewer" data-models="../models/" data-ids="oni"></div>
 <!-- /models -->

@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 4: 4 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/calmed.png){ .effect-mini }[Calmed](../effects.md#effect-calmed), ![](../effect-icons/clean-heart.png){ .effect-mini }[Clean Heart](../effects.md#effect-clean-heart), ![](../effect-icons/hung-out.png){ .effect-mini }[Hung Out](../effects.md#effect-hung-out), ![](../effect-icons/laundry.png){ .effect-mini }[Laundry](../effects.md#effect-laundry), ![](../effect-icons/wrung.png){ .effect-mini }[Wrung](../effects.md#effect-wrung) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/woshu-tenpiboshi"></div>
 

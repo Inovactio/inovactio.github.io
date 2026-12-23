@@ -11,7 +11,7 @@
 | **Transformations** | [Mushi Mushi Fly Point](#mushi-mushi-fly-point), [Mushi Mushi Heavy Point](#mushi-mushi-heavy-point) |
 | **Effects applied** | ![](../effect-icons/chibukure.png){ .effect-mini }[Chibukure](../effects.md#effect-chibukure) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/mushi-mushi-fly-point forms/mushi-mushi-heavy-point"></div>
 

@@ -20,7 +20,7 @@ tags:
 
 **On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. Heavy Slam and Snake Dance, unlocked by Haki, stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/anaconda-heavy-point forms/anaconda-walk-point"></div>
 

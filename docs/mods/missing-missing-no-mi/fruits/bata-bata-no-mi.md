@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 6: 6 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/butter-cuffs.png){ .effect-mini }[Butter Cuffs](../effects.md#effect-butter-cuffs), ![](../effect-icons/butter-wrap.png){ .effect-mini }[Butter Wrap](../effects.md#effect-butter-wrap) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/bata-lump objects/bata-cuffs objects/bata-wrap"></div>
 

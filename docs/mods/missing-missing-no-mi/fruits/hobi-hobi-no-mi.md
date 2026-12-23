@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 8: 7 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/toy.png){ .effect-mini }[Toy](../effects.md#effect-toy) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/omocha objects/little-black-bears objects/atamawari-ningyo objects/omocha-no-kuni"></div>
 

@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Bat Assault Point](#bat-assault-point), [Bat Fly Point](#bat-fly-point) |
 | **Effects applied** | ![](../effect-icons/asleep.png){ .effect-mini }[Asleep](../effects.md#effect-asleep), ![](../effect-icons/memories-taken.png){ .effect-mini }[Memories Taken](../effects.md#effect-memories-taken), ![](../effect-icons/nemu-memories.png){ .effect-mini }[Nemu Memories](../effects.md#effect-nemu-memories) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/bat-assault-point forms/bat-fly-point"></div>
 

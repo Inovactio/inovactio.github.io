@@ -13,7 +13,7 @@
 | **Amplified by Tsuchi Tsuchi Golem** | [Jibashiri](#jibashiri), [Kabe](#kabe), [Nomikomi](#nomikomi), [Tsubute](#tsubute), [Ryusa](#ryusa), [Jisuberi](#jisuberi) |
 | **Effects applied** | ![](../effect-icons/nomikomi.png){ .effect-mini }[Nomikomi](../effects.md#effect-nomikomi) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/tsuchi-tsuchi-golem"></div>
 

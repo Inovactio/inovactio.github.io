@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 10: 8 active, 2 passive |
 | **Transformations** | [Stone Giant](#ishi-giant) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/pulpostone objects/charlestone objects/ishiusu objects/bitestone objects/ishi-kobushi forms/ishi-giant"></div>
 

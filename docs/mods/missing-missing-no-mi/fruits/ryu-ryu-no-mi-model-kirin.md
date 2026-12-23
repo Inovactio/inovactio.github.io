@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 12: 11 active, 1 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Kirin Heavy Point](#kirin-heavy-point), [Kirin Walk Point](#kirin-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/kirin-heavy-point forms/kirin-walk-point objects/kirin-log-outouto objects/kirin-sleep-rings"></div>
 

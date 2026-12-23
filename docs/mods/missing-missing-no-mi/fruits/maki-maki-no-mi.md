@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Effects applied** | ![](../effect-icons/wound.png){ .effect-mini }[Wound in Paper](../effects.md#effect-wound) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="objects/maki-maki-no-jutsu objects/scroll-wrap"></div>
 

@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Cheetah Heavy Point](#cheetah-heavy-point), [Cheetah Walk Point](#cheetah-walk-point) |
 
-In 3D: drag to turn, scroll or pinch to zoom.
+In 3D: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/cheetah-heavy-point forms/cheetah-walk-point"></div>
 

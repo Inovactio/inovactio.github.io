@@ -35,7 +35,7 @@ tags:
 
 </div>
 
-In 3D: drag to turn, scroll or pinch to zoom. The buttons switch between the two sub-races. On land, both have a man's legs.
+In 3D: drag to turn, pinch or click then scroll to zoom. The buttons switch between the two sub-races. On land, both have a man's legs.
 
 <div class="model-viewer" data-models="../models/" data-ids="merfolk"></div>
 
