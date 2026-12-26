@@ -1,70 +1,73 @@
-# Playing animations
+---
+title: Play a pose
+description: Play a pose of Mine Mine no Mi from an ability, choose the right one, and know which can be held while the player walks.
+classes: [AkumaAnimations]
+---
 
-Animations in Mine Mine no Mi are **code, not assets**: no Blockbench, no JSON. A pose is a class that sets the angles of a model's parts, or transforms the whole body, while an ability says when it plays.
+# Play a pose
 
-| Page | What it covers |
+A pose is a class, not a file: no Blockbench, no JSON. Mine Mine no Mi has 79 of them in `ModAnimations`, and an ability says when one plays.
+
+<!-- code: PointAbility#play title="in your ability" -->
+
+`start(user, pose, ticks)` ends by itself.
+
+!!! danger "One pose at a time"
+    While a pose plays, another one is ignored. Call `animation.stop(user)` just before you start it. A held pose followed by another without `stop` stays on the player for ever.
+
+**A pose held** for as long as a state lasts has no number, and must be stopped:
+
+<!-- code: GuardStanceAbility#hold title="in your ability" -->
+
+## Which one? { #choosing }
+
+Choose by what it does, not by its name.
+
+| You want to show | Pose |
 |---|---|
-| this page | playing an animation from an ability, and whether a technique needs one at all |
-| [Choosing a pose](choosing-a-pose.md) | the base mod's poses, which ones can be held, and why a charge is not a pause |
-| [Writing an animation](writing-an-animation.md) | a custom pose, its registration, and the traps in writing one |
-| [Animations on morphs](morphs.md) | making a technique show on a full-form Zoan model |
-| [Hands and armour](hands-and-armour.md) | hiding the first-person hand and the armour during an animation |
-| [First-person limbs](first-person-limbs.md) | drawing a morph's limb, a Black Leg leg and a graft glued to the hand in first person; a fruit's gestures in first person (`ArmGestures`) |
+| one arm pointed at a target | `POINT_RIGHT_ARM` |
+| both arms forward: a cone, a beam | `POINT_ARMS` |
+| arms up: something rises | `RAISE_ARMS` |
+| arms spread, the body turns: a blow all around | `BODY_ROTATION_WIDE_ARMS` |
+| arms low, that sway: pouring, sweeping | `LOW_SWING_ARMS` |
+| a throw, flat or overhead | `THROW_CHAKRAM`, `THROW_SPEAR` |
+| a raised arm that comes down | `LOWERING_RIGHT_ARM`: up for 15 ticks, then down. Give it 20 ticks |
+| a fist pulled back, then blows | `CHARGE_PUNCH`, then `PUNCH_RUSH` |
+| arms crossed | `CROSSED_ARMS` |
+| a cry, a surge of power | `SCREAM`, `POWERUP` |
+| a slam while falling from more than 4 blocks | `WEAPON_SLAM`: arms up, then down |
+| the whole body in a spin | `SPIN_TO_WIN`, `YAW_SPIN` |
+| a side step | `DODGE` |
+| a body lying down | `PLAY_DEAD` |
 
-## `AnimationComponent`
+AkumaLib adds two, in `AkumaAnimations`: `RIGHT_ARM_FORWARD`, and `KNEEL_PUNCH_GROUND`, a knee on the ground and a blow into it. `BLACK_HOLE` moves nothing.
 
-```java
-private final AnimationComponent animationComponent = new AnimationComponent(this);
+Most poses are still, or move at their own speed: fewer ticks only cut them short. `SCREAM`, `DODGE` and `GEPPO` fit themselves to the ticks you give.
 
-public MyAbility(AbilityCore<MyAbility> core) {
-    super(core);
-    this.addComponents(this.animationComponent);
-}
+### Can the player walk in it? { #what-a-pose-assigns-decides-whether-it-can-be-held }
 
-private void onUseEvent(LivingEntity entity, IAbility ability) {
-    this.animationComponent.start(entity, ModAnimations.POINT_RIGHT_ARM, 10);
-}
-```
-
-It also offers `stop`, `pause`, `resume`, `isPlaying`, `isStopped`, `isPaused`, `setPauseCondition`, `setStopCondition` and `getAnimationTick`.
-
-### One-shot or held: the two `start` overloads
-
-| Call | Ends | Use it for |
-|---|---|---|
-| `start(entity, id, ticks)` | on its own, after `ticks` | anything instantaneous: a press, a hit, a landing |
-| `start(entity, id)` | **only when something calls `stop`** | a pose held for a state that has its own end event |
-
-!!! danger "The two-argument `start` never ends by itself"
-    A one-shot technique started with `start(entity, id)` leaves the pose playing **forever**: there is no end event to stop it from. Use the three-argument overload for everything that is not a held state, and pair every two-argument `start` with a `stop` in the end event.
-
-!!! note "The duration also sets the speed"
-    A pose that moves computes its motion as a fraction of its duration. Halving the ticks doubles the speed of the gesture.
-
-## Does this technique want a pose?
-
-Ask before choosing one. A pose is right when it shows something the player would otherwise miss, and "no pose" is a valid decision. It is usually wrong when:
-
-- **the trigger is routine rather than a moment**: a toggle hit many times, a per-block loop, a passive tick. Poses punctuate; they do not narrate;
-- **the effect happens far from the user**: a strike 30 blocks away, where a gesture on the caster says nothing;
-- **the user cannot be seen**: underground, invisible, teleported on that very tick;
-- **the visual already carries it**: an item appearing in the hand, a projectile, a visible line;
-- **the cooldown is very short**: a pose on a half-second cooldown trembles under a held key.
-
-!!! tip "One gesture per technique within a kit"
-    Two techniques of the same fruit sharing one pose cannot be told apart. When you add a pose, check the poses already used by the rest of the kit, not only the one you are adding.
-
-## Base classes that already pose
-
-Some library base classes start an animation for their subclasses, so a subclass does not add its own for the same moment:
-
-| Base class | Plays |
+| The pose moves | Held, or during a charge |
 |---|---|
-| `ZoneAbility` | `RYU_NO_IBUKI` during the charge, unless `allowAnimation` is `false` |
-| `StompAbility` | `AIM_SNIPER` during the charge, when `isStuckWhileCharging()` |
-| `OceanAbility` | `CROSSED_ARMS` during the charge |
-| `TransmutationAbility` | the pose returned by `getShootAnimation()` |
-| `GrabAbility` | the pose returned by `getHoldAnimation()`, for the whole hold |
+| the arms only: `POINT_RIGHT_ARM`, `POINT_ARMS`, `RAISE_ARMS`, `CROSSED_ARMS`, `CHARGE_PUNCH` | yes: the legs still walk |
+| the legs too: `SCREAM`, `GEPPO`, `WEAPON_SLAM`, `SPIN_TO_WIN` | no: the player slides, the legs frozen |
 
-!!! warning "`InstantDashAbility` stops its animation on cooldown"
-    It never starts one, but its cooldown event **stops** its `animationComponent` right after the teleport. An arrival animation has to start after that: see [Dashes, stomps, flights](../ability-base-classes/movement.md#instantdashability).
+A charge does not stop the player from walking, unless the ability does: `ZoneAbility`, `SpreadingBlockAbility`, `OceanAbility`, and `StompAbility` when `isStuckWhileCharging()`.
+
+## Do you need one? { #does-this-technique-want-a-pose }
+
+Often not:
+
+- the user is fighting in that state: a held pose hides their blows. Play it once, at the start;
+- the cooldown is very short: the arms tremble;
+- the effect is far away, or the user cannot be seen;
+- something else already shows it: an item in the hand, a line, a projectile.
+
+Two techniques of one fruit with the same pose look like one technique.
+
+**These classes already play one**, so yours would be ignored: `ZoneAbility` and `SpreadingBlockAbility` (off with `allowAnimation = false`), `StompAbility` when `isStuckWhileCharging()`, `OceanAbility`, `WallAbility`, `SquadAbility`, `TransmutationAbility` (`getShootAnimation()`), and most [weapon techniques](../ability-base-classes/weapon-techniques.md). `GrabAbility` plays the one you give in `getHoldAnimation()`.
+
+## See also
+
+- [Write a pose](writing-an-animation.md)
+- [Poses on forms](morphs.md): a pose for a man does nothing on a wolf
+- [First person](first-person-limbs.md): the player hardly sees their own pose

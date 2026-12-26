@@ -93,5 +93,5 @@ Four sounds: the start, one repeated while the zone grows, the opening, the end.
 ## See also
 
 - [Zones that change the ground](spreading-blocks.md): ice, sand or lava under the zone, given back at the end
-- [Zone effects](../utilities/zone-effects.md): flames, spikes and light on its edge
+- [Zones, fire and ground drawn](../utilities/zone-effects.md): flames, spikes and light on its edge
 - [Effects on a body](../utilities/effects.md): effects of your own to apply inside

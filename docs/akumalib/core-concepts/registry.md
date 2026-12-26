@@ -27,7 +27,7 @@ is reported. Without a generator, write the same keys in `en_us.json` yourself.
 | Method | Registers | Id | Translation key recorded |
 |---|---|---|---|
 | `registerAbility(id, name, core)` | an ability core | `id`, as given | `ability.<modid>.<id>` |
-| `registerAbilityName(key, name)` | a name only, for an ability's other names (an [amplified](amplification.md) form, a mode) | none | `ability.<modid>.<key>`, returned |
+| `registerAbilityName(key, name)` | a name only, for an ability's other names (an [amplified](morph-gates-and-stats.md#amplification) form, a mode) | none | `ability.<modid>.<key>`, returned |
 | `registerName(category, key, name)` | a name only, in any of the base mod's categories | none | `<category>.<modid>.<key>`, returned |
 | `registerFruitItem(name, item)` | a Devil Fruit, and its ability group | from the name | `item.<modid>.<id>` |
 | `registerItem(name, item)` | an item | from the name | `item.<modid>.<id>` |

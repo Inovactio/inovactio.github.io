@@ -1,46 +1,44 @@
-# Devil Fruits
+---
+title: Read a player's fruit
+description: Which Devil Fruit somebody ate, whether it is a Zoan and transformed, and how to give a form to a body that has no ability for it.
+classes: [AkumaDevilFruits, ExternalMorphs]
+---
 
-`AkumaDevilFruits` reads a living entity's Devil Fruit as Mine Mine no Mi keeps it. The details below were read from the base mod's bytecode, version 0.11.5.
+# Read a player's fruit
 
-```java
-if (AkumaDevilFruits.isZoan(player) && AkumaDevilFruits.isMorphed(player)) {
-    // a Zoan user, transformed right now
-}
-AkumaDevilFruits.resetCooldowns(player);
-```
+## What did they eat? { #akumadevilfruits }
 
-| Method | Does |
+<!-- code: FruitReading#read -->
+
+| Call | Answer |
 |---|---|
-| `fruit(entity)` | the `AkumaNoMiItem` it ate, if any |
-| `hasFruit(entity, id)` | whether it ate that fruit, e.g. `mineminenomi:hito_hito_no_mi` |
-| `isZoan(entity)` | whether its fruit is a Zoan: plain, ancient, mythical or artificial |
-| `isMorphed(entity)` | whether it is transformed right now: a Zoan's point, or any other morph |
-| `resetCooldowns(entity)` | ends the cooldown of every equipped ability (the base mod syncs it) and returns how many were cooling down |
+| `fruit(entity)` | the fruit it ate, if any |
+| `hasFruit(entity, id)` | did it eat this one? |
+| `isZoan(entity)` | is it a Zoan: plain, ancient, mythical or artificial? |
+| `isMorphed(entity)` | is it in a form right now, a Zoan's or any other? |
+| `resetCooldowns(entity)` | ends the cooldowns of its equipped abilities, and gives how many there were |
 
-Notes:
+A [SMILE](smiles.md) that worked counts as the Zoan it copies. One that failed counts as no fruit.
 
-- The base mod's Zoan points never time out, so there is no morph duration to extend. To strengthen a form, check `isMorphed` and add modifiers, as Cruise's Rumble does.
-- The base mod's `mineminenomi:zoan` item tag leaves the artificial Zoans out. `isZoan` counts them.
-- A successful [SMILE](smiles.md) counts as the Zoan it copies for `fruit`, `hasFruit` and `isZoan`; a failed one as no fruit (#928).
-- The Hito Hito no Mi (Chopper's fruit) is a Zoan with no abilities in 0.11.5, so its user is never morphed.
+!!! warning "The main fruit only"
+    A [second fruit](replaced-fruits.md#secondfruits) is read with `SecondFruits.of(player)`. And when an addon may have [replaced](replaced-fruits.md#fruitreplacements) the fruit you ask for, ask with `hasFruit(entity, FruitReplacements.live(id))`. *1.21.1*
 
-## `ExternalMorphs`
+!!! note "The item tag `mineminenomi:zoan`"
+    It leaves the artificial Zoans out. `isZoan` counts them.
 
-*Since 3.1.0.* A morph put on an entity from outside its own abilities - a curse that turns a player into a toy, a fruit that keeps its user a child. A morph normally travels with a morphing ability of the morphed entity; these have none.
+## Give a form from outside { #externalmorphs }
 
-```java
-ExternalMorphs.set(player, MyMorphs.TOY.get(), true);                   // here and on every client that sees it
-ExternalMorphs.keep(MyMorphs.TOY, player -> MyHelper.isToy(player));    // once, at mod construction
-```
+A curse that turns a player into a toy, a power that makes somebody a child: the body gets a form, and has no ability for it. `ExternalMorphs` puts it on and shows it to everyone, those who come later too.
 
-What it covers, each a fault of the base mod (0.11.5):
+<!-- code: FruitReading#set -->
 
-- **watchers**: sent to the entity and everyone tracking it, and again to a player who starts tracking it later, for the morphs a keeper says still hold;
-- **duplicates**: the devil fruit sync appends the morphs it carries, so a watched entity can hold one twice - taking it off removes every copy;
-- **size**: the last morph off clears the list properly (losing the fruit alone left the player at the morph's size), and the dimensions refresh;
-- **respawn, dimension change, login**: the base mod drops these morphs; with a keeper, the player gets it back if it still holds, and loses it if not.
+Mine Mine no Mi drops such a form after a death, another dimension or a new login. Say who must keep it, and the player gets it back:
 
-!!! warning "Both sides need 3.1.0"
-    It is a packet: network protocol 5.
+<!-- code: FruitReading#keep title="once, in your mod's constructor" -->
 
-Giving Devil Fruits to NPCs and mobs, and what they do with them: [Devil Fruits on NPCs](npc-fruits.md).
+`has(entity, morph)` tells whether it is on.
+
+## See also
+
+- [Forms: stats and locks](../core-concepts/morph-gates-and-stats.md)
+- [Devil Fruits on NPCs](npc-fruits.md)

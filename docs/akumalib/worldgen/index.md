@@ -2,7 +2,7 @@
 
 What an addon needs to shape terrain of its own, or a whole dimension: the registers for its codecs and types, and four tools for the questions worldgen code keeps running into.
 
-The world events and the loot injection are in this section too: [World events](../utilities/world-events.md), [Loot injection](../loot-injection/index.md).
+The world events and the loot injection are in this section too: [World events](../utilities/world-events.md), [Loot injection](../loot-injection/devil-fruit-boxes.md).
 
 ## The registers
 

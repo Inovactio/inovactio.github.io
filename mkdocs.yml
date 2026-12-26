@@ -564,35 +564,24 @@ nav:
           - "Small helpers": akumalib/utilities/ability-helpers.md
       - Fruits and forms:
           - "Devil Fruit boxes": akumalib/loot-injection/devil-fruit-boxes.md
-          - "Loot injection": akumalib/loot-injection/index.md
-          - "Devil Fruits": akumalib/utilities/devil-fruits.md
-          - "Replaced fruits": akumalib/utilities/replaced-fruits.md
-          - "Second fruits": akumalib/utilities/second-fruits.md
-          - "Morph gates and stats": akumalib/core-concepts/morph-gates-and-stats.md
-          - "Amplification": akumalib/core-concepts/amplification.md
-          - "Forms that grow their user": akumalib/size/forms.md
-          - "Form transformations": akumalib/utilities/morph-transitions.md
-          - "Giants of matter": akumalib/ability-base-classes/giants.md
-          - "Awakening abilities": akumalib/core-concepts/awakenings.md
-          - "Awakened Zoan": akumalib/ability-base-classes/awakened-zoan.md
-          - "Logia terrain": akumalib/ability-base-classes/logia-terrain.md
-          - "A blow going through a Logia": akumalib/utilities/logia-dodge.md
+          - "Read a player's fruit": akumalib/utilities/devil-fruits.md
+          - "Replace a fruit, second fruit": akumalib/utilities/replaced-fruits.md
+          - "Forms: stats and locks": akumalib/core-concepts/morph-gates-and-stats.md
+          - "Forms that grow": akumalib/size/forms.md
+          - "Awakenings": akumalib/core-concepts/awakenings.md
+          - "Logia lands": akumalib/ability-base-classes/logia-terrain.md
+          - "Logia bodies": akumalib/utilities/logia-dodge.md
           - "SMILEs": akumalib/utilities/smiles.md
           - "Form tints": akumalib/utilities/form-tints.md
       - Look and animation:
-          - "Playing animations": akumalib/animations/index.md
-          - "Choosing a pose": akumalib/animations/choosing-a-pose.md
-          - "Writing an animation": akumalib/animations/writing-an-animation.md
-          - "Animations on morphs": akumalib/animations/morphs.md
-          - "First-person limbs": akumalib/animations/first-person-limbs.md
-          - "Hands and armour": akumalib/animations/hands-and-armour.md
-          - "Shared particles": akumalib/utilities/particles.md
-          - "Zone effects": akumalib/utilities/zone-effects.md
-          - "Drawn fire": akumalib/utilities/drawn-fire.md
-          - "Drawn ground": akumalib/utilities/drawn-ground.md
+          - "Play a pose": akumalib/animations/index.md
+          - "Write a pose": akumalib/animations/writing-an-animation.md
+          - "Poses on forms": akumalib/animations/morphs.md
+          - "First person": akumalib/animations/first-person-limbs.md
+          - "Particles": akumalib/utilities/particles.md
+          - "Zones, fire and ground drawn": akumalib/utilities/zone-effects.md
           - "Lines": akumalib/utilities/lines.md
-          - "A body in pieces": akumalib/utilities/body-pieces.md
-          - "A matter on the bare skin": akumalib/utilities/bare-skin-matter.md
+          - "Bodies: pieces and matter": akumalib/utilities/body-pieces.md
           - "Screens": akumalib/utilities/screens.md
       - Creatures and NPCs:
           - "Entities": akumalib/entities/index.md

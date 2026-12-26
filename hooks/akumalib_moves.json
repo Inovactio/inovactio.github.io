@@ -20,5 +20,16 @@
  "core-concepts/secret-abilities.md": "utilities/haki-cost.md#secret",
  "size/reading-size.md": "size/index.md#reading",
  "size/abilities.md": "size/index.md",
- "utilities/tick-queue.md": "utilities/ability-helpers.md#tick-queue"
+ "utilities/tick-queue.md": "utilities/ability-helpers.md#tick-queue",
+ "loot-injection/index.md": "loot-injection/devil-fruit-boxes.md",
+ "utilities/second-fruits.md": "utilities/replaced-fruits.md#secondfruits",
+ "core-concepts/amplification.md": "core-concepts/morph-gates-and-stats.md#amplification",
+ "utilities/morph-transitions.md": "size/forms.md#transformations",
+ "ability-base-classes/giants.md": "size/forms.md#mattergiantability",
+ "ability-base-classes/awakened-zoan.md": "core-concepts/awakenings.md#automatic-awakened-forms",
+ "animations/choosing-a-pose.md": "animations/index.md#choosing",
+ "animations/hands-and-armour.md": "animations/first-person-limbs.md#hide",
+ "utilities/drawn-fire.md": "utilities/zone-effects.md#drawn-fire",
+ "utilities/drawn-ground.md": "utilities/zone-effects.md#drawn-ground",
+ "utilities/bare-skin-matter.md": "utilities/body-pieces.md#bare-skin"
 }

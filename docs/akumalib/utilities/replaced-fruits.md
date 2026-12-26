@@ -1,99 +1,83 @@
-# Replaced fruits
+---
+title: Replace a fruit, second fruit
+description: Remake a fruit of Mine Mine no Mi with your own item and kit, and let some players hold a second Devil Fruit. FruitReplacements and SecondFruits.
+classes: [FruitReplacements, SecondFruits]
+---
 
-!!! note "AkumaLib 7.2.0, on 1.21.1 only"
-    New in AkumaLib 7.2.0, published for Minecraft 1.21.1 (NeoForge) only. The 1.20.1 line stays on 7.1.0, without it.
+# Replace a fruit, second fruit
 
-An addon may recreate a Mine Mine no Mi fruit entirely: its own item, its own kit. It declares which base
-fruit its fruit replaces; AkumaLib hides the original everywhere and converts it into the new one.
+| You want | Use |
+|---|---|
+| your own version of a fruit of Mine Mine no Mi, instead of the original | [`FruitReplacements`](#fruitreplacements) |
+| a player who holds two fruits | [`SecondFruits`](#secondfruits) |
 
-```java
-// at the addon's construction or set-up, on both sides
-FruitReplacements.declare(ResourceLocation.parse("mineminenomi:kame_kame_no_mi"),
-        ResourceLocation.fromNamespaceAndPath(MODID, "kame_kame_no_mi"), 100);
+## Replace a fruit: `FruitReplacements` { #fruitreplacements }
 
-Optional<Item> by = FruitReplacements.replacedBy(ModFruits.YAMI_YAMI_NO_MI.get());  // "replaced, and by what?"
-boolean yami = FruitReplacements.is(fruit, ModFruits.YAMI_YAMI_NO_MI.get());      // the Yami or what replaces it
-ResourceLocation id = FruitReplacements.live(savedId);                              // a saved id, as it stands now
+*Since 7.2.0, on 1.21.1 only.* Register your fruit as any other, then say which one it replaces:
+
+<!-- code: MyReplacements#declare -->
+
+AkumaLib does the rest:
+
+- **The original is hidden**: boxes, creative tabs, JEI, commands, NPCs and the encyclopedia only know yours. In a box, yours takes the original's place and its weight.
+- **What players have is converted**: the fruit they ate, the ones in their bags, in the chests they open and on the ground, and the world's record of taken fruits.
+- **Mine Mine no Mi's own checks still work**: when its code asks for the original, the owner of yours answers yes.
+
+A server can keep an original. Then yours is hidden and converted, the other way round:
+
+```toml title="akumalib-server.toml"
+[replacedFruits]
+keptFruits = ["mineminenomi:kame_kame_no_mi"]
 ```
 
-## Places, the live fruit and the server's choice
+### The player's bar { #a-recreated-fruits-own-abilities }
 
-The base fruit and every fruit that claims it form one place. One of them is **live**; the others are **hidden** and
-converted into it. The live fruit is:
+`declareAbility`, *since 7.4.0*, is one line for each ability: the original first, yours after. Your ability takes the slot of the original, and the other slots do not move. Without it, the slot is left empty.
 
-1. the one the server lists in `akumalib-server.toml`, `[replacedFruits] keptFruits` (e.g.
-   `"mineminenomi:kame_kame_no_mi"` keeps the original: then the addon's fruit is hidden and converted into it);
-2. otherwise the claim of the highest priority (the first declared on a tie). A claim that loses is logged, and its
-   fruit is hidden and converted too.
+What an ability keeps besides its slot, a stock or a mode, is yours to carry over: do it in `EntityJoinLevelEvent` at `EventPriority.HIGHEST`, before the conversion.
 
-Read when the server starts and when its settings are saved. A client joined to a server resolves with the server's
-settings, which NeoForge syncs.
+### When your code names a fruit
 
-## What a hidden fruit leaves
+<!-- code: MyReplacements#ask -->
 
-- `ModValues.DEVIL_FRUITS` (the base mod's leaves, One Fruit per World, randomized fruits, its NPC draw, the
-  encyclopedia, `/checkfruits`, the fruit argument); the list keeps its order otherwise.
-- Every creative tab, the addon's own included; JEI and EMI.
-- The three Devil Fruit boxes: its entries give the live fruit at the same weight (dropped where the box holds the
-  live fruit already), whatever the `dfboxes` files say; a hidden fruit put in by another mod never comes out.
-- The NPC draws of AkumaLib (captains, notorious, troops, natural mobs, and what calls `ProtectionRules.freeFruitDraw`),
-  `/akumalib npcfruit`, `/akumalib smile` (a hidden id given gives the live fruit) and `/fruits`.
+`replacedBy(fruit)` gives the fruit that replaces it, or empty.
 
-## What is converted
+Mine Mine no Mi's code asks for one item by its name: the straw doll, when Ope Ope's *Mes* takes a heart. If you remake the doll, declare yours. For any other item, this changes nothing.
 
-- What a player or an NPC ate, when it joins a world (and at login, and when the settings change): the id, the
-  hidden fruit's abilities taken off, the live fruit's unlocked through their own unlock checks and put in the slots of
-  those they stand for ([below](#a-recreated-fruits-own-abilities)); a SMILE copying a hidden Zoan; a second fruit.
-- Stacks: a player's inventory (at login, then every second), the ender chest at login, every slot of a container
-  opened, an item on the ground.
-- One Fruit per World records, at server start: the hidden fruit's record becomes the live fruit's; when both have
-  one, the live fruit's stays.
+<!-- code: MyReplacements#item -->
 
-## The base mod's checks by fruit
+### What it leaves
 
-`hasDevilFruit(hidden)` answers yes for the holder of the live fruit, so the base mod's own checks (Yomi, Yami, Kage,
-Ito, the Mera's Striker...) hold for the recreated fruit. `getDevilFruit()` still gives the real id. Checks written
-another way (comparing the item or the id) are not covered: use `FruitReplacements.is` in your own code.
+- The item tags of your fruit, such as `mineminenomi:logia`, are yours to write.
+- `/give` can still make the original: it is converted within a second.
+- An id that another mod saved, or a fruit inside a structure file, is read as it is. Pass it to `live`.
 
-## A recreated fruit's own items
+## A second fruit: `SecondFruits` { #secondfruits }
 
-A recreated fruit may make its own copy of an item the base mod checks by name (the Wara Wara's straw doll). Declare it
-once, at set-up, on both sides:
+A player who eats two fruits dies. Say who may hold a second one, and AkumaLib does the rest. Race's cyborgs use it.
 
-```java
-FruitReplacements.declareItem(ResourceLocation.parse("mineminenomi:straw_doll"),
-        ResourceLocation.fromNamespaceAndPath(MODID, "straw_doll"));
-```
+<!-- code: SecondFruitExamples#holder title="once" -->
 
-The base mod's checks by that item then take it as the original: Ope Ope's Mes spares a Wara user who holds a straw
-doll of the recreated fruit (`MesStandInItemMixin`). `FruitReplacements.standsFor(item)` answers the same question in
-your own code.
+The next fruit this player eats becomes the second one. It is only asked then: when the player loses the right to it, call `take` yourself.
 
-## A recreated fruit's own abilities
+<!-- code: SecondFruitExamples#use -->
 
-*Since 7.4.0, on 1.21.1 only.* Tell AkumaLib which base ability each of yours stands for, beside the fruit's declaration:
+| Rule | |
+|---|---|
+| two powers at most | the Yami counts, when the server lets it sit beside another fruit |
+| the kit | all of it but the [awakening](../core-concepts/awakenings.md). The player's own awakening does not strengthen it |
+| never | the Yomi, a fruit already held, a second one without a first |
+| a [SMILE](smiles.md) | may be the second fruit too. `SecondFruits.smile(player)` reads it |
+| a death | lost, unless Mine Mine no Mi's "Keep Devil Fruit" is on |
+| one fruit per world | it is counted as the main one |
 
-```java
-FruitReplacements.declareAbility(
-        xyz.pixelatedw.mineminenomi.abilities.kame.KameGuardPointAbility.INSTANCE, KameGuardPointAbility.INSTANCE);
-```
+`canTake(player, fruit)` answers without giving. `give(player, fruit)` gives it by code, with the same rules, and does not write the world's record: eating does.
 
-Whoever ate the hidden fruit then keeps his combat bar: each technique of the live fruit takes the slot of the one it
-stands for, the other slots do not move. It holds whenever the fruit is converted (a player or an NPC joining a world, a
-login, the server's settings changing while he plays, a second fruit) and both ways, so also when the server goes back
-to the original.
+### The Yami, remade by an addon { #recreated-fruits }
 
-- An ability with no declared twin leaves its slot empty; a new technique is unlocked, not put on the bar.
-- The live technique's own unlock check still applies: refused, its slot stays empty.
-- A slot is never taken from another technique.
-- A technique in use as the fruit is converted is stopped, its animation too.
-- What an ability holds besides its slot (a stock, a mode) is yours to carry over, before the conversion:
-  `EntityJoinLevelEvent` at `EventPriority.HIGHEST`.
+*Since 7.3.0, on 1.21.1 only.* Mine Mine no Mi's option "Yami power" lets the Yami sit beside another fruit. A fruit that replaces the Yami takes this place too. `SecondFruits.liveYami(ModFruits.YAMI_YAMI_NO_MI)` gives the one that stands.
 
-## Not done
+## See also
 
-- The fruit-type item tags (`mineminenomi:logia` and the others) are the addon's data, as for any fruit; the base mod
-  reads none of them in its code.
-- A registered item cannot be removed: `/give` still makes a hidden fruit, converted as soon as it is met.
-- Structure files (binary NBT) that hold a fruit directly, and the saved data of other mods that keep a fruit id: read
-  them through `FruitReplacements.live`.
+- [Read a player's fruit](devil-fruits.md)
+- [Devil Fruit boxes](../loot-injection/devil-fruit-boxes.md)
