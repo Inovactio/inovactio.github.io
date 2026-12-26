@@ -24,8 +24,8 @@ AkumaLib corrects faults of Mine Mine no Mi itself, for every mod that uses it a
     user whose power is off (`fixBlockTravel`), a throw sent twice to a player (`fixDoubleThrow`), and a form's size
     under a low ceiling (`fixMorphPoseSize`). See the [4.2.0 changelog](../changelog.md#v4-2-0).
 
-    **7.4.0, on 1.21.1 only**, adds two: a big NPC that stops short of its target (`fixNpcMeleeWalk`) and a flight left on
-    in creative or spectator mode (`fixFlightLeftOn`). [An arrow that goes through a Logia](#an-arrow-that-goes-through-a-logia)
+    **7.4.0, on 1.21.1 only**, adds three: a big NPC that stops short of its target (`fixNpcMeleeWalk`), a flight left on
+    in creative or spectator mode (`fixFlightLeftOn`) and the kick after a flight that ends in the air (`fixFlightKick`). [An arrow that goes through a Logia](#an-arrow-that-goes-through-a-logia)
     has a switch in a section of its own, `[logiaDodge]`, and [a few corrections](#smaller-corrections-of-740) need none.
     See the [7.4.0 changelog](../changelog.md#v7-4-0-1-21-1).
 
@@ -201,6 +201,20 @@ fruit's flight was still on when he came back to survival. An ability taken away
 
 The flight now ends with the mode, on the server and in the player's own game, and nothing of it stays once the ability
 is gone. A [`PropelledFlightAbility`](../ability-base-classes/movement.md) ends its own flight and is not touched.
+
+## A player kicked after a flight that ends in the air
+
+*Since 7.4.0, on 1.21.1 only.* `fixFlightKick`, on by default: section `[baseModFixes]` of
+`serverconfig/akumalib-server.toml`.
+
+A server where flying is not allowed (`allow-flight=false` in `server.properties`, the default) kicks a player who stays
+off the ground for more than 4 seconds. The game also counted those seconds during a Devil Fruit's flight, but kicks nobody
+who has no gravity. The kick came the moment a longer flight ended up in the air, whatever ended it.
+
+The time spent in a fruit's flight is no longer counted, for a `FlyAbility` and for a
+[`PropelledFlightAbility`](../ability-base-classes/movement.md), the base mod's and the addons'. Once the flight is over,
+the count runs as for anybody: the player has the usual 4 seconds to come back down. `allow-flight=true` is still the
+setting to use with fruits that keep a player in the air in another way.
 
 ## An arrow that goes through a Logia
 

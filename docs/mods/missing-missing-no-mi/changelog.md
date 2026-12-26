@@ -53,8 +53,8 @@ seen from over their back in third person. Damage is for a user of normal size.<
 </li>
 <li><strong>Uma Uma no Mi, Model: Bakotsu</strong>, the skeleton horse. Fast on the ground. Its blade of ice is
     the sword the user holds: a better sword cuts harder, and bare hands make a blade of ice.<ul>
-<li><strong>Heavy Point</strong> and <strong>Walk Point</strong>: 4 blocks tall, +20 health then +10 %, and +30 then +20 %. They run at 9 and 12
-    blocks per second, 10.3 and 13.8 once awakened, and climb a block and a half without jumping. The whole horse holds its
+<li><strong>Heavy Point</strong> and <strong>Walk Point</strong>: 4 blocks tall, +20 health then +10 %, and +30 then +20 %. A player runs at 9 and
+    12 blocks per second, 10.3 and 13.8 once awakened, and climbs a block and a half without jumping. The whole horse holds its
     sword between its teeth.</li>
 <li><strong>Flash Charge</strong>: a charge through everyone on the way, 18 damage over 14 blocks, 20 over 18. It follows the user's look
     a little.</li>
@@ -184,6 +184,8 @@ seen from over their back in third person. Damage is for a user of normal size.<
 <li><strong>Seiryu: Kaen Hakke</strong> is seen by everybody when an NPC uses it, and the NPC looks where it goes. <strong>Bolo Breath</strong> goes out
     when its user is gone, and <strong>Kaen Daiko</strong> is solid under shaders.</li>
 <li><strong>Seiryu: the prey of Tatsumaki and Tatsumaki Kaifu</strong> is no longer kicked from a server where <code>allow-flight</code> is off.</li>
+<li><strong>Karasu Hiko</strong> (Susu Susu no Mi): ending the flight in the air after more than 4 s no longer kicks the user from such a
+    server.</li>
 <li><strong>Seiryu: the whole dragon's Kaifu</strong> hits enemies on the ground. It touched nobody there.</li>
 <li><strong>Seiryu: Kaen Hakke</strong> hits up to the end of its rush on a slow connection.</li>
 <li><strong>Seiryu: Tail Grab and Whisker Grab</strong> hurt a thrown player who hits a wall, no longer one who lands on open ground.</li>

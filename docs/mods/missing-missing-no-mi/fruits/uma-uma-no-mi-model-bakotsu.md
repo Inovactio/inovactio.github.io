@@ -108,7 +108,7 @@ The hybrid stands 4 blocks tall and 1.4 wide (3 tall crouching).
 
 | Stat | Value |
 |---|---|
-| Speed | +45 % |
+| Speed | +71 % |
 | Max Health | +20, then +10 % of the total |
 | Armor | +16 |
 | Toughness | +5 |
@@ -126,7 +126,7 @@ The hybrid stands 4 blocks tall and 1.4 wide (3 tall crouching).
 
 | Stat | Value |
 |---|---|
-| Speed | +45 % |
+| Speed | <span class="awk-v">+97 %</span> |
 | Max Health | <span class="awk-v">+30</span>, then +10 % of the total |
 | Armor | <span class="awk-v">+24</span> |
 | Toughness | <span class="awk-v">+7.5</span> |
@@ -142,7 +142,7 @@ The hybrid stands 4 blocks tall and 1.4 wide (3 tall crouching).
 - **Health, worked out**: a user of 20 max health has 44 as the hybrid: 20 + 20 = 40, then +10 %. Awakened, 55: 20 + 30 = 50, then +10 %.
 - The share of health is kept at each change of form: a user at half their health is still at half after it.
 - It climbs a block and a half without jumping.
-- **What a body this tall adds**: the plain blows of a man in this form reach about 5.8 blocks. A big body also walks a little slower, so the hybrid goes about 36 % faster than a man, not 45 %.
+- **What a body this tall adds**: the plain blows of a man in this form reach about 5.8 blocks. A big body also walks a little slower, so the +71 % of the hybrid make it 60 % faster than a man: about 9 blocks per second at a run, where a man does 5.6. Awakened, 84 % faster, 10.3 blocks per second.
 - **It needs room**: where the body does not fit, the form is refused. Beside a wall the user is moved a step aside. It goes through a passage 2 blocks wide and, crouching, 3 blocks high. Going back to a man always works.
 - In this form the user cannot get on a horse, a boat or a minecart.
 - The user can go straight from one form to the other.
@@ -162,7 +162,7 @@ The horse is 4 blocks high to the top of its skull. The part that can be hit is 
 
 | Stat | Value |
 |---|---|
-| Speed | +85 % |
+| Speed | +129 % |
 | Max Health | +30, then +20 % of the total |
 | Armor | +18 |
 | Toughness | +6 |
@@ -180,7 +180,7 @@ The horse is 4 blocks high to the top of its skull. The part that can be hit is 
 
 | Stat | Value |
 |---|---|
-| Speed | +85 % |
+| Speed | <span class="awk-v">+163 %</span> |
 | Max Health | <span class="awk-v">+45</span>, then +20 % of the total |
 | Armor | <span class="awk-v">+27</span> |
 | Toughness | <span class="awk-v">+9</span> |
@@ -196,7 +196,7 @@ The horse is 4 blocks high to the top of its skull. The part that can be hit is 
 - **Health, worked out**: a user of 20 max health has 60 as the whole horse: 20 + 30 = 50, then +20 %. Awakened, 78: 20 + 45 = 65, then +20 %.
 - The share of health is kept at each change of form.
 - It climbs a block and a half without jumping.
-- **What a body this big adds**: the plain blows of a man in this form reach about 5.5 blocks, and are slower than a man's. A big body also walks a little slower, so the horse goes about 73 % faster than a man, not 85 %.
+- **What a body this big adds**: the plain blows of a man in this form reach about 5.5 blocks, and are slower than a man's. A big body also walks a little slower, so the +129 % of the horse make it a little over twice as fast as a man: 12 blocks per second at a run. Awakened, 13.8.
 - It needs room as the hybrid does, goes through the same passages, and cannot get on a horse, a boat or a minecart.
 
 ## Flash Charge { #flash-charge }
@@ -459,4 +459,5 @@ Captains, notorious NPCs and other fruit users of the base mod can draw this fru
 - **Bone Bite**: as the whole horse, within 4.5 blocks, on a frozen target, or when Ice Blade is not ready.
 - **Frozen Gallop**: against at least two targets within 12 blocks, or once it is under half its health, on a target 2 to 12 blocks away with clear, dry ground all the way.
 - It gives no plain blow while one of its techniques runs.
+- Its forms are slower than a player's: Speed +45 % as the hybrid and +85 % as the whole horse, awakened too.
 - Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`), and at least 2 s pass between the starts of two techniques (`npcAbilityGapTicks`). Both options are in the `[npcPacing]` section of `serverconfig/akumalib-server.toml`.
