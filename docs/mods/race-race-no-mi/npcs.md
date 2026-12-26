@@ -144,6 +144,7 @@ A modified human NPC (Impel Down's prisoners, for one) wears a **Raid Suit** of 
 | **What he opens** | the art's mark: all eight Rokushiki and the three variants in the abilities tree, each at its own price | the art's mark: the basic techniques, then Senmaigawara and Samegawara Seiken |
 | **The art's page** | [Rokushiki](rokushiki.md) | [Fish-Man Karate](fishman-karate.md) |
 
+- **Spawn eggs** (*since 1.1.1*): in creative mode, each teacher has an egg, in the Race Race no Mi tab and in the game's Spawn Eggs tab. A teacher set down by his egg stays for good, handy for a dojo or a server's spawn.
 - Talk to him as to the base mod's trainers: he offers his art's trial to a player who may begin it, and takes it back once done. Any teacher of the art takes back a trial under way. A player who knows an art may teach it too, with no belly.
 - **Struck, he fights back with his art.** The instructor: Soru (a dash), Shigan and Rokuogan within 2.5 blocks, Tekkai and Kami-E as guards within 3, Tekkai Gō once hard pressed, Rankyaku at 3 to 16 blocks, Rankyaku Ran at 3 to 20, Shigan Ōren within 3; never Geppo nor Kamisori, steps in the air. The master: the ten Fish-Man Karate techniques [above](#fishman-karate), and the six Race Race no Mi adds (Senmaigawara, Samegawara, Kairyu and Uzushio within 3 blocks, Yabusame at 4 to 14, Buraikan at 4 to 24), the born's own included.
 

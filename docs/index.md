@@ -44,7 +44,7 @@ Every Devil Fruit: [Missing Missing no Mi](mods/missing-missing-no-mi/fruits/ind
 
 <div class="home-news" markdown>
 
-**New on 2026-12-19:** on Minecraft 1.21.1, Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1, Impel Down 1.0.0 and AkumaLib 7.3.0. They need Mine Mine no Mi 1.21.1-0.11.1 and a new world: [Moving to 1.21.1](moving-to-1.21.1.md). Everything else: [What's new](whats-new.md).
+**New on 2026-12-26, for Minecraft 1.21.1:** [Rework Rework no Mi 2.0.0](mods/rework-rework-no-mi/index.md) makes nine more fruits again, from Yami Yami to Ope Ope; [Missing Missing no Mi 10.0.0](mods/missing-missing-no-mi/index.md) adds the fruits of the Five Elders. With them, Race Race no Mi 1.1.1 and AkumaLib 7.4.0: update all four together, on the server and in every player's game. Everything else: [What's new](whats-new.md).
 
 </div>
 
@@ -56,7 +56,7 @@ Every Devil Fruit: [Missing Missing no Mi](mods/missing-missing-no-mi/fruits/ind
 
     ![](assets/icons/missing-missing-no-mi.png){ .card-icon } **[Missing Missing no Mi](mods/missing-missing-no-mi/index.md)**
 
-    124 Devil Fruits of *One Piece* the base mod does not have yet, canon and non-canon.
+    129 Devil Fruits of *One Piece* the base mod does not have yet, canon and non-canon.
 
     <span class="mc-version">1.20.1</span> <span class="mc-version">1.21.1</span>
 
@@ -72,7 +72,7 @@ Every Devil Fruit: [Missing Missing no Mi](mods/missing-missing-no-mi/fruits/ind
 
     ![](assets/icons/rework-rework-no-mi.png){ .card-icon } **[Rework Rework no Mi](mods/rework-rework-no-mi/index.md)**
 
-    The base mod's own Devil Fruits made again from scratch, each taking the place of the original.
+    15 of the base mod's own Devil Fruits made again from scratch, each taking the place of the original.
 
     <span class="mc-version">1.21.1</span>
 

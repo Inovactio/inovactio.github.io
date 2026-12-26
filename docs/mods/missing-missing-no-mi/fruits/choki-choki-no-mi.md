@@ -108,6 +108,8 @@ Turns the user's hands into giant scissors. Punches cut the enemy, blocks up to 
 
 While the scissors are active, the user dashes forward and cuts all enemies and blocks near them.
 
+A sword in hand adds nothing to the damage.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |
@@ -242,6 +244,8 @@ While the scissors are active, right clicking a block with an empty hand cuts it
 
 While the scissors are active, the user closes both blades on the enemy in front of them and deals heavy damage.
 
+A sword in hand adds nothing to the damage.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |
@@ -274,6 +278,8 @@ While the scissors are active, the user closes both blades on the enemy in front
 ![](../abilities/kirisaki.png){ .ability-icon } *Active*
 
 While the scissors are active, the user cuts open the protections of the enemy in front of them. It loses a big part of its armor for a few seconds.
+
+A sword in hand adds nothing to the damage.
 
 <div class="awk-n" markdown>
 
@@ -342,6 +348,8 @@ While the scissors are active, the user cuts a strip of the ground <span class="
 ![](../abilities/dai-hasami.png){ .ability-icon } *Active · Awakening*
 
 Awakened. Where the user aims, two blades of the ground rise open, then shut at once: every enemy between them is cut and stays pinched for a while. Using it again ends it.
+
+A sword in hand adds nothing to the damage.
 
 | Stat | Value |
 |---|---|

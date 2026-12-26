@@ -43,6 +43,8 @@ The user jumps on the back of the creature they look at, even a hostile one with
 
 A player can be ridden too, for 3 to 12 seconds by the gap in Doriki, or for good past a gap of 8000. Bosses and creatures much smaller than the user cant be ridden. Crouch or use it again to get off
 
+With nothing to ride there, the press only costs 0.5 s
+
 | Stat | Value |
 |---|---|
 | Cooldown | 8 s |
@@ -58,6 +60,8 @@ A player can be ridden too, for 3 to 12 seconds by the gap in Doriki, or for goo
 While riding, the user makes their mount attack what they look at with its own weapon, a skeleton shoots, a blaze throws fireballs, a ghast its big fireball, a guardian fires its beam, a creeper blows up (the user is spared). Any other mount strikes with its own blow
 
 The damage is the mount's own
+
+On foot, or with nothing for the mount to attack, the press only costs 0.5 s
 
 <div class="awk-n" markdown>
 
@@ -86,6 +90,8 @@ The damage is the mount's own
 ![](../abilities/nori-squire-rider.png){ .ability-icon } *Active*
 
 The user leaps in an arc to another creature they look at, from their mount or from the ground, and rides it as they land. No fall damage during the leap and a moment after
+
+With nothing to ride there, the press only costs 0.5 s
 
 | Stat | Value |
 |---|---|

@@ -31,6 +31,7 @@ What it takes care of, each rule paid for once in an addon:
 - **plants come back**: what a block replaced (grass, flowers) is put back when the group comes down;
 - **never left behind**: a group whose owner dies comes down (the base mod ends no ability on death), so does one whose owner leaves the world or the game, and every group comes down as the server stops;
 - **never saved**: *since 7.0.0*, a chunk that unloads gets back at once what the groups had in it (air under placed blocks, the old blocks of swaps, the blocks of gaps), written into the chunk before it is saved.
+- **a killed server too**: *since 7.4.0*, a chunk saved while a group holds blocks in it carries what it is owed. A server killed on the way (a power cut, a process ended by force) gives nothing back, but the chunk gets its blocks the next time it is read: the rules above hold, somebody's block stays, whoever is in the pit is set on top. Nothing to call.
 
 `TemporaryBlocks.isTemporary(level, pos)` tells whether a block is one of them.
 
@@ -52,6 +53,7 @@ this.pit.remove();
 - **never over a body**: whoever or whatever is in the gap as it closes is set in the first room straight above it ([`AkumaRoom.firstRoomAbove`](bodies-and-places.md#akumaroom));
 - **never over somebody's block**: a block set in the gap meanwhile stays; water, fire or a plant gives way;
 - **never a chest**: a block with something inside it (a block entity) is refused, and so is a temporary block. No temporary block is raised in a gap either;
+- `TemporaryBlocks.isGap(level, pos)` (*since 7.4.0*) tells whether a place is one of them, still empty and to be filled;
 - `cutSize()` counts the blocks still out; `isEmpty()` is true once nothing is placed and nothing is out.
 
 !!! warning "No gap when ability griefing is off"
@@ -94,6 +96,7 @@ group.cover(entity, log, Blocks.AIR.defaultBlockState(), RULE);   // a block tak
 The place becomes a **pile**, this group on top:
 
 - **the top group leaves**: the block under it shows again and is that group's again;
+- **the plant that stood on a covered block**: its place is air the group holds, so a later tier may `cover` it with something of the land's own (a candy cane where grass grew); it comes back whole with its ground, nothing dropped;
 - **a lower group leaves**: nothing moves; the group just over it now gives back what that one was to give back. A plant it had taken out, whose ground is still another group's, comes back with that group;
 - **the top block is broken, blown up or burnt**: the pile is the top group's gap alone, which the first block of all fills at its end;
 - **the chunk unloads**: the first block of all is written into it, whichever group is asked first.
@@ -139,7 +142,7 @@ BlockWrites.watch(MY_WORLD, mine);
 
 Forge has no event for a block written without a neighbour update, and the base mod only knows the blocks its own abilities write. Here the word comes from the place where every change of a block in a loaded chunk ends, on the server, once the change is made.
 
-- *Since 7.2.0 (#904):* a dimension has as many watchers as mods ask for, each told of every change in the order they asked: a [mended world](pocket-worlds.md#worldmending-a-world-that-comes-back-as-it-was) and a prison in it that frees whoever's cell is opened. Before, a dimension had one watcher, the last one set, and the mending held it.
+- *Since 7.2.0:* a dimension has as many watchers as mods ask for, each told of every change in the order they asked: a [mended world](pocket-worlds.md#worldmending-a-world-that-comes-back-as-it-was) and a prison in it that frees whoever's cell is opened. Before, a dimension had one watcher, the last one set, and the mending held it.
 - A watcher given twice is told once. `unwatch(dimension, watcher)` stops it; the others go on.
 - A dimension nobody watches costs one look in an empty map per write.
 

@@ -90,6 +90,7 @@ The library ships its own mixin configuration, `mixins.akumalib.json`:
 | `AbilityHelperMixin` | `AbilityHelper.emergencyStopAbility` (HEAD) | interrupts a running charge through `AkumaCharges.interrupt`, so a forced stop takes back what the charge started. See [Charges](core-concepts/charges.md#a-charge-stopped-from-outside) |
 | `EntitySizeMixin` | `Entity.getDimensions` | applies the `SIZE` attribute, which is inert without it |
 | `client.HumanoidArmorLayerMixin` | `HumanoidArmorLayer.renderArmorPiece` | lets an animation hide the wearer's armour |
+| `client.MinecraftRenderBuffersMixin` | `Minecraft.renderBuffers` (the value returned) | gives the buffers the level is being drawn with. Iris lends the level renderer its own for its shadow pass, and a model that takes a second buffer from `Minecraft.renderBuffers()` (the player's skin, a Haki coat, wings) was drawn a second time in the sky. Without a shadow pass it is the game's one object, so a model may use it as before |
 
 !!! note "A library mixin runs in every game that installs the library"
     An injection into a hot path is paid by every addon, including those that never use the feature. That cost is weighed before any mixin is added.
@@ -109,7 +110,7 @@ The library ships its own mixin configuration, `mixins.akumalib.json`:
 
 ## Known mixin incompatibilities
 
-AkumaLib changes a few of Minecraft's most shared methods. Another mod that changes the same ones may clash with it. None of this has been tried against a modpack: it comes from reading the mixins (audit #802).
+AkumaLib changes a few of Minecraft's most shared methods. Another mod that changes the same ones may clash with it. None of this has been tried against a modpack: it comes from reading the mixins.
 
 | AkumaLib mixin | Minecraft method | How | What can clash |
 |---|---|---|---|
@@ -118,4 +119,4 @@ AkumaLib changes a few of Minecraft's most shared methods. Another mod that chan
 | `EntityPushSizeMixin` | the two `push(DDD)` calls in `Entity.push(Entity)`, by `ordinal` | `@WrapOperation`, chains | same |
 | `LivingEntityKnockbackSizeMixin` | the `setDeltaMovement` call in `LivingEntity.knockback` | `@WrapOperation`, chains | same |
 
-The mixin config sets `defaultRequire = 1`, so an injection that finds nothing to work on stops the game at startup instead of doing nothing. Physics and combat mods are the likely ones. If a modpack meets one of these, the crash report names the mixin, and the fix is to move that mixin to MixinExtras' `@WrapOperation`, which chains with other mods. AkumaLib carries MixinExtras since #1013 (inside its jar), and has no `@Redirect`, `@ModifyConstant` or `@Overwrite` left on Minecraft classes (`VanillaInjectorsGameTests` keeps it so).
+The mixin config sets `defaultRequire = 1`, so an injection that finds nothing to work on stops the game at startup instead of doing nothing. Physics and combat mods are the likely ones. If a modpack meets one of these, the crash report names the mixin, and the fix is to move that mixin to MixinExtras' `@WrapOperation`, which chains with other mods. AkumaLib carries MixinExtras (inside its jar), and has no `@Redirect`, `@ModifyConstant` or `@Overwrite` left on Minecraft classes (`VanillaInjectorsGameTests` keeps it so).

@@ -199,4 +199,6 @@ Awakened. A great eye opens again and again over the ground around where the use
 | Forgotten For | 20 s |
 | Seen For | 15 s |
 
+- The area grows with the user's size, up to 48 blocks.
+
 </div>

@@ -1,6 +1,6 @@
 # SMILEs
 
-*#928.* Artificial Zoan fruits made from a sample of a Zoan user. AkumaLib owns the item, what each SMILE is, how its
+Artificial Zoan fruits made from a sample of a Zoan user. AkumaLib owns the item, what each SMILE is, how its
 eater keeps it and the one-fruit rules; an addon makes them (Missing's Nomi Nomi no Mi) and declares what a failed
 SMILE of its Zoans turns its eater into.
 
@@ -25,7 +25,7 @@ once when it is made:
 | `form` | (sealed) a failure's form, one of those the Zoan declared; null for a success, and for a Zoan that declared none |
 | `hue` | (sealed) how far a success turns the Zoan's usual colours, 40 to 320 degrees |
 
-**The odds depend on the tier of the Zoan copied** (Missing #1295; the maintainer raised them on 2026-11-14 from 15, 8 and 3 %), read from the fruit's tier,
+**The odds depend on the tier of the Zoan copied**, read from the fruit's tier,
 the same one that puts it in its Devil Fruit box. Each is set in `akumalib-server.toml`, section `smiles`:
 
 | Zoan's tier (box) | Setting | Default |
@@ -37,7 +37,7 @@ the same one that puts it in its Devil Fruit box. Each is set in `akumalib-serve
 They replace the single `smileSuccessChance` (10 %) of earlier development builds. `Smiles.successChance(zoan)` gives
 the chance of one Zoan, 0 to 1.
 
-**Nothing a client can read tells a success from a failure** (the maintainer's rule, 2026-11-12): you learn it by
+**Nothing a client can read tells a success from a failure**: you learn it by
 eating it. The item carries its Zoan, its icon colours and whether it is identified in the open; the outcome
 (`success`, `form`, `hue`) is sealed with a key only the server holds, kept in the world's data (`SmileSeal`, AES-GCM,
 a fresh nonce per SMILE, one length for every outcome). `Smiles.of(stack)` opens it on the server; on a client it is
@@ -46,8 +46,7 @@ eaten.
 
 **Its icon** is one grey template (`textures/items/smile_skin.png`, `smile_swirls.png`, `smile_stem.png`) whose skin
 and dots take two colours drawn at random for each SMILE, apart from its outcome (`Smiles.colours`): a darker skin,
-light dots, as in the anime. The template was drawn by the fruit icons workshop after the SMILEs of the anime
-(validated by the maintainer, 2026-11-12; its generator is `ressources/new-fruits/script/_gen_smile.py`).
+light dots, as in the anime.
 
 A SMILE's tooltip says nothing until it is identified (`Smiles.identify`, the Nomi Nomi's analysis); then it names its
 Zoan, and says when that Zoan has no failure form. Never whether it is a success.
@@ -64,7 +63,7 @@ Zoan, and says when that Zoan has no failure form. Never whether it is a success
   second fruit (Race's Green Blood Heart), who takes it as his second: see [Second fruits](second-fruits.md).
 - The SMILE is lost on death as the base mod loses a fruit: kept on respawn only with the base mod's "Keep Devil Fruit".
   It is never reborn in an apple: nothing of it is in the world's fruit record.
-- The encyclopedia never records a SMILE, success or not (the maintainer's choice, 2026-11-12).
+- The encyclopedia never records a SMILE, success or not.
 
 `Smiles.give(entity, data)` makes any living entity a SMILE user without the curse checks: an NPC given one by an addon.
 Pirate NPCs may spawn with a failed SMILE (`npcSmileChance`, *since 6.8.0*): see [Devil Fruits on NPCs](npc-fruits.md).
@@ -76,7 +75,7 @@ What a failed SMILE of a Zoan turns its eater into is declared by any addon, for
 made, by their weights. A Zoan that declares none gives a SMILE that does nothing on failure.
 
 ```java
-// the form: a DataMorphInfo like any other (#906), registered in the addon's own registry
+// the form: a DataMorphInfo like any other, registered in the addon's own registry
 public static final RegistryObject<MorphInfo> BISON_SMILE_HORNS = REGISTRY.registerMorph("bison_smile_horns",
         () -> new DataMorphInfo("morph.mymod.bison_smile_horns").texture(TEXTURE).partial().hidesArms());
 
@@ -104,7 +103,7 @@ SmileForms.declare(ModFruits.USHI_USHI_NO_MI_BISON, SmileForm.of(MyMorphs.BISON_
 ## The other colour of a success
 
 A success is the Zoan's power with one exception: its hybrid and full forms are always drawn in another colour
-(Momonosuke's pink Uo Uo; the maintainer's rule). The SMILE's `hue`, rolled when it is made, turns the form's colours.
+(Momonosuke's pink Uo Uo). The SMILE's `hue`, rolled when it is made, turns the form's colours.
 
 **Palettes.** A Zoan form texture is split into grey **channels** (fur, belly, stripes...) and a **fixed layer** drawn
 as it is (eyes, teeth, horns, hooves). Each channel is coloured by a gradient, as the generated NPC skins are
@@ -135,8 +134,7 @@ Zoan keeps the fallback. AkumaLib ships the Bison's two forms (`SmileColourGameT
 **Fallback.** A texture with no palette (not done yet, or another addon's Zoan) keeps its look, and a success of it is
 drawn with the whole texture's hue turned (`ZoanColours.hueShift`).
 
-**Pale Zoans.** Every colour of a success is at least 45 % saturated (`ZoanColours.MIN_SATURATION`, the maintainer's
-choice of 2026-11-13 after the Wolf barely changed): a grey takes the texture's own main hue, then turns. Blacks, and
+**Pale Zoans.** Every colour of a success is at least 45 % saturated (`ZoanColours.MIN_SATURATION`): a grey takes the texture's own main hue, then turns. Blacks, and
 whites with no colour (eyes, teeth), stay as they are. A palette's usual look is untouched.
 
 **Drawing.** Only a successful SMILE user is drawn differently; everyone else, the real Zoan's user included, is drawn

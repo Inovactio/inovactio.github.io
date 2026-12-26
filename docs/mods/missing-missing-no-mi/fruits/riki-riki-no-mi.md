@@ -3,6 +3,7 @@
 tags:
   - "awakening"
   - "awakened"
+  - "Tearing the Mountain"
 ---
 
 # Riki Riki no Mi
@@ -15,7 +16,7 @@ tags:
 | **Theme** | Strength |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
 | **Chance per opening** | iron **1.18%**, wooden **0.059%** ([how it works](index.md#box-odds)) |
-| **Abilities** | 9: 8 active, 1 passive |
+| **Abilities** | 10: 9 active, 1 passive |
 
 Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit.
 
@@ -29,11 +30,25 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 The user is abnormally strong. Their bare hits are harder, all their hits throw further and their hands break blocks faster
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Punch Damage | +4 |
 | Knockback | +1 |
 | Breaks Blocks by Hand | x2 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Punch Damage | <span class="awk-v">+6</span> |
+| Knockback | +1 |
+| Breaks Blocks by Hand | x2 |
+
+</div>
 
 ## Mountain Throw { #riki-mountain-throw }
 
@@ -54,6 +69,8 @@ The hole closes after a while
 | Damage | 30 |
 | Range | 5 blocks (area) |
 
+The mass is 5 blocks wide and 3 deep.
+
 </div>
 
 <div class="awk-a" markdown>
@@ -65,7 +82,9 @@ The hole closes after a while
 | Cooldown | 40 s |
 | Hold | 10 s |
 | Damage | <span class="awk-v">30 (+15)</span> |
-| Range | 5 blocks (area) |
+| Range | <span class="awk-v">7 blocks (area)</span> |
+
+The mass is <span class="awk-v">7 blocks wide</span> and 3 deep.
 
 </div>
 
@@ -87,6 +106,8 @@ Hits on the user set it free. It lasts less on players and bosses
 | Hold | 5 s |
 | Damage | 12 |
 
+Players and bosses are held for 2.5 seconds. The enemy gets free once the user has taken 6 damage.
+
 </div>
 
 <div class="awk-a" markdown>
@@ -96,8 +117,10 @@ Hits on the user set it free. It lasts less on players and bosses
 | Damage type | Blunt, Indirect |
 | Haki | Hardening |
 | Cooldown | 15 s |
-| Hold | 5 s |
+| Hold | <span class="awk-v">8 s</span> |
 | Damage | <span class="awk-v">12 (+6)</span> |
+
+Players and bosses are held for <span class="awk-v">4 seconds</span>. The enemy gets free once the user has taken <span class="awk-v">10 damage</span>.
 
 </div>
 
@@ -127,7 +150,7 @@ The user slams both fists on the ground. The shock hurts the enemies around them
 | Haki | Hardening |
 | Cooldown | 12 s |
 | Damage | <span class="awk-v">14 (+7)</span> |
-| Range | 5 blocks (area) |
+| Range | <span class="awk-v">8 blocks (area)</span> |
 
 </div>
 
@@ -156,10 +179,10 @@ The user draws their fist back and lets it go on the enemy in front of them. The
 |---|---|
 | Damage type | Fist, Physical |
 | Haki | Hardening |
-| Cooldown | 15 s |
-| Charge | 3 s |
+| Cooldown | <span class="awk-v">10 s</span> |
+| Charge | <span class="awk-v">2 s</span> |
 | Damage | <span class="awk-v">8–40 (+4–+20)</span> |
-| Range | 3.5 blocks (line) |
+| Range | <span class="awk-v">5 blocks (line)</span> |
 
 </div>
 
@@ -191,11 +214,11 @@ The fall does them no harm and its shock hurts and throws back the enemies aroun
 |---|---|
 | Damage type | Blunt, Indirect |
 | Haki | Hardening |
-| Cooldown | 8–20 s |
+| Cooldown | <span class="awk-v">6–15 s</span> |
 | Charge | 4 s |
 | Leap Height | 9–60 blocks |
 | Damage | <span class="awk-v">4–24 (+2–+12)</span> |
-| Range | 2.5–8 blocks (area) |
+| Range | <span class="awk-v">2.5–11 blocks (area)</span> |
 
 </div>
 
@@ -228,9 +251,9 @@ The hole closes after a while
 | Damage type | Blunt, Indirect |
 | Haki | Imbuing |
 | Cooldown | 20 s |
-| Hold | 10 s |
-| Damage | <span class="awk-v">42 (+21)</span> |
-| Sweeps | 3 |
+| Hold | <span class="awk-v">15 s</span> |
+| Damage | <span class="awk-v">70 (+35)</span> |
+| Sweeps | <span class="awk-v">5</span> |
 | Range | 6 blocks (area) |
 
 </div>
@@ -254,6 +277,8 @@ The hole closes after a while
 | Chunks | 7 |
 | Range | 46.38 blocks (line) |
 
+The chunks spread over a fan of 50 degrees.
+
 </div>
 
 <div class="awk-a" markdown>
@@ -263,9 +288,11 @@ The hole closes after a while
 | Damage type | Blunt, Indirect |
 | Haki | Special |
 | Cooldown | 16 s |
-| Damage | <span class="awk-v">35 (+17.5)</span> |
-| Chunks | 7 |
+| Damage | <span class="awk-v">55 (+27.5)</span> |
+| Chunks | <span class="awk-v">11</span> |
 | Range | 46.38 blocks (line) |
+
+The chunks spread over a fan of <span class="awk-v">70 degrees</span>.
 
 </div>
 
@@ -296,7 +323,40 @@ The user claps their hands and the shock goes out in front of them. The enemies 
 | Haki | Hardening |
 | Cooldown | 14 s |
 | Damage | <span class="awk-v">6 (+3)</span> |
-| Stun | 1.5 s |
+| Stun | <span class="awk-v">2.5 s</span> |
 | Range | 8 blocks (cone) |
+
+</div>
+
+<div class="awk-only" markdown>
+
+## Tearing the Mountain { #riki-tearing-the-mountain }
+
+![](../abilities/riki-tearing-the-mountain.png){ .ability-icon } *Active · Awakening*
+
+Awakened. The user digs their hands into the ground, tears out a whole hill and holds it over their head, with everyone who was standing on it. They can walk, jump and use [Leap](#riki-leap) with it. Used again it is smashed upside down where they look, and hurts the enemies around and those on it.
+
+Still held at the end, it falls where the user stands. The ground is whole again after a while.
+
+| Stat | Value |
+|---|---|
+| Damage type | Blunt, Indirect |
+| Haki | Special |
+| Cooldown | 90 s |
+| Charge | 2 s |
+| Hold | 15 s |
+| Damage | 60 |
+| Range | 16 blocks (area) |
+
+- **The hill** is 25 blocks wide and 10 deep, about 2,200 blocks. It is torn out in front of the user.
+- **The throw**: the hill can be smashed up to 32 blocks away. The user swings it for 0.3 seconds, then it flies for 0.75 seconds. The damage is for every enemy within 16 blocks of where it falls.
+- **While they hold it**, the user can't use their other techniques of the fruit, Leap aside. The shock of a Leap's landing spares the bodies on the hill.
+- It can't be cast with something already in the user's hands, as with [Lift](#riki-lift) or [Mountain Throw](#riki-mountain-throw).
+- **The ground**: the hill leaves a hole, and heaps of rubble where it falls. The hole closes and the heaps go away 20 seconds after the fall.
+- **Under a roof** the hill is smaller, as thick as fits between the user's hands and the ceiling. Its damage and its range stay the same.
+- It is cast on the ground only, where the user may change blocks. About half of the hill's ground must be there to tear, else nothing happens and the user waits a moment.
+- The user can't walk while they dig. Pushed more than 1.5 blocks away, they let go, for a share of the cooldown.
+- If the user dies, leaves the world or loses their powers with the hill in their hands, the ground comes back at once and nobody is hurt. The cooldown starts when the hill leaves their hands.
+- Size: a bigger user's hill is bigger, up to 37 blocks wide. The range of its blow keeps growing with the user's size. NPCs never use it.
 
 </div>

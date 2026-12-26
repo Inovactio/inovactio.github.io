@@ -9,7 +9,7 @@ A humanoid pose written against `HumanoidModel` shows on a player. Whether it sh
 | **full** morph on a quadruped or other non-humanoid model | **nothing** |
 
 !!! note "A hybrid that is a human with additions keeps the race body (since 7.3.0)"
-    The maintainer's rule (2026-12-17): such a hybrid (wings, ears, a tail, claws over the player, nothing of him hidden or reshaped) keeps a race's long legs, long arms, neck or broad chest, and its additions follow them. Build it as grafts on the player's parts and declare it with `DataMorphInfo.keepsBody()` or `AkumaBody.keptUnder`. Only a remade body keeps its own model on a man's limbs. See [Races, body shape](../utilities/races.md#body-shape).
+    Such a hybrid (wings, ears, a tail, claws over the player, nothing of him hidden or reshaped) keeps a race's long legs, long arms, neck or broad chest, and its additions follow them. Build it as grafts on the player's parts and declare it with `DataMorphInfo.keepsBody()` or `AkumaBody.keptUnder`. A hybrid with a beast's lower body can keep all but the legs: `keepsBody()` with `hidesLegs()` (since 7.4.0). Only a remade body keeps its own model on a man's limbs. See [Races, body shape](../utilities/races.md#body-shape).
 
 ## How a full morph renders an animation
 
@@ -164,3 +164,19 @@ PlayerPoses.register((entity, model) -> {
 ```
 
 The base mod puts the parts back to rest, scales included, before each `setupAnim`: nothing set here leaks into the next frame or onto another entity.
+
+## A hybrid with a head of its own: `WornHead`
+
+*Since 7.4.0, on 1.21.1 only.* A partial form that hides the player's head and puts its own elsewhere (a giraffe's, at the end of its neck) leaves what he wears on his head at his shoulders: a helmet, an Oni's horns. `WornHead.seat`, called from the form's `postRenderCallback`, puts his hidden head where the hybrid's is, and every layer that copies it follows:
+
+```java
+@Override
+@OnlyIn(Dist.CLIENT)
+public void postRenderCallback(LivingEntity entity, LivingEntityRenderer<?, ?> renderer, PoseStack stack, float partialTick) {
+    super.postRenderCallback(entity, renderer, stack, partialTick);
+    // size: a man's head (8 wide) to the hybrid's; up and forward, in px, from the last part's pivot
+    WornHead.seat(entity, renderer, graft, partialTick, 0.8F, 0.0F, 1.5F, graft::headChain);
+}
+```
+
+`graft` is the model put in `PARTIAL_MORPHS_RENDERERS`, and `headChain` its parts from the one it draws down to its head. Call it at every callback: the layers drawn after the hybrid (the horns) need the second one. The head is given back once the body is drawn.

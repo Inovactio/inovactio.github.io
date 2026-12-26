@@ -1,6 +1,112 @@
 # Changelog
 
-Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). Up to 7.1.0, the 1.21.1 files kept the version number of the 1.20.1 version they were ported from; 7.2.0 and 7.3.0 are published for 1.21.1 only. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). Up to 7.1.0, the 1.21.1 files kept the version number of the 1.20.1 version they were ported from; 7.2.0, 7.3.0 and 7.4.0 are published for 1.21.1 only. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+
+## 7.4.0 for Minecraft 1.21.1 { #v7-4-0-1-21-1 }
+
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-26 · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/10631280)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Logias you can see dodge, and far fewer missed blows on a slow connection.</strong> A Logia's body now opens where a blow goes
+through it, and an arrow flies on. Rushes and dives hit what they go through even when the player is far from the server.
+The view rises behind the biggest beasts, big NPCs walk up to their target, and several faults that closed a game or
+stopped a server are fixed.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong> and <strong>Mine Mine no Mi 1.21.1-0.11.1</strong> or
+newer. JEI, EMI and Curios are optional. Install it on the client and on the server.</p>
+<p>⚠️ <strong>Update the server and every client together</strong>: the network protocol goes from 28 to 31, so an older AkumaLib cannot
+join.</p>
+<p>⚠️ <strong>The published addons for 1.21.1</strong> (Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Rework Rework no Mi 1.0.0, Sky
+Island 1.1.1, Impel Down 1.0.0, InoFruits 4.0.1, Awaken Path 2.4.0) run on it as they are.</p>
+<hr />
+<h2>New</h2>
+<ul>
+<li><strong>A blow that goes through a Logia is seen.</strong> The body opens where the blow passes, shows its element, and closes: a hole
+    for a fist, an arrow or a shot, a tilted cut for a blade. An ability worth a quarter of the user's whole health turns the
+    whole body to its element for a moment. Fire, lightning, light, magma, smoke, gas, snow, sand and ice each open in their
+    own way. It works on Mine Mine no Mi's nine Logias, on players and NPCs, in any form. What hurts and what goes through
+    do not change.</li>
+<li><strong>An arrow that a Logia lets through flies on</strong> and may hit who stands behind, instead of bouncing off. So do tridents and
+    Mine Mine no Mi's spear and chakram. Haki, Seastone and shields stop them as before.</li>
+<li><strong>A server can turn both off</strong>: <code>logiaDodge = false</code>, in the <code>[logiaDodge]</code> part of
+    <code>serverconfig/akumalib-server.toml</code>.</li>
+<li><strong>The view from behind rises over a big beast's back</strong>, and the middle of the screen stays on what the user aims at. It is
+    seen on the biggest forms of the addons that use it.</li>
+</ul>
+<h2>Changed</h2>
+<ul>
+<li><strong>Big NPCs reach their target.</strong> A whole Zoan form or a giant used to stop a block or two short of a target that stood
+    still, and hit nothing. It now walks those last blocks, so it hits more often. <code>fixNpcMeleeWalk = false</code>, in the
+    <code>[baseModFixes]</code> part of <code>serverconfig/akumalib-server.toml</code>, gives back the old behaviour.</li>
+<li><strong>A flying NPC stays on a target hidden for less than 3 seconds</strong>, behind a tree for example, instead of landing at once.</li>
+<li><strong>An arm keeps its Haki in first person</strong> while an ability plays, and a body of gold, iron, stone or wood keeps its own arms
+    and legs.</li>
+<li><strong>Digging under the ground is easier.</strong> The user can go in with a stone or a root beside them, follows the slopes and
+    passes over buried rock. They no longer come up through the stone floor of a building.</li>
+<li><strong>The view from behind glides</strong> when the user comes out of the ground, instead of jumping.</li>
+<li><strong>The dust of a transformation</strong> no longer covers the user's own view.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>An NPC with a Devil Fruit could freeze the server, or even crash it</strong>, when its target was very far away or in another
+    world.</li>
+<li><strong>Hitting a pirate's summon no longer closes the game</strong> of the player who hits it, on a dedicated server (Hoya Hoya's
+    genie, for example).</li>
+<li><strong>Placing a wanted poster on a dedicated server no longer closes the game.</strong></li>
+<li><strong>A server no longer crashes</strong> when Higuma, Arlong, Chew, Kuroobi, Kuro, Gin or Pearl appears or is hit at the wrong
+    moment.</li>
+<li><strong>Rushes and dives on a slow connection</strong>: they hit everyone they go through, they no longer end before they start, and a
+    dive stops where it aims instead of swinging back and forth.</li>
+<li><strong>A server that falls behind</strong> no longer cuts a dive short, nor makes a transformation jump ahead.</li>
+<li><strong>A body that is let go no longer flies off.</strong> When a hold ended at the wrong moment, the one held could be thrown up to
+    70 blocks high.</li>
+<li><strong>Items kept in a Devil Fruit's storage or in a cyborg's body</strong> (pocket, scroll, swamp, belly oven, storage and furnace
+    modules, parts) come back from a challenge as they went in, neither lost nor doubled.</li>
+<li><strong>Awakened lands work under a roof</strong>: in a cave or a house, the floor around the user turns, not the mountain above.</li>
+<li><strong>The plants an awakened land covered</strong> come back whole when the land goes away.</li>
+<li><strong>Holes and walls that go away by themselves</strong> also go away when the server was killed in the middle.</li>
+<li><strong>Ending a flight in the air no longer kicks the player</strong> from a server where <code>allow-flight</code> is off. It happened after more
+    than 4 s of flight, with every fruit that flies, Mine Mine no Mi's too. The player now has the usual 4 s to come back
+    down, so <code>allow-flight=true</code> is still the setting to use. <code>fixFlightKick = false</code>, in the <code>[baseModFixes]</code> part of
+    <code>serverconfig/akumalib-server.toml</code>, turns this fix off.</li>
+<li><strong>A fruit's flight ends in creative and spectator mode.</strong> The user stayed stuck in the air.</li>
+<li><strong>No more red flash</strong> when a form ends or changes and takes back the health it gave.</li>
+<li><strong>With shaders</strong>, parts of a form are no longer drawn a second time in the sky, and the fog of short sight and of the dark
+    and smoke lands hides what it should.</li>
+<li><strong>A helmet and an Oni's horns</strong> sit on a hybrid's own head, and Punk Corna Dio no longer makes the horns three times too
+    big.</li>
+<li><strong>A player saved in a form with a long body</strong> (Missing's Anaconda, King Cobra, Caterpillar and Seiryu) keeps their whole
+    combat bar, and is back in their normal body when they log in. They could lose every ability placed after the form, and
+    stay stuck in it.</li>
+<li><strong>A long body met on the way can be hit again.</strong> A player who logged in near one, or came back to it, hit nothing.</li>
+<li><strong>The combat bar keeps its abilities</strong> when the server changes which fruits are replaced while someone plays.</li>
+<li><strong>An NPC captain loaded from a save</strong> always keeps the abilities of its fruit.</li>
+</ul>
+<h2>For addon makers</h2>
+<ul>
+<li><strong>Logia dodge</strong>: <code>LogiaBodyAbility</code> instead of <code>LogiaInvulnerabilityAbility</code>, with <code>DodgeMatters.register</code> on the client
+    (families <code>BURNS</code>, <code>FLOWS</code>, <code>GRAINS</code>, <code>CRYSTALS</code>, <code>SPLINTERS</code>, <code>DRIPS</code>, <code>SWALLOWS</code>, <code>SHEETS</code>), or <code>LogiaDodge.declare</code>
+    for a class you keep. A Logia that declares nothing does not change.</li>
+<li><strong>Rushes and late players</strong>: <code>RushThroughAbility</code> (a rush through everybody, straight or turning, in the air or along the
+    ground, with walls that break or stun), <code>AkumaSweep</code>, <code>LateSteps</code>, and <code>LateGame</code> to test them.</li>
+<li><strong>Holds</strong>: <code>HoldBudget</code> (one chain of holds, then a respite), <code>Pins</code> (a body nailed where it stands), <code>Suction</code> (a breath
+    drawn in), and <code>SwallowedBodies.Spec.struggle</code> / <code>spitFrom</code>.</li>
+<li><strong>NPCs</strong>: <code>NpcFlight</code> and <code>ApproachFlightGoal</code> (fight on the ground, fly only to reach a target), <code>HitAndRunGoal</code>,
+    <code>HeldMelee</code>.</li>
+<li><strong>Ground</strong>: <code>TornColumns</code>, <code>MovedGround</code>, a <code>TornGroundEntity</code> that floats, <code>DrawnGround</code>, <code>GroundMarkEntity</code>, and the block
+    tag <code>akumalib:underground/around</code>.</li>
+<li><strong>Drawing</strong>: <code>BodyPieces</code> (a body drawn in pieces, a window in a chest), <code>ZoneEffects</code>, <code>LightEffects</code>, <code>FireBrush</code>,
+    <code>SheetBrush</code>, <code>GroundLight</code>, and the particles <code>METAL_SPARK</code>, <code>GLOWING_FLAME</code>, <code>GLOWING_GLINT</code> and <code>GLOWING_RING</code>.</li>
+<li><strong>Forms</strong>: <code>DataMorphInfo.cameraRise</code> and <code>raisesTail</code>, <code>FormSizes.declareHybrid</code>, <code>WornHead.seat</code>,
+    <code>AutoAwakenedForms.keepStats</code>, <code>AkumaHorns.size</code>.</li>
+<li><strong>First person</strong>: <code>ArmGestures</code> lays the Haki by default, <code>armGirth</code>, <code>heldItem</code>; <code>FirstPersonLimbs.ownLeg</code> and
+    <code>restingLeg</code>; <code>PoseAnimation.Pose.handed</code> and <code>MirroredBody</code> for left-handed bodies.</li>
+<li><strong>Other</strong>: <code>HeldKey</code>, <code>HeldInputs.presses</code>, <code>BareHand.strike</code>, <code>AwakenedLines</code>, <code>HealthLost</code>, <code>ChallengeBag</code>,
+    <code>FruitReplacements.declareAbility</code>, <code>AkumaAim.withinSized</code>, a <code>ShortSight.apply</code> that shows your own effect, and a
+    <code>SquadAbility</code> whose size and return are read for each user.</li>
+</ul>
+<p>No signature was removed or changed. An addon that uses any of the new pieces declares <code>versionRange = "[7.4.0,)"</code>. Leave the
+top of the range open.</p>
+</div>
 
 ## 7.3.0 for Minecraft 1.21.1 { #v7-3-0-1-21-1 }
 

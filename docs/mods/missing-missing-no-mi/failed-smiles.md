@@ -43,7 +43,7 @@ A few Zoans [have no failed form](index.md#which-zoans-have-no-failed-smile-form
 
 - ![](abilities/throat-pounce.png){ .ability-mini } **Throat Pounce**: The leopard leaps at the nearest enemy in front of the user and comes down on them, hurting and slowing them.
   Cooldown **10 s** · Damage **22.5** · Range **8 blocks (line)**
-- ![](abilities/rending-claws.png){ .ability-mini } **Rending Claws**: The leopard's paws swipe three times in front of the user.
+- ![](abilities/rending-claws.png){ .ability-mini } **Rending Claws**: The leopard's paws swipe three times in front of the user. A sword in hand adds nothing to the damage.
   Cooldown **8 s** · Damage **30**
 
 ### Ryu Ryu no Mi, Model: Allosaurus { #smile-ryu-ryu-no-mi-model-allosaurus }

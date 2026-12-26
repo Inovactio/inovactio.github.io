@@ -257,4 +257,6 @@ Awakened. The ground around where the user stands becomes a cloth. Rows of stitc
 | Sewn For | 1 s |
 | Thread Pulled | 40 |
 
+- The area grows with the user's size, up to 48 blocks.
+
 </div>

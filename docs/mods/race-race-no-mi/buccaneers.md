@@ -218,6 +218,10 @@ The user punches the nearest enemy in front of them and throws it far. The more 
 |---|---|
 | Cooldown | 15 s |
 | Damage | 10, up to 20 |
+| Blows remembered | 5 s |
+
+- **What counts** is the health the user really lost, after their armor and protections, whatever took it: a quarter of their maximum health lost makes the punch deal 15, half of it or more makes it deal 20. A punch that lands uses up what was remembered.
+- *Since 1.1.1* the health lost in a fight counts: before, the punch stayed at 10 whoever struck the user.
 
 <!-- animations -->
 ??? example "Animations"

@@ -281,4 +281,6 @@ Awakened. The ground around where the user stands waves like a flag. Each wave h
 | Last Blow | 40 |
 | Held For | 2 s |
 
+- The area grows with the user's size, up to 48 blocks.
+
 </div>

@@ -32,8 +32,6 @@ dependencies {
 !!! warning "The file id changes with every release"
     A Cursemaven coordinate is `curse.maven:<slug>-<project id>:<file id>`. The project id, `1678152`, never changes; the **file id identifies one specific upload**. To move to a newer AkumaLib, open its file on the [CurseForge files page](https://www.curseforge.com/minecraft/mc-mods/akumalib/files) and copy the number at the end of its URL.
 
-    A Modrinth release is under review. Once it is approved, the dependency can be declared by version number instead.
-
 !!! note "Always through `fg.deobf`"
     The published jar is reobfuscated, like every Forge mod on CurseForge. `fg.deobf` maps it back to the names your code compiles against. If you develop the library and your addon side by side, see [Development](development.md) for the composite build instead.
 
@@ -59,7 +57,7 @@ Then declare AkumaLib as a required dependency, so Forge shows its missing-mod s
 
 The 1.21.1 line is a NeoForge 1.21.1 project built with **ModDevGradle** (`net.neoforged.moddev`), NeoForge **21.1.208** or later and Java **21**. NeoForge runs on Mojang's names: there is no `fg.deobf`, no reobfuscation and no refmap.
 
-The jars of the 1.21.1 line carry Minecraft's version in their **maven version**: AkumaLib is `1.21.1-7.3.0` (`akumalib-1.21.1-7.3.0.jar`) and the base mod `1.21.1-0.11.1`. The game itself sees the **mod version**, without the prefix: `7.3.0` and `0.11.1`. That is the one a version range uses.
+The jars of the 1.21.1 line carry Minecraft's version in their **maven version**: AkumaLib is `1.21.1-7.4.0` (`akumalib-1.21.1-7.4.0.jar`) and the base mod `1.21.1-0.11.1`. The game itself sees the **mod version**, without the prefix: `7.4.0` and `0.11.1`. That is the one a version range uses.
 
 ```groovy title="build.gradle"
 plugins {
@@ -72,8 +70,8 @@ neoForge {
 
 dependencies {
     implementation "maven.modrinth:mine-mine-no-mi:1.21.1-0.11.1"
-    // AkumaLib 7.3.0 for 1.21.1 on CurseForge: project 1678152, file 10424298
-    implementation "curse.maven:akumalib-1678152:10424298"
+    // AkumaLib 7.4.0 for 1.21.1 on CurseForge: project 1678152, file 10631280
+    implementation "curse.maven:akumalib-1678152:10631280"
 }
 ```
 
@@ -85,7 +83,7 @@ The dependency is declared in `neoforge.mods.toml`, with `type` instead of `mand
 [[dependencies.yourmodid]]
     modId = "akumalib"
     type = "required"
-    versionRange = "[7.3.0,)"
+    versionRange = "[7.4.0,)"
     ordering = "AFTER"
     side = "BOTH"
 
@@ -98,7 +96,7 @@ The dependency is declared in `neoforge.mods.toml`, with `type` instead of `mand
 ```
 
 !!! warning "The mod version, not the maven version"
-    A version range is compared with the mod version the game sees: write `[7.3.0,)`, not `[1.21.1-7.3.0,)`.
+    A version range is compared with the mod version the game sees: write `[7.4.0,)`, not `[1.21.1-7.4.0,)`.
 
 ## 2. Create your registry
 

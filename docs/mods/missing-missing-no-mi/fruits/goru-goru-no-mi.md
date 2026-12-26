@@ -3,6 +3,7 @@
 tags:
   - "awakening"
   - "awakened"
+  - "City of Gold"
 ---
 
 # Goru Goru no Mi
@@ -14,8 +15,8 @@ tags:
 | **Type** | Paramecia |
 | **Theme** | Gold |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
-| **Abilities** | 12: 10 active, 2 passive |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
+| **Abilities** | 13: 11 active, 2 passive |
 | **Transformations** | [Golden Armour](#golden-armour), [Golden Tesoro](#golden-tesoro) |
 | **Effects applied** | ![](../effect-icons/gold-dust.png){ .effect-mini }[Gold Dust](../effects.md#effect-gold-dust), ![](../effect-icons/golden-statue.png){ .effect-mini }[Golden Statue](../effects.md#effect-golden-statue) |
 
@@ -58,13 +59,47 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 ![](../abilities/gold-hoard.png){ .ability-icon } *Passive*
 
-Shows the gold the user can use, a gold nugget counts for 1, an ingot for 9 and a block for 81, and pulls the nearby gold items to them. The gold is shown in green when there are enough gold blocks around them to use the abilities for free.
+Shows the gold the user can use, a gold nugget counts for 1, an ingot for 9 and a block for 81, and pulls the nearby gold items to them. The gold is shown in green when there are at least 16 gold blocks around them, their abilities are then free.
+
+<div class="awk-n" markdown>
+
+| Stat | Value |
+|---|---|
+| Gold Pull Range | 8 blocks |
+| Gold Blocks Range | 3 blocks |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Gold Pull Range | <span class="awk-v">16 blocks</span> |
+| Gold Blocks Range | <span class="awk-v">5 blocks</span> |
+
+</div>
 
 ## Golden Senses { #golden-senses }
 
 ![](../abilities/golden-senses.png){ .ability-icon } *Passive*
 
 The user sees everyone covered in gold dust through walls.
+
+<div class="awk-n" markdown>
+
+| Stat | Value |
+|---|---|
+| Range | 48 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Range | <span class="awk-v">72 blocks (area)</span> |
+
+</div>
 
 ## Gold Dust { #gold-dust }
 
@@ -74,11 +109,25 @@ Applies ![](../effect-icons/gold-dust.png){ .effect-mini }[Gold Dust](../effects
 
 The user showers everyone around them with gold dust, marking them for 2 minutes. Water washes the gold dust off.
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 20 s |
 | Gold Spent | <span class="stat-malus">9</span> |
 | Range | 8 blocks (area) |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 20 s |
+| Gold Spent | <span class="stat-malus">9</span> |
+| Range | <span class="awk-v">12 blocks (area)</span> |
+
+</div>
 
 ## Golden Statue { #golden-statue }
 
@@ -90,6 +139,8 @@ The user turns the enemy covered in gold dust they are looking at into a golden 
 
 Use the ability again to release the enemy
 
+<div class="awk-n" markdown>
+
 | Stat | Value |
 |---|---|
 | Cooldown | 30 s |
@@ -97,6 +148,20 @@ Use the ability again to release the enemy
 | Hold | 4–10 s |
 | Range | 16 blocks (line) |
 | Statue Health | 30 |
+
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | 30 s |
+| Gold Held | <span class="stat-malus">72</span> |
+| Hold | <span class="awk-v">6–15 s</span> |
+| Range | 16 blocks (line) |
+| Statue Health | <span class="awk-v">45</span> |
+
+</div>
 
 ## Gon Bomba { #gon-bomba }
 
@@ -140,11 +205,11 @@ As Golden Tesoro the golem punches with Gon Inferno instead, a bigger exploding 
 | Gold Held | <span class="stat-malus">18</span> | <span class="stat-malus">18</span> |
 | Damage | <span class="awk-v">16 (+8)</span> | <span class="awk-v">22 (+11)</span> |
 | Burst Damage | — | <span class="awk-v">10 (+5)</span> |
-| Range | 8 blocks (cone) | 3 blocks (area) |
+| Range | <span class="awk-v">12 blocks (cone)</span> | <span class="awk-v">4.5 blocks (area)</span> |
 | Golem Cooldown | 20 s | 20 s |
 | Golem Fist Damage | <span class="awk-v">26 (+13)</span> | <span class="awk-v">26 (+13)</span> |
 | Golem Burst Damage | <span class="awk-v">12 (+6)</span> | <span class="awk-v">12 (+6)</span> |
-| Golem Burst Range | 2.5 blocks | 2.5 blocks |
+| Golem Burst Range | <span class="awk-v">3.75 blocks</span> | <span class="awk-v">3.75 blocks</span> |
 
 </div>
 
@@ -154,9 +219,9 @@ As Golden Tesoro the golem punches with Gon Inferno instead, a bigger exploding 
 
 ![Gon Lancia](../objects/gon-lancia.png){ .form-picture }
 
-The user fires 9 golden spikes from their fingertips where they are looking, the gold of each spike is left where it lands.
-
 <div class="awk-n" markdown>
+
+The user fires 9 golden spikes from their fingertips where they are looking, the gold of each spike is left where it lands.
 
 | Stat | Value |
 |---|---|
@@ -170,12 +235,14 @@ The user fires 9 golden spikes from their fingertips where they are looking, the
 
 <div class="awk-a" markdown>
 
+The user fires <span class="awk-v">14 golden spikes</span> from their fingertips where they are looking, the gold of each spike is left where it lands.
+
 | Stat | Value |
 |---|---|
 | Damage type | Projectile |
 | Haki | Imbuing |
 | Cooldown | 10 s |
-| Gold Thrown | <span class="stat-malus">9</span> |
+| Gold Thrown | <span class="awk-v"><span class="stat-malus">14</span></span> |
 | Damage | <span class="awk-v">3 (+1.5)</span> |
 
 </div>
@@ -211,7 +278,7 @@ With the **Alt key** it is **Gon L'ira di Dio**: the user throws a huge golden t
 | Cooldown | 16 s | 14 s |
 | Gold Thrown | <span class="stat-malus">36</span> | — |
 | Damage | <span class="awk-v">14 (+7)</span> | <span class="awk-v">26 (+13)</span> |
-| Range | 10 blocks (line) | 16 blocks (line) |
+| Range | <span class="awk-v">15 blocks (line)</span> | <span class="awk-v">24 blocks (line)</span> |
 | Gold Held | — | <span class="stat-malus">36</span> |
 
 </div>
@@ -248,7 +315,7 @@ Use the ability again to release the enemy
 | Haki | Special |
 | Cooldown | 16 s |
 | Gold Held | <span class="stat-malus">36</span> |
-| Hold | 5.5 s |
+| Hold | <span class="awk-v">8.5 s</span> |
 | Damage | <span class="awk-v">2–12 (+1–+6)</span> |
 | Range | 14 blocks (line) |
 
@@ -282,7 +349,7 @@ The user forms a long golden blade on their arm and slashes all the enemies in f
 | Cooldown | 8 s |
 | Gold Held | <span class="stat-malus">18</span> |
 | Damage | <span class="awk-v">18 (+9)</span> |
-| Range | 4 blocks (cone) |
+| Range | <span class="awk-v">6 blocks (cone)</span> |
 
 </div>
 
@@ -293,6 +360,8 @@ The user forms a long golden blade on their arm and slashes all the enemies in f
 ![Golden Armour](../forms/golden-armour.png){ .form-picture }
 
 The user covers their whole body with gold, becoming much tougher and harder to push, but heavier and slower.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -310,6 +379,28 @@ The user covers their whole body with gold, becoming much tougher and harder to 
 | Armor Toughness | +6 |
 | Speed | <span class="stat-malus">x0.75</span> |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Gold Held | <span class="stat-malus">144</span> |
+| Cooldown | 20 s |
+| Hold | ∞ s |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Knockback Resistance | +0.6 |
+| Armor | <span class="awk-v">+18</span> |
+| Punch Damage | <span class="awk-v">+6</span> |
+| Armor Toughness | +6 |
+| Speed | <span class="awk-v"><span class="stat-malus">x0.85</span></span> |
+
+</div>
+
 ## Golden Tesoro { #golden-tesoro }
 
 ![](../abilities/golden-tesoro.png){ .ability-icon } *Active · Transformation*
@@ -317,6 +408,8 @@ The user covers their whole body with gold, becoming much tougher and harder to 
 ![Golden Tesoro](../forms/golden-tesoro.png){ .form-picture }
 
 The user creates a giant golden body around them, the hits damages the gold instead of the user and it repairs itself while standing among gold blocks. The golem breaks when there is no gold left. The size can be changed before using it, a bigger golem is slower and golems can't jump.
+
+<div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
@@ -364,6 +457,60 @@ The user creates a giant golden body around them, the hits damages the gold inst
 | Punch Damage | +20 |
 | Step Height | +1.5 |
 
+</div>
+
+<div class="awk-a" markdown>
+
+| Stat | Value |
+|---|---|
+| Cooldown | <span class="awk-v">40 s</span> |
+| Hold | ∞ s |
+
+**Golden Tesoro**
+
+| Stat | Value |
+|---|---|
+| Size | x2.5 |
+| Gold Held | <span class="stat-malus">144</span> |
+| Gold Body | 288 |
+| Fist Damage | <span class="awk-v">+30</span> |
+| Movement Speed | <span class="stat-malus">-25 %</span> |
+
+**Great Golden Tesoro**
+
+| Stat | Value |
+|---|---|
+| Size | x5 |
+| Gold Held | <span class="stat-malus">288</span> |
+| Gold Body | 576 |
+| Fist Damage | <span class="awk-v">+52</span> |
+| Movement Speed | <span class="stat-malus">-50 %</span> |
+
+**Huge Golden Tesoro**
+
+| Stat | Value |
+|---|---|
+| Size | x8 |
+| Gold Held | <span class="stat-malus">576</span> |
+| Gold Body | 1,152 |
+| Fist Damage | <span class="awk-v">+75</span> |
+| Movement Speed | <span class="stat-malus">-75 %</span> |
+
+**Stats while active**
+
+| Stat | Value |
+|---|---|
+| Knockback Resistance | +1 |
+| Block Reach | +2 |
+| Entity Reach | +2 |
+| Fall Resistance | +500 |
+| Punch Damage | <span class="awk-v">+30</span> |
+| Step Height | +1.5 |
+
+<span class="awk-v">Away from gold blocks the golem also repairs itself, but half as fast.</span>
+
+</div>
+
 ## Gon Fuoco di Dio { #gon-fuoco-di-dio }
 
 ![](../abilities/gon-fuoco-di-dio.png){ .ability-icon } *Active*
@@ -394,8 +541,46 @@ Only as Golden Tesoro. The golem fires a beam from its eyes where the user is lo
 | Haki | Special |
 | Cooldown | 20 s |
 | Damage | <span class="awk-v">20 (+10)</span> |
-| Range | 32 blocks (line) |
+| Range | <span class="awk-v">48 blocks (line)</span> |
 | Burst Damage | <span class="awk-v">10 (+5)</span> |
-| Burst Range | 4 blocks |
+| Burst Range | <span class="awk-v">6 blocks</span> |
+
+</div>
+
+<div class="awk-only" markdown>
+
+## City of Gold { #city-of-gold }
+
+![](../abilities/city-of-gold.png){ .ability-icon } *Active · Awakening*
+
+Applies ![](../effect-icons/gold-dust.png){ .effect-mini }[Gold Dust](../effects.md#effect-gold-dust)
+
+Awakened. The user turns the ground around where they stand into a city of gold. Golden tendrils keep coming out of it under the enemies standing on it: they hurt them and hold them in place for a moment. At the end, or when used again, the gold closes on every enemy standing on it. Jumping at the right time avoids each blow.
+
+The user needs no gold for their abilities while they stand in their city.
+
+| Stat | Value |
+|---|---|
+| Damage type | Indirect |
+| Haki | Special |
+| Cooldown | 90 s |
+| Charge | 0.5 s |
+| Hold | 15 s |
+| Damage | 6 |
+| Range | 24 blocks (area) |
+| A Tendril Every | 3 s |
+| Held For | 1 s |
+| Closing Damage | 6 |
+
+- **The city**: the gold runs from the user to its edge in 3 seconds. It covers the ground from 12 blocks under to 8 blocks over the spot where it was cast, and stays there if the user walks away. It changes no block.
+- **The tendrils**: the first ones come out 2 seconds after the cast, the next ones every 3 seconds, five times in all, one under each enemy standing on the gold. The gold melts under the foe's feet 0.8 seconds before.
+- **The closing blow** falls 0.4 seconds after the user presses again, or after the 15 seconds. It holds for 0.4 seconds. An enemy hit by the five tendrils and the closing blow takes 36 damage.
+- An enemy is missed if they are off the ground, out of the city or in water when the blow falls. A held enemy can't walk or jump but can still strike, and water frees them.
+- Every enemy standing on the gold is covered in gold dust, as with [Gold Dust](#gold-dust).
+- In their own city the user is as among gold blocks: their abilities are free, and what they throw leaves no gold behind.
+- It can only be cast on the ground. A cast cut short gives a share of the cooldown.
+- It ends at once, without the closing blow, if the user goes into water, loses their powers (Seastone), dies or leaves the world. The cooldown starts when it ends.
+- The other techniques can be used while it lasts.
+- Size: a bigger user's city is bigger, up to 48 blocks from its middle. NPCs never use it.
 
 </div>

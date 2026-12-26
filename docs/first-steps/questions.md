@@ -26,15 +26,19 @@ Check these first, in this order:
 
 1. **AkumaLib is missing or too old.** The loader's own screen then names it. Every mod here needs it: [what to download](install.md#what-to-download).
 2. **A file is for the other Minecraft version.** Files for 1.20.1 (Forge) do not load on 1.21.1 (NeoForge), nor the other way round.
-3. **On 1.21.1, Mine Mine no Mi and AkumaLib do not match.** Mine Mine no Mi `1.21.1-0.11.1` goes with AkumaLib **7.3.0 for 1.21.1**. AkumaLib 7.2.0 and earlier do not load with it, and 7.3.0 does not start with Mine Mine no Mi `1.21.1-0.11.0`.
+3. **On 1.21.1, Mine Mine no Mi and AkumaLib do not match.** Mine Mine no Mi `1.21.1-0.11.1` goes with AkumaLib **7.4.0 for 1.21.1**. AkumaLib 7.2.0 and earlier do not load with it, and 7.3.0 and later do not start with Mine Mine no Mi `1.21.1-0.11.0`. Rework Rework no Mi 2.0.0, Missing Missing no Mi 10.0.0 and Race Race no Mi 1.1.1 need AkumaLib 7.4.0 and do not start with an older one.
 4. **Another addon is in conflict.** The two we know of are in [Known incompatible mods](../incompatible-mods.md).
 5. **Forge is older than 47.4.2** on 1.20.1. Cruise Cruise no Mi does not start with it, and Missing Missing no Mi crashes when a chest is opened.
 
 If none of these is the cause, the crash report names the mod that failed: it is in the `crash-reports` folder of the game.
 
+## The game closes when I place a wanted poster { #wanted-poster }
+
+On a 1.21.1 server, Mine Mine no Mi `1.21.1-0.11.1` closes the game of the player who places one, or who hits a pirate's summon. AkumaLib 7.4.0 corrects both: [what to download](install.md#what-to-download). Playing alone, neither happens.
+
 ## I cannot join the server { #cannot-join }
 
-Your mods are not the server's. Compare the versions of Mine Mine no Mi, **AkumaLib** and every addon: they must be the same on both sides. See [On a server](install.md#server).
+Your mods are not the server's. Compare the versions of Mine Mine no Mi, **AkumaLib** and every addon: they must be the same on both sides. AkumaLib 7.4.0 does not connect to an older AkumaLib: the server and every player update it together, with Rework Rework no Mi, Missing Missing no Mi and Race Race no Mi. See [On a server](install.md#server).
 
 ## The server kicks me out { #flying }
 
@@ -70,7 +74,24 @@ That is the default. **Keep Devil Fruit**, set to `true` in `mineminenomi-server
 
 ## Some abilities stay locked { #locked }
 
-Those are the awakened ones. [Awaken your fruit](awaken-your-fruit.md) says how to unlock them.
+Those are the awakened ones. Mine Mine no Mi's option **Enable Awakenings** is off by default. [Awaken your fruit](awaken-your-fruit.md) says how to unlock them.
+
+## My fruit is not the same any more { #reworked-fruit }
+
+[Rework Rework no Mi](../mods/rework-rework-no-mi/index.md) made it again: the new fruit takes the place of the base mod's, for a player who already ate it too. 15 fruits are in that case: Mera, Yami, Moku, Wara, Bari, Bane, Ope, Noro, Supa, Awa, Hito, Mogu, the Giraffe, the Leopard and the Allosaurus. A server can keep any of the originals: [Keeping an original fruit](../mods/rework-rework-no-mi/index.md#kept-fruits).
+
+## My arrow goes through a Logia { #arrow-through-a-logia }
+
+It is meant to: a Logia's body opens where the blow passes, and the arrow flies on to whoever stands behind. Haki, Seastone and a shield stop it as before. A server that prefers the arrow to bounce off, as it did, sets `logiaDodge = false` in the `[logiaDodge]` section of `serverconfig/akumalib-server.toml` (AkumaLib 7.4.0 for 1.21.1).
+
+## A Zoan of the Five Elders has me { #five-elders }
+
+- **Swallowed by the Sandworm**: jump, again and again. Each jump brings the way out nearer; so does hurting the worm. [Swallow Whole](../mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-sandworm.md#swallow-whole)
+- **Nailed to the ground by the Gyuki's Ox Glare**: land a hit on the Gyuki and it lets go. [Ox Glare](../mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-gyuki.md#ox-glare)
+
+## The ground is torn up { #torn-ground }
+
+An ability that tears up or moves the ground ([Tearing the Mountain](../mods/missing-missing-no-mi/fruits/riki-riki-no-mi.md) of the Riki Riki no Mi, for example) puts it back by itself after a while. [Island Eater](../mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-sandworm.md#island-eater) and [Until When?](../mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-itsumade.md#until-when) are the exceptions: what the Sandworm swallows lands around it and stays there, and the trench of the Itsumade stays open. A server that wants no ground moved at all turns the base mod's ability griefing off.
 
 ## "This fruit is already owned by somebody else!" { #already-owned }
 

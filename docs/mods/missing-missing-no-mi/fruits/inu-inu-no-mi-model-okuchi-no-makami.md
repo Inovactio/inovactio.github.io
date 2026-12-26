@@ -13,7 +13,7 @@ tags:
 |---|---|
 | **Type** | Mythical Zoan |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Okuchi Heavy Point](#okuchi-heavy-point), [Okuchi Walk Point](#okuchi-walk-point) |
 
@@ -259,6 +259,8 @@ When it breaks, or when the ability is used again, it cracks off like glass, hur
 The user leaps, spins their weapon with a swirl of ice round their claws and strikes down from above, freezing the enemies where they land
 
 Only in the hybrid form, the bare claws strike when no weapon is held
+
+A sword in hand adds nothing to the damage
 
 <div class="awk-n" markdown>
 

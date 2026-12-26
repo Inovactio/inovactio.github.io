@@ -20,6 +20,10 @@ Each method puts every part back to its rest pose before drawing, and restores t
 | `keptArm(graft, adjust, side, stack, vertex, ...)` | a form that keeps the player's arm and puts something on it; with an aura it draws the arm itself and lays the aura over it |
 | `leg(graft, playerLeg, side, stack, vertex, ...)` | the first-person limb of a Black Leg user: the player's leg (unless `playerLeg` is `false`, when the form replaces the legs), with the form's part at its rest pose |
 | `graftedLeg(stack, vertex, ..., side, graftLeg)` | the same leg, for a part that sits on the player's leg and must take the leg's pose (toe claws) |
+| `restingLeg(side, girth, length, stack, light)` | the same leg for a body with thicker or longer legs than a man's and no part of the form on them: in the skin the whole player is drawn in, its coating laid over it |
+| `ownLeg(player, side, xRot, yRot, zRot, girth, length, kick, stack, buffers, light)` | the player's leg raised by a gesture (a kick), for `drawMore`. *Since 7.4.0*, in a body of matter (`MatterMorphRenderer`) it is that body's leg, with the whole body's coating alone, and so is a Black Leg user's leg at rest: the form has nothing to do |
+
+A leg longer than a man's keeps its foot where his is, and goes back towards the hip. A shorter one keeps its hip at rest and its foot in a kick. `legAtRest(stack, side)` puts the stack where the base mod places a Black Leg's leg, for a gesture that brings it back.
 
 `adjust` runs after the rest pose, for what a model changes per player (the slim-arm sleeve). `keptArm`, `leg` and `graftedLeg` return what `renderFirstPersonArm` should return; after `render`, return `true`.
 
@@ -60,7 +64,7 @@ public class ScissorsModel<T extends LivingEntity> extends HumanoidMorphModel<T>
 }
 ```
 
-`ArmCoating` answers which overlay the base mod shows on a limb: `onMainArm(entity)`, `onNailedLimb(entity)` (the main arm, or the main leg of a Black Leg user) and `isCoated(entity, side)`.
+`ArmCoating` answers which overlay the base mod shows on a limb: `onMainArm(entity)`, `onNailedLimb(entity)` (the main arm, or the main leg of a Black Leg user), `onFirstPersonLeg(entity)` (that leg's, else the whole body's) and `isCoated(entity, side)`. `paint` draws one on a part, with or without a texture.
 
 ## A skin on the arm: `SkinSwaps`
 
@@ -73,9 +77,20 @@ SkinSwaps.register(SkinSwaps.FORM, player -> MySkinTint.texture(player));
 
 The texture is a whole player skin: the arm and the sleeve are read at their usual places in it. It REPLACES the skin, never goes over it: the same faces drawn twice flicker (z-fighting).
 
+### A skin that shows its own coating: `OwnCoatings`
+
+*Since 7.4.0, on 1.21.1 only.* The base mod lays Armament Haki over the skin, and draws the coated first-person arm itself. A skin that blackens by its own means (a hide, a metal) would stay hidden under that coat. Say so, and the coat is left out, on the body, the first-person arm and the leg:
+
+```java
+// client setup: true while the skin SkinSwaps gives is the hardened one
+OwnCoatings.register((entity, ability) -> ability instanceof BusoshokuHakiHardeningAbility && MyForms.isHardened(entity));
+```
+
+Drawing only: the ability, its damage and its cost do not change. `ArmCoating` then answers "no coating" for it.
+
 ## Gestures in first person: `ArmGestures`
 
-Vanilla draws the first-person arm at rest, whatever the body's pose: a technique's pose never shows there. `ArmGestures` draws the local player's arms posed by a table of keys while a technique plays, the gesture starting the same tick as the body's animation. One engine for every fruit (AkumaLib #880, from 22 copies in Missing Missing no Mi).
+Vanilla draws the first-person arm at rest, whatever the body's pose: a technique's pose never shows there. `ArmGestures` draws the local player's arms posed by a table of keys while a technique plays, the gesture starting the same tick as the body's animation. One engine for every fruit.
 
 A fruit's gestures are an enum that implements `ArmGesture`: its length, and each arm's keys `{tick, xRot, yRot, zRot, pushX, pushY, pushZ, ...}`, eased between (smoothstep). A `null` arm is not drawn. `loops()` plays it again and again, `held()` keeps it at its last key; both stop when the animation that started them ends.
 
@@ -92,7 +107,7 @@ public static final ArmGestures<Gesture> ARMS = new ArmGestures<>(Map.of(MyAnima
 ArmGestures.register(MyFirstPerson.ARMS);
 ```
 
-The arm is vanilla's, in vanilla's empty-hand frame (`ArmGestures.emptyArm`), in the skin the whole player is drawn in (`SkinSwaps`: a race's colour stays on during a gesture). Left-handed players get it mirrored. `play`, `hold` and `stop` start and end a gesture by hand, for one that no animation starts.
+The arm is vanilla's, in vanilla's empty-hand frame (`ArmGestures.emptyArm`), in the skin the whole player is drawn in (`SkinSwaps`: a race's colour stays on during a gesture). *Since 7.4.0*, in a body of matter (`MatterMorphRenderer`: stone, gold, wood) it is that body's arm, its texture and its overlay, whatever the hand holds. Left-handed players get it mirrored; mirror the body's pose too with `PoseAnimation.Pose.handed(pose)`, or it strikes with the right arm while the view shows the left. Two stages of a technique that start the same held gesture keep the arms where they are. `play`, `hold` and `stop` start and end a gesture by hand, for one that no animation starts.
 
 What differs from fruit to fruit is a hook, overridden in an anonymous subclass:
 
@@ -102,7 +117,7 @@ What differs from fruit to fruit is a hook, overridden in an anonymous subclass:
 | `endsWithAnimation(gesture)` | every gesture cut with its pose, not only the held and looping ones |
 | `time(player, gesture, t)` | a key held while something lasts (a fist kept clenched on a pouch) |
 | `pose(gesture, mainHand, t)` | keys moved by code (a recoil) |
-| `model`, `skin`, `armLength` | another arm (a stone giant's), another skin, a child's short arm |
+| `model`, `skin`, `armLength`, `armGirth` | another arm, another skin, a child's short arm, a form's thick arm. A body of matter needs none of them; a `skin` that answers for one itself lays its overlay in `dress` |
 | `afterimages(player, gesture)` | the arms drawn again behind themselves, translucent, in a tint |
-| `dress(arm)` | something laid on the arm just drawn: `HandGrafts.dress(...)` lays the coating and the active graft as on vanilla's arm |
+| `dress(arm)` | something laid on the arm just drawn. By default, *since 7.4.0*, what the body wears there: its Haki (the main arm in a limb's or the whole body's, the other in the whole body's alone, as both arms of a body of stone or of gold, `MatterMorphRenderer`) and the active graft. An override calls `super.dress(arm)` first, or the arm goes bare during the gesture. `ArmGestures.heldItem(arm)` draws what that hand holds, which the gesture hides otherwise (not a shield: it covers half the view) |
 | `drawMore(gesture, view)` | something drawn after the arms (a raised leg, a cannon) |

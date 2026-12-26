@@ -23,7 +23,7 @@ tags:
 | **Type** | Paramecia |
 | **Theme** | Mochi |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 23: 21 active, 2 passive |
 | **Effects applied** | ![](../effect-icons/stuck-in-mochi.png){ .effect-mini }[Stuck in Mochi](../effects.md#effect-stuck-in-mochi) |
 
@@ -693,3 +693,5 @@ With the **Alt key** it is **Kuri Mochi Sentry**: Kuri Mochi Sentry leaves the d
 ![](../abilities/mochi-body.png){ .ability-icon } *Passive*
 
 The user's body of mochi opens around the hits they see coming. Needs the future sight of Observation Haki unlocked
+
+Where an attack goes through, the body opens to show its mochi, then closes: a hole for a fist or an arrow, a cut for a blade. An arrow or a trident that goes through flies on and may hit who stands behind. A server can turn this off with `logiaDodge` in `akumalib-server.toml`, arrows then bounce off.

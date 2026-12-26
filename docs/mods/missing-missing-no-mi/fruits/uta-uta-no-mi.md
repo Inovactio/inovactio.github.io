@@ -15,7 +15,7 @@ tags:
 | **Type** | Paramecia |
 | **Theme** | Song |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 10: 8 active, 2 passive |
 | **Transformations** | [Knight Form](#knight-form) |
 | **Effects applied** | ![](../effect-icons/absorbed.png){ .effect-mini }[Absorbed](../effects.md#effect-absorbed), ![](../effect-icons/exhausted.png){ .effect-mini }[Exhausted](../effects.md#effect-exhausted), ![](../effect-icons/just-woken.png){ .effect-mini }[Just Woken](../effects.md#effect-just-woken), ![](../effect-icons/puppet.png){ .effect-mini }[Puppet](../effects.md#effect-puppet), ![](../effect-icons/stuffed-toy.png){ .effect-mini }[Stuffed Toy](../effects.md#effect-stuffed-toy), ![](../effect-icons/wide-awake.png){ .effect-mini }[Wide Awake](../effects.md#effect-wide-awake) |
@@ -80,6 +80,8 @@ Applies ![](../effect-icons/absorbed.png){ .effect-mini }[Absorbed](../effects.m
 The user sings for a few seconds. Every player still in range at the end is sent to Uta World with the user, their bodies stay asleep where they stood. A hit interrupts the song. Nobody under a silence hears it
 
 Up to 16 creatures in range are sent to Uta World too and fight for the user there, the others and bosses only fall asleep. A hit on a sleeping body wakes its player, a hit on the user's body ends the dream for everyone. A silence that falls on a sleeping body wakes its player too
+
+When an NPC sings, its own blows do not wake the players it put to sleep
 
 A player or creature defeated in the dream wakes up and takes heavy damage, and so does the user. While alone in the dream, the user can use this again to end it
 

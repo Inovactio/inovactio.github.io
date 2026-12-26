@@ -29,7 +29,7 @@ tags:
 | **Type** | Zoan |
 | **Box** | ![Iron box](../../../assets/mineminenomi/iron_box.png "Iron box: texture from Mine Mine no Mi"){ .box-icon } Iron |
 | **Replaces** | the base mod's Neko Neko no Mi, Model: Leopard (`mineminenomi:neko_neko_no_mi_model_leopard`) |
-| **Abilities** | 15, all active: 13 with the fruit, of which 6 also need a Rokushiki technique, and 2 that unlock once the fruit is awakened |
+| **Abilities** | 15: 15 active, 13 with the fruit, of which 6 also need a Rokushiki technique, and 2 that unlock once the fruit is awakened |
 | **Transformations** | [Leopard Heavy Point](#leopard-heavy-point), [Leopard Walk Point](#leopard-walk-point), [Kami-e: Bushin](#kamie-bushin) |
 
 In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrids are shown on the default skin; in the game they keep the player's own hair and clothes. The size shown on a model is the whole drawing's, ears and awakened smoke included; the heights in the text below are the body's box, the part that can be hit.
@@ -60,7 +60,7 @@ Found in the base mod's **iron Devil Fruit box**, in place of the original. Eat 
 
 ![](../abilities/leopard-heavy-point.png){ .ability-icon } *Active · Transformation*
 
-Press to take the towering leopard-man form, Lucci's fighting form; press again to go back. Claws for hands and a long tail: Tail Hold and the Rokushiki of the form work only in it. While Kami-e: Bushin is on, the user wears the slim body instead, with the [stats of Bushin](#kamie-bushin).
+Press to take the towering leopard-man form, Lucci's fighting form; press again to go back. Claws for hands and a long tail: Tail Hold and the Rokushiki of the form work only in it. The hybrid climbs one block without jumping. While Kami-e: Bushin is on, the user wears the slim body instead, with the [stats of Bushin](#kamie-bushin).
 
 The hybrid stands 2.95 blocks tall and 1.2 wide (2.75 crouching), and counts as a man's size: a grown user grows from it. Awakened it is taller and slimmer, 3.25 blocks tall and 1.1 wide (3 crouching), with black awakening smoke.
 
@@ -82,6 +82,7 @@ The hybrid stands 2.95 blocks tall and 1.2 wide (2.75 crouching), and counts as 
 | Punch Damage | +9 |
 | Attack Speed | +0.2 |
 | Jump Height | +1.9 |
+| Step Height | +0.5 |
 | Fall Resistance | +3.25 |
 
 </div>
@@ -100,6 +101,7 @@ The hybrid stands 2.95 blocks tall and 1.2 wide (2.75 crouching), and counts as 
 | Regen Rate | <span class="awk-v">+0.5</span> |
 | Attack Speed | +0.2 |
 | Jump Height | +1.9 |
+| Step Height | +0.5 |
 | Fall Resistance | +3.25 |
 
 </div>
@@ -159,13 +161,13 @@ The whole leopard is 0.8 blocks wide and 1 block high (0.9 crouching). It is low
 
 ![](../abilities/kamie-bushin.png){ .ability-icon } *Active · Toggle · Rokushiki of the form*
 
-Kami-e "Bushin": press it in the hybrid and its body compresses, smaller and quicker, with no time limit. Press again to go back to the hybrid. Sai Dai Rin: Rokuogan also brings the hybrid back, and leaving the hybrid ends it.
+Kami-e "Bushin": press it in the hybrid and its body compresses, smaller and quicker, with no time limit. It stays on while other abilities are used, except Sai Dai Rin: Rokuogan, which brings the hybrid back. Press again to go back to the hybrid; leaving the hybrid ends it too.
 
 In the slim body the user dodges one blow every 8 s (5 s awakened): the blow is cancelled with a puff of cloud. What no body can dodge (the void, a command) is not dodged, nor a blow with no attacker. In exchange **every technique of the fruit deals 15 % less** (x0.85).
 
 Unlocked once the user has learnt the base mod's **Kami-e**; hybrid form only. NPCs never use it.
 
-The slim body is 2.1 blocks tall and 0.7 wide (1.95 crouching), and counts as a man's size.
+The slim body is 2.1 blocks tall and 0.7 wide (1.95 crouching), and counts as a man's size. It climbs one block without jumping, as the hybrid does.
 
 <div class="awk-n" markdown>
 
@@ -186,6 +188,7 @@ The slim body is 2.1 blocks tall and 0.7 wide (1.95 crouching), and counts as a 
 | Punch Damage | +6 |
 | Attack Speed | +0.2 |
 | Jump Height | +1.9 |
+| Step Height | +0.5 |
 | Fall Resistance | +3.25 |
 
 </div>
@@ -210,6 +213,7 @@ The slim body is 2.1 blocks tall and 0.7 wide (1.95 crouching), and counts as a 
 | Regen Rate | <span class="awk-v">+0.5</span> |
 | Attack Speed | +0.2 |
 | Jump Height | +1.9 |
+| Step Height | +0.5 |
 | Fall Resistance | +3.25 |
 
 </div>
@@ -328,7 +332,7 @@ Press: the whole leopard pounces on the enemy in its sight and pins it down. It 
 | Damage | 20 (4 bites of 3, then 8) |
 | Hits | 4 bites |
 | Last blow | 8 |
-| Range | 8 blocks |
+| Range | 8 blocks, from body to body |
 | Hold | 2 s |
 
 </div>
@@ -341,7 +345,7 @@ Press: the whole leopard pounces on the enemy in its sight and pins it down. It 
 | Damage | <span class="awk-v">26 (+13)</span> (6 bites of 3, then 8) |
 | Hits | <span class="awk-v">6 bites</span> |
 | Last blow | <span class="awk-v">8 (+4)</span> |
-| Range | <span class="awk-v">10 blocks</span> |
+| Range | <span class="awk-v">10 blocks</span>, from body to body |
 | Hold | <span class="awk-v">3 s</span> |
 
 </div>
@@ -354,7 +358,7 @@ Press: the whole leopard pounces on the enemy in its sight and pins it down. It 
 
 ![](../abilities/tail-hold.png){ .ability-icon } *Active · Grab*
 
-Press: the hybrid's tail girds the enemy in the user's sight and holds it beside him, on his right and a little in front, squeezing. For the first half second the prey stays where it was caught while the tail coils, then it is carried. The hands stay free: **Sai Dai Rin: Rokuogan** can be charged meanwhile and strikes the held body harder. Nothing breaks the hold: it lasts its whole time, and lets go only when the ability is pressed again or the user leaves the hybrid. Hybrid form only (Bushin included).
+Press: the hybrid's tail girds the enemy in the user's sight and holds it in front of the user, on the right and in view, squeezing. For the first half second the prey stays where it was caught while the tail coils, then it is carried. The hands stay free: **Sai Dai Rin: Rokuogan** can be charged meanwhile and strikes the held body harder. Nothing breaks the hold: it lasts its whole time, and lets go only when the ability is pressed again or the user leaves the hybrid. Hybrid form only (Bushin included).
 
 <div class="awk-n" markdown>
 
@@ -476,6 +480,7 @@ Shigan "Madara": after a short wind-up, a flurry of Shigan with both hands, ever
 
 </div>
 
+- **A second press ends the flurry early**, and the whole 12 s cooldown starts. It does nothing in the first 0.5 s after the first press, wind-up included.
 - Busoshoku Haki: Hardening on: +25 % armour ignored, hits Logia.
 
 ## Rankyaku: Hyobi { #rankyaku-hyobi }
@@ -668,6 +673,7 @@ Every awakened Leopard has it, once the user has learnt the base mod's **Shigan*
 | Hits | 3, 1 s apart |
 | Range | 3.5 blocks (area ahead) |
 
+- Both modes: **a second press ends the flurry early**, and the whole 30 s cooldown starts. It does nothing in the first 0.5 s after the first press, wind-up included.
 - Both modes: Busoshoku Haki: Hardening on: +25 % armour ignored, hits Logia.
 - In Kami-e: Bushin they deal 15 % less.
 - An NPC uses Madara on two enemies or more in front of it, Oren on one.

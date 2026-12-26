@@ -76,6 +76,8 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a massive koala-man, strong and hard to push back.
 
+The hybrid climbs one block without jumping.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 1 s |
@@ -95,6 +97,7 @@ Transforms the user into a massive koala-man, strong and hard to push back.
 | Armor | +12 |
 | Punch Damage | +10 |
 | Speed | +0.04 |
+| Step Height | +0.5 |
 | Max Health | x1.2 |
 
 </div>
@@ -114,6 +117,7 @@ Transforms the user into a massive koala-man, strong and hard to push back.
 | Punch Damage | <span class="awk-v">+15</span> |
 | Regen Rate | <span class="awk-v">+0.5</span> |
 | Speed | +0.04 |
+| Step Height | +0.5 |
 | Max Health | x1.2 |
 
 </div>
@@ -163,6 +167,8 @@ Transforms the user into a koala that climbs walls as trees.
 ![](../abilities/koala-claw.png){ .ability-icon } *Active*
 
 The user swipes their long koala claws across the enemies in front of them.
+
+A sword in hand adds nothing to the damage.
 
 <div class="awk-n" markdown>
 

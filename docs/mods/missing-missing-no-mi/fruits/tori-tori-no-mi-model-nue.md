@@ -14,7 +14,7 @@ tags:
 |---|---|
 | **Type** | Mythical Zoan |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 11: 9 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Nue Heavy Point](#nue-heavy-point), [Nue Walk Point](#nue-walk-point) |
 
@@ -364,7 +364,10 @@ A huge black thundercloud gathers over where the user looks and lightning strike
 | Lightning Bolts | 7  x 16 |
 | Damage | 40 |
 | Range | 48 blocks (line) |
-| Range | 16 blocks (area) |
+| Range | 24 blocks (area) |
+
+- The bolts strike under the whole cloud, 24 blocks around the spot aimed at. The last ball of lightning reaches 12 blocks around it.
+- The cloud grows with the user's size, up to 48 blocks.
 
 </div>
 

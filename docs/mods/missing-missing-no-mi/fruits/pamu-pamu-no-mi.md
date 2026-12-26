@@ -264,6 +264,8 @@ Makes the ground around the user inflate and explode, damaging and pushing back 
 
 The user's hair explodes into a lot of needles that paralyzes the enemies they hit.
 
+A sword in hand adds nothing to the damage.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |

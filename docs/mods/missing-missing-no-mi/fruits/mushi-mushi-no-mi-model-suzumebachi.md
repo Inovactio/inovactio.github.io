@@ -390,4 +390,6 @@ Water washes the scent off, and a broken nest sends no colony. Near the nest the
 | Nest Health | 40 |
 | Healing per Second | 1 |
 
+- The area grows with the user's size, up to 48 blocks.
+
 </div>

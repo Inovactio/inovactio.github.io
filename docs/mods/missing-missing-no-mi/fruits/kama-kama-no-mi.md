@@ -344,7 +344,7 @@ The user spins and launches <span class="awk-v">16</span> air blades all around 
 
 ![](../abilities/kama-kama-no-ryoiki.png){ .ability-icon } *Active · Awakening*
 
-Awakened. The air around the user turns into sickles for a while, following them. Every enemy in it is cut each second, the enemy projectiles that come into it are cut, and so are the grass and leaves. Using it again ends it.
+Awakened. The air around the user turns into sickles for a while, following them. Every enemy in it is cut each second, the enemy projectiles that come into it are cut, and so are the grass and leaves close to the user. Using it again ends it.
 
 | Stat | Value |
 |---|---|
@@ -355,16 +355,16 @@ Awakened. The air around the user turns into sickles for a while, following them
 | Charge | 0.4 s |
 | Hold | 12 s |
 | Damage | 3 |
-| Range | 10 blocks (area) |
+| Range | 24 blocks (area) |
 
-- The zone is the 10 blocks around the user. It follows them, however far they go or are thrown.
+- The zone is the 24 blocks around the user. It follows them, however far they go or are thrown.
 - Once a second, every enemy in the zone that the user can see (no block between them) takes 3 damage: 36 over the 12 s. The user, their allies and their pets are not cut.
 - Every enemy projectile that comes into the zone is cut at once, from every side, as Kiri Harai cuts them (same exceptions: allies' shots, fishing hooks, tridents, thrown weapons, spears, chakrams, shots stuck in a block; the user must see it).
-- The leaves, grass, ferns, flowers and vines in the zone are cut for good: they do not grow back. Only where the server lets abilities break blocks, never a plant standing in water, and no other block.
+- The leaves, grass, ferns, flowers and vines within 10 blocks of the user are cut for good: they do not grow back. Only where the server lets abilities break blocks, never a plant standing in water, and no other block.
 - Using it again ends it. The cooldown starts when it ends. A cast cut short gives a share of the cooldown.
 - It ends if the user dies, leaves the dimension, or the fruit is no longer awakened.
 - The other techniques can be used while it lasts.
-- The zone grows with the user's size.
+- The zone grows with the user's size, up to 48 blocks.
 - NPCs never use it.
 
 </div>

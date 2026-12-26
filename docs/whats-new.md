@@ -9,6 +9,41 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
+## 2026-12-26: Rework Rework no Mi 2.0.0, Missing Missing no Mi 10.0.0, Race Race no Mi 1.1.1, AkumaLib 7.4.0 for 1.21.1 { #release-2026-12-26 }
+
+Four mods move together, for **Minecraft 1.21.1** only: update them at the same time, on the server and in every player's game. The three addons do not start with an AkumaLib older than 7.4.0, whose network protocol is 31. They need Mine Mine no Mi 1.21.1-0.11.1; Sky Island, Impel Down, InoFruits and Awaken Path run on AkumaLib 7.4.0 as they are. The files and requirements: [Moving to 1.21.1](moving-to-1.21.1.md#files).
+
+### Rework Rework no Mi 2.0.0
+
+[Changelog](mods/rework-rework-no-mi/changelog.md#v2-0-0)
+
+- **Nine more fruits made again**, each with a page and all its figures: [Yami Yami no Mi](mods/rework-rework-no-mi/fruits/yami-yami-no-mi.md), [Ope Ope no Mi](mods/rework-rework-no-mi/fruits/ope-ope-no-mi.md), [Moku Moku no Mi](mods/rework-rework-no-mi/fruits/moku-moku-no-mi.md), [Noro Noro no Mi](mods/rework-rework-no-mi/fruits/noro-noro-no-mi.md), [Supa Supa no Mi](mods/rework-rework-no-mi/fruits/supa-supa-no-mi.md), [Awa Awa no Mi](mods/rework-rework-no-mi/fruits/awa-awa-no-mi.md), [Hito Hito no Mi](mods/rework-rework-no-mi/fruits/hito-hito-no-mi.md), [Mogu Mogu no Mi](mods/rework-rework-no-mi/fruits/mogu-mogu-no-mi.md) and [Ryu Ryu no Mi, Model: Allosaurus](mods/rework-rework-no-mi/fruits/ryu-ryu-no-mi-model-allosaurus.md)
+- New page: [Status effects](mods/rework-rework-no-mi/effects.md)
+- The first six brought up to date: [Mera Mera](mods/rework-rework-no-mi/fruits/mera-mera-no-mi.md), [Wara Wara](mods/rework-rework-no-mi/fruits/wara-wara-no-mi.md), [Bari Bari](mods/rework-rework-no-mi/fruits/bari-bari-no-mi.md), [Bane Bane](mods/rework-rework-no-mi/fruits/bane-bane-no-mi.md), [the Giraffe](mods/rework-rework-no-mi/fruits/ushi-ushi-no-mi-model-giraffe.md) and [the Leopard](mods/rework-rework-no-mi/fruits/neko-neko-no-mi-model-leopard.md)
+- To keep originals on a server: the ids of the fifteen are in [Keeping an original fruit](mods/rework-rework-no-mi/index.md#kept-fruits)
+
+### Missing Missing no Mi 10.0.0
+
+[Changelog](mods/missing-missing-no-mi/changelog.md#v10-0-0-1-21-1)
+
+- **The fruits of the Five Elders**, five mythical Zoans: [Gyuki](mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-gyuki.md), [Itsumade](mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-itsumade.md), [Bakotsu](mods/missing-missing-no-mi/fruits/uma-uma-no-mi-model-bakotsu.md), [Sandworm](mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-sandworm.md) and [Fengxi](mods/missing-missing-no-mi/fruits/ino-ino-no-mi-model-fengxi.md)
+- **Four awakenings**: [Goru Goru](mods/missing-missing-no-mi/fruits/goru-goru-no-mi.md), [Riki Riki](mods/missing-missing-no-mi/fruits/riki-riki-no-mi.md), [Bisu Bisu](mods/missing-missing-no-mi/fruits/bisu-bisu-no-mi.md) and [Gunyo Gunyo](mods/missing-missing-no-mi/fruits/gunyo-gunyo-no-mi.md); [Gocha Gocha](mods/missing-missing-no-mi/fruits/gocha-gocha-no-mi.md) is remade
+- The golden box now holds 57 fruits: [the odds of each box](mods/missing-missing-no-mi/fruits/index.md#box-odds)
+
+### Race Race no Mi 1.1.1
+
+[Changelog](mods/race-race-no-mi/changelog.md#v1-1-1-1-21-1)
+
+- [Buccaneers](mods/race-race-no-mi/buccaneers.md), [Lunarians](mods/race-race-no-mi/lunarians.md) and [Oni](mods/race-race-no-mi/oni.md): three race rules that now work in a fight
+
+### AkumaLib 7.4.0
+
+[Changelog](akumalib/changelog.md#v7-4-0-1-21-1)
+
+- New pages: [Squads](akumalib/ability-base-classes/squads.md), [Sweeps and late steps](akumalib/utilities/late-rushes.md), [Suction](akumalib/utilities/suction.md), [Hold budget](akumalib/utilities/hold-budget.md), [Pinned bodies](akumalib/utilities/pins.md), [A blow going through a Logia](akumalib/utilities/logia-dodge.md), [A body in pieces](akumalib/utilities/body-pieces.md), [Drawn ground](akumalib/utilities/drawn-ground.md), [Zone effects](akumalib/utilities/zone-effects.md), [Drawn fire](akumalib/utilities/drawn-fire.md), [Ground marks](akumalib/entities/ground-marks.md), [Strike, leave, come back](akumalib/entities/hit-and-run.md), [No punch in the middle of a technique](akumalib/entities/held-melee.md)
+- Changed pages: [Dives and gusts](akumalib/ability-base-classes/dives-and-gusts.md) (`RushThroughAbility`), [Forms](akumalib/size/forms.md) (hybrids that make their user bigger), [Held inputs](akumalib/core-concepts/held-inputs.md) (an ability held by its own slot key), [Damage](akumalib/core-concepts/damage.md) (the health a blow really took), [Morph gates and stats](akumalib/core-concepts/morph-gates-and-stats.md) (a raised camera for big beasts), [Animations on morphs](akumalib/animations/morphs.md) (a hybrid with a head of its own), [Decoys](akumalib/entities/decoys.md), [Base mod fixes](akumalib/utilities/base-mod-fixes.md), and some thirty others in detail
+- [Getting started](akumalib/getting-started.md#on-1211-neoforge) depends on its 1.21.1 file
+
 ## 2026-12-19: AkumaLib 7.3.0 for 1.21.1 { #2026-12-18-akumalib }
 
 AkumaLib 7.3.0 is published for **Minecraft 1.21.1** only. Six wild beasts come with their spawn eggs, blade trees and two new lands (darkness and smoke, with a thick fog) are ready for the addons, and a long-bodied race keeps its body under a hybrid form. The network protocol stays 28, but the new blocks and creatures mean the server and every player need the same version. Every published addon keeps running on it. The 1.20.1 line stays on 7.1.0.

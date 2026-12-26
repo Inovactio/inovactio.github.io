@@ -15,7 +15,7 @@ tags:
 | **Type** | Logia |
 | **Theme** | Swamp |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 13: 11 active, 2 passive |
 | **Effects applied** | [In the Swamp](../effects.md#effect-in-the-swamp) |
 
@@ -57,6 +57,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 Allows the user to avoid attacks by instinctively transforming parts of their body into their specific element
 
 Arrows and thrown items that hit the user's swamp body are absorbed and stored inside it.
+
+Where an attack goes through, the body opens to show its mud, then closes: a hole for a fist or an arrow, a cut for a blade. An arrow the swamp does not keep, such as a monster's, bounces off. A server can turn the look off with `logiaDodge` in `akumalib-server.toml`.
 
 <div class="awk-n" markdown>
 
@@ -447,12 +449,13 @@ Awakened. While it lasts, the land around the user turns to a bottomless swamp t
 | Tier 3 Swallow Every | 5 s |
 
 - **The swamp**: a disc of 24 blocks round the user (the server's `numaSwampRadius` in `inomissing-server.toml`, 8 to 64). It follows the user: as they move, new ground in the disc turns, and what already turned stays as it is. It turns ground from 16 blocks under the user's feet to 24 blocks over them; a cliff higher than that turns once the user has climbed.
+- **Under a roof** (a cave, a house, an overhang): while the user has one over them, the floor nearest their height turns in every column too, as well as the ground in the open above. A built floor (planks, bricks...) stays as it is.
 - **The wave**: the ground within 8 blocks of the user takes tier 1 at once. Farther out tier 1 runs from column to column at 2 blocks a second, 2 blocks a second faster for each 1,000 columns of swamp already round the user, up to 6 blocks a second. At most 96 columns change in one tick, the nearest first.
 - **The tiers**: a column takes tier 2 three seconds after it took tier 1, and tier 3 five seconds after tier 2, each time only once the four columns beside it hold the tier under. So the rim of the swamp stays at tier 1 and the next ring at tier 2: the swamp deepens in steps from its edge.
 - **Tier 1, the ground**: every block of the natural relief with an open face (the floor, the side of a cliff, the underside of an overhang: dirt, grass, sand, gravel, rock, snow, ice, ores) and the block under it turn to mud, the rim included: no old ground shows on a slope.
 - **Tier 2**: on about 7% of the dry columns the mud is tangled with mangrove roots, and the wettest places flood into pools. The biome turns to a swamp, or a mangrove swamp where the climate is hot (a jungle, a savanna, any hot place), from 8 blocks under the ground to 24 over it.
 - **The pools**: still water one block deep, poured only where its bed and its four sides hold water (never over water, never where it could run out), and never within 6 blocks of the user as it is poured; where it cannot, the column stays mud. The wettest spots flood at tier 2, the pools widen and join at tier 3, and they open at the same places at every cast. A pool is real water.
-- **Tier 3**: lily pads on about 30% of the pools, mangrove roots on about 6% of the mud, and mangrove trees at a set spot in about 85% of the 6 by 6 squares, never on a pool, never in a square that has a tree already: roots arching down on every side, a trunk of 4 to 6 logs raised on them, a crown of mangrove leaves that never decay, a few vines. A tree grows whole or not at all: only into air, never into a wall or under a roof, never where a body stands. Its roots are dry (no water runs out of them).
+- **Tier 3**: lily pads on about 30% of the pools, mangrove roots on about 6% of the mud, and mangrove trees at a set spot in about 85% of the 6 by 6 squares, never on a pool, never in a square that has a tree already: roots arching down on every side, a trunk of 4 to 6 logs raised on them, a crown of mangrove leaves that never decay, a few vines. A tree grows whole or not at all: only into air, never into a wall or a roof, never where a body stands. Its roots are dry (no water runs out of them).
 - **Trees already there**: at tier 3 every natural tree turns into a mangrove of the same shape: its logs and wood to mangrove logs and wood, the same way round, its leaves to mangrove leaves that decay as the old ones did. A tree whose leaves never decay (one built from placed leaves, or another land's, such as Daishinrin's) is left as it is.
 - **On the bodies**, while the technique is on only, for bodies within its radius round the user:
     - tier 1 or more: it counts as the user's swamp for the kit. [Hikizuri Komi](#hikizuri-komi) and [Numa no Te](#numa-no-te) reach every enemy on it, out to 24 blocks; [Numa Kura](#numa-kura) takes every item lying on it, every half second; [Sokonashi Numa](#sokonashi-numa) swallows the enemies on it within its own range.

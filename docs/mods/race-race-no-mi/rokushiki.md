@@ -34,6 +34,7 @@ The **Rokushiki Instructor** is a Marine in a Marine's uniform: his skin is one 
 
 - **Where he is met**: in the base mod's **Marine bases**, small and large. Every 30 seconds, for each player standing inside such a base, there is a 35 % chance that an instructor arrives: he is placed on the ground 12 to 24 blocks from the player, never in water, and only if no instructor is already within 64 blocks.
 - **How long he stays**: like the base mod's own trainers, he is kept while a player is within 200 blocks, and goes when nobody is near.
+- **By an egg** (*since 1.1.1*): in creative mode, the **Rokushiki Instructor Spawn Egg** sets one down, from the Race Race no Mi tab or the game's Spawn Eggs tab. An instructor set down by an egg, by hand or from a dispenser, stays for good.
 - **Talking to him**: right-click him. He opens the base mod's trainer window, with his one trial, **The Rokushiki Initiation**, if the player may begin it: a player who does not know the art yet, has **1,000 Doriki** or more and can pay **5,000 belly**. A trial under way stays in his list, so that any instructor takes it back.
 - **The fee** is taken when the trial begins, once: a trial dropped and taken again is not paid twice. A player who cannot pay is not started.
 

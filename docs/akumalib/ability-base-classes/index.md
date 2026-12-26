@@ -15,6 +15,7 @@ Every class here extends a Mine Mine no Mi type and encodes a technique shape th
 | an explosion that swells where a beam ends, striking once and carving a crater | `SwellingBlastAbility` | [Terrain](terrain.md) |
 | flooding the surroundings with a block after a charge | `OceanAbility` | [Terrain](terrain.md) |
 | a Logia's land spreading round its user in tiers, kept or given back (a forest, a swamp) | `LogiaTerrainSpread` | [Logia terrain](logia-terrain.md) |
+| a Logia's body that opens where a blow goes through it | `LogiaBodyAbility` | [A blow going through a Logia](../utilities/logia-dodge.md) |
 | a passive granting attribute bonuses under a condition | `ConditionalStatPassiveAbility` | [Passives](passives.md) |
 | a passive aura hitting nearby enemies | `AuraAbility` | [Passives](passives.md) |
 | damage dealt by sprinting into things | `RunningSmashAbility` | [Passives](passives.md) |
@@ -33,8 +34,10 @@ Every class here extends a Mine Mine no Mi type and encodes a technique shape th
 | catching a target and holding it | `GrabAbility` | [Grabs](grabs.md) |
 | a technique of a held baton or spear, ready made | `WeaponTechniques` | [Baton and spear techniques](weapon-techniques.md) |
 | taking a target along while staying free to move | `CarryAbility` | [Carries](carries.md) |
+| a squad that fights for its user, whose broken members form again | `SquadAbility` | [Squads](squads.md) |
 | a wave that runs ahead of the user, hitting each body once and carrying it along | `WaveAbility` | [Waves](waves.md) |
 | a dive on a quarry that ends in one blow | `DiveStrikeAbility` | [Dives and gusts](dives-and-gusts.md) |
+| a rush through everybody in its way, each struck once, that a wall ends | `RushThroughAbility` | [Dives and gusts](dives-and-gusts.md) |
 | a leap at a quarry from the ground, then a strike | `LeapStrikeAbility` | [Dives and gusts](dives-and-gusts.md) |
 | a blow of air in a cone that throws bodies back and can turn shots back | `GustAbility` | [Dives and gusts](dives-and-gusts.md) |
 | handing the user an item the fruit makes | `ProduceItemAbility` | [Items and blocks](items-and-blocks.md) |

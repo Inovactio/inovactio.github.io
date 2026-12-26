@@ -68,7 +68,7 @@ public class MyCarryAbility extends CarryAbility {
 - `onSeized(user, target)`: the body is taken. Damage, sound, animation (`animationComponent` is stopped for you at the end). A body this kills is not carried.
 - `onMissed(user, target, refused)`: the seizing failed.
 - `onCarryTick(user, target, ticksHeld)`.
-- `onCarryEnd(user, target, end)`: runs once, before the cooldown. `target` is null when the body is dead or gone.
+- `onCarryEnd(user, target, end)`: runs once, before the cooldown. `target` is null when the body is dead or gone. The body goes at its carrier's pace by then, not at the hold's last pull; throw it here, or in `onCarryTick` right before `release(user)`.
 
 ## Taking the body over
 

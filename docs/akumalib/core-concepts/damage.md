@@ -112,3 +112,24 @@ return super.doHurtTarget(target);
 ```
 
 A stream of separate hits belongs here too: vanilla's frames would let one bullet in five land. A pulse that hits the same bodies again and again still does not - pace it at 10 ticks instead, with the damage it had per second.
+
+## The health a blow really took
+
+*Since 7.4.0, on 1.21.1 only.* In a `LivingDamageEvent.Post` listener, `event.getNewDamage()` is **0 for nearly every blow of a fight**. The base mod deals a melee blow, a technique or a projectile that has a living attacker itself, in its own `LivingDamageEvent.Pre` listener, then leaves 0 in the event. Only a blow nobody deals (a fall, fire, magic without an attacker) keeps its amount.
+
+Read what the body lost instead, with `com.inovactio.akumalib.util.HealthLost`:
+
+```java
+@SubscribeEvent
+public static void onStruck(LivingDamageEvent.Post event) {
+    float lost = HealthLost.of(event);     // the health, after armour, protection, Haki...
+    float felt = HealthLost.felt(event);   // the same with the golden hearts it lost
+}
+```
+
+- Never more than the health the body had: a blow of 500 on 3 HP reads 3.
+- Any priority but `LOWEST`, where the blow is forgotten. Server side.
+- A blow dealt in the middle of another has its own amount.
+
+!!! warning "Test it with a real attacker"
+    `body.hurt(level.damageSources().magic(), 6)` has no attacker, so a listener that reads `getNewDamage()` passes that test and never works in a fight. Strike with `mobAttack(mob)` or `playerAttack(player)`.

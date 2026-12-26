@@ -17,14 +17,14 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **9.2.0** (Minecraft 1.21.1); 9.1.0 on Minecraft 1.20.1 |
+| Version documented | **10.0.0** (Minecraft 1.21.1); 9.1.0 on Minecraft 1.20.1 |
 | Mod id | `inomissing` |
-| Minecraft | 1.21.1 (NeoForge, `inomissing-1.21.1-9.2.0.jar`, a release) and 1.20.1 (Forge, `inomissing-9.1.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#missing) |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [9.2.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10424303) · [9.1.0 for 1.20.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10137857) · [changelog](changelog.md) |
+| Minecraft | 1.21.1 (NeoForge, `inomissing-1.21.1-10.0.0.jar`, a release) and 1.20.1 (Forge, `inomissing-9.1.0.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#missing) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [10.0.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10631290) · [9.1.0 for 1.20.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10137857) · [changelog](changelog.md) |
 
 ## What it adds
 
-**124 Devil Fruits**: 74 Paramecia, 6 Logia and 44 Zoan (5 of them ancient, 14 mythical), with their abilities, transformations, summoned creatures and status effects.
+**129 Devil Fruits**: 74 Paramecia, 6 Logia and 49 Zoan (5 of them ancient, 19 mythical, the [fruits of the Five Elders](fruits/index.md#mythical-zoan) among them), with their abilities, transformations, summoned creatures and status effects.
 
 The fruits behave like the base mod's own:
 
@@ -33,6 +33,8 @@ The fruits behave like the base mod's own:
 - they appear in the base mod's **Devil Fruits** creative tab.
 
 Nothing here replaces or rebalances the base mod, and a fruit Mine Mine no Mi has itself is never added twice.
+
+**What fights for you fights in your name.** A mob killed by a puppet, a servant, a mount or anything they shoot drops its experience and its loot as if you had killed it. Doriki, Belly, bounty and quests count only your own blows.
 
 ## Awakenings { #awakenings }
 
@@ -55,7 +57,7 @@ Mine Mine no Mi's **captains, notorious NPCs and troops** can draw every fruit o
 
 ## SMILEs and Zoan weapons
 
-- **SMILEs.** The [Nomi Nomi no Mi](fruits/nomi-nomi-no-mi.md) samples Zoan users and makes SMILEs, artificial fruits that copy a Zoan. A success and a failure look the same until the fruit is eaten. A failed SMILE gives a body of its own, with its Zoan's hybrid stats and two techniques, for 29 of this addon's 44 Zoans and many of Mine Mine no Mi's; the 15 Zoans added in 9.0.0 [have none](#which-zoans-have-no-failed-smile-form). [Every failed SMILE and its techniques](failed-smiles.md). The Kibi Kibi's dango tames SMILE users, never real Zoans.
+- **SMILEs.** The [Nomi Nomi no Mi](fruits/nomi-nomi-no-mi.md) samples Zoan users and makes SMILEs, artificial fruits that copy a Zoan. A success and a failure look the same until the fruit is eaten. A failed SMILE gives a body of its own, with its Zoan's hybrid stats and two techniques, for 29 of this addon's 49 Zoans and many of Mine Mine no Mi's; the 15 Zoans added in 9.0.0 and the fruits of the Five Elders [have none](#which-zoans-have-no-failed-smile-form). [Every failed SMILE and its techniques](failed-smiles.md). The Kibi Kibi's dango tames SMILE users, never real Zoans.
 - **Pirate NPCs with SMILEs.** Captains, notorious pirates, grunts, brutes and snipers may spawn in a failed SMILE form and use its techniques. Off by default: set AkumaLib's server option [`npcSmileChance`](../../akumalib/utilities/npc-fruits.md) above 0. The Kibi Kibi's dango tames them, captains included.
 - **Zoan weapons.** The Nomi Nomi makes a weapon or a tool eat a Zoan fruit, as Funkfreed did. Whoever holds it calls out the Zoan's beast, rides it when the Zoan can be ridden, and gets a bonus of that animal while the item is in hand. One Fruit per World holds.
 - **Fruits another addon recreates** (since 9.2.0). When an addon replaces one of the base mod's Zoans with a fruit of its own, Missing reads the new fruit as that Zoan: a weapon can eat it and releases its beast, with the new fruit's form and techniques and the bonus of the Zoan it recreates, and a failed SMILE of that Zoan gives the stats of the new fruit's hybrid.
@@ -75,6 +77,8 @@ The failed SMILE of Mine Mine no Mi's Mole Zoan has **Burrow**. Since 9.2.0 it r
 
 The **15 Zoans added in 9.0.0**: [Batto Batto](fruits/batto-batto-no-mi.md), [Inu Inu, Model: Cerberus](fruits/inu-inu-no-mi-model-cerberus.md), [Inu Inu, Model: Chihuahua](fruits/inu-inu-no-mi-model-chihuahua.md), [Inu Inu, Model: Hound](fruits/inu-inu-no-mi-model-hound.md), [Kumo Kumo, Model: Onigumo](fruits/kumo-kumo-no-mi-model-onigumo.md), [Mushi Mushi, Model: Caterpillar](fruits/mushi-mushi-no-mi-model-caterpillar.md), [Rako Rako](fruits/rako-rako-no-mi.md), [Risu Risu, Model: Ratatoskr](fruits/risu-risu-no-mi-model-ratatoskr.md), [Ryu Ryu, Model: Kirin](fruits/ryu-ryu-no-mi-model-kirin.md), [Ryu Ryu, Model: Nidhoggr](fruits/ryu-ryu-no-mi-model-nidhoggr.md), [Saru Saru, Model: Shojo](fruits/saru-saru-no-mi-model-shojo.md), [Tori Tori, Model: Nue](fruits/tori-tori-no-mi-model-nue.md), [Uma Uma, Model: Zebra](fruits/uma-uma-no-mi-model-zebra.md), [Ushi Ushi, Model: Bull](fruits/ushi-ushi-no-mi-model-bull.md), [Yutai Yutai, Model: Koala](fruits/yutai-yutai-no-mi-model-koala.md).
 
+The **five fruits of the Five Elders** (10.0.0): [Ino Ino, Model: Fengxi](fruits/ino-ino-no-mi-model-fengxi.md), [Mushi Mushi, Model: Sandworm](fruits/mushi-mushi-no-mi-model-sandworm.md), [Tori Tori, Model: Itsumade](fruits/tori-tori-no-mi-model-itsumade.md), [Uma Uma, Model: Bakotsu](fruits/uma-uma-no-mi-model-bakotsu.md) and [Ushi Ushi, Model: Gyuki](fruits/ushi-ushi-no-mi-model-gyuki.md).
+
 A SMILE of one of them can still be made, at the usual odds:
 
 - **A success** works as any other: the whole Zoan, in another colour.
@@ -93,15 +97,15 @@ A form that replaces or redraws a part of the body keeps a man's body, as before
 
 ## Requirements
 
-| Mod | On 1.21.1 (9.2.0) | On 1.20.1 (9.1.0) |
+| Mod | On 1.21.1 (10.0.0) | On 1.20.1 (9.1.0) |
 |---|---|---|
 | Minecraft | 1.21.1 | 1.20.1 |
 | Loader | NeoForge 21.1.208 or later, Java 21 | Forge 47.4.2 or later (an older Forge crashes when a chest is opened) |
-| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | `1.21.1-0.11.1` (9.2.0 does not start with `1.21.1-0.11.0`) | 0.11.6 |
-| [AkumaLib](../../akumalib/index.md) | **7.3.0 for 1.21.1** or later | **7.1.0 or later** |
+| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | `1.21.1-0.11.1` or later (10.0.0 does not start with `1.21.1-0.11.0`) | 0.11.6 |
+| [AkumaLib](../../akumalib/index.md) | **7.4.0 for 1.21.1** or later | **7.1.0 or later** |
 | Curios | optional | optional (5.2.0 or later) |
 
-The same AkumaLib on the server and on every client. When you move to 9.2.0, update Mine Mine no Mi to `1.21.1-0.11.1` and AkumaLib to 7.3.0 for 1.21.1 on the server and on every client at the same time. A server needs `allow-flight=true`, on both lines. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#missing).
+The same AkumaLib on the server and on every client. When you move to 10.0.0, update Mine Mine no Mi to `1.21.1-0.11.1` and AkumaLib to 7.4.0 for 1.21.1 on the server and on every client at the same time. A server needs `allow-flight=true`, on both lines. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#missing).
 
 ## Getting started
 
@@ -113,7 +117,7 @@ The same AkumaLib on the server and on every client. When you move to 9.2.0, upd
 
 | Page | What you'll find |
 |---|---|
-| **[Fruits](fruits/index.md)** | the 124 fruits, one page each, with every ability's description and values, and the odds of each box |
+| **[Fruits](fruits/index.md)** | the 129 fruits, one page each, with every ability's description and values, and the odds of each box |
 | **[All abilities](all-abilities.md)** | every ability in one table you can sort and filter: cooldown, charge, hold, damage, range |
 | **[Status effects](effects.md)** | the effects the fruits inflict or grant, and what applies each one |
 | **[For addon developers](developers.md)** | make another addon's creatures fight as this addon's Zoans |

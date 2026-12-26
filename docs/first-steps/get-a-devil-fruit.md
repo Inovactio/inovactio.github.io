@@ -66,10 +66,10 @@ A Key opens one box and is used up.
 
 The more fruit addons you have, the more fruits share each box. The exact odds:
 
-- [with Missing Missing no Mi](../mods/missing-missing-no-mi/fruits/index.md#box-odds): 1.37% for each fruit of a wooden box, 1.18% iron, 1.83% golden;
+- [with Missing Missing no Mi](../mods/missing-missing-no-mi/fruits/index.md#box-odds): 1.37% for each fruit of a wooden box, 1.18% iron, 1.67% golden;
 - [with InoFruits](../mods/inofruits/fruits/index.md#box-odds): 2.32% wooden, 2.26% iron, 3.39% golden.
 
-Each fruit's page says which box it is in. To see every fruit: [Missing](../mods/missing-missing-no-mi/fruits/index.md) (124), [InoFruits](../mods/inofruits/fruits/index.md) (36), [Rework](../mods/rework-rework-no-mi/index.md) (6).
+Each fruit's page says which box it is in. To see every fruit: [Missing](../mods/missing-missing-no-mi/fruits/index.md) (129), [InoFruits](../mods/inofruits/fruits/index.md) (36), [Rework](../mods/rework-rework-no-mi/index.md) (15).
 
 ## How do I use my fruit and its abilities? { #eat }
 

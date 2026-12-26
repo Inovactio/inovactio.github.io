@@ -2,7 +2,7 @@
 
 The land round a Logia's user turning to its element while the technique is on: a forest, a swamp, a field of ice or of lava. It spreads column by column, in tiers, follows its user, and either stays for good or comes back at the end, as the server says ([`LogiaTerrain`](../core-concepts/awakenings.md#a-logia-awakening-that-reshapes-the-land)).
 
-It is the engine of Missing Missing no Mi's Daishinrin (the Mori Mori no Mi's awakening, #1681), taken out so that every land-shaping Logia shares it. A logia gives four things: its ground, its blocks, its biome and its reach. The zone, the tiers, the wave, the biome, the saving, what it leaves and every way it ends are the class's.
+It is the engine of Missing Missing no Mi's Daishinrin (the Mori Mori no Mi's awakening), taken out so that every land-shaping Logia shares it. A logia gives four things: its ground, its blocks, its biome and its reach. The zone, the tiers, the wave, the biome, the saving, what it leaves and every way it ends are the class's.
 
 ## What to implement
 
@@ -115,7 +115,7 @@ private final class Swamp extends LogiaTerrainSpread {
 What the shell takes and leaves:
 
 - **The ground** is what the tags say, so a pack can tune it: `akumalib:logia_terrain` (the relief: soil, stone, sandstone, terracotta, ice, ores), `akumalib:logia_land_ground` (the ground the lands lay) and the land's own blocks. The column's ground is looked for under leaves, plants, a tree's wood, a mangrove's roots (they arch over the ground, and stay) and the other lands' decor.
-- **What somebody built is left**: the walk stops at the first full block that is no ground, so a roof keeps what it covers, and a log that is no tree's keeps its column. `shellDepth` (2) is how deep under an open face it turns, `shellQuiet` (4) how many hidden blocks it passes before it stops.
+- **What somebody built is left**: the walk stops at the first full block that is no ground, so a roof keeps what it covers (from a user in the open: see below), and a log that is no tree's keeps its column. `shellDepth` (2) is how deep under an open face it turns, `shellQuiet` (4) how many hidden blocks it passes before it stops.
 - **The user's height counts block by block**: only the blocks within `down` and `up` of him turn. A column cut short is looked at again in place once he has walked or climbed.
 - **Another land is ground**: a land turns the other lands' ground as the relief and takes their decor out first (`akumalib:logia_land_decor`). Temporary over temporary, the lands pile (see [`TemporaryBlocks`](../utilities/blocks.md#one-groups-block-over-anothers)): whichever ends first, each block comes back as it should. A permanent land's block set over a temporary one stays.
 - **Structures**: those of `akumalib:logia_land_open` (a structure tag; the base mod's by default) have their ground taken - the soil with an open top and the layer under it - and nothing else: no wall, no rock, no tree. Every other structure is left whole.
@@ -138,7 +138,8 @@ What the shell takes and leaves:
 - **The tiers**: a column takes tier n+1 `waits[n - 1]` ticks after tier n, and only once its four neighbours hold tier n. The edge therefore stays a slope, one block a tier.
 - **The cost**: the nearest columns first, `budget` a tick at most, within `budgetNanos`. The tiers are one byte a column and never touch the world.
 - **The ground** is asked again at every tier, so what a player built since is left alone: the column's top block within `down` / `up` blocks of the user's height, your `isGround`, and blocks he may change there. A column that may not grow takes its tiers all the same, for this cast only, and changes nothing: the wave goes over it.
-- **The biome**: a column taking `biomeTier` turns its biome cells to `biome()`, from `biomeDown` under its ground to `biomeUp` over it. The chunks are sent again once a second.
+- **Under a roof** (a cave, a house, an overhang; *since 7.4.0*), while the user has one over him, each column's floor nearest his height is ground too, on top of what the land takes from the top of the world. The same rules hold for it: a floor of planks stays. It takes every tier the column holds as he comes under the roof, and the floors round him are looked at again once he has walked or climbed. `tier(body)` counts a body over such a floor with nothing between them, and not one on top of the hill. For what you read of your land yourself (a saved column in `fallsBackTo`, smoke, flames), ask `top(level, x, z)` instead of the height map.
+- **The biome**: a column taking `biomeTier` turns its biome cells to `biome()`, from `biomeDown` under its ground to `biomeUp` over it. The chunks are sent again once a second. A permanent land cast again also paints over the biome another land gave its saved columns since: a land that lays no block (the smoke) has nothing else that tells.
 
 ## What it leaves
 
@@ -172,7 +173,7 @@ A **permanent** land writes its tiers in the world's saved ones (`LogiaTerrainTi
 
 ## The library's lands: blocks and biomes
 
-Five lands come with the library, for any logia that wants them (Missing's Ame Ame no Mi, #1691, and Pasa Pasa no Mi, #1690; the scorched land, #1303, for a fire or magma logia; the darkness land, #1365, and the smoke land, #1371). They hold no fruit's logic: what a land does to bodies stays its ability's, read from `land().tier(body)`.
+Five lands come with the library, for any logia that wants them (Missing's Ame Ame no Mi and Pasa Pasa no Mi; the scorched land, for a fire or magma logia; the darkness land and the smoke land). They hold no fruit's logic: what a land does to bodies stays its ability's, read from `land().tier(body)`.
 
 | Land | Biome (`AkumaBiomes`) | Blocks (`AkumaBlocks`) |
 |---|---|---|
@@ -208,7 +209,7 @@ Five lands come with the library, for any logia that wants them (Missing's Ame A
 
 ## Tests
 
-`LogiaTerrainShellGameTests` drives two lands with a shell: a mountain higher than the land reaches, with a cliff and an overhang (no block of the old land left in sight, counted from the world), a hut and a post left alone, a tree given to the logia, a structure left or its ground taken, and the two lands over one another, temporary and for good, in both orders. Its ticks and its end are timed in the log (`[PERF-logia-shell]`).
+`LogiaTerrainShellGameTests` drives two lands with a shell: a mountain higher than the land reaches, with a cliff and an overhang (no block of the old land left in sight, counted from the world), a hut and a post left alone, a tree given to the logia, a structure left or its ground taken, the floor of a cave, of a cave found again and under a roof of planks, and the two lands over one another, temporary and for good, in both orders. Its ticks and its end are timed in the log (`[PERF-logia-shell]`).
 
 `DarknessSmokeLandsGameTests` drives a darkness land and a smoke land as an addon would write them, temporary then permanent: the darkness ground deeper at each tier, a tree blackened, the biome turned; the smoke land changing no block but the leaves; everything back, or kept. `logiaTerrainShellTakesADarknessLand` has another land take a darkness land.
 

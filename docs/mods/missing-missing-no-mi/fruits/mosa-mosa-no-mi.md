@@ -53,6 +53,8 @@ The user dances, making the plants around them grow and covering the grass with 
 
 The user lashes a thorny vine where they are looking, damaging all the enemies on its way
 
+A sword in hand adds nothing to the damage
+
 <div class="awk-n" markdown>
 
 | Stat | Value |

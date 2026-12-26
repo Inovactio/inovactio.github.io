@@ -231,9 +231,11 @@ After Kaido's drunken fighting. Only while Drunk (any level of the base mod's Dr
 | Cooldown | 60 s, from the end of the mood |
 | Mood | 15 s |
 | Laughing | their blows push +50 % further, and throw sparks |
-| Crying | 25 % of the damage they deal heals them |
+| Crying | 25 % of the health their blows take heals them |
 | Angry | +25 % damage, on every blow and technique |
 | Depressed | -25 % damage taken, and Slowness I for the 15 s |
+
+*Since 1.1.1* a crying Oni really heals in a fight: before, their blows gave nothing back. It counts what a blow really took from the foe, after its armor.
 
 The mood shows over the head (notes, tears, angry clouds or smoke), and the race gauge (see below) gives its name and the seconds left.
 
