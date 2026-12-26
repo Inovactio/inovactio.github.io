@@ -6,17 +6,17 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Two small classes for Zoan fruits, and any fruit with a morph: MorphGates locks a technique to a form, and MorphStats declares a form's attributes.">
+        <meta name="description" content="Describe a form, give it health, speed and strength, lock an ability to it, grey its slot, and make the kit stronger while the form is on.">
       
       
       
         <link rel="canonical" href="https://inovactio.github.io/akumalib/core-concepts/morph-gates-and-stats/">
       
       
-        <link rel="prev" href="../../utilities/second-fruits/">
+        <link rel="prev" href="../../utilities/replaced-fruits/">
       
       
-        <link rel="next" href="../amplification/">
+        <link rel="next" href="../../size/forms/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Morph gates and stats - Inovactio's Minecraft Mods</title>
+        <title>Forms: stats and locks - Inovactio's Minecraft Mods</title>
       
     
     
@@ -75,13 +75,13 @@
     
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
-    <meta property="og:title" content="Morph gates and stats · AkumaLib">
-    <meta property="og:description" content="Two small classes for Zoan fruits, and any fruit with a morph: MorphGates locks a technique to a form, and MorphStats declares a form's attributes.">
+    <meta property="og:title" content="Forms: stats and locks · AkumaLib">
+    <meta property="og:description" content="Describe a form, give it health, speed and strength, lock an ability to it, grey its slot, and make the kit stronger while the form is on.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/core-concepts/morph-gates-and-stats/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Morph gates and stats · AkumaLib">
-    <meta name="twitter:description" content="Two small classes for Zoan fruits, and any fruit with a morph: MorphGates locks a technique to a form, and MorphStats declares a form's attributes.">
+    <meta name="twitter:title" content="Forms: stats and locks · AkumaLib">
+    <meta name="twitter:description" content="Describe a form, give it health, speed and strength, lock an ability to it, grey its slot, and make the kit stronger while the form is on.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -104,7 +104,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#morph-gates-and-stats" class="md-skip">
+        <a href="#forms-stats-and-locks" class="md-skip">
           Skip to content
         </a>
       
@@ -140,7 +140,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Morph gates and stats
+              Forms: stats and locks
             
           </span>
         </div>
@@ -15287,18 +15287,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -15382,34 +15370,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../loot-injection/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Loot injection
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../utilities/devil-fruits/" class="md-nav__link">
         
   
@@ -15417,7 +15377,7 @@
   <span class="md-ellipsis">
     
   
-    Devil Fruits
+    Read a player's fruit
   
 
     
@@ -15445,35 +15405,7 @@
   <span class="md-ellipsis">
     
   
-    Replaced fruits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/second-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Second fruits
+    Replace a fruit, second fruit
   
 
     
@@ -15510,7 +15442,7 @@
   <span class="md-ellipsis">
     
   
-    Morph gates and stats
+    Forms: stats and locks
   
 
     
@@ -15528,7 +15460,7 @@
   <span class="md-ellipsis">
     
   
-    Morph gates and stats
+    Forms: stats and locks
   
 
     
@@ -15554,99 +15486,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#locking-a-technique-to-a-form-morphgates" class="md-nav__link">
+  <a href="#datamorphinfo" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Locking a technique to a form: MorphGates
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Locking a technique to a form: MorphGates">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#greyed-on-the-bar" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Greyed on the bar
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#declaring-a-forms-attributes-morphstats" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Declaring a form's attributes: MorphStats
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Declaring a form&#39;s attributes: MorphStats">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#available-stats" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Available stats
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#operations" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Operations
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#stats-that-only-apply-some-of-the-time" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Stats that only apply some of the time
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#fixed-and-percent-health-on-one-form" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Fixed and percent health on one form
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#a-form-given-as-data-datamorphinfo" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A form given as data: DataMorphInfo
+        What it looks like: DataMorphInfo
       
     </span>
   </a>
@@ -15654,10 +15497,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#a-beast-whose-back-hides-what-it-aims-at" class="md-nav__link">
+  <a href="#morphstats" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A beast whose back hides what it aims at
+        Its strength: MorphStats
       
     </span>
   </a>
@@ -15665,30 +15508,68 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#a-body-in-another-matter" class="md-nav__link">
+  <a href="#morphgates" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A body in another matter
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="A body in another matter">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#eyes-of-a-form-with-its-own-box" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Eyes of a form with its own box
+        Only in this form: MorphGates
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#greyedslots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A grey slot for another reason: GreyedSlots
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#amplification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stronger in the form
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#matterbodymorphinfo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A body of stone or gold
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#camera" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A camera above a wide back
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
+      
+    </span>
+  </a>
   
 </li>
       
@@ -15708,34 +15589,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../amplification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Amplification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../size/forms/" class="md-nav__link">
         
   
@@ -15743,63 +15596,7 @@
   <span class="md-ellipsis">
     
   
-    Forms that grow their user
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/morph-transitions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Form transformations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ability-base-classes/giants/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Giants of matter
+    Forms that grow
   
 
     
@@ -15827,35 +15624,7 @@
   <span class="md-ellipsis">
     
   
-    Awakening abilities
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ability-base-classes/awakened-zoan/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Awakened Zoan
+    Awakenings
   
 
     
@@ -15883,7 +15652,7 @@
   <span class="md-ellipsis">
     
   
-    Logia terrain
+    Logia lands
   
 
     
@@ -15911,7 +15680,7 @@
   <span class="md-ellipsis">
     
   
-    A blow going through a Logia
+    Logia bodies
   
 
     
@@ -16016,16 +15785,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -16088,35 +15847,7 @@
   <span class="md-ellipsis">
     
   
-    Playing animations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../animations/choosing-a-pose/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Choosing a pose
+    Play a pose
   
 
     
@@ -16144,7 +15875,7 @@
   <span class="md-ellipsis">
     
   
-    Writing an animation
+    Write a pose
   
 
     
@@ -16172,7 +15903,7 @@
   <span class="md-ellipsis">
     
   
-    Animations on morphs
+    Poses on forms
   
 
     
@@ -16200,35 +15931,7 @@
   <span class="md-ellipsis">
     
   
-    First-person limbs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../animations/hands-and-armour/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hands and armour
+    First person
   
 
     
@@ -16256,7 +15959,7 @@
   <span class="md-ellipsis">
     
   
-    Shared particles
+    Particles
   
 
     
@@ -16284,63 +15987,7 @@
   <span class="md-ellipsis">
     
   
-    Zone effects
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/drawn-fire/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Drawn fire
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/drawn-ground/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Drawn ground
+    Zones, fire and ground drawn
   
 
     
@@ -16396,35 +16043,7 @@
   <span class="md-ellipsis">
     
   
-    A body in pieces
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/bare-skin-matter/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    A matter on the bare skin
+    Bodies: pieces and matter
   
 
     
@@ -18898,99 +18517,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#locking-a-technique-to-a-form-morphgates" class="md-nav__link">
+  <a href="#datamorphinfo" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Locking a technique to a form: MorphGates
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Locking a technique to a form: MorphGates">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#greyed-on-the-bar" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Greyed on the bar
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#declaring-a-forms-attributes-morphstats" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Declaring a form's attributes: MorphStats
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Declaring a form&#39;s attributes: MorphStats">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#available-stats" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Available stats
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#operations" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Operations
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#stats-that-only-apply-some-of-the-time" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Stats that only apply some of the time
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#fixed-and-percent-health-on-one-form" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Fixed and percent health on one form
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#a-form-given-as-data-datamorphinfo" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A form given as data: DataMorphInfo
+        What it looks like: DataMorphInfo
       
     </span>
   </a>
@@ -18998,10 +18528,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#a-beast-whose-back-hides-what-it-aims-at" class="md-nav__link">
+  <a href="#morphstats" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A beast whose back hides what it aims at
+        Its strength: MorphStats
       
     </span>
   </a>
@@ -19009,30 +18539,68 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#a-body-in-another-matter" class="md-nav__link">
+  <a href="#morphgates" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A body in another matter
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="A body in another matter">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#eyes-of-a-form-with-its-own-box" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Eyes of a form with its own box
+        Only in this form: MorphGates
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#greyedslots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A grey slot for another reason: GreyedSlots
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#amplification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stronger in the form
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#matterbodymorphinfo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A body of stone or gold
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#camera" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A camera above a wide back
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
+      
+    </span>
+  </a>
   
 </li>
       
@@ -19119,239 +18687,454 @@
 
 
 
-<h1 id="morph-gates-and-stats">Morph gates and stats<a class="headerlink" href="#morph-gates-and-stats" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">Code for 1.20.1</p>
-<p>This page has not been rewritten yet: its code is for Minecraft 1.20.1. On 1.21.1 a few names differ: <a href="../../../moving-to-1.21.1/#addon-developers">Moving to 1.21.1</a>.</p>
-</div>
-<p>Two small classes for Zoan fruits, and any fruit with a morph: <code>MorphGates</code> locks a technique to a form, and <code>MorphStats</code> declares a form's attributes.</p>
-<h2 id="locking-a-technique-to-a-form-morphgates">Locking a technique to a form: <code>MorphGates</code><a class="headerlink" href="#locking-a-technique-to-a-form-morphgates" title="Permanent link">&para;</a></h2>
-<p>A technique that only makes sense in one form needs a use condition. <code>MorphGates.requiring</code> builds it as a constant, next to the morphs it names:</p>
-<div class="highlight"><span class="filename">MyGates.java</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">MyGates</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">Ability</span><span class="p">.</span><span class="na">ICanUseEvent</span><span class="w"> </span><span class="n">WALK_POINT</span><span class="w"> </span><span class="o">=</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">            </span><span class="n">MorphGates</span><span class="p">.</span><span class="na">requiring</span><span class="p">(</span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">WALK_POINT</span><span class="p">);</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">Ability</span><span class="p">.</span><span class="na">ICanUseEvent</span><span class="w"> </span><span class="n">EITHER_POINT</span><span class="w"> </span><span class="o">=</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">            </span><span class="n">MorphGates</span><span class="p">.</span><span class="na">requiring</span><span class="p">(</span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">HEAVY_POINT</span><span class="p">,</span><span class="w"> </span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">WALK_POINT</span><span class="p">);</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="p">}</span>
-</code></pre></div>
-<p>Then, in the ability's constructor:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">this</span><span class="p">.</span><span class="na">addCanUseCheck</span><span class="p">(</span><span class="n">MyGates</span><span class="p">.</span><span class="na">WALK_POINT</span><span class="p">);</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">this</span><span class="p">.</span><span class="na">addContinueUseCheck</span><span class="p">(</span><span class="n">MyGates</span><span class="p">.</span><span class="na">WALK_POINT</span><span class="p">);</span>
-</code></pre></div>
-<p>The gate passes while the user is in <strong>any one</strong> of the morphs given. Pass the registry objects themselves: <code>RegistryObject</code> is a <code>Supplier</code>, and the morphs are only resolved when the check runs.</p>
-<div class="admonition warning">
-<p class="admonition-title">Add the gate on continue as well as on use</p>
-<p><code>addCanUseCheck</code> only gates the key press. <code>addContinueUseCheck</code> is what ends a held, charged or continuous technique when the user <strong>drops out of the form</strong> mid-use. Without it, a player who leaves the form keeps holding a grab or keeps a bonus that belongs to a body they no longer have.</p>
-</div>
-<div class="admonition tip">
-<p class="admonition-title">Gates compose</p>
-<p><code>Ability.ICanUseEvent</code> carries the base mod's <code>and</code>, <code>or</code> and <code>not</code>, so a gate combines with any other condition:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="k">this</span><span class="p">.</span><span class="na">addCanUseCheck</span><span class="p">(</span><span class="n">MyGates</span><span class="p">.</span><span class="na">WALK_POINT</span><span class="p">.</span><span class="na">and</span><span class="p">(</span><span class="n">MyHelper</span><span class="p">::</span><span class="n">requiresDaylight</span><span class="p">));</span>
-</code></pre></div>
-</div>
-<p><code>requiring()</code> with no morph, or with a <code>null</code> one, throws immediately. An empty gate would otherwise only surface as an ability nobody can use.</p>
-<h3 id="greyed-on-the-bar">Greyed on the bar<a class="headerlink" href="#greyed-on-the-bar" title="Permanent link">&para;</a></h3>
-<p>A technique given a form gate is greyed on the ability bar while its form is not on. There is nothing to write: <code>addCanUseCheck</code> sees the gate.</p>
-<p>For any other condition (another technique that must be on, a summoned creature that must be out), hand the same check to <code>GreyedSlots</code>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">Ability</span><span class="p">.</span><span class="na">ICanUseEvent</span><span class="w"> </span><span class="n">needsGiant</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">isGiant</span><span class="p">(</span><span class="n">entity</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">Result</span><span class="p">.</span><span class="na">success</span><span class="p">()</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Result</span><span class="p">.</span><span class="na">fail</span><span class="p">(</span><span class="n">MESSAGE</span><span class="p">);</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="k">this</span><span class="p">.</span><span class="na">addCanUseCheck</span><span class="p">(</span><span class="n">needsGiant</span><span class="p">);</span>
-<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="n">GreyedSlots</span><span class="p">.</span><span class="na">unless</span><span class="p">(</span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">needsGiant</span><span class="p">);</span>
-</code></pre></div>
-<p>The check is asked on the client, every frame the bar is drawn. It must answer from what the client knows (a morph, an effect, a synced ability, an entity it can see) and change nothing. A cooldown or a disabling is still drawn over the grey.</p>
-<p>A gate combined with <code>.and(...)</code> or <code>.or(...)</code> is a new check and is not greyed by itself: hand the combined check to <code>GreyedSlots.unless</code>.</p>
-<p><strong>Feet on the ground</strong> needs no check of its own: <code>AkumaUseChecks.ON_GROUND</code> asks the game's <code>onGround()</code> (the bed of a lake passes, swimming does not) and says AkumaLib's "You must be on the ground" message.</p>
-<p><strong>The grey instead of the message</strong> (<em>since 6.7.0</em>): <code>GreyedSlots.silentlyUnless(this, check)</code> adds <code>check</code> as a use check of its own, asked before the technique's others, and greys the slot while it refuses. A press then fails in silence, for a failed press's cooldown. The check fails with a null message; do not also add it with <code>addCanUseCheck</code>.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">GreyedSlots</span><span class="p">.</span><span class="na">silentlyUnless</span><span class="p">(</span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">isLit</span><span class="p">(</span><span class="n">entity</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">Result</span><span class="p">.</span><span class="na">success</span><span class="p">()</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Result</span><span class="p">.</span><span class="na">fail</span><span class="p">(</span><span class="kc">null</span><span class="p">));</span>
-</code></pre></div>
-<p><strong>Rain or a storm cloud near</strong> (<em>since 6.9.0</em>): <code>TechniqueClouds.rainOrCloudNear(entity, ability, range)</code> is true when rain falls on the user (open sky, as the game's own "in rain") or when a technique cloud's centre is within <code>range</code> blocks across (grown with the user's size), at any height up to twice the range. A cloud is an entity whose type is in the tag <code>akumalib:technique_clouds</code> (the base mod's Weather Cloud and Mirage Cloud; an addon adds its own, with <code>"required": false</code> entries so one wrong id does not empty the whole tag), or a body an addon declares with <code>TechniqueClouds.addCarrier(predicate)</code> (a storm dragon). It reads only what the client sees, so it greys a slot:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">Ability</span><span class="p">.</span><span class="na">ICanUseEvent</span><span class="w"> </span><span class="n">stormy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">TechniqueClouds</span><span class="p">.</span><span class="na">rainOrCloudNear</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">,</span><span class="w"> </span><span class="mf">24.0D</span><span class="p">)</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">        </span><span class="o">?</span><span class="w"> </span><span class="n">Result</span><span class="p">.</span><span class="na">success</span><span class="p">()</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Result</span><span class="p">.</span><span class="na">fail</span><span class="p">(</span><span class="n">Component</span><span class="p">.</span><span class="na">translatable</span><span class="p">(</span><span class="s">"ability.mymod.needs_storm"</span><span class="p">));</span>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="k">this</span><span class="p">.</span><span class="na">addCanUseCheck</span><span class="p">(</span><span class="n">stormy</span><span class="p">);</span>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="n">GreyedSlots</span><span class="p">.</span><span class="na">unless</span><span class="p">(</span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">stormy</span><span class="p">);</span>
-</code></pre></div>
-<h2 id="declaring-a-forms-attributes-morphstats">Declaring a form's attributes: <code>MorphStats</code><a class="headerlink" href="#declaring-a-forms-attributes-morphstats" title="Permanent link">&para;</a></h2>
-<p>A morph ability's stats used to take three declarations per attribute: a field, a line wiring it into the <code>ChangeStatsComponent</code>, and the modifier itself. <code>MorphStats</code> knows the UUID, attribute and default operation of each stat, so only the number is left:</p>
-<div class="highlight"><span class="filename">MyWalkPointAbility.java</span><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kd">public</span><span class="w"> </span><span class="nf">MyWalkPointAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">MyWalkPointAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">    </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
-<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="n">MorphStats</span><span class="p">.</span><span class="na">on</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">statsComponent</span><span class="p">,</span><span class="w"> </span><span class="n">INSTANCE</span><span class="p">,</span><span class="w"> </span><span class="s">"My Walk Point"</span><span class="p">)</span>
-<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">            </span><span class="p">.</span><span class="na">movementSpeed</span><span class="p">(</span><span class="mf">0.55</span><span class="p">)</span>
-<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">            </span><span class="p">.</span><span class="na">punch</span><span class="p">(</span><span class="mf">4.0</span><span class="p">)</span>
-<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">            </span><span class="p">.</span><span class="na">armor</span><span class="p">(</span><span class="mf">3.0</span><span class="p">)</span>
-<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">            </span><span class="p">.</span><span class="na">jump</span><span class="p">(</span><span class="mf">1.8</span><span class="p">)</span>
-<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="w">            </span><span class="p">.</span><span class="na">fallResistance</span><span class="p">(</span><span class="mf">2.5</span><span class="p">);</span>
-<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="p">}</span>
-</code></pre></div>
-<p>Call it from the constructor. Each method applies its modifier immediately, so there is no final call to forget.</p>
-<h3 id="available-stats">Available stats<a class="headerlink" href="#available-stats" title="Permanent link">&para;</a></h3>
-<p><code>health</code>, <code>healthPercent</code> (below), <code>movementSpeed</code>, <code>armor</code>, <code>armorToughness</code>, <code>punch</code>, <code>attackSpeed</code>, <code>blockReach</code>, <code>entityReach</code>, <code>stepHeight</code>, <code>knockbackResistance</code>, <code>fallResistance</code>, <code>toughness</code>, <code>jump</code>, <code>regenRate</code>, <code>swimSpeed</code>, <code>miningSpeed</code>, <code>friction</code>, <code>gravity</code>, and <code>custom(...)</code> for any other attribute, including one from your own registry.</p>
-<h3 id="operations">Operations<a class="headerlink" href="#operations" title="Permanent link">&para;</a></h3>
-<p>Each stat has a default operation, chosen from how existing forms use it:</p>
+<h1 id="forms-stats-and-locks">Forms: stats and locks<a class="headerlink" href="#forms-stats-and-locks" title="Permanent link">&para;</a></h1>
+<details class="akl-imports-many"><summary>Imports and versions (11 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.morph.DataMorphInfo;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.MorphStats;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.MorphGates;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.GreyedSlots;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaUseChecks;</code> <span class="akl-v akl-new">1.21.1 only, since 7.2.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.TechniqueClouds;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.IAmplifiableAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.AmplifiedPresentation;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.AmplificationBus;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.morph.MatterBodyMorphInfo;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.morph.MorphEyes;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+
+<p>A form is two things in Mine Mine no Mi: a <code>MorphInfo</code>, what it looks like, and a <code>MorphAbility</code>, the technique that puts it on.</p>
 <table>
 <thead>
 <tr>
-<th>Stat</th>
-<th>Default operation</th>
+<th>You want</th>
+<th>Use</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>health</code></td>
-<td><code>MULTIPLY_TOTAL</code></td>
+<td>to describe the form: texture, box, eyes</td>
+<td><a href="#datamorphinfo"><code>DataMorphInfo</code></a></td>
 </tr>
 <tr>
-<td><code>movementSpeed</code></td>
-<td><code>MULTIPLY_BASE</code></td>
+<td>to give it health, speed, strength</td>
+<td><a href="#morphstats"><code>MorphStats</code></a></td>
 </tr>
 <tr>
-<td>every other stat</td>
-<td><code>ADDITION</code></td>
+<td>an ability for this form only</td>
+<td><a href="#morphgates"><code>MorphGates</code></a></td>
+</tr>
+<tr>
+<td>a grey slot while an ability cannot be used</td>
+<td><a href="#greyedslots"><code>GreyedSlots</code></a></td>
+</tr>
+<tr>
+<td>other abilities that get stronger in the form</td>
+<td><a href="#amplification"><code>AmplificationBus</code></a></td>
 </tr>
 </tbody>
 </table>
-<p>Every stat also has a two-argument form taking the operation explicitly:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="p">.</span><span class="na">movementSpeed</span><span class="p">(</span><span class="mf">0.3</span><span class="p">,</span><span class="w"> </span><span class="n">Operation</span><span class="p">.</span><span class="na">MULTIPLY_TOTAL</span><span class="p">)</span>
+<h2 id="datamorphinfo">What it looks like: <code>DataMorphInfo</code><a class="headerlink" href="#datamorphinfo" title="Permanent link">&para;</a></h2>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label><label for="__tabbed_1_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MyMorphs.java</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="w"> </span><span class="n">STANDING</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="p">.</span><span class="na">scalable</span><span class="p">(</span><span class="mf">1.2F</span><span class="p">,</span><span class="w"> </span><span class="mf">2.6F</span><span class="p">);</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="w"> </span><span class="n">CROUCHING</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="p">.</span><span class="na">scalable</span><span class="p">(</span><span class="mf">1.2F</span><span class="p">,</span><span class="w"> </span><span class="mf">2.2F</span><span class="p">);</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DeferredHolder</span><span class="o">&lt;</span><span class="n">MorphInfo</span><span class="p">,</span><span class="w"> </span><span class="n">MorphInfo</span><span class="o">&gt;</span><span class="w"> </span><span class="n">BEAST</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerMorph</span><span class="p">(</span><span class="s">"beast"</span><span class="p">,</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">        </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">DataMorphInfo</span><span class="p">(</span><span class="n">MyPoints</span><span class="p">.</span><span class="na">BEAST</span><span class="p">)</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">                </span><span class="p">.</span><span class="na">texture</span><span class="p">(</span><span class="n">texture</span><span class="p">(</span><span class="s">"beast"</span><span class="p">))</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">                </span><span class="p">.</span><span class="na">box</span><span class="p">(</span><span class="n">STANDING</span><span class="p">,</span><span class="w"> </span><span class="n">CROUCHING</span><span class="p">)</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">                </span><span class="p">.</span><span class="na">eyes</span><span class="p">(</span><span class="mf">2.3F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.9F</span><span class="p">)</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">                </span><span class="p">.</span><span class="na">shadow</span><span class="p">(</span><span class="mf">0.8F</span><span class="p">)</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">                </span><span class="p">.</span><span class="na">zoom</span><span class="p">(</span><span class="mf">2.0</span><span class="p">));</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="cm">/** A hybrid: claws over the player, whose arms are hidden. */</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DeferredHolder</span><span class="o">&lt;</span><span class="n">MorphInfo</span><span class="p">,</span><span class="w"> </span><span class="n">MorphInfo</span><span class="o">&gt;</span><span class="w"> </span><span class="n">HYBRID</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerMorph</span><span class="p">(</span><span class="s">"hybrid"</span><span class="p">,</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">        </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">DataMorphInfo</span><span class="p">(</span><span class="n">MyPoints</span><span class="p">.</span><span class="na">HYBRID</span><span class="p">)</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">                </span><span class="p">.</span><span class="na">texture</span><span class="p">(</span><span class="n">texture</span><span class="p">(</span><span class="s">"hybrid"</span><span class="p">))</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">                </span><span class="p">.</span><span class="na">partial</span><span class="p">()</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">                </span><span class="p">.</span><span class="na">hidesArms</span><span class="p">());</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>
+<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="nf">texture</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">fromNamespaceAndPath</span><span class="p">(</span>
+<a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="w">            </span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"textures/models/morphs/"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">".png"</span><span class="p">);</span>
+<a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a><span class="p">}</span>
 </code></pre></div>
-<div class="admonition warning">
-<p class="admonition-title">Check the operation when migrating an existing form</p>
-<p>The defaults match the common case, not every case. Several stats are used with more than one operation across existing addons. When you move a hand-written stat block to <code>MorphStats</code>, compare the <strong>operation</strong> as well as the number: a silently changed operation is a balance change.</p>
 </div>
-<h3 id="stats-that-only-apply-some-of-the-time">Stats that only apply some of the time<a class="headerlink" href="#stats-that-only-apply-some-of-the-time" title="Permanent link">&para;</a></h3>
-<p><code>onlyWhile</code> makes every stat set <strong>after it</strong> conditional:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">MorphStats</span><span class="p">.</span><span class="na">on</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">statsComponent</span><span class="p">,</span><span class="w"> </span><span class="n">INSTANCE</span><span class="p">,</span><span class="w"> </span><span class="s">"My Heavy Point"</span><span class="p">)</span>
-<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">        </span><span class="p">.</span><span class="na">armor</span><span class="p">(</span><span class="mf">3.0</span><span class="p">)</span><span class="w">                       </span><span class="c1">// always</span>
-<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">        </span><span class="p">.</span><span class="na">onlyWhile</span><span class="p">(</span><span class="k">this</span><span class="p">::</span><span class="n">isDigging</span><span class="p">)</span>
-<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">        </span><span class="p">.</span><span class="na">movementSpeed</span><span class="p">(</span><span class="mf">1.5</span><span class="p">)</span><span class="w">               </span><span class="c1">// only while digging</span>
-<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">        </span><span class="p">.</span><span class="na">jump</span><span class="p">(</span><span class="mf">3.0</span><span class="p">);</span><span class="w">                       </span><span class="c1">// only while digging</span>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MyMorphs.java</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="w"> </span><span class="n">STANDING</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="p">.</span><span class="na">scalable</span><span class="p">(</span><span class="mf">1.2F</span><span class="p">,</span><span class="w"> </span><span class="mf">2.6F</span><span class="p">);</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="w"> </span><span class="n">CROUCHING</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="p">.</span><span class="na">scalable</span><span class="p">(</span><span class="mf">1.2F</span><span class="p">,</span><span class="w"> </span><span class="mf">2.2F</span><span class="p">);</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">MorphInfo</span><span class="o">&gt;</span><span class="w"> </span><span class="n">BEAST</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerMorph</span><span class="p">(</span><span class="s">"beast"</span><span class="p">,</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">        </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">DataMorphInfo</span><span class="p">(</span><span class="n">MyPoints</span><span class="p">.</span><span class="na">BEAST</span><span class="p">)</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">                </span><span class="p">.</span><span class="na">texture</span><span class="p">(</span><span class="n">texture</span><span class="p">(</span><span class="s">"beast"</span><span class="p">))</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">                </span><span class="p">.</span><span class="na">box</span><span class="p">(</span><span class="n">STANDING</span><span class="p">,</span><span class="w"> </span><span class="n">CROUCHING</span><span class="p">)</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">                </span><span class="p">.</span><span class="na">eyes</span><span class="p">(</span><span class="mf">2.3F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.9F</span><span class="p">)</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">                </span><span class="p">.</span><span class="na">shadow</span><span class="p">(</span><span class="mf">0.8F</span><span class="p">)</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">                </span><span class="p">.</span><span class="na">zoom</span><span class="p">(</span><span class="mf">2.0</span><span class="p">));</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="cm">/** A hybrid: claws over the player, whose arms are hidden. */</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">MorphInfo</span><span class="o">&gt;</span><span class="w"> </span><span class="n">HYBRID</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerMorph</span><span class="p">(</span><span class="s">"hybrid"</span><span class="p">,</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="w">        </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">DataMorphInfo</span><span class="p">(</span><span class="n">MyPoints</span><span class="p">.</span><span class="na">HYBRID</span><span class="p">)</span>
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="w">                </span><span class="p">.</span><span class="na">texture</span><span class="p">(</span><span class="n">texture</span><span class="p">(</span><span class="s">"hybrid"</span><span class="p">))</span>
+<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="w">                </span><span class="p">.</span><span class="na">partial</span><span class="p">()</span>
+<a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a><span class="w">                </span><span class="p">.</span><span class="na">hidesArms</span><span class="p">());</span>
+<a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>
+<a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="nf">texture</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="p">(</span>
+<a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a><span class="w">            </span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"textures/models/morphs/"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">".png"</span><span class="p">);</span>
+<a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a><span class="p">}</span>
 </code></pre></div>
-<p>Pass <code>null</code> to go back to unconditional stats.</p>
-<h3 id="fixed-and-percent-health-on-one-form">Fixed and percent health on one form<a class="headerlink" href="#fixed-and-percent-health-on-one-form" title="Permanent link">&para;</a></h3>
-<p><code>healthPercent</code> adds a percent of max health on top of <code>health</code>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="n">MorphStats</span><span class="p">.</span><span class="na">on</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">statsComponent</span><span class="p">,</span><span class="w"> </span><span class="n">INSTANCE</span><span class="p">,</span><span class="w"> </span><span class="s">"My Dragon Point"</span><span class="p">)</span>
-<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">        </span><span class="p">.</span><span class="na">health</span><span class="p">(</span><span class="mi">30</span><span class="p">,</span><span class="w"> </span><span class="n">Operation</span><span class="p">.</span><span class="na">ADDITION</span><span class="p">)</span>
-<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">        </span><span class="p">.</span><span class="na">healthPercent</span><span class="p">(</span><span class="mf">0.5</span><span class="p">);</span><span class="w">   </span><span class="c1">// (base + Doriki + 30) x 1.5</span>
-</code></pre></div>
-<p>The base mod's component keeps one modifier per attribute, so this one is held by the form's continuity instead: on when the form starts, off when it ends (a lost fruit, a removed ability and a death end it too), put back by the form's tick after a reload. It follows <code>onlyWhile</code> like the other stats, keeps the share of current health at each change, and has its own "Max Health x1.5" line in the tooltip. The ability needs a continuity, as every <code>MorphAbility</code> has.</p>
-<div class="admonition note">
-<p class="admonition-title">One modifier per attribute</p>
-<p>A <code>ChangeStatsComponent</code> holds a single modifier per attribute. Two techniques that want different bonuses on the same attribute at the same time need separate components or separate forms, not two <code>movementSpeed</code> calls.</p>
 </div>
-<h2 id="a-form-given-as-data-datamorphinfo">A form given as data: <code>DataMorphInfo</code><a class="headerlink" href="#a-form-given-as-data-datamorphinfo" title="Permanent link">&para;</a></h2>
-<p>Most forms are only data: a texture, a box, eyes, a shadow. <code>DataMorphInfo</code> holds that data and answers the base mod's <code>MorphInfo</code> methods with it. Its name is its ability's (<code>new DataMorphInfo(MyAbility.INSTANCE)</code>) or a translation key's (<code>new DataMorphInfo("morph.mymod.gold_gauntlet")</code>). Whatever is not given keeps the base mod's default.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="c1">// Measured on the animated envelope: the gauntlet swings out of the box as the arm does.</span>
-<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="w"> </span><span class="n">STANDING</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="p">.</span><span class="na">scalable</span><span class="p">(</span><span class="mf">0.6F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.8F</span><span class="p">);</span>
-<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="w"> </span><span class="n">CROUCHING</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EntityDimensions</span><span class="p">.</span><span class="na">scalable</span><span class="p">(</span><span class="mf">0.6F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.5F</span><span class="p">);</span>
-<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>
-<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">MorphInfo</span><span class="o">&gt;</span><span class="w"> </span><span class="n">GOLD_GAUNTLET</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">registerMorph</span><span class="p">(</span><span class="s">"gold_gauntlet"</span><span class="p">,</span>
-<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="w">        </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">DataMorphInfo</span><span class="p">(</span><span class="n">GonBombaAbility</span><span class="p">.</span><span class="na">INSTANCE</span><span class="p">)</span>
-<a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="w">                </span><span class="p">.</span><span class="na">texture</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="p">(</span><span class="n">MODID</span><span class="p">,</span><span class="w"> </span><span class="s">"textures/models/morphs/gold_gauntlet.png"</span><span class="p">))</span>
-<a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="w">                </span><span class="p">.</span><span class="na">box</span><span class="p">(</span><span class="n">STANDING</span><span class="p">,</span><span class="w"> </span><span class="n">CROUCHING</span><span class="p">)</span>
-<a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="w">                </span><span class="p">.</span><span class="na">shadow</span><span class="p">(</span><span class="mf">0.5F</span><span class="p">)</span>
-<a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a><span class="w">                </span><span class="p">.</span><span class="na">partial</span><span class="p">());</span>
+</div>
+</div>
+<p>The form takes the name of its ability. Whatever you leave out stays as Mine Mine no Mi has it.</p>
+<p>Two things to do once. Add <code>MyContent.REGISTRY.MORPHS.register(modEventBus)</code> beside your <a href="../../getting-started/#3-attach-the-deferred-registers-to-the-event-bus">other registers</a>, and touch <code>MyMorphs</code> from <code>MyContent.init()</code>. Then give each form its model, on the client:</p>
+<div class="akl-both">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="cm">/** Your listener of this event, on the mod's bus. */</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">addLayers</span><span class="p">(</span><span class="n">EntityRenderersEvent</span><span class="p">.</span><span class="na">AddLayers</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="n">EntityRendererProvider</span><span class="p">.</span><span class="na">Context</span><span class="w"> </span><span class="n">context</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">event</span><span class="p">.</span><span class="na">getContext</span><span class="p">();</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="c1">// a full form: a renderer that draws it instead of the player</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="n">MorphInfo</span><span class="w"> </span><span class="n">beast</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">BEAST</span><span class="p">.</span><span class="na">get</span><span class="p">();</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="n">ModMorphs</span><span class="p">.</span><span class="na">Client</span><span class="p">.</span><span class="na">MORPH_RENDERERS</span><span class="p">.</span><span class="na">put</span><span class="p">(</span><span class="n">beast</span><span class="p">,</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">MorphRenderer</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">context</span><span class="p">,</span><span class="w"> </span><span class="n">beast</span><span class="p">,</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">            </span><span class="k">new</span><span class="w"> </span><span class="n">BeastModel</span><span class="o">&lt;</span><span class="n">LivingEntity</span><span class="o">&gt;</span><span class="p">(</span><span class="n">context</span><span class="p">.</span><span class="na">bakeLayer</span><span class="p">(</span><span class="n">BeastModel</span><span class="p">.</span><span class="na">LAYER</span><span class="p">))));</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">    </span><span class="c1">// a hybrid: a model, drawn over the player</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">    </span><span class="n">ModMorphs</span><span class="p">.</span><span class="na">Client</span><span class="p">.</span><span class="na">PARTIAL_MORPHS_RENDERERS</span><span class="p">.</span><span class="na">put</span><span class="p">(</span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">HYBRID</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">            </span><span class="k">new</span><span class="w"> </span><span class="n">BeastModel</span><span class="o">&lt;</span><span class="n">LivingEntity</span><span class="o">&gt;</span><span class="p">(</span><span class="n">context</span><span class="p">.</span><span class="na">bakeLayer</span><span class="p">(</span><span class="n">BeastModel</span><span class="p">.</span><span class="na">LAYER</span><span class="p">)));</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="p">}</span>
 </code></pre></div>
+</div>
 <table>
 <thead>
 <tr>
 <th>Setter</th>
-<th>Base mod method</th>
-<th>Not given</th>
+<th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>texture(rl)</code></td>
-<td><code>getTexture</code></td>
-<td><code>null</code></td>
-</tr>
-<tr>
-<td><code>box(standing, crouching)</code>, <code>box(both)</code></td>
-<td><code>getSizes</code></td>
-<td><code>null</code>: the body's own box</td>
+<td><code>box(standing, crouching)</code></td>
+<td>the size of the body, in blocks</td>
 </tr>
 <tr>
 <td><code>eyes(standing, crouching)</code></td>
-<td><code>getEyeHeight</code>, through <code>MorphEyes.of</code></td>
-<td><code>MorphEyes.OWN</code></td>
+<td>where its eyes are</td>
 </tr>
 <tr>
-<td><code>shadow(f)</code></td>
-<td><code>getShadowSize</code></td>
-<td><code>-1</code></td>
+<td><code>scale(times)</code></td>
+<td>the model drawn bigger. The box does not follow</td>
 </tr>
 <tr>
-<td><code>zoom(d)</code></td>
-<td><code>getCameraZoom</code></td>
-<td><code>0</code></td>
-</tr>
-<tr>
-<td><code>cameraRise(d)</code></td>
-<td>none: AkumaLib's own, see <a href="#a-beast-whose-back-hides-what-it-aims-at">below</a></td>
-<td><code>0</code>: the game's camera</td>
-</tr>
-<tr>
-<td><code>scale(f)</code></td>
-<td><code>preRenderCallback</code>: the model drawn <code>f</code> times as big (the box does not follow)</td>
-<td>none</td>
-</tr>
-<tr>
-<td><code>hidesArm(side)</code>, <code>hidesArms()</code>, <code>hidesLeg(side)</code>, <code>hidesLegs()</code></td>
-<td><code>preRenderCallback</code>: the player's limb and its sleeve are not drawn</td>
-<td>none</td>
+<td><code>shadow(radius)</code>, <code>zoom(blocks)</code></td>
+<td>its shadow, and how far the camera goes back</td>
 </tr>
 <tr>
 <td><code>partial()</code></td>
-<td><code>isPartial</code></td>
-<td><code>false</code></td>
+<td>a hybrid: drawn over the player instead of replacing them</td>
+</tr>
+<tr>
+<td><code>hidesArm(side)</code>, <code>hidesArms()</code>, <code>hidesLeg(side)</code>, <code>hidesLegs()</code></td>
+<td>the player's limbs that the hybrid replaces</td>
 </tr>
 <tr>
 <td><code>noMount()</code></td>
-<td><code>canMount</code> is false</td>
-<td><code>true</code></td>
+<td>cannot sit on a horse or in a boat</td>
 </tr>
 </tbody>
 </table>
-<p>A form with real logic (a rider's seat, armour fitted to its parts, a pose of its own) keeps its class and extends <code>DataMorphInfo</code>: it gives its data in its constructor and overrides only the logic. An override of <code>preRenderCallback</code> calls <code>super</code> first to keep the scale and the hidden limbs.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">EagleFlyMorphInfo</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">DataMorphInfo</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">EagleFlyMorphInfo</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">EagleFlyPointAbility</span><span class="p">.</span><span class="na">INSTANCE</span><span class="p">);</span>
-<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">texture</span><span class="p">(</span><span class="n">TEXTURE</span><span class="p">).</span><span class="na">box</span><span class="p">(</span><span class="n">STANDING</span><span class="p">,</span><span class="w"> </span><span class="n">CROUCHING</span><span class="p">).</span><span class="na">eyes</span><span class="p">(</span><span class="mf">1.1F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.9F</span><span class="p">).</span><span class="na">shadow</span><span class="p">(</span><span class="mf">0.8F</span><span class="p">).</span><span class="na">zoom</span><span class="p">(</span><span class="mf">4.0D</span><span class="p">).</span><span class="na">scale</span><span class="p">(</span><span class="mf">1.3F</span><span class="p">).</span><span class="na">noMount</span><span class="p">();</span>
-<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>
-<a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="w">    </span><span class="nd">@Override</span>
-<a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">positionRider</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">Entity</span><span class="w"> </span><span class="n">passenger</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a><span class="w">        </span><span class="c1">// its own logic</span>
-<a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a><span class="p">}</span>
-</code></pre></div>
-<div class="admonition note">
-<p class="admonition-title">The box and the eyes are the form at SIZE 1</p>
-<p><code>FormSizes</code>, <code>KeptForms</code> and AkumaLib's size code read <code>getSizes</code> and <code>getEyeHeight</code>. Copy a form's numbers onto <code>DataMorphInfo</code> as they are, never worked out again.</p>
+<p><em>1.21.1 only:</em></p>
+<table>
+<thead>
+<tr>
+<th>Setter</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>keepsBody()</code></td>
+<td>a hybrid that only adds wings, ears or a tail: it keeps the long legs or the neck of its user's race</td>
+</tr>
+<tr>
+<td><code>covers(spots…)</code></td>
+<td>the places this hybrid takes, a back or a head: what a race wears there is not drawn under it</td>
+</tr>
+<tr>
+<td><code>raisesTail(degrees)</code></td>
+<td>with <code>keepsBody()</code>, the race's tail passes over the form's back. <em>Since 7.4.0</em></td>
+</tr>
+<tr>
+<td><a href="#camera"><code>cameraRise(blocks)</code></a></td>
+<td>the camera above a wide back</td>
+</tr>
+</tbody>
+</table>
+<p>A form with rules of its own, a rider's seat for example, extends <code>DataMorphInfo</code> and gives the same data in its constructor.</p>
+<div class="admonition warning">
+<p class="admonition-title">A box that changes with its user</p>
+<p>Override <code>getSize(LivingEntity, Pose)</code>. Changed in an event only, the game keeps the old box when it asks whether the body fits, and the player crawls against every wall.</p>
 </div>
-<div class="admonition tip">
-<p class="admonition-title">A box that depends on the wearer</p>
-<p>A form with another box on some bodies (an awakened one, slimmer) overrides <code>getSize(LivingEntity, Pose)</code>, for the poses <code>getSizes</code> names. Never change it in <code>EntityEvent.Size</code> alone: the game asks <code>getDimensions(pose)</code> whether the body fits, and a box wider there than in the world makes it crawl against every block, and <code>BigFormsStand</code> lift it over.</p>
-</div>
-<h2 id="a-beast-whose-back-hides-what-it-aims-at">A beast whose back hides what it aims at<a class="headerlink" href="#a-beast-whose-back-hides-what-it-aims-at" title="Permanent link">&para;</a></h2>
-<p><em>Since 7.4.0, on 1.21.1 only.</em> From behind, the game puts the camera in line with the eyes: a man's head hides little, a beast's back hides everything in front of it. <code>cameraRise(d)</code> puts the camera <code>d</code> blocks over the eyes, for a man in the form (his size is counted over it, as for <code>zoom</code>).</p>
-<ul>
-<li><strong>The middle of the screen stays on what a technique meets.</strong> The game draws no crosshair in the third person, and techniques leave from the eyes: the camera leans down to the block or the body the eyes look at, near or far. It does so at a held-back speed (40 degrees a second, 90 toward a body), so a tree or a foe that only crosses the look does not swing the view. A body that is not visible is not given away. The beast's own boxes are looked through.</li>
-<li><strong>Ceilings and walls.</strong> The camera goes up with the game's own eight rays, then back from there, and never into a block. Under a ceiling it goes up only as far as leaves it three quarters of its place behind the body; with a wall close behind, it comes down with it.</li>
-<li><strong>Untouched</strong>: the first person, the view from the front, a body burrowing through the ground, a player looked through, every form that does not ask.</li>
-</ul>
-<p>The base mod's <code>getCameraHeight</code> looks like the same thing but does nothing in 0.11.1: the offset it adds is thrown away.</p>
-<h2 id="a-body-in-another-matter">A body in another matter<a class="headerlink" href="#a-body-in-another-matter" title="Permanent link">&para;</a></h2>
-<p>A full morph that is the user's own model in a skin worked out from his own, bigger or not: a giant of stone, a coat of metal. <code>MatterBodyMorphInfo</code> carries the one scale to the render, the box, the eyes, the shadow and the camera, and takes its name from the ability it belongs to.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">MorphInfo</span><span class="o">&gt;</span><span class="w"> </span><span class="n">STONE_GIANT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">registerMorph</span><span class="p">(</span><span class="s">"stone_giant"</span><span class="p">,</span>
-<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">        </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">MatterBodyMorphInfo</span><span class="p">(</span><span class="mf">2.5F</span><span class="p">,</span><span class="w"> </span><span class="n">entity</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">StoneSkins</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">entity</span><span class="p">),</span><span class="w"> </span><span class="n">StoneGiantAbility</span><span class="p">.</span><span class="na">INSTANCE</span><span class="p">));</span>
+<h2 id="morphstats">Its strength: <code>MorphStats</code><a class="headerlink" href="#morphstats" title="Permanent link">&para;</a></h2>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">1.21.1</label><label for="__tabbed_2_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">BeastPointAbility.java</span><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">BeastPointAbility</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">MorphAbility</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">BeastPointAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">BeastPointAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">        </span><span class="n">MorphStats</span><span class="p">.</span><span class="na">on</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">statsComponent</span><span class="p">,</span><span class="w"> </span><span class="n">MyPoints</span><span class="p">.</span><span class="na">BEAST</span><span class="p">,</span><span class="w"> </span><span class="s">"Beast Point"</span><span class="p">)</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">                </span><span class="p">.</span><span class="na">health</span><span class="p">(</span><span class="mi">30</span><span class="p">,</span><span class="w"> </span><span class="n">AttributeModifier</span><span class="p">.</span><span class="na">Operation</span><span class="p">.</span><span class="na">ADD_VALUE</span><span class="p">)</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">                </span><span class="p">.</span><span class="na">movementSpeed</span><span class="p">(</span><span class="mf">0.55</span><span class="p">)</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">                </span><span class="p">.</span><span class="na">punch</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">                </span><span class="p">.</span><span class="na">armor</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="w">                </span><span class="p">.</span><span class="na">jump</span><span class="p">(</span><span class="mf">1.8</span><span class="p">)</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">                </span><span class="p">.</span><span class="na">fallResistance</span><span class="p">(</span><span class="mf">2.5</span><span class="p">);</span>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="n">MorphInfo</span><span class="w"> </span><span class="nf">getTransformation</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">BEAST</span><span class="p">.</span><span class="na">get</span><span class="p">();</span>
+<a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a><span class="p">}</span>
 </code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">BeastPointAbility.java</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">BeastPointAbility</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">MorphAbility</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">BeastPointAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">BeastPointAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">        </span><span class="n">MorphStats</span><span class="p">.</span><span class="na">on</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">statsComponent</span><span class="p">,</span><span class="w"> </span><span class="n">MyPoints</span><span class="p">.</span><span class="na">BEAST</span><span class="p">,</span><span class="w"> </span><span class="s">"Beast Point"</span><span class="p">)</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">                </span><span class="p">.</span><span class="na">health</span><span class="p">(</span><span class="mi">30</span><span class="p">,</span><span class="w"> </span><span class="n">AttributeModifier</span><span class="p">.</span><span class="na">Operation</span><span class="p">.</span><span class="na">ADDITION</span><span class="p">)</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">                </span><span class="p">.</span><span class="na">movementSpeed</span><span class="p">(</span><span class="mf">0.55</span><span class="p">)</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">                </span><span class="p">.</span><span class="na">punch</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">                </span><span class="p">.</span><span class="na">armor</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">                </span><span class="p">.</span><span class="na">jump</span><span class="p">(</span><span class="mf">1.8</span><span class="p">)</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">                </span><span class="p">.</span><span class="na">fallResistance</span><span class="p">(</span><span class="mf">2.5</span><span class="p">);</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>
+<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="n">MorphInfo</span><span class="w"> </span><span class="nf">getTransformation</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">BEAST</span><span class="p">.</span><span class="na">get</span><span class="p">();</span>
+<a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p><code>health(0.5)</code> is half of the whole health more, <code>movementSpeed(0.5)</code> half of the base speed more. Everything else is a plain number to add. A second argument changes the operation, as for <code>health</code> here.</p>
+<p>There are also <code>armorToughness</code>, <code>attackSpeed</code>, <code>blockReach</code>, <code>entityReach</code>, <code>stepHeight</code>, <code>knockbackResistance</code>, <code>toughness</code>, <code>regenRate</code>, <code>swimSpeed</code>, <code>miningSpeed</code>, <code>friction</code>, <code>gravity</code>, and <code>custom(...)</code> for any attribute.</p>
+<p><strong>More health, twice:</strong> <code>healthPercent(0.5)</code> adds half of the whole on top of <code>health</code>.</p>
+<p><strong>Only some of the time:</strong></p>
+<div class="akl-both">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">MorphStats</span><span class="p">.</span><span class="na">on</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">statsComponent</span><span class="p">,</span><span class="w"> </span><span class="n">MyPoints</span><span class="p">.</span><span class="na">HYBRID</span><span class="p">,</span><span class="w"> </span><span class="s">"Digger Point"</span><span class="p">)</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">        </span><span class="p">.</span><span class="na">armor</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">        </span><span class="c1">// what follows only counts in the form, and while digging</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">        </span><span class="p">.</span><span class="na">onlyWhile</span><span class="p">(</span><span class="n">user</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">                </span><span class="k">this</span><span class="p">.</span><span class="na">continuousComponent</span><span class="p">.</span><span class="na">isContinuous</span><span class="p">()</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">isDigging</span><span class="p">(</span><span class="n">user</span><span class="p">))</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">        </span><span class="p">.</span><span class="na">movementSpeed</span><span class="p">(</span><span class="mf">1.5</span><span class="p">)</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">        </span><span class="p">.</span><span class="na">jump</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+</code></pre></div>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Ask that the form is on</p>
+<p>The condition is read at every tick, form or not. Without <code>isContinuous()</code>, a player digging as a man gets the bonus too.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">One number for each attribute</p>
+<p>Two calls on the same attribute do not add up: the last one stays.</p>
+</div>
+<h2 id="morphgates">Only in this form: <code>MorphGates</code><a class="headerlink" href="#morphgates" title="Permanent link">&para;</a></h2>
+<div class="akl-both">
+<div class="highlight"><span class="filename">MyGates.java</span><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">MyGates</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">Ability</span><span class="p">.</span><span class="na">ICanUseEvent</span><span class="w"> </span><span class="n">IN_BEAST</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">            </span><span class="n">MorphGates</span><span class="p">.</span><span class="na">requiring</span><span class="p">(</span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">BEAST</span><span class="p">);</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">    </span><span class="cm">/** In one form or in the other. */</span>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">Ability</span><span class="p">.</span><span class="na">ICanUseEvent</span><span class="w"> </span><span class="n">IN_ANY_FORM</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="w">            </span><span class="n">MorphGates</span><span class="p">.</span><span class="na">requiring</span><span class="p">(</span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">BEAST</span><span class="p">,</span><span class="w"> </span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">HYBRID</span><span class="p">);</span>
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in the ability</span><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="kd">public</span><span class="w"> </span><span class="nf">BiteAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">BiteAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">    </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">addCanUseCheck</span><span class="p">(</span><span class="n">MyGates</span><span class="p">.</span><span class="na">IN_BEAST</span><span class="p">);</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">    </span><span class="c1">// stops it when the user leaves the form</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">addContinueUseCheck</span><span class="p">(</span><span class="n">MyGates</span><span class="p">.</span><span class="na">IN_BEAST</span><span class="p">);</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<p>The slot is grey while the form is off: nothing to write. A gate can be joined to another check with <code>and</code>, <code>or</code> and <code>not</code>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Both lines</p>
+<p>Without the second one, a player who leaves the form keeps the hold or the bonus of a body they no longer have.</p>
+</div>
+<h2 id="greyedslots">A grey slot for another reason: <code>GreyedSlots</code><a class="headerlink" href="#greyedslots" title="Permanent link">&para;</a></h2>
+<p>A technique that needs the rain, or a storm cloud within 24 blocks:</p>
+<div class="akl-both">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kd">public</span><span class="w"> </span><span class="nf">StormBoltAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">StormBoltAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">    </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">    </span><span class="n">Ability</span><span class="p">.</span><span class="na">ICanUseEvent</span><span class="w"> </span><span class="n">storm</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">            </span><span class="n">TechniqueClouds</span><span class="p">.</span><span class="na">rainOrCloudNear</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">,</span><span class="w"> </span><span class="mf">24.0</span><span class="p">)</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">                    </span><span class="o">?</span><span class="w"> </span><span class="n">Result</span><span class="p">.</span><span class="na">success</span><span class="p">()</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Result</span><span class="p">.</span><span class="na">fail</span><span class="p">(</span><span class="n">NEEDS_STORM</span><span class="p">);</span>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">addCanUseCheck</span><span class="p">(</span><span class="n">storm</span><span class="p">);</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="w">    </span><span class="n">GreyedSlots</span><span class="p">.</span><span class="na">unless</span><span class="p">(</span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">storm</span><span class="p">);</span>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="p">}</span>
+</code></pre></div>
+</div>
 <ul>
-<li>Give the skin as a lambda, not as <code>StoneSkins::of</code>: the skin class is a client class, and a method reference is resolved where the morph is registered, on a dedicated server too.</li>
-<li>A body bigger than a man takes no seat. <code>.mountsAtAnySize()</code> lets it.</li>
-<li>Register it with <code>MatterMorphRenderer(context, morph, model, slim, overlay)</code>: the base mod's <code>PlayerMorphRenderer</code> draws the first-person arm in the player's own skin, this one draws it in the morph's texture and its overlay (null for none).</li>
+<li>The check runs on the player's own game, at every frame: read only what it knows, such as a form, an effect, a synced ability.</li>
+<li>A gate joined with <code>and</code> or <code>or</code> is a new check: give it to <code>GreyedSlots.unless</code> too.</li>
+<li>
+<p><code>silentlyUnless</code> greys the slot <strong>and</strong> refuses the press, without a message. Do not add the check a second time.</p>
+<div class="akl-both" markdown>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="n">GreyedSlots</span><span class="p">.</span><span class="na">silentlyUnless</span><span class="p">(</span><span class="k">this</span><span class="p">,</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">        </span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">isLit</span><span class="p">(</span><span class="n">entity</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">Result</span><span class="p">.</span><span class="na">success</span><span class="p">()</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Result</span><span class="p">.</span><span class="na">fail</span><span class="p">(</span><span class="kc">null</span><span class="p">));</span>
+</code></pre></div>
+</div>
+</li>
 </ul>
-<h3 id="eyes-of-a-form-with-its-own-box">Eyes of a form with its own box<a class="headerlink" href="#eyes-of-a-form-with-its-own-box" title="Permanent link">&para;</a></h3>
-<p>The base mod gives a form's eye height for every pose while the box follows the pose: eyes named for standing end up in the ceiling for a body that sleeps, swims or glides. <code>MorphEyes.of(entity, standing, crouching)</code> answers the form's eyes for those two poses and <code>MorphEyes.OWN</code> for the others. Use it in every <code>getEyeHeight</code> of a form that names its own sizes.</p>
+<p><strong>Feet on the ground:</strong> <code>AkumaUseChecks.ON_GROUND</code> is a check ready to use, with its message. <em>1.21.1 only.</em></p>
+<p><strong>Storm clouds:</strong> <code>TechniqueClouds</code> counts the clouds of Mine Mine no Mi. List yours in the entity type tag <code>akumalib:technique_clouds</code>, with <code>"required": false</code>.</p>
+<h2 id="amplification">Stronger in the form<a class="headerlink" href="#amplification" title="Permanent link">&para;</a></h2>
+<p>While the form is on, <em>Throw</em> becomes <em>Great Throw</em>: another name, another icon, more damage.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:2"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><input id="__tabbed_3_2" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">1.21.1</label><label for="__tabbed_3_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">ThrowAbility.java</span><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">ThrowAbility</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Ability</span><span class="w"> </span><span class="kd">implements</span><span class="w"> </span><span class="n">IAmplifiableAbility</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DeferredHolder</span><span class="o">&lt;</span><span class="n">AbilityCore</span><span class="o">&lt;?&gt;</span><span class="p">,</span><span class="w"> </span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">ThrowAbility</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">INSTANCE</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">            </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerAbility</span><span class="p">(</span><span class="s">"throw"</span><span class="p">,</span><span class="w"> </span><span class="s">"Throw"</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="w">                    </span><span class="k">new</span><span class="w"> </span><span class="n">AbilityCore</span><span class="p">.</span><span class="na">Builder</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">,</span>
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="w">                            </span><span class="n">AbilityCategory</span><span class="p">.</span><span class="na">DEVIL_FRUITS</span><span class="p">,</span><span class="w"> </span><span class="n">ThrowAbility</span><span class="p">::</span><span class="k">new</span><span class="p">)</span>
+<a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="w">                            </span><span class="p">.</span><span class="na">build</span><span class="p">(</span><span class="n">MyMod</span><span class="p">.</span><span class="na">MODID</span><span class="p">));</span>
+<a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a>
+<a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="w">    </span><span class="kd">enum</span><span class="w"> </span><span class="n">Mode</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">NORMAL</span><span class="p">,</span><span class="w"> </span><span class="n">AMPLIFIED</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a>
+<a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="n">ICON</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">icon</span><span class="p">(</span><span class="s">"throw"</span><span class="p">);</span>
+<a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="n">GREAT_ICON</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">icon</span><span class="p">(</span><span class="s">"great_throw"</span><span class="p">);</span>
+<a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">Component</span><span class="w"> </span><span class="n">GREAT_NAME</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Component</span><span class="p">.</span><span class="na">translatable</span><span class="p">(</span>
+<a id="__codelineno-10-14" name="__codelineno-10-14" href="#__codelineno-10-14"></a><span class="w">            </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerAbilityName</span><span class="p">(</span><span class="s">"great_throw"</span><span class="p">,</span><span class="w"> </span><span class="s">"Great Throw"</span><span class="p">));</span>
+<a id="__codelineno-10-15" name="__codelineno-10-15" href="#__codelineno-10-15"></a>
+<a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DealDamageComponent</span><span class="w"> </span><span class="n">damage</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">DealDamageComponent</span><span class="p">(</span><span class="k">this</span><span class="p">);</span>
+<a id="__codelineno-10-17" name="__codelineno-10-17" href="#__codelineno-10-17"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">AmplifiedPresentation</span><span class="o">&lt;</span><span class="n">Mode</span><span class="o">&gt;</span><span class="w"> </span><span class="n">amplified</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AmplifiedPresentation</span><span class="p">.</span><span class="na">of</span><span class="p">(</span>
+<a id="__codelineno-10-18" name="__codelineno-10-18" href="#__codelineno-10-18"></a><span class="w">            </span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">INSTANCE</span><span class="p">,</span><span class="w"> </span><span class="n">Mode</span><span class="p">.</span><span class="na">class</span><span class="p">,</span><span class="w"> </span><span class="n">Mode</span><span class="p">.</span><span class="na">NORMAL</span><span class="p">,</span><span class="w"> </span><span class="n">Mode</span><span class="p">.</span><span class="na">AMPLIFIED</span><span class="p">,</span>
+<a id="__codelineno-10-19" name="__codelineno-10-19" href="#__codelineno-10-19"></a><span class="w">            </span><span class="n">ICON</span><span class="p">,</span><span class="w"> </span><span class="n">GREAT_ICON</span><span class="p">,</span><span class="w"> </span><span class="n">GREAT_NAME</span><span class="p">);</span>
+<a id="__codelineno-10-20" name="__codelineno-10-20" href="#__codelineno-10-20"></a>
+<a id="__codelineno-10-21" name="__codelineno-10-21" href="#__codelineno-10-21"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">ThrowAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">ThrowAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-10-22" name="__codelineno-10-22" href="#__codelineno-10-22"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-10-23" name="__codelineno-10-23" href="#__codelineno-10-23"></a><span class="w">        </span><span class="c1">// forgotten: nothing is ever renamed</span>
+<a id="__codelineno-10-24" name="__codelineno-10-24" href="#__codelineno-10-24"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">addComponents</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">damage</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">amplified</span><span class="p">.</span><span class="na">component</span><span class="p">());</span>
+<a id="__codelineno-10-25" name="__codelineno-10-25" href="#__codelineno-10-25"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-10-26" name="__codelineno-10-26" href="#__codelineno-10-26"></a>
+<a id="__codelineno-10-27" name="__codelineno-10-27" href="#__codelineno-10-27"></a><span class="w">    </span><span class="cm">/** The name and the picture: pushed by the form. */</span>
+<a id="__codelineno-10-28" name="__codelineno-10-28" href="#__codelineno-10-28"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-10-29" name="__codelineno-10-29" href="#__codelineno-10-29"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">setAmplified</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="n">amplified</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-10-30" name="__codelineno-10-30" href="#__codelineno-10-30"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">amplified</span><span class="p">.</span><span class="na">setAmplified</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">amplified</span><span class="p">);</span>
+<a id="__codelineno-10-31" name="__codelineno-10-31" href="#__codelineno-10-31"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-10-32" name="__codelineno-10-32" href="#__codelineno-10-32"></a>
+<a id="__codelineno-10-33" name="__codelineno-10-33" href="#__codelineno-10-33"></a><span class="w">    </span><span class="cm">/** The numbers: read from the form when the blow lands. */</span>
+<a id="__codelineno-10-34" name="__codelineno-10-34" href="#__codelineno-10-34"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">strike</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-10-35" name="__codelineno-10-35" href="#__codelineno-10-35"></a><span class="w">        </span><span class="kt">float</span><span class="w"> </span><span class="n">amount</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">BEAST</span><span class="p">.</span><span class="na">get</span><span class="p">().</span><span class="na">isActive</span><span class="p">(</span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mf">14.0F</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mf">8.0F</span><span class="p">;</span>
+<a id="__codelineno-10-36" name="__codelineno-10-36" href="#__codelineno-10-36"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">damage</span><span class="p">.</span><span class="na">hurtTarget</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">amount</span><span class="p">));</span>
+<a id="__codelineno-10-37" name="__codelineno-10-37" href="#__codelineno-10-37"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-10-38" name="__codelineno-10-38" href="#__codelineno-10-38"></a>
+<a id="__codelineno-10-39" name="__codelineno-10-39" href="#__codelineno-10-39"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="nf">icon</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-10-40" name="__codelineno-10-40" href="#__codelineno-10-40"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">fromNamespaceAndPath</span><span class="p">(</span>
+<a id="__codelineno-10-41" name="__codelineno-10-41" href="#__codelineno-10-41"></a><span class="w">                </span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"textures/abilities/"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">".png"</span><span class="p">);</span>
+<a id="__codelineno-10-42" name="__codelineno-10-42" href="#__codelineno-10-42"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-10-43" name="__codelineno-10-43" href="#__codelineno-10-43"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">ThrowAbility.java</span><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">ThrowAbility</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Ability</span><span class="w"> </span><span class="kd">implements</span><span class="w"> </span><span class="n">IAmplifiableAbility</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">ThrowAbility</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">INSTANCE</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">            </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerAbility</span><span class="p">(</span><span class="s">"throw"</span><span class="p">,</span><span class="w"> </span><span class="s">"Throw"</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="w">                    </span><span class="k">new</span><span class="w"> </span><span class="n">AbilityCore</span><span class="p">.</span><span class="na">Builder</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">,</span>
+<a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="w">                            </span><span class="n">AbilityCategory</span><span class="p">.</span><span class="na">DEVIL_FRUITS</span><span class="p">,</span><span class="w"> </span><span class="n">ThrowAbility</span><span class="p">::</span><span class="k">new</span><span class="p">)</span>
+<a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="w">                            </span><span class="p">.</span><span class="na">build</span><span class="p">(</span><span class="n">MyMod</span><span class="p">.</span><span class="na">MODID</span><span class="p">));</span>
+<a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a>
+<a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a><span class="w">    </span><span class="kd">enum</span><span class="w"> </span><span class="n">Mode</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">NORMAL</span><span class="p">,</span><span class="w"> </span><span class="n">AMPLIFIED</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a>
+<a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="n">ICON</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">icon</span><span class="p">(</span><span class="s">"throw"</span><span class="p">);</span>
+<a id="__codelineno-11-12" name="__codelineno-11-12" href="#__codelineno-11-12"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="n">GREAT_ICON</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">icon</span><span class="p">(</span><span class="s">"great_throw"</span><span class="p">);</span>
+<a id="__codelineno-11-13" name="__codelineno-11-13" href="#__codelineno-11-13"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">Component</span><span class="w"> </span><span class="n">GREAT_NAME</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Component</span><span class="p">.</span><span class="na">translatable</span><span class="p">(</span>
+<a id="__codelineno-11-14" name="__codelineno-11-14" href="#__codelineno-11-14"></a><span class="w">            </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerAbilityName</span><span class="p">(</span><span class="s">"great_throw"</span><span class="p">,</span><span class="w"> </span><span class="s">"Great Throw"</span><span class="p">));</span>
+<a id="__codelineno-11-15" name="__codelineno-11-15" href="#__codelineno-11-15"></a>
+<a id="__codelineno-11-16" name="__codelineno-11-16" href="#__codelineno-11-16"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DealDamageComponent</span><span class="w"> </span><span class="n">damage</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">DealDamageComponent</span><span class="p">(</span><span class="k">this</span><span class="p">);</span>
+<a id="__codelineno-11-17" name="__codelineno-11-17" href="#__codelineno-11-17"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">AmplifiedPresentation</span><span class="o">&lt;</span><span class="n">Mode</span><span class="o">&gt;</span><span class="w"> </span><span class="n">amplified</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AmplifiedPresentation</span><span class="p">.</span><span class="na">of</span><span class="p">(</span>
+<a id="__codelineno-11-18" name="__codelineno-11-18" href="#__codelineno-11-18"></a><span class="w">            </span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">INSTANCE</span><span class="p">,</span><span class="w"> </span><span class="n">Mode</span><span class="p">.</span><span class="na">class</span><span class="p">,</span><span class="w"> </span><span class="n">Mode</span><span class="p">.</span><span class="na">NORMAL</span><span class="p">,</span><span class="w"> </span><span class="n">Mode</span><span class="p">.</span><span class="na">AMPLIFIED</span><span class="p">,</span>
+<a id="__codelineno-11-19" name="__codelineno-11-19" href="#__codelineno-11-19"></a><span class="w">            </span><span class="n">ICON</span><span class="p">,</span><span class="w"> </span><span class="n">GREAT_ICON</span><span class="p">,</span><span class="w"> </span><span class="n">GREAT_NAME</span><span class="p">);</span>
+<a id="__codelineno-11-20" name="__codelineno-11-20" href="#__codelineno-11-20"></a>
+<a id="__codelineno-11-21" name="__codelineno-11-21" href="#__codelineno-11-21"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">ThrowAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">ThrowAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-11-22" name="__codelineno-11-22" href="#__codelineno-11-22"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-11-23" name="__codelineno-11-23" href="#__codelineno-11-23"></a><span class="w">        </span><span class="c1">// forgotten: nothing is ever renamed</span>
+<a id="__codelineno-11-24" name="__codelineno-11-24" href="#__codelineno-11-24"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">addComponents</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">damage</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">amplified</span><span class="p">.</span><span class="na">component</span><span class="p">());</span>
+<a id="__codelineno-11-25" name="__codelineno-11-25" href="#__codelineno-11-25"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-11-26" name="__codelineno-11-26" href="#__codelineno-11-26"></a>
+<a id="__codelineno-11-27" name="__codelineno-11-27" href="#__codelineno-11-27"></a><span class="w">    </span><span class="cm">/** The name and the picture: pushed by the form. */</span>
+<a id="__codelineno-11-28" name="__codelineno-11-28" href="#__codelineno-11-28"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-11-29" name="__codelineno-11-29" href="#__codelineno-11-29"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">setAmplified</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="n">amplified</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-11-30" name="__codelineno-11-30" href="#__codelineno-11-30"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">amplified</span><span class="p">.</span><span class="na">setAmplified</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">amplified</span><span class="p">);</span>
+<a id="__codelineno-11-31" name="__codelineno-11-31" href="#__codelineno-11-31"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-11-32" name="__codelineno-11-32" href="#__codelineno-11-32"></a>
+<a id="__codelineno-11-33" name="__codelineno-11-33" href="#__codelineno-11-33"></a><span class="w">    </span><span class="cm">/** The numbers: read from the form when the blow lands. */</span>
+<a id="__codelineno-11-34" name="__codelineno-11-34" href="#__codelineno-11-34"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">strike</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-11-35" name="__codelineno-11-35" href="#__codelineno-11-35"></a><span class="w">        </span><span class="kt">float</span><span class="w"> </span><span class="n">amount</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">BEAST</span><span class="p">.</span><span class="na">get</span><span class="p">().</span><span class="na">isActive</span><span class="p">(</span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mf">14.0F</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mf">8.0F</span><span class="p">;</span>
+<a id="__codelineno-11-36" name="__codelineno-11-36" href="#__codelineno-11-36"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">damage</span><span class="p">.</span><span class="na">hurtTarget</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">amount</span><span class="p">));</span>
+<a id="__codelineno-11-37" name="__codelineno-11-37" href="#__codelineno-11-37"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-11-38" name="__codelineno-11-38" href="#__codelineno-11-38"></a>
+<a id="__codelineno-11-39" name="__codelineno-11-39" href="#__codelineno-11-39"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="nf">icon</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-11-40" name="__codelineno-11-40" href="#__codelineno-11-40"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="p">(</span>
+<a id="__codelineno-11-41" name="__codelineno-11-41" href="#__codelineno-11-41"></a><span class="w">                </span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"textures/abilities/"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">".png"</span><span class="p">);</span>
+<a id="__codelineno-11-42" name="__codelineno-11-42" href="#__codelineno-11-42"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-11-43" name="__codelineno-11-43" href="#__codelineno-11-43"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p>Give it its own <code>INSTANCE</code>: the name comes back from there. The form tells the others:</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in the form&#x27;s ability</span><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kd">public</span><span class="w"> </span><span class="nf">GreatFormAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">GreatFormAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">    </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">continuousComponent</span>
+<a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="w">            </span><span class="p">.</span><span class="na">addStartEvent</span><span class="p">((</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">amplify</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="kc">true</span><span class="p">))</span>
+<a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="w">            </span><span class="p">.</span><span class="na">addEndEvent</span><span class="p">((</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">amplify</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="kc">false</span><span class="p">));</span>
+<a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="p">}</span>
+<a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a>
+<a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">amplify</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="n">on</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a><span class="w">    </span><span class="c1">// and the others, one after the other</span>
+<a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a><span class="w">    </span><span class="n">AmplificationBus</span><span class="p">.</span><span class="na">push</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">on</span><span class="p">,</span><span class="w"> </span><span class="n">ThrowAbility</span><span class="p">.</span><span class="na">INSTANCE</span><span class="p">);</span>
+<a id="__codelineno-12-11" name="__codelineno-12-11" href="#__codelineno-12-11"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<p>Read the numbers when the blow lands, not at the press: the form may be gone in between. An ability of the list that is not on the player's bar is left alone.</p>
+<h2 id="matterbodymorphinfo">A body of stone or gold<a class="headerlink" href="#matterbodymorphinfo" title="Permanent link">&para;</a></h2>
+<p>The user's own body, bigger, in another skin:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="4:2"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio" /><input id="__tabbed_4_2" name="__tabbed_4" type="radio" /><div class="tabbed-labels"><label for="__tabbed_4_1">1.21.1</label><label for="__tabbed_4_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DeferredHolder</span><span class="o">&lt;</span><span class="n">MorphInfo</span><span class="p">,</span><span class="w"> </span><span class="n">MorphInfo</span><span class="o">&gt;</span><span class="w"> </span><span class="n">STONE_GIANT</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerMorph</span><span class="p">(</span><span class="s">"stone_giant"</span><span class="p">,</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="w">        </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">MatterBodyMorphInfo</span><span class="p">(</span><span class="mf">2.5F</span><span class="p">,</span><span class="w"> </span><span class="n">entity</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">stoneSkin</span><span class="p">(</span><span class="n">entity</span><span class="p">),</span><span class="w"> </span><span class="n">MyPoints</span><span class="p">.</span><span class="na">BEAST</span><span class="p">));</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">MorphInfo</span><span class="o">&gt;</span><span class="w"> </span><span class="n">STONE_GIANT</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerMorph</span><span class="p">(</span><span class="s">"stone_giant"</span><span class="p">,</span>
+<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="w">        </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">MatterBodyMorphInfo</span><span class="p">(</span><span class="mf">2.5F</span><span class="p">,</span><span class="w"> </span><span class="n">entity</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">stoneSkin</span><span class="p">(</span><span class="n">entity</span><span class="p">),</span><span class="w"> </span><span class="n">MyPoints</span><span class="p">.</span><span class="na">BEAST</span><span class="p">));</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p><code>2.5F</code> is its size: the box, the eyes, the shadow and the camera follow. In <code>MORPH_RENDERERS</code>, give it a <code>MatterMorphRenderer(context, morph, model, slim, overlay)</code>: the first-person arm is then in the same skin. To make the skin: <a href="../../utilities/body-pieces/#bare-skin">Bodies: pieces and matter</a>.</p>
+<p>Keep the skin as a lambda, <code>entity -&gt; …</code>. With <code>MySkins::of</code>, a dedicated server loads a class it does not have, and stops.</p>
+<h2 id="camera">A camera above a wide back<a class="headerlink" href="#camera" title="Permanent link">&para;</a></h2>
+<p><em>Since 7.4.0, on 1.21.1 only.</em> From behind, a beast's back hides what it aims at. <code>cameraRise(d)</code> puts the camera <code>d</code> blocks above the eyes, and turns it down to what they look at, so the middle of the screen stays right. It comes down under a ceiling and never enters a wall. It goes up by 0.8 times its distance behind the body at most: for more, <code>zoom</code> further.</p>
+<p>Mine Mine no Mi's own <code>getCameraHeight</code> does nothing.</p>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../size/forms/">Forms that grow</a>: a form bigger than a man</li>
+<li><a href="../awakenings/">Awakenings</a>: the same form, awakened</li>
+<li><a href="../../animations/morphs/">Poses on forms</a></li>
+</ul>
+<script type="application/json" id="akl-moved">{"locking-a-technique-to-a-form-morphgates": "#morphgates", "greyed-on-the-bar": "#greyedslots", "declaring-a-forms-attributes-morphstats": "#morphstats", "available-stats": "#morphstats", "operations": "#morphstats", "stats-that-only-apply-some-of-the-time": "#morphstats", "fixed-and-percent-health-on-one-form": "#morphstats", "a-form-given-as-data-datamorphinfo": "#datamorphinfo", "a-beast-whose-back-hides-what-it-aims-at": "#camera", "a-body-in-another-matter": "#matterbodymorphinfo", "eyes-of-a-form-with-its-own-box": "#datamorphinfo"}</script>
 
 
 
@@ -19392,7 +19175,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../../utilities/second-fruits/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Second fruits">
+          <a href="../../utilities/replaced-fruits/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Replace a fruit, second fruit">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -19402,20 +19185,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Second fruits
+                Replace a fruit, second fruit
               </div>
             </div>
           </a>
         
         
           
-          <a href="../amplification/" class="md-footer__link md-footer__link--next" aria-label="Next: Amplification">
+          <a href="../../size/forms/" class="md-footer__link md-footer__link--next" aria-label="Next: Forms that grow">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Amplification
+                Forms that grow
               </div>
             </div>
             <div class="md-footer__button md-icon">

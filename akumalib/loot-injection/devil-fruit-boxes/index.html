@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Since 3.0.0. Put a file in data/<modid>/akumalib/dfboxes/, any name, in the shape of the base mod's own box tables (mineminenomi:dfboxes/wooden_box, iron_box, golden_box), with a target table and an…">
+        <meta name="description" content="Put your fruit in the wooden, iron or golden box with one data file, make a fruit rarer, or take one out. How AkumaLib finds and checks the files.">
       
       
       
@@ -16,7 +16,7 @@
         <link rel="prev" href="../../utilities/ability-helpers/">
       
       
-        <link rel="next" href="../">
+        <link rel="next" href="../../utilities/devil-fruits/">
       
       
         
@@ -76,12 +76,12 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
     <meta property="og:title" content="Devil Fruit boxes · AkumaLib">
-    <meta property="og:description" content="Since 3.0.0. Put a file in data/<modid>/akumalib/dfboxes/, any name, in the shape of the base mod's own box tables (mineminenomi:dfboxes/wooden_box, iron_box, golden_box), with a target table and an…">
+    <meta property="og:description" content="Put your fruit in the wooden, iron or golden box with one data file, make a fruit rarer, or take one out. How AkumaLib finds and checks the files.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/loot-injection/devil-fruit-boxes/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Devil Fruit boxes · AkumaLib">
-    <meta name="twitter:description" content="Since 3.0.0. Put a file in data/<modid>/akumalib/dfboxes/, any name, in the shape of the base mod's own box tables (mineminenomi:dfboxes/wooden_box, iron_box, golden_box), with a target table and an…">
+    <meta name="twitter:description" content="Put your fruit in the wooden, iron or golden box with one data file, make a fruit rarer, or take one out. How AkumaLib finds and checks the files.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -15287,18 +15287,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -15414,76 +15402,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#declare-them-in-a-data-file" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Declare them in a data file
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#a-removed-fruit-stays-out" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A removed fruit stays out
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#putting-a-removed-fruit-back" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Putting a removed fruit back
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#boxes-that-share-their-fruits" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Boxes that share their fruits
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-fruits-found-in-a-world" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The fruits found in a world
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#a-fruit-in-no-box" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A fruit in no box
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#why-an-entry-inside-the-pool" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Why an entry inside the pool
+        Take a fruit out
       
     </span>
   </a>
@@ -15494,7 +15416,40 @@
   <a href="#checking-that-it-worked" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Checking that it worked
+        Did it work?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#boxes-that-share-their-fruits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What a server can change
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#traps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Traps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -15517,34 +15472,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Loot injection
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../utilities/devil-fruits/" class="md-nav__link">
         
   
@@ -15552,7 +15479,7 @@
   <span class="md-ellipsis">
     
   
-    Devil Fruits
+    Read a player's fruit
   
 
     
@@ -15580,35 +15507,7 @@
   <span class="md-ellipsis">
     
   
-    Replaced fruits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/second-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Second fruits
+    Replace a fruit, second fruit
   
 
     
@@ -15636,35 +15535,7 @@
   <span class="md-ellipsis">
     
   
-    Morph gates and stats
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../core-concepts/amplification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Amplification
+    Forms: stats and locks
   
 
     
@@ -15692,63 +15563,7 @@
   <span class="md-ellipsis">
     
   
-    Forms that grow their user
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/morph-transitions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Form transformations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ability-base-classes/giants/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Giants of matter
+    Forms that grow
   
 
     
@@ -15776,35 +15591,7 @@
   <span class="md-ellipsis">
     
   
-    Awakening abilities
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ability-base-classes/awakened-zoan/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Awakened Zoan
+    Awakenings
   
 
     
@@ -15832,7 +15619,7 @@
   <span class="md-ellipsis">
     
   
-    Logia terrain
+    Logia lands
   
 
     
@@ -15860,7 +15647,7 @@
   <span class="md-ellipsis">
     
   
-    A blow going through a Logia
+    Logia bodies
   
 
     
@@ -15965,16 +15752,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -16037,35 +15814,7 @@
   <span class="md-ellipsis">
     
   
-    Playing animations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../animations/choosing-a-pose/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Choosing a pose
+    Play a pose
   
 
     
@@ -16093,7 +15842,7 @@
   <span class="md-ellipsis">
     
   
-    Writing an animation
+    Write a pose
   
 
     
@@ -16121,7 +15870,7 @@
   <span class="md-ellipsis">
     
   
-    Animations on morphs
+    Poses on forms
   
 
     
@@ -16149,35 +15898,7 @@
   <span class="md-ellipsis">
     
   
-    First-person limbs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../animations/hands-and-armour/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hands and armour
+    First person
   
 
     
@@ -16205,7 +15926,7 @@
   <span class="md-ellipsis">
     
   
-    Shared particles
+    Particles
   
 
     
@@ -16233,63 +15954,7 @@
   <span class="md-ellipsis">
     
   
-    Zone effects
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/drawn-fire/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Drawn fire
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/drawn-ground/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Drawn ground
+    Zones, fire and ground drawn
   
 
     
@@ -16345,35 +16010,7 @@
   <span class="md-ellipsis">
     
   
-    A body in pieces
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/bare-skin-matter/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    A matter on the bare skin
+    Bodies: pieces and matter
   
 
     
@@ -18847,76 +18484,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#declare-them-in-a-data-file" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Declare them in a data file
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#a-removed-fruit-stays-out" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A removed fruit stays out
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#putting-a-removed-fruit-back" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Putting a removed fruit back
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#boxes-that-share-their-fruits" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Boxes that share their fruits
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-fruits-found-in-a-world" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The fruits found in a world
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#a-fruit-in-no-box" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A fruit in no box
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#why-an-entry-inside-the-pool" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Why an entry inside the pool
+        Take a fruit out
       
     </span>
   </a>
@@ -18927,7 +18498,40 @@
   <a href="#checking-that-it-worked" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Checking that it worked
+        Did it work?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#boxes-that-share-their-fruits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What a server can change
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#traps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Traps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -19018,152 +18622,122 @@
 
 
 <h1 id="devil-fruit-boxes">Devil Fruit boxes<a class="headerlink" href="#devil-fruit-boxes" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">Code for 1.20.1</p>
-<p>This page has not been rewritten yet: its code is for Minecraft 1.20.1. On 1.21.1 a few names differ: <a href="../../../moving-to-1.21.1/#addon-developers">Moving to 1.21.1</a>.</p>
-</div>
-<h2 id="declare-them-in-a-data-file">Declare them in a data file<a class="headerlink" href="#declare-them-in-a-data-file" title="Permanent link">&para;</a></h2>
-<p><em>Since 3.0.0.</em> Put a file in <code>data/&lt;modid&gt;/akumalib/dfboxes/</code>, any name, in the shape of the base mod's own box tables (<code>mineminenomi:dfboxes/wooden_box</code>, <code>iron_box</code>, <code>golden_box</code>), with a <code>target</code> table and an <code>inject</code> keyword on each pool:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
+<p>A registered fruit is in no box: players cannot find it. One data file puts it there, no Java needed.</p>
+<div class="highlight"><span class="filename">data/mymod/akumalib/dfboxes/wooden_box.json</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"target"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mineminenomi:dfboxes/wooden_box"</span><span class="p">,</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">"pools"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 <a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="p">{</span>
 <a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">      </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mineminenomi:fruits"</span><span class="p">,</span>
 <a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">      </span><span class="nt">"inject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"add"</span><span class="p">,</span>
 <a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">      </span><span class="nt">"entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"minecraft:item"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mymod:my_my_no_mi"</span><span class="w"> </span><span class="p">},</span>
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"minecraft:item"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mymod:rare_rare_no_mi"</span><span class="p">,</span><span class="w"> </span><span class="nt">"weight"</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mymod:my_my_no_mi"</span><span class="w"> </span><span class="p">},</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mymod:rare_rare_no_mi"</span><span class="p">,</span><span class="w"> </span><span class="nt">"weight"</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span><span class="w"> </span><span class="p">}</span>
 <a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">      </span><span class="p">]</span>
-<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="p">},</span>
-<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">    </span><span class="p">{</span>
-<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">      </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mineminenomi:fruits"</span><span class="p">,</span>
-<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">      </span><span class="nt">"inject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"remove"</span><span class="p">,</span>
-<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">      </span><span class="nt">"entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"minecraft:item"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mineminenomi:kame_kame_no_mi"</span><span class="w"> </span><span class="p">}</span>
-<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">      </span><span class="p">]</span>
-<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">  </span><span class="p">]</span>
-<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="p">}</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">  </span><span class="p">]</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="p">}</span>
 </code></pre></div>
-<table>
-<thead>
-<tr>
-<th><code>inject</code></th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>"add"</code></td>
-<td>Each entry goes into the pool. An entry for a fruit the pool already holds <strong>replaces</strong> it, which is how a file makes any fruit, base mod ones included, rarer or more common.</td>
-</tr>
-<tr>
-<td><code>"remove"</code></td>
-<td>Every entry giving one of the named items leaves the pool. Only <code>name</code> is read. The fruit leaves the <a href="#a-removed-fruit-stays-out">box's result</a> too.</td>
-</tr>
-</tbody>
-</table>
-<p>In an added entry:</p>
-<ul>
-<li><strong><code>type</code></strong> defaults to <code>minecraft:item</code>;</li>
-<li><strong><code>weight</code></strong> defaults to <code>100</code>, the weight of every base mod fruit, so a fruit without one is drawn exactly as often as theirs;</li>
-<li>the base mod's one-fruit-per-world function, <strong><code>mineminenomi:fruit_already_exists</code></strong>, is added when <code>functions</code> does not carry it.</li>
-</ul>
-<p>Everything else is an ordinary loot entry, read by the game's own loot parser.</p>
-<p><strong>Files add up</strong>, across mods and data packs, in the order of their ids (the path is compared first, then the namespace: a file named <code>golden.json</code> applies before any <code>golden_box.json</code>). <strong>Every removal applies after every addition</strong>, so a server data pack can take any fruit out. The other way round, adding a fruit does not bring back one that a file removes: see <a href="#putting-a-removed-fruit-back">Putting a removed fruit back</a>.</p>
-<div class="admonition tip">
-<p class="admonition-title">Another addon's fruits</p>
-<p>A fruit whose mod is not loaded is skipped without a warning, so a file may list the fruits of an addon that is only sometimes installed. A table, a pool or an item that does not exist in a loaded mod is logged and skipped:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Devil Fruit box file mymod:boxes: no item mymod:typo_no_mi
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Devil Fruit boxes: 3 fruit(s) added or re-weighed, 1 removed, from 2 file(s)
-</code></pre></div>
-</div>
-<p>The fruit itself is registered as usual; <code>registerFruitItem</code> no longer puts it in a box:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">MyRegistry</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerFruitItem</span><span class="p">(</span><span class="s">"My My no Mi"</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">AkumaNoMiItem</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">FruitType</span><span class="p">.</span><span class="na">PARAMECIA</span><span class="p">,</span><span class="w"> </span><span class="p">...));</span>
-</code></pre></div>
-<p>Keep the box of the file and the tier passed to <code>AkumaNoMiItem</code> in step: the tier is what the base mod shows.</p>
-<div class="admonition info">
-<p class="admonition-title">The tier cascade is untouched</p>
-<p>The base mod's upgrade pool, <code>mineminenomi:next_tier_fruits</code>, rolls the next box's <strong>loaded</strong> table. A fruit added to the iron box can therefore come out of a wooden box that upgrades itself, like a base mod tier 2 fruit (measured: about 5% of wooden boxes).</p>
-</div>
-<div class="admonition warning">
-<p class="admonition-title">Why the files apply once the reload is over</p>
-<p>Loot tables are parsed in parallel with every other data loader, so the files may not be read yet when a table loads. AkumaLib applies them once the whole reload has finished, at server start and on <code>/reload</code> alike. Each reload builds new tables, so nothing is added twice.</p>
-</div>
-<h2 id="a-removed-fruit-stays-out">A removed fruit stays out<a class="headerlink" href="#a-removed-fruit-stays-out" title="Permanent link">&para;</a></h2>
-<p><em>Since 7.0.0.</em> Taking an entry out of the pool does not stop a mod that changes what the table has already rolled, as Forge's global loot modifiers do. So a fruit that a file removes from a box is also taken out of that box's <strong>final result</strong>, whatever put it there and in whatever order the mods run:</p>
-<ul>
-<li>if an available fruit is left in the result, nothing else changes;</li>
-<li>otherwise the box gives the first available fruit <strong>its own table had drawn</strong>. Nothing is rolled again: the weights, the one-fruit-per-world rules and the chance of an empty box stay the table's.</li>
-</ul>
-<p>Only the three box tables are concerned, and only the fruits removed from that box. A removed fruit the table drew itself stays: one from the next box, through the tier cascade, or one <code>fruitBoxMode = "MIXED"</code> shares from a box that still holds it. To keep a fruit out everywhere, remove it from the three boxes.</p>
-<h2 id="putting-a-removed-fruit-back">Putting a removed fruit back<a class="headerlink" href="#putting-a-removed-fruit-back" title="Permanent link">&para;</a></h2>
-<p>An <code>"add"</code> cannot: every removal applies last. A data pack <strong>overrides the file that removes it</strong>, with a file at the same path. It is worth keeping removals in files of their own, as Missing Missing no Mi does for the fruits other addons share with it (<code>data/inomissing/akumalib/dfboxes/without_&lt;mod&gt;/&lt;box&gt;.json</code>). A server that wants them back ships the file with no operation:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"target"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mineminenomi:dfboxes/golden_box"</span><span class="p">,</span><span class="w"> </span><span class="nt">"pools"</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span><span class="w"> </span><span class="p">}</span>
-</code></pre></div>
-<p>To put back a single fruit, copy the file and leave that fruit's line out.</p>
-<h2 id="boxes-that-share-their-fruits">Boxes that share their fruits<a class="headerlink" href="#boxes-that-share-their-fruits" title="Permanent link">&para;</a></h2>
-<p>A server can do without the tiers. Two settings of the world's <code>serverconfig/akumalib-server.toml</code>, section <code>[devilFruitBoxes]</code>:</p>
 <table>
 <thead>
 <tr>
 <th>Setting</th>
-<th>Values</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the file's name</td>
+<td>yours to choose</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td>the box: <code>mineminenomi:dfboxes/wooden_box</code>, <code>iron_box</code> or <code>golden_box</code>. Take the box of the tier you gave <code>AkumaNoMiItem</code>: 1, 2 or 3</td>
+</tr>
+<tr>
+<td><code>weight</code></td>
+<td>how often it comes out. <code>100</code> when left out, as every fruit of Mine Mine no Mi</td>
+</tr>
+</tbody>
+</table>
+<p>The rule of one fruit per world is added for you. An entry for a fruit the box already holds <strong>replaces</strong> it: that is how you make any fruit rarer or more common.</p>
+<h2 id="a-removed-fruit-stays-out">Take a fruit out<a class="headerlink" href="#a-removed-fruit-stays-out" title="Permanent link">&para;</a></h2>
+<div class="highlight"><span class="filename">another pool, in the same file or in one of its own</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mineminenomi:fruits"</span><span class="p">,</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">"inject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"remove"</span><span class="p">,</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span><span class="nt">"entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mineminenomi:kame_kame_no_mi"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">]</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="p">}</span>
+</code></pre></div>
+<ul>
+<li>Removals always come after additions, whatever the mod or the data pack. So a server can take any fruit out.</li>
+<li>The fruit stays out even when another mod adds it to what the box gives.</li>
+<li>Only that box is concerned. A better box may still give it, and a wooden box sometimes opens as a better one. To keep it out everywhere, remove it from the three.</li>
+</ul>
+<p><strong>To put it back</strong>, a data pack overrides the file that removes it, with an empty one at the same path. Adding the fruit again does nothing. So keep your removals in files of their own.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"target"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mineminenomi:dfboxes/golden_box"</span><span class="p">,</span><span class="w"> </span><span class="nt">"pools"</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<h2 id="checking-that-it-worked">Did it work?<a class="headerlink" href="#checking-that-it-worked" title="Permanent link">&para;</a></h2>
+<p>Each start of a world and each <code>/reload</code> writes one line in the log. No line: no file was found, look at the folder.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Devil Fruit boxes: 18 fruit(s) added or re-weighed, 0 removed, from 3 file(s)
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>In the log</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>no item mymod:typo_no_mi</code></td>
+<td>the name is wrong. The other lines of the file still count</td>
+</tr>
+<tr>
+<td><code>mymod:my_my_no_mi is in no Devil Fruit box</code></td>
+<td>a fruit you registered with <code>registerFruitItem</code> and forgot. Ignore it when you kept it out on purpose, or when it <a href="../../utilities/replaced-fruits/#fruitreplacements">replaces</a> another one</td>
+</tr>
+</tbody>
+</table>
+<p>A fruit of a mod that is not installed is skipped in silence: a file may list another addon's fruits.</p>
+<h2 id="boxes-that-share-their-fruits">What a server can change<a class="headerlink" href="#boxes-that-share-their-fruits" title="Permanent link">&para;</a></h2>
+<p>In <a href="../../core-concepts/#server-file"><code>akumalib-server.toml</code></a>, section <code>[devilFruitBoxes]</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
 <th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>fruitBoxMode</code></td>
-<td><code>NORMAL</code> (default)</td>
-<td>each box holds its own fruits: the base mod's tiers</td>
-</tr>
-<tr>
-<td></td>
-<td><code>MIXED</code></td>
-<td>every fruit is in every box</td>
+<td><code>NORMAL</code></td>
+<td><code>MIXED</code>: every fruit is in every box</td>
 </tr>
 <tr>
 <td><code>fruitBoxKeepWeights</code></td>
-<td><code>false</code> (default)</td>
-<td>with <code>MIXED</code>, every fruit has the same chance</td>
-</tr>
-<tr>
-<td></td>
-<td><code>true</code></td>
-<td>each fruit keeps the weight its mod or a datapack gave it</td>
+<td><code>false</code></td>
+<td>with <code>MIXED</code>, <code>true</code> keeps each fruit's own weight</td>
 </tr>
 </tbody>
 </table>
-<p>Nothing to do in an addon: the mode is laid over the boxes as the data files left them, so every fruit of every installed mod is taken, and a fruit a datapack removed stays out. </p>
-<p>The file is read when the server starts. While it runs, an operator changes the boxes with a command, which writes the file and applies at once:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>/akumalib fruitboxes                              the mode and the weights in force
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>/akumalib fruitboxes mode normal|mixed
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>/akumalib fruitboxes weights equal|kept
-</code></pre></div>
-<p>A file edited by hand while the server runs is not always noticed by Forge: use the command, or restart.</p>
-<p>The fruit shared with another box is the same entry as in its own, with the one-fruit-per-world guard. The tier a fruit shows is unchanged: it no longer says which box the fruit comes from.</p>
-<h2 id="the-fruits-found-in-a-world">The fruits found in a world<a class="headerlink" href="#the-fruits-found-in-a-world" title="Permanent link">&para;</a></h2>
-<p><code>/fruits</code> opens a book that lists every Devil Fruit installed and what has become of it in this world: free, on the ground, carried or eaten, and by whom. It reads the base mod's one-fruit-per-world record, so it needs that rule on, and it is open to whoever the base mod's <code>/check_fruits</code> is open to (its "Public /check_fruits" setting; operators otherwise). Where a fruit lies and since when are shown to operators only, with a "Go there" that takes them to a fruit on the ground. With <code>fruitBoxMode = "MIXED"</code> the tiers are left out of the screen.</p>
-<h2 id="a-fruit-in-no-box">A fruit in no box<a class="headerlink" href="#a-fruit-in-no-box" title="Permanent link">&para;</a></h2>
-<p>Once the data is loaded, every fruit registered with <code>registerFruitItem</code> that no box holds is named in the log:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Devil Fruit mymod:my_my_no_mi is in no Devil Fruit box, so it can never be found in survival: declare it in data/mymod/akumalib/dfboxes/ (or ignore this if it is kept out on purpose)
-</code></pre></div>
-<p>A fruit that is in no box exists, drops from commands, can be eaten and grants its abilities, and can never be found in survival. The warning is how you notice. For a fruit kept out on purpose (a reward handed out by something else, one still being worked on), leave it out of the files and ignore the line.</p>
-<h2 id="why-an-entry-inside-the-pool">Why an entry inside the pool<a class="headerlink" href="#why-an-entry-inside-the-pool" title="Permanent link">&para;</a></h2>
-<p>A box keeps only the <strong>first</strong> available fruit of what it rolled and discards the rest. A Forge loot modifier can only add to the result of a table that has already rolled, so an added fruit is either last in the list, and only wins when all the base mod's rolls are already claimed in the world, or first in the list, where it jumps ahead of everything, including a cascade that had just upgraded the player to a better tier. An entry inside the pool is drawn on weight against its neighbours in the same roll, and the cascade reaches it because it rolls the loaded table.</p>
-<h2 id="checking-that-it-worked">Checking that it worked<a class="headerlink" href="#checking-that-it-worked" title="Permanent link">&para;</a></h2>
-<p>Each reload logs one line:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Devil Fruit boxes: 18 fruit(s) added or re-weighed, 0 removed, from 3 file(s)
-</code></pre></div>
+<p>An operator changes them in game, at once: <code>/akumalib fruitboxes mode mixed</code>, <code>/akumalib fruitboxes weights kept</code>. There is nothing to do in your addon.</p>
+<p><code>/fruits</code> opens a book of every fruit installed: free, on the ground, carried or eaten. It needs Mine Mine no Mi's rule of one fruit per world, and is for operators unless the server opens <code>/check_fruits</code> to everyone.</p>
+<details class="note">
+<summary>Why not a loot modifier</summary>
+<p>A box keeps the first free fruit of what it rolled. A loot modifier adds after the roll, so its fruit would always come last, or always first. Here your fruit is drawn with the others, by its weight.</p>
+</details>
+<h2 id="traps">Traps<a class="headerlink" href="#traps" title="Permanent link">&para;</a></h2>
 <div class="admonition note">
-<p class="admonition-title">When no fruit is available</p>
-<p>If every fruit a box could give is already claimed in the world, the base mod's box currently consumes the box and gives nothing. That is the base mod's behaviour, not AkumaLib's.</p>
+<p class="admonition-title">An empty box</p>
+<p>When every fruit a box could give is already taken in the world, the box is used up and gives nothing. That is Mine Mine no Mi's rule.</p>
 </div>
-<div class="admonition info">
-<p class="admonition-title">Before 3.0.0</p>
-<p>Until 2.12.0, <code>registerFruitItem</code> put the fruit in the box of its tier by itself, from Java (<code>AkumaLootInjection</code>), and a third <code>false</code> argument kept it out. Both are gone: declare the fruit in a data file.</p>
-</div>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../getting-started/#2-create-your-registry">Your first technique</a>: register a fruit</li>
+<li><a href="../chests/">Chests</a>: your items in chests</li>
+</ul>
+<script type="application/json" id="akl-moved">{"putting-a-removed-fruit-back": "#a-removed-fruit-stays-out", "the-fruits-found-in-a-world": "#boxes-that-share-their-fruits", "a-fruit-in-no-box": "#checking-that-it-worked"}</script>
 
 
 
@@ -19221,13 +18795,13 @@
         
         
           
-          <a href="../" class="md-footer__link md-footer__link--next" aria-label="Next: Loot injection">
+          <a href="../../utilities/devil-fruits/" class="md-footer__link md-footer__link--next" aria-label="Next: Read a player&#39;s fruit">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Loot injection
+                Read a player's fruit
               </div>
             </div>
             <div class="md-footer__button md-icon">

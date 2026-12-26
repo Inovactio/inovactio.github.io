@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="An addon may recreate a Mine Mine no Mi fruit entirely: its own item, its own kit. It declares which base fruit its fruit replaces; AkumaLib hides the original everywhere and converts it into the new…">
+        <meta name="description" content="Remake a fruit of Mine Mine no Mi with your own item and kit, and let some players hold a second Devil Fruit. FruitReplacements and SecondFruits.">
       
       
       
@@ -16,7 +16,7 @@
         <link rel="prev" href="../devil-fruits/">
       
       
-        <link rel="next" href="../second-fruits/">
+        <link rel="next" href="../../core-concepts/morph-gates-and-stats/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Replaced fruits - Inovactio's Minecraft Mods</title>
+        <title>Replace a fruit, second fruit - Inovactio's Minecraft Mods</title>
       
     
     
@@ -75,13 +75,13 @@
     
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
-    <meta property="og:title" content="Replaced fruits · AkumaLib">
-    <meta property="og:description" content="An addon may recreate a Mine Mine no Mi fruit entirely: its own item, its own kit. It declares which base fruit its fruit replaces; AkumaLib hides the original everywhere and converts it into the new…">
+    <meta property="og:title" content="Replace a fruit, second fruit · AkumaLib">
+    <meta property="og:description" content="Remake a fruit of Mine Mine no Mi with your own item and kit, and let some players hold a second Devil Fruit. FruitReplacements and SecondFruits.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/utilities/replaced-fruits/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Replaced fruits · AkumaLib">
-    <meta name="twitter:description" content="An addon may recreate a Mine Mine no Mi fruit entirely: its own item, its own kit. It declares which base fruit its fruit replaces; AkumaLib hides the original everywhere and converts it into the new…">
+    <meta name="twitter:title" content="Replace a fruit, second fruit · AkumaLib">
+    <meta name="twitter:description" content="Remake a fruit of Mine Mine no Mi with your own item and kit, and let some players hold a second Devil Fruit. FruitReplacements and SecondFruits.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -104,7 +104,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#replaced-fruits" class="md-skip">
+        <a href="#replace-a-fruit-second-fruit" class="md-skip">
           Skip to content
         </a>
       
@@ -140,7 +140,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Replaced fruits
+              Replace a fruit, second fruit
             
           </span>
         </div>
@@ -15287,18 +15287,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -15382,34 +15370,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../loot-injection/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Loot injection
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../devil-fruits/" class="md-nav__link">
         
   
@@ -15417,7 +15377,7 @@
   <span class="md-ellipsis">
     
   
-    Devil Fruits
+    Read a player's fruit
   
 
     
@@ -15454,7 +15414,7 @@
   <span class="md-ellipsis">
     
   
-    Replaced fruits
+    Replace a fruit, second fruit
   
 
     
@@ -15472,7 +15432,7 @@
   <span class="md-ellipsis">
     
   
-    Replaced fruits
+    Replace a fruit, second fruit
   
 
     
@@ -15498,76 +15458,88 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#places-the-live-fruit-and-the-servers-choice" class="md-nav__link">
+  <a href="#fruitreplacements" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Places, the live fruit and the server's choice
+        Replace a fruit: FruitReplacements
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-a-hidden-fruit-leaves" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What a hidden fruit leaves
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-is-converted" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What is converted
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-base-mods-checks-by-fruit" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The base mod's checks by fruit
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#a-recreated-fruits-own-items" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A recreated fruit's own items
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="Replace a fruit: FruitReplacements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#a-recreated-fruits-own-abilities" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A recreated fruit's own abilities
+        The player's bar
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#not-done" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#when-your-code-names-a-fruit" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Not done
+        When your code names a fruit
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-it-leaves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it leaves
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#secondfruits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A second fruit: SecondFruits
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A second fruit: SecondFruits">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#recreated-fruits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Yami, remade by an addon
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -15590,34 +15562,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../second-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Second fruits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../core-concepts/morph-gates-and-stats/" class="md-nav__link">
         
   
@@ -15625,35 +15569,7 @@
   <span class="md-ellipsis">
     
   
-    Morph gates and stats
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../core-concepts/amplification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Amplification
+    Forms: stats and locks
   
 
     
@@ -15681,63 +15597,7 @@
   <span class="md-ellipsis">
     
   
-    Forms that grow their user
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../morph-transitions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Form transformations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ability-base-classes/giants/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Giants of matter
+    Forms that grow
   
 
     
@@ -15765,35 +15625,7 @@
   <span class="md-ellipsis">
     
   
-    Awakening abilities
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ability-base-classes/awakened-zoan/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Awakened Zoan
+    Awakenings
   
 
     
@@ -15821,7 +15653,7 @@
   <span class="md-ellipsis">
     
   
-    Logia terrain
+    Logia lands
   
 
     
@@ -15849,7 +15681,7 @@
   <span class="md-ellipsis">
     
   
-    A blow going through a Logia
+    Logia bodies
   
 
     
@@ -15954,16 +15786,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -16026,35 +15848,7 @@
   <span class="md-ellipsis">
     
   
-    Playing animations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../animations/choosing-a-pose/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Choosing a pose
+    Play a pose
   
 
     
@@ -16082,7 +15876,7 @@
   <span class="md-ellipsis">
     
   
-    Writing an animation
+    Write a pose
   
 
     
@@ -16110,7 +15904,7 @@
   <span class="md-ellipsis">
     
   
-    Animations on morphs
+    Poses on forms
   
 
     
@@ -16138,35 +15932,7 @@
   <span class="md-ellipsis">
     
   
-    First-person limbs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../animations/hands-and-armour/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hands and armour
+    First person
   
 
     
@@ -16194,7 +15960,7 @@
   <span class="md-ellipsis">
     
   
-    Shared particles
+    Particles
   
 
     
@@ -16222,63 +15988,7 @@
   <span class="md-ellipsis">
     
   
-    Zone effects
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../drawn-fire/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Drawn fire
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../drawn-ground/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Drawn ground
+    Zones, fire and ground drawn
   
 
     
@@ -16334,35 +16044,7 @@
   <span class="md-ellipsis">
     
   
-    A body in pieces
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../bare-skin-matter/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    A matter on the bare skin
+    Bodies: pieces and matter
   
 
     
@@ -18836,76 +18518,88 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#places-the-live-fruit-and-the-servers-choice" class="md-nav__link">
+  <a href="#fruitreplacements" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Places, the live fruit and the server's choice
+        Replace a fruit: FruitReplacements
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-a-hidden-fruit-leaves" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What a hidden fruit leaves
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-is-converted" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What is converted
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-base-mods-checks-by-fruit" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The base mod's checks by fruit
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#a-recreated-fruits-own-items" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A recreated fruit's own items
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="Replace a fruit: FruitReplacements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#a-recreated-fruits-own-abilities" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A recreated fruit's own abilities
+        The player's bar
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#not-done" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#when-your-code-names-a-fruit" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Not done
+        When your code names a fruit
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-it-leaves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it leaves
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#secondfruits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A second fruit: SecondFruits
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A second fruit: SecondFruits">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#recreated-fruits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Yami, remade by an addon
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -18995,90 +18689,145 @@
 
 
 
-<h1 id="replaced-fruits">Replaced fruits<a class="headerlink" href="#replaced-fruits" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">AkumaLib 7.2.0, on 1.21.1 only</p>
-<p>New in AkumaLib 7.2.0, published for Minecraft 1.21.1 (NeoForge) only. The 1.20.1 line stays on 7.1.0, without it.</p>
-</div>
-<p>An addon may recreate a Mine Mine no Mi fruit entirely: its own item, its own kit. It declares which base
-fruit its fruit replaces; AkumaLib hides the original everywhere and converts it into the new one.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// at the addon's construction or set-up, on both sides</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">parse</span><span class="p">(</span><span class="s">"mineminenomi:kame_kame_no_mi"</span><span class="p">),</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">        </span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">fromNamespaceAndPath</span><span class="p">(</span><span class="n">MODID</span><span class="p">,</span><span class="w"> </span><span class="s">"kame_kame_no_mi"</span><span class="p">),</span><span class="w"> </span><span class="mi">100</span><span class="p">);</span>
+<h1 id="replace-a-fruit-second-fruit">Replace a fruit, second fruit<a class="headerlink" href="#replace-a-fruit-second-fruit" title="Permanent link">&para;</a></h1>
+<details class="akl-imports-many"><summary>Imports and versions (2 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.fruits.FruitReplacements;</code> <span class="akl-v akl-new">1.21.1 only, since 7.2.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.secondfruit.SecondFruits;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+
+<table>
+<thead>
+<tr>
+<th>You want</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>your own version of a fruit of Mine Mine no Mi, instead of the original</td>
+<td><a href="#fruitreplacements"><code>FruitReplacements</code></a></td>
+</tr>
+<tr>
+<td>a player who holds two fruits</td>
+<td><a href="#secondfruits"><code>SecondFruits</code></a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="fruitreplacements">Replace a fruit: <code>FruitReplacements</code><a class="headerlink" href="#fruitreplacements" title="Permanent link">&para;</a></h2>
+<p><em>Since 7.2.0, on 1.21.1 only.</em> Register your fruit as any other, then say which one it replaces:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:1"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// in your mod's constructor. 100: when two addons replace it, the highest wins</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">        </span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">parse</span><span class="p">(</span><span class="s">"mineminenomi:kame_kame_no_mi"</span><span class="p">),</span><span class="w"> </span><span class="n">MINE</span><span class="p">,</span><span class="w"> </span><span class="mi">100</span><span class="p">);</span>
 <a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="n">Optional</span><span class="o">&lt;</span><span class="n">Item</span><span class="o">&gt;</span><span class="w"> </span><span class="n">by</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">replacedBy</span><span class="p">(</span><span class="n">ModFruits</span><span class="p">.</span><span class="na">YAMI_YAMI_NO_MI</span><span class="p">.</span><span class="na">get</span><span class="p">());</span><span class="w">  </span><span class="c1">// "replaced, and by what?"</span>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="kt">boolean</span><span class="w"> </span><span class="n">yami</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">is</span><span class="p">(</span><span class="n">fruit</span><span class="p">,</span><span class="w"> </span><span class="n">ModFruits</span><span class="p">.</span><span class="na">YAMI_YAMI_NO_MI</span><span class="p">.</span><span class="na">get</span><span class="p">());</span><span class="w">      </span><span class="c1">// the Yami or what replaces it</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="n">ResourceLocation</span><span class="w"> </span><span class="n">id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">live</span><span class="p">(</span><span class="n">savedId</span><span class="p">);</span><span class="w">                              </span><span class="c1">// a saved id, as it stands now</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="c1">// your ability takes the place of the original one on the player's bar</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">declareAbility</span><span class="p">(</span><span class="n">KameGuardPointAbility</span><span class="p">.</span><span class="na">INSTANCE</span><span class="p">,</span><span class="w"> </span><span class="n">MyPoints</span><span class="p">.</span><span class="na">BEAST</span><span class="p">);</span>
 </code></pre></div>
-<h2 id="places-the-live-fruit-and-the-servers-choice">Places, the live fruit and the server's choice<a class="headerlink" href="#places-the-live-fruit-and-the-servers-choice" title="Permanent link">&para;</a></h2>
-<p>The base fruit and every fruit that claims it form one place. One of them is <strong>live</strong>; the others are <strong>hidden</strong> and
-converted into it. The live fruit is:</p>
-<ol>
-<li>the one the server lists in <code>akumalib-server.toml</code>, <code>[replacedFruits] keptFruits</code> (e.g.
-   <code>"mineminenomi:kame_kame_no_mi"</code> keeps the original: then the addon's fruit is hidden and converted into it);</li>
-<li>otherwise the claim of the highest priority (the first declared on a tie). A claim that loses is logged, and its
-   fruit is hidden and converted too.</li>
-</ol>
-<p>Read when the server starts and when its settings are saved. A client joined to a server resolves with the server's
-settings, which NeoForge syncs.</p>
-<h2 id="what-a-hidden-fruit-leaves">What a hidden fruit leaves<a class="headerlink" href="#what-a-hidden-fruit-leaves" title="Permanent link">&para;</a></h2>
+</div>
+</div>
+</div>
+<p>AkumaLib does the rest:</p>
 <ul>
-<li><code>ModValues.DEVIL_FRUITS</code> (the base mod's leaves, One Fruit per World, randomized fruits, its NPC draw, the
-  encyclopedia, <code>/checkfruits</code>, the fruit argument); the list keeps its order otherwise.</li>
-<li>Every creative tab, the addon's own included; JEI and EMI.</li>
-<li>The three Devil Fruit boxes: its entries give the live fruit at the same weight (dropped where the box holds the
-  live fruit already), whatever the <code>dfboxes</code> files say; a hidden fruit put in by another mod never comes out.</li>
-<li>The NPC draws of AkumaLib (captains, notorious, troops, natural mobs, and what calls <code>ProtectionRules.freeFruitDraw</code>),
-  <code>/akumalib npcfruit</code>, <code>/akumalib smile</code> (a hidden id given gives the live fruit) and <code>/fruits</code>.</li>
+<li><strong>The original is hidden</strong>: boxes, creative tabs, JEI, commands, NPCs and the encyclopedia only know yours. In a box, yours takes the original's place and its weight.</li>
+<li><strong>What players have is converted</strong>: the fruit they ate, the ones in their bags, in the chests they open and on the ground, and the world's record of taken fruits.</li>
+<li><strong>Mine Mine no Mi's own checks still work</strong>: when its code asks for the original, the owner of yours answers yes.</li>
 </ul>
-<h2 id="what-is-converted">What is converted<a class="headerlink" href="#what-is-converted" title="Permanent link">&para;</a></h2>
-<ul>
-<li>What a player or an NPC ate, when it joins a world (and at login, and when the settings change): the id, the
-  hidden fruit's abilities taken off, the live fruit's unlocked through their own unlock checks and put in the slots of
-  those they stand for (<a href="#a-recreated-fruits-own-abilities">below</a>); a SMILE copying a hidden Zoan; a second fruit.</li>
-<li>Stacks: a player's inventory (at login, then every second), the ender chest at login, every slot of a container
-  opened, an item on the ground.</li>
-<li>One Fruit per World records, at server start: the hidden fruit's record becomes the live fruit's; when both have
-  one, the live fruit's stays.</li>
-</ul>
-<h2 id="the-base-mods-checks-by-fruit">The base mod's checks by fruit<a class="headerlink" href="#the-base-mods-checks-by-fruit" title="Permanent link">&para;</a></h2>
-<p><code>hasDevilFruit(hidden)</code> answers yes for the holder of the live fruit, so the base mod's own checks (Yomi, Yami, Kage,
-Ito, the Mera's Striker...) hold for the recreated fruit. <code>getDevilFruit()</code> still gives the real id. Checks written
-another way (comparing the item or the id) are not covered: use <code>FruitReplacements.is</code> in your own code.</p>
-<h2 id="a-recreated-fruits-own-items">A recreated fruit's own items<a class="headerlink" href="#a-recreated-fruits-own-items" title="Permanent link">&para;</a></h2>
-<p>A recreated fruit may make its own copy of an item the base mod checks by name (the Wara Wara's straw doll). Declare it
-once, at set-up, on both sides:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">declareItem</span><span class="p">(</span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">parse</span><span class="p">(</span><span class="s">"mineminenomi:straw_doll"</span><span class="p">),</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">        </span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">fromNamespaceAndPath</span><span class="p">(</span><span class="n">MODID</span><span class="p">,</span><span class="w"> </span><span class="s">"straw_doll"</span><span class="p">));</span>
+<p>A server can keep an original. Then yours is hidden and converted, the other way round:</p>
+<div class="highlight"><span class="filename">akumalib-server.toml</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">[replacedFruits]</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">keptFruits</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"mineminenomi:kame_kame_no_mi"</span><span class="p">]</span>
 </code></pre></div>
-<p>The base mod's checks by that item then take it as the original: Ope Ope's Mes spares a Wara user who holds a straw
-doll of the recreated fruit (<code>MesStandInItemMixin</code>). <code>FruitReplacements.standsFor(item)</code> answers the same question in
-your own code.</p>
-<h2 id="a-recreated-fruits-own-abilities">A recreated fruit's own abilities<a class="headerlink" href="#a-recreated-fruits-own-abilities" title="Permanent link">&para;</a></h2>
-<p><em>Since 7.4.0, on 1.21.1 only.</em> Tell AkumaLib which base ability each of yours stands for, beside the fruit's declaration:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">declareAbility</span><span class="p">(</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">        </span><span class="n">xyz</span><span class="p">.</span><span class="na">pixelatedw</span><span class="p">.</span><span class="na">mineminenomi</span><span class="p">.</span><span class="na">abilities</span><span class="p">.</span><span class="na">kame</span><span class="p">.</span><span class="na">KameGuardPointAbility</span><span class="p">.</span><span class="na">INSTANCE</span><span class="p">,</span><span class="w"> </span><span class="n">KameGuardPointAbility</span><span class="p">.</span><span class="na">INSTANCE</span><span class="p">);</span>
+<h3 id="a-recreated-fruits-own-abilities">The player's bar<a class="headerlink" href="#a-recreated-fruits-own-abilities" title="Permanent link">&para;</a></h3>
+<p><code>declareAbility</code>, <em>since 7.4.0</em>, is one line for each ability: the original first, yours after. Your ability takes the slot of the original, and the other slots do not move. Without it, the slot is left empty.</p>
+<p>What an ability keeps besides its slot, a stock or a mode, is yours to carry over: do it in <code>EntityJoinLevelEvent</code> at <code>EventPriority.HIGHEST</code>, before the conversion.</p>
+<h3 id="when-your-code-names-a-fruit">When your code names a fruit<a class="headerlink" href="#when-your-code-names-a-fruit" title="Permanent link">&para;</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:1"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">1.21.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1">// is it the Yami, or the fruit that replaces it?</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kt">boolean</span><span class="w"> </span><span class="n">yami</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">is</span><span class="p">(</span><span class="n">fruit</span><span class="p">,</span><span class="w"> </span><span class="n">ModFruits</span><span class="p">.</span><span class="na">YAMI_YAMI_NO_MI</span><span class="p">.</span><span class="na">get</span><span class="p">());</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="c1">// the fruit that stands today for an id you saved</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="n">ResourceLocation</span><span class="w"> </span><span class="n">id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">live</span><span class="p">(</span><span class="n">savedId</span><span class="p">);</span>
 </code></pre></div>
-<p>Whoever ate the hidden fruit then keeps his combat bar: each technique of the live fruit takes the slot of the one it
-stands for, the other slots do not move. It holds whenever the fruit is converted (a player or an NPC joining a world, a
-login, the server's settings changing while he plays, a second fruit) and both ways, so also when the server goes back
-to the original.</p>
+</div>
+</div>
+</div>
+<p><code>replacedBy(fruit)</code> gives the fruit that replaces it, or empty.</p>
+<p>Mine Mine no Mi's code asks for one item by its name: the straw doll, when Ope Ope's <em>Mes</em> takes a heart. If you remake the doll, declare yours. For any other item, this changes nothing.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:1"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">1.21.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">FruitReplacements</span><span class="p">.</span><span class="na">declareItem</span><span class="p">(</span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">parse</span><span class="p">(</span><span class="s">"mineminenomi:straw_doll"</span><span class="p">),</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">        </span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">fromNamespaceAndPath</span><span class="p">(</span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"straw_doll"</span><span class="p">));</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<h3 id="what-it-leaves">What it leaves<a class="headerlink" href="#what-it-leaves" title="Permanent link">&para;</a></h3>
 <ul>
-<li>An ability with no declared twin leaves its slot empty; a new technique is unlocked, not put on the bar.</li>
-<li>The live technique's own unlock check still applies: refused, its slot stays empty.</li>
-<li>A slot is never taken from another technique.</li>
-<li>A technique in use as the fruit is converted is stopped, its animation too.</li>
-<li>What an ability holds besides its slot (a stock, a mode) is yours to carry over, before the conversion:
-  <code>EntityJoinLevelEvent</code> at <code>EventPriority.HIGHEST</code>.</li>
+<li>The item tags of your fruit, such as <code>mineminenomi:logia</code>, are yours to write.</li>
+<li><code>/give</code> can still make the original: it is converted within a second.</li>
+<li>An id that another mod saved, or a fruit inside a structure file, is read as it is. Pass it to <code>live</code>.</li>
 </ul>
-<h2 id="not-done">Not done<a class="headerlink" href="#not-done" title="Permanent link">&para;</a></h2>
+<h2 id="secondfruits">A second fruit: <code>SecondFruits</code><a class="headerlink" href="#secondfruits" title="Permanent link">&para;</a></h2>
+<p>A player who eats two fruits dies. Say who may hold a second one, and AkumaLib does the rest. Race's cyborgs use it.</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">once</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">SecondFruits</span><span class="p">.</span><span class="na">registerHolder</span><span class="p">(</span><span class="n">player</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">hasModule</span><span class="p">(</span><span class="n">player</span><span class="p">));</span>
+</code></pre></div>
+</div>
+<p>The next fruit this player eats becomes the second one. It is only asked then: when the player loses the right to it, call <code>take</code> yourself.</p>
+<div class="akl-both">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">Optional</span><span class="o">&lt;</span><span class="n">AkumaNoMiItem</span><span class="o">&gt;</span><span class="w"> </span><span class="n">second</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">SecondFruits</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">player</span><span class="p">);</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="c1">// true for an ability the player only has through the second fruit</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="kt">boolean</span><span class="w"> </span><span class="n">fromSecond</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">SecondFruits</span><span class="p">.</span><span class="na">isSecondFruitAbility</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="c1">// taken away. true: the world may grow this fruit again</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="n">SecondFruits</span><span class="p">.</span><span class="na">take</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="s">"Module removed"</span><span class="p">);</span>
+</code></pre></div>
+</div>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>two powers at most</td>
+<td>the Yami counts, when the server lets it sit beside another fruit</td>
+</tr>
+<tr>
+<td>the kit</td>
+<td>all of it but the <a href="../../core-concepts/awakenings/">awakening</a>. The player's own awakening does not strengthen it</td>
+</tr>
+<tr>
+<td>never</td>
+<td>the Yomi, a fruit already held, a second one without a first</td>
+</tr>
+<tr>
+<td>a <a href="../smiles/">SMILE</a></td>
+<td>may be the second fruit too. <code>SecondFruits.smile(player)</code> reads it</td>
+</tr>
+<tr>
+<td>a death</td>
+<td>lost, unless Mine Mine no Mi's "Keep Devil Fruit" is on</td>
+</tr>
+<tr>
+<td>one fruit per world</td>
+<td>it is counted as the main one</td>
+</tr>
+</tbody>
+</table>
+<p><code>canTake(player, fruit)</code> answers without giving. <code>give(player, fruit)</code> gives it by code, with the same rules, and does not write the world's record: eating does.</p>
+<h3 id="recreated-fruits">The Yami, remade by an addon<a class="headerlink" href="#recreated-fruits" title="Permanent link">&para;</a></h3>
+<p><em>Since 7.3.0, on 1.21.1 only.</em> Mine Mine no Mi's option "Yami power" lets the Yami sit beside another fruit. A fruit that replaces the Yami takes this place too. <code>SecondFruits.liveYami(ModFruits.YAMI_YAMI_NO_MI)</code> gives the one that stands.</p>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
 <ul>
-<li>The fruit-type item tags (<code>mineminenomi:logia</code> and the others) are the addon's data, as for any fruit; the base mod
-  reads none of them in its code.</li>
-<li>A registered item cannot be removed: <code>/give</code> still makes a hidden fruit, converted as soon as it is met.</li>
-<li>Structure files (binary NBT) that hold a fruit directly, and the saved data of other mods that keep a fruit id: read
-  them through <code>FruitReplacements.live</code>.</li>
+<li><a href="../devil-fruits/">Read a player's fruit</a></li>
+<li><a href="../../loot-injection/devil-fruit-boxes/">Devil Fruit boxes</a></li>
 </ul>
+<script type="application/json" id="akl-moved">{"places-the-live-fruit-and-the-servers-choice": "#fruitreplacements", "what-a-hidden-fruit-leaves": "#fruitreplacements", "what-is-converted": "#fruitreplacements", "the-base-mods-checks-by-fruit": "#when-your-code-names-a-fruit", "a-recreated-fruits-own-items": "#when-your-code-names-a-fruit", "not-done": "#what-it-leaves"}</script>
 
 
 
@@ -19119,7 +18868,7 @@ to the original.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../devil-fruits/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Devil Fruits">
+          <a href="../devil-fruits/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Read a player&#39;s fruit">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -19129,20 +18878,20 @@ to the original.</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Devil Fruits
+                Read a player's fruit
               </div>
             </div>
           </a>
         
         
           
-          <a href="../second-fruits/" class="md-footer__link md-footer__link--next" aria-label="Next: Second fruits">
+          <a href="../../core-concepts/morph-gates-and-stats/" class="md-footer__link md-footer__link--next" aria-label="Next: Forms: stats and locks">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Second fruits
+                Forms: stats and locks
               </div>
             </div>
             <div class="md-footer__button md-icon">
