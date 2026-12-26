@@ -37,6 +37,39 @@ tags:
 | **Abilities** | 8: 7 active, 1 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Itsumade Heavy Point](#itsumade-heavy-point), [Itsumade Fly Point](#itsumade-fly-point) |
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, as the whole bird at size 1, at real speed.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Piercing Ray](../animations/itsumade-piercing-ray.webp){ loading=lazy }
+      <figcaption>Piercing Ray</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Piercing Ray: Sweeping Ray](../animations/itsumade-sweeping-ray.webp){ loading=lazy }
+      <figcaption>Piercing Ray: Sweeping Ray</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Piercing Ray: Fire Spit](../animations/itsumade-fire-spit.webp){ loading=lazy }
+      <figcaption>Piercing Ray: Fire Spit</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Skewer Dive](../animations/itsumade-skewer-dive.webp){ loading=lazy }
+      <figcaption>Skewer Dive</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Saw Bite](../animations/itsumade-saw-bite.webp){ loading=lazy }
+      <figcaption>Saw Bite</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Serpent Lash](../animations/itsumade-serpent-lash.webp){ loading=lazy }
+      <figcaption>Serpent Lash</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 One of the fruits of the Five Elders: the Itsumade, a giant bird with a snake's body and a saw-toothed beak. The hybrid keeps the user's own body, four blocks tall, with two great wings and a long tail. The whole bird has more health, flies faster and hits harder, but its long tail can be struck.
 
 It fights from the sky and with its fire. **Piercing Ray** shoots a thin ray through everyone in its line, sweeps the ground or spits fireballs. **Skewer Dive** throws the user beak first through their foes, and **Serpent Lash** drives away whoever comes close. With **Until When?** the user stops, cries out, then breathes a great ray that melts the ground: one second later its whole line bursts and leaves a trench.

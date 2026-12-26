@@ -37,6 +37,47 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Bakotsu Heavy Point](#bakotsu-heavy-point), [Bakotsu Walk Point](#bakotsu-walk-point) |
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, as the whole horse at size 1, at real speed.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Walk](../animations/bakotsu-walk.webp){ loading=lazy }
+      <figcaption>Walk</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Gallop](../animations/bakotsu-gallop.webp){ loading=lazy }
+      <figcaption>Gallop</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Flash Charge](../animations/bakotsu-flash-charge.webp){ loading=lazy }
+      <figcaption>Flash Charge</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ice Blade](../animations/bakotsu-ice-blade.webp){ loading=lazy }
+      <figcaption>Ice Blade</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Ice Blade: Flying Ice Slash](../animations/bakotsu-flying-ice-slash.webp){ loading=lazy }
+      <figcaption>Ice Blade: Flying Ice Slash</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Back Kick](../animations/bakotsu-back-kick.webp){ loading=lazy }
+      <figcaption>Back Kick</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Bone Bite, on a frozen foe](../animations/bakotsu-bone-bite.webp){ loading=lazy }
+      <figcaption>Bone Bite, on a frozen foe</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Frozen Gallop](../animations/bakotsu-frozen-gallop.webp){ loading=lazy }
+      <figcaption>Frozen Gallop</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 One of the fruits of the Five Elders: the Bakotsu, a giant skeleton horse. The hybrid sets the user's own bust on the skeleton of a horse. The whole horse, in a torn hide, is faster, has more health and hits harder. Both climb a block and a half without jumping.
 
 It fights with its speed, a sword and the ice. **Flash Charge** cuts everyone on its way, **Ice Blade** freezes those in front, **Back Kick** throws them far away and **Bone Bite** hurts a frozen foe the most. **Frozen Gallop** charges several times in a row, then bursts the ice under everyone it cut. The user cuts with the sword they hold; without one, the fruit makes a blade of ice.

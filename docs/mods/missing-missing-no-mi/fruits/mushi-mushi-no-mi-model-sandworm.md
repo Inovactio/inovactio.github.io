@@ -37,6 +37,39 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Sandworm Heavy Point](#sandworm-heavy-point), [Sandworm Walk Point](#sandworm-walk-point) |
 
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, as the whole worm at size 1, at real speed.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Sand Dive](../animations/sandworm-sand-dive.webp){ loading=lazy }
+      <figcaption>Sand Dive</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Sand Dive: Jaws from Below](../animations/sandworm-jaws-from-below.webp){ loading=lazy }
+      <figcaption>Sand Dive: Jaws from Below</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Vacuum Breath](../animations/sandworm-vacuum-breath.webp){ loading=lazy }
+      <figcaption>Vacuum Breath</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Swallow Whole](../animations/sandworm-swallow-whole.webp){ loading=lazy }
+      <figcaption>Swallow Whole</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Grinding Bite](../animations/sandworm-grinding-bite.webp){ loading=lazy }
+      <figcaption>Grinding Bite</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Island Eater](../animations/sandworm-island-eater.webp){ loading=lazy }
+      <figcaption>Island Eater</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 One of the fruits of the Five Elders: the Sandworm, a worm twenty blocks long that lives under the ground. The hybrid holds the user's own bust high on the body of a worm. The whole worm has more health and harder blows, and a maw that swallows people, but its long body can be struck all along.
 
 It fights from below and with its breath. **Sand Dive** takes the user under the ground, where nothing reaches them, and **Jaws from Below** brings the maw out under a foe. **Vacuum Breath** draws in all that is ahead. **Swallow Whole** shuts a foe inside the worm, and **Island Eater** sucks in everything around, the ground with it, and spits it all into the sky.
