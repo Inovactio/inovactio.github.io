@@ -99,7 +99,7 @@ inventory turns into the new one. To keep an original, put its id in <code>keptF
     Spring Death Hammer).</li>
 <li><strong>Bane Bane: no leggings or boots are drawn over spring legs.</strong> They still protect the user.</li>
 <li><strong>Leopard: Tail Hold holds its prey in front of the user</strong>, in view, instead of beside them.</li>
-<li><strong>Leopard and Giraffe hybrids climb one block without jumping</strong> (idea by kyubi5314).</li>
+<li><strong>Leopard and Giraffe hybrids climb one block without jumping</strong>.</li>
 <li><strong>A Leopard bigger than a man</strong> leaps slower with Ferocious Leap and Shugan: its size counted twice.</li>
 <li><strong>Haki on the leopard</strong> covers its hands, claws and lower jaw, not its muzzle.</li>
 <li><strong>The Straw Man Giant comes back to its master</strong> when they are more than 32 blocks away and there is no fight. Called
@@ -125,8 +125,7 @@ inventory turns into the new one. To keep an original, put its id in <code>keptF
     Shodo does not flare.</li>
 <li><strong>Spring Field ends with its master</strong>: a death, a logout or a lost fruit takes it away.</li>
 <li><strong>Back from a death</strong>, a giraffe is no longer folded in its cube, nor a leopard frozen in its last claw.</li>
-<li><strong>The awakened Leopard no longer sticks to ledges</strong> nor climbs over walls by walking into them (found by
-    kyubi5314).</li>
+<li><strong>The awakened Leopard no longer sticks to ledges</strong> nor climbs over walls by walking into them.</li>
 <li><strong>Kyokaen</strong> no longer lets a body through while it is still flinching from another blow.</li>
 <li><strong>Barrier Press</strong> no longer hits a body that already left its walls, and an arrow that comes over a barrier hits who stands
     behind it.</li>

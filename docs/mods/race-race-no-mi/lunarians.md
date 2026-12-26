@@ -79,7 +79,7 @@ A technique that needs the flame is greyed out in the slots while it is out. [Fl
 Since 1.0.0, King's way: the flame that makes them so tough also has its gaps (the window Zoro struck in).
 
 - A **fire technique** of their own puts the flame out: [Flame Blast](#flame-blast) and [Flaming Blow](#flaming-blow) as they strike, [Flame Shroud](#flame-shroud) once it is over. [Wing Gust](#wing-gust) does not.
-- A **heavy blow** puts it out: one that takes **25 % of their maximum health or more**, counted as it really lands, after the lit flame's -50 %.
+- A **heavy blow** puts it out: one that takes **25 % of their maximum health or more**, counted by the health it really takes, after the lit flame's -50 % and their armor. *Since 1.1.1* a blow struck by anybody does it: before, none did.
 - The flame then stays out **4 seconds** and lights again by itself (not under water: then it simply stays out). Meanwhile Flame Switch cannot light it ("The flame is out for a moment: it will light again by itself").
 - For those 4 seconds they have the flame-out figures: no -50 %, but the speed, the swing, the blows and the jump, and [Flameless Rush](#flameless-rush) can be used.
 - Putting the flame out ends a [Black Wings](#black-wings) flight (the body falls) and a [Flame Shroud](#flame-shroud): a Flame Blast or a heavy blow in flight ends the flight.

@@ -20,15 +20,15 @@ AkumaLib.</p>
 <h2>New</h2>
 <ul>
 <li><strong>Spawn eggs for the two teachers</strong>: the Rokushiki Instructor and the Fishman Karate Master, in the Race tab and in the Spawn
-    Eggs tab. A teacher placed with an egg never disappears (idea by maligo000).</li>
+    Eggs tab. A teacher placed with an egg never disappears.</li>
 </ul>
 <h2>Fixes</h2>
 <ul>
-<li><strong>Answering Fist</strong> (Buccaneer) hits harder the more the user was hurt in the last 5 s, up to twice, as its tooltip says. In a
-    fight it always hit like a plain punch.</li>
-<li><strong>Lunarian: a heavy blow puts the flame out.</strong> A blow that takes a quarter of the user's health or more puts it out for 4 s. No
-    blow did it before.</li>
-<li><strong>Oni: Drunken Moods, crying</strong> heals the user by a quarter of the damage they deal. It never healed.</li>
+<li><strong>Answering Fist</strong> (Buccaneer) hits harder the more health the user lost in the last 5 s, up to twice, as its tooltip says.
+    In a fight it always hit like a plain punch.</li>
+<li><strong>Lunarian: a heavy blow puts the flame out</strong> for 4 s, when the user really loses a quarter of their health or more to it,
+    after the half that the lit flame keeps off. No blow did it before.</li>
+<li><strong>Oni: Drunken Moods, crying</strong> heals the user by a quarter of the health their blows take. It never healed in a fight.</li>
 <li><strong>The Snake Bow fires the Sniper abilities.</strong> The arrow flew as a plain one.</li>
 <li><strong>Rushes hit everyone they go through on a slow connection</strong>: Underfoot Dash, Flameless Rush, Elbaf Charge, Buccaneer Charge,
     Henry Blazer, Mink Assault, Mo Golova, Inu Odoshi, Aka Byobu, Moon Rabbit and Moon Raid. They missed those met on the last

@@ -44,9 +44,10 @@ seen from over their back in third person. Damage is for a user of normal size.<
 <li><strong>Skewer Dive</strong>: a dive through everyone on the way, 20 damage over 16 blocks, 26 over 20.</li>
 <li><strong>Saw Bite</strong> (whole bird): 20 damage at 6 blocks.</li>
 <li><strong>Serpent Lash</strong>: the tail strikes everyone around, 12 and 16 damage, and pushes them 6 blocks away.</li>
-<li><strong>Until When?</strong>, the ultimate: a great ray of fire of 48 blocks that follows the user's look for 2 s. The line it draws
-    melts the ground into a trench of fire, 5 blocks wide and 3 deep (9 and 5 once awakened), which bursts 1 s later. 46
-    damage at most, 52 for the whole bird. The trench stays, except where the server's settings protect the ground.</li>
+<li><strong>Until When?</strong>, the ultimate: a great ray of fire of 48 blocks that follows the user's look for 2 s. It melts the
+    ground into a trench of fire, 5 blocks wide and 3 deep (9 and 5 once awakened), and the whole trench bursts 1 s later,
+    with the walls in the way. 46 damage at most, 52 for the whole bird. The trench stays, except where the server's
+    settings protect the ground.</li>
 <li><strong>Awakened</strong>: +50 % damage, longer reach, 5 fireballs, and Saw Bite on everyone in front.</li>
 </ul>
 </li>
@@ -88,8 +89,8 @@ seen from over their back in third person. Damage is for a user of normal size.<
 <li><strong>Impenetrable Hide</strong>: the user takes 10 % less damage, 25 % less as the whole boar. A single blow of 35 damage or more
     goes through the hide and through half of the armour. Bare fists without Haki are hurt on the whole boar.</li>
 <li><strong>Boar Rush</strong>: straight ahead over 12 blocks, 18 damage, 14 blocks and 22 damage for the whole boar. Everyone on the way
-    is knocked down for 1 s. Its other mode, <strong>Stampede</strong>, runs for 5 s and turns with the user's look, 10 and 12 damage per
-    hit. The whole boar goes through stone.</li>
+    is thrown forward and knocked down for 1 s. Its other mode, <strong>Stampede</strong>, runs for 5 s and turns with the user's look,
+    10 and 12 damage per hit. The whole boar goes through stone.</li>
 <li><strong>Blade Somersault</strong>: a leap that comes down tusks first, 24 and 30 damage. A circle on the ground shows where.</li>
 <li><strong>Stunning Roar</strong>: pushes every enemy in front 6 blocks away, stuns them for up to 2 s and cuts short the ability they
     were charging.</li>
@@ -152,7 +153,7 @@ seen from over their back in third person. Damage is for a user of normal size.<
     hand.</li>
 <li><strong>Fire, sparks and rings of light shine in the dark</strong>, for some 40 fruits. They went brown in a cave and black at night.</li>
 <li><strong>The arm keeps its Haki in first person</strong> while an ability plays.</li>
-<li><strong>The Cheetah and Koala hybrids climb one block without jumping</strong> (idea by kyubi5314).</li>
+<li><strong>The Cheetah and Koala hybrids climb one block without jumping</strong>.</li>
 <li><strong>Tunnel</strong> (Oshi Oshi) stops after half a second when there is no more ground to push. It was used to fly.</li>
 <li><strong>A press that does nothing costs half a second</strong>: Thrown Coin with no berry, The Mount's Weapons on foot, Phantomize with
     no picture, Portrait with no paper, Hade Iro with nobody in sight.</li>
@@ -165,7 +166,8 @@ seen from over their back in third person. Damage is for a user of normal size.<
     fair share of health back when it ends.</li>
 <li><strong>Anaconda, King Cobra, Caterpillar and Seiryu: a player saved in the form</strong> keeps their whole combat bar, and is back in
     their normal body when they log in. They could lose every ability placed after the form, and stay stuck in it.</li>
-<li><strong>The same long bodies can be hit by everyone.</strong> A player who logged in near one, or came back to it, hit nothing.</li>
+<li><strong>The same long bodies can be hit by everyone.</strong> A player who logged in near one, or came back to it, hit nothing.
+    For their user, the hit boxes no longer stay behind once the list of abilities was opened in the form.</li>
 <li><strong>A weapon with an infused Zoan</strong> keeps it through a challenge. The sword came back empty and its fruit stayed locked.</li>
 <li><strong>An Uta Uta captain no longer wakes the player it has just put to sleep.</strong></li>
 <li><strong>Hobi Hobi's toy land and Jake Jake's puppet</strong> no longer show pieces of other blocks.</li>
