@@ -224,3 +224,10 @@ def on_page_content(content, page, **kwargs):
     if FRUIT_PAGE.match(page.url) and '<nav class="ability-row"' in content:
         return fruit_page(content, page.url.split("/")[-2]) or content
     return content
+
+
+def on_post_page(output, page, **kwargs):
+    """The styles place the fruit's name and picture by what follows the title: nothing may stand in between."""
+    if FRUIT_PAGE.match(page.url) and 'class="fruit-head"' in output and not re.search(r'</h1>\s*<div class="fruit-head">', output):
+        log.warning("%s: something stands between the title and the fruit's header, its picture would leave its place", page.url)
+    return output

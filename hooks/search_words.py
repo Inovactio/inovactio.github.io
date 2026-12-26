@@ -39,8 +39,9 @@ def on_page_markdown(markdown, page, **kwargs):
     return markdown
 
 
-# After the hook that rebuilds the fruit pages.
-@event_priority(-90)
+# After link_previews, which reads the page as written. Before fruit_cards, which keeps a fruit's title right above its
+# header, where the styles look for it: a line put between the two later sends the fruit's picture to the top of the page.
+@event_priority(-40)
 def on_page_content(content, page, **kwargs):
     names = eaters(page)
     if not names:
