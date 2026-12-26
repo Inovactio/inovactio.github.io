@@ -356,6 +356,7 @@ The user raises their head and lets out a deafening roar. Every foe ahead is pus
 - **A technique cut short** waits 2 s before it can be used again. This works on a foe in the respite too.
 - The range is counted from the sides of the user's body. The cone follows the user's sight, up to 40 degrees up or down.
 - Awakened, the roar reaches everyone around at once: the wave that spreads out is only drawn. It misses a foe who is wholly above the user's head or below their feet.
+- Awakened, a ring of dust runs along the ground as far as the roar reaches, and the view of whoever it passes shakes a little. The game's Damage Tilt and Distortion Effects settings lessen the shake, and either at 0 turns it off.
 - **To avoid it**: put a wall between the user's mouth and yourself, or get behind them if the fruit is not awakened.
 - There is no limit of size. A foe who cannot be made dizzy is only pushed back.
 
