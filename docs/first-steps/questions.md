@@ -87,7 +87,7 @@ It is meant to: a Logia's body opens where the blow passes, and the arrow flies 
 
 ## The ground is torn up { #torn-ground }
 
-An ability that tears up or moves the ground ([Tearing the Mountain](../mods/missing-missing-no-mi/fruits/riki-riki-no-mi.md) of the Riki Riki no Mi, for example) puts it back by itself after a while. [Island Eater](../mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-sandworm.md#island-eater) is the exception: what the Sandworm swallows lands around it and stays there. A server that wants no ground moved at all turns the base mod's ability griefing off.
+An ability that tears up or moves the ground ([Tearing the Mountain](../mods/missing-missing-no-mi/fruits/riki-riki-no-mi.md) of the Riki Riki no Mi, for example) puts it back by itself after a while. [Island Eater](../mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-sandworm.md#island-eater) and [Until When?](../mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-itsumade.md#until-when) are the exceptions: what the Sandworm swallows lands around it and stays there, and the trench of the Itsumade stays open. A server that wants no ground moved at all turns the base mod's ability griefing off.
 
 ## "This fruit is already owned by somebody else!" { #already-owned }
 

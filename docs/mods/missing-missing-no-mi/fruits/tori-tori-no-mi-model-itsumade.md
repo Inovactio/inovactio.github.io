@@ -39,7 +39,7 @@ tags:
 
 One of the fruits of the Five Elders: the Itsumade, a giant bird with a snake's body and a saw-toothed beak. The hybrid keeps the user's own body, four blocks tall, with two great wings and a long tail. The whole bird has more health, flies faster and hits harder, but its long tail can be struck.
 
-It fights from the sky and with its fire. **Piercing Ray** shoots a thin ray through everyone in its line, sweeps the ground or spits fireballs. **Skewer Dive** throws the user beak first through their foes, and **Serpent Lash** drives away whoever comes close. With **Until When?** the user stops, cries out, then breathes a great ray whose line on the ground bursts one second later.
+It fights from the sky and with its fire. **Piercing Ray** shoots a thin ray through everyone in its line, sweeps the ground or spits fireballs. **Skewer Dive** throws the user beak first through their foes, and **Serpent Lash** drives away whoever comes close. With **Until When?** the user stops, cries out, then breathes a great ray that melts the ground: one second later its whole line bursts and leaves a trench.
 
 Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities appear in the ability menu, grouped under the fruit. Awakened, it gives no new technique: the forms and the techniques it has grow stronger.
 
@@ -426,7 +426,7 @@ The user spins around and their snake tail lashes every foe around them, once ea
 
 ![](../abilities/until-when.png){ .ability-icon } *Active · Ray*
 
-The user stops where they are, spreads their wings and cries out. Then they breathe a great ray of fire that follows where they look. The line it draws on the ground glows, and bursts into flames one second later. Either form.
+The user stops where they are, spreads their wings and cries out. Then they breathe a great ray of fire that follows where they look. The ground melts and glows where it goes, and one second later the whole line bursts and leaves a trench. Either form.
 
 <div class="awk-n" markdown>
 
@@ -438,8 +438,9 @@ The user stops where they are, spreads their wings and cries out. Then they brea
 | Damage of the bursts | 22 as the hybrid, 24 as the whole bird, once on each foe |
 | Damage in all, on one foe | 46 at most as the hybrid, 52 as the whole bird |
 | Range | 48 blocks |
-| Width | 1.2 blocks |
+| Width | 2.4 blocks |
 | Radius | 2.5 blocks for each burst |
+| Trench | 5 blocks wide, 3 deep |
 | Turning speed | 80 degrees per second |
 | On fire | 4 s |
 | Charge | 1.5 s |
@@ -457,8 +458,9 @@ The user stops where they are, spreads their wings and cries out. Then they brea
 | Damage of the bursts | <span class="awk-v">22 (+11)</span> as the hybrid, <span class="awk-v">24 (+12)</span> as the whole bird, once on each foe |
 | Damage in all, on one foe | <span class="awk-v">46 (+23)</span> at most as the hybrid, <span class="awk-v">52 (+26)</span> as the whole bird |
 | Range | 48 blocks |
-| Width | 1.2 blocks |
-| Radius | 2.5 blocks for each burst |
+| Width | <span class="awk-v">3.6 blocks</span> |
+| Radius | <span class="awk-v">4.5 blocks</span> for each burst |
+| Trench | <span class="awk-v">9 blocks wide, 5 deep</span> |
 | Turning speed | 80 degrees per second |
 | On fire | 4 s |
 | Charge | 1.5 s |
@@ -468,11 +470,14 @@ The user stops where they are, spreads their wings and cries out. Then they brea
 
 - **The user cannot move** from the press to the end of the ray. On the ground they stay put, in flight they hover. The wings then take 0.5 s to fold, and the user can move again.
 - **To avoid it**: the 1.5 s of the cry are the time to get behind a wall. The ray goes through foes, but a wall or the surface of the water stops it. The bursts do not go through walls either.
-- **The line on the ground**: get more than 2.5 blocks away from it within the second it glows. The ray may have missed a foe that the bursts still catch.
+- **The line on the ground**: get more than 2.5 blocks away from it (4.5 awakened) within the second it glows. The ray may have missed a foe that the bursts still catch.
 - **To stop it early**: a second press ends the ray. During the cry it does nothing. The cooldown starts at the end and is always whole.
 - What the ray drew before it was stopped still bursts, even if the user leaves the form. Nothing bursts if the user dies, leaves the world or loses the fruit.
 - It cannot start in water, and entering it ends the ray. The ray draws no line on water.
-- Allies are spared, and no block is broken.
+- Allies are spared.
+- **The trench stays**: the broken blocks do not come back, and drop nothing. Chests and whatever else holds items, very hard blocks (obsidian, ancient debris, a block of netherite) and water are left as they are. Trees in the way burn whole.
+- **A high wall** stops the ray for that second, then bursts too, with the same damage to whoever stands beside it.
+- **Where nothing may be broken** (the base mod's ability griefing off, a protected area), there is no trench: the ray and the bursts look the same and hurt as much. An NPC digs only if the server lets NPC abilities break blocks (`npcAbilityGriefing` in `akumalib-server.toml`, off by default).
 - It is refused during another of the fruit's attacks.
 - Busoshoku Haki: Hardening or Imbuing on: hits Logia.
 
