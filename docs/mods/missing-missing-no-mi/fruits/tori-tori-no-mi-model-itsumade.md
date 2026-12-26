@@ -71,6 +71,10 @@ In 3D, each form as it is and awakened, and a ball of Fire Spit: drag to turn, p
       ![Serpent Lash](../animations/itsumade-serpent-lash.webp){ loading=lazy }
       <figcaption>Serpent Lash</figcaption>
     </figure>
+    <figure markdown="span">
+      ![Until When?](../animations/itsumade-until-when.webp){ loading=lazy }
+      <figcaption>Until When?</figcaption>
+    </figure>
     </div>
 <!-- /animations -->
 
