@@ -20,45 +20,61 @@ tags:
 
 In 3D: drag to turn, pinch or click then scroll to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/seiryu-heavy-point forms/seiryu-fly-point forms/seiryu-kaen-daiko objects/seiryu-bolo-breath objects/seiryu-tatsumaki"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/seiryu-heavy-point forms/seiryu-fly-point forms/seiryu-kaen-daiko"></div>
 
 <!-- animations -->
 ??? example "Animations"
 
-    Taken in game, at size 1, third person.
+    Taken in game, as the whole dragon at size 1, at real speed.
 
     <div class="mob-gallery" markdown>
     <figure markdown="span">
-      ![Dragon: flight](../animations/seiryu-dragon-fly-720.webp){ loading=lazy }
+      ![Dragon: flight](../animations/seiryu-dragon-fly.webp){ loading=lazy }
       <figcaption>Dragon: flight</figcaption>
     </figure>
     <figure markdown="span">
-      ![Bolo Breath](../animations/seiryu-dragon-bolo-breath-720.webp){ loading=lazy }
+      ![Bolo Breath](../animations/seiryu-dragon-bolo-breath.webp){ loading=lazy }
       <figcaption>Bolo Breath</figcaption>
     </figure>
     <figure markdown="span">
-      ![Kaen Daiko](../animations/seiryu-dragon-kaen-daiko-720.webp){ loading=lazy }
-      <figcaption>Kaen Daiko</figcaption>
+      ![Kaifu](../animations/seiryu-dragon-kaifu.webp){ loading=lazy }
+      <figcaption>Kaifu</figcaption>
     </figure>
     <figure markdown="span">
-      ![Kaen Daiko: Kaen Hakke](../animations/seiryu-dragon-kaen-hakke-720.webp){ loading=lazy }
-      <figcaption>Kaen Daiko: Kaen Hakke</figcaption>
+      ![Seiryu Bite](../animations/seiryu-dragon-bite.webp){ loading=lazy }
+      <figcaption>Seiryu Bite</figcaption>
     </figure>
     <figure markdown="span">
-      ![Dragon Storm](../animations/seiryu-dragon-storm-720.webp){ loading=lazy }
-      <figcaption>Dragon Storm</figcaption>
+      ![Seiryu Claws](../animations/seiryu-dragon-claws.webp){ loading=lazy }
+      <figcaption>Seiryu Claws</figcaption>
     </figure>
     <figure markdown="span">
-      ![Tatsumaki](../animations/seiryu-dragon-tatsumaki-720.webp){ loading=lazy }
+      ![Dragon Tail Sweep](../animations/seiryu-dragon-tail-sweep.webp){ loading=lazy }
+      <figcaption>Dragon Tail Sweep</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Tatsumaki](../animations/seiryu-dragon-tatsumaki.webp){ loading=lazy }
       <figcaption>Tatsumaki</figcaption>
     </figure>
     <figure markdown="span">
-      ![Hybrid: double jump](../animations/seiryu-hybrid-double-jump-720.webp){ loading=lazy }
-      <figcaption>Hybrid: double jump</figcaption>
+      ![Tatsumaki: Tatsumaki Kaifu](../animations/seiryu-dragon-tatsumaki-kaifu.webp){ loading=lazy }
+      <figcaption>Tatsumaki: Tatsumaki Kaifu</figcaption>
     </figure>
     <figure markdown="span">
-      ![Hybrid: Tail Grab](../animations/seiryu-hybrid-tail-grab-720.webp){ loading=lazy }
-      <figcaption>Hybrid: Tail Grab</figcaption>
+      ![Dragon Storm: Thunder Roar](../animations/seiryu-dragon-thunder-roar.webp){ loading=lazy }
+      <figcaption>Dragon Storm: Thunder Roar</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Dragon Storm: Hail Storm](../animations/seiryu-dragon-hail-storm.webp){ loading=lazy }
+      <figcaption>Dragon Storm: Hail Storm</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kaen Daiko](../animations/seiryu-dragon-kaen-daiko.webp){ loading=lazy }
+      <figcaption>Kaen Daiko</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Kaen Daiko: Kaen Hakke](../animations/seiryu-dragon-kaen-hakke.webp){ loading=lazy }
+      <figcaption>Kaen Daiko: Kaen Hakke</figcaption>
     </figure>
     </div>
 <!-- /animations -->
@@ -131,7 +147,7 @@ The user keeps their own face, hair, torso and trousers down to the knee. A capt
 
 ![](../abilities/seiryu-fly-point.png){ .ability-icon } *Active · Transformation*
 
-![Seiryu Fly Point](../animations/seiryu-dragon-fly-720.webp){ .form-picture }
+![Seiryu Fly Point](../animations/seiryu-dragon-fly.webp){ .form-picture }
 
 Transforms the user into the azure dragon, a huge flying serpent 45 blocks long with scales that take most blows. It needs room to transform
 
@@ -201,7 +217,7 @@ Requires Seiryu Fly Point to be active.
 
 ![](../abilities/seiryu-bolo-breath.png){ .ability-icon } *Active*
 
-![Bolo Breath](../objects/seiryu-bolo-breath.png){ .form-picture }
+![Bolo Breath](../animations/seiryu-dragon-bolo-breath.webp){ .form-picture }
 
 The user breathes a great beam of fire that burns every enemy in it and blows up where it hits, breaking blocks and setting fires. Where it ends, a ball of fire swells, burning what it reaches and carving a crater. As the dragon the beam and the ball are much bigger and it ends with a spread of fireballs
 
@@ -397,7 +413,7 @@ While in the dragon form, the user swings their tail round in front of them and 
 
 ![](../abilities/seiryu-tatsumaki.png){ .ability-icon } *Active*
 
-![Tatsumaki](../objects/seiryu-tatsumaki.png){ .form-picture }
+![Tatsumaki](../animations/seiryu-dragon-tatsumaki.webp){ .form-picture }
 
 While in the dragon form, the user raises tornadoes
 
@@ -479,7 +495,7 @@ With the **Alt key** it is **Hail Storm**: With Hail Storm a storm cloud gathers
 
 ![](../abilities/seiryu-kaen-daiko.png){ .ability-icon } *Active*
 
-![Kaen Daiko](../forms/seiryu-kaen-daiko.png){ .form-picture }
+![Kaen Daiko](../animations/seiryu-dragon-kaen-daiko.webp){ .form-picture }
 
 Applies [Kaen Daiko](../effects.md#effect-kaen-daiko)
 
