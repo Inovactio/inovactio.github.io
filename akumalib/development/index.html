@@ -6,17 +6,17 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="This page covers working on an addon and on AkumaLib at the same time, and building a release that actually works once installed.">
+        <meta name="description" content="Build an addon on AkumaLib, run some of its game tests, choose its version range, and live with other mods.">
       
       
       
         <link rel="canonical" href="https://inovactio.github.io/akumalib/development/">
       
       
-        <link rel="prev" href="../getting-started/">
+        <link rel="prev" href="../core-concepts/">
       
       
-        <link rel="next" href="../core-concepts/">
+        <link rel="next" href="../core-concepts/damage/">
       
       
         
@@ -27,10 +27,11 @@
     
     
       
-        <title>Development - Inovactio's Minecraft Mods</title>
+        <title>Work beside the library - Inovactio's Minecraft Mods</title>
       
     
     
+  
       <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
@@ -40,6 +41,8 @@
 
 
     
+  <link rel="stylesheet" href="../../assets/stylesheets/akumalib.css">
+
     
       
     
@@ -72,13 +75,13 @@
     
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
-    <meta property="og:title" content="Development · AkumaLib">
-    <meta property="og:description" content="This page covers working on an addon and on AkumaLib at the same time, and building a release that actually works once installed.">
+    <meta property="og:title" content="Work beside the library · AkumaLib">
+    <meta property="og:description" content="Build an addon on AkumaLib, run some of its game tests, choose its version range, and live with other mods.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/development/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Development · AkumaLib">
-    <meta name="twitter:description" content="This page covers working on an addon and on AkumaLib at the same time, and building a release that actually works once installed.">
+    <meta name="twitter:title" content="Work beside the library · AkumaLib">
+    <meta name="twitter:description" content="Build an addon on AkumaLib, run some of its game tests, choose its version range, and live with other mods.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -101,7 +104,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#development" class="md-skip">
+        <a href="#work-beside-the-library" class="md-skip">
           Skip to content
         </a>
       
@@ -137,7 +140,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Development
+              Work beside the library
             
           </span>
         </div>
@@ -286,6 +289,8 @@
 
   
   
+    
+  
 
 
 <nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
@@ -294,87 +299,9 @@
     <ul class="md-tabs__list">
       
         
-          
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../.." class="md-tabs__link">
-        
-  
-  
-    
-  
-  Home
-
-      </a>
-    </li>
-  
-
-        
-          
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../first-steps/install/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  First steps
-
-        </a>
-      </li>
-    
-  
-
-        
-          
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../../whats-new/" class="md-tabs__link">
-        
-  
-  
-    
-  
-  What's new
-
-      </a>
-    </li>
-  
-
-        
-          
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../moving-to-1.21.1/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  Help
-
-        </a>
-      </li>
-    
-  
-
+        <li class="md-tabs__item mod-tab">
+          <a href="../" class="md-tabs__link"><img alt="" loading="lazy" src="../../assets/icons/menu/akumalib.png">AkumaLib</a>
+        </li>
         
           
   
@@ -386,13 +313,167 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../" class="md-tabs__link">
+        <a href="../getting-started/" class="md-tabs__link">
           
   
   
     
   
-  AkumaLib
+  Start
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../core-concepts/damage/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Abilities
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../loot-injection/devil-fruit-boxes/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Fruits and forms
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../animations/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Look and animation
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../entities/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Creatures and NPCs
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../utilities/races/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Players and races
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../worldgen/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  World
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../classes/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Reference
 
         </a>
       </li>
@@ -14238,16 +14319,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -14320,6 +14391,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -14382,7 +14457,63 @@
   <span class="md-ellipsis">
     
   
-    Getting started
+    Your first technique
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../i-want-to/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    I want to…
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../core-concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rules to know first
   
 
     
@@ -14419,7 +14550,7 @@
   <span class="md-ellipsis">
     
   
-    Development
+    Work beside the library
   
 
     
@@ -14437,7 +14568,7 @@
   <span class="md-ellipsis">
     
   
-    Development
+    Work beside the library
   
 
     
@@ -14463,71 +14594,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#developing-an-addon-alongside-the-library" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Developing an addon alongside the library
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#two-consumption-modes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Two consumption modes
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#building-akumalib-from-source" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Building AkumaLib from source
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Building AkumaLib from source">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#the-jar-trap" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The jar trap
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#mixins" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Mixins
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#versioning" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Versioning
+        Ask for the lowest version you need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#running-some-of-an-addons-game-tests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Run some of your game tests
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#developing-an-addon-alongside-the-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Have the code beside yours
       
     </span>
   </a>
@@ -14538,7 +14630,18 @@
   <a href="#known-mixin-incompatibilities" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Known mixin incompatibilities
+        Mods that may clash
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -14572,7 +14675,21 @@
     
       
         
-          
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
         
       
         
@@ -14618,15 +14735,14 @@
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_3" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../core-concepts/" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_14_3" id="__nav_14_3_label" tabindex="">
+            
   
   
   <span class="md-ellipsis">
     
   
-    Core concepts
+    Abilities
   
 
     
@@ -14634,55 +14750,19 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_3" id="__nav_14_3_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_14_3">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Core concepts
+    Abilities
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../core-concepts/registry/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    The registry
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
             
               
                 
@@ -14719,14 +14799,783 @@
   
   
     <li class="md-nav__item">
-      <a href="../core-concepts/library-registrations/" class="md-nav__link">
+      <a href="../utilities/targeting/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    What the library registers
+    Find a target
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/sides/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Friends, enemies, owners
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../core-concepts/charges/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Casts and charges
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/zones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/spreading-blocks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zones that change the ground
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/terrain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Waves, blasts, floods, walls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/movement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashes, stomps, flights
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/dives-and-gusts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dives, leaps and gusts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/underground/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Under the ground
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/grabs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hold and carry a body
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/motion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pull, push and swallow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/passives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Passives
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/items-and-blocks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Items and blocks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/weapon-techniques/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weapon techniques
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../core-concepts/held-inputs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keys, double jumps, springs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/effects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Effects on a body
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/haki-cost/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Haki and secret techniques
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../size/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Follow the user's size
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/tooltips/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tooltips
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/ability-helpers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Small helpers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_14_4" id="__nav_14_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fruits and forms
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Fruits and forms
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../loot-injection/devil-fruit-boxes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Devil Fruit boxes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../loot-injection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loot injection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/devil-fruits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Devil Fruits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/replaced-fruits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Replaced fruits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/second-fruits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Second fruits
   
 
     
@@ -14803,14 +15652,70 @@
   
   
     <li class="md-nav__item">
-      <a href="../core-concepts/charges/" class="md-nav__link">
+      <a href="../size/forms/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Charges
+    Forms that grow their user
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/morph-transitions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Form transformations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/giants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Giants of matter
   
 
     
@@ -14859,14 +15764,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../core-concepts/secret-abilities/" class="md-nav__link">
+      <a href="../ability-base-classes/awakened-zoan/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Secret abilities
+    Awakened Zoan
   
 
     
@@ -14887,14 +15792,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../core-concepts/held-inputs/" class="md-nav__link">
+      <a href="../ability-base-classes/logia-terrain/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Held inputs
+    Logia terrain
   
 
     
@@ -14915,14 +15820,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../core-concepts/double-jumps/" class="md-nav__link">
+      <a href="../utilities/logia-dodge/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Double jumps
+    A blow going through a Logia
   
 
     
@@ -14943,14 +15848,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../core-concepts/springs/" class="md-nav__link">
+      <a href="../utilities/smiles/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Springs
+    SMILEs
   
 
     
@@ -14971,14 +15876,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../core-concepts/civilian-faction/" class="md-nav__link">
+      <a href="../utilities/form-tints/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    The civilian faction
+    Form tints
   
 
     
@@ -15008,428 +15913,6 @@
   
     
     
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_4" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../size/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Size system
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_4" id="__nav_14_4_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Size system
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../size/reading-size/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reading a size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../size/body/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    What SIZE does to a body
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../size/big-bodies/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Bodies taller than a man
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../size/race-size/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Race size and slider
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../size/forms/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Forms that grow their user
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../size/melee/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Melee
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../size/abilities/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Abilities that follow the size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../size/written-sizes/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hits and sizes written by hand
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../size/ability-context/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    The ability context
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../size/settings-and-tests/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Settings and tests
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/size-defects/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Size defects register
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -15485,7 +15968,7 @@
   <span class="md-ellipsis">
     
   
-    Players and races
+    Look and animation
   
 
     
@@ -15501,7 +15984,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Players and races
+    Look and animation
   
 
           </label>
@@ -15514,14 +15997,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/races/" class="md-nav__link">
+      <a href="../animations/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Races
+    Playing animations
   
 
     
@@ -15533,1834 +16016,6 @@
     </li>
   
 
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/traits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Grafted traits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/character-creator/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Character creator
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/titles/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Titles
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/doriki/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Doriki and Cola
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/currency/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Currency
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/devil-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Devil Fruits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/npc-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Devil Fruits on NPCs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/smiles/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    SMILEs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/second-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Second fruits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/replaced-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Replaced fruits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/taught-arts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Taught arts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/morph-transitions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Form transformations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/races-by-datapack/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Races by data pack
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/prisons/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prisons
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/swallowed-bodies/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Swallowed bodies
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/suction/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Suction
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/hold-budget/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hold budget
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/pins/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Pinned bodies
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/getting-out/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Does a body get out?
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/test-players/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Test players
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_6" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../ability-base-classes/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Ability base classes
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_6" id="__nav_14_6_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Ability base classes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/zones/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Zones
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/spreading-blocks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Spreading blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/terrain/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Terrain
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/logia-terrain/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Logia terrain
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/passives/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Passives
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/movement/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Movement
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/underground/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Under the ground
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/weapon-techniques/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Baton and spear techniques
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/grabs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Grabs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/carries/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Carries
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/squads/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Squads
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/waves/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Waves
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/dives-and-gusts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Dives and gusts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/items-and-blocks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Items and blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/giants/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Giants of matter
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-base-classes/awakened-zoan/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Awakened Zoan
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_7" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../utilities/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Utilities
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_7" id="__nav_14_7_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_7">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Utilities
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/targeting/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Targeting
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/protection/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Protected areas
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/effects/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Effects
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/effect-owners/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Effect owners
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/sight-and-fog/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Short sight and fog
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/haki-cost/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Haki techniques
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/attribute-bonuses/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Attribute bonuses
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/motion/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Pulls
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/late-rushes/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Sweeps and late steps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/tick-queue/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Deferred work
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/mixin-report/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Mixins and new versions of the base mod
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_7_13" >
-        
-          
-          <label class="md-nav__link" for="__nav_14_7_13" id="__nav_14_7_13_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Other helpers
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_14_7_13_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_7_13">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Other helpers
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/other-helpers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Other helpers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/ability-helpers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    For abilities
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/bodies-and-places/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Bodies, seats and places
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/ammo-stores-and-markers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Ammo, stores and markers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../utilities/rays-and-heavy-work/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Long rays and heavy work
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_8" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../animations/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Animations
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_8" id="__nav_14_8_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_8">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Animations
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
               
             
               
@@ -17454,6 +16109,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../animations/first-person-limbs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First-person limbs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../animations/hands-and-armour/" class="md-nav__link">
         
   
@@ -17482,14 +16165,210 @@
   
   
     <li class="md-nav__item">
-      <a href="../animations/first-person-limbs/" class="md-nav__link">
+      <a href="../utilities/particles/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    First-person limbs
+    Shared particles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/zone-effects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zone effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/drawn-fire/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Drawn fire
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/drawn-ground/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Drawn ground
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/lines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/body-pieces/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A body in pieces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/bare-skin-matter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A matter on the bare skin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/screens/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Screens
   
 
     
@@ -17521,7 +16400,11 @@
     
       
         
-          
+      
+        
+      
+        
+      
         
       
         
@@ -17576,12 +16459,47 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_6" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../entities/" class="md-nav__link ">
+          <label class="md-nav__link" for="__nav_14_6" id="__nav_14_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creatures and NPCs
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Creatures and NPCs
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
               
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entities/" class="md-nav__link">
+        
   
   
   <span class="md-ellipsis">
@@ -17595,26 +16513,10 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_9" id="__nav_14_9_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Entities
+      </a>
+    </li>
   
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
               
             
               
@@ -17660,118 +16562,6 @@
     
   
     Tornadoes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../entities/creatures/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Catchable creatures
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../entities/writing-a-creature/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Writing a catchable creature
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../entities/traps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Traps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../entities/decoys/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Decoys
   
 
     
@@ -17876,6 +16666,202 @@
   
   
     <li class="md-nav__item">
+      <a href="../entities/decoys/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decoys
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ability-base-classes/squads/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Squads
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entities/creatures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Catchable creatures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entities/writing-a-creature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Writing a catchable creature
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entities/traps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Traps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entities/beasts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shared beasts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entities/dragon-thirteen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dragon Number Thirteen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../entities/npc-looks/" class="md-nav__link">
         
   
@@ -17912,6 +16898,34 @@
     
   
     NPC clothes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entities/npc-names/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NPC names
   
 
     
@@ -18044,14 +17058,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../entities/npc-names/" class="md-nav__link">
+      <a href="../utilities/npc-fruits/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    NPC names
+    Devil Fruits on NPCs
   
 
     
@@ -18072,42 +17086,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../entities/dragon-thirteen/" class="md-nav__link">
+      <a href="../utilities/spawn-posts/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Dragon Number Thirteen
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../entities/beasts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Shared beasts
+    Spawn posts
   
 
     
@@ -18139,7 +17125,23 @@
     
       
         
-          
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
         
       
         
@@ -18174,18 +17176,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_10" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_7" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../professions/" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_14_7" id="__nav_14_7_label" tabindex="">
+            
   
   
   <span class="md-ellipsis">
     
   
-    Professions
+    Players and races
   
 
     
@@ -18193,27 +17194,19 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_10" id="__nav_14_10_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_10">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_7">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Professions
+    Players and races
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
             
               
                 
@@ -18222,14 +17215,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../professions/levels-and-xp/" class="md-nav__link">
+      <a href="../utilities/races/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Levels and XP
+    Races
   
 
     
@@ -18250,14 +17243,322 @@
   
   
     <li class="md-nav__item">
-      <a href="../professions/screen-perks-and-boosts/" class="md-nav__link">
+      <a href="../size/race-size/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Screen, perks and boosts
+    Race size and slider
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/races-by-datapack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Races by data pack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/traits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grafted traits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/character-creator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Character creator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/taught-arts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taught arts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/doriki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Doriki and Cola
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/currency/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Currency
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/titles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Titles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../core-concepts/civilian-faction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The civilian faction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/prisons/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prisons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../professions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Professions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../professions/levels-and-xp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Levels and XP
   
 
     
@@ -18306,14 +17607,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../professions/command-and-saves/" class="md-nav__link">
+      <a href="../professions/screen-perks-and-boosts/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Command and saved data
+    Screen, perks and boosts
   
 
     
@@ -18342,34 +17643,6 @@
     
   
     Workstations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../professions/advancements/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Advancements
   
 
     
@@ -18457,7 +17730,11 @@
     
       
         
-          
+      
+        
+      
+        
+      
         
       
         
@@ -18498,18 +17775,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_11" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_8" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../worldgen/" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_14_8" id="__nav_14_8_label" tabindex="">
+            
   
   
   <span class="md-ellipsis">
     
   
-    The world
+    World
   
 
     
@@ -18517,26 +17793,46 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_11" id="__nav_14_11_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_11_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_11">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_8">
             <span class="md-nav__icon md-icon"></span>
             
   
-    The world
+    World
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../worldgen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Worldgen and dimensions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -18602,14 +17898,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/blade-trees/" class="md-nav__link">
+      <a href="../utilities/blocks/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Blade trees
+    Blocks
   
 
     
@@ -18630,14 +17926,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/overworld-lookup/" class="md-nav__link">
+      <a href="../utilities/protection/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Asking the overworld
+    Protected areas
   
 
     
@@ -18666,6 +17962,34 @@
     
   
     Dimension travel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/overworld-lookup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asking the overworld
   
 
     
@@ -18742,14 +18066,70 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/spawn-posts/" class="md-nav__link">
+      <a href="../utilities/bodies-and-places/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Spawn posts
+    Bodies, seats and places
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/getting-out/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Does a body get out?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../loot-injection/chests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chests
   
 
     
@@ -18825,114 +18205,15 @@
   
   
   
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_11_12" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../loot-injection/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Loot injection
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_11_12" id="__nav_14_11_12_label" tabindex="0">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_14_11_12_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_11_12">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Loot injection
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-              
-                
-  
-  
-  
-  
     <li class="md-nav__item">
-      <a href="../loot-injection/devil-fruit-boxes/" class="md-nav__link">
+      <a href="../utilities/blade-trees/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Devil Fruit boxes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../loot-injection/chests/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Chests
+    Blade trees
   
 
     
@@ -18954,14 +18235,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
               
                 
   
@@ -18970,6 +18243,14 @@
   
     
     
+      
+        
+      
+        
+      
+        
+      
+        
       
         
       
@@ -19011,17 +18292,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_12" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_9" >
         
           
-          <label class="md-nav__link" for="__nav_14_12" id="__nav_14_12_label" tabindex="">
+          <label class="md-nav__link" for="__nav_14_9" id="__nav_14_9_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Blocks, visuals and screens
+    Reference
   
 
     
@@ -19032,12 +18313,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_12_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_12">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_9">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Blocks, visuals and screens
+    Reference
   
 
           </label>
@@ -19050,14 +18331,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/blocks/" class="md-nav__link">
+      <a href="../classes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Blocks
+    Every class
   
 
     
@@ -19078,14 +18359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/drawn-ground/" class="md-nav__link">
+      <a href="../core-concepts/registry/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Drawn ground
+    The registry
   
 
     
@@ -19106,14 +18387,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/lines/" class="md-nav__link">
+      <a href="../core-concepts/library-registrations/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Lines
+    What the library registers
   
 
     
@@ -19134,14 +18415,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/particles/" class="md-nav__link">
+      <a href="../professions/command-and-saves/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Shared particles
+    Command and saved data
   
 
     
@@ -19162,14 +18443,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/zone-effects/" class="md-nav__link">
+      <a href="../professions/advancements/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Zone effects
+    Advancements
   
 
     
@@ -19190,14 +18471,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/drawn-fire/" class="md-nav__link">
+      <a href="../size/body/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Drawn fire
+    What SIZE does to a body
   
 
     
@@ -19218,14 +18499,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/form-tints/" class="md-nav__link">
+      <a href="../size/big-bodies/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Form tints
+    Bodies taller than a man
   
 
     
@@ -19246,14 +18527,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/bare-skin-matter/" class="md-nav__link">
+      <a href="../size/melee/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A matter on the bare skin
+    Melee
   
 
     
@@ -19274,14 +18555,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/body-pieces/" class="md-nav__link">
+      <a href="../size/settings-and-tests/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A body in pieces
+    Settings and tests
   
 
     
@@ -19302,14 +18583,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/logia-dodge/" class="md-nav__link">
+      <a href="../size/written-sizes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A blow going through a Logia
+    Hits and sizes written by hand
   
 
     
@@ -19330,14 +18611,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/tooltips/" class="md-nav__link">
+      <a href="../size/ability-context/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Tooltips
+    The ability context
   
 
     
@@ -19358,14 +18639,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../utilities/screens/" class="md-nav__link">
+      <a href="../utilities/test-players/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Screens
+    Test players
   
 
     
@@ -19379,9 +18660,29 @@
 
               
             
-          </ul>
-        </nav>
-      
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/rays-and-heavy-work/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Long rays and heavy work
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -19402,6 +18703,34 @@
     
   
     Fixes to the base mod
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../utilities/mixin-report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mixins and new versions of the base mod
   
 
     
@@ -19449,6 +18778,14 @@
     </li>
   
 
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
   </ul>
 </nav>
@@ -19477,71 +18814,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#developing-an-addon-alongside-the-library" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Developing an addon alongside the library
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#two-consumption-modes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Two consumption modes
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#building-akumalib-from-source" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Building AkumaLib from source
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Building AkumaLib from source">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#the-jar-trap" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The jar trap
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#mixins" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Mixins
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#versioning" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Versioning
+        Ask for the lowest version you need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#running-some-of-an-addons-game-tests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Run some of your game tests
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#developing-an-addon-alongside-the-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Have the code beside yours
       
     </span>
   </a>
@@ -19552,7 +18850,18 @@
   <a href="#known-mixin-incompatibilities" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Known mixin incompatibilities
+        Mods that may clash
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -19642,168 +18951,55 @@
 
 
 
-<h1 id="development">Development<a class="headerlink" href="#development" title="Permanent link">&para;</a></h1>
-<p>This page covers working on an addon and on AkumaLib at the same time, and building a release that actually works once installed.</p>
-<h2 id="developing-an-addon-alongside-the-library">Developing an addon alongside the library<a class="headerlink" href="#developing-an-addon-alongside-the-library" title="Permanent link">&para;</a></h2>
-<p>The intended layout is two checkouts side by side:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>MineMineNoMi/
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>├── AkumaLib/     &lt;- the library
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>└── YourAddon/    &lt;- your addon
-</code></pre></div>
-<p>Your addon's <code>settings.gradle</code> includes the library build directly:</p>
-<div class="highlight"><span class="filename">YourAddon/settings.gradle</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">if</span><span class="w"> </span><span class="o">(!</span><span class="n">gradle</span><span class="o">.</span><span class="na">startParameter</span><span class="o">.</span><span class="na">projectProperties</span><span class="o">.</span><span class="na">containsKey</span><span class="o">(</span><span class="s1">'akumalibFromMaven'</span><span class="o">))</span><span class="w"> </span><span class="o">{</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="n">includeBuild</span><span class="o">(</span><span class="s1">'../AkumaLib'</span><span class="o">)</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="o">}</span>
-</code></pre></div>
-<p>With that, <code>implementation "com.inovactio:akumalib:${akumalib_version}"</code> resolves to the sibling checkout rather than to a published jar. Editing the library and rebuilding your addon needs no publish step in between.</p>
+<h1 id="work-beside-the-library">Work beside the library<a class="headerlink" href="#work-beside-the-library" title="Permanent link">&para;</a></h1>
+<p>For an addon that already runs: which AkumaLib to ask for, how to run a few game tests, and which mods may clash.</p>
+<h2 id="versioning">Ask for the lowest version you need<a class="headerlink" href="#versioning" title="Permanent link">&para;</a></h2>
+<p>In your mod file, name the lowest AkumaLib you need and leave the end open: <code>[7.4.0,)</code> on 1.21.1, <code>[7.1.0,)</code> on 1.20.1.</p>
+<p>A range that stops at the next number (<code>[7.4.0,8)</code>) forces you to publish again at each big AkumaLib release, and stops your players until you do.</p>
+<p>What an addon uses changes only at a <strong>major</strong> version (7 to 8). What is about to go is marked <code>@Deprecated</code> first.</p>
 <div class="admonition warning">
-<p class="admonition-title">The module name must match</p>
-<p>The library pins <code>rootProject.name</code> to <code>akumalib</code>. If a checkout ends up with a different module name, the substitution silently fails to match and Gradle falls through to a published artifact that may not exist.</p>
+<p class="admonition-title">The server and every player need the same AkumaLib</p>
+<p>A new version may change what the game sends over the network. Tell your players to update everywhere at once.</p>
 </div>
-<h2 id="two-consumption-modes">Two consumption modes<a class="headerlink" href="#two-consumption-modes" title="Permanent link">&para;</a></h2>
-<p>The two ways of consuming the library need different treatment, so the switch is an explicit flag rather than something inferred.</p>
-<table>
-<thead>
-<tr>
-<th>Mode</th>
-<th>Command</th>
-<th>What your addon compiles against</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Development (default)</td>
-<td><code>gradlew build</code></td>
-<td>the library's <strong>mapped</strong> jar, through <code>includeBuild</code></td>
-</tr>
-<tr>
-<td>Control build</td>
-<td><code>gradlew build -PakumalibFromMaven</code></td>
-<td>the <strong>reobfuscated</strong> published jar, through <code>fg.deobf</code></td>
-</tr>
-</tbody>
-</table>
-<div class="highlight"><span class="filename">YourAddon/build.gradle</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">dependencies</span><span class="w"> </span><span class="o">{</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="o">(</span><span class="n">project</span><span class="o">.</span><span class="na">hasProperty</span><span class="o">(</span><span class="s1">'akumalibFromMaven'</span><span class="o">))</span><span class="w"> </span><span class="o">{</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">        </span><span class="n">implementation</span><span class="w"> </span><span class="n">fg</span><span class="o">.</span><span class="na">deobf</span><span class="o">(</span><span class="s2">"com.inovactio:akumalib:${akumalib_version}"</span><span class="o">)</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="o">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="o">{</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">        </span><span class="n">implementation</span><span class="w"> </span><span class="s2">"com.inovactio:akumalib:${akumalib_version}"</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="o">}</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="o">}</span>
+<h2 id="running-some-of-an-addons-game-tests">Run some of your game tests<a class="headerlink" href="#running-some-of-an-addons-game-tests" title="Permanent link">&para;</a></h2>
+<p><em>On 1.21.1 only.</em> AkumaLib picks and times the game tests of every mod beside it. In <code>build.gradle</code>, on your <code>gameTestServer</code> run:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">systemProperty</span><span class="w"> </span><span class="s1">'akumalib.tests'</span><span class="o">,</span><span class="w"> </span><span class="o">(</span><span class="n">project</span><span class="o">.</span><span class="na">findProperty</span><span class="o">(</span><span class="s1">'tests'</span><span class="o">)</span><span class="w"> </span><span class="o">?:</span><span class="w"> </span><span class="s1">''</span><span class="o">).</span><span class="na">toString</span><span class="o">()</span>
 </code></pre></div>
+<p>Then name the tests you want:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>./gradlew<span class="w"> </span>runGameTestServer<span class="w"> </span>-Ptests<span class="o">=</span>MyGameTests,MyGameTests#oneTest,frost*
+</code></pre></div>
+<ul>
+<li>A class, a <code>Class#method</code>, or the name of a test or a batch. <code>*</code> stands for anything.</li>
+<li>Without <code>-Ptests</code>, every test runs. A name that matches nothing stops the server.</li>
+<li>Each test writes its own time in the log: <code>[test-timing] &lt;test&gt; &lt;ms&gt; ms</code>.</li>
+</ul>
+<p>For players in your tests: <a href="../utilities/test-players/">Test players</a>.</p>
+<h2 id="developing-an-addon-alongside-the-library">Have the code beside yours<a class="headerlink" href="#developing-an-addon-alongside-the-library" title="Permanent link">&para;</a></h2>
+<p><em>Only for those who have AkumaLib's sources, which are not public yet.</em> Put the two folders side by side, and let your addon build the library itself:</p>
+<div class="highlight"><span class="filename">YourAddon/settings.gradle</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="k">if</span><span class="w"> </span><span class="o">(!</span><span class="n">gradle</span><span class="o">.</span><span class="na">startParameter</span><span class="o">.</span><span class="na">projectProperties</span><span class="o">.</span><span class="na">containsKey</span><span class="o">(</span><span class="s1">'akumalibFromMaven'</span><span class="o">))</span><span class="w"> </span><span class="o">{</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="n">includeBuild</span><span class="o">(</span><span class="s1">'../AkumaLib'</span><span class="o">)</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="o">}</span>
+</code></pre></div>
+<p><code>implementation "com.inovactio:akumalib:&lt;version&gt;"</code> then points to that folder: change the library, build your addon, and that is all.</p>
 <div class="admonition danger">
-<p class="admonition-title">Run the control build before any release</p>
-<p>The composite build puts the library's classes on the classpath directly, which <strong>completely hides a resource missing from the packaged jar</strong>: the lang file, a texture, <code>mods.toml</code> itself. The control build is the only build that catches it.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nb">cd</span><span class="w"> </span>AkumaLib<span class="w">  </span><span class="o">&amp;&amp;</span><span class="w"> </span>gradlew<span class="w"> </span>publishToMavenLocal
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nb">cd</span><span class="w"> </span>YourAddon<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>gradlew<span class="w"> </span>build<span class="w"> </span>-PakumalibFromMaven
-</code></pre></div>
+<p class="admonition-title">Build once against the published jar before a release</p>
+<p>With the folder beside yours, a file missing from the jar (a texture, a lang file) does not show. Publish the library on your computer (<code>gradlew publishToMavenLocal</code>), then build your addon once with <code>-PakumalibFromMaven</code>.</p>
 </div>
-<h2 id="building-akumalib-from-source">Building AkumaLib from source<a class="headerlink" href="#building-akumalib-from-source" title="Permanent link">&para;</a></h2>
-<div class="admonition note">
-<p class="admonition-title">The source repository is not public yet</p>
-<p>These steps assume a checkout of the AkumaLib sources.</p>
-</div>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nb">cd</span><span class="w"> </span>AkumaLib
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>./gradlew<span class="w"> </span>genIntellijRuns<span class="w">   </span><span class="c1"># IntelliJ IDEA run configurations</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>./gradlew<span class="w"> </span>build
-</code></pre></div>
-<h3 id="the-jar-trap">The jar trap<a class="headerlink" href="#the-jar-trap" title="Permanent link">&para;</a></h3>
-<div class="admonition danger">
-<p class="admonition-title"><code>gradlew build</code> produces a jar for development only</p>
-<p>Reobfuscation is deferred to publishing, so <code>build</code> leaves a jar in Minecraft's <strong>mapped</strong> names. Installed in a real game, that jar loads and then fails on its first Minecraft call.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>./gradlew<span class="w"> </span>releaseJar<span class="w">   </span><span class="c1"># build/release/ holds the reobfuscated jar, and nothing else</span>
-</code></pre></div>
-</div>
-<p>The deferral exists for the composite build. Reobfuscating the <code>jar</code> task in place would hand your addon SRG names (<code>addAdditionalSaveData</code> becomes <code>m_7380_</code>), and every subclass of a library type would fail to compile with an error that names your class and says nothing about mappings:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>MyTornadoEntity is not abstract and does not override abstract method
-<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>addAdditionalSaveData(CompoundTag) in Entity
-</code></pre></div>
-<p>The dangerous half is that <code>build/libs</code> holds whichever shape the last task left behind: mapped after <code>build</code>, reobfuscated after <code>publish</code>. Same file name, same size. That is why <code>releaseJar</code> copies the release artifact to its own <code>build/release</code> directory.</p>
-<h2 id="mixins">Mixins<a class="headerlink" href="#mixins" title="Permanent link">&para;</a></h2>
-<p>The library ships its own mixin configuration, <code>mixins.akumalib.json</code>:</p>
-<table>
-<thead>
-<tr>
-<th>Mixin</th>
-<th>Target</th>
-<th>Why it exists</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>AbilityHelperMixin</code></td>
-<td><code>AbilityHelper.emergencyStopAbility</code> (HEAD)</td>
-<td>interrupts a running charge through <code>AkumaCharges.interrupt</code>, so a forced stop takes back what the charge started. See <a href="../core-concepts/charges/#a-charge-stopped-from-outside">Charges</a></td>
-</tr>
-<tr>
-<td><code>EntitySizeMixin</code></td>
-<td><code>Entity.getDimensions</code></td>
-<td>applies the <code>SIZE</code> attribute, which is inert without it</td>
-</tr>
-<tr>
-<td><code>client.HumanoidArmorLayerMixin</code></td>
-<td><code>HumanoidArmorLayer.renderArmorPiece</code></td>
-<td>lets an animation hide the wearer's armour</td>
-</tr>
-<tr>
-<td><code>client.MinecraftRenderBuffersMixin</code></td>
-<td><code>Minecraft.renderBuffers</code> (the value returned)</td>
-<td>gives the buffers the level is being drawn with. Iris lends the level renderer its own for its shadow pass, and a model that takes a second buffer from <code>Minecraft.renderBuffers()</code> (the player's skin, a Haki coat, wings) was drawn a second time in the sky. Without a shadow pass it is the game's one object, so a model may use it as before</td>
-</tr>
-</tbody>
-</table>
-<div class="admonition note">
-<p class="admonition-title">A library mixin runs in every game that installs the library</p>
-<p>An injection into a hot path is paid by every addon, including those that never use the feature. That cost is weighed before any mixin is added.</p>
-</div>
-<h2 id="versioning">Versioning<a class="headerlink" href="#versioning" title="Permanent link">&para;</a></h2>
-<p><strong>Publishing freezes the API.</strong> A breaking change to the shared surface is a <strong>major</strong> version bump and forces a synchronised release of the library and its addons. In your <code>mods.toml</code>, give AkumaLib a version range that names the lowest version you need and leaves the top open, so a player can run any newer AkumaLib. A range that stops at the next major (<code>[4.0.0,5)</code>) refuses it and forces a new release of your addon:</p>
-<div class="highlight"><span class="filename">META-INF/mods.toml</span><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="k">[[dependencies.yourmodid]]</span>
-<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">    </span><span class="n">modId</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"akumalib"</span>
-<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">    </span><span class="n">mandatory</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span>
-<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">    </span><span class="n">versionRange</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"[6.7.0,)"</span>
-<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="w">    </span><span class="n">ordering</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"AFTER"</span>
-<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="w">    </span><span class="n">side</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"BOTH"</span>
-</code></pre></div>
-<h2 id="known-mixin-incompatibilities">Known mixin incompatibilities<a class="headerlink" href="#known-mixin-incompatibilities" title="Permanent link">&para;</a></h2>
-<p>AkumaLib changes a few of Minecraft's most shared methods. Another mod that changes the same ones may clash with it. None of this has been tried against a modpack: it comes from reading the mixins.</p>
-<table data-cards style="--h2:&quot;Minecraft method&quot;;--h3:&quot;How&quot;;--h4:&quot;What can clash&quot;;">
-<thead>
-<tr>
-<th>AkumaLib mixin</th>
-<th>Minecraft method</th>
-<th>How</th>
-<th>What can clash</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>Vec3DistanceMixin</code></td>
-<td><code>Vec3.distanceTo</code>, <code>distanceToSqr</code> (both forms)</td>
-<td>MixinExtras <code>@ModifyReturnValue</code>: allocates nothing, chains</td>
-<td>a mod that replaces the whole method (<code>@Overwrite</code>)</td>
-</tr>
-<tr>
-<td><code>EntityDistanceMixin</code></td>
-<td><code>Entity.distanceTo</code>, <code>distanceToSqr</code> (both forms)</td>
-<td>same</td>
-<td>same</td>
-</tr>
-<tr>
-<td><code>EntityPushSizeMixin</code></td>
-<td>the two <code>push(DDD)</code> calls in <code>Entity.push(Entity)</code>, by <code>ordinal</code></td>
-<td><code>@WrapOperation</code>, chains</td>
-<td>same</td>
-</tr>
-<tr>
-<td><code>LivingEntityKnockbackSizeMixin</code></td>
-<td>the <code>setDeltaMovement</code> call in <code>LivingEntity.knockback</code></td>
-<td><code>@WrapOperation</code>, chains</td>
-<td>same</td>
-</tr>
-</tbody>
-</table>
-<p>The mixin config sets <code>defaultRequire = 1</code>, so an injection that finds nothing to work on stops the game at startup instead of doing nothing. Physics and combat mods are the likely ones. If a modpack meets one of these, the crash report names the mixin, and the fix is to move that mixin to MixinExtras' <code>@WrapOperation</code>, which chains with other mods. AkumaLib carries MixinExtras (inside its jar), and has no <code>@Redirect</code>, <code>@ModifyConstant</code> or <code>@Overwrite</code> left on Minecraft classes (<code>VanillaInjectorsGameTests</code> keeps it so).</p>
+<details class="note">
+<summary>Two traps on 1.20.1</summary>
+<ul>
+<li>The folder's project must be called <code>akumalib</code>, or Gradle looks for a published jar instead, without a word.</li>
+<li><code>gradlew build</code> makes a jar for development only: in a real game it fails at its first call. <code>gradlew releaseJar</code> makes the real one, in <code>build/release/</code>.</li>
+</ul>
+</details>
+<h2 id="known-mixin-incompatibilities">Mods that may clash<a class="headerlink" href="#known-mixin-incompatibilities" title="Permanent link">&para;</a></h2>
+<p>AkumaLib changes a few methods of Minecraft that other mods may change too: the distance between two points (<code>Vec3.distanceTo</code>), the distance between two bodies (<code>Entity.distanceTo</code>), bodies pushing each other (<code>Entity.push</code>), and knockback (<code>LivingEntity.knockback</code>). It does it in a way that lets other mods in. A mod that <strong>replaces</strong> one of them whole may still clash: think of physics and combat mods. The crash report then names the mixin.</p>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../utilities/mixin-report/">Mixins and new versions of the base mod</a>: what happens when Mine Mine no Mi moves on</li>
+<li><a href="../changelog/">Changelog</a></li>
+</ul>
+<script type="application/json" id="akl-moved">{"building-akumalib-from-source": "#developing-an-addon-alongside-the-library", "two-consumption-modes": "#developing-an-addon-alongside-the-library", "the-jar-trap": "#developing-an-addon-alongside-the-library", "mixins": "../utilities/mixin-report/#"}</script>
 
 
 
@@ -19824,6 +19020,8 @@
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
@@ -19842,7 +19040,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../getting-started/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Getting started">
+          <a href="../core-concepts/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Rules to know first">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -19852,20 +19050,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Getting started
+                Rules to know first
               </div>
             </div>
           </a>
         
         
           
-          <a href="../core-concepts/" class="md-footer__link md-footer__link--next" aria-label="Next: Core concepts">
+          <a href="../core-concepts/damage/" class="md-footer__link md-footer__link--next" aria-label="Next: Damage">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Core concepts
+                Damage
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -19907,7 +19105,7 @@
   
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
   <script>
     (function () {
@@ -19921,6 +19119,7 @@
       }
       XMLHttpRequest.prototype.open = function (method, url) {
         this.searchData = /search_index\.json$/.test(url);
+        if (this.searchData) arguments[1] = String(url).replace("search_index.json", "akumalib_index.json");
         return open.apply(this, arguments);
       };
       XMLHttpRequest.prototype.send = function () {
@@ -19932,6 +19131,7 @@
   </script>
 
     
+  
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../assets/javascripts/sortable.js"></script>
@@ -19949,5 +19149,7 @@
         <script src="../../assets/javascripts/changelog.js"></script>
       
     
+  <script src="../../assets/javascripts/akumalib.js"></script>
+
   </body>
 </html>

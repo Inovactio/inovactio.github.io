@@ -6,17 +6,17 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Since #969. Eight techniques of a held weapon, real abilities a player can be given and an NPC can use through its goal. AkumaLib gives them to no one: an addon unlocks them for a player, or arms its…">
+        <meta name="description" content="Eight ready-made techniques with a baton or a spear, for your NPCs and your players, and a check that a weapon is in hand.">
       
       
       
         <link rel="canonical" href="https://inovactio.github.io/akumalib/ability-base-classes/weapon-techniques/">
       
       
-        <link rel="prev" href="../underground/">
+        <link rel="prev" href="../items-and-blocks/">
       
       
-        <link rel="next" href="../grabs/">
+        <link rel="next" href="../../core-concepts/held-inputs/">
       
       
         
@@ -27,10 +27,11 @@
     
     
       
-        <title>Baton and spear techniques - Inovactio's Minecraft Mods</title>
+        <title>Weapon techniques - Inovactio's Minecraft Mods</title>
       
     
     
+  
       <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
@@ -40,6 +41,8 @@
 
 
     
+  <link rel="stylesheet" href="../../../assets/stylesheets/akumalib.css">
+
     
       
     
@@ -72,13 +75,13 @@
     
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
-    <meta property="og:title" content="Baton and spear techniques · AkumaLib">
-    <meta property="og:description" content="Since #969. Eight techniques of a held weapon, real abilities a player can be given and an NPC can use through its goal. AkumaLib gives them to no one: an addon unlocks them for a player, or arms its…">
+    <meta property="og:title" content="Weapon techniques · AkumaLib">
+    <meta property="og:description" content="Eight ready-made techniques with a baton or a spear, for your NPCs and your players, and a check that a weapon is in hand.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/ability-base-classes/weapon-techniques/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Baton and spear techniques · AkumaLib">
-    <meta name="twitter:description" content="Since #969. Eight techniques of a held weapon, real abilities a player can be given and an NPC can use through its goal. AkumaLib gives them to no one: an addon unlocks them for a player, or arms its…">
+    <meta name="twitter:title" content="Weapon techniques · AkumaLib">
+    <meta name="twitter:description" content="Eight ready-made techniques with a baton or a spear, for your NPCs and your players, and a check that a weapon is in hand.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -101,7 +104,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#baton-and-spear-techniques" class="md-skip">
+        <a href="#weapon-techniques" class="md-skip">
           Skip to content
         </a>
       
@@ -137,7 +140,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Baton and spear techniques
+              Weapon techniques
             
           </span>
         </div>
@@ -286,6 +289,8 @@
 
   
   
+    
+  
 
 
 <nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
@@ -294,24 +299,9 @@
     <ul class="md-tabs__list">
       
         
-          
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../../.." class="md-tabs__link">
-        
-  
-  
-    
-  
-  Home
-
-      </a>
-    </li>
-  
-
+        <li class="md-tabs__item mod-tab">
+          <a href="../../" class="md-tabs__link"><img alt="" loading="lazy" src="../../../assets/icons/menu/akumalib.png">AkumaLib</a>
+        </li>
         
           
   
@@ -321,54 +311,13 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../first-steps/install/" class="md-tabs__link">
+        <a href="../../getting-started/" class="md-tabs__link">
           
   
   
     
   
-  First steps
-
-        </a>
-      </li>
-    
-  
-
-        
-          
-  
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../../../whats-new/" class="md-tabs__link">
-        
-  
-  
-    
-  
-  What's new
-
-      </a>
-    </li>
-  
-
-        
-          
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../../moving-to-1.21.1/" class="md-tabs__link">
-          
-  
-  
-    
-  
-  Help
+  Start
 
         </a>
       </li>
@@ -386,13 +335,145 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../../" class="md-tabs__link">
+        <a href="../../core-concepts/damage/" class="md-tabs__link">
           
   
   
     
   
-  AkumaLib
+  Abilities
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../loot-injection/devil-fruit-boxes/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Fruits and forms
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../animations/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Look and animation
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../entities/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Creatures and NPCs
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../utilities/races/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Players and races
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../worldgen/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  World
+
+        </a>
+      </li>
+    
+  
+
+        
+          
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../classes/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Reference
 
         </a>
       </li>
@@ -14238,16 +14319,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -14318,6 +14389,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -14380,7 +14455,63 @@
   <span class="md-ellipsis">
     
   
-    Getting started
+    Your first technique
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../i-want-to/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    I want to…
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../core-concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rules to know first
   
 
     
@@ -14408,7 +14539,795 @@
   <span class="md-ellipsis">
     
   
-    Development
+    Work beside the library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_14_3" id="__nav_14_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Abilities
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_14_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Abilities
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../core-concepts/damage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Damage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/targeting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Find a target
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/sides/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Friends, enemies, owners
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../core-concepts/charges/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Casts and charges
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../spreading-blocks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zones that change the ground
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../terrain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Waves, blasts, floods, walls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../movement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashes, stomps, flights
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dives-and-gusts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dives, leaps and gusts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../underground/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Under the ground
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../grabs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hold and carry a body
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/motion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pull, push and swallow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../passives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Passives
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../items-and-blocks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Items and blocks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weapon techniques
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weapon techniques
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#arming-an-npc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arm an NPC
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The techniques
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#any-other-weapon-in-hand" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        An ability that needs a weapon
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../core-concepts/held-inputs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keys, double jumps, springs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/effects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Effects on a body
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/haki-cost/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Haki and secret techniques
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../size/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Follow the user's size
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/tooltips/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tooltips
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/ability-helpers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Small helpers
   
 
     
@@ -14440,7 +15359,11 @@
     
       
         
-          
+      
+        
+      
+        
+      
         
       
         
@@ -14483,18 +15406,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_4" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../../core-concepts/" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_14_4" id="__nav_14_4_label" tabindex="">
+            
   
   
   <span class="md-ellipsis">
     
   
-    Core concepts
+    Fruits and forms
   
 
     
@@ -14502,43 +15424,35 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_3" id="__nav_14_3_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Core concepts
+    Fruits and forms
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
               
-            
-              
                 
   
   
   
   
     <li class="md-nav__item">
-      <a href="../../core-concepts/registry/" class="md-nav__link">
+      <a href="../../loot-injection/devil-fruit-boxes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    The registry
+    Devil Fruit boxes
   
 
     
@@ -14559,14 +15473,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../core-concepts/damage/" class="md-nav__link">
+      <a href="../../loot-injection/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Damage
+    Loot injection
   
 
     
@@ -14587,14 +15501,70 @@
   
   
     <li class="md-nav__item">
-      <a href="../../core-concepts/library-registrations/" class="md-nav__link">
+      <a href="../../utilities/devil-fruits/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    What the library registers
+    Devil Fruits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/replaced-fruits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Replaced fruits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/second-fruits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Second fruits
   
 
     
@@ -14671,14 +15641,70 @@
   
   
     <li class="md-nav__item">
-      <a href="../../core-concepts/charges/" class="md-nav__link">
+      <a href="../../size/forms/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Charges
+    Forms that grow their user
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/morph-transitions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Form transformations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../giants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Giants of matter
   
 
     
@@ -14727,14 +15753,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../core-concepts/secret-abilities/" class="md-nav__link">
+      <a href="../awakened-zoan/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Secret abilities
+    Awakened Zoan
   
 
     
@@ -14755,14 +15781,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../core-concepts/held-inputs/" class="md-nav__link">
+      <a href="../logia-terrain/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Held inputs
+    Logia terrain
   
 
     
@@ -14783,14 +15809,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../core-concepts/double-jumps/" class="md-nav__link">
+      <a href="../../utilities/logia-dodge/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Double jumps
+    A blow going through a Logia
   
 
     
@@ -14811,14 +15837,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../core-concepts/springs/" class="md-nav__link">
+      <a href="../../utilities/smiles/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Springs
+    SMILEs
   
 
     
@@ -14839,14 +15865,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../core-concepts/civilian-faction/" class="md-nav__link">
+      <a href="../../utilities/form-tints/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    The civilian faction
+    Form tints
   
 
     
@@ -14876,428 +15902,6 @@
   
     
     
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_4" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../../size/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Size system
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_4" id="__nav_14_4_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Size system
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/reading-size/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reading a size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/body/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    What SIZE does to a body
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/big-bodies/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Bodies taller than a man
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/race-size/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Race size and slider
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/forms/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Forms that grow their user
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/melee/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Melee
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/abilities/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Abilities that follow the size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/written-sizes/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hits and sizes written by hand
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/ability-context/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    The ability context
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/settings-and-tests/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Settings and tests
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/size-defects/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Size defects register
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -15353,7 +15957,7 @@
   <span class="md-ellipsis">
     
   
-    Players and races
+    Look and animation
   
 
     
@@ -15369,7 +15973,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Players and races
+    Look and animation
   
 
           </label>
@@ -15382,14 +15986,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/races/" class="md-nav__link">
+      <a href="../../animations/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Races
+    Playing animations
   
 
     
@@ -15401,1905 +16005,6 @@
     </li>
   
 
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/traits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Grafted traits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/character-creator/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Character creator
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/titles/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Titles
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/doriki/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Doriki and Cola
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/currency/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Currency
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/devil-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Devil Fruits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/npc-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Devil Fruits on NPCs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/smiles/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    SMILEs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/second-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Second fruits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/replaced-fruits/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Replaced fruits
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/taught-arts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Taught arts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/morph-transitions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Form transformations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/races-by-datapack/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Races by data pack
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/prisons/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prisons
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/swallowed-bodies/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Swallowed bodies
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/suction/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Suction
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/hold-budget/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hold budget
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/pins/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Pinned bodies
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/getting-out/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Does a body get out?
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/test-players/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Test players
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_6" checked>
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Ability base classes
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_6" id="__nav_14_6_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_14_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Ability base classes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../zones/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Zones
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../spreading-blocks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Spreading blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../terrain/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Terrain
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../logia-terrain/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Logia terrain
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../passives/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Passives
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../movement/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Movement
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../underground/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Under the ground
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Baton and spear techniques
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Baton and spear techniques
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#arming-an-npc" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Arming an NPC
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#any-other-weapon-in-hand" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Any other weapon in hand
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../grabs/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Grabs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../carries/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Carries
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../squads/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Squads
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../waves/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Waves
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../dives-and-gusts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Dives and gusts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../items-and-blocks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Items and blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../giants/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Giants of matter
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../awakened-zoan/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Awakened Zoan
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_7" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../../utilities/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Utilities
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_7" id="__nav_14_7_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_7">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Utilities
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/targeting/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Targeting
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/protection/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Protected areas
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/effects/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Effects
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/effect-owners/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Effect owners
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/sight-and-fog/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Short sight and fog
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/haki-cost/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Haki techniques
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/attribute-bonuses/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Attribute bonuses
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/motion/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Pulls
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/late-rushes/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Sweeps and late steps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/tick-queue/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Deferred work
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/mixin-report/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Mixins and new versions of the base mod
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_7_13" >
-        
-          
-          <label class="md-nav__link" for="__nav_14_7_13" id="__nav_14_7_13_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Other helpers
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_14_7_13_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_7_13">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Other helpers
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/other-helpers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Other helpers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/ability-helpers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    For abilities
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/bodies-and-places/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Bodies, seats and places
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/ammo-stores-and-markers/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Ammo, stores and markers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/rays-and-heavy-work/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Long rays and heavy work
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_8" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../../animations/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Animations
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_8" id="__nav_14_8_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_8">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Animations
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
               
             
               
@@ -17393,6 +16098,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../animations/first-person-limbs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First-person limbs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../animations/hands-and-armour/" class="md-nav__link">
         
   
@@ -17421,14 +16154,210 @@
   
   
     <li class="md-nav__item">
-      <a href="../../animations/first-person-limbs/" class="md-nav__link">
+      <a href="../../utilities/particles/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    First-person limbs
+    Shared particles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/zone-effects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zone effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/drawn-fire/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Drawn fire
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/drawn-ground/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Drawn ground
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/lines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/body-pieces/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A body in pieces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/bare-skin-matter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A matter on the bare skin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/screens/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Screens
   
 
     
@@ -17460,7 +16389,11 @@
     
       
         
-          
+      
+        
+      
+        
+      
         
       
         
@@ -17515,12 +16448,47 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_6" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../../entities/" class="md-nav__link ">
+          <label class="md-nav__link" for="__nav_14_6" id="__nav_14_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creatures and NPCs
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Creatures and NPCs
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
               
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/" class="md-nav__link">
+        
   
   
   <span class="md-ellipsis">
@@ -17534,26 +16502,10 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_9" id="__nav_14_9_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Entities
+      </a>
+    </li>
   
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
               
             
               
@@ -17599,118 +16551,6 @@
     
   
     Tornadoes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../entities/creatures/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Catchable creatures
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../entities/writing-a-creature/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Writing a catchable creature
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../entities/traps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Traps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../entities/decoys/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Decoys
   
 
     
@@ -17815,6 +16655,202 @@
   
   
     <li class="md-nav__item">
+      <a href="../../entities/decoys/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decoys
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../squads/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Squads
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/creatures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Catchable creatures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/writing-a-creature/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Writing a catchable creature
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/traps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Traps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/beasts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shared beasts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/dragon-thirteen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dragon Number Thirteen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../entities/npc-looks/" class="md-nav__link">
         
   
@@ -17851,6 +16887,34 @@
     
   
     NPC clothes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/npc-names/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NPC names
   
 
     
@@ -17983,14 +17047,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../entities/npc-names/" class="md-nav__link">
+      <a href="../../utilities/npc-fruits/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    NPC names
+    Devil Fruits on NPCs
   
 
     
@@ -18011,42 +17075,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../entities/dragon-thirteen/" class="md-nav__link">
+      <a href="../../utilities/spawn-posts/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Dragon Number Thirteen
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../entities/beasts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Shared beasts
+    Spawn posts
   
 
     
@@ -18078,7 +17114,23 @@
     
       
         
-          
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
         
       
         
@@ -18113,18 +17165,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_10" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_7" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../../professions/" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_14_7" id="__nav_14_7_label" tabindex="">
+            
   
   
   <span class="md-ellipsis">
     
   
-    Professions
+    Players and races
   
 
     
@@ -18132,27 +17183,19 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_10" id="__nav_14_10_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_10">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_7">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Professions
+    Players and races
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
-            
-              
             
               
                 
@@ -18161,14 +17204,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../professions/levels-and-xp/" class="md-nav__link">
+      <a href="../../utilities/races/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Levels and XP
+    Races
   
 
     
@@ -18189,14 +17232,322 @@
   
   
     <li class="md-nav__item">
-      <a href="../../professions/screen-perks-and-boosts/" class="md-nav__link">
+      <a href="../../size/race-size/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Screen, perks and boosts
+    Race size and slider
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/races-by-datapack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Races by data pack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/traits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grafted traits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/character-creator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Character creator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/taught-arts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taught arts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/doriki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Doriki and Cola
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/currency/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Currency
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/titles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Titles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../core-concepts/civilian-faction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The civilian faction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/prisons/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prisons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../professions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Professions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../professions/levels-and-xp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Levels and XP
   
 
     
@@ -18245,14 +17596,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../professions/command-and-saves/" class="md-nav__link">
+      <a href="../../professions/screen-perks-and-boosts/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Command and saved data
+    Screen, perks and boosts
   
 
     
@@ -18281,34 +17632,6 @@
     
   
     Workstations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/advancements/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Advancements
   
 
     
@@ -18396,7 +17719,11 @@
     
       
         
-          
+      
+        
+      
+        
+      
         
       
         
@@ -18437,18 +17764,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_11" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_8" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../../worldgen/" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_14_8" id="__nav_14_8_label" tabindex="">
+            
   
   
   <span class="md-ellipsis">
     
   
-    The world
+    World
   
 
     
@@ -18456,26 +17782,46 @@
   
   
 
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_11" id="__nav_14_11_label" tabindex="">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_11_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_11">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_8">
             <span class="md-nav__icon md-icon"></span>
             
   
-    The world
+    World
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../worldgen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Worldgen and dimensions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -18541,14 +17887,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/blade-trees/" class="md-nav__link">
+      <a href="../../utilities/blocks/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Blade trees
+    Blocks
   
 
     
@@ -18569,14 +17915,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/overworld-lookup/" class="md-nav__link">
+      <a href="../../utilities/protection/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Asking the overworld
+    Protected areas
   
 
     
@@ -18605,6 +17951,34 @@
     
   
     Dimension travel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/overworld-lookup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asking the overworld
   
 
     
@@ -18681,14 +18055,70 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/spawn-posts/" class="md-nav__link">
+      <a href="../../utilities/bodies-and-places/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Spawn posts
+    Bodies, seats and places
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/getting-out/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Does a body get out?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../loot-injection/chests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chests
   
 
     
@@ -18764,114 +18194,15 @@
   
   
   
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_11_12" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../../loot-injection/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Loot injection
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_14_11_12" id="__nav_14_11_12_label" tabindex="0">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_14_11_12_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_11_12">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Loot injection
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-              
-                
-  
-  
-  
-  
     <li class="md-nav__item">
-      <a href="../../loot-injection/devil-fruit-boxes/" class="md-nav__link">
+      <a href="../../utilities/blade-trees/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Devil Fruit boxes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../loot-injection/chests/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Chests
+    Blade trees
   
 
     
@@ -18893,14 +18224,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
               
                 
   
@@ -18909,6 +18232,14 @@
   
     
     
+      
+        
+      
+        
+      
+        
+      
+        
       
         
       
@@ -18950,17 +18281,17 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_12" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_9" >
         
           
-          <label class="md-nav__link" for="__nav_14_12" id="__nav_14_12_label" tabindex="">
+          <label class="md-nav__link" for="__nav_14_9" id="__nav_14_9_label" tabindex="">
             
   
   
   <span class="md-ellipsis">
     
   
-    Blocks, visuals and screens
+    Reference
   
 
     
@@ -18971,12 +18302,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_12_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_14_12">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_9">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Blocks, visuals and screens
+    Reference
   
 
           </label>
@@ -18989,14 +18320,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/blocks/" class="md-nav__link">
+      <a href="../../classes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Blocks
+    Every class
   
 
     
@@ -19017,14 +18348,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/drawn-ground/" class="md-nav__link">
+      <a href="../../core-concepts/registry/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Drawn ground
+    The registry
   
 
     
@@ -19045,14 +18376,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/lines/" class="md-nav__link">
+      <a href="../../core-concepts/library-registrations/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Lines
+    What the library registers
   
 
     
@@ -19073,14 +18404,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/particles/" class="md-nav__link">
+      <a href="../../professions/command-and-saves/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Shared particles
+    Command and saved data
   
 
     
@@ -19101,14 +18432,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/zone-effects/" class="md-nav__link">
+      <a href="../../professions/advancements/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Zone effects
+    Advancements
   
 
     
@@ -19129,14 +18460,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/drawn-fire/" class="md-nav__link">
+      <a href="../../size/body/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Drawn fire
+    What SIZE does to a body
   
 
     
@@ -19157,14 +18488,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/form-tints/" class="md-nav__link">
+      <a href="../../size/big-bodies/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Form tints
+    Bodies taller than a man
   
 
     
@@ -19185,14 +18516,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/bare-skin-matter/" class="md-nav__link">
+      <a href="../../size/melee/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A matter on the bare skin
+    Melee
   
 
     
@@ -19213,14 +18544,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/body-pieces/" class="md-nav__link">
+      <a href="../../size/settings-and-tests/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A body in pieces
+    Settings and tests
   
 
     
@@ -19241,14 +18572,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/logia-dodge/" class="md-nav__link">
+      <a href="../../size/written-sizes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A blow going through a Logia
+    Hits and sizes written by hand
   
 
     
@@ -19269,14 +18600,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/tooltips/" class="md-nav__link">
+      <a href="../../size/ability-context/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Tooltips
+    The ability context
   
 
     
@@ -19297,14 +18628,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/screens/" class="md-nav__link">
+      <a href="../../utilities/test-players/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Screens
+    Test players
   
 
     
@@ -19318,9 +18649,29 @@
 
               
             
-          </ul>
-        </nav>
-      
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/rays-and-heavy-work/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Long rays and heavy work
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -19341,6 +18692,34 @@
     
   
     Fixes to the base mod
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/mixin-report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mixins and new versions of the base mod
   
 
     
@@ -19388,6 +18767,14 @@
     </li>
   
 
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
   </ul>
 </nav>
@@ -19419,7 +18806,18 @@
   <a href="#arming-an-npc" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Arming an NPC
+        Arm an NPC
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The techniques
       
     </span>
   </a>
@@ -19430,7 +18828,18 @@
   <a href="#any-other-weapon-in-hand" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Any other weapon in hand
+        An ability that needs a weapon
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -19498,10 +18907,10 @@
     
     
       <li class="md-path__item">
-        <a href="../" class="md-path__link">
+        <a href="../../core-concepts/damage/" class="md-path__link">
           
   <span class="md-ellipsis">
-    Ability base classes
+    Abilities
   </span>
 
         </a>
@@ -19520,89 +18929,96 @@
 
 
 
-<h1 id="baton-and-spear-techniques">Baton and spear techniques<a class="headerlink" href="#baton-and-spear-techniques" title="Permanent link">&para;</a></h1>
-<p><em>Since #969.</em> Eight techniques of a held weapon, real abilities a player can be given and an NPC can use through its goal. AkumaLib gives them to no one: an addon unlocks them for a player, or arms its NPCs.</p>
-<table data-cards style="--h2:&quot;Technique&quot;;--h3:&quot;What it does&quot;;--h4:&quot;NPC goal&quot;;">
+<h1 id="weapon-techniques">Weapon techniques<a class="headerlink" href="#weapon-techniques" title="Permanent link">&para;</a></h1>
+<ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.weapons.WeaponTechniques;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul>
+
+<p>Eight techniques with a baton or a spear, ready to use. AkumaLib gives them to nobody: you arm your NPCs with them, or unlock them for a player.</p>
+<h2 id="arming-an-npc">Arm an NPC<a class="headerlink" href="#arming-an-npc" title="Permanent link">&para;</a></h2>
+<div class="akl-both">
+<div class="highlight"><span class="filename">when your NPC spawns</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// two baton techniques drawn at random</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">draw</span><span class="p">(</span><span class="n">npc</span><span class="p">,</span><span class="w"> </span><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">Weapon</span><span class="p">.</span><span class="na">BATON</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="n">random</span><span class="p">,</span><span class="w"> </span><span class="kc">false</span><span class="p">);</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="c1">// or the four of the spear, with a player's cooldowns, for a boss</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">giveAll</span><span class="p">(</span><span class="n">npc</span><span class="p">,</span><span class="w"> </span><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">Weapon</span><span class="p">.</span><span class="na">SPEAR</span><span class="p">,</span><span class="w"> </span><span class="kc">true</span><span class="p">);</span>
+</code></pre></div>
+</div>
+<p><code>draw</code> gives some at random, <code>giveAll</code> the four of the weapon. The last word is <code>true</code> for a player's cooldowns, <code>false</code> for longer ones.</p>
+<div class="admonition warning">
+<p class="admonition-title">Do it again when the NPC is loaded</p>
+<p>What an NPC knows this way is not saved. Arm it again as it comes back, with the same random seed, to give it the same techniques.</p>
+</div>
+<h2 id="the-techniques">The techniques<a class="headerlink" href="#the-techniques" title="Permanent link">&para;</a></h2>
+<table>
 <thead>
 <tr>
 <th>Weapon</th>
 <th>Technique</th>
 <th>What it does</th>
-<th>NPC goal</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Baton</td>
 <td>Knockout Blow</td>
-<td>a cast (0.75 s), then a heavy blow in a line that stuns about 1 s</td>
-<td>close melee</td>
+<td>after a cast of 0.75 s, a heavy blow ahead that stuns for about a second</td>
 </tr>
 <tr>
 <td>Baton</td>
 <td>Flurry</td>
-<td>three quick blows in a line</td>
-<td>close melee</td>
+<td>three quick blows ahead</td>
 </tr>
 <tr>
 <td>Baton</td>
 <td>Sweep</td>
-<td>a blow all around that knocks the enemies down</td>
-<td>close melee</td>
+<td>a blow all round that knocks down</td>
 </tr>
 <tr>
 <td>Baton</td>
 <td>Parry</td>
-<td>a guard (1.5 s): the first blow from in front is blocked and answered</td>
-<td><code>GuardWrapperGoal</code></td>
+<td>a guard of 1.5 s: the first close blow from the front is stopped and answered. Arrows go through</td>
 </tr>
 <tr>
 <td>Spear</td>
 <td>Thrust</td>
-<td>a cast (0.5 s), then a thrust 4 blocks out</td>
-<td>close melee</td>
+<td>after a cast of 0.5 s, a thrust 4 blocks out</td>
 </tr>
 <tr>
 <td>Spear</td>
 <td>Spear Charge</td>
-<td>a rush that hits and throws back what is in the way</td>
-<td>dash</td>
+<td>a rush that hits and throws back</td>
 </tr>
 <tr>
 <td>Spear</td>
 <td>Spear Whirl</td>
-<td>one turn, hitting all around</td>
-<td>close melee</td>
+<td>one turn, hitting all round</td>
 </tr>
 <tr>
 <td>Spear</td>
 <td>Spear Throw</td>
-<td>the held spear thrown out and back; it comes back to the hand</td>
-<td>projectile</td>
+<td>the spear is thrown, then comes back to the hand</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li><strong>Which weapon</strong>: the item tags <code>akumalib:batons</code> (the base mod's <code>mineminenomi:blunts</code>) and <code>akumalib:spears</code> (spear, Nonosama trident, Mogura). A pack adds its own items. Without one in the main hand a technique is refused.</li>
-<li><strong>Damage</strong>: the written numbers only (<code>PHYSICAL</code>): the weapon held adds nothing.</li>
-<li><strong>Size</strong>: areas and lines go through <code>RangeComponent</code>, hits through <code>DealDamageComponent.hurtTarget</code>, the rush through <code>DashComponent</code>; the six close techniques are in <code>akumalib:size_melee</code>, the pushes in <code>akumalib:size_pushes</code>. Not exempt.</li>
-<li><strong>The thrown spear</strong> is the very item (its name and enchantments kept). It goes back to the hand when it ends near its thrower; an NPC gets it back wherever it ends; a player's that ends far away, or a dead thrower's, falls to the ground.</li>
+<li>The weapon must be in the main hand. The item tags <code>akumalib:batons</code> and <code>akumalib:spears</code> say what counts: a data pack adds its own.</li>
+<li>The damage is the technique's: the weapon adds nothing.</li>
 </ul>
-<h2 id="arming-an-npc">Arming an NPC<a class="headerlink" href="#arming-an-npc" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// a grunt draws 1, a brute 2, a captain 3, as the base mod's style kits</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">draw</span><span class="p">(</span><span class="n">npc</span><span class="p">,</span><span class="w"> </span><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">Weapon</span><span class="p">.</span><span class="na">BATON</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="n">random</span><span class="p">,</span><span class="w"> </span><span class="kc">false</span><span class="p">);</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="c1">// a boss knows the four, with a player's cooldowns</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">giveAll</span><span class="p">(</span><span class="n">npc</span><span class="p">,</span><span class="w"> </span><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">Weapon</span><span class="p">.</span><span class="na">SPEAR</span><span class="p">,</span><span class="w"> </span><span class="kc">true</span><span class="p">);</span>
+<h2 id="any-other-weapon-in-hand">An ability that needs a weapon<a class="headerlink" href="#any-other-weapon-in-hand" title="Permanent link">&para;</a></h2>
+<p><em>Since 7.3.0, on 1.21.1 only.</em> For any ability of yours, with any item tags:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:1"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">in your constructor</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">this</span><span class="p">.</span><span class="na">addCanUseCheck</span><span class="p">((</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">requires</span><span class="p">(</span><span class="n">user</span><span class="p">,</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">        </span><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">NEED_BLADE</span><span class="p">,</span><span class="w"> </span><span class="n">ItemTags</span><span class="p">.</span><span class="na">SWORDS</span><span class="p">,</span><span class="w"> </span><span class="n">ItemTags</span><span class="p">.</span><span class="na">AXES</span><span class="p">));</span>
 </code></pre></div>
-<p>The goals go at priority 2. An NPC's cooldowns are <code>npcRokushikiCooldownMultiplier</code> (the Rokushiki's NPC multiplier, #598, x2 by default) times a player's, unless armed with <code>playerCooldowns</code> true; with <code>npcRokushiki</code> false, a player's. The goals are not saved: arm the NPC again when it is read back, from the same random seed.</p>
-<h2 id="any-other-weapon-in-hand">Any other weapon in hand<a class="headerlink" href="#any-other-weapon-in-hand" title="Permanent link">&para;</a></h2>
-<p><em>Since 7.3.0 (#1377).</em> An ability outside these two families that needs a weapon checks any item tags, in its own <code>addCanUseCheck</code>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// refused without a sword or an axe in the main hand, with "You need a sword or an axe in hand!"</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">this</span><span class="p">.</span><span class="na">addCanUseCheck</span><span class="p">((</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">requires</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">NEED_BLADE</span><span class="p">,</span><span class="w"> </span><span class="n">ItemTags</span><span class="p">.</span><span class="na">SWORDS</span><span class="p">,</span><span class="w"> </span><span class="n">ItemTags</span><span class="p">.</span><span class="na">AXES</span><span class="p">));</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="c1">// 0, 1 or 2: how many hands hold one (main hand first), to scale a blow on it</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="kt">int</span><span class="w"> </span><span class="n">hands</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">WeaponTechniques</span><span class="p">.</span><span class="na">handsHolding</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">ItemTags</span><span class="p">.</span><span class="na">SWORDS</span><span class="p">,</span><span class="w"> </span><span class="n">ItemTags</span><span class="p">.</span><span class="na">AXES</span><span class="p">);</span>
-</code></pre></div>
-<p>Only the main hand passes the check: an item in the off hand alone is refused. Batons and spears use the same check.</p>
+</div>
+</div>
+</div>
+<p>Without a sword or an axe in the main hand, the player reads "You need a sword or an axe in hand!". <code>WeaponTechniques.handsHolding(user, tags...)</code> counts the hands that hold one: 0, 1 or 2.</p>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../utilities/npc-fruits/">Devil Fruits on NPCs</a>: fights against NPCs that a player can read</li>
+<li><a href="../../utilities/ability-helpers/">Small helpers</a>: bare hands that count as a blade, and claws that ignore the sword in hand</li>
+</ul>
 
 
 
@@ -19623,6 +19039,8 @@
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
@@ -19641,7 +19059,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../underground/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Under the ground">
+          <a href="../items-and-blocks/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Items and blocks">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -19651,20 +19069,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Under the ground
+                Items and blocks
               </div>
             </div>
           </a>
         
         
           
-          <a href="../grabs/" class="md-footer__link md-footer__link--next" aria-label="Next: Grabs">
+          <a href="../../core-concepts/held-inputs/" class="md-footer__link md-footer__link--next" aria-label="Next: Keys, double jumps, springs">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Grabs
+                Keys, double jumps, springs
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -19706,7 +19124,7 @@
   
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
   <script>
     (function () {
@@ -19720,6 +19138,7 @@
       }
       XMLHttpRequest.prototype.open = function (method, url) {
         this.searchData = /search_index\.json$/.test(url);
+        if (this.searchData) arguments[1] = String(url).replace("search_index.json", "akumalib_index.json");
         return open.apply(this, arguments);
       };
       XMLHttpRequest.prototype.send = function () {
@@ -19731,6 +19150,7 @@
   </script>
 
     
+  
       <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../../assets/javascripts/sortable.js"></script>
@@ -19748,5 +19168,7 @@
         <script src="../../../assets/javascripts/changelog.js"></script>
       
     
+  <script src="../../../assets/javascripts/akumalib.js"></script>
+
   </body>
 </html>

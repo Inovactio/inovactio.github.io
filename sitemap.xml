@@ -25,6 +25,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/akumalib/classes/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/akumalib/development/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -33,15 +37,11 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://inovactio.github.io/akumalib/ability-base-classes/</loc>
+         <loc>https://inovactio.github.io/akumalib/i-want-to/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://inovactio.github.io/akumalib/ability-base-classes/awakened-zoan/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/ability-base-classes/carries/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -86,10 +86,6 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/akumalib/ability-base-classes/underground/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/ability-base-classes/waves/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -149,10 +145,6 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://inovactio.github.io/akumalib/core-concepts/double-jumps/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
          <loc>https://inovactio.github.io/akumalib/core-concepts/held-inputs/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -166,14 +158,6 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/akumalib/core-concepts/registry/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/core-concepts/secret-abilities/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/core-concepts/springs/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -305,10 +289,6 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://inovactio.github.io/akumalib/size/abilities/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
          <loc>https://inovactio.github.io/akumalib/size/ability-context/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -333,10 +313,6 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://inovactio.github.io/akumalib/size/reading-size/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
          <loc>https://inovactio.github.io/akumalib/size/settings-and-tests/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -345,23 +321,7 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
          <loc>https://inovactio.github.io/akumalib/utilities/ability-helpers/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/ammo-stores-and-markers/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/attribute-bonuses/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/attributes-and-size/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -421,10 +381,6 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/effect-owners/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
          <loc>https://inovactio.github.io/akumalib/utilities/effects/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -445,15 +401,7 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/hold-budget/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
          <loc>https://inovactio.github.io/akumalib/utilities/jigsaw/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/late-rushes/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -485,19 +433,11 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/other-helpers/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
          <loc>https://inovactio.github.io/akumalib/utilities/overworld-lookup/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://inovactio.github.io/akumalib/utilities/particles/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/pins/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -537,11 +477,7 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/sight-and-fog/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/size-defects/</loc>
+         <loc>https://inovactio.github.io/akumalib/utilities/sides/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -550,14 +486,6 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/akumalib/utilities/spawn-posts/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/suction/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/swallowed-bodies/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -570,10 +498,6 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/akumalib/utilities/test-players/</loc>
-         <lastmod>2026-12-26</lastmod>
-    </url>
-    <url>
-         <loc>https://inovactio.github.io/akumalib/utilities/tick-queue/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
