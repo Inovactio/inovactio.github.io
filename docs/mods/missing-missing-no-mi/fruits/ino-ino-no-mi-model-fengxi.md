@@ -71,6 +71,10 @@ In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll
       <figcaption>Stunning Roar</figcaption>
     </figure>
     <figure markdown="span">
+      ![Stunning Roar: awakened](../animations/fengxi-stunning-roar-awakened.webp){ loading=lazy }
+      <figcaption>Stunning Roar: awakened</figcaption>
+    </figure>
+    <figure markdown="span">
       ![Devastating Charge](../animations/fengxi-devastating-charge.webp){ loading=lazy }
       <figcaption>Devastating Charge</figcaption>
     </figure>
