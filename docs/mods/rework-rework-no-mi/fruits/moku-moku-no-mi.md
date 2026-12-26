@@ -29,6 +29,10 @@ tags:
 | **Replaces** | the base mod's Moku Moku no Mi (`mineminenomi:moku_moku_no_mi`) |
 | **Abilities** | 14: 11 active, 3 passive (one of them hidden), of which 1 unlocks once awakened |
 
+In 3D, the smoke of White Snake and White Hound, and the hand of Hakuryo: drag to turn, pinch or click then scroll to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/white-snake objects/white-hound objects/hakuryo-hand"></div>
+
 The smoke Logia of Smoker, made again from scratch. Thin, the smoke lets ordinary blows through; dense, it strikes; dense round a body, it holds. The user hunts: their smoke **marks** a foe, who is then seen through walls, and the mark opens the rest of the kit: the foe is pulled in, lifted, sought by the snake. Then the smoke **holds** the foe while the user strikes. The blows are light for a Logia; the holds are the strength of the fruit, and so is the flight.
 
 Awakened, **Hakuryo** smothers the land around the user in smoke, and the great techniques rise from any point of it the user looks at. Every other technique grows too (figures in gold under **Awakened**).

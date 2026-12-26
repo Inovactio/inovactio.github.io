@@ -36,6 +36,51 @@ tags:
 | **Abilities** | 7: 6 active, 1 passive |
 | **Transformations** | [Fengxi Heavy Point](#fengxi-heavy-point), [Fengxi Walk Point](#fengxi-walk-point) |
 
+In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own face and clothes. The size shown on a model is the whole drawing's, tusks, flames and tail included.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/fengxi-heavy-point forms/fengxi-walk-point"></div>
+
+<!-- animations -->
+??? example "Animations"
+
+    Taken in game, as the whole beast at size 1, at real speed.
+
+    <div class="mob-gallery" markdown>
+    <figure markdown="span">
+      ![Walk](../animations/fengxi-walk.webp){ loading=lazy }
+      <figcaption>Walk</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Run](../animations/fengxi-run.webp){ loading=lazy }
+      <figcaption>Run</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Boar Rush](../animations/fengxi-boar-rush.webp){ loading=lazy }
+      <figcaption>Boar Rush</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Boar Rush: Stampede](../animations/fengxi-stampede.webp){ loading=lazy }
+      <figcaption>Boar Rush: Stampede</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Blade Somersault](../animations/fengxi-blade-somersault.webp){ loading=lazy }
+      <figcaption>Blade Somersault</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Stunning Roar](../animations/fengxi-stunning-roar.webp){ loading=lazy }
+      <figcaption>Stunning Roar</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Stunning Roar: awakened](../animations/fengxi-stunning-roar-awakened.webp){ loading=lazy }
+      <figcaption>Stunning Roar: awakened</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Devastating Charge](../animations/fengxi-devastating-charge.webp){ loading=lazy }
+      <figcaption>Devastating Charge</figcaption>
+    </figure>
+    </div>
+<!-- /animations -->
+
 One of the fruits of the Five Elders: the Fengxi, a giant boar with flames along its back. The hybrid sets the user's own body on a boar's legs. The whole beast has more health, more armour and harder blows. Every technique works in either form.
 
 It fights by running people down. **Boar Rush** throws everyone on its way to the ground, **Stampede** runs on for several seconds, and **Devastating Charge** carries a foe away on the tusks. **Blade Somersault** comes down on whoever keeps their distance, and **Stunning Roar** breaks up a group. Its hide takes part of every blow, except the heaviest ones.

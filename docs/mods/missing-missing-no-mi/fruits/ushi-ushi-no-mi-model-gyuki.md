@@ -39,6 +39,10 @@ tags:
 | **Abilities** | 8: 7 active, 1 passive |
 | **Transformations** | [Gyuki Heavy Point](#gyuki-heavy-point), [Gyuki Walk Point](#gyuki-walk-point) |
 
+In 3D, each form as it is and awakened, and an orb of Venom Orb Rain: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own bust, and both forms take the colours of the player's hair, clothes and skin. The size shown on a model is the whole drawing's, horns, legs and tail included.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/gyuki-heavy-point forms/gyuki-walk-point objects/gyuki-venom-orb"></div>
+
 One of the fruits of the Five Elders: the Gyuki, a giant ox-headed spider full of venom. The hybrid sets the user's own bust, horned like an ox, on the body of a six-legged spider. The whole beast has an ox's head and eight spider legs, more health and harder blows. Both climb walls, and every technique works in either form.
 
 It fights with its legs and its venom. A leg shoots out like a spear, two legs strike the ground and leave a boiling puddle, and orbs of venom rain down far away. The venom goes through armour, wears it down and has no cure but time. **Ox Glare** pushes a foe back and nails them where they stand, and **Spider Rotor** lifts the user off the ground, spinning.

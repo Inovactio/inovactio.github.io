@@ -39,6 +39,10 @@ tags:
 | **Abilities** | 12: 11 active, 1 passive, of which 1 unlocks once awakened |
 | **Transformations** | [Allosaurus Heavy Point](#allosaurus-heavy-point), [Allosaurus Walk Point](#allosaurus-walk-point) |
 
+In 3D, each form as it is and awakened, and the cut of X Calibur: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own face and clothes. The size shown on a model is the whole drawing's, tail included.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/allosaurus-heavy-point forms/allosaurus-walk-point objects/x-calibur"></div>
+
 X Drake's fruit, made again from scratch: a heavy predator with two ways to fight. The whole allosaurus, five blocks high, charges, takes two foes at once in its jaws and carries an ally on its back. The hybrid keeps the user's own body and weapons: it brings a sword and an axe down in an X, rakes with its claws and rolls like a saw.
 
 The kit turns around one chain: a bite that lands readies the tail. For 3 s after an Ancient Bite or a Crunch that hurt somebody, the next **Tail Slam** is a feint, faster and harder, that pins the foe to the ground. Awakened, the fruit gives **Ancient Devour**, jaws that close on everything ahead.

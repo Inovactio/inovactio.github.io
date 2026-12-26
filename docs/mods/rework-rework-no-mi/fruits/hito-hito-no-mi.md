@@ -33,6 +33,10 @@ tags:
 | **Abilities** | 36: 9 Points and 27 techniques, of which 1 Point and 3 techniques unlock once awakened |
 | **Transformations** | [Brain Point](#hito-brain-point), [Horn Point](#hito-horn-point), [Walk Point](#hito-walk-point), [Jumping Point](#hito-jumping-point), [Heavy Point](#hito-heavy-point), [Guard Point](#hito-guard-point), [Arm Point](#hito-arm-point), [Kung Fu Point](#hito-kung-fu-point), [Monster Point](#hito-monster-point) |
 
+In 3D, the tornado of Kung Fu Cyclone: drag to turn, pinch or click then scroll to zoom.
+
+<div class="model-viewer" data-models="../../" data-ids="objects/kung-fu-cyclone"></div>
+
 Tony Tony Chopper's fruit, made again from scratch: one body for every need. Eight **Points** reshape the user's own body, from a small one with a big head to huge arms or a round ball, and each Point brings three techniques of its own.
 
 The fruit is played by changing Point. Two Points share a slot, the mode key goes from one to the other, and the three technique slots follow at once. A technique that cools down keeps cooling while another Point fights. Scope finds a foe's weak points in the Brain Point, and every Point then strikes it harder. Awakened, the fruit adds the **Monster Point**, a giant six blocks high with three techniques.
