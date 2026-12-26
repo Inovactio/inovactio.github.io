@@ -92,8 +92,8 @@ seen from over their back in third person. Damage is for a user of normal size.<
     is thrown forward and knocked down for 1 s. Its other mode, <strong>Stampede</strong>, runs for 5 s and turns with the user's look,
     10 and 12 damage per hit. The whole boar goes through stone.</li>
 <li><strong>Blade Somersault</strong>: a leap that comes down tusks first, 24 and 30 damage. A circle on the ground shows where.</li>
-<li><strong>Stunning Roar</strong>: pushes every enemy in front 6 blocks away, stuns them for up to 2 s and cuts short the ability they
-    were charging.</li>
+<li><strong>Stunning Roar</strong>: pushes every enemy in front 6 blocks away, up to 7 and 10 blocks ahead, stuns them for up to 2 s and
+    cuts short the ability they were charging.</li>
 <li><strong>Devastating Charge</strong>, the ultimate: 40 blocks, with the first enemy met carried on the tusks, then thrown 15 blocks.
     42 damage for that enemy, 54 for the whole boar.</li>
 <li><strong>Awakened</strong>: +50 % damage, Boar Rush over 20 blocks, a roar of 24 blocks all around, a charge of 60 blocks that carries
@@ -183,6 +183,9 @@ seen from over their back in third person. Damage is for a user of normal size.<
 <li><strong>Gon Bomba, Gon Inferno and Gon Fuoco di Dio</strong> are drawn as far as they hurt for a big user.</li>
 <li><strong>Seiryu: Kaen Hakke</strong> is seen by everybody when an NPC uses it, and the NPC looks where it goes. <strong>Bolo Breath</strong> goes out
     when its user is gone, and <strong>Kaen Daiko</strong> is solid under shaders.</li>
+<li><strong>Seiryu: the prey of Tatsumaki and Tatsumaki Kaifu</strong> is no longer kicked from a server where <code>allow-flight</code> is off.</li>
+<li><strong>Seiryu: the whole dragon's Kaifu</strong> hits enemies on the ground. It touched nobody there.</li>
+<li><strong>Seiryu: Kaen Hakke</strong> hits up to the end of its rush on a slow connection.</li>
 <li><strong>Seiryu: Tail Grab and Whisker Grab</strong> hurt a thrown player who hits a wall, no longer one who lands on open ground.</li>
 <li><strong>Mobs killed by creatures that fight for a player</strong> (puppets, servants, mounts and what they shoot) drop their experience
     and loot for that player.</li>

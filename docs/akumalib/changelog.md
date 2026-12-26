@@ -16,7 +16,7 @@ newer. JEI, EMI and Curios are optional. Install it on the client and on the ser
 <p>⚠️ <strong>Update the server and every client together</strong>: the network protocol goes from 28 to 31, so an older AkumaLib cannot
 join.</p>
 <p>⚠️ <strong>The published addons for 1.21.1</strong> (Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Rework Rework no Mi 1.0.0, Sky
-Island 1.1.1, Impel Down, InoFruits, Awaken Path) run on it as they are.</p>
+Island 1.1.1, Impel Down 1.0.0, InoFruits 4.0.1, Awaken Path 2.4.0) run on it as they are.</p>
 <hr />
 <h2>New</h2>
 <ul>
@@ -63,6 +63,8 @@ Island 1.1.1, Impel Down, InoFruits, Awaken Path) run on it as they are.</p>
 <li><strong>Awakened lands work under a roof</strong>: in a cave or a house, the floor around the user turns, not the mountain above.</li>
 <li><strong>The plants an awakened land covered</strong> come back whole when the land goes away.</li>
 <li><strong>Holes and walls that go away by themselves</strong> also go away when the server was killed in the middle.</li>
+<li><strong>Ending a flight in the air no longer kicks the player</strong> from a server where <code>allow-flight</code> is off. It happened after more
+    than 4 s of flight, with every fruit that flies, Mine Mine no Mi's too.</li>
 <li><strong>A fruit's flight ends in creative and spectator mode.</strong> The user stayed stuck in the air.</li>
 <li><strong>No more red flash</strong> when a form ends or changes and takes back the health it gave.</li>
 <li><strong>With shaders</strong>, parts of a form are no longer drawn a second time in the sky, and the fog of short sight and of the dark

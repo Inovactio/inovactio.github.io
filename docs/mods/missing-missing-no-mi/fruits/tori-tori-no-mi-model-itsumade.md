@@ -308,7 +308,7 @@ Three ways to breathe fire in one slot; the mode key switches between them (the 
 - The bursts do not go through walls, do not push and break no block.
 - **To send one back**: whatever turns shots around works on them. A fireball sent back hurts the one who spat it.
 - When it meets another shot, the weaker of the two gives way.
-- Busoshoku Haki: Imbuing on when the fireballs leave: they hit Logia. Hardening alone is not enough for this mode.
+- Busoshoku Haki: Imbuing, Emission or Internal Destruction on when the fireballs leave: they hit Logia. Hardening alone is not enough for this mode.
 
 ## Skewer Dive { #skewer-dive }
 
@@ -467,7 +467,7 @@ The user stops where they are, spreads their wings and cries out. Then they brea
 </div>
 
 - **The user cannot move** from the press to the end of the ray. On the ground they stay put, in flight they hover. The wings then take 0.5 s to fold, and the user can move again.
-- **To avoid it**: the 1.5 s of the cry are the time to get behind a wall. The ray goes through foes, but a wall stops it. The bursts do not go through walls either.
+- **To avoid it**: the 1.5 s of the cry are the time to get behind a wall. The ray goes through foes, but a wall or the surface of the water stops it. The bursts do not go through walls either.
 - **The line on the ground**: get more than 2.5 blocks away from it within the second it glows. The ray may have missed a foe that the bursts still catch.
 - **To stop it early**: a second press ends the ray. During the cry it does nothing. The cooldown starts at the end and is always whole.
 - What the ray drew before it was stopped still bursts, even if the user leaves the form. Nothing bursts if the user dies, leaves the world or loses the fruit.
@@ -483,10 +483,10 @@ Captains, notorious NPCs and other fruit users of the base mod can draw this fru
 - **The forms**: the NPC takes the hybrid first, however far its target is. Under 60 % of its health it becomes the whole bird, and stays it to the end of that fight, even if it heals. Where the bird does not fit, it stays the hybrid. It never changes in the middle of a technique.
 - **Itsumade Flight**: it takes off to breathe fire, on a target it sees within 32 blocks and with 8 blocks of free air above it. It circles about 14 blocks away, breathes, may dive, then comes down. A flight to attack lasts 10 s at most, and it then stays on the ground for 10 s: that is the time to strike it.
 - It also flies to a target it cannot reach on foot, or has chased for 5 s without getting within 6 blocks.
-- **Piercing Ray**: Sweeping Ray when at least two foes stand in the arc within its range, Fire Spit on a target 8 to 24 blocks away, Piercing Ray farther, to 40 blocks as the hybrid or 56 as the whole bird. It aims the thin ray 0.2 s before it leaves: a step aside avoids it. If it cannot take off, it breathes from the ground.
+- **Piercing Ray**: Sweeping Ray when at least two foes stand in the arc within its range, Fire Spit on a target 8 to 24 blocks away, Piercing Ray farther, as far as the ray reaches. On a lone target less than 8 blocks away it does not breathe. It aims the thin ray 0.2 s before it leaves: a step aside avoids it. If it cannot take off, it breathes from the ground.
 - **Skewer Dive**: in flight, once it has breathed, on a target from 6 blocks away to 16 as the hybrid or 18 as the whole bird, with nothing in the way.
 - **Saw Bite**: as the whole bird, on a target within 5.5 blocks.
-- **Serpent Lash**: on the ground, before anything else, on a target within 5 blocks (4.5 as the hybrid).
+- **Serpent Lash**: on the ground, before anything else, on a target within 5 blocks. The hybrid lashes only at a target its tail reaches.
 - **Until When?**: against at least two foes within 32 blocks, or once it is under half its health, on a target it sees within 32 blocks and with 6 blocks of free air above it.
 - It gives no plain blow while one of its techniques runs.
 - Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`, in the `[npcPacing]` section of `serverconfig/akumalib-server.toml`).

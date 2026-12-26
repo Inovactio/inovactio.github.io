@@ -118,7 +118,7 @@ The list of the originals to keep, `keptFruits`, is in another file: [Keeping an
 !!! warning "Update Rework and AkumaLib together"
     Rework Rework no Mi 2.0.0 does not start with an AkumaLib older than 7.4.0, nor with Mine Mine no Mi `1.21.1-0.11.0`. AkumaLib 7.4.0 does not connect to an older one: update both on the server **and** in every player's game.
 
-Install it on the client **and** on the server: both sides need the mod.
+Install it on the client **and** on the server: both sides need the mod. On a server, set `allow-flight=true` in `server.properties`: the [Moku Moku no Mi](fruits/moku-moku-no-mi.md) flies, and the default setting kicks its user.
 
 ## Getting started
 

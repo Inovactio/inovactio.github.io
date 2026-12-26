@@ -15,6 +15,8 @@ the abilities show in first person.</p>
 and <strong>AkumaLib 7.4.0</strong> for 1.21.1 or newer. Install it on the client and on the server.</p>
 <p>⚠️ <strong>Update Rework and AkumaLib together, on the server and on every client</strong>: this version does not start with an older
 AkumaLib.</p>
+<p>⚠️ <strong>Servers: set <code>allow-flight=true</code></strong> in <code>server.properties</code>: the Moku Moku no Mi flies, and the default setting kicks its
+user.</p>
 <p>⚠️ <strong>Nine more originals go away.</strong> The new fruits take the place of the originals everywhere, as the first six did. A
 player who already ate one gets the new fruit and its abilities when they log in, and an original in a chest or an
 inventory turns into the new one. To keep an original, put its id in <code>keptFruits</code>, in the <code>[replacedFruits]</code> part of
@@ -34,7 +36,7 @@ inventory turns into the new one. To keep an original, put its id in <code>keptF
     kit. All of it costs <strong>stamina</strong>, shown on a gauge: 100, and the more doriki the user has, the less they pay. Awakened:
     a ROOM up to 48 blocks, 200 stamina, <strong>R-ROOM</strong> thrown on a foe, and <strong>K-ROOM</strong> with <strong>Shock Wille</strong> and <strong>Puncture
     Wille</strong>.</li>
-<li><strong>Moku Moku no Mi</strong> (Logia): smoke that marks, holds and strikes. A smoked foe is seen through walls for 6 s, and can be
+<li><strong>Moku Moku no Mi</strong> (Logia): smoke that marks, holds and strikes. A smoked foe is seen through walls for up to 6 s, and can be
     pulled in or lifted by its own smoke. <strong>White Out</strong> holds everyone in a cone, <strong>White Snake</strong> seizes one foe, <strong>White
     Hound</strong> gathers a whole crowd, and <strong>Kemuri Gakure</strong> hides the user in a cloud. Jump twice to fly. White Blow, White Blow
     Rush, White Out and White Spark each have a second form with the ALT key. Awakened: <strong>Hakuryo</strong>, white smoke smothers the
@@ -130,8 +132,7 @@ inventory turns into the new one. To keep an original, put its id in <code>keptF
 <li><strong>Barrier Press</strong> no longer hits a body that already left its walls, and an arrow that comes over a barrier hits who stands
     behind it.</li>
 <li><strong>Coil Guard and Barrier Racket</strong> no longer send an ally's arrow back at the ally.</li>
-<li><strong>A straw doll that burns, blows up or runs out of time</strong> gives its life back, and a full inventory says why it refuses the
-    doll.</li>
+<li><strong>A straw doll that blows up or runs out of time</strong> gives its life back, and a full inventory says why it refuses the doll.</li>
 <li><strong>Longleg, Longarm and Oni users</strong> (Race Race no Mi): spring legs stand on the floor, what an ability puts on the hand is on
     the hand, and an Oni's horns are on the giraffe's head.</li>
 <li><strong>Hybrid Giraffe and Leopard NPCs wear their fur</strong>, and an NPC in Goma no So its straw. An NPC saved in a form comes back in

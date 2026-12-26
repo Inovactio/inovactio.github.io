@@ -77,11 +77,11 @@ A frozen foe is under the base mod's **Frozen** effect: they cannot walk, swim, 
 | The foe, next to the user | Frozen | By an awakened user |
 |---|---|---|
 | 2 times weaker, or more | 3 s | 3 s |
-| 1.5 times weaker | 2.6 s | <span class="awk-v">3 s</span> |
-| As strong | 2 s | <span class="awk-v">2.5 s</span> |
-| 1.5 times stronger | 1.35 s | <span class="awk-v">1.85 s</span> |
-| 2 times stronger | 1 s | <span class="awk-v">1.5 s</span> |
-| 3 times stronger | 0.65 s | <span class="awk-v">1.15 s</span> |
+| 1.5 times weaker | 2.6 s | 3 s |
+| As strong | 2 s | 2.5 s |
+| 1.5 times stronger | 1.35 s | 1.85 s |
+| 2 times stronger | 1 s | 1.5 s |
+| 3 times stronger | 0.65 s | 1.15 s |
 | 4 times stronger, or more | not frozen: Slowness II for 2 s | not frozen: Slowness II for 2 s |
 | A creature without doriki | 3 s | 3 s |
 
@@ -201,7 +201,7 @@ The horse is 4 blocks high to the top of its skull. The part that can be hit is 
 
 ## Flash Charge { #flash-charge }
 
-![](../abilities/flash-charge.png){ .ability-icon } *Active · Charge*
+![](../abilities/flash-charge.png){ .ability-icon } *Active · Dash*
 
 The user scrapes the ground with a hoof, then charges straight ahead and cuts every foe on the way with their blade. The charge follows the user's look a little. Either form.
 
@@ -243,7 +243,7 @@ The user scrapes the ground with a hoof, then charges straight ahead and cuts ev
 
 ## Ice Blade { #ice-blade }
 
-![](../abilities/ice-blade.png){ .ability-icon } *Active · Slash · two modes*
+![](../abilities/ice-blade.png){ .ability-icon } *Active · Melee · two modes*
 
 The user covers their sword in ice and strikes: a wide cut that freezes, or a crescent of ice that flies far. Two modes in one slot, and the mode key switches between them (the icon and the name follow), but not in the middle of a blow. They share one cooldown, that of the mode used. Either form.
 
@@ -355,7 +355,7 @@ The horse body wheels round and kicks with both hind hooves where the user looks
 </div>
 
 - A frozen foe flies as far and stays in the ice. A wall stops whoever is thrown.
-- A giant is thrown half as far.
+- A giant four times a man's size is thrown half as far.
 - The sword does not count.
 - **How to avoid it**: it strikes where the user looks, not behind them. Their back is the safe side.
 - Busoshoku Haki: Hardening on: hits Logia.
@@ -397,7 +397,7 @@ The horse's long neck shoots out and its jaws snap shut on one foe: the one the 
 
 ## Frozen Gallop { #frozen-gallop }
 
-![](../abilities/frozen-gallop.png){ .ability-icon } *Active · Ultimate*
+![](../abilities/frozen-gallop.png){ .ability-icon } *Active · Dash*
 
 The user rears up, then charges four times in a row (five awakened), each time where they look, and cuts every foe on the way. The first cut freezes as Ice Blade does. At the end a hoof strikes the ground and the ice bursts under everyone who was cut. Either form.
 

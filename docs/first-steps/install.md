@@ -71,6 +71,6 @@ Next: [get a Devil Fruit](get-a-devil-fruit.md).
 ## On a server { #server }
 
 - **Every mod goes on the server and in every player's game**, in the same versions, AkumaLib included. With different versions, the player cannot join. On 1.21.1, update AkumaLib, Rework Rework no Mi, Missing Missing no Mi and Race Race no Mi **together**: the latest versions of the three addons do not start with an AkumaLib older than 7.4.0.
-- **`allow-flight=true`** in the server's `server.properties`: Missing Missing no Mi needs it. Without it, Minecraft kicks a player who stays in the air.
+- **`allow-flight=true`** in the server's `server.properties`: Missing Missing no Mi and Rework Rework no Mi need it. Without it, Minecraft kicks a player who stays in the air.
 - **The options of Mine Mine no Mi** (Devil Fruits, awakenings, what a player keeps after death) are in `mineminenomi-server.toml`. On 1.20.1 it is in the world's `serverconfig` folder; on 1.21.1, in the server's `config` folder. A single-player world has the same file: in `saves/<world>/serverconfig` on 1.20.1, in the game's `config` folder on 1.21.1.
 - **Update everything together**, on the server and in every game.

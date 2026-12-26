@@ -70,7 +70,7 @@ What each mod needs:
 | Awaken Awaken no Mi 4.0.1 | AkumaLib 6.9.0 or newer | not on 1.21.1 |
 | Cruise Cruise no Mi 0.9.0 | AkumaLib 6.7.0 or newer; Valkyrien Skies 2 optional | not on 1.21.1 yet |
 
-Every mod goes on the client **and** on the server, on both lines. Missing Missing no Mi still needs `allow-flight=true` in a server's `server.properties`, as on 1.20.1.
+Every mod goes on the client **and** on the server, on both lines. Missing Missing no Mi and Rework Rework no Mi need `allow-flight=true` in a server's `server.properties`.
 
 !!! warning "Update every addon together"
     On 1.21.1, take Mine Mine no Mi **1.21.1-0.11.1** and AkumaLib **7.4.0 for 1.21.1**, and the 1.21.1 file of each addon. Rework Rework no Mi 2.0.0, Missing Missing no Mi 10.0.0 and Race Race no Mi 1.1.1 need them: they do not start with an older AkumaLib, nor with Mine Mine no Mi 0.11.0. Sky Island 1.1.1, Impel Down 1.0.0, InoFruits 4.0.1 and Awaken Path 2.4.0 run on them as they are. AkumaLib 7.2.0 and earlier do not load with Mine Mine no Mi 0.11.1: move Mine Mine no Mi, AkumaLib and the addons together, on the server and on every client.
