@@ -1,250 +1,97 @@
-# Getting started
+---
+title: Your first technique
+description: Add AkumaLib to a mod, then make a Devil Fruit with one ability, on Minecraft 1.21.1 or 1.20.1. All the code to copy.
+classes: []
+---
 
-This page takes an empty Forge 1.20.1 mod to a registered ability built on AkumaLib. It assumes you already have a working Forge MDK project.
+# Your first technique
 
-For the **1.21.1 line** (NeoForge), step 1 has [its own section](#on-1211-neoforge) and step 3 a note on the mod constructor. The rest of the page is the same on both lines, apart from what Minecraft 1.21 and NeoForge changed: see [Moving to 1.21.1](../moving-to-1.21.1.md#addon-developers).
+From an empty mod to a Devil Fruit whose ability slams the ground. All the code is here, to copy.
 
-## 1. Add the dependencies
+![A giant stamps and the body before him takes the blow](../mods/race-race-no-mi/animations/giant-stomp.webp){ .akl-film }
 
-AkumaLib is published on CurseForge, and its base classes all extend Mine Mine no Mi types, so your addon needs **both** mods on its classpath.
+*The giants' Stomp, from Race Race no Mi: it stands on the class you are about to use.*
 
-```groovy title="build.gradle"
-repositories {
-    maven {
-        url "https://cursemaven.com"
-        content { includeGroup "curse.maven" }
-    }
-    maven {
-        url "https://api.modrinth.com/maven"
-        content { includeGroup "maven.modrinth" }
-    }
-}
+You need a mod project that starts: the [NeoForge template](https://neoforged.net/mod-generator/) for 1.21.1, the [Forge MDK](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html) for 1.20.1. The code calls it `mymod`: put your own mod id instead.
 
-dependencies {
-    minecraft "net.minecraftforge:forge:1.20.1-47.4.18"
+## 1. Add AkumaLib { #1-add-the-dependencies }
 
-    implementation fg.deobf("maven.modrinth:mine-mine-no-mi:1.20.1-0.11.6")
-    // AkumaLib 7.1.0 on CurseForge: project 1678152, file 10137430
-    implementation fg.deobf("curse.maven:akumalib-1678152:10137430")
-}
-```
+<span id="on-1211-neoforge"></span>AkumaLib works on top of Mine Mine no Mi: your mod needs both.
 
-!!! warning "The file id changes with every release"
-    A Cursemaven coordinate is `curse.maven:<slug>-<project id>:<file id>`. The project id, `1678152`, never changes; the **file id identifies one specific upload**. To move to a newer AkumaLib, open its file on the [CurseForge files page](https://www.curseforge.com/minecraft/mc-mods/akumalib/files) and copy the number at the end of its URL.
+<!-- code: build.gradle title="build.gradle" -->
 
-!!! note "Always through `fg.deobf`"
-    The published jar is reobfuscated, like every Forge mod on CurseForge. `fg.deobf` maps it back to the names your code compiles against. If you develop the library and your addon side by side, see [Development](development.md) for the composite build instead.
+Tell the game too, so that a player who forgets one of them gets a clear message. At the end of this file:
 
-Then declare AkumaLib as a required dependency, so Forge shows its missing-mod screen instead of crashing when a player forgets it:
+<!-- code: mods.toml title="src/main/resources/META-INF/neoforge.mods.toml | src/main/resources/META-INF/mods.toml" -->
 
-```toml title="src/main/resources/META-INF/mods.toml"
-[[dependencies.yourmodid]]
-    modId = "akumalib"
-    mandatory = true
-    versionRange = "[6.8.0,)"
-    ordering = "AFTER"
-    side = "BOTH"
+With the NeoForge template, the file is in `src/main/templates/META-INF/`.
 
-[[dependencies.yourmodid]]
-    modId = "mineminenomi"
-    mandatory = true
-    versionRange = "[0.11.6,)"
-    ordering = "AFTER"
-    side = "BOTH"
-```
+??? note "Take a newer AkumaLib later"
+    The last number of a `curse.maven` line is the file. Open the file on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files): its number ends the address. On that page, the 1.21.1 files have `1.21.1` in their name.
 
-### On 1.21.1 (NeoForge) { #on-1211-neoforge }
+    In the version range, write the version the game shows, `[7.4.0,)`, and leave the end open: your players can then update AkumaLib without waiting for you.
 
-The 1.21.1 line is a NeoForge 1.21.1 project built with **ModDevGradle** (`net.neoforged.moddev`), NeoForge **21.1.208** or later and Java **21**. NeoForge runs on Mojang's names: there is no `fg.deobf`, no reobfuscation and no refmap.
+## 2. The mod { #3-attach-the-deferred-registers-to-the-event-bus }
 
-The jars of the 1.21.1 line carry Minecraft's version in their **maven version**: AkumaLib is `1.21.1-7.4.0` (`akumalib-1.21.1-7.4.0.jar`) and the base mod `1.21.1-0.11.1`. The game itself sees the **mod version**, without the prefix: `7.4.0` and `0.11.1`. That is the one a version range uses.
+<!-- code: MyMod title="MyMod.java" -->
 
-```groovy title="build.gradle"
-plugins {
-    id 'net.neoforged.moddev' version '2.0.149'   // the version AkumaLib itself builds with
-}
+One `register` line for each kind of thing you add: abilities and items here. For sounds, effects or entities, add `SOUNDS`, `EFFECTS`, `ENTITY_TYPES`: [the whole list](core-concepts/registry.md).
 
-neoForge {
-    version = "21.1.208"
-}
+## 3. The fruit { #2-create-your-registry }
 
-dependencies {
-    implementation "maven.modrinth:mine-mine-no-mi:1.21.1-0.11.1"
-    // AkumaLib 7.4.0 for 1.21.1 on CurseForge: project 1678152, file 10631280
-    implementation "curse.maven:akumalib-1678152:10631280"
-}
-```
+`AkumaRegistry` is where everything your addon adds is registered. Make one, and keep it.
 
-Keep the two maven repositories above. The 1.21.1 file of AkumaLib is on the same CurseForge page as the 1.20.1 one: its file id is found the same way, at the end of its URL. Take the file whose name has `1.21.1`.
+<!-- code: MyContent title="MyContent.java" -->
 
-The dependency is declared in `neoforge.mods.toml`, with `type` instead of `mandatory`:
+<span id="4-touch-your-holder-classes"></span>
 
-```toml title="src/main/resources/META-INF/neoforge.mods.toml"
-[[dependencies.yourmodid]]
-    modId = "akumalib"
-    type = "required"
-    versionRange = "[7.4.0,)"
-    ordering = "AFTER"
-    side = "BOTH"
+!!! danger "A `load` line for every ability"
+    Without it the ability is registered too late, and the game crashes with `Cannot register new entries to DeferredRegister`.
 
-[[dependencies.yourmodid]]
-    modId = "mineminenomi"
-    type = "required"
-    versionRange = "[0.11.1,)"
-    ordering = "AFTER"
-    side = "BOTH"
-```
+## 4. The ability
 
-!!! warning "The mod version, not the maven version"
-    A version range is compared with the mod version the game sees: write `[7.4.0,)`, not `[1.21.1-7.4.0,)`.
+`StompAbility` does the work: the cast and its bar, the pose, the search for enemies around, the blow, the cooldown. You give it figures, and what happens to the bodies it hits.
 
-## 2. Create your registry
+<!-- code: GroundSlamAbility title="GroundSlamAbility.java" -->
 
-`AkumaRegistry` carries every deferred register a Mine Mine no Mi addon needs (abilities, items, effects, entity types, morphs, particles, sounds...) bound to **your** mod id. Create exactly one, and hold it in a constant:
+`scaledDamage` is there because Mine Mine no Mi multiplies the damage of every ability by 0.4. Write your damage in real health points and pass it through `scaledDamage`: [Damage](core-concepts/damage.md).
 
-```java title="MyRegistry.java"
-public class MyRegistry {
+## 5. Names and pictures
 
-    public static final AkumaRegistry REGISTRY = new AkumaRegistry(MyMod.MODID);
-}
-```
+<!-- code: en_us.json title="src/main/resources/assets/mymod/lang/en_us.json" -->
 
-!!! tip "Wrap it in a facade"
-    The addons built on AkumaLib wrap the registry in a static class that forwards the methods they use, so call sites read `MyRegistry.registerItem(...)` and the mod id is written in one place. Forward only what you call: a delegation method nobody uses still has to be re-checked every time the library changes.
+<!-- code: my_my_no_mi.json title="src/main/resources/assets/mymod/models/item/my_my_no_mi.json" -->
 
-## 3. Attach the deferred registers to the event bus
+Two pictures to draw, in `src/main/resources/assets/mymod/textures/`:
 
-In your mod constructor, register every deferred register you use on the **mod** event bus:
-
-```java title="MyMod.java"
-@Mod(MyMod.MODID)
-public class MyMod {
-
-    public static final String MODID = "mymod";
-
-    public MyMod() {
-        IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
-
-        MyRegistry.REGISTRY.ABILITIES.register(modEventBus);
-        MyRegistry.REGISTRY.ITEMS.register(modEventBus);
-        MyRegistry.REGISTRY.SOUNDS.register(modEventBus);
-
-        MyAbilities.init();
-        MyItems.init();
-    }
-}
-```
-
-!!! note "On 1.21.1 (NeoForge)"
-    The mod constructor receives the mod event bus and the mod's container instead of asking for them: `public MyMod(IEventBus modEventBus, ModContainer container)`, with `IEventBus` from `net.neoforged.bus.api` and `ModContainer` from `net.neoforged.fml`. The `register(modEventBus)` lines and the `init()` calls stay the same.
-
-`AkumaRegistry` carries one deferred register per kind of entry an addon may add:
-
-| Register | For |
+| File | What |
 |---|---|
-| `ABILITIES`, `MORPHS` | abilities and Zoan forms |
-| `ITEMS`, `BLOCKS`, `ENTITY_TYPES`, `CREATIVE_MODE_TABS` | items, blocks, entities, tabs |
-| `EFFECTS`, `ATTRIBUTES`, `SOUNDS`, `PARTICLE_TYPES`, `PARTICLE_EFFECTS` | effects, attributes, sounds, particles |
-| `PROFESSIONS` | [professions](professions/index.md) |
-| `MENUS`, `BLOCK_ENTITY_TYPES`, `RECIPE_TYPES`, `RECIPE_SERIALIZERS` | workstations: their screen, block entity and recipes |
-| `FLUIDS`, `FLUID_TYPES` | fluids, and the type that says how one behaves (swimming, boats, fog) |
-| `DENSITY_FUNCTION_TYPES`, `BIOME_SOURCES`, `CHUNK_GENERATORS`, `FEATURES`, `PLACEMENT_MODIFIER_TYPES` | terrain of your own: their codecs and types, the instances coming from datagen |
-| `STRUCTURE_TYPES`, `STRUCTURE_PLACEMENT_TYPES`, `STRUCTURE_PIECE_TYPES` | structures; a piece type left unregistered loses its structure on reload |
+| `items/my_my_no_mi.png` | the fruit. The folder is `items`, with an **s** |
+| `abilities/ground_slam.png` | the ability's icon |
 
-Put every register you fill on the bus; an empty one on the bus costs nothing. [The registry](core-concepts/registry.md) lists every `register...` method that fills them.
+To find the fruit in the wooden Devil Fruit boxes:
 
-!!! warning "A deferred register that never reaches the bus fails silently"
-    Its entries simply never appear. There is no error and nothing in the log. When your first projectile, effect or sound "does nothing", check this line first.
+<!-- code: wooden_box.json title="src/main/resources/data/mymod/akumalib/dfboxes/wooden_box.json" -->
 
-## 4. Touch your holder classes
+## 6. Try it
 
-This is the trap everyone falls into once.
+1. Start the game from your project (`runClient`) and open a world with commands on.
+2. `/give @s mymod:my_my_no_mi`, then eat the fruit.
+3. Press **R**. The first time, make your character and press **Finish**, then press **R** again.
+4. Open **Abilities**, and drag Ground Slam to the bar.
+5. Press **Left Alt**, stand near a zombie, and press **1**.
 
-Abilities, items and effects are created from `static final` fields. Java only runs a static initialiser the **first time the class is used**, and that first use is often a player eating a fruit, long after Forge has closed its registries. The deferred register then throws:
+| What you see | Why |
+|---|---|
+| on 1.20.1, the game stops at once with `InvalidInjectionException` | the `minecraft { runs` lines are missing in `build.gradle` |
+| the fruit does not exist | its `register` line is missing in `MyMod` |
+| `Cannot register new entries to DeferredRegister` | a `load` line is missing in `MyContent` |
+| a black and purple square | the picture is missing, or it is in `textures/item` instead of `textures/items` |
+| the abilities are not grouped under the fruit | the fruit was registered with `registerItem` instead of `registerFruitItem` |
+| `ability.mymod.ground_slam` as a name | the lang file is missing, or not at that path |
 
-```text
-Cannot register new entries to DeferredRegister after RegisterEvent has been fired
-```
+## Next
 
-and the stack trace names whichever of **your** classes happened to load first, with no hint that a static initialiser simply ran too late.
-
-The fix is to load every holder class from the mod constructor, which the `init()` calls above do:
-
-```java title="MyAbilities.java"
-public class MyAbilities {
-
-    public static void init() {
-        touch(MyFirstAbility.INSTANCE);
-        touch(MySecondAbility.INSTANCE);
-    }
-
-    private static void touch(Object obj) {
-    }
-}
-```
-
-!!! danger "Nothing checks this for you"
-    Both orderings compile. Every time you add an ability, add its `touch(...)` line, or it registers too late and crashes the game on startup.
-
-## 5. Register your first ability
-
-`registerAbility` records the display name for translation and registers the `AbilityCore`:
-
-```java title="MyFirstAbility.java"
-public class MyFirstAbility extends Ability {
-
-    private static final float COOLDOWN = 100.0F;
-
-    public static final RegistryObject<AbilityCore<MyFirstAbility>> INSTANCE =
-            MyRegistry.REGISTRY.registerAbility("my_first_ability", "My First Ability", (id, name) -> {
-                Component[] desc = AbilityHelper.registerDescriptionText(MyMod.MODID, id,
-                        ImmutablePair.of("Does something to everything nearby.", null));
-                return new AbilityCore.Builder<>(id, name, AbilityCategory.DEVIL_FRUITS, MyFirstAbility::new)
-                        .addDescriptionLine(desc)
-                        .addAdvancedDescriptionLine(AbilityDescriptionLine.NEW_LINE,
-                                CooldownComponent.getTooltip(COOLDOWN))
-                        .setIcon(new ResourceLocation(MyMod.MODID, "textures/abilities/my_first_ability.png"))
-                        .build(MyMod.MODID);
-            });
-
-    public MyFirstAbility(AbilityCore<MyFirstAbility> core) {
-        super(core);
-        this.addUseEvent(this::onUseEvent);
-    }
-
-    private void onUseEvent(LivingEntity entity, IAbility ability) {
-        // ... the technique ...
-        this.cooldownComponent.startCooldown(entity, COOLDOWN);
-    }
-}
-```
-
-Then add the translations the registry expects:
-
-```json title="src/main/resources/assets/mymod/lang/en_us.json"
-{
-  "ability.mymod.my_first_ability": "My First Ability",
-  "ability.mymod.my_first_ability.description.0": "Does something to everything nearby."
-}
-```
-
-## 6. Register a Devil Fruit
-
-A fruit is an `AkumaNoMiItem` listing the ability cores it grants. Register it with `registerFruitItem`:
-
-```java title="MyItems.java"
-public static final RegistryObject<AkumaNoMiItem> MY_MY_NO_MI = MyRegistry.REGISTRY.registerFruitItem(
-        "My My no Mi",
-        () -> new AkumaNoMiItem(1, FruitType.PARAMECIA, MyFirstAbility.INSTANCE));
-```
-
-The registry name comes from the display name: whitespace becomes `_` and `, : - ' #` are dropped, so `"My My no Mi"` registers as `my_my_no_mi`.
-
-!!! danger "`registerFruitItem`, never `registerItem`, for a fruit"
-    A fruit registered as a plain item loads, drops, can be eaten and grants its abilities, but those abilities are never grouped in the ability menu. Nothing logs the difference.
-
-!!! warning "Item textures live in `textures/items/`, plural"
-    Put the texture at `assets/mymod/textures/items/my_my_no_mi.png`, with the model's `layer0` pointing at `mymod:items/my_my_no_mi`. The vanilla singular `textures/item/` shows the right icon in the inventory and the missing-texture square in the base mod's ability screen, which builds the path by convention. The log names the file it wanted.
-
-!!! warning "Put it in a Devil Fruit box with a data file"
-    Since 3.0.0 `registerFruitItem` does not put the fruit in a box. Add it to `data/mymod/akumalib/dfboxes/<box>.json`, in the box of its tier (1 wooden, 2 iron, 3 golden): see [Devil Fruit boxes](loot-injection/devil-fruit-boxes.md). A fruit in no box is named in the log at server start.
+- Make something else: [I want to…](i-want-to.md)
+- Before you publish: [the rules to know first](core-concepts/index.md)
+- Work on your addon with AkumaLib's own code open beside it: [Work beside the library](development.md)

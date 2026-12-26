@@ -6,7 +6,7 @@ The world events and the loot injection are in this section too: [World events](
 
 ## The registers
 
-Your `AkumaRegistry` carries a deferred register for each of these, like every other kind of entry. Put every one you fill on the mod event bus, as in [Getting started](../getting-started.md#3-attach-the-deferred-registers-to-the-event-bus).
+Your `AkumaRegistry` carries a deferred register for each of these, like every other kind of entry. Put every one you fill on the mod event bus, as in [Your first technique](../getting-started.md#3-attach-the-deferred-registers-to-the-event-bus).
 
 | Register | For |
 |---|---|

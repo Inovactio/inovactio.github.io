@@ -19,7 +19,7 @@ docs/
 │                  when Mine Mine no Mi or AkumaLib moves on
 ├── assets/home/   the home page's pictures, reduced from the mods' own (keep them light: 560 x 260 at most for a card)
 ├── mods/<mod>/    player wiki, one folder per mod
-└── akumalib/      AkumaLib developer documentation
+└── akumalib/      AkumaLib developer documentation: its only home, nothing of it is written in AkumaLib's repository
 ```
 
 ## 3D models
@@ -30,6 +30,21 @@ A page shows models with `<div class="model-viewer" data-models="..." data-ids="
 - its small picture goes in `thumbs/<id>.webp` beside it (240 x 180, transparent, the viewer's start view);
 - its size in the game and its see-through or glowing textures go in `hooks/model_viewers.json`, read from the mod's
   released code. A model without a size there shows none: never guess one.
+
+## AkumaLib's pages
+
+- One page, one need: what it is for, a picture, a small example, the settings in a table, the traps, the pages beside it.
+  Plain English, short. What only we need (defects, how a fix was found) stays out.
+- **The code comes from `samples/akumalib/`**, a folder for each Minecraft version. `<!-- code: Name#part title="File.java" -->`
+  shows a part of it, in two tabs, or in one block when both versions are the same. After a change:
+  `samples/akumalib/check.sh <a NeoForge 1.21.1 project built once>` compiles both versions.
+- `classes: [Name, ...]` in a page's front matter gives the import lines under its title, and makes it those classes' page.
+- **The list of classes** is `docs/akumalib/classes.json`. At each AkumaLib release, on its released code:
+  `python -I -X utf8 tools/akumalib_classes.py <AkumaLib 1.21.1> <AkumaLib 1.20.1>`. The words for a class without a comment
+  are in `tools/akumalib_texts.json`.
+- **A page that moves** gets a line in `hooks/akumalib_moves.json`, a part of a page in `hooks/akumalib_anchors.json`: the old
+  address then leads to the new one.
+- On these pages the search box reads their own index (`hooks/akumalib_docs.py`, `overrides/main.html`).
 
 ## Building locally
 

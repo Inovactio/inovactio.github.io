@@ -1,0 +1,10 @@
+{
+  "target": "mineminenomi:dfboxes/wooden_box",
+  "pools": [
+    {
+      "name": "mineminenomi:fruits",
+      "inject": "add",
+      "entries": [ { "type": "minecraft:item", "name": "mymod:my_my_no_mi" } ]
+    }
+  ]
+}

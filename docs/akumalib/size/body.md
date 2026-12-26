@@ -1,6 +1,6 @@
 # What `SIZE` does to a body
 
-For players and every living entity, with or without a form: a full form or a hybrid is its own box grown by `SIZE` (a 12-block giant in a full form 1.7 high is 11.3 high). For abilities, a hybrid still counts as no form (see [Abilities](abilities.md)): the body follows the hybrid, the reach and damage do not, unless it is [declared to grow its user](forms.md#a-hybrid-that-makes-its-user-bigger-declarehybrid).
+For players and every living entity, with or without a form: a full form or a hybrid is its own box grown by `SIZE` (a 12-block giant in a full form 1.7 high is 11.3 high). For abilities, a hybrid still counts as no form (see [Abilities](index.md)): the body follows the hybrid, the reach and damage do not, unless it is [declared to grow its user](forms.md#a-hybrid-that-makes-its-user-bigger-declarehybrid).
 
 - **Box**: the standing, crouching and swimming boxes are grown by `SIZE`. A player's own box too (`PlayerSizeMixin`): before 6.0.0, `SIZE` grew a player's abilities and drawing but not his box.
 - **Eyes**: at the real height of the grown body (a player at `SIZE` 4 sees from 6.48, not 1.62).

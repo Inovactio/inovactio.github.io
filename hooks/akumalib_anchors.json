@@ -1,0 +1,70 @@
+{
+ "utilities/targeting.md": {
+  "mistakenenemies": "utilities/sides.md#mistakenenemies",
+  "factionrules": "utilities/sides.md#factionrules",
+  "strikemarks": "utilities/sides.md#strikemarks",
+  "masters-whose-a-creature-is": "utilities/sides.md#masters"
+ },
+ "ability-base-classes/grabs.md": { "ranged-grabs-begingrab": "ability-base-classes/grabs.md#grabability" },
+ "ability-base-classes/dives-and-gusts.md": { "serveraim": "ability-base-classes/dives-and-gusts.md#good-to-know" },
+ "ability-base-classes/movement.md": { "groundability": "ability-base-classes/movement.md#traps" },
+ "ability-base-classes/spreading-blocks.md": { "throughput-four-budgets": "ability-base-classes/spreading-blocks.md#settings" },
+ "ability-base-classes/terrain.md": {
+  "the-three-column-modes": "ability-base-classes/terrain.md#blockwaveability",
+  "driving-the-wave": "ability-base-classes/terrain.md#blockwaveability"
+ },
+ "ability-base-classes/underground.md": {
+  "what-the-subclass-gives": "ability-base-classes/underground.md#settings",
+  "what-lets-him-in": "ability-base-classes/underground.md#what-the-ground-is",
+  "how-it-ends": "ability-base-classes/underground.md#what-the-ground-is"
+ },
+ "core-concepts/charges.md": { "what-an-interrupted-charge-should-cost": "core-concepts/charges.md#chargeguard" },
+ "core-concepts/damage.md": {
+  "declare-damage-in-real-hp-scale-at-the-call-site": "core-concepts/damage.md#the-x04-factor",
+  "hurtburst-for-bursts-only": "core-concepts/damage.md#invulnerability-frames"
+ },
+ "development.md": {
+  "building-akumalib-from-source": "development.md#developing-an-addon-alongside-the-library",
+  "two-consumption-modes": "development.md#developing-an-addon-alongside-the-library",
+  "the-jar-trap": "development.md#developing-an-addon-alongside-the-library",
+  "mixins": "utilities/mixin-report.md"
+ },
+ "utilities/ability-helpers.md": {
+  "sharedcooldowns": "utilities/ability-helpers.md#life",
+  "gatedunlocks": "utilities/ability-helpers.md#life",
+  "visualbolts-since-690": "utilities/ability-helpers.md#others",
+  "barehand-a-held-sword-adds-nothing-to-a-cut-of-the-body-or-of-the-fruit": "utilities/ability-helpers.md#barehand",
+  "small-helpers-moved-from-missing-missing-no-mi-440": "utilities/ability-helpers.md#others",
+  "abilityidlist-a-list-of-abilities-a-data-pack-can-change": "utilities/ability-helpers.md#others"
+ },
+ "utilities/ammo-stores-and-markers.md": {
+  "ammosources": "ability-base-classes/items-and-blocks.md#ammosources",
+  "challengebag-what-follows-the-bag-through-a-challenge": "ability-base-classes/items-and-blocks.md#small-ones",
+  "personalfurnace-a-furnace-a-player-carries": "ability-base-classes/items-and-blocks.md#personalfurnace",
+  "screenmarkers": "ability-base-classes/items-and-blocks.md#screenmarkers",
+  "akumaamounts": "ability-base-classes/items-and-blocks.md#small-ones",
+  "inohelper": "ability-base-classes/items-and-blocks.md#small-ones"
+ },
+ "utilities/effects.md": {
+  "effectshelper": "utilities/effects.md#small-ones",
+  "drinks-that-make-drunk-akumalibmakes_drunk": "utilities/effects.md#small-ones",
+  "slower-hunger-satietyeffect": "utilities/effects.md#small-ones",
+  "elements-meet-states-akumareactions": "utilities/effects.md#reactions",
+  "wind-blows-clouds-away-winds": "utilities/effects.md#small-ones"
+ },
+ "utilities/motion.md": {
+  "the-speed-curve": "utilities/motion.md#pull",
+  "the-vertical-component": "utilities/motion.md#pull",
+  "replace-or-add": "utilities/motion.md#pull",
+  "pushing-along-a-direction": "utilities/motion.md#push",
+  "away-from-the-user": "utilities/motion.md#push",
+  "a-long-leap-and-the-flying-is-not-enabled-kick": "utilities/motion.md#push",
+  "a-blow-that-pushes-further-blowpushes": "utilities/motion.md#push"
+ },
+ "utilities/tick-queue.md": {
+  "serverscopedmap": "utilities/ability-helpers.md#serverscopedmap",
+  "abilitylifecycle": "utilities/ability-helpers.md#life",
+  "timemarks": "utilities/ability-helpers.md#timemarks"
+ },
+ "utilities/tooltips.md": { "one-page-a-mode-modetooltips": "utilities/tooltips.md#modetooltips" }
+}

@@ -20,6 +20,16 @@
   {% endif %}
 {% endblock %}
 
+{#- AkumaLib's pages have their own styles, script (hooks/akumalib_docs.py) and search data. -#}
+{% block styles %}
+  {{ super() }}
+  {% if page and page.url.startswith("akumalib/") %}<link rel="stylesheet" href="{{ 'assets/stylesheets/akumalib.css' | url }}">{% endif %}
+{% endblock %}
+{% block scripts %}
+  {{ super() }}
+  {% if page and page.url.startswith("akumalib/") %}<script src="{{ 'assets/javascripts/akumalib.js' | url }}"></script>{% endif %}
+{% endblock %}
+
 {#- The search data (1.2 MB) waits for the reader to come to the search box: Material asks for it on every first
     visit. A page opened from a search result (?h=) or with a search (?q=) loads it at once. -#}
 {% block config %}
@@ -36,6 +46,9 @@
       }
       XMLHttpRequest.prototype.open = function (method, url) {
         this.searchData = /search_index\.json$/.test(url);
+        {%- if page and page.url.startswith("akumalib/") %}
+        if (this.searchData) arguments[1] = String(url).replace("search_index.json", "akumalib_index.json");
+        {%- endif %}
         return open.apply(this, arguments);
       };
       XMLHttpRequest.prototype.send = function () {

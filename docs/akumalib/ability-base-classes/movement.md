@@ -1,227 +1,142 @@
-# Movement
+---
+title: Dashes, stomps, flights
+description: Dash, teleport, stomp, fly in two forms, walk through walls. MoveAbility, InstantDashAbility, StompAbility, TwoFormFlightAbility and more.
+classes: [MoveAbility, DashAbility, InstantDashAbility, StompAbility, GroundAbility, TwoFormFlightAbility, AkumaFlight, FlightAbilityWrapperGoal, BlockPassageAbility, AkumaSweep, LateSteps]
+---
 
-Dashes, teleports, stomps, and the ground check they often need.
+# Dashes, stomps, flights
 
-## `MoveAbility`
+| You want | Class |
+|---|---|
+| a rush along the look that hurts whoever is on the way | [`MoveAbility`](#moveability) |
+| Mine Mine no Mi's dash, with something at its start and its end | [`DashAbility`](#dashability) |
+| a teleport that hits what is on the way | [`InstantDashAbility`](#instantdashability) |
+| a blow on the ground, on everybody around | [`StompAbility`](#stompability) |
+| wings, in a beast form and in a hybrid | [`TwoFormFlightAbility`](#twoformflightability) |
+| to walk through walls | [`BlockPassageAbility`](#blockpassageability) |
 
-A held dash: the user is driven along their look direction for a few ticks and hurts what they pass through.
+A dive, a leap or a rush through a crowd: [Dives, leaps and gusts](dives-and-gusts.md). Under the ground: [Under the ground](underground.md).
 
-```java
-public class MyChargeAbility extends MoveAbility {
+## A rush: `MoveAbility` { #moveability }
 
-    public MyChargeAbility(AbilityCore<MyChargeAbility> core) {
-        super(core);
-    }
+<!-- code: RamAbility#main title="RamAbility.java" -->
 
-    @Override public float getDashCooldown() { return 160.0F; }
-    @Override public float getDamage() { return AkumaAbilityHelper.scaledDamage(6.0F); }
-    @Override public float getRange() { return 1.5F; }
-    @Override public double getSpeed() { return 1.8; }
+- A press starts it, for `getHoldTime()` ticks. A second press stops it. The cooldown comes at its end.
+- The user goes where they look, and still falls: call `setNoGravity()` in your constructor for a straight line.
+- Each body is struck at most once every 10 ticks.
+- `isParallel()`: `true` to run beside other lasting abilities.
 
-    @Override
-    public void onTargetHit(LivingEntity entity, LivingEntity target, float damage, DamageSource source) {
-        // knockback, an effect... only called when the damage landed
-    }
-}
-```
+## The base mod's dash: `DashAbility` { #dashability }
 
-- Pressing starts the dash for `getHoldTime()` ticks (default `10`); pressing again stops it.
-- Each tick, the user's velocity is set along the look direction at `getSpeed()`. Gravity still applies unless you call `setNoGravity()`.
-- Targets within `getRange()` are hurt through `hurtBurst`, **at most once every 10 ticks each**, and `onTargetHit` runs for each hit that landed.
-- The cooldown starts when the dash ends.
-- A player whose game is far (*since 7.4.0*) strikes whom a player next door would: his last steps are heard a round trip after they are sent, once the dash is over, and whoever he goes through on them is struck then. Not when something stopped the dash: a blow that calls `stopContinuity`, a second press, a wall. Nothing changes for an NPC or without latency.
-- A subclass with a tick of its own (one that overrides `duringContinuity` without `super`) gets that by three lines, with the base's `lateSteps`: see [Sweeps and late steps](../utilities/late-rushes.md).
+The same dash as Mine Mine no Mi's, with two methods to fill in: `startContinuityEvent`, right after the user has moved, and `endContinuityEvent`, right after the stop. `onTargetHit` is yours to write.
 
-!!! warning "The damage is raw"
-    Return `AkumaAbilityHelper.scaledDamage(realHp)` from `getDamage()`.
+## A teleport: `InstantDashAbility` { #instantdashability }
 
-Override `getDamageSource(entity)` for a custom source, and `isParallel()` if the dash must run alongside other continuous abilities.
+![A sky dweller vanishes and appears behind a villager](../../mods/race-race-no-mi/animations/sky-divine-stride.webp){ .akl-film }
 
-## `DashAbility`
+<!-- code: BlinkAbility#main title="BlinkAbility.java" -->
 
-The base mod's own `DashAbility`, with two hooks added: `startContinuityEvent` runs right **after** the native dash has moved the user, and `endContinuityEvent` right after the native stop and cooldown. Use them for animations and effects without reimplementing the dash. `onTargetHit` stays abstract.
+- The user stands still during the cast, and a player cannot turn more than 45 degrees away.
+- **A second press cancels it**: no teleport, no cooldown.
+- It stops at the first block, and hits everybody on the way once, over `GetWidth()` blocks (2.5).
+- `PlaySound(user)` changes its sound, `SpawnParticles(target)` shows a hit.
 
-## `InstantDashAbility`
-
-A charged teleport: the user charges briefly, then reappears further along their look direction, hitting everything on the path.
-
-```java
-public class MyBlinkAbility extends InstantDashAbility {
-
-    public MyBlinkAbility(AbilityCore<MyBlinkAbility> core) {
-        super(core);
-    }
-
-    @Override public float GetDashDistance() { return 12.0F; }
-    @Override public float GetDamage() { return AkumaAbilityHelper.scaledDamage(5.0F); }
-    @Override public float GetChargeTime() { return 1.0F; }
-    @Override public float GetCooldown() { return 120.0F; }
-}
-```
-
-- During the charge the user is rooted, and a player's camera cannot turn more than 45 degrees away from where the charge started.
-- **Pressing again during the charge cancels the dash**: no teleport, and no cooldown.
-- The teleport stops at the first block on the path, and short of the first projectile in the way. Every target along the path is hit once through `hurtBurst`, over a width of `GetWidth()` blocks (default `2.5`). Override it for a narrower or wider dash.
-- It plays the base mod's dash swoosh: override `hasSound()` or `PlaySound(entity)` to change it, and `hasParticles()` / `SpawnParticles(target)` for hit particles.
-- The base mod's momentum check applies: a body that cannot jump cannot dash.
-
-!!! warning "The damage is raw"
-    Return `AkumaAbilityHelper.scaledDamage(realHp)` from `GetDamage()`.
-
-!!! danger "Animations started before the cooldown are cut off"
-    The cooldown start event stops the ability's `animationComponent`, right after the teleport. An animation meant to be seen as the user arrives must be started **after** that, by overriding `startCooldownEvent` and calling `super` first:
+??? note "A pose at the arrival"
+    The start of the cooldown stops the ability's pose. To show one as the user arrives, start it after that:
 
     ```java
     @Override
-    public void startCooldownEvent(LivingEntity entity, IAbility ability) {
-        super.startCooldownEvent(entity, ability);
-        this.animationComponent.start(entity, MyAnimations.ARRIVE, 8);
+    public void startCooldownEvent(LivingEntity user, IAbility ability) {
+        super.startCooldownEvent(user, ability);
+        this.animationComponent.start(user, MyAnimations.ARRIVE, 8);
     }
     ```
 
-## `StompAbility`
+## A stomp: `StompAbility` { #stompability }
 
-A charged area stomp: the user is rooted while charging, then everything around them is hurt, and optionally the blocks around them are affected.
+A whole example: [Your first technique](../getting-started.md#4-the-ability).
 
-```java
-public class MyStompAbility extends StompAbility {
-
-    public MyStompAbility(AbilityCore<MyStompAbility> core) {
-        super(core);
-    }
-
-    @Override public int getRadius() { return 6; }
-    @Override public int getDamage() { return (int) AkumaAbilityHelper.scaledDamage(8.0F); }
-    @Override public double getCooldown() { return 240.0; }
-
-    @Override
-    protected void applyEffectToTarget(LivingEntity owner, LivingEntity target, IAbility ability) {
-        // only called when the damage landed
-    }
-}
-```
-
-| Override | Default | Meaning |
+| Method | Default | What it does |
 |---|---|---|
-| `isChargeable()` | `true` | `false` stomps on the press |
-| `getChargeTime()` | `20` | charge length |
-| `isStuckWhileCharging()` | `true` | root the user and play the aiming pose. Both are released too when the charge is stopped from outside |
-| `getRadius()` | `8` | area radius |
-| `getDamage()` | `20` | damage, **raw** |
-| `getCooldown()` | `200` | cooldown |
-| `hasEffectOnBlock()` | `false` | whether `applyEffectOnBlock` runs on nearby blocks |
-| `getBlockPredicate(entity)`, `getBlockPos(entity)` | | which blocks, around which centre |
-| `afterStomp(entity, ability)` | nothing | runs after the stomp |
+| `getRadius()` | `8` | how far around, in blocks |
+| `getDamage()` | `20` | the damage, before the 0.4: pass it through `scaledDamage`. 20 is 8 health points |
+| `getChargeTime()` | `20` | the cast |
+| `isChargeable()` | `true` | `false`: no cast |
+| `isStuckWhileCharging()` | `true` | the user cannot move during the cast |
+| `getCooldown()` | `200` | the cooldown |
+| `applyEffectToTarget(user, target, ability)` | nothing | for each body it hurt |
+| `hasEffectOnBlock()`, `applyEffectOnBlock(user, pos, ability)` | `false` | for each block around: return `true` from the first |
+| `afterStomp(user, ability)` | nothing | once, right after |
 
-Targets are hurt through `hurtBurst`, and `applyEffectToTarget` only runs when the damage landed. A `blockPlacingHelper` is provided and cleared at each use, to track blocks the stomp places.
+## Wings: `TwoFormFlightAbility` { #twoformflightability }
 
-!!! warning "`getDamage()` returns an `int`, and it is raw"
-    Scale and round explicitly, as above. The default of `20` deals 8 real HP.
+A flight for a fruit with two flying forms, each with its speed. The player takes off with a double jump and flies where they look.
 
-## `GroundAbility`
+<!-- code: WingsAbility#main title="WingsAbility.java" -->
 
-A minimal base for techniques that must be used standing on the ground. It adds `ensureOnGroundOrNotify(user)`, which returns `false` in mid-air and tells a player why.
+Turn it on and off with the forms, in each form's ability:
 
-```java
-private void onUseEvent(LivingEntity entity, IAbility ability) {
-    if (!this.ensureOnGroundOrNotify(entity)) {
-        return;
-    }
-    // ...
-}
-```
+<!-- code: WingedPoint#switch title="in the ability that takes the form" -->
 
-The same check is available anywhere as `AkumaAbilityHelper.ensureOnGroundOrNotify(user)`.
+- `speedMultiplier(user)` makes the flier faster for a while.
+- `AkumaFlight.isFlying(entity)` says whether a body flies. `AkumaFlight.pose(entity, animationComponent)`, each tick of the form, plays the flying pose in the air and stops it on the ground.
 
-## `TwoFormFlightAbility`
+!!! warning "It is not the game's own flight"
+    `player.getAbilities().flying` stays false: the flight turns gravity off. Never turn a paused flight back on yourself: seastone and protected areas pause it on purpose.
 
-*Since 2.6.0.* The flight of a Zoan with two flying forms, in the shape of the base mod's `PhoenixFlightAbility`: a `PropelledFlightAbility` (double jump to take off, a stamina gauge, velocity along the look vector) whose speed depends on the form held.
+### NPCs that fly { #npcs-that-fly }
 
-```java
-public class MyFlight extends TwoFormFlightAbility {
+The base mod's flight is for players only. One line on your passive makes NPCs fly too:
 
-    private static final Form FULL = new Form(MyFullPoint.INSTANCE, MyMorphs.FULL,
-            0.74F, 0.50F, 0.0052F, 0.0035F);    // sprint and cruise speed, sprint and cruise acceleration
-    private static final Form HYBRID = new Form(MyHybridPoint.INSTANCE, MyMorphs.HYBRID,
-            0.60F, 0.41F, 0.0042F, 0.0028F);
+<!-- code: WingedPoint#npc title="the flight's core" -->
 
-    public MyFlight(AbilityCore<MyFlight> core) {
-        super(core, 96, FULL, HYBRID);           // the ceiling, in blocks above the ground
-    }
-}
-```
+The NPC circles its target, makes a low pass every 5 seconds, and rests on the ground 10 seconds out of 30, which gives a player without a bow a chance.
 
-- **The gate** is the forms' point abilities being continuous, which is what the Phoenix checks, rather than the morph, which lags a tick behind on a switch.
-- **The speed** is read off the morph that is active: what the body currently is decides how fast it flies.
-- **`speedMultiplier(entity)`** scales both the top speed and the acceleration, for an effect that makes the flier faster. `getSpeed` stays overridable for a technique that drives the flight (a swoop).
+??? note "Change how it flies"
+    - `setHeight(8)` and `setRadius(6)`: the circle, in blocks. `setPassEvery(100, 30)`: a pass every 100 ticks, for 30.
+    - `setFlyTicks(400)` and `setRestTicks(200)`: in the air, then on the ground.
+    - `setSpeed(0.5F)`: for a flight that has no speed of its own.
+    - `yieldTo(MyDiveAbility.INSTANCE)`: lets that ability move the body. Dives and rushes are known already.
+    - An ability used from right above the target goes on `AboveTargetAbilityWrapperGoal`.
 
-Switch the flight on and off with the forms, from each point's continuity events, with `AkumaFlight`:
+## Through walls: `BlockPassageAbility` { #blockpassageability }
 
-```java
-this.continuousComponent
-        .addStartEvent((entity, ability) -> AkumaFlight.takeOff(entity, MyFlight.INSTANCE))
-        .addEndEvent((entity, ability) -> AkumaFlight.land(entity, MyFlight.INSTANCE));
-```
+The user passes through blocks and breaks nothing.
 
-!!! warning "The base mod's flight is not vanilla flight"
-    `PropelledFlightAbility` never sets `player.getAbilities().flying`: it turns gravity off and drives the velocity itself. Read `isNoGravity()` if you need to know whether a player is flying, and never enable a flight through a pause (`takeOff` refuses to) - haki overuse, Seastone and protected areas pause a passive to take flight away.
+<!-- code: PhaseAbility#main title="PhaseAbility.java" -->
 
-A winged form's pose only in flight, never on a jump: `AkumaFlight.isFlying(entity)` (gravity off, not on the ground, in
-water or riding; either side), and `AkumaFlight.pose(entity, animationComponent)` each tick of the form, which plays the
-base mod's `ASSAULT_FLY` while it flies (a player's own flight too) and stops it otherwise (*since 6.8.0*).
+- At the end, the body is put in the first room above it. `wayOut(level, user)` changes the place.
+- `onPassageTick(level, user)` runs each tick, on the server.
+- Bedrock and portals are never entered: such a passage ends. `isRestricted(level, pos)` tells you beforehand.
 
-### NPCs that fly
+!!! warning "`steer` runs in the player's game too"
+    Read only what both sides know: the keys, the look, the blocks. Not a field that only the server sets.
 
-*Since 5.0.0.* The base mod's flight works for players only: an NPC that draws the fruit takes the forms and stays on the ground. Give the flight passive a goal wrapper, `FlightAbilityWrapperGoal`, and the NPC flies from the server, with no input:
+## A rush of your own { #late-rushes }
 
-```java
-new AbilityCore.Builder<>(id, name, AbilityCategory.DEVIL_FRUITS, AbilityType.PASSIVE, MyFlight::new)
-        .addGoalWrapper((mob, core) -> new FlightAbilityWrapperGoal<>(mob, core).yieldTo(MyStoopAbility.INSTANCE))
-```
+*Since 7.4.0, on 1.21.1 only.* The server hears of a player by steps, sometimes long, sometimes late: a search round the last one misses whom they went through. `MoveAbility` and the rushes of the next page handle it. For a rush you write yourself, two classes do.
 
-- Any flight passive takes it: a `PropelledFlightAbility` flies at its own top speed, any other one (the base mod's `FlyAbility`, players only too) at `setSpeed` blocks a tick (0.5).
-- It takes off while the flight may be used (a flying form held: the same gate as a player's) and the target is seen, then circles the target 8 blocks above and 6 out (`setHeight`, `setRadius`), and every 5 seconds makes a low pass for 1.5 seconds, a block and a half beside its head (`setPassEvery(100, 30)`).
-- After 20 seconds in the air it comes down and rests 10 seconds on the ground (`setFlyTicks(400)`, `setRestTicks(200)`): a player with no bow gets his chance. It also comes down when the target is gone, or hidden from it for 3 seconds (*since 7.4.0*: a tree or a post it flies behind no longer brings it down), and falls when the form ends, as a player does.
-- While a dive (`DiveStrikeAbility`) or a rush (`RushThroughAbility`) runs, or a technique named in `yieldTo` (a stoop that drives the body itself), the goal lets it move the body. It flies through every other one: a hold carried off, a haki or a buff that lasts the whole fight.
-- A technique used from right over the target (a stoop, a talon that seizes) goes on `AboveTargetAbilityWrapperGoal`: it starts in the air within `setReach` blocks of the target side to side (3) and `setMinDrop` above it (2), where the low passes take the NPC, and ends with its continuity. A dive from the circle (`DiveStrikeAbility`) goes on the base mod's `Repeater`, which turns the NPC to its target first.
+<!-- code: RushExamples#sweep title="AkumaSweep: whom the user went through" -->
 
-## `BlockPassageAbility`
+<!-- code: RushExamples#late title="LateSteps: the last steps, heard late" -->
 
-A technique during which its user passes through blocks: a dive under the ground, a walk through a wall. Nothing is dug: the blocks are passed through, as in the base mod's own Free Swimming.
+??? note "Good to know"
+    - Size the width you give `AkumaSweep` (1.5 here) yourself for a big user: `AkumaSize.reach(user, this, 1.5)`. It is never less than half their body. Walls stop the blow.
+    - Call `steps.forget()` when something stopped the rush: a wall, a second press, its first blow.
+    - For an NPC, or a player close to the server, `finish` does nothing.
+    - A subclass of `MoveAbility` with a tick of its own calls `lateSteps.heard` and `lateSteps.sent` in it.
+    - To test it as a player far from the server: [Test players](../utilities/test-players.md#a-player-whose-game-is-far).
 
-```java
-public class MyDiveAbility extends BlockPassageAbility {
+## Traps
 
-    public MyDiveAbility(AbilityCore<MyDiveAbility> core) {
-        super(core);
-        this.addUseEvent(this::onUse);
-    }
+!!! warning "The damage is before the 0.4"
+    `getDamage()` of a `MoveAbility`, `GetDamage()` of an `InstantDashAbility` and `getDamage()` of a stomp go as they are to the base mod: return `AkumaAbilityHelper.scaledDamage(...)`, inside `Math.round(...)` for a stomp, whose damage is a whole number.
 
-    private void onUse(LivingEntity entity, IAbility ability) {
-        if (this.isPassing()) {
-            this.endPassage(entity);
-        } else {
-            this.startPassage(entity, 160.0F);
-        }
-    }
+!!! tip "Only on the ground"
+    `AkumaAbilityHelper.ensureOnGroundOrNotify(user)` returns `false` in the air and tells the player why. `GroundAbility` is a base class that has it.
 
-    @Override
-    protected Vec3 steer(LivingEntity entity) {
-        return walking(entity).scale(0.22D);
-    }
+## See also
 
-    @Override
-    protected void onPassageEnd(LivingEntity entity) {
-        this.cooldownComponent.startCooldown(entity, 100.0F + this.passedTicks() / 2.0F);
-    }
-}
-```
-
-- `steer(entity)` gives the velocity of the tick, or null to leave the body its own. `walking(entity)` is the walking keys as a direction on the ground.
-- `onPassageTick(level, entity)` runs on the server every tick: an effect to keep up, particles, a reason to end early.
-- `wayOut(level, entity)` says where the body is put at the end. By default the first room straight above it, however far ([`AkumaRoom.firstRoomAbove`](../utilities/bodies-and-places.md#akumaroom)).
-- `onPassageEnd(entity)` runs once the body is out: the cooldown.
-- The base mod's restricted blocks (bedrock, portals) are never entered: a body found in one is set back where it last was and the passage ends. Do not steer into one: `isRestricted(level, pos)` looks ahead.
-
-!!! warning "The movement is driven where the body is simulated"
-    A player's own client moves the player: a velocity set by the server alone is overwritten every tick. `steer` is asked on both sides and its answer used on the client for a player, on the server for anything else. Whatever it reads must be known on both sides: the keys, the look, the blocks around - not a field only the server sets.
+- [Dives, leaps and gusts](dives-and-gusts.md)
+- [Pull, push and swallow](../utilities/motion.md): move other bodies
+- [Morph gates and stats](../core-concepts/morph-gates-and-stats.md)

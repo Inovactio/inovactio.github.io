@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150" role="img"><title>Every body inside a cone</title>
+<rect width="240" height="150" rx="8" fill="#241c40"/>
+<path d="M42 75L150 20A120 120 0 0 1 150 130Z" fill="#7e9bff" fill-opacity=".22" stroke="#7e9bff" stroke-opacity=".8"/><path d="M42 75l-20 -9v18z" fill="#ffc107"/><circle cx="112" cy="58" r="8" fill="#ff5252"/><circle cx="134" cy="98" r="8" fill="#ff5252"/><circle cx="204" cy="44" r="8" fill="#8d86a8"/><circle cx="60" cy="24" r="8" fill="#8d86a8"/>
+</svg>

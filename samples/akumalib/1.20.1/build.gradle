@@ -1,0 +1,21 @@
+repositories {
+    maven { url "https://cursemaven.com" }
+}
+
+dependencies {
+    // keep the "minecraft" line of the Forge template here
+    // Mine Mine no Mi 0.11.6
+    implementation fg.deobf("curse.maven:mine-mine-no-mi-78726:9108443")
+    // AkumaLib 7.1.0
+    implementation fg.deobf("curse.maven:akumalib-1678152:10137430")
+}
+
+// AkumaLib changes parts of the game: without this, the game does not start from your project
+minecraft {
+    runs {
+        configureEach {
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+        }
+    }
+}

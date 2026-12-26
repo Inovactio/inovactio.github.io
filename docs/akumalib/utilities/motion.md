@@ -1,104 +1,96 @@
-# Pulls and pushes: `AkumaMotion`
+---
+title: Pull, push and swallow
+description: Reel a body in, throw it, breathe everything in, swallow somebody and give them back. AkumaMotion, Suction, SwallowedBodies.
+classes: [AkumaMotion, PullProfile, BlowPushes, Suction, SwallowedBodies]
+---
 
-Moving a body toward a point: a target reeled in, a user thrown at an anchor, loot drawn to hand.
+# Pull, push and swallow
 
-```java
-private static final PullProfile REEL = PullProfile.builder()
-        .base(0.9D).perBlock(0.05D).max(3.4D)   // grows with the gap, capped
-        .lift(0.35D)
-        .minDistance(0.5D)
-        .build();
-
-AkumaMotion.pullToward(target, caster.position(), REEL);         // from the mover's feet
-AkumaMotion.pull(target, targetCentre, casterCentre, REEL);       // between two chosen points
-```
-
-Both return `false` and move nothing when the gap is under `minDistance`.
-
-## The speed curve
-
-`speed(d) = min(max, base + perBlock × d) × boost`, along the direction to the point.
-
-| Shape | Settings |
+| You want | Use |
 |---|---|
-| grows with the gap, capped | `base`, `perBlock`, `max` |
-| linear from zero | `base(0)`, `perBlock`, and optionally `max` |
-| fixed speed | `base(v)`, `perBlock(0)` |
-| one technique throws harder than its siblings | `boost`, applied after the cap |
+| to pull a body to you, or yourself to a wall | [`AkumaMotion.pullToward`](#pull) |
+| to push or throw a body | [`AkumaMotion.shoveAlong`, `shoveAway`](#push) |
+| to breathe everything in, tick after tick | [`Suction`](#suction) |
+| to swallow a body and give it back later | [`SwallowedBodies`](#swallow) |
 
-!!! warning "A flat speed does not reach a far anchor"
-    Gravity and drag drop a body launched at a constant speed well short of a 50-block anchor. The technique then reads as broken rather than weak. Let the speed grow with the gap, and cap it: the cap is also what keeps a player under the server's "moved too quickly" rejection.
+!!! warning "Never set a player's speed on the server alone"
+    `player.setDeltaMovement(...)` is lost: the player's own game moves the player. `AkumaMotion` tells it. For a speed of your own, use the base mod's `AbilityHelper.setDeltaMovement`.
 
-!!! warning "Boost, don't raise a shared cap"
-    Techniques that share a curve should differ by `boost`. Raising the cap to give one of them more force quietly raises it for all of them.
+## Pull { #pull }
 
-## The vertical component
+<!-- code: PullExamples#pull title="in your ability" -->
 
-| `vertical` | y |
+It returns `false`, and moves nothing, when the body is already there.
+
+| Setting | What it does |
 |---|---|
-| `ADD_LIFT` (default) | the direction's own y, plus `lift`. A point below pulls down |
-| `FORCE_UP` | `abs(y)` plus `lift`. Always a hop, for a body dragged along the floor |
-| `REPLACE` | `lift` alone. A horizontal pull with a fixed hop |
+| `base`, `perBlock`, `max` | the speed: a start, more for each block of distance, up to a most |
+| `lift` | a hop added to it |
+| `boost` | multiplies it all, for a stronger pull with the same settings |
+| `vertical` | `ADD_LIFT`: toward the point, plus `lift`. `FORCE_UP`: always a hop. `REPLACE`: level, with `lift` alone |
+| `mode` | `REPLACE`: the body stops fleeing. `ADD`: added to its own motion, and piles up if called each tick |
+| `minDistance` | closer than this, nothing |
 
-## Replace or add
+!!! warning "Faster from afar"
+    With a flat speed, a far body falls short and your pull looks broken. Keep `perBlock`, and a `max`: a server sends back a player who goes too fast.
 
-| `mode` | Effect |
+## Push { #push }
+
+<!-- code: PullExamples#push -->
+
+The two numbers are the push along the ground and the lift, in blocks a tick. The direction is made level for you.
+
+- **A passive that throws further:** `BlowPushes.mark(target, 1.5F)`, in the event of the blow, makes every knockback of that tick half as strong again.
+- **A long leap:** a server without flying kicks a player after 80 ticks in the air. Call `AkumaMotion.restartFloatingCount(player)` each tick of your flight, and stop at the landing, in water, at death.
+
+## Breathe in: `Suction` { #suction }
+
+*Since 7.4.0, on 1.21.1 only.* Everything before a mouth is dragged into it: bodies, items, shots. It deals no damage: what happens at the mouth is yours.
+
+<!-- code: InhaleAbility#suction title="in your ability" -->
+
+| Where a body stands | What happens |
 |---|---|
-| `REPLACE` (default) | the body's own motion is discarded, so a fleeing target stops fleeing |
-| `ADD` | added to the current motion, as `Entity.push` does. It accumulates if applied every tick |
+| at the edge | it walks away |
+| halfway | it loses ground slowly, even running |
+| in the last third | it is taken |
 
-## What the helper takes care of
+- `cone(degrees)`: without it, it pulls from all round. `pull(edge, middle, grip)`: how hard. `mouth(blocks)`: how close is caught.
+- A wall stops it. A dash gets out, except in the last third.
+- A boss, or a body four times as strong, is pulled half as hard. One more than twice as tall does not move.
+- `choke(hp)`: only blows in the face count.
 
-- **The velocity always goes through `AbilityHelper.setDeltaMovement`.** A player's client discards a velocity the server sets directly. The wrapper handles every entity: a player gets the motion packet, anything else gets `hurtMarked`. It also clears `onGround` for an upward velocity.
-- **The degenerate direction.** `minDistance` never goes below `1.0E-4`.
+## Swallow: `SwallowedBodies` { #swallow }
 
-!!! warning "A body carrying a rider is not synced"
-    The base mod's wrapper only sets `hurtMarked` when the entity is not a vehicle. A pulled horse with a rider on it moves on the server alone.
+*Since 7.3.0, on 1.21.1 only.* A body goes inside, hidden, cannot act, and always comes back out.
 
-Protection is a separate question: see [Protected areas](protection.md) before moving anybody.
+<!-- code: InhaleAbility#swallow title="in your ability" -->
 
-## Pushing along a direction
+| Setting | What it does |
+|---|---|
+| `of(player, creature, npc)` | how long at most, in ticks, for each |
+| `crush(hp)`, `blind()` | hurts each second, blinds |
+| `cutFruit(ticks)`, `cutting(which)` | cuts the abilities of its fruit, and for this long after. Which ones |
+| `spit(damage, push, lift)` | the blow and the throw as it comes out |
+| `maxSize(times)`, `respite(ticks)` | who is too big, and how long before the same user takes them again |
+| `hidden(false)`, `carry(where)` | shows the body, and where it is carried |
+| `struggle(ticks, share)` | *since 7.4.0*: mashing the jump key shortens it. With this share done, the body comes out unharmed |
+| `freedBy(ability)` | an ability of its own frees it |
+| `ability(MyAbility.INSTANCE.get())` | the blows of `crush` and `spit` are this ability's: its element, its rules |
+| `onSwallow`, `onTick`, `onSpit` | your looks, sounds and effects |
 
-*Since 2.6.0.* A push along a direction rather than toward a point: where the user looks, the line a gust travels, the flight of a projectile.
+`swallow` answers `SWALLOWED`, `TOO_BIG`, `RESPITE` or `REFUSED`. `spit`, `spitAll` and `free` end it. `isSwallowed`, `ownerOf` and `bodiesOf` answer questions, and `ticksLeft` *since 7.4.0*.
 
-```java
-AkumaMotion.shoveAlong(target, caster.getLookAngle(), 1.2, 0.4);   // replaces the body's motion
-AkumaMotion.nudgeAlong(target, flight, 0.6, 0.3);                  // adds to it
-```
+??? note "Every way out"
+    - Its time is over, or the user spits: out, with the blow of the spit.
+    - `free`, or a struggle won: set down unharmed.
+    - The user dies, logs out or changes world, or the server stops: set down unharmed.
+    - The game crashed with a body inside: it comes back out where it fits.
 
-| Method | Horizontal | Vertical |
-|---|---|---|
-| `shoveAlong` | replaced: `push` blocks a tick along the flattened direction | replaced by `lift` |
-| `nudgeAlong` | `push` added to the current motion | at least `lift` |
+    A body is never set down in a wall. While it is hidden, nothing hurts it but its user.
 
-The direction is flattened and normalised for you. ⚠️ **A direction with no horizontal part** (straight up, or a target standing exactly on the origin) is the case every hand-written push gets wrong: `Vec3.normalize` returns `ZERO`, not NaN, so the push silently does nothing. `shoveAlong` turns it into a straight lift of `max(lift, push)`; `nudgeAlong` adds nothing horizontally.
+## See also
 
-### Away from the user
-
-*Since 6.6.0.* The blow of a tail or a stomp all round the user: the target is thrown away from him, level with the ground, its motion replaced as with `shoveAlong`. A target standing right on him is thrown where he faces (`AkumaAim.facing`), not straight up.
-
-```java
-AkumaMotion.shoveAway(user, target, 0.8, 0.35);
-```
-
-## A long leap and the "Flying is not enabled" kick
-
-*Since 7.0.0.* A server that does not allow flying kicks a player after 80 ticks off the ground, and no falling restarts that count in 1.20.1. A technique that throws its user for longer restarts it each tick of its own flight:
-
-```java
-AkumaMotion.restartFloatingCount(serverPlayer);
-```
-
-One call restarts the count once and keeps nothing. ⚠️ Bound the flight yourself: stop calling at the landing, in water, at death, when the form is lost and after a most time.
-
-## A blow that pushes further: `BlowPushes`
-
-*Since 7.1.0 (#992).* A passive whose blows throw further marks the target when the blow lands, in its `LivingHurtEvent`:
-
-```java
-BlowPushes.mark(target, 1.5F);   // every knockback target takes in this tick x1.5
-```
-
-Every knockback the target takes in that same tick (the hurt's own, a sprint's, an enchantment's) is multiplied by the
-factor, then the mark is forgotten. Two marks in one tick multiply. It adds to the size's push (`SizeKnockback`), it does
-not replace it.
+- [Hold and carry a body](../ability-base-classes/grabs.md)
+- [Dives, leaps and gusts](../ability-base-classes/dives-and-gusts.md): `GustAbility` blows a whole crowd back
+- [Protected areas](protection.md): before you move somebody out of one

@@ -241,4 +241,4 @@ An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.3.0 fo
 - **Size suspended**: `SizeScale.suspend(entity)` and `SizeScale.resume(entity)` replace the persistent-data flag `SizeScale.SUSPEND_FLAG`; `SizeScale.isSuspended(entity)` reads the mark.
 - **Size**: since 1.21.1, `SIZE` reaches the body through Minecraft's own scale (a modifier `akumalib:size` on `generic.scale`), which grows the box, eyes, drawing and camera; Minecraft's scale stops at 0.0625 and 16.
 
-How to declare the dependency on either line: [Getting started](akumalib/getting-started.md#1-add-the-dependencies). The other [AkumaLib pages](akumalib/index.md) describe the 1.20.1 code. Most of it is the same on 1.21.1, apart from what Minecraft 1.21 and NeoForge changed and the points above.
+How to declare the dependency on either line: [Your first technique](akumalib/getting-started.md#1-add-the-dependencies). [AkumaLib's pages](akumalib/index.md) show the code of both versions, in two tabs. A page not rewritten yet shows the 1.20.1 code, and says so at its top: most of it is the same on 1.21.1, apart from what Minecraft 1.21 and NeoForge changed and the points above.
