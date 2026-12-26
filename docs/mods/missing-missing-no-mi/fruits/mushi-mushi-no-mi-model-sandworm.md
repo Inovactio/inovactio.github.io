@@ -297,7 +297,7 @@ Press: the mouth opens wide and sucks in everything ahead: foes, items and proje
 - **Who resists**: bosses, and foes whose doriki is 4 times the user's or more, are pulled half as hard. A foe more than twice the user's height does not move.
 - A foe's projectile bends toward the mouth, and still hits the user.
 - The user's allies are neither pulled nor hurt.
-- Press again to shut the mouth: nobody is hurt. However it ends, the cooldown is whole.
+- Press again to shut the mouth: nobody is hurt. During the 0.5 s it takes to open, a second press does nothing. However it ends, the cooldown is whole.
 - Busoshoku Haki: Hardening on: hits Logia.
 
 ## Swallow Whole { #swallow-whole }
@@ -440,7 +440,7 @@ Press: the user rears up and sucks in everything around them for about 4 s, foes
 
 **How to stop it, how to avoid it**
 
-- **Choke it**: make the user lose 25 health from the front once it breathes in. It then spits everything out and harms nobody. A second press does the same. The cooldown is whole.
+- **Choke it**: make the user lose 25 health from the front once it breathes in. It then spits everything out and harms nobody. A second press does the same, but nothing during the first 1.5 s, while the user rears up. The cooldown is whole.
 - **Run early**: the 1.5 s before the suction are the best time to leave. After that the pull is the one of [Vacuum Breath](#vacuum-breath): weak at the edge, stronger halfway, and nobody gets out of the last third. A solid wall stops it.
 - **At the mouth** means within 4 blocks of it. Those thrown rise to about 12 blocks above the ground and land without harm, for 6 s.
 - **Under the blocks**: 1.2 s after the eruption the blocks come down. A foe who was not thrown takes 6 damage, once, if one lands within 1.5 blocks of them.

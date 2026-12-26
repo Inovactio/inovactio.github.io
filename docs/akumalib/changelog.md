@@ -64,7 +64,9 @@ Island 1.1.1, Impel Down 1.0.0, InoFruits 4.0.1, Awaken Path 2.4.0) run on it as
 <li><strong>The plants an awakened land covered</strong> come back whole when the land goes away.</li>
 <li><strong>Holes and walls that go away by themselves</strong> also go away when the server was killed in the middle.</li>
 <li><strong>Ending a flight in the air no longer kicks the player</strong> from a server where <code>allow-flight</code> is off. It happened after more
-    than 4 s of flight, with every fruit that flies, Mine Mine no Mi's too.</li>
+    than 4 s of flight, with every fruit that flies, Mine Mine no Mi's too. The player now has the usual 4 s to come back
+    down, so <code>allow-flight=true</code> is still the setting to use. <code>fixFlightKick = false</code>, in the <code>[baseModFixes]</code> part of
+    <code>serverconfig/akumalib-server.toml</code>, turns this fix off.</li>
 <li><strong>A fruit's flight ends in creative and spectator mode.</strong> The user stayed stuck in the air.</li>
 <li><strong>No more red flash</strong> when a form ends or changes and takes back the health it gave.</li>
 <li><strong>With shaders</strong>, parts of a form are no longer drawn a second time in the sky, and the fog of short sight and of the dark
