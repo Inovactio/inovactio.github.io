@@ -36,6 +36,10 @@ tags:
 | **Abilities** | 7: 6 active, 1 passive |
 | **Transformations** | [Fengxi Heavy Point](#fengxi-heavy-point), [Fengxi Walk Point](#fengxi-walk-point) |
 
+In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own face and clothes. The size shown on a model is the whole drawing's, tusks, flames and tail included.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/fengxi-heavy-point forms/fengxi-walk-point"></div>
+
 <!-- animations -->
 ??? example "Animations"
 

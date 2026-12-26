@@ -37,6 +37,10 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Sandworm Heavy Point](#sandworm-heavy-point), [Sandworm Walk Point](#sandworm-walk-point) |
 
+In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own bust. The size shown on a model is the whole drawing's, tail included.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/sandworm-heavy-point forms/sandworm-walk-point"></div>
+
 <!-- animations -->
 ??? example "Animations"
 
