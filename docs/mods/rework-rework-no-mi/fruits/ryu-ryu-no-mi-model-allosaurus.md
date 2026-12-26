@@ -473,7 +473,7 @@ Press: the user's two weapons come down in an X on every foe ahead that they can
 </div>
 
 - **The weapons**: a sword or an axe in the main hand is needed, or the technique is refused. A second one in the other hand makes the full X.
-- It is a blow of the weapon: with a sword in the main hand, the base mod adds the sword's own damage to it, and Busoshoku Haki: Imbuing works on it.
+- It is a blow of the weapon: with a sword in the main hand, the base mod adds the sword's own damage to it (an axe adds none), and Busoshoku Haki: Imbuing works on it.
 - Awakened, the flying cut deals the same damage and pins the same way. Each foe is cut once in all.
 - A Knocked Flat foe cannot walk, swim or jump, and their plain blows no longer recharge.
 - The pin counts in the limit of every hold: 2 s in all on a player, 4 s on any other foe, then none for 5 s. A foe who cannot be pinned any more, or who is more than twice the user's size, only takes the blow.
