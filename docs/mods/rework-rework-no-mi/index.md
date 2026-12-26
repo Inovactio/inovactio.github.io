@@ -65,7 +65,7 @@ Two fruits change box: the Bane Bane no Mi moves from the wooden box, where the 
 ## How it works { #how-it-works }
 
 - **The original goes away.** A reworked fruit takes the original's place in the base mod's Devil Fruit boxes, the chests, the **Devil Fruits** creative tab, the recipe viewers and the NPCs' draws, here and in the other Inovactio addons. The original fruit is hidden.
-- **Nothing is lost.** A player who already ate the original gets the new fruit and its abilities when he logs in. An original fruit in a chest or an inventory turns into the new one. The base mod's **One Fruit per World** rule follows the change.
+- **Nothing is lost.** A player who already ate the original gets the new fruit when he logs in, with its abilities in the same slots of the combat bar. The abilities that are all new are unlocked, but not on the bar: put them there from the abilities screen. An original fruit in a chest or an inventory turns into the new one. The base mod's **One Fruit per World** rule follows the change.
 - **Your size counts.** Every ability follows the size of its user, through AkumaLib's size system: a bigger body reaches farther and hits harder, a man's size keeps the numbers given on the fruit pages.
 - **NPCs fight with them.** Captains, notorious NPCs and the other fruit users of the base mod draw the reworked fruits and use their techniques.
 

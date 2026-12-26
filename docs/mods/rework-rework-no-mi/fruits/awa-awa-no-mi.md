@@ -428,7 +428,7 @@ Press: the user soaps their own soles and glides over the ground, faster, as if 
 
 ![](../abilities/awa-fusen.png){ .ability-icon } *Active · Movement*
 
-Press: the user blows a great bubble around themselves. It rises gently for up to 2 s, then sinks slowly, and the user steers it. No fall hurts in it. Press again to burst it.
+Press: the user blows a great bubble around themselves. It rises gently for up to 2 s, then hovers down slowly, and the user steers it. No fall hurts in it. Press again to burst it.
 
 <div class="awk-n" markdown>
 
