@@ -36,6 +36,8 @@ body.hurtMarked = true;
 ThrownBodies.track(body, 30, impact -> AkumaAbilityHelper.hurtBurst(impact.body(), source, damage));
 ```
 
+`trackToWalls`, same arguments (*since 7.4.0*), is for a technique whose text speaks of a wall: where the body lands does not count, and the watch goes on. With `track`, a thrown player may be hurt by a landing on open ground that looks soft to him: the server has him fall faster than his own game does, by as many ticks as his connection is late.
+
 A slam is a flight still fast a tick ago (0.8 blocks a tick or more) that stops short the next. It reads the server-side velocity, which the server keeps for a body it threw - a thrown player included. It does not see a player who moves himself (a dash): only his client moves him. A mob without AI never slams: vanilla does not move it at all.
 
 ## `SummonedAllies`
@@ -53,7 +55,7 @@ A summon that extends an animal (`TamableAnimal` included) also implements `Summ
 Where a body fits, for a technique that leaves its user - or what it moved - somewhere the world may have filled: the end of a dive, a pit that closes.
 
 - `fits(level, body, at)`: whether the body, set there, would be in no block; `fits(level, body, size, place)` for a body about to change size;
-- `nearest(level, body, place, far)`: `place` if it fits there, else the nearest place within `far` blocks where it does, one with a floor and no fire before any other, and only one a line from the body's middle reaches (no wall is gone through, #703): what "pushed out of the wall" means;
+- `nearest(level, body, place, far)`: `place` if it fits there, else the nearest place within `far` blocks where it does, one with a floor and no fire before any other, and only one a line from the body's middle reaches (no wall is gone through): what "pushed out of the wall" means;
 - `firstRoomAbove(level, body, wanted)`: `wanted` if it fits there, else the first place straight above where it does - a cave on the way, else the ground. **However far**: a search of a few blocks left a body in the rock under a hill, smothered. What nothing passes is not climbed through (the bedrock over the Nether): the first room below is taken instead.
 - `getsOut(level, feet, max)`, `room`, `count`: whether a man gets out of where he stands, a prison's cell or a cage: see [Does a body get out?](getting-out.md).
 

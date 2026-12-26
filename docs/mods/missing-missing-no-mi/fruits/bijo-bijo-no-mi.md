@@ -58,6 +58,8 @@ Two phantoms at a time. A Portrait Card is used up, a wanted poster is kept
 
 Using it again while a phantom stands makes a second one if the user holds a picture, otherwise the phantoms vanish. The cooldown grows with the time they stood
 
+With no picture in hand, or a picture of nobody, the press only costs 0.5 s
+
 | Stat | Value |
 |---|---|
 | Cooldown | 20 s |
@@ -69,6 +71,8 @@ Using it again while a phantom stands makes a second one if the user holds a pic
 ![](../abilities/bijo-portrait.png){ .ability-icon } *Active*
 
 The user draws the creature or player they look at, a sheet of paper from their inventory becomes a Portrait Card of them, which Phantomize turns into a phantom
+
+Without paper, or with nobody in sight, the press only costs 0.5 s
 
 | Stat | Value |
 |---|---|

@@ -72,6 +72,8 @@ Found in the base mod's **iron Devil Fruit box**. Eat it and its abilities appea
 
 Transforms the user into a cheetah hybrid, very fast and light with sharp claws.
 
+The hybrid climbs one block without jumping.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 1 s |
@@ -88,6 +90,7 @@ Transforms the user into a cheetah hybrid, very fast and light with sharp claws.
 | Jump Height | +1.2 |
 | Punch Damage | +6 |
 | Speed | +0.42 |
+| Step Height | +0.5 |
 
 </div>
 
@@ -104,6 +107,7 @@ Transforms the user into a cheetah hybrid, very fast and light with sharp claws.
 | Punch Damage | <span class="awk-v">+9</span> |
 | Regen Rate | <span class="awk-v">+0.5</span> |
 | Speed | +0.42 |
+| Step Height | +0.5 |
 
 </div>
 

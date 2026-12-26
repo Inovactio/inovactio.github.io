@@ -62,10 +62,10 @@ Mobs spawn by the thousands: 0.01 % is about one fruit user for 10,000 mobs, a r
 - **Natural spawns only**: the world's spawning and a new chunk's animals. Spawners, spawn eggs, `/summon`, breeding, jockeys, raids, patrols and structures give none.
 - **Never**: a boss (`forge:bosses`), a mob that spawns in water (fish, squids, drowned, guardians, axolotls: a fruit user cannot swim), or one of Mine Mine no Mi's NPCs, which have their own chances.
 - **Tier 1 fruits only**, as a grunt's (`ProtectionRules.freeFruitDraw`): under "One Fruit per World" taken fruits are skipped and the mob's fruit reserves nothing; Logia are rarer.
-- **Zoans**: a mob that is no humanoid takes a Zoan only as the whole animal, through an addon's `NpcStyles.BeastFruits` (#623). A Zoan it is refused is left out of its draw and another fruit drawn; with none left, the mob has no fruit.
+- **Zoans**: a mob that is no humanoid takes a Zoan only as the whole animal, through an addon's `NpcStyles.BeastFruits`. A Zoan it is refused is left out of its draw and another fruit drawn; with none left, the mob has no fruit.
 - **A peaceful mob** (a cow, a pig) stays calm and flees no more: whoever hits it, it turns on them with its fruit, and lets go once they are out of its follow range. Monsters and mobs that already strike back (wolves, golems) keep their own targeting.
 - Kept after a reload: the fruit and its techniques (`NpcStyles.giveFruit`), and a peaceful mob's fight-back (mark `MobFruitUsers.MOB_FRUIT` in its persistent data).
-- No fruit is dropped on death, and nothing shows the fruit before the fight (#589).
+- No fruit is dropped on death, and nothing shows the fruit before the fight.
 
 From code: `MobFruitUsers.draw(mob)` gives a mob a fruit by the same draw; `MobFruitUsers.mayTakeFruit(mob)` says whether one may have it at all.
 
@@ -120,11 +120,35 @@ From code: `NpcSmiles.draw(mob)` gives a mob a failed SMILE by the same draw, `N
 - **Pathing.** Water and the ground at its border are forbidden nodes for it. A target in water or across water is followed to the shore only: the NPC waits there, a step back from the water, or uses what it can throw. A one-block bridge over water is closed to it; a deck, a bank or a wide bridge is not.
 - **Dashes, leaps, dives and retreats.** A wrapped goal that would throw it into water (`DashAbilityWrapperGoal`, `JumpAbilityWrapperGoal`, `AboveTargetAbilityWrapperGoal` toward the target, `ReactiveRetreatAbilityWrapperGoal` away from it) does not start: Soru no longer flings a captain across a canal.
 - **Already in water** (knocked back, spawned there, the ground gone): it heads straight for the nearest dry ground within 12 blocks before anything else, and climbs the bank. The base mod holds a fruit user's own walking still in water, so it is pushed there.
-- **Flying NPCs** (`FlightAbilityWrapperGoal`) may fly over water but land on solid ground only: they never go farther from the last dry ground they flew over than half the way they can fly before their rest, and when they come down (the rest, the target gone, the form ended) over water they fly back to it first.
+- **Flying NPCs** (`FlightAbilityWrapperGoal`, `ApproachFlightGoal`) may fly over water but land on solid ground only: they never go farther from the last dry ground they flew over than half the way they can fly before their rest, and when they come down (the rest, the target gone, the form ended) over water they fly back to it first.
 - **A ship's deck is solid ground**: Marines and pirates keep fighting on their ship.
 - Set whatever gave the fruit (the base mod's draw, the troops, `/akumalib npcfruit`, an addon), checked once a second, and again after a reload. The fruit taken off (`/akumalib npcfruit <npc> clear`), the mob gets its own water cost back; a mob that never held a fruit is not touched.
 
 From code: `FruitUserWater.holdsFruit(mob)`, `FruitUserWater.dryGround(mob)`, `FruitUserWater.leapsIntoWater(mob, goal)`.
+
+## How NPC fruit users fly
+
+*Since 7.4.0, on 1.21.1 only.* An NPC that holds a flying fruit fights on the ground. It takes off only to reach a target it cannot reach on foot, and lands as soon as it is in range. Each fruit may declare how its NPCs fly; a flight that declares nothing gets this approach.
+
+On the flight passive's builder:
+
+```java
+.addGoalWrapper(NpcFlight::goal)
+```
+
+- **Approach** (`ApproachFlightGoal`), the default. Once a second, while the NPC stands and its target stands (on the ground or in water; a target in the air is another behaviour's):
+  - **In range** (within `setRange` blocks of its eyes, 12 by default, grown with its size, and in sight): it stays on the ground.
+  - **Out of range**, it takes off when the target is out of reach on foot, twice in a row: no way there, or a way that ends below or above it (a height, a pillar, across a gap or water). A way cut short that ends at its height (round a wall, to a shore) is walked.
+  - **Far or fleeing**, a target it can walk to: it walks, and takes off only when the target is still out of range after `setPatience` ticks of the chase (100, 5 s).
+  - In the air it flies over to the target and comes down on the first dry ground within `setLandWithin` blocks of the target (its range by default) and in sight of it. With no such ground (a pillar a melee fighter cannot stand by), it stays in the air beside the target, at its height. While the target is held in a grab (`GRABBED`), the NPC stays where it is: at the height of a target it holds itself, both would rise for as long as the grab lasts. A fighter that strikes from afar but should land beside its target sets `setLandWithin` shorter than its range.
+  - It gives up after `setGiveUp` ticks (200) and floats down (back to dry ground first over water). After a flight, landed or given up, it stays on the ground `setRest` ticks (100): the melee walk may take it under a height where it loses sight, it does not hop at once. `setSpeed` sets its speed (0.5 a tick) for a flight that is not a `PropelledFlightAbility`.
+  - While it flies it holds the `MOVE` flag and cannot be interrupted: the melee walk waits, the techniques go on. On the ground it holds no flag, so the melee walk (a higher priority than a fruit's goals) never keeps it from asking. It is no paced technique: it neither waits for nor opens the gap between techniques.
+- **Declaring a fruit's behaviours:** `NpcFlight.declare(MyFlight.INSTANCE, NpcFlight.Behaviour.ORBIT)`, once, at any time. `NpcFlight.behaviours(core)` reads them back.
+  - `APPROACH` and `ORBIT` (the circling of `FlightAbilityWrapperGoal`) fly now.
+  - `HOVER` (hold a height and shoot), `DIVE`, `RETREAT` (in the air, to break contact) and `CHASE` (a flying target) are declared but not written yet: a flight that declares only those gets the approach until they are.
+- A goal built by hand keeps its own flight: `addGoalWrapper(FlightAbilityWrapperGoal::new)` still circles.
+
+From code: `NpcFlight.goal(mob, core)`, `ApproachFlightGoal.isFlying(entity)`, `ApproachFlightGoal.reachable(mob, target)`.
 
 ## Fewer Rokushiki for captains and notorious NPCs
 

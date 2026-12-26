@@ -260,6 +260,8 @@ Awakened. The ground around the user turns into cannons. They rise out of it and
 | A Shot Every | 2 s |
 | Damage | 6 |
 | Blast Radius | 1.5  blocks |
-| Range | 16 blocks (area) |
+| Range | 24 blocks (area) |
+
+- The range grows with the user's size, up to 48 blocks.
 
 </div>

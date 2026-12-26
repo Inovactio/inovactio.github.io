@@ -36,6 +36,7 @@ ShortSight.apply(target, 8, 200, true);   // 8 blocks, pierced by Observation Ha
 | Method | Gives |
 |---|---|
 | `apply(target, blocks, ticks[, observationPierces])` | lays it, server side; 1 to 256 blocks |
+| `apply(target, blocks, ticks, observationPierces, shown)` | the same, with your own effect `shown` in the HUD and the inventory in place of the sight's icon (*since 7.4.0*) |
 | `blocks(viewer)` | the shortest sight now, in blocks, the size left out; 0 when none |
 | `distance(viewer)` | the same with the size counted; -1 when none |
 | `sees(viewer, seen)` | whether `seen`'s box is within that distance of the viewer's eyes |
@@ -76,6 +77,21 @@ players with the registries, so a datapack may add or tune a line:
 - `BiomeFog.end(holder)` reads a biome's line, -1 for none; `BiomeFog.start(holder)` its start, the default for none.
 
 Known limit: vanilla draws no volume of fog, so a player outside the biome sees into it.
+
+## Under a shader pack
+
+*Since 7.4.0, on 1.21.1 only.* Iris hands the game's fog to the shader pack, and most packs leave it out: they draw their own air. With a pack in use,
+`SightVeil` (client) therefore lays the same fog over the finished picture, from the depth of the scene. Nothing to call:
+both the short sight and the biome fogs have it, and nothing is drawn without a pack.
+
+- **Same fog**: the start, the end, the curve and the colour are those the game ended with after every listener. A mod that
+  lifts the fog for one player, or colours it, through `ViewportEvent.RenderFog` or `ComputeFogColor` does so under a pack too.
+- **Only ours**: a fog another mod sets by itself in `ViewportEvent.RenderFog` is not drawn again, and a thicker one of the
+  game's own (water, lava, blindness) is left to the pack.
+- **What is seen through** (a stained pane, the water, the wall of a dome) has a depth of its own, so the veil stops on it. A
+  wall of the fog's colour, all round the eyes where the fog ends, hides from the pack what lies beyond. What stands between the
+  two is shown clear, not faded.
+- **What leaves no depth** (a glow added to the picture, a name tag) is covered as much as what is behind it.
 
 ## Tests
 

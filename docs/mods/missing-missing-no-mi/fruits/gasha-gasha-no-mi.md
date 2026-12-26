@@ -15,7 +15,7 @@ tags:
 | **Type** | Paramecia |
 | **Theme** | Assembly |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 12: 11 active, 1 passive |
 | **Transformations** | [Unión Armado](#union-armado), [Blindado](#blindado) |
 
@@ -524,17 +524,17 @@ Awakened. A wave around the user takes apart the weapons and armor of nearby ene
 | Haki | Special |
 | Cooldown | 120 s |
 | Charge | 1 s |
-| Range | 14 blocks (area) |
+| Range | 24 blocks (area) |
 | Damage | 6 |
 | Equipment Away For | 10 s |
 
-- After the 1 s cast, the wave reaches 14 blocks out from the side of the user's body, and 7 blocks up and down. It hits every enemy there once, whether it has gear to take or not.
+- After the 1 s cast, the wave reaches 24 blocks out from the side of the user's body, and 12 blocks up and down. It hits every enemy there once, whether it has gear to take or not.
 - It takes what each enemy holds in both hands and the four armor pieces it wears, for 10 s; a boss (the Ender Dragon, the Wither, and the base mod's bosses such as Morgan, Buggy, Kuro, Don Krieg, Arlong or Mr. 0) gets them back after 5 s. Never taken: a piece with the Curse of Binding, a weapon an ability made, an elytra while its wearer is gliding.
 - The pieces are never lost: they come back at their time, at the owner's death before anything drops (the game's own rules then apply), when a player leaves the game, and after a save or a server restart. A player sees "Equipment taken apart: back in … s".
 - An item put in an emptied slot meanwhile goes to the player's inventory when the piece comes back (an NPC drops it). With a full inventory, the piece waits until there is room ("make room in your inventory to get it back").
 - The cage: around the enemy with the most max health among those that lost a piece (never a boss, never a body wider than 5 blocks), a box of iron blocks, iron bars, iron trapdoors and chains, with a floor of iron where it would stand on nothing. It stands 10 s, and breaking one of its blocks brings it all down, dropping nothing. It is built only where the blocks are free, and not at all in a protected area or with the ability griefing rule off. No enemy lost a piece: no cage.
 - Players in creative or spectator mode are left alone, and so are the user's allies.
-- A cast cut short gives a share of the cooldown. A bigger body sends the wave further.
+- A cast cut short gives a share of the cooldown. A bigger body sends the wave further, up to 48 blocks.
 - NPCs never use it.
 
 </div>

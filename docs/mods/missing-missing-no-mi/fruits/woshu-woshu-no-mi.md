@@ -74,6 +74,8 @@ Applies ![](../effect-icons/wrung.png){ .effect-mini }[Wrung](../effects.md#effe
 
 The user wrings the one in front of them like a cloth, what they hold in their main hand falls. [Laundry](../effects.md#effect-laundry) gets wrung harder, both their hands drop what they hold and they stop being laundry
 
+Only a body up to 2.6 blocks tall can be wrung, whoever the user is, a player or an NPC. A user bigger than a normal player wrings taller ones
+
 <div class="awk-n" markdown>
 
 | Stat | Value |

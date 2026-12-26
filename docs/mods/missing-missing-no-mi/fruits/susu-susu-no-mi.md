@@ -14,7 +14,7 @@ tags:
 | **Type** | Logia |
 | **Theme** | Soot |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 8: 6 active, 2 passive |
 | **Effects applied** | ![](../effect-icons/murder-of-crows.png){ .effect-mini }[Murder of Crows](../effects.md#effect-murder-of-crows) |
 
@@ -35,6 +35,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 Allows the user to avoid attacks by instinctively transforming parts of their body into their specific element
 
 The user's body is made of soot.
+
+Where an attack goes through, the body opens to show its soot, then closes: a hole for a fist or an arrow, a cut for a blade. An arrow or a trident that goes through flies on and may hit who stands behind. A server can turn this off with `logiaDodge` in `akumalib-server.toml`, arrows then bounce off.
 
 | Stat | Value |
 |---|---|

@@ -13,7 +13,7 @@ tags:
 |---|---|
 | **Type** | Mythical Zoan |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 13: 11 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Seiryu Heavy Point](#seiryu-heavy-point), [Seiryu Fly Point](#seiryu-fly-point) |
 | **Effects applied** | [Kaen Daiko](../effects.md#effect-kaen-daiko) |
@@ -77,6 +77,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 Transforms the user into a dragon hybrid with scales, claws and a long tail. Jumping again in the air kicks with the tail for a second jump, and the user takes no fall damage
 
+The user keeps their own face, hair, torso and trousers down to the knee. A captain's coat shows on the hybrid, over its tail
+
 | Stat | Value |
 |---|---|
 | Cooldown | 1 s |
@@ -132,6 +134,8 @@ Transforms the user into a dragon hybrid with scales, claws and a long tail. Jum
 ![Seiryu Fly Point](../animations/seiryu-dragon-fly-720.webp){ .form-picture }
 
 Transforms the user into the azure dragon, a huge flying serpent 45 blocks long with scales that take most blows. It needs room to transform
+
+In third person the view stands up to 24 blocks behind the dragon and 9 blocks higher, and keeps what the user looks at in the middle of the screen
 
 | Stat | Value |
 |---|---|

@@ -1,6 +1,6 @@
 # Status effects
 
-The **119 status effects** Missing Missing no Mi adds, and what applies them.
+The **121 status effects** Missing Missing no Mi adds, and what applies them.
 
 | Effect | Kind | Applied by |
 |---|---|---|
@@ -15,7 +15,7 @@ The **119 status effects** Missing Missing no Mi adds, and what applies them.
 | ![](effect-icons/art.png){ .effect-icon } **Art**{ #effect-art } | Harmful | [Ato no Galeria](fruits/ato-ato-no-mi.md#ato-no-galeria), [Broken-Fu Art](fruits/ato-ato-no-mi.md#broken-fu-art), [Dying Art](fruits/ato-ato-no-mi.md#dying-art), [Panorama Art](fruits/ato-ato-no-mi.md#panorama-art) |
 | ![](effect-icons/asleep.png){ .effect-icon } **Asleep**{ #effect-asleep } | Harmful | [Komoriuta](fruits/nemu-nemu-no-mi.md#nemu-komoriuta), [Yume no Sekai](fruits/nemu-nemu-no-mi.md#nemu-yume-no-sekai), [Sleep Bite](fruits/batto-batto-no-mi.md#sleep-bite) |
 | ![](effect-icons/buried.png){ .effect-icon } **Buried**{ #effect-buried } | Harmful | [Shishi Odoshi: Chimaki](fruits/fuwa-fuwa-no-mi.md#chimaki), [Devouring Plant](fruits/mosa-mosa-no-mi.md#devouring-plant), [Paper Mummy](fruits/pasa-pasa-no-mi.md#paper-mummy) |
-| ![](effect-icons/buried-in-clay.png){ .effect-icon } **Buried in Clay**{ #effect-buried-in-clay } | Harmful | [Bury](fruits/gunyo-gunyo-no-mi.md#gunyo-bury) |
+| ![](effect-icons/buried-in-clay.png){ .effect-icon } **Buried in Clay**{ #effect-buried-in-clay } | Harmful | [Bury](fruits/gunyo-gunyo-no-mi.md#gunyo-bury), [Rising Clay](fruits/gunyo-gunyo-no-mi.md#gunyo-rising-clay) |
 | ![](effect-icons/butter-cuffs.png){ .effect-icon } **Butter Cuffs**{ #effect-butter-cuffs } | Harmful | [Burning Butter](fruits/bata-bata-no-mi.md#bata-burning), [Butter Cuffs](fruits/bata-bata-no-mi.md#bata-cuffs), [Butter Wrap](fruits/bata-bata-no-mi.md#bata-wrap) |
 | ![](effect-icons/butter-wrap.png){ .effect-icon } **Butter Wrap**{ #effect-butter-wrap } | Harmful | [Burning Butter](fruits/bata-bata-no-mi.md#bata-burning), [Butter Cuffs](fruits/bata-bata-no-mi.md#bata-cuffs), [Butter Wrap](fruits/bata-bata-no-mi.md#bata-wrap) |
 | ![](effect-icons/calmed.png){ .effect-icon } **Calmed**{ #effect-calmed } | Neutral | [Senshin](fruits/woshu-woshu-no-mi.md#woshu-senshin) |
@@ -46,9 +46,10 @@ The **119 status effects** Missing Missing no Mi adds, and what applies them.
 | ![](effect-icons/frozen-stiff.png){ .effect-icon } **Frozen Stiff**{ #effect-frozen-stiff } | Harmful | — |
 | ![](effect-icons/genie-master.png){ .effect-icon } **Genie Master**{ #effect-genie-master } | Neutral | [Genie](fruits/hoya-hoya-no-mi.md#hoya-genie) |
 | ![](effect-icons/giro-sight.png){ .effect-icon } **Giro Sight**{ #effect-giro-sight } | Beneficial | [Peeping Mind](fruits/giro-giro-no-mi.md#peeping-mind) |
-| ![](effect-icons/gold-dust.png){ .effect-icon } **Gold Dust**{ #effect-gold-dust } | Neutral | [Gold Dust](fruits/goru-goru-no-mi.md#gold-dust) |
+| ![](effect-icons/gold-dust.png){ .effect-icon } **Gold Dust**{ #effect-gold-dust } | Neutral | [Gold Dust](fruits/goru-goru-no-mi.md#gold-dust), [City of Gold](fruits/goru-goru-no-mi.md#city-of-gold) |
 | ![](effect-icons/golden-statue.png){ .effect-icon } **Golden Statue**{ #effect-golden-statue } | Harmful | [Golden Statue](fruits/goru-goru-no-mi.md#golden-statue) |
 | ![](effect-icons/guided.png){ .effect-icon } **Guided**{ #effect-guided } | Harmful | — |
+| ![](effect-icons/gyuki-venom.png){ .effect-icon } **Gyuki Venom**{ #effect-gyuki-venom } | Harmful | [Corrosive Venom](fruits/ushi-ushi-no-mi-model-gyuki.md#corrosive-venom), [Piercing Leg](fruits/ushi-ushi-no-mi-model-gyuki.md#piercing-leg), [Spider Rotor](fruits/ushi-ushi-no-mi-model-gyuki.md#spider-rotor) once awakened, [Venom Orb Rain](fruits/ushi-ushi-no-mi-model-gyuki.md#venom-orb-rain) |
 | ![](effect-icons/hade-iro.png){ .effect-icon } **Hade Iro**{ #effect-hade-iro } | Harmful | [Hade Iro](fruits/iro-iro-no-mi.md#hade-iro) |
 | ![](effect-icons/hamstrung.png){ .effect-icon } **Hamstrung**{ #effect-hamstrung } | Harmful | [Hikagami Gari](fruits/inu-inu-no-mi-model-jackal.md#hikagami-gari) |
 | ![](effect-icons/hangover.png){ .effect-icon } **Hangover**{ #effect-hangover } | Harmful | [Sake Shibuki](fruits/gabu-gabu-no-mi.md#gabu-sake-shibuki), [Sakedeppo](fruits/gabu-gabu-no-mi.md#gabu-sakedeppo), [Shuki](fruits/gabu-gabu-no-mi.md#gabu-shuki) |
@@ -91,6 +92,7 @@ The **119 status effects** Missing Missing no Mi adds, and what applies them.
 | ![](effect-icons/shut-in-a-book.png){ .effect-icon } **Shut in a Book**{ #effect-shut-in-a-book } | Harmful | [Imprison](fruits/buku-buku-no-mi.md#buku-imprison) |
 | ![](effect-icons/shut-in-a-jar.png){ .effect-icon } **Shut in a Jar**{ #effect-shut-in-a-jar } | Harmful | — |
 | ![](effect-icons/silk-wrapped.png){ .effect-icon } **Silk Wrapped**{ #effect-silk-wrapped } | Harmful | — |
+| ![](effect-icons/sinking-in-clay.png){ .effect-icon } **Sinking in Clay**{ #effect-sinking-in-clay } | Harmful | [Rising Clay](fruits/gunyo-gunyo-no-mi.md#gunyo-rising-clay) |
 | ![](effect-icons/slipping.png){ .effect-icon } **Slipping**{ #effect-slipping } | Harmful | — |
 | ![](effect-icons/smudged-pages.png){ .effect-icon } **Smudged Pages**{ #effect-smudged-pages } | Harmful | — |
 | ![](effect-icons/softened.png){ .effect-icon } **Softened**{ #effect-softened } | Harmful | [Arma Bandera](fruits/hira-hira-no-mi.md#arma-bandera) |

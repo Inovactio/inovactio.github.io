@@ -3,7 +3,7 @@
 !!! note "AkumaLib 7.2.0, on 1.21.1 only"
     New in AkumaLib 7.2.0, published for Minecraft 1.21.1 (NeoForge) only. The 1.20.1 line stays on 7.1.0, without it.
 
-*#1298.* An addon may recreate a Mine Mine no Mi fruit entirely: its own item, its own kit. It declares which base
+An addon may recreate a Mine Mine no Mi fruit entirely: its own item, its own kit. It declares which base
 fruit its fruit replaces; AkumaLib hides the original everywhere and converts it into the new one.
 
 ```java
@@ -42,8 +42,8 @@ settings, which NeoForge syncs.
 ## What is converted
 
 - What a player or an NPC ate, when it joins a world (and at login, and when the settings change): the id, the
-  hidden fruit's abilities taken off, the live fruit's unlocked through their own unlock checks; a SMILE copying a
-  hidden Zoan; a second fruit.
+  hidden fruit's abilities taken off, the live fruit's unlocked through their own unlock checks and put in the slots of
+  those they stand for ([below](#a-recreated-fruits-own-abilities)); a SMILE copying a hidden Zoan; a second fruit.
 - Stacks: a player's inventory (at login, then every second), the ender chest at login, every slot of a container
   opened, an item on the ground.
 - One Fruit per World records, at server start: the hidden fruit's record becomes the live fruit's; when both have
@@ -68,6 +68,27 @@ FruitReplacements.declareItem(ResourceLocation.parse("mineminenomi:straw_doll"),
 The base mod's checks by that item then take it as the original: Ope Ope's Mes spares a Wara user who holds a straw
 doll of the recreated fruit (`MesStandInItemMixin`). `FruitReplacements.standsFor(item)` answers the same question in
 your own code.
+
+## A recreated fruit's own abilities
+
+*Since 7.4.0, on 1.21.1 only.* Tell AkumaLib which base ability each of yours stands for, beside the fruit's declaration:
+
+```java
+FruitReplacements.declareAbility(
+        xyz.pixelatedw.mineminenomi.abilities.kame.KameGuardPointAbility.INSTANCE, KameGuardPointAbility.INSTANCE);
+```
+
+Whoever ate the hidden fruit then keeps his combat bar: each technique of the live fruit takes the slot of the one it
+stands for, the other slots do not move. It holds whenever the fruit is converted (a player or an NPC joining a world, a
+login, the server's settings changing while he plays, a second fruit) and both ways, so also when the server goes back
+to the original.
+
+- An ability with no declared twin leaves its slot empty; a new technique is unlocked, not put on the bar.
+- The live technique's own unlock check still applies: refused, its slot stays empty.
+- A slot is never taken from another technique.
+- A technique in use as the fruit is converted is stopped, its animation too.
+- What an ability holds besides its slot (a stock, a mode) is yours to carry over, before the conversion:
+  `EntityJoinLevelEvent` at `EventPriority.HIGHEST`.
 
 ## Not done
 

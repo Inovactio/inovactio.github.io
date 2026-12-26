@@ -338,4 +338,6 @@ Needs a brush in one hand
 | Range | 24 blocks (area) |
 | Great Wave | 40 |
 
+- The area grows with the user's size, up to 48 blocks.
+
 </div>

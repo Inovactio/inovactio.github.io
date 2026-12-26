@@ -4,19 +4,19 @@ The base mod gives an awakened Zoan form a scarf of animated smoke. AkumaLib awa
 
 ## Automatic awakened forms
 
-Once a **body's** Zoan fruit is awakened (a player's, or an NPC's: maintainer, 2026-12-14; no base command awakens an NPC, an addon's code does) (and the base mod's "Enable Awakenings" server option is on), the forms of that fruit's **Point abilities** become their awakened selves, from every mod: the base mod's, Missing's, InoFruits'. Nothing to write in the addon. `AutoAwakenedForms` does it.
+Once a **body's** Zoan fruit is awakened (a player's, or an NPC's; no base command awakens an NPC, an addon's code does) (and the base mod's "Enable Awakenings" server option is on), the forms of that fruit's **Point abilities** become their awakened selves, from every mod: the base mod's, Missing's, InoFruits'. Nothing to write in the addon. `AutoAwakenedForms` does it.
 
-A Point ability is one of the fruit's own abilities whose id ends with `_point` and that is a plain `MorphAbility` (`AutoAwakenedForms.pointForms(fruit)` lists their forms). A form a technique puts on (a passing transformation, an object the user turns into) is never awakened (maintainer, 2026-11-22).
+A Point ability is one of the fruit's own abilities whose id ends with `_point` and that is a plain `MorphAbility` (`AutoAwakenedForms.pointForms(fruit)` lists their forms). A form a technique puts on (a passing transformation, an object the user turns into) is never awakened.
 
 - **It is the same form.** No new ability, no new `MorphInfo`, so every check the base mod or an addon makes on the form (`requiresMorph`, `MorphInfo.isActive`, an equipped Point ability) still passes in the awakened form.
 - **The smoke** is drawn on it (see [Placing the smoke](#placing-the-smoke)).
-- **Its own stats are raised**, by one rule for every fruit, whatever its tier (maintainer, 2026-11-23). The raise scales the form's own modifiers, the ones its Point ability puts on with the base mod's `AttributeHelper.MORPH_*` ids (`MorphStats` uses them too):
+- **Its own stats are raised**, by one rule for every fruit, whatever its tier. The raise scales the form's own modifiers, the ones its Point ability puts on with the base mod's `AttributeHelper.MORPH_*` ids (`MorphStats` uses them too):
 
 | Strength, armour, toughness, health | Armour floor | Toughness floor | Regeneration |
 |---|---|---|---|
 | x1.5 of the form's own (+50 %, same operation; a health percentage stacks a second percentage) | +4 at least | +2 at least | +0.5 |
 
-A **malus** of the form (a negative modifier of its own) is **halved**, never made worse (maintainer, 2026-11-23): strength -2 becomes -1, health -20 % becomes -10 %. For armour and toughness the half comes first, then the floor when it is bigger: armour -2 gets +4, +2 in all.
+A **malus** of the form (a negative modifier of its own) is **halved**, never made worse: strength -2 becomes -1, health -20 % becomes -10 %. For armour and toughness the half comes first, then the floor when it is bigger: armour -2 gets +4, +2 in all.
 
 The raise is a set of transient modifiers with ids of its own, checked on the server every 10 ticks: a form change, a reload or the awakening switch is caught by the next check. The body keeps its share of health, as the base mod's forms do.
 
@@ -27,7 +27,7 @@ Who is **never** awakened automatically:
 - a SMILE eater (their fruit is the SMILE item, not the Zoan);
 - a Paramecia or Logia form (Gear Fourth, ...): Zoan, Ancient Zoan and Mythical Zoan fruits only;
 - a form no Point ability of the fruit puts on (Missing's Tama Tama egg and yolk, the Bake Danuki's umbrella and brush);
-- a body in the form of a continuous `AwakenZoanAbility`: a hand-made awakening always wins. Awaken's awakened human form of the Hito Hito no Mi stays hand-made: the base fruit has no form, so nothing is awakened automatically for it (maintainer, 2026-11-22);
+- a body in the form of a continuous `AwakenZoanAbility`: a hand-made awakening always wins. Awaken's awakened human form of the Hito Hito no Mi stays hand-made: the base fruit has no form, so nothing is awakened automatically for it;
 - a form an addon skips, for an exception the rules above do not catch:
 
 ```java
@@ -47,6 +47,13 @@ The entity reach is not raised on every form. A form that strikes with something
 ```java
 // common setup
 AutoAwakenedForms.raiseReach(MyMorphs.HYBRID, MyMorphs.WHOLE);
+```
+
+*Since 7.4.0, on 1.21.1 only.* A form whose own figures are already the awakened ones (Rework's Monster Point, which only an awakened fruit has) keeps them: it is awakened, smoke included, with no raise on the body nor in the tooltip. `skip` would take the smoke away too.
+
+```java
+// common setup
+AutoAwakenedForms.keepStats(MyMorphs.GIANT);
 ```
 
 `AutoAwakenedForms.autoForm(entity)` gives the form a body is in when it is auto-awakened, null otherwise, on both sides (the base mod already syncs the awakened flag to every player who sees the body).

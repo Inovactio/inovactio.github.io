@@ -7,7 +7,7 @@
 | **Type** | Paramecia |
 | **Theme** | Brain |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 10: 8 active, 2 passive |
 
 In 3D: drag to turn, pinch or click then scroll to zoom.
@@ -196,6 +196,8 @@ With the **Alt key** it is **Purge Another**: From 100 knowledge, the user draws
 From 300 knowledge, with a Zoan fruit in one hand and a weapon or tool in the other, the user makes the weapon or tool eat the fruit and it gains a bonus from the animal while held. Whoever holds it then releases the Zoan's beast and calls it back.
 
 A Zoan that another addon recreates with a fruit of its own (the base Zoan hidden and turned into the new fruit) counts as a Zoan here (since 9.2.0): a weapon can eat the new fruit, and it releases that fruit's beast, with its own form and techniques, and gives the bonus of the Zoan it recreates.
+
+An infused weapon taken into a challenge keeps its Zoan: whatever happens to it inside, it still holds the fruit when the challenge gives it back on the way out. If it does not come back, the fruit goes back to the world.
 
 | Stat | Value |
 |---|---|

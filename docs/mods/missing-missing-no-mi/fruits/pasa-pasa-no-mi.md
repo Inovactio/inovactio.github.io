@@ -15,7 +15,7 @@ tags:
 | **Type** | Logia |
 | **Theme** | Paper |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 14: 11 active, 3 passive (1 hidden, not in the ability menu) |
 | **Effects applied** | ![](../effect-icons/buried.png){ .effect-mini }[Buried](../effects.md#effect-buried), ![](../effect-icons/scattered.png){ .effect-mini }[Scattered](../effects.md#effect-scattered), ![](../effect-icons/warded.png){ .effect-mini }[Warded](../effects.md#effect-warded) |
 
@@ -51,6 +51,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ![](../abilities/logia-invulnerability-pasa.png){ .ability-icon } *Passive*
 
 Allows the user to avoid attacks by instinctively transforming parts of their body into their specific element
+
+Where an attack goes through, the body opens to show its sheets of paper, then closes: a hole for a fist or an arrow, a cut for a blade. An arrow or a trident that goes through flies on and may hit who stands behind. A server can turn this off with `logiaDodge` in `akumalib-server.toml`, arrows then bounce off.
 
 The user's body is made of sheets of paper, fire always hurts them and deals 50% more damage.
 
@@ -461,13 +463,14 @@ Awakened. While it lasts, the land around the user turns to a world of paper tha
 
 - The damage above is what it really deals: 1 for each cut, 3 for a wrap, 6 to each enemy at the end.
 - **The land**: a disc of 24 blocks round the user (the server's `pasaLandRadius` in `inomissing-server.toml`, 8 to 64). It follows the user: as they move, new ground in the disc turns, and what already turned stays as it is. It turns ground from 16 blocks under the user's feet to 24 blocks over them; a cliff higher than that turns once the user has climbed.
+- **Under a roof** (a cave, a house, an overhang): while the user has one over them, the floor nearest their height turns in every column too, as well as the ground in the open above. A built floor (planks, bricks...) stays as it is.
 - **The wave**: the ground within 8 blocks of the user takes tier 1 at once. Farther out tier 1 runs from column to column at 2 blocks a second, faster the more land is already turned (up to 6 blocks a second): the whole land of radius 24 in about 12 seconds.
 - **The tiers**: a column takes tier 2 three seconds after it took tier 1, and tier 3 five seconds after tier 2, each time only once the four columns beside it hold the tier under. So the rim of the land stays at tier 1 and the next ring at tier 2: the land rises in steps from its edge.
 - **Tier 1, the ground**: every block of the natural relief with an open face (the floor, the side of a cliff, the underside of an overhang: dirt, grass, sand, gravel, rock, snow, ice, ores) and the block under it turn to paper: plain (about half), written or crumpled, mixed by place. A plant that cannot stand on paper goes.
 - **Tier 2**: loose sheets lie on about 40% of the floor. The biome turns to the paper land, from 8 blocks under the ground to 24 over it.
 - **Tier 3**: piles of paper 1 or 2 blocks high, towers of paper 5 to 8 blocks tall (one in most 6 by 6 squares), and one in three of them a giant open book instead, 3 by 2 blocks, lying flat on level paper. Sheets fly over the land. Piles, towers and books are placed whole or not at all: never into a block or a body.
 - **Trees** become, at tier 3, paper trees of the same shape: the trunk of book covers, the crown of paper piles. The other lands' decor turns too: mangrove roots to book covers, bushes of leaves to paper piles, lily pads to loose sheets. Water stays water.
-- **On the bodies**: every 4 seconds, every enemy on tier 2 or 3 is cut for 1 damage. Every 5 seconds, up to 3 enemies on tier 3, picked at random, are wrapped: 3 damage, then bound for 1 s (0.5 s for a boss) as by Paper Mummy ([Buried](../effects.md#effect-buried): no moving, striking or techniques) and thrown off their mount. When the land ends, every enemy on tier 3 takes 6 damage. A body more than 16 blocks under or 24 blocks over the ground is not on the land.
+- **On the bodies**: every 4 seconds, every enemy on tier 2 or 3 is cut for 1 damage. Every 5 seconds, up to 3 enemies on tier 3, picked at random, are wrapped: 3 damage, then bound for 1 s (0.5 s for a boss) as by Paper Mummy ([Buried](../effects.md#effect-buried): no moving, striking or techniques) and thrown off their mount. When the land ends at its time, or because the user uses it again, every enemy on tier 3 takes 6 damage. Cut short by anything else (Seastone, a net, the loss of the fruit), it gives no last blow. A body more than 16 blocks under or 24 blocks over the ground is not on the land.
 - **Fire**: paper burns. An enemy standing on a column whose paper is on fire, or burnt away, takes nothing from the land. Paper that burns is not laid again during the same cast; with a land that stays, a later cast grows it again.
 - **What it never changes**: what somebody built, structures (in the base mod's structures, only their floors of soil), places where the user may not change blocks (protected areas, or the base mod's ability griefing rule off: the land then holds its tiers and changes nothing).
 - **Another awakening's land** (Syrup Land, Dai Numachi, Daishinrin...) is ground like any other: its ground turns to paper and its decor (candy canes, crystals...) is taken out. If both lands are temporary, whichever ends first, the right blocks come back.

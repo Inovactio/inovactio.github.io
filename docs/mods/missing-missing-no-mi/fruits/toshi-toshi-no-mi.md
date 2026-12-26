@@ -17,7 +17,7 @@ tags:
 | **Type** | Paramecia |
 | **Theme** | Age |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 12: 11 active, 1 passive |
 | **Transformations** | [Distortion Future](#distortion-future), [Distortion Future: Nika Mitaina Mirai](#nika-mitaina-mirai), [Atashi Ga Ichiban Jiyuna Mirai](#atashi-ga-ichiban-jiyuna-mirai), [Child Self](#child-self) |
 | **Effects applied** | ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), ![](../effect-icons/exhausted-future.png){ .effect-mini }[Exhausted Future](../effects.md#effect-exhausted-future), ![](../effect-icons/near-death-experience.png){ .effect-mini }[Near Death Experience](../effects.md#effect-near-death-experience), [Rotting Gear](../effects.md#effect-rotting-gear), ![](../effect-icons/younger.png){ .effect-mini }[Younger](../effects.md#effect-younger) |

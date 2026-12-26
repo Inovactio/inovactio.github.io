@@ -21,7 +21,7 @@ It is the mod's single decision on the question — `FactionHelper.isEnemyFactio
     A **null** user makes the underlying predicate `alwaysTrue`, so everything would be an enemy — this method answers `false` instead. A **non-living** target is always an enemy; factions are never consulted for one. And a **factionless** user counts everyone else as an enemy, so a mechanic keyed on "my allies" has none rather than having everybody.
 
 ??? note "There is no shared predicate constant here, and there should not be"
-    `TargetPredicate.DEFAULT_AREA_CHECK` **is** `new TargetPredicate().testEnemyFaction()`, and with only that flag set its `test` runs `getEnemyFactions` and nothing else — both read off the base mod's bytecode in AwakenAwakenNoMi#444, where twelve files had rebuilt the predicate by hand. Pass the base mod's own constant to `TargetHelper.getEntitiesInArea`; a library constant beside it would be a third spelling of one object.
+    `TargetPredicate.DEFAULT_AREA_CHECK` **is** `new TargetPredicate().testEnemyFaction()`, and with only that flag set its `test` runs `getEnemyFactions` and nothing else — both read off the base mod's bytecode. Pass the base mod's own constant to `TargetHelper.getEntitiesInArea`; a library constant beside it would be a third spelling of one object.
 
 ## `MistakenEnemies`
 
@@ -35,7 +35,7 @@ A rule only adds an enmity, in `FactionHelper.isEnemyFactions` itself: NPCs then
 
 ## `FactionRules`
 
-An addon's whole set of sides, when it also needs friends (#903): one rule per addon, answering `true` (enemies, the blow lands), `false` (friends, the blow is cancelled) or `null` (no say, the base mod's factions decide). The library's one mixin on `FactionHelper.isEnemyFactions` asks them, so an addon needs no mixin of its own on that method:
+An addon's whole set of sides, when it also needs friends: one rule per addon, answering `true` (enemies, the blow lands), `false` (friends, the blow is cancelled) or `null` (no say, the base mod's factions decide). The library's one mixin on `FactionHelper.isEnemyFactions` asks them, so an addon needs no mixin of its own on that method:
 
 ```java
 FactionRules.register(new ResourceLocation("mymod", "guards"), (attacker, target) -> {
@@ -45,13 +45,13 @@ FactionRules.register(new ResourceLocation("mymod", "guards"), (attacker, target
 });
 ```
 
-- **Enmity wins**: when one rule says enemies and another friends, they are enemies (the maintainer's choice). Within an addon, its one rule answers in its own order.
+- **Enmity wins**: when one rule says enemies and another friends, they are enemies. Within an addon, its one rule answers in its own order.
 - Registering an id again replaces its rule. `MistakenEnemies` rules are asked too, as enmities.
 - Same contract as above: asked for nearly every pair, on both sides; read a field or a map, never ask `isEnemyFactions`.
 
 ## `StrikeMarks`
 
-"This player has struck one of ours", for a guard's rule of targets (#903). The library listens to every blow, finds the player behind it (`striker`: himself, the master of his pet or summon, a few owners deep, never a machine's fake player) and keeps the game time of his last blow per addon and per key, in his data kept through death:
+"This player has struck one of ours", for a guard's rule of targets. The library listens to every blow, finds the player behind it (`striker`: himself, the master of his pet or summon, a few owners deep, never a machine's fake player) and keeps the game time of his last blow per addon and per key, in his data kept through death:
 
 ```java
 // once: a blow at one of the town's people marks the striker in that town
@@ -117,7 +117,7 @@ It is measured from the eyes, so a crouching user does not aim from their feet.
 
 ## A big body's aim
 
-`firstInSight` and `aimPoint` (and `AkumaAim.inSight`) lengthen their ray by the user's reach factor (`AkumaSize.factor(user, REACH)`: square root of the size, up to x3), once, in `AkumaTargeting.aimRange(caster, range)` (#657). A giant's eyes are high above his feet: a 12-block giant's are 10.8 up, so a target 3 blocks before his feet is 11 blocks from them. A man and a smaller body keep `range` as written. A grown aim stops at 48 blocks, like a search, and an aim already 48 or longer stays as written (Ichi Ichi keeps 128, not 384). A kit with a ray of its own reads `aimRange` for the same answer.
+`firstInSight` and `aimPoint` (and `AkumaAim.inSight`) lengthen their ray by the user's reach factor (`AkumaSize.factor(user, REACH)`: square root of the size, up to x3), once, in `AkumaTargeting.aimRange(caster, range)`. A giant's eyes are high above his feet: a 12-block giant's are 10.8 up, so a target 3 blocks before his feet is 11 blocks from them. A man and a smaller body keep `range` as written. A grown aim stops at 48 blocks, like a search, and an aim already 48 or longer stays as written (Ichi Ichi keeps 128, not 384). A kit with a ray of its own reads `aimRange` for the same answer.
 
 ## `sizedRange`
 
@@ -131,8 +131,7 @@ LivingEntity target = AkumaTargeting.firstInSight(entity, reach);
 !!! danger "A morph pushes every target away from the caster's eyes"
     Ranges are traced from the eye position. A big form puts those high above the ground and far behind the chest:
     the awakened Brachiosaurus Guard Point is 5.5 x 10.5 blocks with its eyes at 10, so a target standing 8 blocks in
-    front of its feet is already **12.8 blocks from its eyes**. A flat reach tuned on a player is unusable there -
-    which is how `NeckCatapultAbility` shipped (AwakenAwakenNoMi#402).
+    front of its feet is already **12.8 blocks from its eyes**. A flat reach tuned on a player is unusable there.
 
 The extra is the caster's own bulk, its eye height plus half its width, so the number in your ability keeps meaning
 "this far in front of me" in every form. A player gains about 1.9 blocks; that Guard Point gains about 12.7.
@@ -162,9 +161,11 @@ The angle is **half** the opening: `45` is a 90 degree fan. A target standing ex
 
 - `AkumaAim.canStrike(user, other, core)`: a blow may land. Not himself, not a dead or invulnerable body, not a player in creative or watching, not a player he cannot hurt (PvP off, same team), an enemy by faction, and a place where the ability may be used.
 - `AkumaAim.mayFight(user, other, core)`: the same, and not a stand of armour, and not another player's animal unless its master is there and may be fought. Use it for whatever an ability holds, throws, burns, marks or pulls, and for area sweeps: the faction test calls a player's cat an enemy where no player fights another.
-- `AkumaAim.isAlly(user, other)`: one of his side, for what an ability shields, heals or spares (#1147): a player he is not an enemy of, his own tamed animal, a mob allied to him or serving him (`Masters`). Never himself nor a dead body. It is not the opposite of `mayFight`: an armour stand is neither.
+- `AkumaAim.isAlly(user, other)`: one of his side, for what an ability shields, heals or spares: a player he is not an enemy of, his own tamed animal, a mob allied to him or serving him (`Masters`). Never himself nor a dead body. It is not the opposite of `mayFight`: an armour stand is neither.
 
 The sweeps (`ahead`, `alongLook`, `around`, `within`, `groundUnder`) are measured from the body, not from the eyes, and ask `mayFight`.
+
+Pass them a man's figure: they grow it. A box that has the user's size already goes to `withinSized(user, box, core)` (*since 7.4.0*), or a giant's grows twice.
 
 
 ## `Quarry`: making a creature lose the one it is after

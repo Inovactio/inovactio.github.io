@@ -264,4 +264,6 @@ Awakened. The ground around where the user stands becomes an art gallery. Enemie
 | Damage | 20 |
 | Varnish | 40 |
 
+- The area grows with the user's size, up to 48 blocks.
+
 </div>

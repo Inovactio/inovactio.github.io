@@ -50,7 +50,9 @@ Found in the base mod's **wooden Devil Fruit box**. Eat it and its abilities app
 
 The user pushes the ground ahead and walks through it where they look, up and down too. The ground is packed into the walls of the tunnel, which hold, nothing drops. Enemies in the way are shoved aside
 
-Using it again stops
+Using it again stops it, it also ends when there is no more ground to push
+
+It ends after 25 blocks walked, or after 0.5 s with nothing to push. It crosses a cave when there is ground to push within 8 blocks ahead. On a slow connection it waits up to 3 s more for the user to walk the whole length
 
 <div class="awk-n" markdown>
 
@@ -88,6 +90,10 @@ The user pushes the ground, a slab of it is torn up before the spot they look at
 
 The slab stays where it fell
 
+The slab is 5 blocks wide, 3 long and 2 thick. It lands centred on the spot the user looks at, whichever way they look. A spot too close is pushed further out, so the ground is never torn from under the user's feet. Enemies standing on the slab as it is torn up are hurt and thrown too
+
+With fewer than 4 blocks to tear up, nothing moves and the press only costs 0.5 s
+
 <div class="awk-n" markdown>
 
 | Stat | Value |
@@ -121,6 +127,8 @@ The slab stays where it fell
 The user jabs the weapon in their hand into the ground and pushes through it, a swell runs through the ground to the enemy they look at, hurting the enemies it passes under, who stumble and cannot jump for a moment
 
 Needs a weapon in hand
+
+An ally in the way is not aimed at, the swell runs on under them. A weapon let go before the jab only costs 0.5 s
 
 <div class="awk-n" markdown>
 

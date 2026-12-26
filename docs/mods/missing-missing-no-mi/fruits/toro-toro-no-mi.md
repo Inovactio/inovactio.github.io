@@ -14,7 +14,7 @@ tags:
 | **Type** | Logia |
 | **Theme** | Liquid |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 7: 6 active, 1 passive |
 | **Transformations** | [Flow](#flow) |
 
@@ -46,6 +46,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ![](../abilities/logia-invulnerability-toro.png){ .ability-icon } *Passive*
 
 Allows the user to avoid attacks by instinctively transforming parts of their body into their specific element
+
+Where an attack goes through, the body opens to show its liquid, then closes: a hole for a fist or an arrow, a cut for a blade. An arrow or a trident that goes through flies on and may hit who stands behind. A server can turn this off with `logiaDodge` in `akumalib-server.toml`, arrows then bounce off.
 
 Powder snow and freezing lock the user's liquid body in place, and it then lets every hit through.
 

@@ -33,6 +33,20 @@ player.openMenu(new SimpleMenuProvider((id, inventory, p) -> ChestMenu.sixRows(i
 - `refusing(...)` names what it does not keep: put in, it is handed back at once. Refuse Devil Fruits: the base mod keeps them out of every chest so that it knows where each one is, and counts as lost one it cannot find.
 - The key is where it is written. Put the id of the addon in it and never change it once shipped.
 - A player gets a new body when he dies and when he comes back from the End. The store is read again for the new body, so do not keep the container: ask `of(player)` each time.
+- A challenge of the base mod saves the stores (and the furnaces below) with the bag and puts them back with it, whatever happened inside; when it gives no bag back (challenge caching off, a logout that outlasts the challenge), they stay as the arena left them. Nothing to do in the addon.
+
+## `ChallengeBag`: what follows the bag through a challenge
+
+*Since 7.4.0, on 1.21.1 only.* A challenge of the base mod saves the player's bag, stats, fruit and techniques on the way in and puts them back on the way out. It does not know the attachments of an addon, so items kept in one are doubled or lost, and a mark on a technique no longer agrees with the techniques. Name each attachment that has to agree with them, once, as the mod is built:
+
+```java
+ChallengeBag.keep(MyAttachments.ABYSS, Abyss.CODEC);   // the codec it is saved with will do
+```
+
+- It comes back exactly when the bag does. With challenge caching off, or after a logout that outlasts the challenge, it stays as the arena left it.
+- A player who had none on the way in has none on the way out. What the codec does not write (a live entity) is not put back.
+- `PlayerStore` and `PersonalFurnace` are kept already.
+- To test it through a real challenge: [`TestChallenge`](test-players.md#a-real-challenge).
 
 ## `PersonalFurnace`: a furnace a player carries
 

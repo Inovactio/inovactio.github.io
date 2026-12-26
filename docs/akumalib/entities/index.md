@@ -13,11 +13,12 @@ AkumaLib provides five entity base classes a technique can spawn, and one for cr
 
 The library ships **no entity type, model or renderer** for them: each addon registers its own subclass and draws it the way its fruit looks.
 
-One entity is ready to spawn as it is, registered and drawn by the library:
+Two entities are ready to spawn as they are, registered and drawn by the library:
 
 | Class | For | Page |
 |---|---|---|
 | `TornGroundEntity` | a mass of real ground torn out, carried over its owner's head, thrown, burst on what it meets | [Torn ground](torn-ground.md) |
+| `GroundMarkEntity` | a circle on the ground: a blow's mark, a puddle or another zone that acts on who stands in it | [Ground marks](ground-marks.md) |
 
 Six wild beasts are ready to spawn too, registered, drawn and animated by the library, and kept by an addon's `BeastKeeper` if it wants them for its own: the Sphinx, the Basilisk, the Manticore, the venomous spider, the puzzle scorpion and the white wolf ([Shared beasts](beasts.md)).
 
@@ -34,11 +35,14 @@ One model is ready to draw from your own renderer, its layer registered and its 
 |---|---|---|
 | `DragonThirteenModel` | Dragon Number Thirteen of Punk Hazard, animated on its age with roar and strike weights, translucent for a phantom | [Dragon Number Thirteen](dragon-thirteen.md) |
 
-One goal is ready to extend:
+Two goals are ready to use:
 
 | Class | For | Page |
 |---|---|---|
 | `WalkOntoGoal` | a mob that walks onto one block after another, and waits and tries again when its way is shut | [Walking onto blocks](walking-onto-blocks.md) |
+| `HitAndRunGoal` | a fighter on the ground that strikes, goes some blocks off, and comes back | [Strike, leave, come back](hit-and-run.md) |
+
+To keep an NPC from punching in the middle of its techniques: [No punch in the middle of a technique](held-melee.md).
 
 ## Registering an entity
 

@@ -20,7 +20,31 @@ if (HeldInputs.isHeld(player, HeldInputs.Input.USE)) {
 }
 ```
 
+For an ability that **one press** sets off, compare `HeldInputs.presses(player, input)` (*since 7.4.0*) with its value of the tick before
+rather than `isHeld`: a click let go before the server's next tick (a late server, an uneven line) is never seen held.
+
 Three keys can be watched: `Input.USE` (right click by default), `Input.ATTACK` (left click) and, since protocol 22, `Input.JUMP` (space: a glide held in the air).
+
+## An ability held by its own slot key
+
+*Since 7.4.0, on 1.21.1 only.* The base mod tells the server of a slot's key presses only, never that the key came up. An ability that goes on while its
+key is down (a charge drawn, a guard raised) implements `HeldKey`, with no client class of its own:
+
+```java
+public class MyChargeAbility extends Ability implements HeldKey {
+
+    @Override
+    public boolean isHeldByKey() {
+        return this.chargeComponent.isCharging();   // asked on the player's client: synced state only
+    }
+}
+```
+
+As the key comes up, the client presses the slot once more, and again every few ticks (`releaseResendTicks()`, 5 by
+default) until the ability has stopped. The ability ends on that second press, in its own use event.
+
+A quick release is heard at once: a player has no global cooldown (his `GCD` attribute is 0). If something gives him one,
+the second press waits for its end, unless the ability calls `setOGCD()`. An NPC holds no key: end its use yourself.
 
 ## What is sent, and when
 

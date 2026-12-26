@@ -15,7 +15,7 @@ tags:
 | **Type** | Paramecia |
 | **Theme** | Arrows |
 | **Box** | ![Golden box](../../../assets/mineminenomi/golden_box.png "Golden box: texture from Mine Mine no Mi"){ .box-icon } Golden |
-| **Chance per opening** | golden **1.83%**, iron **0.091%**, wooden **0.005%** ([how it works](index.md#box-odds)) |
+| **Chance per opening** | golden **1.67%**, iron **0.083%**, wooden **0.004%** ([how it works](index.md#box-odds)) |
 | **Abilities** | 9: 9 active, 0 passive |
 
 In 3D: drag to turn, pinch or click then scroll to zoom.
@@ -322,8 +322,10 @@ After a short cast, every enemy around the user gets an arrow and the whole crow
 | Haki | Special |
 | Cooldown | 60 s |
 | Cast (s) | 1 |
-| Range | 16 blocks (area) |
+| Range | 24 blocks (area) |
 | Damage | 50 |
 | Wall Crash Damage | 50 |
+
+- The field grows with the user's size, up to 48 blocks.
 
 </div>

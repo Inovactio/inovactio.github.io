@@ -358,15 +358,16 @@ Awakened. Nets stretch over the ground and the blocks all around the user. The e
 | Charge | 0.25 s |
 | Hold | 12 s |
 | Damage | 3 |
-| Range | 12 blocks (area) |
+| Range | 24 blocks (area) |
 | Wrapped For | 1 s |
 | At Most Every | 3 s |
 
-- Cast on the ground only. The web is spread where the user stood when it was cast and stays there: it does not follow the user. It reaches 4 blocks over and under that spot.
+- Cast on the ground only. The web is spread where the user stood when it was cast and stays there: it does not follow the user. It reaches 4 blocks over and under that spot. On a slope it follows the ground, up to 8 blocks over or under the spot, and catches there what is within 4 blocks of the ground.
 - Every enemy in it has Slowness II. The barbs deal their damage to each enemy once a second.
 - An enemy that moves in it is wrapped in a sticky net for 1 s, then cannot be wrapped again for 3 s.
 - An enemy's arrow or other projectile that comes in stops in the air and hangs there. The user's own shots and his allies' go through. When the web is gone, the caught shots fall.
 - Using it again, or a fruit no longer awakened, takes the nets down. The cooldown starts when it ends. A cast cut short gives a share of the cooldown.
+- The web grows with the user's size, up to 48 blocks.
 - The web is a look only: no block is changed. The other techniques can be used while it lasts.
 
 </div>

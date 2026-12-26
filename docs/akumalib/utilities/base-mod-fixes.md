@@ -24,6 +24,11 @@ AkumaLib corrects faults of Mine Mine no Mi itself, for every mod that uses it a
     user whose power is off (`fixBlockTravel`), a throw sent twice to a player (`fixDoubleThrow`), and a form's size
     under a low ceiling (`fixMorphPoseSize`). See the [4.2.0 changelog](../changelog.md#v4-2-0).
 
+    **7.4.0, on 1.21.1 only**, adds two: a big NPC that stops short of its target (`fixNpcMeleeWalk`) and a flight left on
+    in creative or spectator mode (`fixFlightLeftOn`). [An arrow that goes through a Logia](#an-arrow-that-goes-through-a-logia)
+    has a switch in a section of its own, `[logiaDodge]`, and [a few corrections](#smaller-corrections-of-740) need none.
+    See the [7.4.0 changelog](../changelog.md#v7-4-0-1-21-1).
+
 The sections below describe the older fixes in detail.
 
 ## Registrations lost while mods load
@@ -171,6 +176,66 @@ mode change.
 `data/mineminenomi/tags/items/clima_tacts.json` (`tags/item` on 1.21.1; with `"replace": false`), and that weapon stores weather balls and
 uses the techniques.
 
+## A big NPC that stops short of its target
+
+*Since 7.4.0, on 1.21.1 only.* `fixNpcMeleeWalk`, on by default: section `[baseModFixes]` of
+`serverconfig/akumalib-server.toml`.
+
+One of Mine Mine no Mi's NPCs with a body over a block wide (a full Zoan form, a giant) counted as arrived up to 1.7
+blocks from its target, while its melee reaches 0.83 block round its box. Before a target that stood still, it stayed
+there without a blow.
+
+Once its way is done and its blow does not reach, it now goes straight at its target, if it sees it and stands about as
+high. A body up to a block wide walks as before. So does one held where it is: `PathNavigation.stop` in a technique (a
+wind-up, a rest) still holds it.
+
+## A flight left on in creative or spectator mode
+
+*Since 7.4.0, on 1.21.1 only.* `fixFlightLeftOn`, on by default: section `[baseModFixes]` of
+`serverconfig/akumalib-server.toml`.
+
+Mine Mine no Mi never ended a Devil Fruit's free flight (`FlyAbility`: sand, gas, smoke) when its player went into
+creative or spectator mode in the air: `PassiveAbility.tick` skips the event that should end it as soon as the ability is
+refused, and those two modes refuse it. The player hung there with no gravity, creative flight did not move him, and the
+fruit's flight was still on when he came back to survival. An ability taken away in creative mode left the same behind.
+
+The flight now ends with the mode, on the server and in the player's own game, and nothing of it stays once the ability
+is gone. A [`PropelledFlightAbility`](../ability-base-classes/movement.md) ends its own flight and is not touched.
+
+## An arrow that goes through a Logia
+
+*Since 7.4.0, on 1.21.1 only.* `logiaDodge`, on by default: section `[logiaDodge]` of
+`serverconfig/akumalib-server.toml`.
+
+The game throws an arrow back when its hit did nothing, so an arrow a Logia let through bounced off smoke or light. It now
+goes on its way and may strike who stands behind. So do the trident, the base mod's spear and chakram, and any other
+`AbstractArrow`. Haki, seastone and shields stop them as before.
+
+The same switch shows the blow going through the body, on the base mod's nine Logias too: the body opens where it passes,
+shows its element, and closes. What goes through and what hurts is the same with the option on or off. With it off, the
+Logia has its particles alone and arrows bounce off. How to give your own Logia its dodge:
+[A blow going through a Logia](logia-dodge.md).
+
+## Smaller corrections of 7.4.0
+
+*On 1.21.1 only.*
+
+- **A boss without its revenge meters** (`fixCrashGuards`, on by default). Higuma, Arlong, Chew, Kuroobi, Kuro, Gin and
+  Pearl make their revenge meters in their own first tick. Struck or checked before it, they stopped the server. A meter
+  that does not exist yet is now left alone.
+- **A pirate judged in a client's game** (no switch). On a dedicated server, a renderer or a player's tick that asked
+  whether one pirate may hurt another closed the game, because the base mod reads the crews from the running server and a
+  client has none. Hitting a pirate's summon was enough. Such a client now has no crews to read: a crew mate counts as an
+  enemy there, for what is drawn or foreseen only. The server still decides every blow.
+- **An NPC's leap at a target far away** (no switch). Before an NPC with a Devil Fruit dashes, leaps, dives or
+  retreats, AkumaLib looks whether [it would end in water](npc-fruits.md#npc-fruit-users-keep-out-of-water). It looked at every block up to the target and loaded each chunk on
+  the way, so a target taken very far away, or to another world, could freeze the server or crash it. It now stops at the
+  first chunk that is not loaded, and a target in another world is none.
+- **A bonus of zero in a tooltip** (no switch). Two bonuses that cancelled out left a stat line with "(-0-0)". A bonus
+  under 0.005 is written as none.
+- **A form's box in another pose** (`fixMorphPoseSize`): the box asked about is now the wearer's own
+  (`MorphInfo.getSize`), so a form with another box on some bodies is measured right.
+
 ## Lower NPC bounties
 
 *Since 6.5.0.* One key in `akumalib-server.toml`, section `bounties`, `0.1` by default.
@@ -183,7 +248,7 @@ pays exactly what it shows.
 |---|---|---|
 | `bountyMultiplierNpc` | `0.1` | multiplies a notorious NPC pirate's bounty: its 100,000 to start, each gain after, and the 10,000 floor. `1` is Mine Mine no Mi's |
 
-- **NPCs only** (maintainer's choice, 2026-11-08). A player's bounty, and what a player's poster pays, stay Mine Mine
+- **NPCs only**. A player's bounty, and what a player's poster pays, stay Mine Mine
   no Mi's. So do the bounty-based rules that read a player's bounty (Marine ambushes, the crew requirement, AkumaLib's
   return to civilian life).
 - **New bounties only.** A bounty or a poster already saved keeps its value; only what is added from now on is lower.

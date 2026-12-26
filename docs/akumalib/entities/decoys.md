@@ -93,6 +93,10 @@ A tint multiplies colours: a red shirt in "stone" stays a dark red. `RecolouredS
 
 `name` is the folder the textures are kept under: start it with your mod id (`"mymod/stone"`), so that two addons never share one. Call it on the render thread; it answers null for anything that is not a client player.
 
+### A texture of your own from a skin: `download`
+
+*Since 7.4.0, on 1.21.1 only.* When the matters above are not enough (holes cut in the skin, a face made grey), `RecolouredSkins.download(texture)` reads any texture back from the graphics card and `RecolouredSkins.recolour(image, matter)` recolours it in place. The image is yours: check its size, close it once read, and release at logout (`ClientPlayerNetworkEvent.LoggingOut`) every texture you registered from it, or a long session keeps one per skin ever met.
+
 ### A colour laid on the skin: `tinted`
 
 `RecolouredSkins.tinted(player, name, tint)` lays a colour on the skin instead, keeping its light and shade: a race's skin colour, a hybrid's scales. Draw the player in the texture it gives INSTEAD of the skin, never with a layer drawing the model a second time over the first (the two copies flicker): register it with `SkinSwaps`, and AkumaLib draws the player's model and his first-person arm in it (see First-person limbs).

@@ -29,6 +29,8 @@ public class MyChargeAbility extends MoveAbility {
 - Each tick, the user's velocity is set along the look direction at `getSpeed()`. Gravity still applies unless you call `setNoGravity()`.
 - Targets within `getRange()` are hurt through `hurtBurst`, **at most once every 10 ticks each**, and `onTargetHit` runs for each hit that landed.
 - The cooldown starts when the dash ends.
+- A player whose game is far (*since 7.4.0*) strikes whom a player next door would: his last steps are heard a round trip after they are sent, once the dash is over, and whoever he goes through on them is struck then. Not when something stopped the dash: a blow that calls `stopContinuity`, a second press, a wall. Nothing changes for an NPC or without latency.
+- A subclass with a tick of its own (one that overrides `duringContinuity` without `super`) gets that by three lines, with the base's `lateSteps`: see [Sweeps and late steps](../utilities/late-rushes.md).
 
 !!! warning "The damage is raw"
     Return `AkumaAbilityHelper.scaledDamage(realHp)` from `getDamage()`.
@@ -179,8 +181,8 @@ new AbilityCore.Builder<>(id, name, AbilityCategory.DEVIL_FRUITS, AbilityType.PA
 
 - Any flight passive takes it: a `PropelledFlightAbility` flies at its own top speed, any other one (the base mod's `FlyAbility`, players only too) at `setSpeed` blocks a tick (0.5).
 - It takes off while the flight may be used (a flying form held: the same gate as a player's) and the target is seen, then circles the target 8 blocks above and 6 out (`setHeight`, `setRadius`), and every 5 seconds makes a low pass for 1.5 seconds, a block and a half beside its head (`setPassEvery(100, 30)`).
-- After 20 seconds in the air it comes down and rests 10 seconds on the ground (`setFlyTicks(400)`, `setRestTicks(200)`): a player with no bow gets his chance. It also comes down when the target is gone, and falls when the form ends, as a player does.
-- While a dive (`DiveStrikeAbility`) runs, or a technique named in `yieldTo` (a stoop that drives the body itself), the goal lets it move the body. It flies through every other one: a hold carried off, a haki or a buff that lasts the whole fight.
+- After 20 seconds in the air it comes down and rests 10 seconds on the ground (`setFlyTicks(400)`, `setRestTicks(200)`): a player with no bow gets his chance. It also comes down when the target is gone, or hidden from it for 3 seconds (*since 7.4.0*: a tree or a post it flies behind no longer brings it down), and falls when the form ends, as a player does.
+- While a dive (`DiveStrikeAbility`) or a rush (`RushThroughAbility`) runs, or a technique named in `yieldTo` (a stoop that drives the body itself), the goal lets it move the body. It flies through every other one: a hold carried off, a haki or a buff that lasts the whole fight.
 - A technique used from right over the target (a stoop, a talon that seizes) goes on `AboveTargetAbilityWrapperGoal`: it starts in the air within `setReach` blocks of the target side to side (3) and `setMinDrop` above it (2), where the low passes take the NPC, and ends with its continuity. A dive from the circle (`DiveStrikeAbility`) goes on the base mod's `Repeater`, which turns the NPC to its target first.
 
 ## `BlockPassageAbility`

@@ -336,9 +336,11 @@ Awakened. The user spins a sphere of silk round themselves, until they undo it. 
 | Damage type | Physical |
 | Cooldown | 20–50 s |
 | Damage | 30 |
-| Range | 8 blocks (area) |
+| Range | 12 blocks (area) |
 | Holds For, at Most | 30 s |
 | Players and Bosses Wrapped For | 4 s |
 | Then Poison III For | 6 s |
+
+- The sphere grows with the user's size, up to 48 blocks.
 
 </div>

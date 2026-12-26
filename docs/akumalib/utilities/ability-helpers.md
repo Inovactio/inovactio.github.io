@@ -53,7 +53,7 @@ GatedUnlocks.recheck(player -> MyHelper.hasFruit(player), MyTechniqueAbility.INS
 
 ## `SixPowersTechniques`
 
-*Since 7.2.0 (#1301).* A fruit's own versions of the Six Powers: a Zoan's technique made out of a Rokushiki one with the animal body. It comes with the fruit only to a user who has learnt the Rokushiki technique it is built on (learnt from an instructor, see [taught arts](taught-arts.md)), goes when either is lost, and shares that technique's cooldown:
+*Since 7.2.0.* A fruit's own versions of the Six Powers: a Zoan's technique made out of a Rokushiki one with the animal body. It comes with the fruit only to a user who has learnt the Rokushiki technique it is built on (learnt from an instructor, see [taught arts](taught-arts.md)), goes when either is lost, and shares that technique's cooldown:
 
 ```java
 // the variant's core
@@ -123,12 +123,12 @@ null) and the lock time, for a kit that reacts to it.
 - A guard whose break limit is 0 (Tekkai's heavy guard, every simple `GuardValue`) is broken too: that limit resists
   being out-damaged, and this interrupts rather than out-damages.
 - The guard is detected silently: the base mod's `isGuardBlocking` and `isShieldBlocking` play the guard sound.
-- A second break while the lock still has more than half its time left does not lengthen it (#341).
+- A second break while the lock still has more than half its time left does not lengthen it.
 - No reach and no damage: the size of the user plays no part.
 
 ## `CutResistantBody`
 
-*Since 7.3.0 (#1375).* One rule for a body that is hard to cut, and for what cuts through it, so that every addon's hard bodies
+*Since 7.3.0.* One rule for a body that is hard to cut, and for what cuts through it, so that every addon's hard bodies
 and every addon's blades meet the same way. The power declares the body while it holds, every tick or every few:
 
 ```java
@@ -143,7 +143,14 @@ CutResistantBody.hold(user, CutResistantBody.Guard.of(0.3F).hakiOnly(), 2);     
 - **A cut gets through** when it carries Armament Haki (`carriesArmament`: hardening, imbuing or advanced Armament on,
   and a blow the base mod gives that Haki's bonus to), or when it is **heavy**: at least `heavyCut` real HP as it leaves
   the attacker (12 by default: a great sword technique of the base mod, a netherite sword's critical), measured before
-  the body's share and before armour. A cut that gets through deals `through` (whole by default).
+  the body's share and before armour, a player's weak swing counted as weak. A cut that gets through deals `through`
+  (whole by default).
+  `realDamage(body, source, amount)` (*since 7.4.0*) is that figure, for any blow: what a body with no armour would lose to it, the
+  strength of a bare hand and the Haki bonus counted, whether or not the base mod has already written on the source.
+  One figure comes later: a `PunchAbility`'s own (Spar Claw), which the base mod writes in its own
+  `LivingIncomingDamageEvent` listener (NORMAL) in place of the plain hit's. The body waits for it: a hit of the hand by
+  someone with a technique running that acts on hits is decided at LOW, every other cut at HIGH. Asked before NORMAL,
+  `realDamage`, `cutsThrough` and `factor` read such a blow as the plain hit.
 - **Other blows** (fists, blunt weapons, arrows, fire, falls) are not touched.
 - A full guard (x0) stops the blow before the base mod deals anything. A guard broken by `GuardBreaks` drops the
   declaration: the breaking blow lands.
@@ -154,15 +161,53 @@ CutResistantBody.hold(user, CutResistantBody.Guard.of(0.3F).hakiOnly(), 2);     
 - Not a state of matter: a body of steel also holds `AkumaStates.METAL`. The base mod's `SlashDamageImmunityAbility`
   is left as it is.
 
+## `BareHand`: a held sword adds nothing to a cut of the body or of the fruit
+
+*Since 7.4.0, on 1.21.1 only.* The base mod adds the damage of a held sword to every cut of a technique, for a player and an NPC alike; the `INDIRECT`
+type does not prevent it. A technique that cuts with claws, needles or blades of its fruit deals its blow through
+`BareHand`:
+
+```java
+if (BareHand.strike(user, () -> this.dealDamageComponent.hurtTarget(user, target, damage))) {
+    // it landed
+}
+// a projectile, whose source the base mod makes anew at each hit
+BareHand.strike(this.getOwner(), () -> super.onHitEntity(hit));
+```
+
+- The hand is empty for the length of the blow, and holds the same stack again before anything else runs.
+- The blow stays a cut: `CutResistantBody` and the base mod's `SlashDamageImmunityAbility` still answer it.
+  `TechniqueSource` leaves the sword out too, but it takes the cut type away.
+- What the blow puts in that hand meanwhile (a kill's reward straight into the bag) finds another place, or the ground.
+  A player killed by a blow sent back at that moment drops the sword with the rest.
+- Only a sword leaves the hand. A technique made with the weapon does not use this.
+
 ## Small helpers moved from Missing Missing no Mi (4.4.0)
 
 | Class | What it is for |
 |---|---|
 | `TechniqueSource` | a damage source of an ability that leaves out the fist, cut and blunt types, so the base mod adds neither the punch nor the held weapon to it |
 | `Techniques` | `isRunning(entity, core)` and `endDash` |
-| `Smash` | breaking through blocks by the base mod's own pipeline |
+| `Smash` | breaking through blocks by the base mod's own pipeline; `mayGive` tells on either side whether it would take that block |
 | `Holds` | carrying a held body beside its holder, never into blocks |
 | `SparedFalls` | `spare(entity, ticks)`: the next fall within that time does not hurt |
 | `PanelWalls` | raising a wall of panel entities in front of a body (the ability around it: `WallAbility`); a body of another size raises a man's wall grown by its size around its feet, 48 blocks wide at most |
 | `GroundLayers` | laying a temporary layer on the ground of each column of an area |
 | `CooldownFamily` | abilities that share one cooldown and cannot run together |
+
+## `AbilityIdList`: a list of abilities a data pack can change
+
+*Since 7.4.0, on 1.21.1 only.* An addon's rule that spares or picks some techniques keeps their ids in a data file, as AkumaLib's own `size_exempt` does:
+
+```java
+private static final ResourceLocation SPARED_FILE = ResourceLocation.fromNamespaceAndPath("mymod", "tags/abilities/spared.json");
+private static volatile Set<ResourceLocation> spared = Set.of();
+
+@SubscribeEvent
+public static void addReloadListeners(AddReloadListenerEvent event) {
+    event.addListener(new AbilityIdList(SPARED_FILE, ids -> spared = ids));
+}
+```
+
+The file is written as a tag (`{"values": ["mymod:my_ability"]}`) and read as one, every data pack's in order, at each data
+reload. Server side only: tell the clients yourself if they need it.

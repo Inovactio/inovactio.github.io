@@ -207,4 +207,6 @@ The Samurai Armor makes them slow and unable to jump. The Warm Clothes weaken th
 | Players And Bosses After | 4 s |
 | Players And Bosses For | 8 s |
 
+- The area grows with the user's size, up to 48 blocks.
+
 </div>

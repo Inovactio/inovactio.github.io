@@ -165,6 +165,7 @@ public static final RegistryObject<MorphInfo> GOLD_GAUNTLET = registerMorph("gol
 | `eyes(standing, crouching)` | `getEyeHeight`, through `MorphEyes.of` | `MorphEyes.OWN` |
 | `shadow(f)` | `getShadowSize` | `-1` |
 | `zoom(d)` | `getCameraZoom` | `0` |
+| `cameraRise(d)` | none: AkumaLib's own, see [below](#a-beast-whose-back-hides-what-it-aims-at) | `0`: the game's camera |
 | `scale(f)` | `preRenderCallback`: the model drawn `f` times as big (the box does not follow) | none |
 | `hidesArm(side)`, `hidesArms()`, `hidesLeg(side)`, `hidesLegs()` | `preRenderCallback`: the player's limb and its sleeve are not drawn | none |
 | `partial()` | `isPartial` | `false` |
@@ -188,6 +189,19 @@ public class EagleFlyMorphInfo extends DataMorphInfo {
 
 !!! note "The box and the eyes are the form at SIZE 1"
     `FormSizes`, `KeptForms` and AkumaLib's size code read `getSizes` and `getEyeHeight`. Copy a form's numbers onto `DataMorphInfo` as they are, never worked out again.
+
+!!! tip "A box that depends on the wearer"
+    A form with another box on some bodies (an awakened one, slimmer) overrides `getSize(LivingEntity, Pose)`, for the poses `getSizes` names. Never change it in `EntityEvent.Size` alone: the game asks `getDimensions(pose)` whether the body fits, and a box wider there than in the world makes it crawl against every block, and `BigFormsStand` lift it over.
+
+## A beast whose back hides what it aims at
+
+*Since 7.4.0, on 1.21.1 only.* From behind, the game puts the camera in line with the eyes: a man's head hides little, a beast's back hides everything in front of it. `cameraRise(d)` puts the camera `d` blocks over the eyes, for a man in the form (his size is counted over it, as for `zoom`).
+
+- **The middle of the screen stays on what a technique meets.** The game draws no crosshair in the third person, and techniques leave from the eyes: the camera leans down to the block or the body the eyes look at, near or far. It does so at a held-back speed (40 degrees a second, 90 toward a body), so a tree or a foe that only crosses the look does not swing the view. A body that is not visible is not given away. The beast's own boxes are looked through.
+- **Ceilings and walls.** The camera goes up with the game's own eight rays, then back from there, and never into a block. Under a ceiling it goes up only as far as leaves it three quarters of its place behind the body; with a wall close behind, it comes down with it.
+- **Untouched**: the first person, the view from the front, a body burrowing through the ground, a player looked through, every form that does not ask.
+
+The base mod's `getCameraHeight` looks like the same thing but does nothing in 0.11.1: the offset it adds is thrown away.
 
 ## A body in another matter
 
