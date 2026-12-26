@@ -40,6 +40,8 @@ Four mods move together, for **Minecraft 1.21.1** only: update them at the same 
 
 [Changelog](akumalib/changelog.md#v7-4-0-1-21-1)
 
+- New pages: [Squads](akumalib/ability-base-classes/squads.md), [Sweeps and late steps](akumalib/utilities/late-rushes.md), [Suction](akumalib/utilities/suction.md), [Hold budget](akumalib/utilities/hold-budget.md), [Pinned bodies](akumalib/utilities/pins.md), [A blow going through a Logia](akumalib/utilities/logia-dodge.md), [A body in pieces](akumalib/utilities/body-pieces.md), [Drawn ground](akumalib/utilities/drawn-ground.md), [Zone effects](akumalib/utilities/zone-effects.md), [Drawn fire](akumalib/utilities/drawn-fire.md), [Ground marks](akumalib/entities/ground-marks.md), [Strike, leave, come back](akumalib/entities/hit-and-run.md), [No punch in the middle of a technique](akumalib/entities/held-melee.md)
+- Changed pages: [Dives and gusts](akumalib/ability-base-classes/dives-and-gusts.md) (`RushThroughAbility`), [Forms](akumalib/size/forms.md) (hybrids that make their user bigger), [Held inputs](akumalib/core-concepts/held-inputs.md) (an ability held by its own slot key), [Damage](akumalib/core-concepts/damage.md) (the health a blow really took), [Morph gates and stats](akumalib/core-concepts/morph-gates-and-stats.md) (a raised camera for big beasts), [Animations on morphs](akumalib/animations/morphs.md) (a hybrid with a head of its own), [Decoys](akumalib/entities/decoys.md), [Base mod fixes](akumalib/utilities/base-mod-fixes.md), and some thirty others in detail
 - [Getting started](akumalib/getting-started.md#on-1211-neoforge) depends on its 1.21.1 file
 
 ## 2026-12-19: AkumaLib 7.3.0 for 1.21.1 { #2026-12-18-akumalib }

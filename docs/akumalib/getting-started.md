@@ -32,8 +32,6 @@ dependencies {
 !!! warning "The file id changes with every release"
     A Cursemaven coordinate is `curse.maven:<slug>-<project id>:<file id>`. The project id, `1678152`, never changes; the **file id identifies one specific upload**. To move to a newer AkumaLib, open its file on the [CurseForge files page](https://www.curseforge.com/minecraft/mc-mods/akumalib/files) and copy the number at the end of its URL.
 
-    A Modrinth release is under review. Once it is approved, the dependency can be declared by version number instead.
-
 !!! note "Always through `fg.deobf`"
     The published jar is reobfuscated, like every Forge mod on CurseForge. `fg.deobf` maps it back to the names your code compiles against. If you develop the library and your addon side by side, see [Development](development.md) for the composite build instead.
 

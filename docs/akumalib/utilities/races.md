@@ -40,7 +40,7 @@ AkumaFishmen.declare(MyEntities.SHARK_GUARD, AkumaFishmen.Look.SAWSHARK);  // an
 
 An addon's sub-race of any main race gets a look with `AkumaFishmen.declareSubRace(id, look)`; `Look.WOTAN` is an orange dorsal fin and nothing else, for a fishman-giant hybrid.
 
-Four more looks, Race Race no Mi's sub-races (#6), are painted in their own colours rather than tinted by the wearer's (`Look.tinted()`):
+Four more looks, Race Race no Mi's sub-races, are painted in their own colours rather than tinted by the wearer's (`Look.tinted()`):
 
 | Look | What it draws |
 |---|---|

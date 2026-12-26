@@ -577,6 +577,9 @@ nav:
           - Races by data pack: akumalib/utilities/races-by-datapack.md
           - Prisons: akumalib/utilities/prisons.md
           - Swallowed bodies: akumalib/utilities/swallowed-bodies.md
+          - Suction: akumalib/utilities/suction.md
+          - Hold budget: akumalib/utilities/hold-budget.md
+          - Pinned bodies: akumalib/utilities/pins.md
           - "Does a body get out?": akumalib/utilities/getting-out.md
           - Test players: akumalib/utilities/test-players.md
       - Ability base classes:
@@ -591,6 +594,7 @@ nav:
           - Baton and spear techniques: akumalib/ability-base-classes/weapon-techniques.md
           - Grabs: akumalib/ability-base-classes/grabs.md
           - Carries: akumalib/ability-base-classes/carries.md
+          - Squads: akumalib/ability-base-classes/squads.md
           - Waves: akumalib/ability-base-classes/waves.md
           - Dives and gusts: akumalib/ability-base-classes/dives-and-gusts.md
           - Items and blocks: akumalib/ability-base-classes/items-and-blocks.md
@@ -606,6 +610,7 @@ nav:
           - Haki techniques: akumalib/utilities/haki-cost.md
           - Attribute bonuses: akumalib/utilities/attribute-bonuses.md
           - Pulls: akumalib/utilities/motion.md
+          - Sweeps and late steps: akumalib/utilities/late-rushes.md
           - Deferred work: akumalib/utilities/tick-queue.md
           - Mixins and new versions of the base mod: akumalib/utilities/mixin-report.md
           - Other helpers:
@@ -631,9 +636,12 @@ nav:
           - Decoys: akumalib/entities/decoys.md
           - Holding spheres: akumalib/entities/holding-spheres.md
           - Torn ground: akumalib/entities/torn-ground.md
+          - Ground marks: akumalib/entities/ground-marks.md
           - NPC looks: akumalib/entities/npc-looks.md
           - NPC clothes: akumalib/entities/npc-armour.md
           - Walking onto blocks: akumalib/entities/walking-onto-blocks.md
+          - Strike, leave, come back: akumalib/entities/hit-and-run.md
+          - No punch in the middle of a technique: akumalib/entities/held-melee.md
           - How long a form is held: akumalib/entities/form-hold.md
           - NPC names: akumalib/entities/npc-names.md
           - Dragon Number Thirteen: akumalib/entities/dragon-thirteen.md
@@ -666,10 +674,15 @@ nav:
               - Chests: akumalib/loot-injection/chests.md
       - Blocks, visuals and screens:
           - Blocks: akumalib/utilities/blocks.md
+          - Drawn ground: akumalib/utilities/drawn-ground.md
           - Lines: akumalib/utilities/lines.md
           - Shared particles: akumalib/utilities/particles.md
+          - Zone effects: akumalib/utilities/zone-effects.md
+          - Drawn fire: akumalib/utilities/drawn-fire.md
           - Form tints: akumalib/utilities/form-tints.md
           - A matter on the bare skin: akumalib/utilities/bare-skin-matter.md
+          - A body in pieces: akumalib/utilities/body-pieces.md
+          - A blow going through a Logia: akumalib/utilities/logia-dodge.md
           - Tooltips: akumalib/utilities/tooltips.md
           - Screens: akumalib/utilities/screens.md
       - Fixes to the base mod: akumalib/utilities/base-mod-fixes.md

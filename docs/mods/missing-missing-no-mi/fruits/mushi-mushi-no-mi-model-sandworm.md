@@ -53,7 +53,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 - **In either form**: Sand Dive (and Jaws from Below), Vacuum Breath, Island Eater. The whole worm hits harder and reaches farther with them.
 - **Whole worm only**: Swallow Whole, Grinding Bite.
 - **Out of reach**: under the ground for 8 s at most (12 s awakened). Built floors keep the worm out.
-- **For whoever meets it**: leave the ground that shakes; put a wall between you and its breath, or strike it in the face; once swallowed, press jump again and again.
+- **For whoever meets it**: leave the ground that shakes, stand behind a wall or strike the user's face when they breathe in, and once swallowed, press jump again and again.
 - **One technique at a time**: the user cannot start one of the five techniques while another is running.
 - **Haki**: with the user's Busoshoku Haki: Hardening on, the blows of every technique hit a Logia, and the hybrid also dives through stone.
 
@@ -104,7 +104,6 @@ The hybrid stands 4.5 blocks tall and 1.1 wide (3.4 tall crouching). The tail be
 - It climbs one block without jumping.
 - **What a body this tall adds**: the plain blows of a man in this form reach about 6.4 blocks. A big body also walks a little slower, so the hybrid goes about 7 % faster than a man, not 15 %.
 - **It needs room**: where the body does not fit, a corridor one block wide for instance, the form is refused. Beside a wall the user is moved a step aside. Going back to a man always works.
-- The user can go straight from one form to the other.
 - In this form the user cannot get on a horse, a boat or a minecart.
 - Awakened, both forms wear the awakening smoke.
 
@@ -185,7 +184,7 @@ The user goes under the ground and moves through it. Nothing is broken on the wa
 - The user never comes out in water, nor in a protected area.
 - **A refused dive** costs 0.5 s only. A message says why: "Stand on natural ground (earth, sand, gravel) to dive.", or "No way into the ground here: too thin, or water by it."
 
-### Sand Dive { #dive }
+### Sand Dive { #sand-dive-burst }
 
 ![](../abilities/sand-dive.png){ .ability-icon } The default mode. Press to dive, press again to burst out: whoever is close is hurt and thrown back. The user bursts out the same way when the time runs out.
 
@@ -215,10 +214,11 @@ The user goes under the ground and moves through it. Nothing is broken on the wa
 
 - The radius is counted from the edge of the user's body.
 - The blow falls 0.15 s after the user comes out.
+- Busoshoku Haki: Hardening on: hits Logia.
 
 ### Jaws from Below { #jaws-from-below }
 
-![](../abilities/jaws-from-below.png){ .ability-icon } Press while looking at a foe: the user dives, the ground shakes under that foe, then the maw bursts out of it and throws them 6 blocks into the air. Pressed under the ground, it aims in the same way from the surface above the user.
+![](../abilities/jaws-from-below.png){ .ability-icon } Press while looking at a foe: the user dives, the ground shakes under that foe, then the maw bursts out of it and throws them about 6 blocks into the air. Pressed under the ground, it aims in the same way from the surface above the user.
 
 <div class="awk-n" markdown>
 
@@ -255,6 +255,7 @@ The user goes under the ground and moves through it. Nothing is broken on the wa
 - **With nobody to bite**, a press under the ground costs nothing and the user stays under. On the ground it is refused, for 0.5 s. The message is "Nobody to reach from below there."
 - Whether it bites or not, the user comes out in the circle. If there is no room left there, they come out where they are, with the blow of Sand Dive.
 - A circle opened at the last moment is not cut short by the end of the time.
+- Busoshoku Haki: Hardening on: hits Logia.
 
 ## Vacuum Breath { #vacuum-breath }
 
@@ -297,7 +298,9 @@ Press: the mouth opens wide and sucks in everything ahead: foes, items and proje
 - Only whoever is within 1.5 blocks of the mouth at the end takes the blow.
 - **Who resists**: bosses, and foes whose doriki is 4 times the user's or more, are pulled half as hard. A foe more than twice the user's height does not move.
 - A foe's projectile bends toward the mouth, and still hits the user.
+- The user's allies are neither pulled nor hurt.
 - Press again to shut the mouth: nobody is hurt. However it ends, the cooldown is whole.
+- Busoshoku Haki: Hardening on: hits Logia.
 
 ## Swallow Whole { #swallow-whole }
 
@@ -315,8 +318,7 @@ Press: the head shoots forward and the maw shuts on the foe ahead, who is gone i
 | Damage to who is only bitten | 12 |
 | Range | 5 blocks from the middle of the worm (cone of 60 degrees) |
 | Charge | 0.4 s |
-| Hold on a player or an NPC | 2 s between equals, 3 s at most |
-| Hold on a creature | 4 s |
+| Hold | 2 s between equals, 3 s at most (4 s on an animal or a monster) |
 | Foes held | 1 |
 | Lets go after | 10 damage taken |
 
@@ -332,8 +334,7 @@ Press: the head shoots forward and the maw shuts on the foe ahead, who is gone i
 | Damage to who is only bitten | <span class="awk-v">12 (+6)</span> |
 | Range | 5 blocks from the middle of the worm (cone of 60 degrees) |
 | Charge | 0.4 s |
-| Hold on a player or an NPC | 2 s between equals, 3 s at most |
-| Hold on a creature | 4 s |
+| Hold | 2 s between equals, 3 s at most (4 s on an animal or a monster) |
 | Foes held | <span class="awk-v">2</span> |
 | Lets go after | 10 damage taken |
 
@@ -357,7 +358,7 @@ Press: the head shoots forward and the maw shuts on the foe ahead, who is gone i
 
 **How long, and who is only bitten**
 
-- **Between players and NPCs, the doriki decides**: 2 s between equals, 3 s on a foe half as strong or weaker, 1 s on a foe twice as strong. Under 800 doriki, a fighter counts as 800. Other creatures are held 4 s.
+- **Between players and NPCs, the doriki decides**: 2 s between equals, 3 s on a foe half as strong or weaker, 1 s on a foe twice as strong. Under 800 doriki, a fighter counts as 800. Animals and monsters, which have no doriki, are held 4 s.
 - **Only bitten, never swallowed**: bosses, foes whose doriki is 4 times the worm's or more, foes more than twice as tall as the worm (more than 8 blocks), and a foe this worm spat out less than 5 s ago.
 - **The bosses** are the game's own, the vice admirals, the notorious pirate captains and the named foes of the base mod, such as Morgan, Buggy, Alvida, Kuro, Don Krieg, Arlong or Mr. 0.
 
@@ -366,6 +367,7 @@ Press: the head shoots forward and the maw shuts on the foe ahead, who is gone i
 - It takes the foe the worm looks at if they are in reach, else the nearest. The maw follows the look up and down, to 60 degrees.
 - **How to avoid it**: the maw shuts 0.4 s after the press. A step back out of the 5 blocks, or to the side of the head, is enough.
 - A maw that shuts on nobody is over in 0.8 s and costs the whole cooldown.
+- Busoshoku Haki: Hardening on: hits Logia.
 
 ## Grinding Bite { #grinding-bite }
 
@@ -400,6 +402,7 @@ Press: the maw shuts on the foe ahead, and its rows of teeth grind through a par
 - It bites one foe only: the one the worm looks at, else the nearest. Whoever stands beside or behind them is safe.
 - It bites bosses, giants and stronger foes as anybody else.
 - A bite that shuts on nobody costs the whole cooldown.
+- Busoshoku Haki: Hardening on: hits Logia.
 
 ## Island Eater { #island-eater }
 
@@ -443,11 +446,12 @@ Press: the user rears up and sucks in everything around them for about 4 s, foes
 - **Run early**: the 1.5 s before the suction are the best time to leave. After that the pull is the one of [Vacuum Breath](#vacuum-breath): weak at the edge, stronger halfway, and nobody gets out of the last third. A solid wall stops it.
 - **At the mouth** means within 4 blocks of it. Those thrown rise to about 12 blocks above the ground and land without harm, for 6 s.
 - **Under the blocks**: 1.2 s after the eruption the blocks come down. A foe who was not thrown takes 6 damage, once, if one lands within 1.5 blocks of them.
-- Bosses and foes whose doriki is 4 times the user's or more are pulled half as hard. A foe more than twice the user's height does not move.
+- Bosses and foes whose doriki is 4 times the user's or more are pulled half as hard. A foe more than twice the user's height does not move. The user's allies are neither pulled nor hurt.
+- Busoshoku Haki: Hardening on: hits Logia.
 
 **The ground that moves**
 
-- The user takes blocks of the surface, here and there, up to 5 blocks around them as the hybrid and 8 as the whole worm: 120 blocks at most (240 for a bigger user).
+- The user takes blocks of the surface, here and there, up to 5 blocks around them as the hybrid and 8 as the whole worm: 120 blocks at most for a user of a man's size, more for a bigger one, never over 240.
 - Only ordinary ground is taken, no harder than stone. A block that holds something, a block under water, and what lies along the user's own body, behind them, are left alone.
 - **The blocks come down in a ring** a little farther out: about 6 to 9 blocks from the hybrid, 9 to 12 from the whole worm. **There they stay for good**, and the holes stay open.
 - **A block goes back to its place** when it cannot come down: somebody stands there, there is water or no ground under it, or the zone is protected. No block is lost and none is doubled.
@@ -462,7 +466,7 @@ Captains, notorious NPCs and other fruit users of the base mod can draw this fru
 - **The forms**: the NPC takes the hybrid first, however far its target is. Under 60 % of its health it becomes the whole worm, and stays it to the end of that fight, even if it heals. Where the worm does not fit, it stays the hybrid.
 - **Sand Dive**: to join a target between 6 and 32 blocks away, when both stand on ground it goes through and nothing built is between them. It always comes up as Jaws from Below. It opens the circle once it is within 4 blocks, or from 10 blocks away after 3 s, and waits under it. On a built floor, neither happens. A refused dive costs it 5 s.
 - **Vacuum Breath**: on a target it sees, from 4 blocks away to 7 as the hybrid, or 11.2 as the whole worm. It turns with its target.
-- **Swallow Whole**: as the whole worm, on a target it can swallow and that is alone within 5 blocks. Stay near a friend and it only bites.
+- **Swallow Whole**: as the whole worm, on a target it can swallow and that is alone within 5 blocks. A target with a friend beside them is only bitten.
 - **Grinding Bite**: as the whole worm, on a target in reach.
 - **Island Eater**: against at least two foes, or once it is under half its health, on a target within 9.8 blocks as the hybrid or 14 as the whole worm.
 - It gives no plain blow while one of its techniques runs.

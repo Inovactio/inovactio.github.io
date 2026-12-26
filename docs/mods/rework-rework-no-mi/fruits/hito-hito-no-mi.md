@@ -30,7 +30,7 @@ tags:
 | **Type** | Zoan |
 | **Box** | ![Wooden box](../../../assets/mineminenomi/wooden_box.png "Wooden box: texture from Mine Mine no Mi"){ .box-icon } Wooden |
 | **Replaces** | the base mod's Hito Hito no Mi (`mineminenomi:hito_hito_no_mi`) |
-| **Abilities** | 36: 9 Points, of which 1 unlocks once the fruit is awakened, and 27 techniques, of which 3 unlock once it is awakened |
+| **Abilities** | 36: 9 Points and 27 techniques, of which 1 Point and 3 techniques unlock once awakened |
 | **Transformations** | [Brain Point](#hito-brain-point), [Horn Point](#hito-horn-point), [Walk Point](#hito-walk-point), [Jumping Point](#hito-jumping-point), [Heavy Point](#hito-heavy-point), [Guard Point](#hito-guard-point), [Arm Point](#hito-arm-point), [Kung Fu Point](#hito-kung-fu-point), [Monster Point](#hito-monster-point) |
 
 Tony Tony Chopper's fruit, made again from scratch: one body for every need. Eight **Points** reshape the user's own body, from a small one with a big head to huge arms or a round ball, and each Point brings three techniques of its own.
@@ -70,7 +70,7 @@ Each slot holds two Points: Brain and Horn, Walk and Jumping, Heavy and Guard, A
 - There must be room for the new body. Without it, the Point does not change.
 - The user keeps their share of health: at 75 % health they stay at 75 %.
 - While the body changes, the user can neither use an ability nor strike, but can move: 0.25 s for the eight Points, 0.75 s for the Monster Point (`morphTransitions` in `serverconfig/akumalib-server.toml` turns this off).
-- The body is the user's own, its parts resized: a man's figures count in the eight Points, whatever their height. Only the Monster Point counts as a bigger size.
+- The body is the user's own, its parts resized. The height of the eight Points changes no figure: the user keeps their own size in them. Only the Monster Point counts as a bigger size.
 
 ### Point Technique I, II and III { #point-techniques }
 
@@ -105,7 +105,7 @@ Once the fruit is awakened:
 
 - **A second press ends a technique of several blows, or one that lasts**, with its whole cooldown. It does nothing in the first 0.5 s after the first press, nor to a wind-up.
 - **A missed press**: a technique that needs a foe in sight and finds none says "No enemy in your sight." and costs only 0.5 s. A blow through the air costs the whole cooldown, unless its table gives another one.
-- **Busoshoku Haki: Hardening**: while it is on, these techniques also hit a Logia user: Zutsuki, Horn Toss, Heavy Gong, Heavy Suplex, Heavy Pound, the four Kokutei of the Arm Point, the five techniques of the Kung Fu Point, and awakened, Kokutei: Palme and Washizukami.
+- **Busoshoku Haki: Hardening**: while it is on, these techniques also hit a Logia user: Zutsuki, Horn Toss, Heavy Gong, Heavy Pound, the four Kokutei of the Arm Point, the five techniques of the Kung Fu Point, and awakened, Kokutei: Palme. The two grabs are apart: Heavy Suplex and Washizukami never seize a Logia who is not solid, Hardening or not.
 - **Held bodies**: the user cannot lift a body more than twice their size.
 - **Steps**: every charge of the kit climbs one-block steps without slowing.
 
@@ -313,7 +313,7 @@ Press: the user charges ahead, horns first, turning a little towards the foe the
 
 - The charge goes through every foe on its way, and a wall ends it.
 - The turn is enough for a foe who walks aside, not for one who sprints.
-- A planted foe is held in place, not stunned: it can still use abilities, but not those that move it. A player's bare blows lose most of their strength meanwhile.
+- A planted foe is held in place, not stunned: it can still use abilities, but not those that move it.
 
 ## Kakuho: Elf { #kakuho-elf }
 
@@ -1438,7 +1438,7 @@ Awakened. Press to become a giant with the strength of every Point; press again 
 | Knockback Resistance | +100 % |
 
 - A user of 20 max health has **90** as a giant: 20 + 40, then +50 %. The size of the form adds no health on top.
-- **What the size gives a man in this form**: x1.83 damage and reach, and cooldowns about x1.3 as long. Kokutei: Palme reaches a little farther still, about x2.2. The tables of the three techniques give the figures before that size; a line under each one gives them in this form. Bare punches, walk, jumps and falls follow the size too.
+- **What the size gives a man in this form**: x1.83 damage and reach, and cooldowns about x1.3 as long. Kokutei: Palme reaches a little farther still, about x2.2. The tables of the three techniques give the figures before that size; a line under each one gives them in this form.
 - The growth has a ceiling, however big the user is: at most x3 for damage and reach, at most x1.5 for cooldowns. These curves are in the `[sizeSystem]` section of `serverconfig/akumalib-server.toml`.
 - A user who is already bigger than a man adds that to the giant's size.
 
@@ -1497,7 +1497,7 @@ Awakened. Press: the giant's hand closes on the foe in front of the user and hol
 
 | Stat | Value |
 |---|---|
-| Cooldown | 16 s (3 s if the hand closes on nobody, or is refused) |
+| Cooldown | 16 s (3 s if the foe gets away before the hand closes, or is not taken) |
 | Damage | 16, where the foe lands |
 | Damage to those it meets | 8, pushed 2.5 blocks |
 | Range | 3 blocks |
@@ -1507,9 +1507,9 @@ Awakened. Press: the giant's hand closes on the foe in front of the user and hol
 
 - **In the Monster Point**, a man deals about 29.2 damage to the foe thrown and 14.6 to those it meets, reaches 5.5 blocks and waits about 20.8 s. The throw stays at 14 blocks and the hold at 2 s. The hand of a man's giant can close on **two** foes at once.
 - **Too big to lift**, more than twice the user's size: the foe is struck where it stands, for the same damage and the whole cooldown.
-- **Who is not taken**: a foe behind a raised shield, guarding or dodging, or a Logia who is not solid. The cooldown is then the short one.
+- **Who is not taken**: a foe behind a raised shield, guarding or dodging, or a Logia who is not solid. The cooldown is then 3 s.
 - The foe cannot break free. The second press does nothing in the first 0.5 s.
-- With nobody in reach at the press, the cooldown is about 0.5 s.
+- With nobody in reach when the key is pressed, the cooldown is about 0.5 s.
 
 </div>
 

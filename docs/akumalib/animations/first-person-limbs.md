@@ -20,7 +20,6 @@ Each method puts every part back to its rest pose before drawing, and restores t
 | `keptArm(graft, adjust, side, stack, vertex, ...)` | a form that keeps the player's arm and puts something on it; with an aura it draws the arm itself and lays the aura over it |
 | `leg(graft, playerLeg, side, stack, vertex, ...)` | the first-person limb of a Black Leg user: the player's leg (unless `playerLeg` is `false`, when the form replaces the legs), with the form's part at its rest pose |
 | `graftedLeg(stack, vertex, ..., side, graftLeg)` | the same leg, for a part that sits on the player's leg and must take the leg's pose (toe claws) |
-
 | `restingLeg(side, girth, length, stack, light)` | the same leg for a body with thicker or longer legs than a man's and no part of the form on them: in the skin the whole player is drawn in, its coating laid over it |
 | `ownLeg(player, side, xRot, yRot, zRot, girth, length, kick, stack, buffers, light)` | the player's leg raised by a gesture (a kick), for `drawMore`. *Since 7.4.0*, in a body of matter (`MatterMorphRenderer`) it is that body's leg, with the whole body's coating alone, and so is a Black Leg user's leg at rest: the form has nothing to do |
 
