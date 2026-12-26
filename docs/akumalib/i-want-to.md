@@ -100,28 +100,49 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | I want to… | Use |
 |---|---|
 | register a fruit | [`AkumaRegistry`](getting-started.md#2-create-your-registry) |
-| lock an ability to a form | [`MorphGates`](core-concepts/morph-gates-and-stats.md) |
-| give a form its health, speed and strength | [`MorphStats`](core-concepts/morph-gates-and-stats.md) |
-| make a form that is bigger than a man | [`FormSizes`](size/forms.md) |
-| make a giant of stone, gold or wood | [`MatterGiantAbility`](ability-base-classes/giants.md) |
-| wake a Zoan form up, with its smoke | [`AwakenZoanAbility`](ability-base-classes/awakened-zoan.md) |
+| let players find it | [a box file](loot-injection/devil-fruit-boxes.md) |
+| know which fruit somebody ate | [`AkumaDevilFruits`](utilities/devil-fruits.md) |
+| replace a fruit of Mine Mine no Mi with mine | [`FruitReplacements`](utilities/replaced-fruits.md#fruitreplacements) |
+| let a player hold a second fruit | [`SecondFruits`](utilities/replaced-fruits.md#secondfruits) |
+| give a form its texture, its box, its eyes | [`DataMorphInfo`](core-concepts/morph-gates-and-stats.md#datamorphinfo) |
+| give a form its health, speed and strength | [`MorphStats`](core-concepts/morph-gates-and-stats.md#morphstats) |
+| lock an ability to a form | [`MorphGates`](core-concepts/morph-gates-and-stats.md#morphgates) |
+| grey a slot while an ability cannot be used | [`GreyedSlots`](core-concepts/morph-gates-and-stats.md#greyedslots) |
+| make the kit stronger in a form | [`AmplificationBus`](core-concepts/morph-gates-and-stats.md#amplification) |
+| make a form that is bigger than a man | [`FormSizes`](size/forms.md#formsizes) |
+| make a giant of stone, gold or wood | [`MatterGiantAbility`](size/forms.md#mattergiantability) |
+| make a form with a time limit, in several sizes | [`TimedSizeFormAbility`](size/forms.md#timedsizeformability) |
+| turn somebody into something | [`ExternalMorphs`](utilities/devil-fruits.md#externalmorphs) |
+| give an ability to the awakened fruit only | [`Awakenings`](core-concepts/awakenings.md#mark) |
+| wake a Zoan form up, with its smoke | [`AwakenZoanAbility`](core-concepts/awakenings.md#awakenzoanability) |
+| spread a Logia's land round its user | [`LogiaTerrainSpread`](ability-base-classes/logia-terrain.md) |
 | open a Logia's body where a blow goes through | [`LogiaBodyAbility`](utilities/logia-dodge.md) |
-| replace a fruit of Mine Mine no Mi with mine | [`FruitReplacements`](utilities/replaced-fruits.md) |
 | make artificial fruits | [`Smiles`](utilities/smiles.md) |
+| colour a player's form | [`FormTints`](utilities/form-tints.md) |
 
 ## Draw it { #draw }
 
 | I want to… | Use |
 |---|---|
-| play a pose | [`Animation`](animations/index.md) |
-| draw flames, spikes or light on a zone | [`ZoneEffects`](utilities/zone-effects.md) |
-| draw fire that reads from afar | [`FireBrush`](utilities/drawn-fire.md) |
-| cover the ground with gold, without touching a block | [`DrawnGround`](utilities/drawn-ground.md) |
+| play a pose | [a pose of the base mod](animations/index.md) |
+| write a pose of my own | [`PoseTracks`](animations/writing-an-animation.md) |
+| make a wolf or a dragon move | [a pose on a form](animations/morphs.md) |
+| keep a pose for as long as a form lasts | [`PlayerPoses`](animations/morphs.md#a-pose-held-for-the-whole-form-playerposes) |
+| show the blow in first person | [`ArmGestures`](animations/first-person-limbs.md#gestures-in-first-person-armgestures) |
+| show the claws of a form in first person | [`FirstPersonLimbs`](animations/first-person-limbs.md#firstpersonlimbs) |
+| change the skin of a player | [`SkinSwaps`](animations/first-person-limbs.md#a-skin-on-the-arm-skinswaps) |
+| hide the hand or the armour | [`HiddenArmour`](animations/first-person-limbs.md#hide) |
+| throw drops, puffs or sparks | [`AkumaParticles`](utilities/particles.md) |
+| draw lightning in my colours | [`ParticleBursts`](utilities/particles.md#lightning) |
 | draw a rope or a thread between two points | [`AkumaLines`](utilities/lines.md) |
+| draw flames or spikes on the edge of a zone | [`ZoneEffects`](utilities/zone-effects.md#zoneeffects) |
+| draw a ball, a dome or a beam of light | [`LightEffects`](utilities/zone-effects.md#light) |
+| draw fire that can be seen from afar | [`FireBrush`](utilities/zone-effects.md#drawn-fire) |
+| cover the ground with gold, without touching a block | [`DrawnGround`](utilities/zone-effects.md#drawn-ground) |
 | cut a body in two, without hurting it | [`BodyPieces`](utilities/body-pieces.md) |
-| lay bark or stone on a player's skin | [`RecolouredSkins`](utilities/bare-skin-matter.md) |
-| show the right hand in first person | [`FirstPersonLimbs`](animations/first-person-limbs.md) |
-| make a screen that looks like Mine Mine no Mi | [`BookScreen`](utilities/screens.md) |
+| lay bark or stone on a player's skin | [`RecolouredSkins`](utilities/body-pieces.md#bare-skin) |
+| let a player pick between a few things | [`ChoiceScreens`](utilities/screens.md#a-choice-screen-choicescreens) |
+| make a screen that looks like Mine Mine no Mi | [`BookScreen`](utilities/screens.md#bookscreen) |
 
 ## Add creatures and NPCs { #creatures }
 

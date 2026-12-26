@@ -1,64 +1,64 @@
-# A body in pieces
+---
+title: "Bodies: pieces and matter"
+description: Draw a body cut in two, an arm or a head apart, a hole through the chest, or cover bare skin with bark, stone or scales. Drawing only.
+classes: [BodyPieces, ClientPieces, RecolouredSkins, SkinTones]
+---
 
-!!! note "AkumaLib 7.4.0, on 1.21.1 only"
-    New in AkumaLib 7.4.0, published for Minecraft 1.21.1 (NeoForge) only. The 1.20.1 line stays on 7.1.0, without it.
+# Bodies: pieces and matter
 
-`BodyPieces` draws a living body in pieces, **not wounded**: cut in two at the waist, its arms or its head apart. For a
-power that cuts others from afar, or one that splits its own user. Set on the server; the body and everyone who sees it
-are told, those who come later too.
-
-```java
-// the lower half slid half a block to the right for 2 s, closed by a blue section
-BodyPieces.Look legs = BodyPieces.Look.of(0xFF5FC8FF)
-        .with(BodyPieces.Piece.LOWER, BodyPieces.Placement.at(0.5F, 0.0F, 0.0F));
-BodyPieces.set(target, id("cut_legs"), legs, 40);
-
-BodyPieces.clear(target, id("cut_legs")); // earlier
-```
-
-**Drawing only**: the box, the movement and what the body may still do are the caller's.
-
-## A look
-
-| | |
+| You want | Use |
 |---|---|
-| `Piece` | `UPPER`, `LOWER`, `LEFT_ARM`, `RIGHT_ARM`, `HEAD`; an arm or the head is placed from the upper half that carries it |
-| `Placement` | right, up and forward from the piece's normal place, in blocks for a man (a bigger body moves its pieces further), then a turn around the cut or the joint |
-| `withCut` | where the halves part: 0 the neck, 1 the hips (default 0.7) |
-| `of(colour)`, `withSection` | the flat face that closes the cut: a colour, or a texture it tints |
-| `withGlow(colour)` | the flat face shines by itself, day and night, edged with that light |
-| `withEase` | ticks the pieces take to part, and to join again (default 4) |
+| a body cut in pieces | [`BodyPieces`](#bodypieces) |
+| a hole through a chest | [a window](#a-window-in-the-chest) |
+| bark, stone or scales on the skin | [`RecolouredSkins`](#bare-skin) |
 
-## A window in the chest
+Only what is seen changes. The box, the movement and what the body may do are yours to decide.
 
-```java
-// something was taken out of its chest: 4 x 4 pixels, a little to its left, 3 deep, blue inside, edged with light
-BodyPieces.Window hole = new BodyPieces.Window(-1.0F, 2.0F, 4.0F, 4.0F, 3.0F, 0xFF5FC8FF, 0xC0AADCFF);
-BodyPieces.set(target, id("chest"), BodyPieces.Look.of(hole), Integer.MAX_VALUE);
-```
+## In pieces: `BodyPieces` { #bodypieces }
 
-A square hole through the front of the torso: skin, second layer, armour and clothes are open there, and the walls and the
-back show behind. In pixels of a man's model, from the middle of the chest toward the body's left and from the neck down.
-Alone, or on a look that also moves pieces (`withWindow`). `Integer.MAX_VALUE` ticks: until `clear`, or until the body dies
-or leaves its level; set it again when it comes back if it should last longer than that.
+*Since 7.4.0, on 1.21.1 only.* For a power that cuts others from afar, or splits its own user. Everyone sees it, those who come later too.
 
-It goes with the torso, or with its upper half when the body is cut in two. Keep the cut out of the window's own height: one that
-passes through it leaves the whole box with the upper half.
+<!-- code: CutExamples#cut title="server side" -->
 
-## Several at once
+| Part of the look | What it is |
+|---|---|
+| `with(piece, placement)` | moves `UPPER`, `LOWER`, `LEFT_ARM`, `RIGHT_ARM` or `HEAD`: to the right, up, forward, in blocks. `Placement.turned(…)` turns it, in degrees |
+| `withCut(height)` | where the body is cut: `0` the neck, `1` the hips. `0.7` by default |
+| `of(colour)`, `withSection(texture)` | the flat face of the cut |
+| `withGlow(colour)` | it shines |
+| `withEase(ticks)` | how long the pieces take to part. `4` by default |
 
-Several looks may be on one body, each under its own id with its own time; when two move the same piece, the last set wins.
+Several looks can be on one body, each under its own id. It always ends: with its time, `clear`, a death, a logout, another dimension.
 
-It always ends: its time, `clear`, a death, a logout, another dimension, an unloaded chunk. Nothing is saved. Both sides
-can ask `isInPieces`, `isApart`, `has`, `look` and `looks`.
+`isInPieces(body)` and `isApart(body, piece)` answer on both sides.
 
-## How it is drawn
+Bodies shaped as a man have every piece. Others only have their two halves. The armour, the clothes and what the hands hold follow.
 
-The body is drawn once, by its own renderer and all its layers; each face they send is given to its piece, cut where the
-halves part, and moved (`client.pieces.PiecesDrawing`). Skin, second layer, armour, clothes, capes and held items follow
-without knowing it, a layer another addon adds too.
+### A window in the chest { #a-window-in-the-chest }
 
-- **Players and player-shaped bodies** (both arm models, NPCs, zombies): every piece.
-- **Any other body**, a baby too: its upper and lower halves only, cut in the middle of its box. An arm or a head apart
-  shows nothing on it, nor a window.
-- **First person**: the player's own arm that is away is not drawn, nor what it holds.
+Something was taken out of it:
+
+<!-- code: CutExamples#window title="server side" -->
+
+In pixels of a man's model, from the middle of the chest and from the neck down. It must stay in the chest, 8 wide and 12 high, and 4 deep at most, or the game crashes. Bodies not shaped as a man show none. `Integer.MAX_VALUE` lasts until `clear`, a death or another dimension.
+
+## A matter on the bare skin { #bare-skin }
+
+*Since 7.2.0, on 1.21.1 only.* The player's own skin, with bark on the face and the hands. The clothes, the hair, the eyes and the mouth stay. It finds the skin whatever its colour.
+
+<!-- code: BarkSkin#bark title="on the client" -->
+
+`x` and `y` are the pixel on a 64 px skin. Always give the same colour for the same place, never a random one: every player computes it for themselves.
+
+**It spreads**, in steps. The copy is kept by its name, so each step has its own:
+
+<!-- code: BarkSkin#spread -->
+
+On a skin with a mask and gloves, where no bare skin is found, the matter goes to the usual places of the face and the hands.
+
+**Over the clothes too**: `RecolouredSkins.painted(player, "mymod/fur", (pixels, width) -> …)` gives you the whole skin, and takes the one you return.
+
+## See also
+
+- [Another skin on the body and the arm](../animations/first-person-limbs.md#a-skin-on-the-arm-skinswaps): `SkinSwaps`
+- [Forms: a body of stone or gold](../core-concepts/morph-gates-and-stats.md#matterbodymorphinfo)

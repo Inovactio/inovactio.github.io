@@ -5,10 +5,18 @@
   "strikemarks": "utilities/sides.md#strikemarks",
   "masters-whose-a-creature-is": "utilities/sides.md#masters"
  },
- "ability-base-classes/grabs.md": { "ranged-grabs-begingrab": "ability-base-classes/grabs.md#grabability" },
- "ability-base-classes/dives-and-gusts.md": { "serveraim": "ability-base-classes/dives-and-gusts.md#good-to-know" },
- "ability-base-classes/movement.md": { "groundability": "ability-base-classes/movement.md#traps" },
- "ability-base-classes/spreading-blocks.md": { "throughput-four-budgets": "ability-base-classes/spreading-blocks.md#settings" },
+ "ability-base-classes/grabs.md": {
+  "ranged-grabs-begingrab": "ability-base-classes/grabs.md#grabability"
+ },
+ "ability-base-classes/dives-and-gusts.md": {
+  "serveraim": "ability-base-classes/dives-and-gusts.md#good-to-know"
+ },
+ "ability-base-classes/movement.md": {
+  "groundability": "ability-base-classes/movement.md#traps"
+ },
+ "ability-base-classes/spreading-blocks.md": {
+  "throughput-four-budgets": "ability-base-classes/spreading-blocks.md#settings"
+ },
  "ability-base-classes/terrain.md": {
   "the-three-column-modes": "ability-base-classes/terrain.md#blockwaveability",
   "driving-the-wave": "ability-base-classes/terrain.md#blockwaveability"
@@ -18,7 +26,9 @@
   "what-lets-him-in": "ability-base-classes/underground.md#what-the-ground-is",
   "how-it-ends": "ability-base-classes/underground.md#what-the-ground-is"
  },
- "core-concepts/charges.md": { "what-an-interrupted-charge-should-cost": "core-concepts/charges.md#chargeguard" },
+ "core-concepts/charges.md": {
+  "what-an-interrupted-charge-should-cost": "core-concepts/charges.md#chargeguard"
+ },
  "core-concepts/damage.md": {
   "declare-damage-in-real-hp-scale-at-the-call-site": "core-concepts/damage.md#the-x04-factor",
   "hurtburst-for-bursts-only": "core-concepts/damage.md#invulnerability-frames"
@@ -66,5 +76,99 @@
   "abilitylifecycle": "utilities/ability-helpers.md#life",
   "timemarks": "utilities/ability-helpers.md#timemarks"
  },
- "utilities/tooltips.md": { "one-page-a-mode-modetooltips": "utilities/tooltips.md#modetooltips" }
+ "utilities/tooltips.md": {
+  "one-page-a-mode-modetooltips": "utilities/tooltips.md#modetooltips"
+ },
+ "ability-base-classes/logia-terrain.md": {
+  "what-to-implement": "ability-base-classes/logia-terrain.md#the-land",
+  "the-shell-a-land-that-really-replaces-the-ground": "ability-base-classes/logia-terrain.md#the-land",
+  "the-driving": "ability-base-classes/logia-terrain.md#the-ability",
+  "how-it-spreads": "ability-base-classes/logia-terrain.md#settings",
+  "what-it-leaves": "ability-base-classes/logia-terrain.md#what-it-takes-what-it-leaves",
+  "an-addons-own-land-and-tiers": "ability-base-classes/logia-terrain.md#what-it-takes-what-it-leaves"
+ },
+ "animations/first-person-limbs.md": {
+  "drawing-a-morph-limb-firstpersonlimbs": "animations/first-person-limbs.md#firstpersonlimbs",
+  "a-part-glued-to-the-hand-handgraft": "animations/first-person-limbs.md#handgraft",
+  "a-skin-that-shows-its-own-coating-owncoatings": "animations/first-person-limbs.md#a-skin-on-the-arm-skinswaps"
+ },
+ "animations/index.md": {
+  "base-classes-that-already-pose": "animations/index.md#does-this-technique-want-a-pose"
+ },
+ "animations/morphs.md": {
+  "the-pivot-rule": "animations/morphs.md#level-1-whole-body-transforms",
+  "a-techniques-pose-posetracks": "animations/writing-an-animation.md#a-techniques-pose-posetracks",
+  "played-over-its-animation-poseanimation": "animations/writing-an-animation.md#a-techniques-pose-posetracks"
+ },
+ "animations/writing-an-animation.md": {
+  "the-class": "animations/writing-an-animation.md#with-a-class",
+  "the-three-hooks": "animations/writing-an-animation.md#with-a-class",
+  "registering-it": "animations/writing-an-animation.md#with-a-class"
+ },
+ "core-concepts/awakenings.md": {
+  "tooltip-lines-the-awakened-number-in-gold": "core-concepts/awakenings.md#tooltips"
+ },
+ "core-concepts/morph-gates-and-stats.md": {
+  "locking-a-technique-to-a-form-morphgates": "core-concepts/morph-gates-and-stats.md#morphgates",
+  "greyed-on-the-bar": "core-concepts/morph-gates-and-stats.md#greyedslots",
+  "declaring-a-forms-attributes-morphstats": "core-concepts/morph-gates-and-stats.md#morphstats",
+  "available-stats": "core-concepts/morph-gates-and-stats.md#morphstats",
+  "operations": "core-concepts/morph-gates-and-stats.md#morphstats",
+  "stats-that-only-apply-some-of-the-time": "core-concepts/morph-gates-and-stats.md#morphstats",
+  "fixed-and-percent-health-on-one-form": "core-concepts/morph-gates-and-stats.md#morphstats",
+  "a-form-given-as-data-datamorphinfo": "core-concepts/morph-gates-and-stats.md#datamorphinfo",
+  "a-beast-whose-back-hides-what-it-aims-at": "core-concepts/morph-gates-and-stats.md#camera",
+  "a-body-in-another-matter": "core-concepts/morph-gates-and-stats.md#matterbodymorphinfo",
+  "eyes-of-a-form-with-its-own-box": "core-concepts/morph-gates-and-stats.md#datamorphinfo"
+ },
+ "loot-injection/devil-fruit-boxes.md": {
+  "putting-a-removed-fruit-back": "loot-injection/devil-fruit-boxes.md#a-removed-fruit-stays-out",
+  "the-fruits-found-in-a-world": "loot-injection/devil-fruit-boxes.md#boxes-that-share-their-fruits",
+  "a-fruit-in-no-box": "loot-injection/devil-fruit-boxes.md#checking-that-it-worked"
+ },
+ "size/forms.md": {
+  "a-form-that-keeps-a-mans-figures-keptforms": "size/forms.md#keptforms"
+ },
+ "utilities/body-pieces.md": {
+  "a-look": "utilities/body-pieces.md#bodypieces",
+  "several-at-once": "utilities/body-pieces.md#bodypieces",
+  "how-it-is-drawn": "utilities/body-pieces.md#bodypieces"
+ },
+ "utilities/lines.md": {
+  "anchors": "utilities/lines.md#lineanchor",
+  "style": "utilities/lines.md#linestyle"
+ },
+ "utilities/logia-dodge.md": {
+  "a-whole-form-with-several-layers": "utilities/logia-dodge.md#good-to-know",
+  "the-base-mods-own": "utilities/logia-dodge.md#a-logia-of-yours"
+ },
+ "utilities/replaced-fruits.md": {
+  "places-the-live-fruit-and-the-servers-choice": "utilities/replaced-fruits.md#fruitreplacements",
+  "what-a-hidden-fruit-leaves": "utilities/replaced-fruits.md#fruitreplacements",
+  "what-is-converted": "utilities/replaced-fruits.md#fruitreplacements",
+  "the-base-mods-checks-by-fruit": "utilities/replaced-fruits.md#when-your-code-names-a-fruit",
+  "a-recreated-fruits-own-items": "utilities/replaced-fruits.md#when-your-code-names-a-fruit",
+  "not-done": "utilities/replaced-fruits.md#what-it-leaves"
+ },
+ "utilities/screens.md": {
+  "the-open-book-bookscreen": "utilities/screens.md#bookscreen",
+  "the-parchment-note-notescreen-and-parchmentnote": "utilities/screens.md#notescreen"
+ },
+ "utilities/smiles.md": {
+  "what-a-smile-is": "utilities/smiles.md#make-one",
+  "eating-one": "utilities/smiles.md#make-one",
+  "the-one-fruit-per-world-rule": "utilities/smiles.md#make-one",
+  "for-operators-and-tests": "utilities/smiles.md#test-it"
+ },
+ "utilities/second-fruits.md": {
+  "recreated-fruits": "utilities/replaced-fruits.md#recreated-fruits"
+ },
+ "ability-base-classes/giants.md": {
+  "a-form-that-lasts-a-time-in-several-sizes": "size/forms.md#timedsizeformability"
+ },
+ "ability-base-classes/awakened-zoan.md": {
+  "placing-the-smoke": "core-concepts/awakenings.md#placing-the-smoke",
+  "awakenzoanability": "core-concepts/awakenings.md#awakenzoanability",
+  "awakenzoanmorphrenderer": "core-concepts/awakenings.md#awakenzoanability"
+ }
 }

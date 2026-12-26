@@ -1,91 +1,74 @@
-# Writing an animation
+---
+title: Write a pose
+description: A pose of your own in about twenty lines - a class that turns the arms and the legs over time, or a table of keys - and how to register it.
+classes: [Animation, ForwardRollAnimation, BarrelRollAnimation, PoseAnimation, PoseTracks]
+---
 
-A custom pose is a class of about twenty lines. It needs no model, no renderer and no layer.
+# Write a pose
 
-## The class
+Two ways: a class that turns the parts itself, or a table of keys. The second moves more smoothly.
 
-Extend the library's `Animation`, typed on the entity and the model it poses:
+## With a class { #with-a-class }
 
-```java title="ReachOutAnimation.java"
-public class ReachOutAnimation extends Animation<LivingEntity, HumanoidModel<LivingEntity>> {
+An arm that reaches forward:
 
-    private static final float START_DEG = -20.0F;
-    private static final float END_DEG = -90.0F;
+<!-- code: ReachOutAnimation#main title="ReachOutAnimation.java" -->
 
-    public ReachOutAnimation(AnimationId<ReachOutAnimation> animId) {
-        super(animId);
-        this.setAnimationAngles(this::angles);
-    }
+Make it move from one place to another over `getAnimationCompletion()`. A still pose does not look like an action. That number only counts when the pose is started with ticks: for a pose that is held, use `getTime()`.
 
-    public void angles(LivingEntity entity, HumanoidModel<LivingEntity> model, float limbSwing,
-                       float limbSwingAmount, float ageInTicks, float netHeadYaw, float headPitch) {
-        float t = Mth.clamp(this.getAnimationCompletion(), 0.0F, 1.0F);
-        float eased = 1.0F - (1.0F - t) * (1.0F - t);   // fast at first, then settles
-        model.rightArm.xRot = (float) Math.toRadians(Mth.lerp(eased, START_DEG, END_DEG));
-    }
-}
-```
+| In the constructor | To move |
+|---|---|
+| `setAnimationAngles` | the parts of the model: arms, legs, head, body |
+| `setAnimationPostAngles` | the whole body: turn it, stretch it, lift it |
+| `setAnimationHeldItem` | the item in hand |
 
-`getAnimationCompletion()` counts **from 0 to 1** over the animation's duration, which is what turns a static pose into a movement. `getTime()`, `getAnimationDuration()` and `getAnimationInitialDuration()` are also available.
+Then give it a name:
 
-A moving pose, not a fixed one: a fixed pose says "a body is in this position". Most techniques are not a position: what tells a kick from standing with a leg raised is the speed at which it got there. Interpolate over `getAnimationCompletion()` for anything that should read as an action.
+<!-- code: MyAnimations#main title="MyAnimations.java" -->
 
-### The three hooks
+!!! danger "Call `MyAnimations.init()` from your mod's constructor"
+    Forget it, and the pose plays in single player but not on a server. On 1.21.1 the player's log says `Missing animation with id`, on 1.20.1 nothing does.
 
-| Hook | Receives | Use it for |
-|---|---|---|
-| `setAnimationAngles` | the model | rotations and offsets on `rightArm`, `leftArm`, `body`, `head`, legs |
-| `setAnimationPostAngles` | the model and the `PoseStack` | transforming the whole entity: scale, rotate, translate |
-| `setAnimationHeldItem` | the held item's `PoseStack` | angling or hiding the item in hand |
+It plays as any other: `animation.start(user, MyAnimations.REACH_OUT, 12)`.
 
-Set both angle hooks, even when one does nothing: an animation that only transforms the pose stack can still register an empty angles method. The base mod's dispatcher then always has a callback to call.
+`DEATH_ROLL` above is ready made: `BarrelRollAnimation` rolls any body on its side, `ForwardRollAnimation` makes a man tumble forward. Both take degrees per tick.
 
-## Registering it
+## With keys { #a-techniques-pose-posetracks }
 
-An `AnimationId` puts itself in the base mod's registry **from its own constructor**. Create the ids in a holder class:
+For several moves in one pose. `t` goes from 0 to 1, and `track` goes smoothly from one value to the next:
 
-```java title="MyAnimations.java"
-public class MyAnimations {
+<!-- code: MyPoses#tracks title="MyPoses.java" -->
 
-    public static final AnimationId<ReachOutAnimation> REACH_OUT =
-            register("reach_out", ReachOutAnimation::new);
+<!-- code: MyPoseIds#id title="with your other poses" -->
 
-    private static <A extends Animation<?, ?>> AnimationId<A> register(String name,
-            AnimationId.IAnimationFactory<A> factory) {
-        return new AnimationId<>(new ResourceLocation(MyMod.MODID, name), factory);
-    }
+By its name, and not directly: `MyPoses` is a client class, and a dedicated server must not load it.
 
-    public static void init() {
-    }
-}
-```
+| `PoseTracks` | What it does |
+|---|---|
+| `track(t, times, values…)` | the value at `t` |
+| `lean(model, angle, drop)` | bends the upper body at the hips, in radians, and lowers the whole body |
+| `neck(model, pitch, yaw, roll)`, `knee(model, right, left)` | bends the long neck, or the long legs, that some races have. Nothing on anybody else |
+| `scale(part, size)` | makes a part bigger |
+| `copyLayers(model)` | the hat, the sleeves and the trousers follow |
 
-!!! danger "Touch the holder from your mod constructor"
-    Call `MyAnimations.init()` from your mod constructor, exactly like your ability holders. An animation id that is never class-loaded **simply never plays**, with no error at all. This is quieter than the registry crash described in [Your first technique](../getting-started.md#4-touch-your-holder-classes).
-
-Poses that take a parameter are registered per use, with a lambda:
-
-```java
-public static final AnimationId<BarrelRollAnimation> DEATH_ROLL =
-        register("death_roll", id -> new BarrelRollAnimation(id, 30.0F).setPivotY(1.05F));
-```
-
-`ForwardRollAnimation` (a somersault, humanoid models only) and `BarrelRollAnimation` (a roll about the body's length, any model) both take a spin speed in degrees per tick, which is why the library does not register an instance of either.
+`Pose.ofTicks` and `Pose.ofAge` also give the ticks played, or the age of the body: use one of them for a held pose. `PoseAnimation` can forget that the arms hold something (`armsEmpty()`, the item is still drawn) and turn the whole body (`turn((t, ticks) -> degrees)`). `Pose.handed(pose)` mirrors it for a left-handed player: *1.21.1 only.*
 
 ## Traps
 
-!!! warning "Four traps"
-    1. **`GetRotValue` negates its argument.** The library's `Animation.GetRotValue(value)` returns `Math.toRadians(-value)`. Mixing it with plain `Math.toRadians` in one class makes half the angles read backwards from the other half. Prefer `Math.toRadians` everywhere.
-    2. **Signs are easy to get backwards.** Which way a positive `xRot` turns a part depends on how the part hangs from its pivot. On a limb hanging down, a positive `xRot` sends its end **backward**. When a sign cannot be checked, isolate it in one named constant, so a pose that plays backwards is a one-character fix.
-    3. **`AnimationId` is generic, so a ternary does not compile.** `AnimationId<PointArmsAnimation>` and `AnimationId<RaiseArmsAnimation>` share no inferred type. Use `if` / `else` with two `start` calls to pick between two poses.
-    4. **A `PlayerModel` needs its outer layer copied.** When you move a player's parts, copy the overlay parts too, or the outer skin layer stays behind:
+!!! warning "Which way?"
+    On a hanging arm or leg, a **positive** `xRot` goes backward. In a class that extends `Animation`, `GetRotValue(degrees)` turns the sign round: use `Math.toRadians` everywhere instead.
 
-    ```java
-    if (model instanceof PlayerModel<?> playerModel) {
-        playerModel.hat.copyFrom(playerModel.head);
-        playerModel.rightSleeve.copyFrom(playerModel.rightArm);
-        playerModel.leftSleeve.copyFrom(playerModel.leftArm);
-        playerModel.rightPants.copyFrom(playerModel.rightLeg);
-        playerModel.leftPants.copyFrom(playerModel.leftLeg);
-    }
-    ```
+!!! warning "The sleeve stays behind"
+    It follows the arm by itself after `setAnimationAngles`. After parts moved in `setAnimationPostAngles`, call `PoseTracks.copyLayers(model)`.
+
+!!! warning "The hand is crooked in first person"
+    The game plays your pose on the first-person arm too, and only puts its up and down turn back. In your class, do nothing when `PoseAnimation.isHand(ageInTicks)`. A `PoseAnimation` found by its name does it already.
+
+!!! warning "Two poses with `? :`"
+    Java cannot mix two kinds of `AnimationId` there. Write an `if` with one `start` in each branch.
+
+## See also
+
+- [Play a pose](index.md)
+- [Poses on forms](morphs.md)
+- [First person](first-person-limbs.md)

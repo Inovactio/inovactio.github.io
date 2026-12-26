@@ -1,100 +1,104 @@
-# Zone effects
+---
+title: Zones, fire and ground drawn
+description: Draw the edge of a zone, flames, a blast, a black ball, lightning, or a ground turned to gold - without particles, seen from afar and at night.
+classes: [ZoneEffects, GroundTrace, EffectCanvas, EffectBudget, AirEffects, LightEffects, EffectShapes, FireBrush, SheetBrush, GroundLight, DrawnGround, DrawnGrounds]
+---
 
-!!! note "AkumaLib 7.4.0, on 1.21.1 only"
-    New in AkumaLib 7.4.0, published for Minecraft 1.21.1 (NeoForge) only. The 1.20.1 line stays on 7.1.0, without it.
+# Zones, fire and ground drawn
 
-Drawn pieces for a technique's zone: its lit edge, and what stands on it (flames, spikes, frost). They are **faces, not
-particles**: they show from afar, at night and with particles set to minimal. Client side only, no entity, no packet of
-their own: your technique's client code draws them while it lasts.
+!!! note "Since 7.4.0, on 1.21.1 only"
 
-A blow to come or a puddle needs none of this: that is a [ground mark](../entities/ground-marks.md). A line between two
-bodies is an [`AkumaLines`](lines.md).
+Particles cannot be seen from afar, and a player may turn them off. These drawings can always be seen. Your code draws them on the client, at each frame, for as long as the technique lasts. There is no entity and no packet: tell the players' games yourself that the technique started, with a packet or a synced state.
 
-```java
-// each tick while the edge moves, every 10 ticks once it stays
-this.trace = GroundTrace.circle(level, centre, radius, 48, 4.0D);
-
-// each frame, in RenderLevelStageEvent at AFTER_TRANSLUCENT_BLOCKS
-if (EffectCanvas.inShadows()) {
-    return;                                                        // a shader mod draws the level twice
-}
-MultiBufferSource.BufferSource buffers = mc.renderBuffers().bufferSource();
-EffectCanvas canvas = EffectCanvas.of(event, buffers);
-EffectBudget.Detail detail = canvas.detail(centre, radius);        // once for each effect
-ZoneEffects.rim(canvas, trace, 0.0625F * size, 0xFF8090A8, LightTexture.FULL_BRIGHT);
-ZoneEffects.plates(canvas, trace, FLAMES, age, grown, detail, 0xFFFFFFFF, LightTexture.FULL_BRIGHT);
-if (detail.smoke()) { ... }
-buffers.endBatch();
-```
-
-| Call | What it gives |
+| You want | Use |
 |---|---|
-| `GroundTrace.circle(level, centre, radius, pieces, reach)` | the edge of a circle, each point on its floor, `reach` blocks higher or lower than the centre at most |
-| `GroundTrace.side(level, middle, aside, reach)` | a side of a road given by the points of its middle: `aside` to its right, negative to its left |
-| `ZoneEffects.rim(...)` | the edge, a thin line of pixels, one face a piece. It leans inward, so it reads from above and from the side; outward with a negative pixel, for a dome that stands on the zone |
-| `ZoneEffects.band(...)` | the ground between two edges, in a block's texture: a layer of blocks stops short of a round edge, this fills it to the line |
-| `ZoneEffects.plates(...)` | plates standing just inside the edge, each with its own height, image and sway; `grown` 0 to 1 raises them |
-| `Plates.stand` | `ALONG` the edge, one face; `CROSSED`, two; `FACING` the eyes, one, for a close row |
-| `Plates.heart` | the same images without their outline: where plates overlap, only the outline of them all is left. One more face a plate |
-| `ZoneEffects.plate(...)` | one plate, on a body or anywhere |
-| `EffectCanvas.keepClear(eyes, blocks)` | no plate nearer than that to these eyes: the user's own, for his own effect |
-| `EffectBudget.lastFaces()` | faces drawn on the last frame, for a probe |
+| the edge of a zone, flames or spikes on it | [`ZoneEffects`](#zoneeffects) |
+| a ball, its light, a ring, smoke | [`AirEffects`](#in-the-air) |
+| lightning, a beam, a dome of light | [`LightEffects`](#light) |
+| a big fire, a blast | [`FireBrush`](#drawn-fire) |
+| the ground turned to gold, without touching it | [`DrawnGround`](#drawn-ground) |
 
-## In the air
+A warning before a blow, or a puddle, is simpler: [ground marks](../entities/ground-marks.md). A rope between two bodies: [Lines](lines.md).
 
-`AirEffects`, on the same canvas:
+## The edge of a zone: `ZoneEffects` { #zoneeffects }
+
+A ring of fire on the ground:
+
+<!-- code: ZoneDrawing#main title="ZoneDrawing.java" -->
+
+`GroundTrace` follows the ground, up and down the steps. Its last number is how high or low it looks: beyond, that piece is not drawn. `grown`, from 0 to 1, raises the flames. In the texture, the images are one under the other, the foot of the flame at the bottom.
 
 | Call | What it draws |
 |---|---|
-| `ball(...)` | a ball, `sides * rings` faces: a plain colour (`Skin.PLAIN`) or a texture. `shell` draws a part of it, as one that bursts |
-| `halo(...)` | the light round that ball, one face, a bright line on its edge. At full light always |
-| `ring(...)` | a ring that turns about an axis, thinner behind its heads |
-| `cords(...)` | cords twisted together between two points. For one line tied to bodies, `AkumaLines` needs no code of yours |
-| `ribbon(...)` | a ribbon through any points, as wide from every side, one width or one at each point. It hides what is behind: the dark heart of a light, with a shader pack too |
-| `column(...)` | a column of smoke that climbs, seen from as far as the place is: particles stop at 32 blocks |
+| `rim(...)` | the edge, a thin line |
+| `plates(...)` | drawings standing on the edge: flames, spikes, frost |
+| `plate(...)` | one of them, anywhere |
+| `band(...)` | the ground between two edges, in the texture of a block |
+| `GroundTrace.side(...)` | the edge of a road, instead of a circle |
 
-A black ball with its light:
+Plates stand `ALONG` the edge, `CROSSED`, or `FACING` the player.
 
-```java
-AirEffects.ball(canvas, at, r, AirEffects.Skin.PLAIN, 20, 12, 0xFF050609, LightTexture.FULL_BRIGHT);
-AirEffects.halo(canvas, at, r, 0xFFD6DCE8);
-AirEffects.ring(canvas, at, r * 1.7D, 0.12D * r, tilted, age * 0.09D, 2, 24, 0xFFD6DCE8, LightTexture.FULL_BRIGHT);
-```
+## In the air: `AirEffects` { #in-the-air }
 
-## Light
-
-`LightEffects`, on the same canvas: strokes of light, lightnings, the wall of a dome. Always at full light, laid over what is
-behind, and **no depth written**: rain, particles and another light seen through it are still drawn. What must hide what is
-behind goes to `AirEffects`.
+<!-- code: BallDrawing#ball -->
 
 | Call | What it draws |
 |---|---|
-| `lightning(...)` | a broken trunk that thins out and its forks, `2 * pieces + 8 * forks` faces. Another seed, another lightning: change it every 2 ticks and it crackles |
-| `stroke(...)` | a line with a white heart in a tinted edge, through any points, a width at each |
-| `ribbon(...)`, `soft(...)` | one plain ribbon, a width and a colour at each point; the second is gone at its sides: smoke, a halo, a beam |
-| `glow(...)`, `ring(...)` | a soft round glow turned to the eye; a flat crown, a colour at each edge |
-| `dome(...)` | the wall of a dome, thin, its outline a bright true circle: `7 * sides + 72` faces. It stands on uneven ground, fades for an eye inside, and `Fade` opens holes in it or lets it fall |
-| `face(...)` | one face of your own, a colour at each corner |
+| `ball`, `shell` | a ball, or a part of it |
+| `halo` | the light around it |
+| `ring` | a ring that turns around it |
+| `cords` | cords twisted together |
+| `ribbon` | a ribbon through any points |
+| `column` | a tall column of smoke |
 
-`EffectShapes` (both sides) gives the points of the first and of the dome, for a check or a drawing of your own.
+## Light: `LightEffects` { #light }
 
-```java
-LightEffects.Light blue = new LightEffects.Light(0xFFFFFFFF, 0xFF54A4FF);
-LightEffects.lightning(canvas, hand, target, 0.12D, 10, 3, 0.07D, (int) (age / 2.0F), blue.over(0.12D), 1.0F);
+Always bright, and laid over what is behind without hiding it.
 
-// where the wall meets the ground, on each of 28 sides; look for it now and then, not each frame
-feet[side] = EffectShapes.elevation(centre, radius, groundHeight);
-LightEffects.dome(canvas, centre, radius, feet, WALL, age, LightEffects.Fade.falling(closing));
-```
+<!-- code: BallDrawing#bolt -->
 
-`over` draws a stroke that much nearer to the eye: over the body it comes out of.
+The number before `blue` draws the shape: change it every two ticks and the lightning crackles.
+
+| Call | What it draws |
+|---|---|
+| `lightning` | a bolt and its branches |
+| `stroke` | a line with a white heart, through any points |
+| `soft`, `ribbon` | a beam with soft edges, or sharp ones |
+| `glow`, `ring` | a round glow, a flat crown |
+| `dome` | the wall of a dome |
+
+## Fire: `FireBrush` { #drawn-fire }
+
+A blast that grows in 4 ticks and dies in 18:
+
+<!-- code: FireDrawing#blast -->
+
+`globe`, `crown`, `ring`, `along`, `tongue`, `flake` and `arch` draw a ball of fire, tongues on a ball or on an edge, a stream, one tongue, one torn off, an arch. `awakened(true)` draws them all in white with a red edge.
+
+The light it throws on the ground, 30 blocks away at most:
+
+<!-- code: FireDrawing#light title="FireDrawing.java" -->
+
+`SheetBrush` does the same with a texture of your own: wind, blades, ice. Its `tube`, `pipe`, `ball`, `globe` and `along` take a `Tile`, a place in your texture. `box` takes the corners of the image, from 0 to 1.
+
+## The ground in another matter: `DrawnGround` { #drawn-ground }
+
+It reads the floors around a point, and you draw over them. No block changes, so it works in a protected area, and there is nothing to put back.
+
+<!-- code: GoldGround#ground title="in an entity's renderer" -->
+
+`disc` is round, `square` is square. The numbers after the radius: how far down, how far up, and how deep the sides go. `reach` is how far the matter has run: cells come 8 blocks wide, hence the question to `far`. The places in `Top` and `Side` are counted from the middle block, not from the world. `DrawnGrounds.plants(...)` colours the grass.
 
 ## Rules
 
-- **Give the zone's real radius**: what is drawn is what is touched. Grow it with the user's size yourself, once
-  (`AkumaSize.reachOf`).
-- **Never let a count follow the radius or the size**: 48 pieces for 14 blocks as for 56. Sizes grow, numbers stay.
-- **Dark matter at night**: draw it at full light with a texture whose heart is nearly black and whose fringe is lighter. Only
-  the fringe reads. No second drawing.
-- **Several at once**: `detail` drops the smoke past 4 effects on screen or 48 blocks, the threads past 8 or 96 blocks,
-  one plate in two past 16. The rim always stays.
+- **Draw the real radius.** What is drawn is what is hit. For a giant, grow it once, with [`AkumaSize.reachOf`](../size/index.md).
+- **Never more pieces for a bigger zone.** 48 for 14 blocks, 48 for 56: the sizes grow, the numbers stay.
+- **Ask `detail`.** `if (detail.smoke())`, `if (detail.threads())`: when many effects are on screen, the small things go first.
+- **Leave the user's eyes free.** `canvas.keepClear(eyes, 3.0)` does it for `plates` only: for the rest, draw nothing within a few blocks of them.
+- **Skip the shadows.** `EffectCanvas.inShadows()` is true when a shader mod draws the world a second time.
+- **A solid image or an empty one.** In a sheet, a half-clear pixel is drawn solid.
+
+## See also
+
+- [Zones](../ability-base-classes/zones.md): the ability itself
+- [Particles](particles.md)

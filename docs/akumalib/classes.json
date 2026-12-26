@@ -972,6 +972,16 @@
 "since": "7.4.0"
 },
 {
+"name": "AwakenedParts",
+"package": "client",
+"kind": "class",
+"text": "A part of a Zoan form's model that the awakening changes",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
 "name": "Awakenings",
 "package": "api.abilities",
 "kind": "class",
@@ -1016,6 +1026,16 @@
 "package": "api.renderers.morphs",
 "kind": "class",
 "text": "A morph renderer that carries the awakened-zoan smoke",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AwakenZoanSmokeLayer",
+"package": "renderers.layers",
+"kind": "class",
+"text": "Draws the smoke round an awakened Zoan form",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -1476,6 +1496,16 @@
 "package": "api.abilities.components",
 "kind": "class",
 "text": "Tells a charge's end event whether the charge actually finished",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ChoiceScreen",
+"package": "client",
+"kind": "class",
+"text": "The shared choice screen (`ChoiceScreens`): the player, once per choice, in that choice's look, side by side",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -2842,6 +2872,16 @@
 "since": "7.4.0"
 },
 {
+"name": "LogiaPasses",
+"package": "events",
+"kind": "class",
+"text": "An arrow that a Logia lets through goes on its way, where the game throws back an arrow that did nothing",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
 "name": "LogiaTerrain",
 "package": "api.abilities",
 "kind": "enum",
@@ -3176,16 +3216,6 @@
 "package": "api.morph",
 "kind": "class",
 "text": "A form taken or left is a short transformation, for every form of every mod, without a line in any form class",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
-"name": "MorphTransitionsClient",
-"package": "client",
-"kind": "class",
-"text": "The picture of a transformation",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -3616,16 +3646,6 @@
 "package": "client",
 "kind": "class",
 "text": "A player's skin when the player is not there to ask",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
-"name": "PlayerStatsIntegration",
-"package": "client",
-"kind": "class",
-"text": "Adds a \"Professions\", a \"Titles\" and a \"Race\" plank to the base mod's character screen (`PlayerStatsScreen`), beside its own abilities / quests / challenges / crew planks, opening the `ProfessionsScreen`, the `TitlesScreen` and the `RaceSheetScreen`",
 "lines": [
 "1.21.1",
 "1.20.1"

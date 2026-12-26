@@ -1,222 +1,132 @@
-# Morph gates and stats
+---
+title: "Forms: stats and locks"
+description: Describe a form, give it health, speed and strength, lock an ability to it, grey its slot, and make the kit stronger while the form is on.
+classes: [DataMorphInfo, MorphStats, MorphGates, GreyedSlots, AkumaUseChecks, TechniqueClouds, IAmplifiableAbility, AmplifiedPresentation, AmplificationBus, MatterBodyMorphInfo, MorphEyes]
+---
 
-Two small classes for Zoan fruits, and any fruit with a morph: `MorphGates` locks a technique to a form, and `MorphStats` declares a form's attributes.
+# Forms: stats and locks
 
-## Locking a technique to a form: `MorphGates`
+A form is two things in Mine Mine no Mi: a `MorphInfo`, what it looks like, and a `MorphAbility`, the technique that puts it on.
 
-A technique that only makes sense in one form needs a use condition. `MorphGates.requiring` builds it as a constant, next to the morphs it names:
-
-```java title="MyGates.java"
-public class MyGates {
-
-    public static final Ability.ICanUseEvent WALK_POINT =
-            MorphGates.requiring(MyMorphs.WALK_POINT);
-
-    public static final Ability.ICanUseEvent EITHER_POINT =
-            MorphGates.requiring(MyMorphs.HEAVY_POINT, MyMorphs.WALK_POINT);
-}
-```
-
-Then, in the ability's constructor:
-
-```java
-this.addCanUseCheck(MyGates.WALK_POINT);
-this.addContinueUseCheck(MyGates.WALK_POINT);
-```
-
-The gate passes while the user is in **any one** of the morphs given. Pass the registry objects themselves: `RegistryObject` is a `Supplier`, and the morphs are only resolved when the check runs.
-
-!!! warning "Add the gate on continue as well as on use"
-    `addCanUseCheck` only gates the key press. `addContinueUseCheck` is what ends a held, charged or continuous technique when the user **drops out of the form** mid-use. Without it, a player who leaves the form keeps holding a grab or keeps a bonus that belongs to a body they no longer have.
-
-!!! tip "Gates compose"
-    `Ability.ICanUseEvent` carries the base mod's `and`, `or` and `not`, so a gate combines with any other condition:
-
-    ```java
-    this.addCanUseCheck(MyGates.WALK_POINT.and(MyHelper::requiresDaylight));
-    ```
-
-`requiring()` with no morph, or with a `null` one, throws immediately. An empty gate would otherwise only surface as an ability nobody can use.
-
-### Greyed on the bar
-
-A technique given a form gate is greyed on the ability bar while its form is not on. There is nothing to write: `addCanUseCheck` sees the gate.
-
-For any other condition (another technique that must be on, a summoned creature that must be out), hand the same check to `GreyedSlots`:
-
-```java
-Ability.ICanUseEvent needsGiant = (entity, ability) -> isGiant(entity) ? Result.success() : Result.fail(MESSAGE);
-this.addCanUseCheck(needsGiant);
-GreyedSlots.unless(this, needsGiant);
-```
-
-The check is asked on the client, every frame the bar is drawn. It must answer from what the client knows (a morph, an effect, a synced ability, an entity it can see) and change nothing. A cooldown or a disabling is still drawn over the grey.
-
-A gate combined with `.and(...)` or `.or(...)` is a new check and is not greyed by itself: hand the combined check to `GreyedSlots.unless`.
-
-**Feet on the ground** needs no check of its own: `AkumaUseChecks.ON_GROUND` asks the game's `onGround()` (the bed of a lake passes, swimming does not) and says AkumaLib's "You must be on the ground" message.
-
-**The grey instead of the message** (*since 6.7.0*): `GreyedSlots.silentlyUnless(this, check)` adds `check` as a use check of its own, asked before the technique's others, and greys the slot while it refuses. A press then fails in silence, for a failed press's cooldown. The check fails with a null message; do not also add it with `addCanUseCheck`.
-
-```java
-GreyedSlots.silentlyUnless(this, (entity, ability) -> isLit(entity) ? Result.success() : Result.fail(null));
-```
-
-**Rain or a storm cloud near** (*since 6.9.0*): `TechniqueClouds.rainOrCloudNear(entity, ability, range)` is true when rain falls on the user (open sky, as the game's own "in rain") or when a technique cloud's centre is within `range` blocks across (grown with the user's size), at any height up to twice the range. A cloud is an entity whose type is in the tag `akumalib:technique_clouds` (the base mod's Weather Cloud and Mirage Cloud; an addon adds its own, with `"required": false` entries so one wrong id does not empty the whole tag), or a body an addon declares with `TechniqueClouds.addCarrier(predicate)` (a storm dragon). It reads only what the client sees, so it greys a slot:
-
-```java
-Ability.ICanUseEvent stormy = (entity, ability) -> TechniqueClouds.rainOrCloudNear(entity, ability, 24.0D)
-        ? Result.success() : Result.fail(Component.translatable("ability.mymod.needs_storm"));
-this.addCanUseCheck(stormy);
-GreyedSlots.unless(this, stormy);
-```
-
-## Declaring a form's attributes: `MorphStats`
-
-A morph ability's stats used to take three declarations per attribute: a field, a line wiring it into the `ChangeStatsComponent`, and the modifier itself. `MorphStats` knows the UUID, attribute and default operation of each stat, so only the number is left:
-
-```java title="MyWalkPointAbility.java"
-public MyWalkPointAbility(AbilityCore<MyWalkPointAbility> core) {
-    super(core);
-    MorphStats.on(this.statsComponent, INSTANCE, "My Walk Point")
-            .movementSpeed(0.55)
-            .punch(4.0)
-            .armor(3.0)
-            .jump(1.8)
-            .fallResistance(2.5);
-}
-```
-
-Call it from the constructor. Each method applies its modifier immediately, so there is no final call to forget.
-
-### Available stats
-
-`health`, `healthPercent` (below), `movementSpeed`, `armor`, `armorToughness`, `punch`, `attackSpeed`, `blockReach`, `entityReach`, `stepHeight`, `knockbackResistance`, `fallResistance`, `toughness`, `jump`, `regenRate`, `swimSpeed`, `miningSpeed`, `friction`, `gravity`, and `custom(...)` for any other attribute, including one from your own registry.
-
-### Operations
-
-Each stat has a default operation, chosen from how existing forms use it:
-
-| Stat | Default operation |
+| You want | Use |
 |---|---|
-| `health` | `MULTIPLY_TOTAL` |
-| `movementSpeed` | `MULTIPLY_BASE` |
-| every other stat | `ADDITION` |
+| to describe the form: texture, box, eyes | [`DataMorphInfo`](#datamorphinfo) |
+| to give it health, speed, strength | [`MorphStats`](#morphstats) |
+| an ability for this form only | [`MorphGates`](#morphgates) |
+| a grey slot while an ability cannot be used | [`GreyedSlots`](#greyedslots) |
+| other abilities that get stronger in the form | [`AmplificationBus`](#amplification) |
 
-Every stat also has a two-argument form taking the operation explicitly:
+## What it looks like: `DataMorphInfo` { #datamorphinfo }
 
-```java
-.movementSpeed(0.3, Operation.MULTIPLY_TOTAL)
-```
+<!-- code: MyMorphs#info title="MyMorphs.java" -->
 
-!!! warning "Check the operation when migrating an existing form"
-    The defaults match the common case, not every case. Several stats are used with more than one operation across existing addons. When you move a hand-written stat block to `MorphStats`, compare the **operation** as well as the number: a silently changed operation is a balance change.
+The form takes the name of its ability. Whatever you leave out stays as Mine Mine no Mi has it.
 
-### Stats that only apply some of the time
+Two things to do once. Add `MyContent.REGISTRY.MORPHS.register(modEventBus)` beside your [other registers](../getting-started.md#3-attach-the-deferred-registers-to-the-event-bus), and touch `MyMorphs` from `MyContent.init()`. Then give each form its model, on the client:
 
-`onlyWhile` makes every stat set **after it** conditional:
+<!-- code: FormClient#models -->
 
-```java
-MorphStats.on(this.statsComponent, INSTANCE, "My Heavy Point")
-        .armor(3.0)                       // always
-        .onlyWhile(this::isDigging)
-        .movementSpeed(1.5)               // only while digging
-        .jump(3.0);                       // only while digging
-```
+| Setter | What it does |
+|---|---|
+| `box(standing, crouching)` | the size of the body, in blocks |
+| `eyes(standing, crouching)` | where its eyes are |
+| `scale(times)` | the model drawn bigger. The box does not follow |
+| `shadow(radius)`, `zoom(blocks)` | its shadow, and how far the camera goes back |
+| `partial()` | a hybrid: drawn over the player instead of replacing them |
+| `hidesArm(side)`, `hidesArms()`, `hidesLeg(side)`, `hidesLegs()` | the player's limbs that the hybrid replaces |
+| `noMount()` | cannot sit on a horse or in a boat |
 
-Pass `null` to go back to unconditional stats.
+*1.21.1 only:*
 
-### Fixed and percent health on one form
+| Setter | What it does |
+|---|---|
+| `keepsBody()` | a hybrid that only adds wings, ears or a tail: it keeps the long legs or the neck of its user's race |
+| `covers(spots…)` | the places this hybrid takes, a back or a head: what a race wears there is not drawn under it |
+| `raisesTail(degrees)` | with `keepsBody()`, the race's tail passes over the form's back. *Since 7.4.0* |
+| [`cameraRise(blocks)`](#camera) | the camera above a wide back |
 
-`healthPercent` adds a percent of max health on top of `health`:
+A form with rules of its own, a rider's seat for example, extends `DataMorphInfo` and gives the same data in its constructor.
 
-```java
-MorphStats.on(this.statsComponent, INSTANCE, "My Dragon Point")
-        .health(30, Operation.ADDITION)
-        .healthPercent(0.5);   // (base + Doriki + 30) x 1.5
-```
+!!! warning "A box that changes with its user"
+    Override `getSize(LivingEntity, Pose)`. Changed in an event only, the game keeps the old box when it asks whether the body fits, and the player crawls against every wall.
 
-The base mod's component keeps one modifier per attribute, so this one is held by the form's continuity instead: on when the form starts, off when it ends (a lost fruit, a removed ability and a death end it too), put back by the form's tick after a reload. It follows `onlyWhile` like the other stats, keeps the share of current health at each change, and has its own "Max Health x1.5" line in the tooltip. The ability needs a continuity, as every `MorphAbility` has.
+## Its strength: `MorphStats` { #morphstats }
 
-!!! note "One modifier per attribute"
-    A `ChangeStatsComponent` holds a single modifier per attribute. Two techniques that want different bonuses on the same attribute at the same time need separate components or separate forms, not two `movementSpeed` calls.
+<!-- code: BeastPointAbility#main title="BeastPointAbility.java" -->
 
-## A form given as data: `DataMorphInfo`
+`health(0.5)` is half of the whole health more, `movementSpeed(0.5)` half of the base speed more. Everything else is a plain number to add. A second argument changes the operation, as for `health` here.
 
-Most forms are only data: a texture, a box, eyes, a shadow. `DataMorphInfo` holds that data and answers the base mod's `MorphInfo` methods with it. Its name is its ability's (`new DataMorphInfo(MyAbility.INSTANCE)`) or a translation key's (`new DataMorphInfo("morph.mymod.gold_gauntlet")`). Whatever is not given keeps the base mod's default.
+There are also `armorToughness`, `attackSpeed`, `blockReach`, `entityReach`, `stepHeight`, `knockbackResistance`, `toughness`, `regenRate`, `swimSpeed`, `miningSpeed`, `friction`, `gravity`, and `custom(...)` for any attribute.
 
-```java
-// Measured on the animated envelope: the gauntlet swings out of the box as the arm does.
-private static final EntityDimensions STANDING = EntityDimensions.scalable(0.6F, 1.8F);
-private static final EntityDimensions CROUCHING = EntityDimensions.scalable(0.6F, 1.5F);
+**More health, twice:** `healthPercent(0.5)` adds half of the whole on top of `health`.
 
-public static final RegistryObject<MorphInfo> GOLD_GAUNTLET = registerMorph("gold_gauntlet",
-        () -> new DataMorphInfo(GonBombaAbility.INSTANCE)
-                .texture(new ResourceLocation(MODID, "textures/models/morphs/gold_gauntlet.png"))
-                .box(STANDING, CROUCHING)
-                .shadow(0.5F)
-                .partial());
-```
+**Only some of the time:**
 
-| Setter | Base mod method | Not given |
-|---|---|---|
-| `texture(rl)` | `getTexture` | `null` |
-| `box(standing, crouching)`, `box(both)` | `getSizes` | `null`: the body's own box |
-| `eyes(standing, crouching)` | `getEyeHeight`, through `MorphEyes.of` | `MorphEyes.OWN` |
-| `shadow(f)` | `getShadowSize` | `-1` |
-| `zoom(d)` | `getCameraZoom` | `0` |
-| `cameraRise(d)` | none: AkumaLib's own, see [below](#a-beast-whose-back-hides-what-it-aims-at) | `0`: the game's camera |
-| `scale(f)` | `preRenderCallback`: the model drawn `f` times as big (the box does not follow) | none |
-| `hidesArm(side)`, `hidesArms()`, `hidesLeg(side)`, `hidesLegs()` | `preRenderCallback`: the player's limb and its sleeve are not drawn | none |
-| `partial()` | `isPartial` | `false` |
-| `noMount()` | `canMount` is false | `true` |
+<!-- code: DiggerPointAbility#while -->
 
-A form with real logic (a rider's seat, armour fitted to its parts, a pose of its own) keeps its class and extends `DataMorphInfo`: it gives its data in its constructor and overrides only the logic. An override of `preRenderCallback` calls `super` first to keep the scale and the hidden limbs.
+!!! warning "Ask that the form is on"
+    The condition is read at every tick, form or not. Without `isContinuous()`, a player digging as a man gets the bonus too.
 
-```java
-public class EagleFlyMorphInfo extends DataMorphInfo {
-    public EagleFlyMorphInfo() {
-        super(EagleFlyPointAbility.INSTANCE);
-        this.texture(TEXTURE).box(STANDING, CROUCHING).eyes(1.1F, 0.9F).shadow(0.8F).zoom(4.0D).scale(1.3F).noMount();
-    }
+!!! warning "One number for each attribute"
+    Two calls on the same attribute do not add up: the last one stays.
 
-    @Override
-    public void positionRider(LivingEntity entity, Entity passenger) {
-        // its own logic
-    }
-}
-```
+## Only in this form: `MorphGates` { #morphgates }
 
-!!! note "The box and the eyes are the form at SIZE 1"
-    `FormSizes`, `KeptForms` and AkumaLib's size code read `getSizes` and `getEyeHeight`. Copy a form's numbers onto `DataMorphInfo` as they are, never worked out again.
+<!-- code: MyGates#main title="MyGates.java" -->
 
-!!! tip "A box that depends on the wearer"
-    A form with another box on some bodies (an awakened one, slimmer) overrides `getSize(LivingEntity, Pose)`, for the poses `getSizes` names. Never change it in `EntityEvent.Size` alone: the game asks `getDimensions(pose)` whether the body fits, and a box wider there than in the world makes it crawl against every block, and `BigFormsStand` lift it over.
+<!-- code: BiteAbility#gate title="in the ability" -->
 
-## A beast whose back hides what it aims at
+The slot is grey while the form is off: nothing to write. A gate can be joined to another check with `and`, `or` and `not`.
 
-*Since 7.4.0, on 1.21.1 only.* From behind, the game puts the camera in line with the eyes: a man's head hides little, a beast's back hides everything in front of it. `cameraRise(d)` puts the camera `d` blocks over the eyes, for a man in the form (his size is counted over it, as for `zoom`).
+!!! warning "Both lines"
+    Without the second one, a player who leaves the form keeps the hold or the bonus of a body they no longer have.
 
-- **The middle of the screen stays on what a technique meets.** The game draws no crosshair in the third person, and techniques leave from the eyes: the camera leans down to the block or the body the eyes look at, near or far. It does so at a held-back speed (40 degrees a second, 90 toward a body), so a tree or a foe that only crosses the look does not swing the view. A body that is not visible is not given away. The beast's own boxes are looked through.
-- **Ceilings and walls.** The camera goes up with the game's own eight rays, then back from there, and never into a block. Under a ceiling it goes up only as far as leaves it three quarters of its place behind the body; with a wall close behind, it comes down with it.
-- **Untouched**: the first person, the view from the front, a body burrowing through the ground, a player looked through, every form that does not ask.
+## A grey slot for another reason: `GreyedSlots` { #greyedslots }
 
-The base mod's `getCameraHeight` looks like the same thing but does nothing in 0.11.1: the offset it adds is thrown away.
+A technique that needs the rain, or a storm cloud within 24 blocks:
 
-## A body in another matter
+<!-- code: StormBoltAbility#grey -->
 
-A full morph that is the user's own model in a skin worked out from his own, bigger or not: a giant of stone, a coat of metal. `MatterBodyMorphInfo` carries the one scale to the render, the box, the eyes, the shadow and the camera, and takes its name from the ability it belongs to.
+- The check runs on the player's own game, at every frame: read only what it knows, such as a form, an effect, a synced ability.
+- A gate joined with `and` or `or` is a new check: give it to `GreyedSlots.unless` too.
+- `silentlyUnless` greys the slot **and** refuses the press, without a message. Do not add the check a second time.
 
-```java
-public static final RegistryObject<MorphInfo> STONE_GIANT = registerMorph("stone_giant",
-        () -> new MatterBodyMorphInfo(2.5F, entity -> StoneSkins.of(entity), StoneGiantAbility.INSTANCE));
-```
+    <!-- code: StormBoltAbility#silent -->
 
-- Give the skin as a lambda, not as `StoneSkins::of`: the skin class is a client class, and a method reference is resolved where the morph is registered, on a dedicated server too.
-- A body bigger than a man takes no seat. `.mountsAtAnySize()` lets it.
-- Register it with `MatterMorphRenderer(context, morph, model, slim, overlay)`: the base mod's `PlayerMorphRenderer` draws the first-person arm in the player's own skin, this one draws it in the morph's texture and its overlay (null for none).
+**Feet on the ground:** `AkumaUseChecks.ON_GROUND` is a check ready to use, with its message. *1.21.1 only.*
 
-### Eyes of a form with its own box
+**Storm clouds:** `TechniqueClouds` counts the clouds of Mine Mine no Mi. List yours in the entity type tag `akumalib:technique_clouds`, with `"required": false`.
 
-The base mod gives a form's eye height for every pose while the box follows the pose: eyes named for standing end up in the ceiling for a body that sleeps, swims or glides. `MorphEyes.of(entity, standing, crouching)` answers the form's eyes for those two poses and `MorphEyes.OWN` for the others. Use it in every `getEyeHeight` of a form that names its own sizes.
+## Stronger in the form { #amplification }
 
+While the form is on, *Throw* becomes *Great Throw*: another name, another icon, more damage.
+
+<!-- code: ThrowAbility#main title="ThrowAbility.java" -->
+
+Give it its own `INSTANCE`: the name comes back from there. The form tells the others:
+
+<!-- code: GreatFormAbility#push title="in the form's ability" -->
+
+Read the numbers when the blow lands, not at the press: the form may be gone in between. An ability of the list that is not on the player's bar is left alone.
+
+## A body of stone or gold { #matterbodymorphinfo }
+
+The user's own body, bigger, in another skin:
+
+<!-- code: StoneGiantForm#matter -->
+
+`2.5F` is its size: the box, the eyes, the shadow and the camera follow. In `MORPH_RENDERERS`, give it a `MatterMorphRenderer(context, morph, model, slim, overlay)`: the first-person arm is then in the same skin. To make the skin: [Bodies: pieces and matter](../utilities/body-pieces.md#bare-skin).
+
+Keep the skin as a lambda, `entity -> …`. With `MySkins::of`, a dedicated server loads a class it does not have, and stops.
+
+## A camera above a wide back { #camera }
+
+*Since 7.4.0, on 1.21.1 only.* From behind, a beast's back hides what it aims at. `cameraRise(d)` puts the camera `d` blocks above the eyes, and turns it down to what they look at, so the middle of the screen stays right. It comes down under a ceiling and never enters a wall. It goes up by 0.8 times its distance behind the body at most: for more, `zoom` further.
+
+Mine Mine no Mi's own `getCameraHeight` does nothing.
+
+## See also
+
+- [Forms that grow](../size/forms.md): a form bigger than a man
+- [Awakenings](awakenings.md): the same form, awakened
+- [Poses on forms](../animations/morphs.md)

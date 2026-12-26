@@ -82,6 +82,6 @@ Give each bonus its own id. With the same id on the same attribute, `add` refuse
 
 ## See also
 
-- [Morph gates and stats](../core-concepts/morph-gates-and-stats.md): the bonuses of a form
+- [Forms: stats and locks](../core-concepts/morph-gates-and-stats.md): the bonuses of a form
 - [Effects on a body](../utilities/effects.md)
 - [Damage](../core-concepts/damage.md)

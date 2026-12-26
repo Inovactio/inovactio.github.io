@@ -139,4 +139,4 @@ The user passes through blocks and breaks nothing.
 
 - [Dives, leaps and gusts](dives-and-gusts.md)
 - [Pull, push and swallow](../utilities/motion.md): move other bodies
-- [Morph gates and stats](../core-concepts/morph-gates-and-stats.md)
+- [Forms: stats and locks](../core-concepts/morph-gates-and-stats.md)

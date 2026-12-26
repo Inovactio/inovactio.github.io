@@ -228,7 +228,7 @@ goes on its way and may strike who stands behind. So do the trident, the base mo
 The same switch shows the blow going through the body, on the base mod's nine Logias too: the body opens where it passes,
 shows its element, and closes. What goes through and what hurts is the same with the option on or off. With it off, the
 Logia has its particles alone and arrows bounce off. How to give your own Logia its dodge:
-[A blow going through a Logia](logia-dodge.md).
+[Logia bodies](logia-dodge.md).
 
 ## Smaller corrections of 7.4.0
 

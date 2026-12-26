@@ -1,84 +1,137 @@
-# Awakening abilities
+---
+title: Awakenings
+description: Abilities a fruit only has once awakened, the damage bonus every awakened fruit gets, and Zoan forms that awaken by themselves, smoke included.
+classes: [Awakenings, AwakenedLines, LogiaTerrain, AutoAwakenedForms, AwakenSmoke, AwakenZoanAbility, AwakenedParts, AwakenZoanSmokeLayer, AwakenZoanMorphRenderer]
+---
 
-An awakening ability is a technique a Devil Fruit gives once it is awakened. Mark yours, and the library shows them apart:
+# Awakenings
 
-- **their own tab** in the abilities screen, "Awakening", right after Devil Fruit. Its picture is the player's fruit outlined in gold light. The tab only appears once the player has one unlocked;
-- **off the fruit's tooltip**: hovering a Devil Fruit in the inventory lists its base kit only;
-- **a line "Awakening"** under the ability's name in its tooltip.
+No fruit is ever awakened until the server turns on "Enable Awakenings", an option of Mine Mine no Mi that is off by default.
 
-```java
-// your mod's common setup, on both sides
-Awakenings.mark(MyAbilities.MY_AWAKENED_ABILITY, MyAbilities.MY_AWAKENED_FORM);
+| You want | Use |
+|---|---|
+| an ability only the awakened fruit has | [`Awakenings`](#mark) |
+| the awakened numbers in the tooltip | [`AwakenedLines`](#tooltips) |
+| Zoan forms that awaken | [nothing to write](#automatic-awakened-forms) |
+| the smoke at the right place | [`AwakenSmoke`](#placing-the-smoke) |
+| an awakened form of your own | [`AwakenZoanAbility`](#awakenzoanability) |
+| a Logia that changes the land | [`LogiaTerrain`](#a-logia-awakening-that-reshapes-the-land) |
 
-// the ability's core: an ordinary Devil Fruit ability, unlocked by the awakened fruit
-new AbilityCore.Builder<>("My Awakened Ability", AbilityCategory.DEVIL_FRUITS, MyAwakenedAbility::new)
-        .setUnlockCheck(user -> Awakenings.canUnlock(user, ModFruits.MY_FRUIT))
-```
+## An awakening ability { #mark }
 
-`Awakenings.canUnlock(user, fruit)` is true when the user ate that fruit and his fruit is awakened. The base mod answers no for everybody while its "Enable Awakenings" server option is off, which is its default.
+Two things. Its unlock check:
+
+<!-- code: AwakeningExamples#core -->
+
+And a mark, so that it gets its own tab in the abilities screen, and leaves the fruit's tooltip:
+
+<!-- code: AwakeningExamples#mark -->
 
 !!! danger "Keep the category `DEVIL_FRUITS`"
-    `Awakenings.CATEGORY` exists for the screen's tab only: never build an ability with it. Twelve systems of the base mod read the category `DEVIL_FRUITS`: Seastone and handcuffs, nets, Kairoseki bullets, water, `/remove_df`, one fruit per world, progression. An ability in another category escapes Seastone and outlives the loss of its fruit.
+    `Awakenings.CATEGORY` is only for the screen. An ability of another category ignores seastone, and stays when its user loses the fruit.
 
-!!! warning "Mark in the common setup, not when adding to the fruit"
-    The base mod adds abilities to a fruit (`ModifyDevilFruitEvent`) only when a server starts. A client playing on a dedicated server never sees that event: an ability marked there would have no tab on his screen.
-
-Only the display changes. The gameplay systems see a marked ability exactly as an unmarked one.
+!!! warning "Not in `ModifyDevilFruitEvent`"
+    That event only runs on the server: the player would have no tab.
 
 ## An awakened fruit hits harder
 
-Once a player's fruit is awakened (and "Enable Awakenings" is on), **the damage of his own fruit's Devil Fruit abilities is x1.5**, for every fruit and every mod: the base mod's, Missing's, InoFruits', Awaken's. Nothing to write in the addon.
+The damage of its abilities is multiplied by 1.5, in every mod: nothing to write. The server's `awakenedDamage` changes the number, `1` turns it off.
 
-- **Whose:** an ability of the category `DEVIL_FRUITS` listed in the user's own fruit (`AkumaNoMiItem.getRawRegistryAbilities`). Never a fighting style, Haki, a race's, a weapon's or an item's ability, nor another fruit's ability the user got another way (a Nomi Nomi infusion, a command), nor a **marked awakening ability**: those are already made for the awakened fruit.
-- **A mode an awakening turns into a technique**: a fruit's own ability that becomes an awakening technique only for a while - Awaken's Dawn Pistol is the base mod's Pistol in its Gear 5 mode - is marked with `Awakenings.markWhile(ability, instance -> condition)`. While the condition holds for that instance, `damageFactor(user, ability)` leaves the x1.5 out, on every path that reads it (hits, shots, explosions, tooltips). The tabs and the fruit's tooltip keep the ability where it is; `isAwakeningNow(ability)` answers for one instance.
-- **What:** every hit through `DealDamageComponent.hurtTarget`, `AkumaSize.damage` / `hurt` / `damageOf` / `hurtOf`, every shot (through `ProjectileComponent`, or grown when it joins the world by `SizeProjectiles`), and the damage of every explosion (`AbilityExplosion`; its radius is the size's only). AkumaLib's `TornGroundEntity` and `HoldingSphereEntity` too. The punch of every `PunchAbility`: what `getPunchDamage()` gives the blow, whichever subclass answers it, and its `Punch Damage` line shows the bonus in green (`4.8 (+2.4)`). A kit no longer multiplies its own `getPunchDamage()` by the factor: it would be x2.25.
-- **On top of the size:** the two multiply (a giant x4, awakened: x2 x1.5 = x3). The size's exempt list (`akumalib:size_exempt`) and `sizeInPvp = false` leave the awakening alone: it is not the size.
-- **The tooltip** shows it as a green bonus in brackets, as the base mod shows its bonuses: `Damage: 4 (+2)`, the size inside the figure (`Damage: 8 (+4)` for the giant). The bonus is the MUL bonus `SizeBonuses.AWAKENED_ID` ("Awakened") on the ability's `DealDamageComponent` and `ProjectileComponent` damage managers, put on each tick with the size's.
-- **Every damage line reads it from the user**, not from the managers: an ability the abilities screen shows unequipped is a fresh instance the tick never reached, and many abilities print `DealDamageComponent.getTooltip` with no `DealDamageComponent` behind it. The base mod's shot line gets the managers filled when the screen builds a tooltip, and its bonus is taken at x0.4 like its figure (it read 2.5 times too big).
-- **A kit's own damage stat** (a burst, a total, a blow written by hand) uses `SizeTooltips.damageLine(name, damage)` (or `(name, min, max)`) instead of a bare `AbilityStat.Builder`: the real figure at the user's size, the x1.5 in green. Only for a hit that goes through one of the paths above; a summon's own attack, an attribute bonus (`+X` punch), a multiplier or damage taken keep a plain line.
-- **The factor** is the server config's `[awakenedFruits] awakenedDamage` (1.5; 1 turns it off).
+- It counts for the fruit's own abilities. Not for Haki, a weapon, a race, nor for an ability you marked: that one is already made for the awakened fruit.
+- It is in `hurtTarget`, in `AkumaSize.damage` and `hurt`, in shots, explosions and punches. Do not multiply again.
+- The tooltip shows it in green: `Damage: 8 (+4)`. For a total you compute yourself, write the line with [`SizeTooltips.damageLine`](../utilities/tooltips.md).
 
-```java
-float factor = Awakenings.damageFactor(user, ability); // 1.5 for the awakened fruit's own ability, else 1
-```
+Only for a blow you deal in a way of your own:
 
-A hit a kit deals by hand with its own factor (`AkumaSize.factorFor(..., Family.DAMAGE)`, `AkumaSize.factorOf`, `AkumaSpawnSize.factor`) does not get it: multiply by `Awakenings.damageFactor(user, core)` too, or go through `AkumaSize.damageOf`.
+<!-- code: AwakeningExamples#factor -->
 
-## Tooltip lines: the awakened number in gold
+An ability that becomes an awakening for a while, in another mode: `Awakenings.markWhile(ability, instance -> …)`. The bonus then leaves it alone while the condition is true.
 
-*Since 7.4.0, on 1.21.1 only.* `AwakenedLines` writes the lines of a kit: a man's number, or the awakened one in gold for a reader whose awakened fruit gives that ability. A number the awakening leaves alone stays plain.
+## The awakened numbers in the tooltip { #tooltips }
 
-```java
-.addAdvancedDescriptionLine(AwakenedLines.cooldown(200), AwakenedLines.damage(12, 18),
-        AwakenedLines.range(6, 10, RangeComponent.RangeType.LINE), AwakenedLines.stat(HITS, 3, 5, null))
-```
+*Since 7.4.0, on 1.21.1 only.* The plain number, then the awakened one, shown in gold to a player whose fruit is awakened:
 
-`either(base, awakened)` takes two lines written elsewhere, `awakenedOnly(line)` one that the awakening alone brings. A kit with labels of its own extends the class, its static methods come along. **Times are in ticks**, damage in the HP the blow takes.
+<!-- code: AwakenedTooltip#lines -->
 
-AkumaLib already adds the awakened factor to the base mod's damage lines ("+half", in green): `damage(base, awakened)` is for a technique whose own damage changes.
+Times are in ticks, damage in health points. Give `damage` two numbers only when the technique itself changes: the bonus of 1.5 is already shown. `AwakenedLines.awakenedOnly(line)` is a line that the awakening alone brings.
 
-## A Logia awakening that reshapes the land
+## Zoan forms awaken by themselves { #automatic-awakened-forms }
 
-The awakening of a Logia may change the land for good: a forest, a swamp, a desert. Server owners get **one setting for every such fruit, in every addon**:
+Once a Zoan is awakened, its forms get the smoke and better stats. It is the same form, so every check on it still works.
 
-```toml
-[awakenedFruits]
-	logiaAwakeningTerrain = "PERMANENT"
-	logiaAwakeningTerrainFruits = ["inomissing:mori_mori_no_mi=TEMPORARY"]
-```
+It takes two things from you, which you likely do already:
 
-| Value | What the technique leaves |
-| --- | --- |
-| `PERMANENT` (default) | the land stays changed, biome included |
-| `TEMPORARY` | every block and the biome come back when it ends |
-| `OFF` | it cannot be used |
+- the id of the ability that puts the form on ends with `_point`, and it is a plain `MorphAbility`;
+- its stats are written with [`MorphStats`](morph-gates-and-stats.md#morphstats).
 
-`logiaAwakeningTerrainFruits` gives a fruit its own answer: its item id, `=`, a mode. The last line for a fruit wins; a line that reads wrong is skipped.
+| Stat of the form | Awakened |
+|---|---|
+| strength, armour, toughness, health | half of the form's bonus more |
+| armour, toughness | 4 and 2 more at least |
+| regeneration | + 0.5 |
+| strength or health below zero | half as bad |
 
-The addon asks at each cast, and refuses the cast when off:
+Speed, jump and the rest do not change. The tooltip of the ability shows the awakened numbers. A SMILE, an artificial Zoan, a Paramecia and a Logia never awaken this way. NPCs do, on 1.21.1 only.
 
-```java
-LogiaTerrain mode = LogiaTerrain.of(MyItems.MY_LOGIA_NO_MI.get());
-```
+**For the exceptions**, once, in your mod's constructor:
 
-The work itself, the land spreading in tiers and kept or given back, is [`LogiaTerrainSpread`](../ability-base-classes/logia-terrain.md). Today it is used by Missing Missing no Mi's Mori Mori no Mi (Daishinrin) only.
+| Call | What it does |
+|---|---|
+| `AutoAwakenedForms.skip(forms…)` | these never awaken |
+| `AutoAwakenedForms.awakenAsPoints(fruit, forms…)` | these do, though another ability puts them on |
+| `AutoAwakenedForms.raiseReach(forms…)` | the reach too, half more: a form that strikes with a long neck. *1.21.1 only* |
+| `AutoAwakenedForms.keepStats(forms…)` | the smoke, and the stats as written. *Since 7.4.0, on 1.21.1 only* |
+
+`AutoAwakenedForms.autoForm(entity)` gives the form when it is awakened, `null` otherwise, on both sides.
+
+**A part that changes**, a bigger horn: put both in the model, and choose in `setupAnim`:
+
+<!-- code: AwakeningExamples#part -->
+
+## Where the smoke goes: `AwakenSmoke` { #placing-the-smoke }
+
+The scarf of smoke finds the head by itself. When it lands wrong, or for another colour:
+
+<!-- code: AwakeningExamples#smoke -->
+
+| Placement | From |
+|---|---|
+| `head(y, z, scale)` | the joint of the model's head. The best choice for a beast on four legs |
+| `origin(y, z, scale)` | the model's own origin |
+
+In blocks, or nearly: `1` is 1.3 blocks. A negative `y` goes **up**. Without a colour the smoke is nearly black, as in Mine Mine no Mi. A form you place gets no automatic size.
+
+- The automatic place is wrong when `getHead()` is an empty part, or when the head sits at the end of a neck made of several parts: place those yourself.
+- A hybrid whose `postRenderCallback` moves the head must use `origin`.
+- `AwakenSmoke.drop(form, (entity, partialTick) -> pixels)`, on the client, lowers the smoke with a body that crouches or folds. *1.21.1 only.*
+- A renderer that overrides `render` and draws no layer calls `AwakenZoanSmokeLayer.drawHere(stack, buffer, light, entity, head)` after its model.
+
+## An awakened form of your own: `AwakenZoanAbility` { #awakenzoanability }
+
+For a form with its own model, size or kit:
+
+<!-- code: AwakenedPointAbility#main title="AwakenedPointAbility.java" -->
+
+It is a `MorphAbility`, and the smoke comes with it. While it is on, no form awakens by itself. `AwakenZoanMorphRenderer` draws a form that wears armour.
+
+!!! warning "It does not check the awakening"
+    Without the unlock check and the mark of [an awakening ability](#mark), everybody who eats the fruit has it.
+
+## A Logia that changes the land { #a-logia-awakening-that-reshapes-the-land }
+
+A forest, a swamp, a desert: servers have one setting for all of them. Ask it at each cast:
+
+<!-- code: AwakeningExamples#land -->
+
+| `logiaAwakeningTerrain` | The land |
+|---|---|
+| `PERMANENT`, the default | stays |
+| `TEMPORARY` | comes back at the end |
+| `OFF` | your ability must refuse to start: the engine does not do it for you |
+
+`logiaAwakeningTerrainFruits = ["mymod:my_my_no_mi=TEMPORARY"]` gives one fruit its own answer. The rest of the work: [Logia lands](../ability-base-classes/logia-terrain.md).
+
+## See also
+
+- [Forms: stats and locks](morph-gates-and-stats.md)
+- [Poses on forms](../animations/morphs.md)
