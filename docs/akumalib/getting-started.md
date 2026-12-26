@@ -70,8 +70,8 @@ neoForge {
 
 dependencies {
     implementation "maven.modrinth:mine-mine-no-mi:1.21.1-0.11.1"
-    // AkumaLib 7.4.0 for 1.21.1 on CurseForge: project 1678152, file FILEID-AKUMALIB
-    implementation "curse.maven:akumalib-1678152:FILEID-AKUMALIB"
+    // AkumaLib 7.4.0 for 1.21.1 on CurseForge: project 1678152, file 10631280
+    implementation "curse.maven:akumalib-1678152:10631280"
 }
 ```
 

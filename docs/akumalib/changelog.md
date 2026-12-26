@@ -4,7 +4,7 @@ Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 20
 
 ## 7.4.0 for Minecraft 1.21.1 { #v7-4-0-1-21-1 }
 
-<small>Released for Minecraft 1.21.1 (NeoForge), RELEASEDATE · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/FILEID-AKUMALIB)</small>
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-26 · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/10631280)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Logias you can see dodge, and far fewer missed blows on a slow connection.</strong> A Logia's body now opens where a blow goes

@@ -4,7 +4,7 @@ Every Rework Rework no Mi release, newest first. The mod is for Minecraft 1.21.1
 
 ## 2.0.0 for Minecraft 1.21.1 { #v2-0-0 }
 
-<small>Released for Minecraft 1.21.1 (NeoForge), RELEASEDATE · [Download](https://www.curseforge.com/minecraft/mc-mods/rework-rework-no-mi/files/FILEID-REWORK)</small>
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-26 · [Download](https://www.curseforge.com/minecraft/mc-mods/rework-rework-no-mi/files/10631286)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Nine more of Mine Mine no Mi's Devil Fruits made again from scratch: Yami, Ope, Moku, Noro, Supa, Awa, Hito, Mogu and

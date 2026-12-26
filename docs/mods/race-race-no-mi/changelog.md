@@ -4,7 +4,7 @@ Every Race Race no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, s
 
 ## 1.1.1 for Minecraft 1.21.1 { #v1-1-1-1-21-1 }
 
-<small>Released for Minecraft 1.21.1 (NeoForge), RELEASEDATE · [Download](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/FILEID-RACE)</small>
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-26 · [Download](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/10631292)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>Three race rules that did nothing in a fight now work</strong>: the Buccaneer's Answering Fist, the Lunarian's flame and the

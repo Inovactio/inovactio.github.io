@@ -44,7 +44,7 @@ Every Devil Fruit: [Missing Missing no Mi](mods/missing-missing-no-mi/fruits/ind
 
 <div class="home-news" markdown>
 
-**New on RELEASEDATE, for Minecraft 1.21.1:** [Rework Rework no Mi 2.0.0](mods/rework-rework-no-mi/index.md) makes nine more fruits again, from Yami Yami to Ope Ope; [Missing Missing no Mi 10.0.0](mods/missing-missing-no-mi/index.md) adds the fruits of the Five Elders. With them, Race Race no Mi 1.1.1 and AkumaLib 7.4.0: update all four together, on the server and in every player's game. Everything else: [What's new](whats-new.md).
+**New on 2026-12-26, for Minecraft 1.21.1:** [Rework Rework no Mi 2.0.0](mods/rework-rework-no-mi/index.md) makes nine more fruits again, from Yami Yami to Ope Ope; [Missing Missing no Mi 10.0.0](mods/missing-missing-no-mi/index.md) adds the fruits of the Five Elders. With them, Race Race no Mi 1.1.1 and AkumaLib 7.4.0: update all four together, on the server and in every player's game. Everything else: [What's new](whats-new.md).
 
 </div>
 

@@ -9,7 +9,7 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
-## RELEASEDATE: Rework Rework no Mi 2.0.0, Missing Missing no Mi 10.0.0, Race Race no Mi 1.1.1, AkumaLib 7.4.0 for 1.21.1 { #release-2026-12-26 }
+## 2026-12-26: Rework Rework no Mi 2.0.0, Missing Missing no Mi 10.0.0, Race Race no Mi 1.1.1, AkumaLib 7.4.0 for 1.21.1 { #release-2026-12-26 }
 
 Four mods move together, for **Minecraft 1.21.1** only: update them at the same time, on the server and in every player's game. The three addons do not start with an AkumaLib older than 7.4.0, whose network protocol is 31. They need Mine Mine no Mi 1.21.1-0.11.1; Sky Island, Impel Down, InoFruits and Awaken Path run on AkumaLib 7.4.0 as they are. The files and requirements: [Moving to 1.21.1](moving-to-1.21.1.md#files).
 

@@ -4,7 +4,7 @@ Every Missing Missing no Mi release, newest first: for Minecraft 1.20.1 (Forge) 
 
 ## 10.0.0 for Minecraft 1.21.1 { #v10-0-0-1-21-1 }
 
-<small>Released for Minecraft 1.21.1 (NeoForge), RELEASEDATE · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/FILEID-MISSING)</small>
+<small>Released for Minecraft 1.21.1 (NeoForge), 2026-12-26 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10631290)</small>
 
 <div class="changelog-body" markdown="0">
 <p><strong>The fruits of the Five Elders are here: Gyuki, Itsumade, Bakotsu, Sandworm and Fengxi.</strong> Five new mythical Zoans, each with
