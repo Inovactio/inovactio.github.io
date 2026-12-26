@@ -183,6 +183,8 @@ seen from over their back in third person. Damage is for a user of normal size.<
 <li><strong>Gon Bomba, Gon Inferno and Gon Fuoco di Dio</strong> are drawn as far as they hurt for a big user.</li>
 <li><strong>Seiryu: Kaen Hakke</strong> is seen by everybody when an NPC uses it, and the NPC looks where it goes. <strong>Bolo Breath</strong> goes out
     when its user is gone, and <strong>Kaen Daiko</strong> is solid under shaders.</li>
+<li><strong>Seiryu: a user killed as the whole dragon</strong> dies like anyone else. A player saw the death screen but stayed at 1 HP, and
+    could not respawn before they died a second time. Their items dropped at the first death, their experience at both.</li>
 <li><strong>Seiryu: the prey of Tatsumaki and Tatsumaki Kaifu</strong> is no longer kicked from a server where <code>allow-flight</code> is off.</li>
 <li><strong>Karasu Hiko</strong> (Susu Susu no Mi): a flight of more than 4 s that ends in the air no longer kicks the user from such a
     server.</li>

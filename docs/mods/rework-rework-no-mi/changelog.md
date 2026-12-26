@@ -20,8 +20,8 @@ user.</p>
 <p>⚠️ <strong>Nine more originals go away.</strong> The new fruits take the place of the originals everywhere, as the first six did. A
 player who already ate one gets the new fruit when they log in, with its abilities in the same slots of the combat bar, and
 loses nothing else. <strong>The abilities that are all new are unlocked, but not on the bar</strong>: put them there from the abilities
-screen. An original in a chest or an inventory turns into the new one. To keep an original, put its id in <code>keptFruits</code>, in the <code>[replacedFruits]</code> part of
-<code>serverconfig/akumalib-server.toml</code>, before you start the server.</p>
+screen. An original in a chest or an inventory turns into the new one. To keep an original, put its id in <code>keptFruits</code>, in
+the <code>[replacedFruits]</code> part of <code>serverconfig/akumalib-server.toml</code>, before you start the server.</p>
 <hr />
 <h2>New fruits</h2>
 <ul>
