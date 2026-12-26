@@ -134,6 +134,7 @@ While a body is in Noroma, **every blow of a living attacker is held back**: it 
 - **At the limit, it lands at once**: as soon as the blows held back reach the most they can deal, the Noroma stops and they land.
 - Each blow is counted as it would have hurt: after the foe's armor and protections. The joined blow then ignores armor, enchantments and shields.
 - The joined blow is dealt by whoever slowed the foe, even if others struck.
+- The pushes held back add up too: together they throw a body standing on the ground about 10 blocks at most.
 - **A Logia dodges the joined blow**, unless whoever slowed them has Busoshoku Haki (Hardening or Imbuing) on when it lands.
 - Harm that comes from no living attacker (a fall, lava) hurts at once, as usual.
 - The awakened values count if the user's fruit was awakened when they slowed the foe.
