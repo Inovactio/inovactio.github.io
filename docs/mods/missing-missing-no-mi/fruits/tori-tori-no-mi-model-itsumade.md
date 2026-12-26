@@ -37,9 +37,9 @@ tags:
 | **Abilities** | 8: 7 active, 1 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Itsumade Heavy Point](#itsumade-heavy-point), [Itsumade Fly Point](#itsumade-fly-point) |
 
-In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own body. The size shown on a model is the whole drawing's, wings and tail included.
+In 3D, each form as it is and awakened, and a ball of Fire Spit: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own body. The size shown on a model is the whole drawing's, wings and tail included.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/itsumade-heavy-point forms/itsumade-fly-point"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/itsumade-heavy-point forms/itsumade-fly-point objects/itsumade-fire-ball"></div>
 
 <!-- animations -->
 ??? example "Animations"

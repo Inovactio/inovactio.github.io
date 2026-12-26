@@ -37,9 +37,9 @@ tags:
 | **Abilities** | 7: 7 active, 0 passive |
 | **Transformations** | [Bakotsu Heavy Point](#bakotsu-heavy-point), [Bakotsu Walk Point](#bakotsu-walk-point) |
 
-In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own bust. The size shown on a model is the whole drawing's, tail included.
+In 3D, each form as it is and awakened, and the ice of Flying Ice Slash and of Frozen Gallop: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own bust. The size shown on a model is the whole drawing's, tail included.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/bakotsu-heavy-point forms/bakotsu-walk-point"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/bakotsu-heavy-point forms/bakotsu-walk-point objects/bakotsu-flying-ice-slash objects/bakotsu-ice-burst"></div>
 
 <!-- animations -->
 ??? example "Animations"

@@ -284,6 +284,8 @@
     "missing-missing-no-mi/objects/atsu-heat-ball.png": "translucent bright",
     "missing-missing-no-mi/objects/atsu-tire.png": "translucent",
     "missing-missing-no-mi/objects/atsu_heat_ball.png": "translucent bright",
+    "missing-missing-no-mi/objects/bakotsu-flying-ice-slash.png": "bright",
+    "missing-missing-no-mi/objects/bakotsu-ice-burst.png": "bright",
     "missing-missing-no-mi/objects/bata-coat.png": "translucent",
     "missing-missing-no-mi/objects/bata-cuffs-bata-cuffs.png": "translucent",
     "missing-missing-no-mi/objects/bata-lump-texture.png": "translucent",
@@ -294,6 +296,7 @@
     "missing-missing-no-mi/objects/fuwa_water_sphere.png": "translucent",
     "missing-missing-no-mi/objects/gutsu-molten-shot-glow.png": "glow",
     "missing-missing-no-mi/objects/gutsu-molten-sphere-glow.png": "glow",
+    "missing-missing-no-mi/objects/gyuki-venom-orb.png": "bright",
     "missing-missing-no-mi/objects/hebi_hebi_king_cobra_modoku.png": "translucent",
     "missing-missing-no-mi/objects/hound-phantom-pack--phantom-hound.png": "translucent",
     "missing-missing-no-mi/objects/hoya-genie--hoya-genie-glow.png": "glow",
@@ -301,6 +304,7 @@
     "missing-missing-no-mi/objects/hoya-slash.png": "translucent",
     "missing-missing-no-mi/objects/ink-double--fude-ink-skin.png": "translucent",
     "missing-missing-no-mi/objects/ishi-giant-overlay.png": "translucent",
+    "missing-missing-no-mi/objects/itsumade-fire-ball.png": "bright",
     "missing-missing-no-mi/objects/kama-blade.png": "translucent bright",
     "missing-missing-no-mi/objects/kama-kama-no-kamaitachi-midareuchi--kama-whirlwind.png": "translucent bright",
     "missing-missing-no-mi/objects/kazenbo--fude-kazenbo-glow.png": "glow",
@@ -343,6 +347,7 @@
     "race-race-no-mi/models/heel-boosters-glow.png": "glow",
     "race-race-no-mi/models/vegapunk-arms-glow.png": "glow",
     "rework-rework-no-mi/forms/giraffe-shoulders-shade.png": "translucent",
+    "rework-rework-no-mi/objects/x-calibur.png": "translucent bright",
     "sky-island/block-models/cloud_glass.png": "translucent",
     "sky-island/block-models/sea_cloud.png": "translucent"
   }
