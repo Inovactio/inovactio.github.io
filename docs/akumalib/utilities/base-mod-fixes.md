@@ -239,8 +239,9 @@ Logia has its particles alone and arrows bounce off. How to give your own Logia 
   that does not exist yet is now left alone.
 - **A pirate judged in a client's game** (no switch). On a dedicated server, a renderer or a player's tick that asked
   whether one pirate may hurt another closed the game, because the base mod reads the crews from the running server and a
-  client has none. Hitting a pirate's summon was enough. Such a client now has no crews to read: a crew mate counts as an
-  enemy there, for what is drawn or foreseen only. The server still decides every blow.
+  client has none. Hitting a pirate's summon was enough, and so was placing a wanted poster, which looks there whether it
+  has expired. Such a client now has no crews to read: a crew mate counts as an enemy there, for what is drawn or
+  foreseen only. The server still decides every blow.
 - **An NPC's leap at a target far away** (no switch). Before an NPC with a Devil Fruit dashes, leaps, dives or
   retreats, AkumaLib looks whether [it would end in water](npc-fruits.md#npc-fruit-users-keep-out-of-water). It looked at every block up to the target and loaded each chunk on
   the way, so a target taken very far away, or to another world, could freeze the server or crash it. It now stops at the

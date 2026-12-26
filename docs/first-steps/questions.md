@@ -32,6 +32,10 @@ Check these first, in this order:
 
 If none of these is the cause, the crash report names the mod that failed: it is in the `crash-reports` folder of the game.
 
+## The game closes when I place a wanted poster { #wanted-poster }
+
+On a 1.21.1 server, Mine Mine no Mi `1.21.1-0.11.1` closes the game of the player who places one, or who hits a pirate's summon. AkumaLib 7.4.0 corrects both: [what to download](install.md#what-to-download). Playing alone, neither happens.
+
 ## I cannot join the server { #cannot-join }
 
 Your mods are not the server's. Compare the versions of Mine Mine no Mi, **AkumaLib** and every addon: they must be the same on both sides. AkumaLib 7.4.0 does not connect to an older AkumaLib: the server and every player update it together, with Rework Rework no Mi, Missing Missing no Mi and Race Race no Mi. See [On a server](install.md#server).

@@ -51,6 +51,7 @@ Island 1.1.1, Impel Down 1.0.0, InoFruits 4.0.1, Awaken Path 2.4.0) run on it as
     world.</li>
 <li><strong>Hitting a pirate's summon no longer closes the game</strong> of the player who hits it, on a dedicated server (Hoya Hoya's
     genie, for example).</li>
+<li><strong>Placing a wanted poster on a dedicated server no longer closes the game.</strong></li>
 <li><strong>A server no longer crashes</strong> when Higuma, Arlong, Chew, Kuroobi, Kuro, Gin or Pearl appears or is hit at the wrong
     moment.</li>
 <li><strong>Rushes and dives on a slow connection</strong>: they hit everyone they go through, they no longer end before they start, and a
