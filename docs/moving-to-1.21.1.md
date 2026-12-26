@@ -26,7 +26,7 @@ This page is for:
 
 ## The files { #files }
 
-AkumaLib, Missing Missing no Mi, Race Race no Mi, Sky Island and Impel Down have their own version numbers on 1.21.1: AkumaLib 7.3.0, Missing Missing no Mi 9.2.0, Race Race no Mi 1.1.0, Sky Island 1.1.1 and Impel Down 1.0.0 are published for 1.21.1 only, while 1.20.1 stays on 7.1.0, 9.1.0, 1.0.0, 1.1.0 and 0.2.0. InoFruits and Awaken Path keep the number of the 1.20.1 version they were ported from: InoFruits 4.0.1 for 1.21.1 is the 4.0.1 of 1.20.1. The **file name** tells the two apart: the 1.21.1 jar has `1.21.1` before the version. Both files are on the same CurseForge page of each mod: take the one for your Minecraft version.
+AkumaLib, Missing Missing no Mi, Race Race no Mi, Sky Island and Impel Down have their own version numbers on 1.21.1: AkumaLib 7.4.0, Missing Missing no Mi 10.0.0, Race Race no Mi 1.1.1, Sky Island 1.1.1 and Impel Down 1.0.0 are published for 1.21.1 only, while 1.20.1 stays on 7.1.0, 9.1.0, 1.0.0, 1.1.0 and 0.2.0. InoFruits and Awaken Path keep the number of the 1.20.1 version they were ported from: InoFruits 4.0.1 for 1.21.1 is the 4.0.1 of 1.20.1. The **file name** tells the two apart: the 1.21.1 jar has `1.21.1` before the version. Both files are on the same CurseForge page of each mod: take the one for your Minecraft version.
 
 | Mod | 1.20.1 (Forge) | 1.21.1 (NeoForge) |
 |---|---|---|

@@ -61,6 +61,7 @@ It ends after 25 blocks walked, or after 0.5 s with nothing to push. It crosses 
 | Damage type | Blunt |
 | Haki | Special |
 | Cooldown | 10 s |
+| Charge | 0.4 s |
 | Hold | 5 s |
 | Length | 25 blocks |
 | Gallery | 3 blocks |
@@ -75,6 +76,7 @@ It ends after 25 blocks walked, or after 0.5 s with nothing to push. It crosses 
 | Damage type | Blunt |
 | Haki | Special |
 | Cooldown | 10 s |
+| Charge | 0.4 s |
 | Hold | 5 s |
 | Length | 25 blocks |
 | Gallery | 3 blocks |

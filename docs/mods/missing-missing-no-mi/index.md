@@ -34,6 +34,8 @@ The fruits behave like the base mod's own:
 
 Nothing here replaces or rebalances the base mod, and a fruit Mine Mine no Mi has itself is never added twice.
 
+**What fights for you fights in your name.** A mob killed by a puppet, a servant, a mount or anything they shoot drops its experience and its loot as if you had killed it. Doriki, Belly, bounty and quests count only your own blows.
+
 ## Awakenings { #awakenings }
 
 With the base mod's **Enable Awakenings** server option on (off by default), an awakened fruit gets more out of its kit. As a rule its Devil Fruit techniques hit half again as hard (AkumaLib's `awakenedDamage`, x1.5); each fruit page shows the awakened figures. Many fruits also get **awakening techniques** of their own, or base techniques and forms that grow stronger. The Zoans get an awakened look, with smoke and one exaggerated trait.
