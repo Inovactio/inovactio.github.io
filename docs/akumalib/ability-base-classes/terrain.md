@@ -14,7 +14,7 @@ classes: [BlockWaveAbility, WaveAbility, SwellingBlastAbility, OceanAbility, Wal
 | to cover the place with water, lava or a block of yours | [`OceanAbility`](#oceanability) |
 | a wall that stands as long as the ability runs | [`WallAbility`](#wallability) |
 
-None of the first four gives the blocks back. For that: [Zones that change the ground](spreading-blocks.md), or [Blocks](../utilities/blocks.md).
+None of the first four gives the blocks back. For that: [Zones that change the ground](spreading-blocks.md), or [Blocks placed for a while](../utilities/blocks.md).
 
 ## The ground changes in a ring: `BlockWaveAbility` { #blockwaveability }
 
@@ -95,5 +95,5 @@ It stands while the ability runs. A second press, its time, or its last panel br
 ## See also
 
 - [Zones that change the ground](spreading-blocks.md)
-- [Torn ground](../entities/torn-ground.md): throw a piece of the ground
-- [Protected areas](../utilities/protection.md)
+- [Torn ground and marks](../entities/torn-ground.md): throw a piece of the ground
+- [Protected areas](../utilities/blocks.md#protection)

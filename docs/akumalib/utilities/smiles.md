@@ -75,5 +75,5 @@ There is nothing to do: the texture of the form is turned to another hue. For a 
 ## See also
 
 - [Second fruit](replaced-fruits.md#secondfruits): a SMILE may be one
-- [Devil Fruits on NPCs](npc-fruits.md): pirates born with a failed SMILE
+- [NPCs with a Devil Fruit](npc-fruits.md): pirates born with a failed SMILE
 - [Form tints](form-tints.md)

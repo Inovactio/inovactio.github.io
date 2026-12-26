@@ -71,4 +71,4 @@ The user dives into the ground, travels through it, then bursts out. *Since 7.3.
 ## See also
 
 - [Dashes, stomps, flights](movement.md#blockpassageability): `BlockPassageAbility`, through any block
-- [Blocks](../utilities/blocks.md): a pit that opens and closes
+- [Blocks placed for a while](../utilities/blocks.md): a pit that opens and closes

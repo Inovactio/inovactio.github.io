@@ -1,104 +1,82 @@
-# Tornadoes
+---
+title: Tornadoes and spheres
+description: Call a tornado that pulls bodies in and can be steered, or close a ball of water, mud or sand on somebody.
+classes: [TornadoEntity, TornadoModel, HoldingSphereEntity]
+---
 
-`TornadoEntity` is a funnel: it pulls everything around it inward and upward, tears blocks loose, and can be walked across the battlefield towards a point.
+# Tornadoes and spheres
 
-## What to implement
-
-```java title="MyTornadoEntity.java"
-public class MyTornadoEntity extends TornadoEntity {
-
-    public MyTornadoEntity(Level level, LivingEntity owner) {
-        super(level, owner, MyEntities.TORNADO.get());
-    }
-
-    public MyTornadoEntity(EntityType<?> type, Level level) {
-        super(type, level);
-    }
-
-    @Override
-    public void spawnParticles() {
-        // called every 40 ticks, server side
-    }
-}
-```
-
-Register its entity type and a renderer of your own. The library has a model, [below](#the-model), but no texture. See [Entities](index.md#registering-an-entity).
-
-## Spawning and steering it
-
-```java
-MyTornadoEntity funnel = new MyTornadoEntity(entity.level(), entity);
-funnel.setMaxLife(200);
-funnel.setSize(8.0F);
-funnel.setSpeed(-2.0F);
-funnel.setPos(x, y, z);
-entity.level().addFreshEntity(funnel);
-
-// each tick of the ability, walk it towards where the user is looking
-funnel.setVector(aim.add(0.0, 10.0, 0.0));
-```
-
-| Setting | Default | Meaning |
-|---|---|---|
-| `setMaxLife(ticks)` | `120` | lifetime; `0` or less for no limit |
-| `setSize(size)` | `1.0` | width and height of the funnel's area of effect. The hitbox is the size declared on the entity type multiplied by `size / 2`, so a type declared `1 x 1` is four blocks across at size 8 |
-| `setSpeed(speed)` | `1.0` | synced to the client for your renderer, typically the spin speed. It does not move the entity |
-| `setVector(point)` | none | the point the funnel walks towards, easing along rather than teleporting |
-
-Let the ability own the lifetime: discard the funnel from the ability when its channel ends, and keep `setMaxLife` as a backstop longer than the channel, for the case where the ability stops ticking without reaching its end event.
-
-## What it does each tick
-
-| Effect | Details |
+| You want | Use |
 |---|---|
-| **pull** | every entity within its box except the owner, spectators and flying creative players is drawn towards its centre and upward |
-| **contact damage** | a living entity within 2 blocks takes `size / 3` from a vanilla "fly into wall" source; items, XP orbs, frames and paintings are not hurt |
-| **blocks torn loose** | when ability griefing is enabled and the owner is not an NPC, a very small random share of exposed blocks (air above) are lifted as falling blocks, with no item drop. Never a block in a protected area (checked block by block), one that cannot be broken (`getDestroySpeed < 0`: bedrock, end portal frames, barriers, command blocks), one with a block entity (chests, shulker boxes, spawners, signs) or one in an unloaded chunk |
-| **steering** | moves **horizontally** towards `setVector`'s point, by about a twentieth of the remaining distance each tick, with no collision. Its height never changes, so spawn it at the height it should travel at |
-| **quench** | checked every 20 ticks: see below |
+| a funnel that pulls, lifts, tears blocks loose, and goes where you look | [`TornadoEntity`](#tornado) |
+| a ball that closes on a body and takes its air | [`HoldingSphereEntity`](#holding-spheres) |
 
-The block states of falling blocks inside the funnel are collected in `getBlocksUsed()`, for a renderer that draws debris.
+Both are entities of yours: [register them](index.md), and draw them.
 
-!!! danger "The contact damage does not touch Logias"
-    "Fly into wall" is one of the damage types every Logia is immune to by default. A technique whose funnel must hurt Logias has to deal its damage from the **ability**, through its `DealDamageComponent`, on a pulse of its own. Remember that it is a pulse: `hurtTarget`, not `hurtBurst`. See [Damage](../core-concepts/damage.md#which-call-to-use).
+## A tornado: TornadoEntity { #tornado }
 
-    Then **turn the contact damage off** (*since 2.9.0*): override `hurtsOnContact()` to return `false`. Left on, it still lands on every non-Logia target, which takes the vanilla hit on top of the ability's.
+<!-- code: SandFunnel#main title="SandFunnel.java" -->
 
-!!! warning "The pull ignores factions"
-    Allies, items and loose arrows are pulled like enemies. If the ability deals damage, filter its targets itself, for instance through a `RangeComponent`.
+The ability calls it, steers it, and ends it:
 
-!!! tip "A funnel that is only drawn (*since 7.0.0*)"
-    When the ability pulls and hurts by itself, override `stirsSurroundings()` to return `false`: the pull, the contact damage and the blocks torn loose all stop, and their searches are not made. The lifetime, the steering and the quench stay.
+<!-- code: SandFunnelAbility#main title="in the ability" -->
 
-## Water and rain
-
-| Hook | Default | Meaning |
+| Setting | If you say nothing | What it does |
 |---|---|---|
-| `isQuenchedByWater()` | `true` | the funnel disappears when it stands in water |
-| `isQuenchedByRain()` | `false` | the funnel disappears when it stands in rain |
+| `setSize(size)` | 1 | its width and height. With a type declared 1 × 1, a size of 8 makes a box of 4 blocks |
+| `setMaxLife(ticks)` | 120 | how long it lives. 0: for ever |
+| `setVector(point)` | stays | where it goes, sideways only: it keeps its height |
+| `setSpeed(speed)` | 1 | how fast it turns, for your drawing |
 
-Water putting a funnel out is the universal Devil Fruit weakness, and returning `false` from `isQuenchedByWater` should be a deliberate choice. Rain is off by default because a funnel is not made of anything rain washes away; a funnel of sand, dust or ash should override `isQuenchedByRain` to return `true`.
+Set its size and its speed before `addFreshEntity`: players do not see a later change. This one hurts nobody yet: deal the damage in `steer`.
 
-??? note "Why the rain default changed"
-    The class began as a copy of the base mod's sandstorm, which rain puts out. A subclass written against that behaviour must now opt back in with `isQuenchedByRain()`.
+What it does by itself, each tick:
 
-## The model
+- pulls everything to its middle and up, except its owner: within half its size to each side, and its size up and down. **Friends and items too**;
+- hurts a body less than 2 blocks away, by a third of its size;
+- lifts a few blocks, when ability griefing is on and its owner is a player. Never a chest, bedrock, or a block of a protected area.
 
-`TornadoModel` (`com.inovactio.akumalib.client.models`, *since 7.0.0*) is five stacked boxes widening upwards, each spinning against the one below it at the entity's `getSpeed()`. Its layer, `TornadoModel.LAYER_LOCATION` (`akumalib:tornado#main`), is registered by AkumaLib. Your renderer bakes it, gives it a texture (a 64 x 64 sheet, or a multiple) and sizes it:
+| Override | Usual answer | Answer the other to |
+|---|---|---|
+| `hurtsOnContact()` | true | let the ability do the damage. The contact does nothing to a Logia |
+| `stirsSurroundings()` | true | only draw it: no pull, no damage, no block |
+| `isQuenchedByWater()` | true | let it stand in water |
+| `isQuenchedByRain()` | false | end it in the rain: sand, ash |
 
-```java
-float wide = radius * 2.0F * 16.0F / TornadoModel.WIDTH_PX;
-float tall = height * 16.0F / TornadoModel.HEIGHT_PX;
-pose.scale(-wide, -tall, wide);
-// the ground is at y = 24, and the axis is off the middle
-pose.translate(-TornadoModel.AXIS_PX / 16.0F, -24.0F / 16.0F, -TornadoModel.AXIS_PX / 16.0F);
-model.setupAnim(funnel, 0.0F, 0.0F, funnel.tickCount + partialTick, 0.0F, 0.0F);
-model.renderToBuffer(pose, buffers.getBuffer(RenderType.entityTranslucent(TEXTURE)), light, OverlayTexture.NO_OVERLAY, 1.0F, 1.0F, 1.0F, 0.6F);
-```
+!!! note "Not kept in a save"
+    A tornado loaded from a save has no owner, and disappears.
 
-A second, smaller draw of the same model with its age run backwards gives the funnel depth.
+### Its model { #the-model }
 
-## Traps
+AkumaLib has a model of five rings that turn, without a texture: draw yours on 64 × 64 pixels. Its layer is registered: in the constructor of your renderer, `this.model = new TornadoModel<>(context.bakeLayer(TornadoModel.LAYER_LOCATION))`.
 
-!!! warning "A funnel loaded from a save disappears at once"
-    The owner is not saved. A funnel with no owner discards itself on its next tick, so a funnel never survives a chunk reload or a restart. That is usually what a technique wants; do not rely on one outliving its caster's session.
+<!-- code: SandFunnelRenderer#render title="in its renderer" -->
+
+Draw it a second time, smaller and with its age backwards, to give it depth.
+
+## A ball that holds: HoldingSphereEntity { #holding-spheres }
+
+It rises around the target in 6 ticks, shuts with a first blow, then holds it for 3 seconds. The body cannot move, but it can still strike. Its air runs out, and it is hurt every second.
+
+<!-- code: MudSphere#main title="MudSphere.java" -->
+
+<!-- code: SphereExample#close title="in the ability, on the server" -->
+
+| Override | Usual answer | What |
+|---|---|---|
+| `closeTicks()` | 6 | the time to close |
+| `holdTicks()` | 60 | the time it holds |
+| `smotherInterval()` | 20 | the ticks between two blows |
+| `holds(target)` | true | false: this one can move, and is hurt all the same |
+
+- The two damages are in health points: no `scaledDamage` here.
+- It follows its target, and goes with it. It is not kept in a save.
+- For a big user, it also closes on the bodies next to the target. On 1.21.1, answer false to `spreads()` to stop that.
+
+Draw it yourself: `getTarget()` is the body, `getClose(partialTicks)` goes from 0, open, to 1, shut.
+
+## See also
+
+- [Hold and carry a body](../ability-base-classes/grabs.md): hold a body in the hand
+- [Pull](../utilities/motion.md)
+- [Damage](../core-concepts/damage.md#which-call-to-use): the blow of a zone, several times

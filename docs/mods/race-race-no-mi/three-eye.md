@@ -202,4 +202,4 @@ The third eye awakens, its iris gold: for a while the user dodges the next hits,
 - **Third Eye Glare's** range and **Opening Strike's** reach and damage follow the user's size, through [AkumaLib](../../akumalib/index.md); at size 1 the figures above are exact, and the slider (0.94 to 1.06) moves them only a little.
 - **Third Eye Awakening** does not grow (`akumalib:size_exempt`): it is Haki.
 
-See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/index.md).
+See [Race size and slider](../../akumalib/utilities/races.md#size) and [Abilities that follow the size](../../akumalib/size/index.md).

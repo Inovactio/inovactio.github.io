@@ -90,4 +90,4 @@ An operator changes them in game, at once: `/akumalib fruitboxes mode mixed`, `/
 ## See also
 
 - [Your first technique](../getting-started.md#2-create-your-registry): register a fruit
-- [Chests](chests.md): your items in chests
+- [Chests and village pools](chests.md): your items in chests

@@ -35,7 +35,7 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | break a guard | [`GuardBreaks`](utilities/ability-helpers.md#guardbreaks) |
 | carry a body while moving or flying | [`CarryAbility`](ability-base-classes/grabs.md#carryability) |
 | nail a body where it stands | [`Pins`](ability-base-classes/grabs.md#pins) |
-| close a ball of water or mud on a body | [`HoldingSphereEntity`](entities/holding-spheres.md) |
+| close a ball of water or mud on a body | [`HoldingSphereEntity`](entities/tornadoes.md#holding-spheres) |
 | pull a body to me, or pull me to a wall | [`AkumaMotion`](utilities/motion.md) |
 | breathe everything in | [`Suction`](utilities/motion.md#suction) |
 | swallow a body and give it back later | [`SwallowedBodies`](utilities/motion.md#swallow) |
@@ -68,7 +68,7 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | spread a Logia's land round its user | [`LogiaTerrainSpread`](ability-base-classes/logia-terrain.md) |
 | raise a wall that stands while the ability runs | [`WallAbility`](ability-base-classes/terrain.md#wallability) |
 | place blocks, a dome, a cage, then take them back | [`TemporaryBlocks`](utilities/blocks.md#temporaryblocks) |
-| mark the ground: a puddle, a circle, a shadow | [`GroundMarkEntity`](entities/ground-marks.md) |
+| mark the ground: a puddle, a circle, a shadow | [`GroundMarkEntity`](entities/torn-ground.md#ground-marks) |
 
 ## Items { #items }
 
@@ -148,12 +148,21 @@ Find your need, open the class. Every line leads to the page that shows how to u
 
 | I want to… | Use |
 |---|---|
-| fight with a squad | [`SquadAbility`](ability-base-classes/squads.md) |
-| leave a copy that monsters attack | [`DecoyEntity`](entities/decoys.md) |
+| register an entity | [`AkumaRegistry`](entities/index.md) |
+| fight with a squad | [`SquadAbility`](entities/decoys.md#squads) |
+| leave a copy that monsters attack | [`DecoyEntity`](entities/decoys.md#a-copy) |
 | add a small creature to catch | [`CatchableCreature`](entities/creatures.md) |
+| make a creature appear in the world | [a spawn file](entities/creatures.md#spawning) |
+| set a trap for it | [`TrapBlock`](entities/creatures.md#declaring-a-trap) |
+| put wolves, a basilisk or a sphinx in the world | [the ready-made beasts](entities/beasts.md) |
 | give NPCs a face and clothes | [`LookSet`](entities/npc-looks.md) |
-| name NPCs | [`NpcNames`](entities/npc-names.md) |
-| make an NPC strike and step back | [`HitAndRunGoal`](entities/hit-and-run.md) |
+| give an NPC a cape or a cigar | [`NpcBack`, `NpcCurios`](entities/npc-looks.md#clothes) |
+| name NPCs | [`NpcNames`](entities/npc-looks.md#names) |
+| set the Doriki of an NPC | [`NpcStrength`](entities/npc-looks.md#strength) |
+| make an NPC use my ability | [`NpcAbilityGoals`](utilities/npc-fruits.md) |
+| make an NPC fly | [`NpcFlight`](utilities/npc-fruits.md#how-npc-fruit-users-fly) |
+| make an NPC walk its rounds | [`WalkOntoGoal`](entities/walking-onto-blocks.md#walkontogoal) |
+| make an NPC strike and step back | [`HitAndRunGoal`](entities/walking-onto-blocks.md#hitandrungoal) |
 | keep guards standing in a building | [`SpawnPost`](utilities/spawn-posts.md) |
 | know whose a tamed creature is | [`Masters`](utilities/sides.md#masters) |
 
@@ -162,13 +171,26 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | I want to… | Use |
 |---|---|
 | add a race | [`AkumaRaces`](utilities/races.md) |
+| give a race horns, ears or a tail | [the looks](utilities/races.md#looks) |
+| give a race long legs or a broad chest | [`AkumaBody`](utilities/races.md#body-shape) |
+| choose the races on offer, without code | [a data pack](utilities/races-by-datapack.md) |
+| graft something of a race on a body | [`AkumaTraits`](utilities/traits.md) |
+| describe or lock a choice of the character creator | [`AkumaCreator`](utilities/character-creator.md) |
 | teach a fighting style through a master | [`Arts`](utilities/taught-arts.md) |
 | give or read Doriki | [`AkumaStats`](utilities/doriki.md) |
-| give or take Belly | [`AkumaCurrency`](utilities/currency.md) |
+| give or take Belly | [`AkumaCurrency`](utilities/doriki.md#currency) |
 | add titles | [`AkumaTitles`](utilities/titles.md) |
+| make a theft count for a civilian | [`CivilianFaction`](core-concepts/civilian-faction.md) |
 | add a trade with levels | [`Profession`](professions/index.md) |
-| place islands far from each other | [`AkumaCells`](utilities/cells.md) |
+| add a kitchen with its recipes | [`WorkstationBlock`](professions/workstations.md) |
+| add a fruit on a tree, a crop | [`HangingFruitBlock`](professions/workstations.md#gathering) |
+| place islands far from each other | [`AkumaCells`](worldgen/index.md#cells) |
 | send someone to another dimension | [`AkumaDimensionTravel`](utilities/dimension-travel.md) |
+| take somebody into a world of mine, and back | [`PocketGuests`](utilities/pocket-worlds.md) |
+| make a world mend itself | [`WorldMending`](utilities/pocket-worlds.md#worldmending-a-world-that-comes-back-as-it-was) |
+| put my item in the chests of dungeons | [three JSON files](loot-injection/chests.md) |
+| put my house in another mod's village | [`AkumaJigsaw`](loot-injection/chests.md#jigsaw) |
 | add an event that comes to players | [`AkumaWorldEvents`](utilities/world-events.md) |
+| find room for a body, send it far away | [`AkumaRoom`, `RandomTeleportHelper`](utilities/bodies-and-places.md) |
 
 Not in the list? [Every class](classes.md) has them all.

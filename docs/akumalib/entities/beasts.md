@@ -1,18 +1,12 @@
-# Shared beasts
+---
+title: Ready-made beasts
+description: Six wild beasts and a dragon model that AkumaLib already has, how to put them in the world, make them guards, or write your own.
+classes: [WildBeast, BeastKeeper, BeastMove, BeastBar, BeastLeash, DragonThirteenModel]
+---
 
-!!! note "AkumaLib 7.3.0, on 1.21.1 only"
-    New in AkumaLib 7.3.0, published for Minecraft 1.21.1 (NeoForge) only. The 1.20.1 line stays on 7.1.0, without it.
+# Ready-made beasts
 
-*Since 7.3.0.* Six wild creatures are registered, drawn and animated by the library, ready to spawn as they are:
-
-| Id | Creature | Moves |
-|---|---|---|
-| `akumalib:sphinx` | a giant lion with a man's face and wings, lying at its place until disturbed; boss bar, eight hitboxes | claw, charge, ground slam (breaks through the floor on the third blow on one spot) |
-| `akumalib:basilisk` | a rooster before, a twenty-metre snake behind, brooding at its post; boss bar | bite, tail whip, cry |
-| `akumalib:manticore` | a man-faced lion hunting in packs, repeating words over its head | claw, pounce |
-| `akumalib:venomous_spider` | vanilla's spider, venomous | bite, leap (Poison I) |
-| `akumalib:puzzle_scorpion` | a big round scorpion; two or three after one quarry join into a centipede | pincers, sting (Poison II), legs |
-| `akumalib:white_wolf` | a white wolf in packs of `WhiteWolfEntity.PACK_SIZE` | bite, leap |
+Six beasts, with their model, their moves and their egg, on **1.21.1 only**. And [a dragon to draw](#dragon-thirteen), on both versions.
 
 | Sphinx | Basilisk | Manticore |
 |---|---|---|
@@ -20,70 +14,68 @@
 | **Venomous spider** | **Puzzle scorpion** | **White wolf** |
 | ![A venomous spider](../../mods/impel-down/mobs/venomous-spider.png){ width="240" loading="lazy" } | ![A puzzle scorpion](../../mods/impel-down/mobs/puzzle-scorpion.png){ width="240" loading="lazy" } | ![A white wolf](../../mods/impel-down/mobs/white-wolf.png){ width="240" loading="lazy" } |
 
-The pictures are Impel Down's, whose beasts these are ([Impel Down's beasts](../../mods/impel-down/beasts.md)).
+| Id | What it does |
+|---|---|
+| `akumalib:sphinx` | a boss that lies still until disturbed: claw, charge, a slam that breaks the floor |
+| `akumalib:basilisk` | a boss, half rooster, half snake: bite, tail, cry |
+| `akumalib:manticore` | hunts in packs: claw, pounce |
+| `akumalib:venomous_spider` | bite, leap, and its poison |
+| `akumalib:puzzle_scorpion` | two or three after the same prey join into a centipede |
+| `akumalib:white_wolf` | hunts in packs: bite, leap |
 
-Each has its spawn egg (`akumalib:<id>_spawn_egg`, in the Spawn Eggs tab), its attributes and its spawn placement (on the ground, `Mob::checkMobSpawnRules`). Their moves are hidden base-mod abilities (`ability.akumalib.<move>`), each a cast of the charge component, so they scale with `SIZE` like any ability. A beast also roars at one out of its reach, heals slowly with nobody to fight, and leaps at a quarry up where no path leads (`BeastLeash`).
+They are [Impel Down's beasts](../../mods/impel-down/beasts.md).
 
-**No biome spawns them.** To put them in the world, use a [`creature_spawns`](writing-a-creature.md#spawning) file, a biome modifier, a structure's `SpawnPost`, or spawn them from code:
+## Put them in the world { #wild }
+
+No biome has them. Use a file, as for [any creature](creatures.md#spawning), or a [spawn post](../utilities/spawn-posts.md):
 
 ```json title="data/mymod/creature_spawns/white_wolves.json"
 {
   "entity": "akumalib:white_wolf",
   "biomes": ["#minecraft:is_taiga"],
   "chance": 0.2,
-  "group": { "min": 2, "max": 4 },
-  "max_nearby": 8
+  "group": { "min": 2, "max": 4 }
 }
 ```
 
-## Wild
+The place where a beast appears is its home, and it hunts around it. It attacks players in survival, and whoever strikes it.
 
-A beast is set down once, at its first spawn or first tick: where it stands becomes its home (`place()`), and it hunts within `leash()` blocks of it. Wild, it goes for whoever strikes it and for the players in survival or adventure within that reach (never on Peaceful), and its blows land on those only, never on its own kind. Its numbers are its type's attributes. It is saved with `BeastEnlisted`, `BeastPlace` and, kept, `BeastKeeper`.
+## Make them your guards { #kept }
 
-## Kept
+Say which ones are yours, whom they attack, and how strong they are:
 
-An addon that puts the beasts to work (guards of a building, pets) registers a `BeastKeeper` at mod construction. Each beast asks the keepers in turn as it is set down, and again as it is read from a save that names no keeper; the first that claims it keeps it from then on and is saved with it.
+<!-- code: GuardBeasts#main title="GuardBeasts.java, 1.21.1 only" -->
 
-```java
-public final class GuardBeasts implements BeastKeeper {
-    public static final GuardBeasts INSTANCE = new GuardBeasts();
+<!-- code: GuardBeasts#register title="1.21.1 only" -->
 
-    @Override public ResourceLocation id() { return ResourceLocation.fromNamespaceAndPath("mymod", "guards"); }
+Three more, if you need them: `navigation(beast)` for another way to walk, `seenBy(beast, player)` for who sees it, `mends(beast, pos)` when the blocks it breaks must come back.
 
-    // set down in my dimension, or read back from my old saves
-    @Override public boolean claims(WildBeast beast, @Nullable CompoundTag saved) {
-        return saved == null ? beast.level().dimension() == MY_DIMENSION : saved.contains("MyOldKey");
-    }
+## Write your own { #your-own-beast }
 
-    // its target goals, in place of the wild ones (cleared first)
-    @Override public void hunt(WildBeast beast, Class<?>... spared) {
-        beast.targetSelector.addGoal(1, new HurtByTargetGoal(beast, spared));
-        beast.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(beast, Player.class, 10, true, false, beast::inReach));
-    }
+1. Extend `WildBeast`. Its constructor takes how far it goes from its home. Call `hunt(MyBeast.class)` in yours: it then spares its own kind.
+2. For each move, extend `BeastMove`, and register it with `BeastMove.register(registry, id, name, factory)`. `strike(beast)` is the blow.
+3. In its constructor, on the server, give each move its goal: `this.goalSelector.addGoal(2, this.closeMove(MY_MOVE.get(), 2.5F, MY_MOVE_ID))`, within 2.5 blocks. `this.chase(1.3D)` makes it run at its prey.
+4. `act(move, ticks)` starts the pose of a move, for your model. In `serverTick()`, call `countMove()`, or the first move never ends.
 
-    @Override public boolean foe(WildBeast beast, LivingEntity one) { return one instanceof Player; }
+It leaps by itself at a prey it cannot walk to. `BeastLeash.arm(this)` adds a roar, `BeastBar` the health bar of a boss.
 
-    // once, as it is set down: its side and numbers
-    @Override public void enlist(WildBeast beast) {
-        beast.getAttribute(Attributes.MAX_HEALTH).setBaseValue(400.0D);
-        beast.setHealth(400.0F);
-    }
-}
+??? note "Your mod had one of these beasts before AkumaLib"
+    Keep the worlds of your players: give the old ids to the new ones with `addAlias` on your registers, for the entity, its egg and its abilities. Give the old names of the saved values with `WildBeast.renameSavedKey(old, WildBeast.PLACE)`. And claim the old ones in `claims`: it receives what was saved.
 
-// in your mod's constructor
-BeastKeeper.register(GuardBeasts.INSTANCE);
-```
+## The dragon of Punk Hazard { #dragon-thirteen }
 
-A keeper may also give the beast its own `navigation`, choose which players are sent it (`seenBy`), and say the blocks its blows break come back by themselves (`mends`: there the Sphinx's slam breaks the floor as a temporary change, let through `NpcGriefing`; the `mobGriefing` rule still holds).
+A model and its texture, without an entity: draw it on yours. It is on both versions.
 
-## Moving your own beasts here
+<!-- code: DragonRenderer#main title="in the renderer of your entity" -->
 
-An addon that had its own copy of one of these creatures keeps its worlds:
+| Value of `animate` | At 1 |
+|---|---|
+| `roar` | reared up, jaw open, wings spread |
+| `strike` | head and neck down in front |
 
-- Alias the old ids to the new ones on your `DeferredRegister`s before registration: the entity type, the spawn egg item and each move's ability (`register.addAlias(old, new)`).
-- Rename the old saved keys: `WildBeast.renameSavedKey("MyOldPlace", WildBeast.PLACE)`.
-- Claim the old saves in your keeper (`claims` gets the whole tag, before any key is renamed).
+Make them go up and down yourself. The last number of `renderToBuffer` is the opacity: lower, it is a ghost. On 1.21.1 it is the first two digits of the colour.
 
-## Your own beast
+## See also
 
-Extend `WildBeast` for a beast of your own: call `hunt(MyBeast.class)` from the constructor, give each move a `BeastMove` registered with `BeastMove.register(yourRegistry, id, name, factory)`, and set its pose with `act(move, ticks)`. `BeastBar` gives a boss its bar, `BeastLeash.arm(mob)` its roar.
+- [Creatures to catch](creatures.md)
+- [NPCs: goals](walking-onto-blocks.md)

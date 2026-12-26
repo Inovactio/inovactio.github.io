@@ -170,5 +170,186 @@
   "placing-the-smoke": "core-concepts/awakenings.md#placing-the-smoke",
   "awakenzoanability": "core-concepts/awakenings.md#awakenzoanability",
   "awakenzoanmorphrenderer": "core-concepts/awakenings.md#awakenzoanability"
+ },
+ "ability-base-classes/squads.md": {
+  "what-to-implement": "entities/decoys.md#squads"
+ },
+ "core-concepts/civilian-faction.md": {
+  "what-turns-him-pirate-at-once": "core-concepts/civilian-faction.md#three-strikes-in-a-game-day",
+  "marine-chests": "core-concepts/civilian-faction.md#three-strikes-in-a-game-day"
+ },
+ "entities/beasts.md": {
+  "moving-your-own-beasts-here": "entities/beasts.md#your-own-beast"
+ },
+ "entities/creatures.md": {
+  "what-the-base-class-does": "entities/creatures.md#writing-one",
+  "reactions": "entities/creatures.md#writing-one",
+  "perches": "entities/creatures.md#writing-one",
+  "flying-creatures-that-land": "entities/creatures.md#writing-one"
+ },
+ "entities/decoys.md": {
+  "what-the-base-class-does": "entities/decoys.md#a-copy",
+  "a-copy-with-a-life-of-its-own": "entities/decoys.md#a-copy",
+  "recolouredskins": "utilities/body-pieces.md#bare-skin",
+  "a-texture-of-your-own-from-a-skin-download": "utilities/body-pieces.md#bare-skin",
+  "a-colour-laid-on-the-skin-tinted": "utilities/races.md#a-peoples-skin-and-hair"
+ },
+ "entities/index.md": {
+  "registering-an-entity": "entities/index.md#1-the-entity-type"
+ },
+ "entities/ground-marks.md": {
+  "its-look": "entities/torn-ground.md#ground-marks"
+ },
+ "entities/npc-armour.md": {
+  "any-other-curios-slot-a-cigar-at-the-mouth": "entities/npc-looks.md#a-cape-over-a-jacket",
+  "outfit-pieces-of-your-own-dyeable-3d-clothes": "entities/npc-looks.md#outfits"
+ },
+ "entities/npc-looks.md": {
+  "outfits-in-colour-sets": "entities/npc-looks.md#declaring-a-set",
+  "wearing-a-look": "entities/npc-looks.md#declaring-a-set",
+  "a-look-chosen-by-hand": "entities/npc-looks.md#declaring-a-set"
+ },
+ "entities/npc-names.md": {
+  "pools": "entities/npc-looks.md#names"
+ },
+ "entities/projectiles.md": {
+  "rules-for-any-nuprojectileentity": "entities/projectiles.md#rules",
+  "entity-hits-repeat-every-tick": "entities/projectiles.md#onhitentity-is-the-classs-own-method-not-a-hook",
+  "how-the-trip-works": "entities/projectiles.md#boomerangprojectile"
+ },
+ "entities/torn-ground.md": {
+  "tearing-a-slope-or-a-shape": "entities/torn-ground.md#columns",
+  "carried-then-thrown": "entities/torn-ground.md#tearing-the-ground"
+ },
+ "entities/tornadoes.md": {
+  "what-to-implement": "entities/tornadoes.md#tornado",
+  "spawning-and-steering-it": "entities/tornadoes.md#tornado",
+  "what-it-does-each-tick": "entities/tornadoes.md#tornado",
+  "water-and-rain": "entities/tornadoes.md#tornado",
+  "traps": "entities/tornadoes.md#tornado"
+ },
+ "entities/traps.md": {
+  "what-a-trap-catches": "entities/creatures.md#declaring-a-trap"
+ },
+ "entities/writing-a-creature.md": {
+  "creaturecaptureevent": "entities/creatures.md#capturing-it",
+  "spawning": "entities/creatures.md#spawning",
+  "registering-it": "entities/creatures.md#registering-it",
+  "capturing-it": "entities/creatures.md#capturing-it"
+ },
+ "entities/walking-onto-blocks.md": {
+  "what-it-does-for-you": "entities/walking-onto-blocks.md#walkontogoal",
+  "what-you-may-change": "entities/walking-onto-blocks.md#walkontogoal"
+ },
+ "loot-injection/chests.md": {
+  "mode": "loot-injection/chests.md#3-the-table-it-rolls"
+ },
+ "professions/index.md": {
+  "in-this-section": "professions/index.md#declaring-a-profession"
+ },
+ "professions/levels-and-xp.md": {
+  "server-settings-curves-and-xp-multipliers": "professions/index.md#server-settings-curves-and-xp-multipliers",
+  "what-a-death-costs": "professions/index.md#what-a-death-costs",
+  "reading-and-granting-xp": "professions/index.md#reading-and-granting-xp",
+  "events": "professions/index.md#events"
+ },
+ "professions/screen-perks-and-boosts.md": {
+  "xp-boosts-from-effects": "professions/index.md#events"
+ },
+ "professions/solo-and-crew.md": {
+  "canpractice-the-one-check": "professions/index.md#reading-and-granting-xp"
+ },
+ "professions/talent-webs.md": {
+  "texts": "professions/talent-webs.md#a-web-is-a-data-file",
+  "a-web-redrawn-under-a-player": "professions/talent-webs.md#events",
+  "players-who-had-the-profession-before-its-web": "professions/talent-webs.md#events"
+ },
+ "professions/gathering.md": {
+  "hangingfruitblock": "professions/workstations.md#hangingfruitblock",
+  "professioncropblock": "professions/workstations.md#professioncropblock",
+  "professionblockitem": "professions/workstations.md#professionblockitem",
+  "what-a-profession-gets-in-jei-and-emi": "professions/workstations.md#what-a-profession-gets-in-jei-and-emi"
+ },
+ "professions/workstations.md": {
+  "what-the-player-sees": "professions/workstations.md#declaring-a-workstation",
+  "xp-from-a-recipe-far-below-your-level": "professions/workstations.md#writing-recipes",
+  "reading-a-recipes-ingredients": "professions/workstations.md#writing-recipes",
+  "jei-and-emi": "professions/workstations.md#declaring-a-workstation"
+ },
+ "size/race-size.md": {
+  "the-races-base-size-and-the-creators-slider-746": "utilities/races.md#size"
+ },
+ "utilities/blade-trees.md": {
+  "the-blocks": "utilities/blade-trees.md"
+ },
+ "utilities/blocks.md": {
+  "blockoverlaymanager": "ability-base-classes/zones.md"
+ },
+ "utilities/bodies-and-places.md": {
+  "strong-bodies-turned-shots-a-flyer-who-left-in-the-air": "utilities/bodies-and-places.md#shots",
+  "a-head-that-stays-turned-to-one-side": "utilities/bodies-and-places.md#unseenseat"
+ },
+ "utilities/cells.md": {
+  "features-of-different-sizes": "worldgen/index.md#features-of-different-sizes"
+ },
+ "utilities/character-creator.md": {
+  "entries": "utilities/character-creator.md#describing-an-entry"
+ },
+ "utilities/dimension-travel.md": {
+  "the-five-traps-it-carries": "utilities/dimension-travel.md#dimension-travel",
+  "what-send-returns": "utilities/dimension-travel.md#dimension-travel"
+ },
+ "utilities/doriki.md": {
+  "an-npcs-strength-drawn-once-npcstrength": "entities/npc-looks.md#strength",
+  "a-cyborgs-cola": "utilities/doriki.md#reading-and-granting"
+ },
+ "utilities/mending-zones.md": {
+  "when-was-this-place-last-mended": "utilities/pocket-worlds.md#mending-zones"
+ },
+ "utilities/npc-fruits.md": {
+  "zoans-on-mobs-that-are-not-humanoid": "utilities/npc-fruits.md#akumalib-npcfruit",
+  "any-mob-with-a-devil-fruit": "utilities/npc-fruits.md#troops-with-devil-fruits",
+  "pirates-with-a-failed-smile": "utilities/npc-fruits.md#troops-with-devil-fruits",
+  "an-npc-with-a-fruit-shows-it": "utilities/npc-fruits.md#a-fruit-user-is-worth-the-fight",
+  "fewer-rokushiki-for-captains-and-notorious-npcs": "utilities/npc-fruits.md#readable-fights-against-npcs",
+  "npcs-break-no-terrain": "utilities/npc-fruits.md#readable-fights-against-npcs"
+ },
+ "utilities/overworld-lookup.md": {
+  "the-same-answer-on-every-thread": "utilities/dimension-travel.md#the-same-answer-on-every-thread"
+ },
+ "utilities/pocket-worlds.md": {
+  "akumadimensiontravelplace-a-body-set-down": "utilities/dimension-travel.md#dimension-travel"
+ },
+ "utilities/prisons.md": {
+  "arrests-on-defeat": "core-concepts/civilian-faction.md#arrests-on-defeat"
+ },
+ "utilities/races-by-datapack.md": {
+  "sample": "utilities/races-by-datapack.md#what-follows-a-change"
+ },
+ "utilities/races.md": {
+  "fishman-features": "utilities/races.md#looks",
+  "mink-features": "utilities/races.md#looks",
+  "horns": "utilities/races.md#looks",
+  "dwarves": "utilities/races.md#looks",
+  "merfolk-a-tail-in-the-water-legs-on-land": "utilities/races.md#looks",
+  "a-third-eye": "utilities/races.md#looks",
+  "lunarian-wings": "utilities/races.md#looks",
+  "their-look": "utilities/races.md#npcs-of-a-race"
+ },
+ "utilities/spawn-posts.md": {
+  "renewed-by-the-mending": "utilities/spawn-posts.md#what-a-post-does"
+ },
+ "utilities/taught-arts.md": {
+  "the-tree": "utilities/taught-arts.md#declaring-an-art",
+  "where-teachers-are-met": "utilities/taught-arts.md#a-master"
+ },
+ "utilities/traits.md": {
+  "a-races-passive-on-a-grafted-body": "utilities/traits.md#stability"
+ },
+ "utilities/world-events.md": {
+  "what-runs": "utilities/world-events.md#a-type-of-event"
+ },
+ "worldgen/index.md": {
+  "the-tools": "worldgen/index.md"
  }
 }

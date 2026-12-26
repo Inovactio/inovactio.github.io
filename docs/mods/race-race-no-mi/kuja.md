@@ -273,4 +273,4 @@ They wear the snake from the start (every way and colour, as players), hold Kuja
 - **Serpent Call's serpent** grows with its master's Doriki, not their size; the range of its orders, and on 1.21.1 of its own bites between orders, follows the size.
 - **Snake Bow** does not grow (`akumalib:size_exempt`).
 
-See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/index.md).
+See [Race size and slider](../../akumalib/utilities/races.md#size) and [Abilities that follow the size](../../akumalib/size/index.md).

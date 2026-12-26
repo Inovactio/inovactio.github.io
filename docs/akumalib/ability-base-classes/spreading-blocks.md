@@ -76,4 +76,4 @@ From another ability: `getCenterPos()`, `getCurrentRadius()`, `getPlacedBlocks()
 
 - [Zones](zones.md): a sphere that leaves the ground alone
 - [Logia lands](logia-terrain.md): a land that grows with a Logia, and may stay
-- [Blocks](../utilities/blocks.md)
+- [Blocks placed for a while](../utilities/blocks.md)

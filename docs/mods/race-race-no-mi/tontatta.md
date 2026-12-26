@@ -327,4 +327,4 @@ The Tontatta warriors' spears: once bought, the user's blows and every Tontatta 
 - **Head Climb** works only on a body at least 1.5 times the user's height.
 - In a bigger form (a Devil Fruit's), the techniques grow with the form.
 
-See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/index.md).
+See [Race size and slider](../../akumalib/utilities/races.md#size) and [Abilities that follow the size](../../akumalib/size/index.md).

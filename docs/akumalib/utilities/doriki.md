@@ -1,62 +1,42 @@
-# Doriki and Cola
+---
+title: Doriki, Cola, Belly
+description: Read, give and take Doriki, Cola, Belly and Extol so that the player sees the change at once, and make a meal that gives more Doriki.
+classes: [AkumaStats, DorikiGainEffect, AkumaCurrency]
+---
 
-`AkumaStats` reads and grants the base mod's **Doriki**, and refills a cyborg's **Cola**. `DorikiGainEffect` is an effect that raises the Doriki a player earns in fights while it lasts.
+# Doriki, Cola, Belly
 
-## Reading and granting
+They are figures on the player. Changed through Mine Mine no Mi alone, the player does not see it until later. These two classes tell the client at once.
 
-```java
-double doriki = AkumaStats.getDoriki(player);
-AkumaStats.addDoriki(serverPlayer, 10, StatChangeSource.NATURAL);
-```
+## Doriki and Cola: AkumaStats { #reading-and-granting }
 
-| Method | Side | Does |
+<!-- code: MoneyExamples#doriki title="on the server" -->
+
+- A negative amount takes Doriki away.
+- It never goes over the limit of the server, and still answers true there. It answers false when another mod refuses.
+- `runsOnCola(player)` tells a cyborg, `getCola(player)` how much is left. `getDoriki` and these two answer on both sides.
+
+### More Doriki from fights: DorikiGainEffect { #more-doriki-from-fights }
+
+<!-- code: MoneyExamples#effect title="for a meal, for example" -->
+
+It counts for the Doriki of a kill, not for that of a quest. Several such effects add up. Your class of effects must be loaded in your mod's constructor, and `EFFECTS` put on the bus.
+
+## Belly and Extol: AkumaCurrency { #currency }
+
+<!-- code: MoneyExamples#belly title="on the server" -->
+
+| Method | Side | What |
 |---|---|---|
-| `getDoriki(player)` | both | the Doriki, `0` for an entity without stats |
-| `addDoriki(ServerPlayer, amount, source)` | server | adds (a negative amount takes some) and syncs the client; `false` if refused or no stats |
+| `get(player, currency)` | both | what they have |
+| `canAfford(player, currency, amount)` | both | whether they can pay |
+| `getRoom(player, currency)` | both | how much more they can hold: 999,999,999 at most |
+| `give`, `take` | server | true when it is done |
+| `sync(player)` | server | after a change you made another way |
 
-It goes through `IEntityStats.alterDoriki`, which, read from the base mod's bytecode (0.11.5), does three things:
+`take` takes nothing from a player who cannot pay it all. With an amount of 0 it answers false: do not call it for a free thing. The currencies are `Currency.BELLY` and `Currency.EXTOL`.
 
-- it fires a cancelable `DorikiEvent.Pre` whose amount other mods may change;
-- it clamps to the server's Doriki limit (`ServerConfig.getDorikiLimit`);
-- it does **not** sync the client, as with the Belly (see [Currency](currency.md)). `addDoriki` resyncs the player itself.
+## See also
 
-## An NPC's strength, drawn once: `NpcStrength`
-
-A guard's Doriki in a range, its health = Doriki / 40 (never under 20), full, and both hakis' experience in their ranges, as the base mod's own NPCs have them (#903):
-
-```java
-public static final NpcStrength RECRUIT = new NpcStrength(1500, 2500, 0, 0, 30, 40);
-
-// from finalizeSpawn AND the first server tick, behind the entity's own saved flag
-if (!this.enlisted && RECRUIT.draw(this) >= 0) { this.enlisted = true; }
-```
-
-- `draw(npc, factor)` multiplies the Doriki drawn (a hood's surplus). It returns the Doriki drawn, or `-1` while the base mod has not given the NPC its stats yet.
-- The health follows the Doriki **drawn**, not the one held: the base mod caps what it holds at its Doriki limit, and a table past it still gives its health.
-- The "drawn already" flag stays the entity's, under its own key: the base mod gives every `OPEntity` a Doriki as it is made, and an existing world's guards must not draw again. Attack, armour and knockback stay the caller's.
-
-## More Doriki from fights
-
-```java
-// +10 % Doriki from fights per level of the effect
-public static final RegistryObject<DorikiGainEffect> FIGHTING_SPIRIT = MyRegistry.REGISTRY.registerEffect(
-        "Fighting Spirit", () -> new DorikiGainEffect(0xC04030, 0.10));
-```
-
-While the effect is on a player, every Doriki gain from defeating an NPC or a player (`StatChangeSource.KILL_NPC`, `KILL_PLAYER`) is multiplied by one plus its bonus. Several such effects add up. Gains from quests, challenges or commands are left alone. The library applies it on `DorikiEvent.Pre`, so the limit still clamps the result.
-
-## A cyborg's Cola
-
-```java
-if (AkumaStats.runsOnCola(player)) {
-    int added = AkumaStats.addCola(serverPlayer, 75);
-}
-```
-
-| Method | Side | Does |
-|---|---|---|
-| `runsOnCola(player)` | both | whether the player has the base mod's Cola Fuel passive, as a cyborg does |
-| `getCola(player)` | both | the Cola, `0` without stats |
-| `addCola(ServerPlayer, amount)` | server | refills a cyborg, within the base mod's limit, and syncs the gauge; returns what was actually added, `0` for anyone else |
-
-The base mod's own drinks do the same: its Cola refills 25 and its Ultra Cola 100, read from its bytecode (0.11.5).
+- [The strength of an NPC](../entities/npc-looks.md#strength)
+- [Professions](../professions/index.md)

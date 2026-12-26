@@ -41,4 +41,4 @@ Mine Mine no Mi drops such a form after a death, another dimension or a new logi
 ## See also
 
 - [Forms: stats and locks](../core-concepts/morph-gates-and-stats.md)
-- [Devil Fruits on NPCs](npc-fruits.md)
+- [NPCs with a Devil Fruit](npc-fruits.md)

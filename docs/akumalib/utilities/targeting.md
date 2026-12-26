@@ -137,4 +137,4 @@ For a power that hides its user, sends a body away or blinds:
 
 - [Damage](../core-concepts/damage.md): `scaledDamage` and `hurtBurst`, used above
 - [Friends, enemies, owners](sides.md): factions of your own, guards, tamed creatures
-- [Protected areas](protection.md): what a safe zone forbids
+- [Protected areas](blocks.md#protection): what a safe zone forbids

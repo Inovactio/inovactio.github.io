@@ -13,7 +13,7 @@ classes: [GrabAbility, CarryAbility, Pins, HoldBudget]
 | to nail a body where it stands | [`Pins`](#pins) | is free |
 | to stop several holds in a row from keeping a player helpless | [`HoldBudget`](#hold-budget) | |
 
-To close a ball of water or mud on a body: [Holding spheres](../entities/holding-spheres.md). To swallow one: [Pull, push and swallow](../utilities/motion.md#swallow).
+To close a ball of water or mud on a body: [Holding spheres](../entities/tornadoes.md#holding-spheres). To swallow one: [Pull, push and swallow](../utilities/motion.md#swallow).
 
 ## Hold: `GrabAbility` { #grabability }
 

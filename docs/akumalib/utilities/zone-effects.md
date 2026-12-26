@@ -18,7 +18,7 @@ Particles cannot be seen from afar, and a player may turn them off. These drawin
 | a big fire, a blast | [`FireBrush`](#drawn-fire) |
 | the ground turned to gold, without touching it | [`DrawnGround`](#drawn-ground) |
 
-A warning before a blow, or a puddle, is simpler: [ground marks](../entities/ground-marks.md). A rope between two bodies: [Lines](lines.md).
+A warning before a blow, or a puddle, is simpler: [ground marks](../entities/torn-ground.md#ground-marks). A rope between two bodies: [Lines](lines.md).
 
 ## The edge of a zone: `ZoneEffects` { #zoneeffects }
 
