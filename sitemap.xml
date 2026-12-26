@@ -77,6 +77,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/akumalib/ability-base-classes/squads/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/akumalib/ability-base-classes/terrain/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -194,6 +198,18 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/akumalib/entities/form-hold/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/akumalib/entities/ground-marks/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/akumalib/entities/held-melee/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/akumalib/entities/hit-and-run/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -369,6 +385,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/akumalib/utilities/body-pieces/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/akumalib/utilities/cells/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -390,6 +410,14 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/akumalib/utilities/doriki/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/akumalib/utilities/drawn-fire/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/akumalib/utilities/drawn-ground/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -417,11 +445,23 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/akumalib/utilities/hold-budget/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/akumalib/utilities/jigsaw/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/akumalib/utilities/late-rushes/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/akumalib/utilities/lines/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/akumalib/utilities/logia-dodge/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -454,6 +494,10 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/akumalib/utilities/particles/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/akumalib/utilities/pins/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -509,6 +553,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/akumalib/utilities/suction/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/akumalib/utilities/swallowed-bodies/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -542,6 +590,10 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/akumalib/utilities/world-events/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/akumalib/utilities/zone-effects/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -1437,6 +1489,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/mods/missing-missing-no-mi/fruits/ino-ino-no-mi-model-fengxi/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-bakedanuki/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -1582,6 +1638,10 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-kabutomushi/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-sandworm/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -1741,6 +1801,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-itsumade/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-nue/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -1754,6 +1818,10 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/mods/missing-missing-no-mi/fruits/tsutsu-tsutsu-no-mi/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/mods/missing-missing-no-mi/fruits/uma-uma-no-mi-model-bakotsu/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -1778,6 +1846,10 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-bull/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-gyuki/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -1929,6 +2001,14 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/mods/rework-rework-no-mi/effects/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/awa-awa-no-mi/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/bane-bane-no-mi/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -1937,11 +2017,39 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/hito-hito-no-mi/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/mera-mera-no-mi/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/mogu-mogu-no-mi/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/moku-moku-no-mi/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/neko-neko-no-mi-model-leopard/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/noro-noro-no-mi/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/ope-ope-no-mi/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/ryu-ryu-no-mi-model-allosaurus/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/supa-supa-no-mi/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -1950,6 +2058,10 @@
     </url>
     <url>
          <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/wara-wara-no-mi/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://inovactio.github.io/mods/rework-rework-no-mi/fruits/yami-yami-no-mi/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
