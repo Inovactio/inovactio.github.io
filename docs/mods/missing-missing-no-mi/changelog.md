@@ -46,8 +46,8 @@ seen from over their back in third person. Damage is for a user of normal size.<
 <li><strong>Serpent Lash</strong>: the tail strikes everyone around, 12 and 16 damage, and pushes them 6 blocks away.</li>
 <li><strong>Until When?</strong>, the ultimate: a great ray of fire of 48 blocks that follows the user's look for 2 s. It melts the
     ground into a trench of fire, 5 blocks wide and 3 deep (9 and 5 once awakened), and the whole trench bursts 1 s later,
-    with the walls in the way. 46 damage at most, 52 for the whole bird. The trench stays, except where the server's
-    settings protect the ground.</li>
+    with the walls in the way. 46 damage at most, 52 for the whole bird. The trench stays. Where the server's settings protect
+    the ground, the ray and the burst still hit but dig nothing.</li>
 <li><strong>Awakened</strong>: +50 % damage, longer reach, 5 fireballs, and Saw Bite on everyone in front.</li>
 </ul>
 </li>
@@ -183,8 +183,10 @@ seen from over their back in third person. Damage is for a user of normal size.<
 <li><strong>Gon Bomba, Gon Inferno and Gon Fuoco di Dio</strong> are drawn as far as they hurt for a big user.</li>
 <li><strong>Seiryu: Kaen Hakke</strong> is seen by everybody when an NPC uses it, and the NPC looks where it goes. <strong>Bolo Breath</strong> goes out
     when its user is gone, and <strong>Kaen Daiko</strong> is solid under shaders.</li>
+<li><strong>Seiryu: a player killed as the whole dragon</strong> dies like anyone else. They saw the death screen but stayed at 1 HP, and
+    could not respawn before they died a second time.</li>
 <li><strong>Seiryu: the prey of Tatsumaki and Tatsumaki Kaifu</strong> is no longer kicked from a server where <code>allow-flight</code> is off.</li>
-<li><strong>Karasu Hiko</strong> (Susu Susu no Mi): ending the flight in the air after more than 4 s no longer kicks the user from such a
+<li><strong>Karasu Hiko</strong> (Susu Susu no Mi): a flight of more than 4 s that ends in the air no longer kicks the user from such a
     server.</li>
 <li><strong>Seiryu: the whole dragon's Kaifu</strong> hits enemies on the ground. It touched nobody there.</li>
 <li><strong>Seiryu: Kaen Hakke</strong> hits up to the end of its rush on a slow connection.</li>
