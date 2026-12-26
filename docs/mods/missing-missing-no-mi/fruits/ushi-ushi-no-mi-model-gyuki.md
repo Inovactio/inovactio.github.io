@@ -93,7 +93,6 @@ The hybrid stands 4.5 blocks tall and 2 wide (3 tall crouching). The plain blows
 | Jump Height | +1 |
 | Step Height | +0.5 |
 | Fall Resistance | +5 |
-| Regen Rate | +0 |
 
 </div>
 
@@ -147,7 +146,6 @@ The beast is about 9 blocks across, legs included, and 6 high with its horns. Th
 | Jump Height | +1.6 |
 | Step Height | +1.5 |
 | Fall Resistance | +8 |
-| Regen Rate | +0 |
 
 </div>
 

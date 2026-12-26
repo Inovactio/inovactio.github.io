@@ -78,7 +78,6 @@ The hybrid stands 4.5 blocks tall and 1.1 wide (3.4 tall crouching). The tail be
 | Punch Damage | +13 |
 | Knockback Resistance | +50 % |
 | Step Height | +0.5 |
-| Regen Rate | +0 |
 
 </div>
 
@@ -129,7 +128,6 @@ Its head is 4 blocks tall and 2.6 wide (3 tall crouching), so it goes through a 
 | Knockback Resistance | +100 % |
 | Step Height | +1.4 |
 | Fall Resistance | +500 |
-| Regen Rate | +0 |
 
 </div>
 
