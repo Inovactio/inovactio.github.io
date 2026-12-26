@@ -35,10 +35,11 @@ Found in the base mod's **wooden Devil Fruit box**, in place of the original. Ea
 Every technique of the fruit forms a **barrier**, and they all follow the same rules:
 
 - **One at a time** (two once awakened). The wall, the guard, the ball, the aimed ball, Barrier Crash in flight, the Big Hand, the Bulls' shield, the Pistol's sheathed fist, the stairs, the racket, a Barrier Step, the Press walls and the Drop plate are all barriers: forming a new one brings down the oldest one past the limit. A Barrier Step under the feet brings down the wall the user had up, unless the fruit is awakened.
-- **Unbreakable, nobody passes.** Nothing breaks a barrier: no blow, no Haki, no explosion. Bodies stop at it and stand on it, the user's own included, and every projectile that meets it stops there, the user's own included. A blow whose source is on the other side of a standing barrier never lands: no line, area, breath or explosion passes it. An explosion does not reach the bodies or the blocks behind a barrier (a blast inside a closed ball stays inside).
+- **Unbreakable, nobody passes.** Nothing breaks a barrier: no blow, no Haki, no explosion. Bodies stop at it and stand on it, the user's own included, and every projectile that meets it stops there, the user's own included. A blow whose source is on the other side of a standing barrier never lands: no line, area, breath or explosion passes it. A shot counts from where it is: one that came over a wall strikes whoever stands behind. An explosion does not reach the bodies or the blocks behind a barrier (a blast inside a closed ball stays inside).
 - **The blow returned.** A melee blow on a barrier hurts the striker for **30 %** of it (**40 %** awakened), **4** health points at most. Projectiles and explosions are not returned.
 - **It follows the user's size.** A bigger user raises bigger barriers, kept within 48 blocks across.
 - **It falls with its maker.** A barrier comes down when its technique ends, when its maker dies, leaves the world or the game, or loses the fruit. Barriers are never saved with the world, and the blocks of the stairs and of Barrier World are never left behind.
+- **Not by haste.** A second press in the first **0.5 s** is ignored: it does not bring down the wall, the ball, the aimed ball, the stairs, the racket nor Barrier World. The guard goes with its key.
 - **Crossed fingers.** Every launch plays Bartolomeo's crossed fingers.
 
 ### Haki { #haki }
@@ -151,7 +152,7 @@ The user closes a ball of barrier around himself.
 
 ![](../abilities/barrier-ball-aimed.png){ .ability-icon } *Barrier Ball (Aimed)*
 
-The user closes a ball around the body he aims at, in sight: an **ally** is kept safe; an **enemy** is shut in, his own blasts and breaths kept in with him. With nobody aimed at, nothing happens ("Nobody to close a barrier on") and the ability waits 0.5 s.
+The user closes a ball around the body he aims at, in sight: an **ally** is kept safe; an **enemy** is shut in, his own blasts and breaths kept in with him. With nobody aimed at, nothing happens ("Nobody to close a barrier on") and the ability waits 0.5 s. It does not close on an armour stand, nor on a player who is no ally and whom the user may not fight (PvP off, a protected place).
 
 <div class="awk-n" markdown>
 
@@ -293,7 +294,7 @@ The stairs are made of two blocks, **Barrier** and **Barrier Stairs**: cyan glas
 
 ![](../abilities/racket.png){ .ability-icon } *Active · Toggle · Weapon*
 
-A **Barrier Racket** comes to the user's hand. A swing sends each shot it meets before him (within 3.5 blocks) back at its shooter, or back the way it came when the shooter is gone or farther than 64 blocks; the shot becomes the user's. In melee it is a light weapon. The racket is the user's barrier while it is out. Press again to put it away; it goes on its own after 20 s, and it is gone from the inventory as soon as the ability ends. The racket turns black with Armament Haki and black and red with Conqueror's Haki.
+A **Barrier Racket** comes to the user's hand. A swing sends each shot it meets before him (within 3.5 blocks) back at its shooter, or back the way it came when the shooter is gone or farther than 64 blocks; the shot becomes the user's. The shots of the user's allies are left alone. In melee it is a light weapon. The racket is the user's barrier while it is out. Press again to put it away; it goes on its own after 20 s, and it is gone from the inventory as soon as the ability ends. The racket turns black with Armament Haki and black and red with Conqueror's Haki.
 
 <div class="awk-n" markdown>
 
@@ -379,7 +380,7 @@ On the enemy the user aims at, in sight within 12 blocks, after a half-second ca
 
 ### Press { #barrier-press-walls }
 
-Two walls of barrier rise on either side of the enemy, across the way the user faces, and shut on him: struck and stunned. The walls are at least 3 x 3 blocks, more for a bigger body.
+Two walls of barrier rise on either side of the enemy, across the way the user faces, and shut on him: struck and stunned, if he is still between them as they shut. The walls are at least 3 x 3 blocks, more for a bigger body.
 
 Inside the user's own [Barrier World](#barrier-world) zone, the walls spring at once from the surfaces round the enemy, **with no cast**, deal **4.8 more** damage (15.2 (+7.6) in all, the user being awakened there) and throw the enemy up.
 
@@ -411,7 +412,7 @@ Inside the user's own [Barrier World](#barrier-world) zone, the walls spring at 
 
 ![](../abilities/barrier-press-drop.png){ .ability-icon } *Barrier Drop*
 
-A plate of barrier, at least 3 blocks wide, falls on the enemy from 6 blocks over his head, faster and faster; it stops on the first block it meets.
+A plate of barrier, at least 3 blocks wide, falls on the enemy from 6 blocks over his head, or from just under the ceiling where it is lower, faster and faster, with the same damage. Only a block over the enemy stops it, not a wall or a low rock beside him.
 
 <div class="awk-n" markdown>
 
@@ -441,7 +442,7 @@ A plate of barrier, at least 3 blocks wide, falls on the enemy from 6 blocks ove
 
 ![](../abilities/barrier-world.png){ .ability-icon } *Active · Awakening*
 
-Awakened. After a 1 s cast, the surroundings turn to barrier around where the user stood as he cast it: a ball of 12 blocks of radius. The zone does not follow him. In a wave from the middle, each block of the ball that meets the air becomes barrier glass, and **nothing in the zone breaks**: no block can be broken there and explosions take none of its blocks. Block entities (chests, furnaces...), fluids, plants and leaves, blocks that are not whole (doors, beds, slabs), unbreakable blocks and sea-prism stone are never touched. At the end every block is exactly itself again: nothing dropped, nothing doubled, and nothing left behind if the user dies, leaves or the server stops. Used again, it ends early. A cast cut short starts part of the cooldown.
+Awakened. After a 1 s cast, the surroundings turn to barrier around where the user stood as he cast it: a ball of 24 blocks of radius, cut 8 blocks under his feet. The zone does not follow him. In a wave from the middle, which takes about 1 s, each block of the ball that meets the air becomes barrier glass, and **nothing in the zone breaks**: no block can be broken there and explosions take none of its blocks. Block entities (chests, furnaces...), fluids, plants and leaves, blocks that are not whole (doors, beds, slabs), unbreakable blocks, sea-prism stone and the blocks of a claim the user may not change are never touched. Panes of glass stand here and there, more and higher toward the edge: they only show how far the zone goes, and bodies and shots pass through them. At the end every block is exactly itself again: nothing dropped, nothing doubled, and nothing left behind if the user dies, leaves or the server stops. Used again, it ends early. A cast cut short starts part of the cooldown.
 
 While the user stands in his zone:
 
@@ -455,7 +456,7 @@ The zone itself is not one of the user's barriers; the walls that spring from it
 | Cooldown | 90 s |
 | Charge | 1 s |
 | Duration | 15 s |
-| Range | 12 blocks (area, 48 at most for a big user) |
+| Range | 24 blocks (area, 48 at most for a big user) |
 | Damage | 4.8 (+2.4): a wall sprung by Barrier; Barrier Press's sprung walls deal 4.8 more than its own damage |
 
 </div>
@@ -477,9 +478,9 @@ A player who ate the base mod's Bari Bari no Mi gets this fruit when he logs in,
 NPCs with the fruit fight with it:
 
 - they raise the **guard** when their target before them shoots at them (bow, crossbow, or from farther than 8 blocks) or swings at them from within 3.5 blocks, and lower it after 1.5 s; they never raise the wall;
-- they close the **ball** on themselves under 30 % health, and the **aimed ball** on a target that shoots at them; an NPC's ball never shuts a player in for longer than 3 s;
+- they close the **ball** on themselves under 30 % health, and the **aimed ball** on a target that shoots at them; an NPC's ball never shuts a player in for longer than 3 s; while it holds someone, they do not raise the guard nor use Barrier Crash, Barrier Bulls or Bari Bari no Pistol, which would bring it down;
 - they throw **Barrier Crash** from up to 8 blocks, and charge with **Barrier Bulls**;
 - they use **Barrier Press** on a target standing still within 6 blocks, and **Barrier Drop** on one standing still farther off;
 - they use **Bari Bari no Pistol** up close;
-- once awakened, they cast **Barrier World** when their target is within 12 blocks;
+- once awakened, they cast **Barrier World** with two foes within 12 blocks, or with their target alone within 12 blocks once they are under 50 % health; their zone stands its whole 15 s;
 - they never use the stairs nor the step.

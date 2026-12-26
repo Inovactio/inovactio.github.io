@@ -42,7 +42,7 @@ Found in the base mod's **wooden Devil Fruit box**, in place of the original. Ea
 
 ## How the kit works
 
-- **Two forms.** [Giraffe Heavy Point](#giraffe-heavy-point) is the hybrid, the fighting form; [Giraffe Walk Point](#giraffe-walk-point) is the whole giraffe, the running form. In either form a plain blow lands with the head, from further away than a fist.
+- **Two forms.** [Giraffe Heavy Point](#giraffe-heavy-point) is the hybrid, the fighting form; [Giraffe Walk Point](#giraffe-walk-point) is the whole giraffe, the running form. In either form a plain blow lands with the head, from further away than a fist; in the hybrid, a player with a weapon in hand strikes with the arm instead, at the same reach.
 - **Where each technique works.** The neck techniques (Bigan, Kirin Hodai, Kama Kirin, Henchi Kirin, Mouchi Kirin, Necking, Bigan: Kiriman-Gyro) work in **both forms**. Tekkai: Mushikaku, the three Rankyaku slots and the Pasta Machine work in **the hybrid only**; Gekirin **in the Pasta Machine only**. Ruade works in **the whole giraffe only**. Outside its form a technique cannot be used.
 - **Rokushiki.** The giraffe's Rokushiki come with the base mod's own Rokushiki techniques: each one appears as soon as the user has learnt the matching technique, and goes if it is lost.
     - [Bigan](#bigan) and [Bigan: Kiriman-Gyro](#bigan-kiriman-gyro) need **Shigan**, and Bigan shares Shigan's cooldown. Kirin Hodai's shot (Kirimanjaro) needs Shigan too.
@@ -57,7 +57,7 @@ Found in the base mod's **wooden Devil Fruit box**, in place of the original. Ea
 
 ![](../abilities/giraffe-heavy-point.png){ .ability-icon } *Active · Transformation*
 
-Press to take Kaku's square-nosed hybrid form; press again to go back. The user keeps his body, arms, legs and clothes, his skin patched like a giraffe's, with the giraffe's long neck and square head, hoof-hands, hooves and tail. Plain blows land with the head, from further away.
+Press to take Kaku's square-nosed hybrid form; press again to go back. The user keeps his body, arms, legs and clothes, his skin patched like a giraffe's, with the giraffe's long neck and square head, hoof-hands, hooves and tail. Plain blows land with the head, from further away; a player with a weapon in hand (a sword, an axe) strikes with the arm instead, at the same reach. The hybrid climbs one block without jumping.
 
 Tekkai: Mushikaku, the three Rankyaku slots and the Pasta Machine work only in this form; the neck techniques work in both forms.
 
@@ -80,6 +80,7 @@ Tekkai: Mushikaku, the three Rankyaku slots and the Pasta Machine work only in t
 | Entity Reach | +3 (6 blocks in all) |
 | Block Reach | +2 |
 | Jump Height | +1 |
+| Step Height | +0.5 |
 | Fall Resistance | +0.75 |
 
 </div>
@@ -99,6 +100,7 @@ Tekkai: Mushikaku, the three Rankyaku slots and the Pasta Machine work only in t
 | Entity Reach | <span class="awk-v">+4.5 (7.5 blocks in all)</span> |
 | Block Reach | +2 |
 | Jump Height | +1 |
+| Step Height | +0.5 |
 | Fall Resistance | +0.75 |
 
 </div>
@@ -234,7 +236,7 @@ Either form. **The shot needs Shigan**: without it, letting go only springs the 
 
 ![](../abilities/pasta-machine.png){ .ability-icon } *Active · Toggle*
 
-The neck draws down into the body and the arms and legs stretch out. Press to take the mode: it has no time limit and lasts as long as the user stays in the hybrid. Press again, or use [Kirin Hodai](#kirin-hodai): the head shoots out at once at full strength and the mode ends (if Kirin Hodai is not in the bar or is cooling, the mode simply ends). Leaving the hybrid ends it too.
+The neck draws down into the body and the arms and legs stretch out. Press to take the mode: it has no time limit, stays on while other abilities are used, and lasts as long as the user stays in the hybrid. Press again, or use [Kirin Hodai](#kirin-hodai): the head shoots out at once at full strength and the mode ends (if Kirin Hodai is not in the bar or is cooling, the mode simply ends). A second press of the Pasta Machine is ignored for the first 0.5 s. Leaving the hybrid ends it too.
 
 Hybrid form only. It cannot start while a neck technique is under way.
 
@@ -346,6 +348,7 @@ Press. Either form. Blocked in the Pasta Machine.
 </div>
 
 - **Awakened, the neck bends**: the lashes land round the target's guard and its raised shield, which are passed, not broken.
+- **A second press ends the lashes early**, and the whole 10 s cooldown starts. It does nothing in the first 0.5 s after the first press, wind-up included.
 
 ## Mouchi Kirin { #mouchi-kirin }
 
@@ -382,6 +385,7 @@ Press with an enemy in sight; with none, the user is told there is no enemy in s
 </div>
 
 - The burst ends early if the target dies or gets more than 2 blocks past the range.
+- **A second press ends the burst early**, and the whole 12 s cooldown starts. It does nothing in the first 0.5 s after the first press, wind-up included.
 
 ## Necking { #necking }
 
@@ -464,7 +468,7 @@ Press. **Whole giraffe only** ([Giraffe Walk Point](#giraffe-walk-point)).
 
 The iron body "Mushikaku": the neck folds round the body into an iron cube. While it lasts the user cannot move nor be pushed, and takes far less damage.
 
-Press. **Hybrid form only. Unlocked once the user has learnt Tekkai**, and shares Tekkai's cooldown. [Rankyaku: Kiri Shigure](#rankyaku-kiri-shigure) is cast from the cube.
+Press; press again to open the cube early (ignored for the first 0.5 s). **Hybrid form only. Unlocked once the user has learnt Tekkai**, and shares Tekkai's cooldown. [Rankyaku: Kiri Shigure](#rankyaku-kiri-shigure) is cast from the cube.
 
 | Stat | Value |
 |---|---|
@@ -491,6 +495,7 @@ Press. **Hybrid form only. Unlocked once the user has learnt Tekkai**, and share
 </div>
 
 - The cube's guard cannot be broken.
+- Opened early, the cube still starts its whole 14 s cooldown and, awakened, still pushes the bodies around it.
 - The returned damage grows with the user's size. It is thorns damage: two cubes never trade it back and forth.
 
 ## Rankyaku: Kiri Shigure { #rankyaku-kiri-shigure }
@@ -504,13 +509,13 @@ Press **while in the [Tekkai: Mushikaku](#tekkai-mushikaku) cube** (greyed outsi
 | Stat | Value |
 |---|---|
 | Cooldown | 14 s (shared with every Rankyaku) |
-| Where they fall | on the enemies within range, shared among them; with none, scattered round the user |
+| Where they fall | on the enemies within range, shared among them, 4 blades at most on each; the blades left over, or all of them with no enemy, fall scattered round the user |
 
 <div class="awk-n" markdown>
 
 | Stat | Value |
 |---|---|
-| Damage | 6 a blade |
+| Damage | 6 a blade, each one counting: 24 at most on one enemy (4 blades) |
 | Blades | 4 |
 | Radius | 6 blocks (7.5 in the Pasta Machine) |
 | Crater | size 1.25 |
@@ -521,7 +526,7 @@ Press **while in the [Tekkai: Mushikaku](#tekkai-mushikaku) cube** (greyed outsi
 
 | Stat | Value |
 |---|---|
-| Damage | <span class="awk-v">6 (+3)</span> a blade |
+| Damage | <span class="awk-v">6 (+3)</span> a blade, each one counting: <span class="awk-v">24 (+12)</span> at most on one enemy (4 blades) |
 | Blades | <span class="awk-v">6</span> |
 | Radius | <span class="awk-v">9 blocks</span> (11.25 in the Pasta Machine) |
 | Crater | <span class="awk-v">size 1.5</span> |
@@ -530,6 +535,7 @@ Press **while in the [Tekkai: Mushikaku](#tekkai-mushikaku) cube** (greyed outsi
 
 - Each blade starts its fall 8 blocks over its target; under a roof, it falls from just below the roof.
 - The craters themselves hurt no one: the blades did.
+- Kicked blades: a sword in hand adds nothing to them.
 
 ## Rankyaku: Rodan { #rankyaku-rodan }
 
@@ -610,6 +616,7 @@ Spinning on one hand with the neck's swing, a ring blade that grows all around t
 - **Loot**: every block it slices drops its loot, gathered in full stacks where it fell. With block drops off (the `doTileDrops` rule), it cuts and drops nothing.
 
 - **Blocks**: both modes break blocks through the base mod's own rules: the ability griefing option, protected areas, and the core, foliage and ore blocks only. A block it could not break still stops a Rodan blade. The ground the user stands on is never cut.
+- A sword in hand adds nothing to either mode.
 - An NPC uses Amane Dachi when two enemies or more stand within 7 blocks, Rodan otherwise.
 
 ## Rankyaku: Neji Hakujin { #rankyaku-neji-hakujin }
@@ -657,12 +664,13 @@ Press. Hybrid form. **Unlocked once the user has learnt Rankyaku**; shares the R
 
 - **The combo**: within **3 s** after a [Bigan](#bigan), a [Kama Kirin](#kama-kirin) or a [Kirin Hodai](#kirin-hodai) shot that landed. The bonus is spent by the Neji Hakujin.
 - The blade also lands on a body the neck strike has just hit, which would otherwise be shielded by its moment of hurt.
+- A kicked blade: a sword in hand adds nothing to it.
 
 ## Yontoryu: Gekirin { #gekirin }
 
 ![](../abilities/gekirin.png){ .ability-icon } *Active · Rankyaku*
 
-Four Sword Style "Gekirin": from the Pasta Machine, the stretched limbs slash together, two blades from the hands and two Rankyaku from the legs, a volley along the look. No sword is needed. It cuts no block.
+Four Sword Style "Gekirin": from the Pasta Machine, the stretched limbs slash together, two blades from the hands and two Rankyaku from the legs, a volley along the look. No sword is needed, and one in hand adds nothing. It cuts no block.
 
 Press. **Only in the [Pasta Machine](#pasta-machine)** (greyed outside it). **Unlocked once the user has learnt Rankyaku**; shares the Rankyaku cooldown.
 

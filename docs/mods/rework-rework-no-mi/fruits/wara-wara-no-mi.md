@@ -63,7 +63,7 @@ Press to ready the fist, then strike a body with an empty hand: the punch takes 
 
 </div>
 
-- **Refused**: the cooldown is only **3 s**. The user is told why: "This body's life is already held", "Your stock of lives is full", "Their Doriki is not under yours, and they are not weakened", or "Cannot be taken" (the user himself, a body with no stats, or a player struck by an NPC).
+- **Refused**: the cooldown is only **3 s**. The user is told why: "This body's life is already held", "Your stock of lives is full", "No room in your inventory for the doll", "Their Doriki is not under yours, and they are not weakened", or "Cannot be taken" (the user himself, a body with no stats, or a player struck by an NPC).
 - **A guard stops it**: a target that blocks, with a shield or with Haki, keeps its life (3 s cooldown).
 - **One doll per victim on the whole server**: a body whose life is already held by anyone cannot be taken again until it gets it back.
 - The victim is not told.
@@ -77,7 +77,8 @@ The doll is an item named after its victim ("Steve's Straw Doll"), dyed a random
 - **A life of the stock**: the dolls count in the main inventory (hotbar included) and the off hand, up to the stock (10, 12 awakened). Dolls elsewhere (a chest, the Ender Chest) are not lives.
 - **Spent by Life Minus**: each blow it pays takes its amount off the stored health. At 0, or when its victim dies, the doll comes out of the user, crumbles, and the victim gets his life back.
 - **Right-click your own doll** (a doll of yourself, held by you): your life comes back and the doll is gone.
-- **Fire does not burn it.** A doll that falls into the void gives the life back to its victim, and nothing else happens to him.
+- **Fire does not burn it.** A doll on the ground that falls into the void, is destroyed (by an explosion for example) or disappears after its time there (5 minutes) gives the life back to its victim, and nothing else happens to him.
+- **Gone with its body**: when a body that is not a player's dies or disappears for good, its doll crumbles as that body goes, in the inventory of whoever holds it.
 - **Worth nothing once its victim has his life back** another way (his death, a command): such a doll is removed by itself the next time the stock is counted.
 - An offline victim whose doll is used up gets his life back at his next login.
 - The base mod's straw dolls become this mod's, with the same victim, stored health, dye and name. Ope Ope no Mi's Mes treats this doll as the base mod's.
@@ -135,14 +136,14 @@ Every blow the user takes goes **whole** to one of his lives, drawn at random: t
 - **Skipped**: a victim offline, in an unloaded place, dead, invulnerable, in creative or spectator mode, or who blocks the blow, is passed over and loses nothing; the next life is tried. With no life able to take it, the blow stays the user's.
 - **Never sent**: the void and the kill command, and a blow that was itself sent by a straw doll (two Wara users holding each other's lives do not bounce a blow forever).
 - **Paused** like the base mod's passives: in water, and disabled by sea-stone.
-- **The gauge**: the lives held show as "held/most" beside the passive, red at 1 life or less. The tarot card drawn last shows under it.
+- **The gauge**: the lives held show as "held/most" beside the passive, red at 1 life or less. The picture of the tarot card drawn last shows above it.
 - A victim killed by a sent blow "took a blow meant for a straw man", says the death message.
 
 ## Warabide-to { #warabideto }
 
 ![](../abilities/warabideto.png){ .ability-icon } *Active · Line*
 
-Press: the straw of the blade unwinds into a whip that lashes along the user's look, at once (no wind-up), and strikes **every body on the line**. The first wall stops it. It works with the sword in hand or not.
+Press: the straw of the blade unwinds into a whip that lashes along the user's look, at once (no wind-up), and strikes **every body on the line**. The first wall stops it. It works with a sword in hand or not, and strikes as hard either way: the sword held adds nothing.
 
 | Stat | Value |
 |---|---|
@@ -216,13 +217,14 @@ Press: after a 1-second cast, straw wraps the user into a **giant scarecrow** wi
 - **The cooldown follows the time held**: 40 s for the whole form, less for a form ended early, never under a quarter (10 s). A cast cut short pays a share of it.
 - **Hardened claws**: with Armament Haki on, the claws turn black and his melee blows deal **+20 %**.
 - **Fire**: fire hurts him half again as much in this form, unless his whole body is hardened or The Sun shines (see [Fire](#fire)).
+- **Pressed again** in the first 0.5 s of the form, it does not end. Other techniques do not end it either: the [Straw Man Giant](#straw-man-giant) can stand at the same time.
 - [Straw Spikes](#straw-spikes) work only in this form, and [Straw Bind](#straw-bind) is stronger in it.
 
 ## Straw Man Giant { #straw-man-giant }
 
 ![](../abilities/straw-man-giant.png){ .ability-icon } *Active · Summon*
 
-Press: a big straw man comes out of the user's sword (the sword need not be out), **floats** and fights for him. While it stands it is **one of his lives**. A [tarot card](#straw-man-card) is drawn as it comes out. Press again to send it back: it falls into straw.
+Press: a big straw man comes out of the user's sword (the sword need not be out), **floats** and fights for him. While it stands it is **one of his lives**. A [tarot card](#straw-man-card) is drawn as it comes out. Press again, from 0.5 s on, to send it back: it falls into straw.
 
 | Stat | Value |
 |---|---|
@@ -250,12 +252,13 @@ Press: a big straw man comes out of the user's sword (the sword need not be out)
 
 - **Its blows** take 4.8 health each (the tooltip writes them 12, on the base mod's scale). They are its own attacks: AkumaLib's awakened x1.5 does not apply to them. The Chariot and Judgement, dealt as the technique's own hits, get it.
 - **Its health** follows the user's Doriki on a square-root curve: 60 at none, 180 at 10,000 Doriki (half again as much awakened). The tooltip shows the figure for the user's Doriki now. It is set when the giant comes out.
-- **Its body** is 5 blocks tall at a man's size and takes the user's size. It floats 0.6 block over the ground and flies up to 5 blocks above the ground under it (both grow with its size). It resists knockback (0.6) and takes no fall damage.
-- **How it fights**: it attacks whoever hurts its master or whom its master strikes, and follows him when it is more than 8 blocks away with nothing to fight. It obeys the base mod's **Command** orders. Its master's own blows do not hurt it.
+- **Its body** is 5 blocks tall at a man's size and takes the user's own size, not the one [Goma no So](#goma-no-so) gives: called in the form, it is as tall as out of it. It floats 0.6 block over the ground and flies up to 5 blocks above the ground under it (both grow with its size). It resists knockback (0.6) and takes no fall damage.
+- **How it fights**: it attacks whoever hurts its master or whom its master strikes, and follows him when it is more than 8 blocks away with nothing to fight. It gives up a target more than 64 blocks away. It obeys the base mod's **Command** orders. Its master's own blows do not hurt it.
+- **Left behind**: more than 32 blocks from its master with nothing to fight, or more than 64 in a fight, it comes out of the straw again at his side. Not while The Hermit freezes it, nor under a Stay or Guard order.
 - **A life**: Life Minus may send one of the user's blows to it; it takes it on its own health.
 - **It burns**: fire hurts it half again as much, unless The Sun shines.
 - **The cooldown follows the time it stood**: 90 s for its whole time, less for a giant sent back early, never under a quarter (22.5 s). **Killed**, or crumbled by The Tower: the whole 90 s.
-- It leaves when its master leaves or dies, gives no loot, and does not survive a world reload (it falls apart).
+- It leaves when its master leaves, dies or changes world, gives no loot, and does not survive a world reload (it falls apart).
 - The first card drawn as it comes out is never The Tower.
 
 ## Straw Man Card { #straw-man-card }
@@ -268,7 +271,7 @@ Press while the user's Straw Man Giant stands: draws a **tarot card** on it, one
 |---|---|
 | Cooldown | 10 s |
 
-The card floats above the giant for 2 s and stays under Life Minus's gauge until the next draw. Three cards are against the user (IX, XII and XVIII). Every reach below grows with the user's size.
+The card floats above the giant for 2 s and its picture stays above Life Minus's gauge until the next draw. Three cards are against the user (IX, XII and XVIII). Every reach below grows with the user's size.
 
 | Card | Effect |
 |---|---|
@@ -295,6 +298,7 @@ The card floats above the giant for 2 s and stays under Life Minus's gauge until
 | **XX - Judgement** | Every body of the user's lives within 16 blocks of him that he may fight takes 4 (awakened: 4 (+2)). |
 | **XXI - The World** | The cooldowns left on the user's other equipped techniques are halved. |
 
+- What the cards gave the user ends with his death.
 - A Straw Man Giant called out by an NPC draws a card every 30 s while it fights.
 - A Wara Wara user who ate the fruit before this ability existed gets it within seconds.
 
@@ -374,16 +378,17 @@ Press, **in Goma no So** only: the user's straw bristles into spikes all round h
 
 ![](../abilities/life-harvest.png){ .ability-icon } *Active · Awakening*
 
-Awakened. Press: after a 2-second cast, straw bursts from the ground all round the user. **Every body Straw Man could take becomes a doll at once**, within his stock; the others are bound for 2 seconds. All take damage.
+Awakened. Press: after a 2-second cast, straw bursts from the ground all round the user and runs outward, to its edge in 2 seconds. **Every body it reaches that Straw Man could take becomes a doll at once**, within his stock; the others are bound for 2 seconds. All take damage, once each.
 
 | Stat | Value |
 |---|---|
 | Cooldown | 90 s |
 | Charge | 2 s |
 | Damage | 4 (an awakening technique: no x1.5) |
-| Range | 12 blocks (area) |
+| Range | 24 blocks (area, 48 at most for a big user) |
 
-- **A doll**: a body that meets Straw Man's conditions (Doriki under the user's, under 30 % of its health, or a crew mate), while the stock has room.
+- **The straw** runs along the ground from where the user stood: up steps of 3 blocks and down drops of 8 at most, and no more than 12 blocks above or below him in all. It does not reach a body flying over it, nor one in a cave under it. It stops where it is if the user dies or leaves.
+- **A doll**: a body that meets Straw Man's conditions (Doriki under the user's, under 30 % of its health, or a crew mate), while the stock and the inventory have room.
 - **Bound**: every other body hit is bound 2 s, as by Straw Bind; fire frees them unless his Armament Haki is on.
 - A cast cut short pays a share of the cooldown.
 - Needs the awakened fruit. Played again by the giant through The Magician, the lives it takes go to the giant's master.
@@ -415,8 +420,10 @@ Captains, notorious NPCs and other fruit users of the base mod can draw the Wara
 
 - **Their lives** are the dolls they took (never from a player) and **their men present**: the allied base mod NPCs around them within 32 blocks, up to the stock. Life Minus sends their blows to those.
 - They call out the Straw Man Giant against a target they see, draw a card every 30 s while it fights, and send it back once the fight has been over for 5 s.
-- At an NPC's death, every life it took goes back.
-- Life Harvest only with an awakened fruit.
+- When an NPC dies or disappears for good, every life it took goes back.
+- Their [Goma no So](#goma-no-so) always stands its whole time (30 s, 45 s awakened).
+- An NPC that takes out the Warabide Sword puts its own weapon away, and takes it back after.
+- Life Harvest only with an awakened fruit and a target within 12 blocks.
 
 ## From the original fruit { #conversion }
 

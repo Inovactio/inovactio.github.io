@@ -49,6 +49,8 @@ The **Fishman Karate Master** is a fishman in a white gi, open on the chest, wit
 
 **Where.** He comes to the player: every 30 seconds, a player standing in a **beach** biome or inside a village of [Cruise Cruise no Mi](../cruise/villages.md) has a 1 in 5 chance that a master walks up, placed on dry ground 12 to 24 blocks away, unless one is already within 96 blocks. He stays while a player is near (the base mod's rule for its trainers, about 200 blocks), so a trial is not lost by walking off a little, and goes once everyone is far away.
 
+**By an egg** (*since 1.1.1*). In creative mode, the **Fishman Karate Master Spawn Egg** sets one down, from the Race Race no Mi tab or the game's Spawn Eggs tab. A master set down by an egg, by hand or from a dispenser, stays for good.
+
 **In a fight.** He is a civilian and does not attack first. Struck, he fights back, and with the art: the base mod's ten Fish-Man Karate techniques and the mod's six, the reserved ones included (a master is born to it).
 
 | Stat | Value |

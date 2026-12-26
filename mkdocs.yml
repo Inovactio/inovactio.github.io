@@ -344,6 +344,7 @@ nav:
               - "Hebi Hebi no Mi, Model: King Cobra": mods/missing-missing-no-mi/fruits/hebi-hebi-no-mi-model-king-cobra.md
               - "Hebi Hebi no Mi, Model: Yamata no Orochi": mods/missing-missing-no-mi/fruits/hebi-hebi-no-mi-model-yamata-no-orochi.md
               - "Hito Hito no Mi, Model: Onyudo": mods/missing-missing-no-mi/fruits/hito-hito-no-mi-model-onyudo.md
+              - "Ino Ino no Mi, Model: Fengxi": mods/missing-missing-no-mi/fruits/ino-ino-no-mi-model-fengxi.md
               - "Inu Inu no Mi, Model: Bake-danuki": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-bakedanuki.md
               - "Inu Inu no Mi, Model: Cerberus": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-cerberus.md
               - "Inu Inu no Mi, Model: Chihuahua": mods/missing-missing-no-mi/fruits/inu-inu-no-mi-model-chihuahua.md
@@ -359,6 +360,7 @@ nav:
               - "Kumo Kumo no Mi, Model: Rosamygale Grauvogeli": mods/missing-missing-no-mi/fruits/kumo-kumo-no-mi-model-rosamygale-grauvogeli.md
               - "Mushi Mushi no Mi, Model: Caterpillar": mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-caterpillar.md
               - "Mushi Mushi no Mi, Model: Kabutomushi": mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-kabutomushi.md
+              - "Mushi Mushi no Mi, Model: Sandworm": mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-sandworm.md
               - "Mushi Mushi no Mi, Model: Suzumebachi": mods/missing-missing-no-mi/fruits/mushi-mushi-no-mi-model-suzumebachi.md
               - "Neko Neko no Mi, Model: Cheetah": mods/missing-missing-no-mi/fruits/neko-neko-no-mi-model-cheetah.md
               - "Neko Neko no Mi, Model: Saber Tiger": mods/missing-missing-no-mi/fruits/neko-neko-no-mi-model-saber-tiger.md
@@ -374,13 +376,16 @@ nav:
               - "Tori Tori no Mi, Model: Albatross": mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-albatross.md
               - "Tori Tori no Mi, Model: Eagle": mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-eagle.md
               - "Tori Tori no Mi, Model: Falcon": mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-falcon.md
+              - "Tori Tori no Mi, Model: Itsumade": mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-itsumade.md
               - "Tori Tori no Mi, Model: Nue": mods/missing-missing-no-mi/fruits/tori-tori-no-mi-model-nue.md
               - "Uma Uma no Mi": mods/missing-missing-no-mi/fruits/uma-uma-no-mi.md
+              - "Uma Uma no Mi, Model: Bakotsu": mods/missing-missing-no-mi/fruits/uma-uma-no-mi-model-bakotsu.md
               - "Uma Uma no Mi, Model: Pegasus": mods/missing-missing-no-mi/fruits/uma-uma-no-mi-model-pegasus.md
               - "Uma Uma no Mi, Model: Zebra": mods/missing-missing-no-mi/fruits/uma-uma-no-mi-model-zebra.md
               - "Uo Uo no Mi, Model: Seiryu": mods/missing-missing-no-mi/fruits/uo-uo-no-mi-model-seiryu.md
               - "Ushi Ushi no Mi, Model: Alpaca": mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-alpaca.md
               - "Ushi Ushi no Mi, Model: Bull": mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-bull.md
+              - "Ushi Ushi no Mi, Model: Gyuki": mods/missing-missing-no-mi/fruits/ushi-ushi-no-mi-model-gyuki.md
               - "Yutai Yutai no Mi, Model: Koala": mods/missing-missing-no-mi/fruits/yutai-yutai-no-mi-model-koala.md
       - Failed SMILEs: mods/missing-missing-no-mi/failed-smiles.md
       - All abilities: mods/missing-missing-no-mi/all-abilities.md
@@ -391,14 +396,24 @@ nav:
       - mods/rework-rework-no-mi/index.md
       - Fruits:
           - Paramecia:
+              - "Awa Awa no Mi": mods/rework-rework-no-mi/fruits/awa-awa-no-mi.md
               - "Bane Bane no Mi": mods/rework-rework-no-mi/fruits/bane-bane-no-mi.md
               - "Bari Bari no Mi": mods/rework-rework-no-mi/fruits/bari-bari-no-mi.md
+              - "Noro Noro no Mi": mods/rework-rework-no-mi/fruits/noro-noro-no-mi.md
+              - "Ope Ope no Mi": mods/rework-rework-no-mi/fruits/ope-ope-no-mi.md
+              - "Supa Supa no Mi": mods/rework-rework-no-mi/fruits/supa-supa-no-mi.md
               - "Wara Wara no Mi": mods/rework-rework-no-mi/fruits/wara-wara-no-mi.md
           - Logia:
               - "Mera Mera no Mi": mods/rework-rework-no-mi/fruits/mera-mera-no-mi.md
+              - "Moku Moku no Mi": mods/rework-rework-no-mi/fruits/moku-moku-no-mi.md
+              - "Yami Yami no Mi": mods/rework-rework-no-mi/fruits/yami-yami-no-mi.md
           - Zoan:
+              - "Hito Hito no Mi": mods/rework-rework-no-mi/fruits/hito-hito-no-mi.md
+              - "Mogu Mogu no Mi": mods/rework-rework-no-mi/fruits/mogu-mogu-no-mi.md
               - "Neko Neko no Mi, Model: Leopard": mods/rework-rework-no-mi/fruits/neko-neko-no-mi-model-leopard.md
+              - "Ryu Ryu no Mi, Model: Allosaurus": mods/rework-rework-no-mi/fruits/ryu-ryu-no-mi-model-allosaurus.md
               - "Ushi Ushi no Mi, Model: Giraffe": mods/rework-rework-no-mi/fruits/ushi-ushi-no-mi-model-giraffe.md
+      - Status effects: mods/rework-rework-no-mi/effects.md
       - Changelog: mods/rework-rework-no-mi/changelog.md
   - Race Race no Mi:
       - mods/race-race-no-mi/index.md

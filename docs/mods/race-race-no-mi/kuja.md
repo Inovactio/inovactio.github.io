@@ -212,6 +212,7 @@ The snake stiffens into a bow in the user's main hand, in its own colours, for a
 - **In the hand only**: whatever the main hand held goes to a free slot of the inventory (refused with "No free slot for what the hand holds" when there is none). Moved to another slot, dropped, lost at a death or left in a chest, the bow is gone and the technique ends. A copy taken from the creative tab draws for no one and goes too.
 - **With Serpent Call's serpent out**, the serpent comes home to become the bow (Serpent Call goes to its 10 s cooldown).
 - The bow does not grow with the size (`akumalib:size_exempt`): it is a held weapon.
+- **Sniper abilities** (*since 1.1.1*): the base mod's Sniper techniques are fired from the Snake Bow as from any bow.
 - NPCs do not use it: the base mod's NPCs cannot draw a bow.
 
 ### Kuja Volley { #kuja-volley }

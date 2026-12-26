@@ -71,12 +71,13 @@ The bounce chain, shown as a gauge beside the ability bar: the chain over its ca
 - **Armament Haki** hardening on: +15 % kept at each bounce (a perfect bounce then speeds the user up), and a Spring Hopper flight or a Spring Snipe dash breaks the fragile blocks it hits (glass and panes, planks, logs, leaves, wooden doors, fences, slabs, stairs and trapdoors), in a 3 x 3 x 3 block round the contact. Protected areas and claims are respected.
 - A run between walls keeps its speed from wall to wall (only each bounce's 85 % is lost): about seven walls from a fast launch before it is too slow to bounce, more with perfect bounces or Haki.
 - **No fall damage** on the springs.
+- **Leggings and boots** are not drawn while the legs are springs; they still protect.
 - The springs go off **1.5 s** after the last bounce, once the user is down, and the chain falls back to 0 with them.
 
 **The chain** (0 to 10, 15 awakened) adds 1:
 
 - at each bounce on a floor, a wall or a ceiling;
-- at each technique of the fruit used (every technique starts with a bounce);
+- at each technique of the fruit used (every technique starts with a bounce), but not at a [Spring Launcher](#spring-launcher) or a [Spring Death Hammer](#spring-death-hammer) that finds nobody;
 - for the first enemy a [Spring Hopper](#spring-hopper) launch goes through.
 
 Its tiers are never spent, only lost when the springs go off, or emptied by Spring Pinball. The damage and reach bonuses apply to the blows of Spring Hopper, Snipe, Somersault, Gatling, Death Knock, Catch, Launcher and Death Hammer (Pinball counts the chain its own way). From chain 6 those blows also throw their target back.
@@ -90,7 +91,7 @@ Its tiers are never spent, only lost when the springs go off, or emptied by Spri
 - **Awakened, bounce on the air**: the jump key pressed in the air during a chain bounces the user up off nothing (at least as fast as a 4-block bounce), once until the next contact, and adds 1 to the chain. It needs at least 3 blocks of air under the user.
 - **Kenbunshoku Haki** aura mastered: in the air during a chain, the player sees dotted sparks along the arc they are flying, ending where they will hit a block.
 
-**Spring Stomp** (no slot): at chain 3 or more, a bounce on the floor sends a shock round the user, at most once every 2 s. Its strength grows with the speed the user came down at:
+**Spring Stomp** (no slot): at chain 3 or more, a bounce on the floor sends a shock round the spot where the user hit it, at most once every 2 s. Its strength grows with the speed the user came down at:
 
 <div class="awk-n" markdown>
 
@@ -177,7 +178,7 @@ The user presses their spring legs, then throws themselves in a straight line, f
 </div>
 
 - **The cast**: 0.5 s, the legs pressed; the user is not frozen in the air. Waiting for a bounce during a chain, it leaves from the bounce **with no cast**.
-- **The dash**: 2 blocks a tick along the look, for 16 blocks (32 awakened), +50 % at chain 9.
+- **The dash**: 2 blocks a tick along the look, for 16 blocks (32 awakened), +50 % at chain 9. Left from the ground and aimed a little down, it slides along the floor.
 - **The blow**: the first enemy in the way takes 20 damage times the chain's tier (28 at chain 9), and is thrown along the dash. The user stops and springs back a little.
 - **From a bounce**: left from a bounce, the dash's damage and length are multiplied by 1 to 1.25, by the speed of that bounce.
 - **A wall** ends the dash: the springs throw the user back off it (+1 on the chain).
@@ -291,7 +292,7 @@ The arm takes hold of the block the user looks at and pulls them to it.
 
 | Stat | Value |
 |---|---|
-| Cooldown | 12 s |
+| Cooldown | 12 s (0.5 s with no block in reach) |
 | Range | 20 blocks (line) |
 
 </div>
@@ -300,13 +301,14 @@ The arm takes hold of the block the user looks at and pulls them to it.
 
 | Stat | Value |
 |---|---|
-| Cooldown | 12 s |
+| Cooldown | 12 s (0.5 s with no block in reach) |
 | Range | <span class="awk-v">28</span> blocks (line) |
 
 </div>
 
 - The pull: 1.2 blocks a tick, slowing at the end, for as long as the way needs (1 s at least). The user stops just short of the block, without bouncing off it, and takes no fall damage on the way.
-- No block within reach: "Nothing to take hold of", nothing happens and no cooldown starts.
+- **Pressed again**, from 0.5 s on, the user lets go of the block and flies on, at the full cooldown.
+- No block within reach: "Nothing to take hold of", nothing happens and the cooldown is only 0.5 s.
 - The reach grows with the user's size.
 
 ## Spring Somersault { #spring-somersault }
@@ -375,6 +377,7 @@ For 2 seconds the user's spring arms hammer the enemy they look at from afar, ag
 - The blows are spread evenly over the 2 seconds; each strikes the enemy in sight at that moment, so the user can turn to another target. Every blow lands (the target's short immunity after a hit does not stop them).
 - Each blow deals 1.2 times the chain's tier (14.4 for the 12 blows before the tier; awakened, 18 blows of 1.2 (+0.6), 21.6 (+10.8) in all), with reach +50 % at chain 9.
 - Each blow **holds the target in place**, unless the chain is at 6 or more: then each blow throws it back.
+- **Pressed again**, from 0.5 s on, the arms come back at once, at the full cooldown.
 
 ## Spring Pinball { #spring-pinball }
 
@@ -386,7 +389,7 @@ The finisher: the user bounces round an enemy, then throws themselves into it wi
 
 | Stat | Value |
 |---|---|
-| Cooldown | 16 s |
+| Cooldown | 16 s (0.5 s with no enemy in reach) |
 | Damage per bounce of the chain | 2.4 |
 | Range | 8 blocks (area) |
 | Needs | a bounce chain of 5 |
@@ -397,21 +400,21 @@ The finisher: the user bounces round an enemy, then throws themselves into it wi
 
 | Stat | Value |
 |---|---|
-| Cooldown | 16 s |
+| Cooldown | 16 s (0.5 s with no enemy in reach) |
 | Damage per bounce of the chain | <span class="awk-v">2.4 (+1.2)</span> |
-| Range | <span class="awk-v">12</span> blocks (area) |
+| Range | 8 blocks (area) |
 | Needs | a bounce chain of 5 |
-| Targets | <span class="awk-v">ricochets between three enemies</span> |
+| Targets | <span class="awk-v">ricochets between three enemies, up to 12 blocks away</span> |
 
 </div>
 
-- **Needs a chain of 5**: under it the slot is grey and the press says "Needs a bounce chain of 5". With no enemy in reach it says "No enemy in reach".
+- **Needs a chain of 5**: under it the slot is grey and the press says "Needs a bounce chain of 5". With no enemy in reach it says "No enemy in reach" and the cooldown is only 0.5 s; the chain is kept.
 - **The target**: the enemy the user looks at within 8 blocks, or else the nearest one they can see.
 - **The run**: the user hops three times round the target, a third of a turn each, every 0.2 s (only to spots the target can see, never behind a wall), then throws themselves into it.
-- **The blow**: 2.4 damage for each bounce of the chain (the tooltip writes it 6, on the base mod's scale), counted as the user presses (the press itself adds 1). Chain 5 gives 14.4, a full chain of 10 gives 24, a full awakened chain of 15 gives 36 (+18). The chain's damage tiers do not add to it. The target is knocked back.
+- **The blow**: 2.4 damage for each bounce of the chain, counted as the user presses (the press itself adds 1). Chain 5 gives 14.4, a full chain of 10 gives 24, a full awakened chain of 15 gives 36 (+18). The chain's damage tiers do not add to it. The target is knocked back.
 - **Splash**: the other enemies within 3 blocks of the target take half the blow.
 - **Awakened**: the user ricochets between up to three enemies (the first, then up to two more within 12 blocks, the nearest to the first), three hops round each, and each one takes the whole blow (no splash then).
-- A target that went more than 2 blocks out of the range, or behind a block, is missed.
+- A target more than 10 blocks away (14 awakened) or behind a block at the blow is missed.
 - At the end the chain is **emptied** (the springs stay on: the next bounce starts again at 1).
 - During a chain, in the air, it waits for the next bounce and leaves from it.
 
@@ -440,9 +443,10 @@ The user coils into a spring: the projectiles that reach them spring back at who
 
 </div>
 
-- Every projectile that comes within 1.5 blocks of the user's body (grown with their size), or strikes them, is sent back towards its thrower at the speed it came, and belongs to the user from then on. With no thrower to aim at, it goes straight back.
+- Every projectile but the user's own and their allies' that comes within 1.5 blocks of the user's body (grown with their size), or strikes them, is sent back towards its thrower at the speed it came, and belongs to the user from then on. With no thrower to aim at, it goes straight back.
 - Arrows, tridents and other ordinary projectiles. The projectiles of Devil Fruit and other techniques are thrown back only once awakened.
 - Each projectile is thrown back once per guard.
+- **Pressed again**, from 0.5 s on, the user uncoils, at the full cooldown.
 
 ## Spring Launcher { #spring-launcher }
 
@@ -454,7 +458,7 @@ A spring uppercut that throws the enemy high in the air; the user springs up aft
 
 | Stat | Value |
 |---|---|
-| Cooldown | 8 s |
+| Cooldown | 8 s (0.5 s when it finds nobody) |
 | Damage | 6 |
 | Reach | 3 blocks |
 | Thrown up | about 5 blocks |
@@ -465,7 +469,7 @@ A spring uppercut that throws the enemy high in the air; the user springs up aft
 
 | Stat | Value |
 |---|---|
-| Cooldown | 8 s |
+| Cooldown | 8 s (0.5 s when it finds nobody) |
 | Damage | <span class="awk-v">6 (+3)</span> |
 | Reach | 3 blocks |
 | Thrown up | <span class="awk-v">about 8 blocks</span> |
@@ -474,7 +478,7 @@ A spring uppercut that throws the enemy high in the air; the user springs up aft
 </div>
 
 - It strikes the nearest enemy in front of the user within 3 blocks (+50 % at chain 9), two awakened, for 6 times the chain's tier, and throws it straight up.
-- When it hit, the user springs up after it, a little short of it.
+- When it hits, the user springs up after it, a little short of it. When it finds nobody, the user stays where they are, the cooldown is only 0.5 s and the chain does not climb.
 
 ## Spring Death Hammer { #spring-death-hammer }
 
@@ -486,7 +490,7 @@ The user hardens and compresses their spring arm, then brings it down like a ham
 
 | Stat | Value |
 |---|---|
-| Cooldown | 14 s |
+| Cooldown | 14 s (0.5 s when it finds nobody) |
 | Charge | 0.75 s |
 | Damage | 18 |
 | Reach | 3 blocks (line) |
@@ -498,7 +502,7 @@ The user hardens and compresses their spring arm, then brings it down like a ham
 
 | Stat | Value |
 |---|---|
-| Cooldown | 14 s |
+| Cooldown | 14 s (0.5 s when it finds nobody) |
 | Charge | 0.75 s |
 | Damage | <span class="awk-v">18 (+9)</span> |
 | Reach | <span class="awk-v">5</span> blocks (line) |
@@ -510,7 +514,8 @@ The user hardens and compresses their spring arm, then brings it down like a ham
 - After the 0.75 s cast, the enemy in sight within 3 blocks (5 awakened, +50 % at chain 9) takes 18 times the chain's tier.
 - The blow is always **hardened**, Armament Haki on or not: it pierces 25 % of the target's protection, reaches a Logia, and knocks the target back.
 - It **breaks the target's guard** (locked for 1 s) and **paralyses** it for 1 s.
-- It costs **60 of the Haki gauge**, paid at the blow; it cannot be used without 60 to spend. A cast cut short costs nothing.
+- It costs **60 of the Haki gauge**, paid when the blow finds an enemy; it cannot be used without 60 to spend. A cast cut short costs nothing.
+- **On nobody**: no Haki spent, only 0.5 s of cooldown, and the chain does not climb.
 - **Awakened**: a shock 2 blocks behind the target strikes the other enemies there (2 blocks round) for half the blow.
 
 <div class="awk-only" markdown>
@@ -525,14 +530,14 @@ Awakened. The ground around the user turns to springs: everyone on it bounces, t
 |---|---|
 | Cooldown | 60 s |
 | Duration | 20 s, or until pressed again |
-| Radius (blocks) | 14 |
+| Radius (blocks) | 24 (48 at most for a big user) |
 | Bounce height (blocks) | 3.5 |
 
-- **The field**: a round of 14 blocks round where the user stood (grown with their size), from a third of the radius under that point to half the radius over it. Springs show on the tops of the blocks there, spreading from the middle to the edge in 1 s. The world's blocks are never changed.
+- **The field**: a round of 24 blocks round where the user stood (grown with their size, 48 at most), from a third of the radius under that point to half the radius over it. Springs show on the tops of the blocks there, spreading from the middle to the edge in 1 s. The world's blocks are never changed.
 - **Everyone on it bounces**: a body standing on the field's ground is thrown up about 3.5 blocks, again and again, and keeps the speed of its bounces. The user bounces on their own springs, so every bounce there adds to their chain; anyone else gets the field's own springs, which go off once they leave the field.
 - **Shift held**: one lands and stays down. Riders, spectators and flying players are left alone.
 - **No fall damage** inside the field, Shift held or not.
-- **Pressed again**, the field ends at once: its springs vanish and everyone on it lands. Ended early or after its 20 s, it costs the full 60 s cooldown, from when it ends. It is never saved with the world.
+- **Pressed again**, from 0.5 s on, the field ends at once: its springs vanish and everyone on it lands. It also ends when the user dies, leaves the game, changes world or loses the fruit. Ended early or after its 20 s, it costs the full 60 s cooldown, from when it ends. It is never saved with the world.
 - It unlocks once the fruit is awakened.
 
 </div>
@@ -543,6 +548,6 @@ A Bane Bane NPC in a fight runs in three phases, then starts again:
 
 1. **Bounces**, 6 to 8 s: it bounces everywhere round its target (floors, walls, ceilings, 2.5 to 6 blocks from it), its chain climbing, and uses its leg techniques: Spring Hopper, Snipe, Step, Somersault, Pinball, and an awakened one its Spring Field. After its Spring Pinball, once 3 s of bounces went by, the bounces end early.
 2. **Winded**, 1 s at least: no new launch, it lands at the next floor, puffing and panting, so the pause is seen coming.
-3. **Pause**, 3 s: down, crouched, springs off and still. It has no knockback resistance and cannot use Tekkai, Soru or Future Sight. It uses its arm techniques: Spring Death Knock, Gatling, Catch and its grapple, Coil Guard, Launcher and Death Hammer, stunning at most once a pause.
+3. **Pause**, 3 s: down, crouched, springs off (a fall does not bring them back) and still. It has no knockback resistance and cannot use Tekkai, Soru or Future Sight. It uses its arm techniques: Spring Death Knock, Gatling, Catch and its grapple, Coil Guard, Launcher and Death Hammer, stunning at most once a pause.
 
-The phases run on the clock: no hit, stun or trap lengthens a pause or brings one. Out of a fight, all of this is off and every technique is allowed. An NPC uses Spring Death Hammer only if it has Armament hardening, and Spring Field only with an awakened fruit. Players are never touched by these rules.
+The phases run on the clock: no hit, stun or trap lengthens a pause or brings one. Out of a fight, all of this is off and every technique is allowed. An NPC uses Spring Death Hammer only if it has Armament hardening, and Spring Field only with an awakened fruit and its target within 14 blocks. After a Spring Launcher or a Spring Death Hammer on nobody, an NPC waits the whole cooldown. Players are never touched by these rules.

@@ -36,6 +36,7 @@ Found in the base mod's **golden Devil Fruit box**, in place of the original. Ea
 
 - **Enkai's boost**: a fire technique started while an [Enkai](#enkai) ring stands takes the ring in: **+25 % damage**, and its shot, blast, wall or pillar **x1.5 in size**. Every technique below takes it except Enkai itself and the Fire Body. Awakened, the user's own burning land gives the same boost without spending anything (never added to a real Enkai).
 - **Rain**: a blow of the kit on a body in the rain or in water deals **20 % less**. A body soaked through loses as much by AkumaLib's own rule; the two never add up.
+- **Set on fire**: every blow of the kit that hurts leaves its target on fire for **3 s**. Another blow starts the 3 s over, it never adds up. Water and rain put it out, and it does not take on a body in water or in the rain, nor on one with Fire Resistance or immune to fire. While a lance of [Shiranui](#shinka-shiranui) burns in a body, or the land of [Shodo](#dai-enkai-shodo) under it, that burn takes its place.
 - **Shots hit each body once**: a shot that goes through bodies hits each of them one time, and a shot that blows up does so once, where it stops.
 - **Fire in the world**: the kit leaves its own flames, which do not spread, go out by themselves and never burn the user. Only **Hiken** and **Dai Enkai: Entei** light real fire, and only over blocks that burn. Hiken, Entei and Hiyaku's landing **melt ice and snow** (packed and blue ice too) and free a frozen body, as do Hotarubi's burst. Every block follows the base mod's griefing rule and the protected areas.
 - **A cast cut short** costs a share of the cooldown; a technique that finds nothing to do (Hotarubi with no one in sight) costs only a short cooldown.
@@ -190,13 +191,14 @@ With no one in sight within its range, nothing happens and only a short cooldown
 </div>
 
 - Awakened, one target takes all 30 fireflies (24, +12); three targets take 10 each (8, +4 each).
+- The fireflies keep circling whatever the user does meanwhile: another technique does not end them.
 - An NPC's fireflies burst by themselves after 1.5 s.
 
 ## Shinka: Shiranui { #shinka-shiranui }
 
 ![](../abilities/shinka-shiranui.png){ .ability-icon } *Active · Shots*
 
-Lances of fire, one from each hand. Press: the lances fly and stay planted in what they strike. A body with a lance in it burns every second, and neither water nor rolling puts that fire out; it goes out only when its time is up, or when the user dies or leaves the world. A lance that strikes the ground burns on there as the kit's flames.
+Lances of fire, one from each hand. Press: the lances fly and stay planted in what they strike. A body with a lance in it burns every second, and neither water nor rolling puts that fire out; it goes out only when its time is up, or when the user dies, leaves the world or loses the fruit. A lance that strikes the ground burns on there as the kit's flames.
 
 <div class="awk-n" markdown>
 
@@ -345,7 +347,7 @@ A wall of fire before the user, which turns with him. Press: the wall rises 2 bl
 |---|---|
 | Cooldown | 6 s, up to 10 s after a wall held its whole 5 s |
 | Cast | 0.15 s |
-| Damage | 2.4, and a push away |
+| Damage | 2.4 every 0.5 s, and a push away |
 | Wall | 5 blocks wide, 3 high |
 | Lasts | up to 5 s |
 | Techniques' shots | burnt away |
@@ -358,13 +360,14 @@ A wall of fire before the user, which turns with him. Press: the wall rises 2 bl
 |---|---|
 | Cooldown | 6 s, up to 10 s after a wall held its whole 5 s |
 | Cast | 0.15 s |
-| Damage | <span class="awk-v">2.4 (+1.2)</span>, and a push away |
+| Damage | <span class="awk-v">2.4 (+1.2)</span> every 0.5 s, and a push away |
 | Wall | <span class="awk-v">8 blocks wide, 4 high</span> |
 | Lasts | up to 5 s |
 | Techniques' shots | <span class="awk-v">sent back too</span> |
 
 </div>
 
+- A body that stays against it is burnt and thrown back **every 0.5 s**, even while still flinching from another blow: nobody walks through.
 - NPCs raise it against incoming shots.
 
 ## Enjomo { #enjomo }
@@ -448,11 +451,12 @@ Every flame of the user gathered into a sun over his head. Press to start gather
 </div>
 
 - An Enkai taken in makes the sun, its blast and its damage bigger: with an Enkai, a full sun deals 60 (90 awakened).
+- **Under a low ceiling** the sun held over the head is smaller, but it leaves at its whole size, with all its damage.
 - An NPC throws its sun only when it is full, from 12 blocks away or more.
 
 ### Onibi
 
-![](../abilities/dai-enkai-onibi.png){ .ability-icon } A whirl of fire round the user, on the ground or in the air. The user hangs in his whirl; the enemies within it are drawn round and held in it for 5 s, burning each second. Then dragons of fire fall on them from above, each dragon on a held enemy in turn (with no one held, on the enemy the user looks at).
+![](../abilities/dai-enkai-onibi.png){ .ability-icon } A whirl of fire round the user, on the ground or in the air. The user hangs in his whirl; the enemies within it are drawn round and held in it for 5 s, burning each second. Then dragons of fire fall on them from above, each dragon on a held enemy in turn (with no one held, on the enemy the user looks at). Press again, from 0.5 s on, and the dragons fall at once.
 
 <div class="awk-n" markdown>
 
@@ -479,6 +483,11 @@ Every flame of the user gathered into a sun over his head. Press to start gather
 | Dragon damage | <span class="awk-v">10 (+5)</span> each |
 
 </div>
+
+- One enemy alone takes all of it: the whole whirl and the three dragons, **40** (awakened, with five dragons, 60 (+30)). When the dragons are called early, the burns the whirl had left are not dealt.
+- Another technique ends the whirl, and the dragons fall. None falls when the power is taken from the user: water, sea-prism stone, a net, the fruit lost, death.
+- Under a roof the dragons start in the room there is.
+- An NPC's whirl always lasts its whole 5 s.
 
 ## Heat Dash { #heat-dash }
 
@@ -597,9 +606,9 @@ Awakened. The scorched land (an awakening invented for the fruit: the manga show
 
 **Tier 2**, 3 seconds later: ash on top, the trees burnt down to charred trunks (their leaves gone), and the biome turns to the scorched land. The burning air halves the healing of every enemy on it.
 
-**Tier 3**, 5 seconds after tier 2: embers among the ash, and small flames here and there (they spare the user and go out with the land). Every 5 seconds a column of fire rises under up to 3 enemies on it: 5 health points, and they are lifted straight up for a second.
+**Tier 3**, 5 seconds after tier 2: embers among the ash, and small flames here and there (they spare the user and go out with the land). Every 5 seconds a column of fire rises under up to 3 enemies on it: 5 health points, and they are lifted straight up for a second. The ground is marked under each of them **0.75 s** before; the mark follows them, and one who leaves the burning ground in time is spared.
 
-**At its end** the land flares up: 10 health points to every enemy on it.
+**At its end** the land flares up: 10 health points to every enemy on it. It warns **0.75 s** before. Pressed again, the land holds its breath for those 0.75 s, burning nobody, then flares. Ended by sea-prism stone, a net or the loss of the fruit, it does not flare.
 
 | Stat | Value |
 |---|---|
@@ -610,12 +619,12 @@ Awakened. The scorched land (an awakening invented for the fruit: the manga show
 | Damage | 1 to 10 |
 | Burn (tier 1) | 1 a second |
 | Burning air (tier 2) | enemies heal half as much |
-| Column of fire (tier 3) | 5 to up to 3 enemies every 5 s, lifted 1 s |
-| Flare at the end | 10 to every enemy on the land |
+| Column of fire (tier 3) | 5 to up to 3 enemies every 5 s, marked 0.75 s before, lifted 1 s |
+| Flare at the end | 10 to every enemy on the land, 0.75 s after its warning |
 
 - **The damage is the awakening's own**: the awakened x1.5 does not apply to it.
 - **The land**: a disc round the user, 24 blocks by default. It is the server's `meraLandRadius` in `inorework-server.toml` (8 to 64 blocks); a giant's land is never larger, a smaller user's is smaller. The ground within 8 blocks takes tier 1 at once, then the fire runs out as a wave. As the user moves, new ground in the disc turns.
-- **What turns**: the whole relief and the trees. Never what is built. The lands of other Logia awakenings are turned too.
+- **What turns**: the whole relief and the trees. Never what is built. Under a roof (a cave, a house, an overhang), the ground nearest the user's height turns too; a floor somebody built stays. The lands of other Logia awakenings are turned too.
 - **What stays**: AkumaLib's `logiaAwakeningTerrain` in `akumalib-server.toml`. `PERMANENT` (default): the land stays scorched, biome included. `TEMPORARY`: every block and the biome come back when it ends. `OFF`: the technique is refused ("This server does not let the land burn."). It can be set for this fruit alone with `logiaAwakeningTerrainFruits`.
 - The fruit must be awakened ("The fruit must be awakened." otherwise). NPCs never use it.
 
@@ -628,6 +637,7 @@ Awakened. The scorched land (an awakening invented for the fruit: the manga show
 The user's body is fire. Ordinary blows go through it; fire does nothing to him.
 
 - **Blows go through**: the base mod's Logia body. Haki, sea-prism stone (kairoseki), shockwaves and Yami still hit, by the base mod's rules.
+- **Arrows go on**: an arrow the body lets through goes on its way, and may strike whoever stands behind (server option `logiaDodge` in `akumalib-server.toml`, on by default; off, the arrow bounces off).
 - **Magma is above fire**: a magma blow, and lava, always land.
 - **Fire does nothing**: immune to fire and burning.
 - **Whoever strikes the body bare-handed burns**: set on fire for 3 s and takes 2 damage (the base mod's own return effect, behind its server option).

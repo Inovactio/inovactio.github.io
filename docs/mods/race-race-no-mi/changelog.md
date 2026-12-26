@@ -1,6 +1,42 @@
 # Changelog
 
-Every Race Race no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 1.0.0 for 1.21.1, a beta, kept the version number of the 1.20.1 version it was ported from; 1.1.0, the first stable version on 1.21.1, is published for 1.21.1 only. Both lines are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/all).
+Every Race Race no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 1.0.0 for 1.21.1, a beta, kept the version number of the 1.20.1 version it was ported from; 1.1.0, the first stable version on 1.21.1, and 1.1.1 are published for 1.21.1 only. Both lines are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/all).
+
+## 1.1.1 for Minecraft 1.21.1 { #v1-1-1-1-21-1 }
+
+<small>Released for Minecraft 1.21.1 (NeoForge), RELEASEDATE · [Download](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/FILEID-RACE)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Three race rules that did nothing in a fight now work</strong>: the Buccaneer's Answering Fist, the Lunarian's flame and the
+crying Oni. The Snake Bow fires the Sniper abilities, two teachers get a spawn egg, and rushes hit everyone they go through
+on a slow connection.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.1</strong> or newer and
+<strong>AkumaLib 7.4.0 for 1.21.1</strong> or newer.
+<a href="https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island">Mine Mine no Mi: Sky Island</a> 1.1.1 for 1.21.1 is
+optional. Install it on the client and on the server.</p>
+<p>⚠️ <strong>Update Race and AkumaLib together, on the server and on every client</strong>: this version does not start with an older
+AkumaLib.</p>
+<hr />
+<h2>New</h2>
+<ul>
+<li><strong>Spawn eggs for the two teachers</strong>: the Rokushiki Instructor and the Fishman Karate Master, in the Race tab and in the Spawn
+    Eggs tab. A teacher placed with an egg never disappears (idea by maligo000).</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Answering Fist</strong> (Buccaneer) hits harder the more the user was hurt in the last 5 s, up to twice, as its tooltip says. In a
+    fight it always hit like a plain punch.</li>
+<li><strong>Lunarian: a heavy blow puts the flame out.</strong> A blow that takes a quarter of the user's health or more puts it out for 4 s. No
+    blow did it before.</li>
+<li><strong>Oni: Drunken Moods, crying</strong> heals the user by a quarter of the damage they deal. It never healed.</li>
+<li><strong>The Snake Bow fires the Sniper abilities.</strong> The arrow flew as a plain one.</li>
+<li><strong>Rushes hit everyone they go through on a slow connection</strong>: Underfoot Dash, Flameless Rush, Elbaf Charge, Buccaneer Charge,
+    Henry Blazer, Mink Assault, Mo Golova, Inu Odoshi, Aka Byobu, Moon Rabbit and Moon Raid. They missed those met on the last
+    steps.</li>
+<li><strong>A cyborg part or a Raid Suit taken off in a challenge</strong> no longer leaves its abilities behind once back home.</li>
+<li><strong>An Oni on hands and feet in a hybrid form</strong>: the muzzle, the ears and the fur stay on the head and the arms.</li>
+</ul>
+</div>
 
 ## 1.1.0 for Minecraft 1.21.1 { #v1-1-0-1-21-1 }
 

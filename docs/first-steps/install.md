@@ -38,7 +38,7 @@ Choose the version first: a world cannot move from one to the other, and the fil
 | Mod loader | **Forge** 47.4.2 or later | **NeoForge** 21.1.208 or later |
 | Java | 17 | 21 |
 | Mine Mine no Mi | **0.11.6** | **1.21.1-0.11.1** |
-| AkumaLib | **7.1.0** | **7.3.0 for 1.21.1** |
+| AkumaLib | **7.1.0** | **7.4.0 for 1.21.1** |
 | The addons | their file for 1.20.1 | their file for 1.21.1 |
 
 The mods are on **CurseForge**, one page each. A mod made for both Minecraft versions has its two files on the same page: take the one for yours.
@@ -47,9 +47,9 @@ The mods are on **CurseForge**, one page each. A mod made for both Minecraft ver
 |---|---|---|
 | **Mine Mine no Mi** | the base mod, needed by all | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) |
 | **[AkumaLib](../akumalib/index.md)** | the library, needed by all | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib) |
-| [Missing Missing no Mi](../mods/missing-missing-no-mi/index.md) | 124 Devil Fruits of *One Piece* | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) |
+| [Missing Missing no Mi](../mods/missing-missing-no-mi/index.md) | 129 Devil Fruits of *One Piece* | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) |
 | [InoFruits](../mods/inofruits/index.md) | 36 brand-new Devil Fruits | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/inofruits) |
-| [Rework Rework no Mi](../mods/rework-rework-no-mi/index.md) | the base mod's own fruits made again | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rework-rework-no-mi) |
+| [Rework Rework no Mi](../mods/rework-rework-no-mi/index.md) | 15 of the base mod's own fruits made again | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rework-rework-no-mi) |
 | [Awaken Path](../mods/awaken-path/index.md) | awakening a fruit in survival | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-awaken-path) |
 | [Awaken Awaken no Mi](../mods/awaken-awaken-no-mi/index.md) | awakened abilities for the base mod's fruits | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/awaken-awaken-no-mi) |
 | [Race Race no Mi](../mods/race-race-no-mi/index.md) | the races and their techniques | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi) |
@@ -70,7 +70,7 @@ Next: [get a Devil Fruit](get-a-devil-fruit.md).
 
 ## On a server { #server }
 
-- **Every mod goes on the server and in every player's game**, in the same versions, AkumaLib included. With different versions, the player cannot join.
+- **Every mod goes on the server and in every player's game**, in the same versions, AkumaLib included. With different versions, the player cannot join. On 1.21.1, update AkumaLib, Rework Rework no Mi, Missing Missing no Mi and Race Race no Mi **together**: the latest versions of the three addons do not start with an AkumaLib older than 7.4.0.
 - **`allow-flight=true`** in the server's `server.properties`: Missing Missing no Mi needs it. Without it, Minecraft kicks a player who stays in the air.
 - **The options of Mine Mine no Mi** (Devil Fruits, awakenings, what a player keeps after death) are in `mineminenomi-server.toml`. On 1.20.1 it is in the world's `serverconfig` folder; on 1.21.1, in the server's `config` folder. A single-player world has the same file: in `saves/<world>/serverconfig` on 1.20.1, in the game's `config` folder on 1.21.1.
 - **Update everything together**, on the server and in every game.
