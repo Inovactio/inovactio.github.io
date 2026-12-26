@@ -61,7 +61,7 @@ public class MyAnimations {
 ```
 
 !!! danger "Touch the holder from your mod constructor"
-    Call `MyAnimations.init()` from your mod constructor, exactly like your ability holders. An animation id that is never class-loaded **simply never plays**, with no error at all. This is quieter than the registry crash described in [Getting started](../getting-started.md#4-touch-your-holder-classes).
+    Call `MyAnimations.init()` from your mod constructor, exactly like your ability holders. An animation id that is never class-loaded **simply never plays**, with no error at all. This is quieter than the registry crash described in [Your first technique](../getting-started.md#4-touch-your-holder-classes).
 
 Poses that take a parameter are registered per use, with a lambda:
 

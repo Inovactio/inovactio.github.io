@@ -411,4 +411,4 @@ The figures above are a body of size 1. Through [AkumaLib](../../akumalib/index.
 - **Kairyu Ipponzeoi** lifts higher for a bigger user, by the square root of the reach's growth: about 8.5 blocks at size 4 against 6. Its column and the carry follow. Neither throw has a size limit on the body seized.
 - **Buraikan's** line grows with the size (48 blocks at size 4) and still stops at the first wall.
 - **Shark on Tooth's** dash covers more ground for a bigger body.
-- See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/abilities.md).
+- See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/index.md).

@@ -1,94 +1,110 @@
-# Grabs
+---
+title: Hold and carry a body
+description: Grab a body in front of you, carry it while you move, pin it where it stands, and keep holds fair. GrabAbility, CarryAbility, Pins, HoldBudget.
+classes: [GrabAbility, CarryAbility, Pins, HoldBudget]
+---
 
-`GrabAbility` takes hold of another living entity and keeps hold of it. The class owns the machinery every grab needs, so a subclass only says what it does with the body.
+# Hold and carry a body
 
-## What the class handles
-
-- **One key, four outcomes**, decided by the grab's state: reach out, stop reaching, let go early, or nothing.
-- **The reach window:** after a press, the first entity the user hits becomes the grabbed target, and that hit deals no damage. If something is already within arm's length, it is grabbed immediately.
-- **The pull and the hold:** the target is carried to `heldDistance` in front of the user and held there, with the base mod's `GRABBED` effect.
-- **The cooldown**, charged exactly once however the grab ends.
-- **One grab at a time:** the ability joins the base mod's grab pool.
-
-## What to implement
-
-```java
-public class MyGrabAbility extends GrabAbility {
-
-    private static final float HOLD_DAMAGE = 1.0F;
-    private static final float FINISH_DAMAGE = 6.0F;
-    private final Interval damageInterval = new Interval(20);
-
-    public MyGrabAbility(AbilityCore<MyGrabAbility> core) {
-        // reach time, hold time, cooldown, held distance
-        super(core, 20.0F, 60.0F, 200.0F, 2.0F);
-    }
-
-    @Override
-    protected void onGrabbed(LivingEntity user, LivingEntity target) {
-        this.damageInterval.restartIntervalToZero();
-        user.level().playSound(null, target.blockPosition(), SoundEvents.PLAYER_ATTACK_STRONG,
-                SoundSource.PLAYERS, 1.0F, 0.8F);
-    }
-
-    @Override
-    protected void onHoldTick(LivingEntity user, LivingEntity target) {
-        if (!this.damageInterval.canTick()) return;
-        // a cadence of 20 ticks: already outside the i-frame window, so hurtTarget
-        this.dealDamageComponent.hurtTarget(user, target, AkumaAbilityHelper.scaledDamage(HOLD_DAMAGE));
-    }
-
-    @Override
-    protected void onRelease(LivingEntity user, LivingEntity target, boolean completed) {
-        if (!completed) return;
-        AkumaAbilityHelper.hurtBurst(this.dealDamageComponent, user, target,
-                AkumaAbilityHelper.scaledDamage(FINISH_DAMAGE));
-    }
-}
-```
-
-| Hook | When | Notes |
+| You want | Use | The user |
 |---|---|---|
-| `onGrabbed(user, target)` | the target has arrived in the user's hands | server side only, target never `null` |
-| `onHoldTick(user, target)` | every tick of the hold | server side only. Damage over time goes here |
-| `onRelease(user, target, completed)` | the hold is over, the body still in hand | **abstract**. `completed` is `false` when the user let go early |
+| to hold a body in front of you | [`GrabAbility`](#grabability) | stands still |
+| to take a body along: over the head, under your claws | [`CarryAbility`](#carryability) | moves, flies, fights |
+| to nail a body where it stands | [`Pins`](#pins) | is free |
+| to stop several holds in a row from keeping a player helpless | [`HoldBudget`](#hold-budget) | |
 
-The protected `grabComponent`, `dealDamageComponent`, `hitTrackerComponent` and `animationComponent` are available to subclasses.
+To close a ball of water or mud on a body: [Holding spheres](../entities/holding-spheres.md). To swallow one: [Pull, push and swallow](../utilities/motion.md#swallow).
 
-## Options
+## Hold: `GrabAbility` { #grabability }
 
-| Override | Default | Meaning |
+A press reaches out. The first body touched is pulled in front of the user and held. A second press lets go.
+
+<!-- code: ChokeAbility#main title="ChokeAbility.java" -->
+
+| Method | Default | What it does |
 |---|---|---|
-| `getHoldAnimation()` | `null` | an animation played for the whole hold, started and stopped by the class |
-| `holdsUserStill()` | `true` | root the user during the hold. `false` lets them drag the target around |
-| `requiresEmptyHands()` | `true` | refuse the grab with something in hand. Return a constant: it is read from the constructor |
-| `getWhiffCooldown()` | `AkumaAbilityHelper.FAILED_PRESS_COOLDOWN` (10) | cooldown when nothing was caught |
+| `onGrabbed(user, target)` | nothing | the body has just arrived in the hands |
+| `getHoldAnimation()` | `null` | a pose for the whole hold |
+| `holdsUserStill()` | `true` | `false`: the user drags the body around |
+| `requiresEmptyHands()` | `true` | refuses with an item in hand. Return a constant |
+| `getWhiffCooldown()` | `10` | the cooldown when nobody was caught |
 
-!!! tip "Keep the state in instance fields"
-    Every holder of the fruit has their own ability instance. An `Interval` or a counter declared `static` would be shared between every player using the technique.
+Somebody caught costs the full cooldown, even when let go early. Nobody caught costs `getWhiffCooldown()`.
 
-## The cooldown rules
+**From afar**, with a tongue, a rope, a harpoon: your projectile calls the ability when it touches a body, and the rest is the same.
 
-- **Caught nothing** (the reach timed out, the user cancelled it, the target slipped loose during the pull): `getWhiffCooldown()`. Charging the full cooldown for a swing at air makes a grab unusable against a moving target.
-- **Caught something**, whether the hold completed or the user let go early: the full cooldown. A grab that could be tapped and cancelled for free would be a free interrupt on anyone within reach.
+<!-- code: TongueAbility#ranged title="in the ability" -->
 
-## Ranged grabs: `beginGrab`
+## Carry: `CarryAbility` { #carryability }
 
-The built-in path is a melee catch. A tongue, a rope or a harpoon decides its target when a projectile lands, and can start the grab from there:
+![The Nue flies off with a body under its claws](../../mods/missing-missing-no-mi/animations/nue-abduction-900.webp){ .akl-film }
 
-```java
-// in your projectile's entity hit; getParent() returns an Optional
-if (this.getParent().orElse(null) instanceof MyTongueAbility tongue) {
-    tongue.startFromProjectile(owner, hitEntity);
-}
+<!-- code: LiftAbility#main title="LiftAbility.java" -->
 
-// in the ability
-public boolean startFromProjectile(LivingEntity user, LivingEntity target) {
-    return this.beginGrab(user, target);
-}
-```
+| Method | Default | What it does |
+|---|---|---|
+| `getHoldTime()` | `80` | how long at most, in ticks |
+| `getCooldown()`, `getMissCooldown()` | `240`, the same | at the end, or when the target got away |
+| `getWindup()` | `0` | a moment before the seizing, for the target to step out or guard |
+| `getEscape()` | `Escape.anyBlow()` | how the body frees itself: one blow, `afterDamage(total)`, or `none()` |
+| `getLostDistance()` | `6` | let go when it is this far from its place |
+| `isRefused(user, target)` | `false` | asked at the seizing. `CarryAbility.isGuarding(target)` knows a raised shield |
+| `getNpcHold()` | `-1` | an NPC lets go after this many ticks. `-1`: holds to the end |
 
-Everything downstream is unchanged: the pull, `onGrabbed`, the hold and `onRelease`. `beginGrab` is server side only, refuses a second grab while one is running, and applies the one-tick anti-knockback that stops the impact from knocking the target straight back out.
+| When | Method |
+|---|---|
+| the press found somebody | `onReach(user, target)` |
+| the body is taken, or got away | `onSeized(user, target)`, `onMissed(user, target, refused)` |
+| each tick | `onCarryTick(user, target, ticksHeld)` |
+| the end | `onCarryEnd(user, target, end)`: throw it there. `target` is `null` when it is dead or gone |
 
-!!! warning "Damage cadence during the hold"
-    `onHoldTick` runs every tick. Rate-limit the damage with an `Interval`, and follow [the damage table](../core-concepts/damage.md#which-call-to-use): `hurtTarget` for a cadence over 10 ticks, `hurtBurst` for the single blow in `onRelease`.
+`end` says why: `TIMED_OUT`, `LET_GO` (a second press), `BROKE_FREE`, `LOST`, `TAKEN` (another ability called `release(user)`), or `CUT_SHORT`.
+
+`carrierLine` and `carriedLine` write a line over the hotbar, with the seconds left, for the one who carries and the one carried.
+
+## Pin: `Pins` { #pins }
+
+*Since 7.4.0, on 1.21.1 only.* The body neither walks, swims nor jumps, but still turns, strikes, guards and uses its other abilities.
+
+<!-- code: HoldExamples#rules title="once, in your ability" -->
+
+<!-- code: HoldExamples#pin -->
+
+- `Pins.pin(...)` is the same, without the way out by a blow.
+- `Pins.ticks(user, target)` compares their doriki: 4 seconds for a much weaker body, 2 for an equal, none for one four times as strong. A creature without doriki: 3 seconds.
+- `Pins.isPinned(body)` answers on both sides, `Pins.isPinning(user)` on the server only.
+- A push still moves a pinned body, and one in the air falls first.
+
+For a body that must do nothing at all, use the base mod's `MOVEMENT_BLOCKED` effect.
+
+## Keep holds fair: `HoldBudget` { #hold-budget }
+
+*Since 7.4.0, on 1.21.1 only.* One hold of 2 seconds is fair. Three in a row are not. `HoldBudget` counts the holds of one user on one body that you take through it or through `Pins`. A `GrabAbility`, a `CarryAbility` or a swallow does not count by itself.
+
+<!-- code: HoldExamples#budget -->
+
+| Rule | Default | What it says |
+|---|---|---|
+| `withTicks(player, other)` | `40`, `80` | the most, for a player and for a creature |
+| `withLink(ticks)` | `20` | a new hold this soon after counts as the same one |
+| `withRespite(ticks)` | `100` | then the body is left alone for this long |
+| `withMaxSize(times)` | `2` | refuses a body bigger than this many times the user |
+| `withSharedRespite(key, ticks)` | none | the respite counts for every user of the same fruit |
+
+It only counts time: holding and drawing stay yours. The end (`why`) comes once, whatever caused it: undo everything there. `HoldBudget.ask(user, target, rules)` answers without holding, `breakFree(body)` ends every hold on a body.
+
+## Traps
+
+!!! warning "Damage during a hold"
+    `onHoldTick` and `onCarryTick` run every tick: strike with an `Interval` and `hurtTarget`. Keep `hurtBurst` for the single blow at the end. [Which call to use](../core-concepts/damage.md#which-call-to-use)
+
+!!! warning "Never `static`"
+    Each player has their own copy of the ability. A `static` counter would be shared by everyone who has the fruit.
+
+!!! note "Big bodies"
+    Nobody lifts a body more than twice their size: a grab finds nothing, a carry is refused (`onMissed`, and its cooldown). Ask `AkumaSize.canLift(user, target)` in a hold of your own.
+
+## See also
+
+- [Pull, push and swallow](../utilities/motion.md)
+- [Find a target](../utilities/targeting.md)

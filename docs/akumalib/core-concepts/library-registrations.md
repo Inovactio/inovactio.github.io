@@ -41,7 +41,7 @@ The library's size mixin and both of its size event handlers return early for an
 
 ## The library's own touch list
 
-The library follows the same rule it asks of you on the [Getting started](../getting-started.md#4-touch-your-holder-classes) page: its holders create their entries from static initialisers, so `AkumaLibMod` touches each of them during mod construction. You do not need to touch AkumaLib's holders yourself; you do need to touch yours.
+The library follows the same rule it asks of you on the [Your first technique](../getting-started.md#4-touch-your-holder-classes) page: its holders create their entries from static initialisers, so `AkumaLibMod` touches each of them during mod construction. You do not need to touch AkumaLib's holders yourself; you do need to touch yours.
 
 ## Naming conventions
 

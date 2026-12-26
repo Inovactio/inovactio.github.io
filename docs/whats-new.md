@@ -40,7 +40,7 @@ Four mods move together, for **Minecraft 1.21.1** only: update them at the same 
 
 [Changelog](akumalib/changelog.md#v7-4-0-1-21-1)
 
-- New pages: [Squads](akumalib/ability-base-classes/squads.md), [Sweeps and late steps](akumalib/utilities/late-rushes.md), [Suction](akumalib/utilities/suction.md), [Hold budget](akumalib/utilities/hold-budget.md), [Pinned bodies](akumalib/utilities/pins.md), [A blow going through a Logia](akumalib/utilities/logia-dodge.md), [A body in pieces](akumalib/utilities/body-pieces.md), [Drawn ground](akumalib/utilities/drawn-ground.md), [Zone effects](akumalib/utilities/zone-effects.md), [Drawn fire](akumalib/utilities/drawn-fire.md), [Ground marks](akumalib/entities/ground-marks.md), [Strike, leave, come back](akumalib/entities/hit-and-run.md), [No punch in the middle of a technique](akumalib/entities/held-melee.md)
+- New pages: [Squads](akumalib/ability-base-classes/squads.md), [Sweeps and late steps](akumalib/ability-base-classes/movement.md#late-rushes), [Suction](akumalib/utilities/motion.md#suction), [Hold budget](akumalib/ability-base-classes/grabs.md#hold-budget), [Pinned bodies](akumalib/ability-base-classes/grabs.md#pins), [A blow going through a Logia](akumalib/utilities/logia-dodge.md), [A body in pieces](akumalib/utilities/body-pieces.md), [Drawn ground](akumalib/utilities/drawn-ground.md), [Zone effects](akumalib/utilities/zone-effects.md), [Drawn fire](akumalib/utilities/drawn-fire.md), [Ground marks](akumalib/entities/ground-marks.md), [Strike, leave, come back](akumalib/entities/hit-and-run.md), [No punch in the middle of a technique](akumalib/entities/held-melee.md)
 - Changed pages: [Dives and gusts](akumalib/ability-base-classes/dives-and-gusts.md) (`RushThroughAbility`), [Forms](akumalib/size/forms.md) (hybrids that make their user bigger), [Held inputs](akumalib/core-concepts/held-inputs.md) (an ability held by its own slot key), [Damage](akumalib/core-concepts/damage.md) (the health a blow really took), [Morph gates and stats](akumalib/core-concepts/morph-gates-and-stats.md) (a raised camera for big beasts), [Animations on morphs](akumalib/animations/morphs.md) (a hybrid with a head of its own), [Decoys](akumalib/entities/decoys.md), [Base mod fixes](akumalib/utilities/base-mod-fixes.md), and some thirty others in detail
 - [Getting started](akumalib/getting-started.md#on-1211-neoforge) depends on its 1.21.1 file
 
@@ -50,7 +50,7 @@ AkumaLib 7.3.0 is published for **Minecraft 1.21.1** only. Six wild beasts come 
 
 [Changelog](akumalib/changelog.md#v7-3-0-1-21-1)
 
-- New pages: [Under the ground](akumalib/ability-base-classes/underground.md), [Swallowed bodies](akumalib/utilities/swallowed-bodies.md), [Short sight and fog](akumalib/utilities/sight-and-fog.md), [Shared beasts](akumalib/entities/beasts.md), [Blade trees](akumalib/utilities/blade-trees.md), [Secret abilities](akumalib/core-concepts/secret-abilities.md)
+- New pages: [Under the ground](akumalib/ability-base-classes/underground.md), [Swallowed bodies](akumalib/utilities/motion.md#swallow), [Short sight and fog](akumalib/utilities/effects.md#shortsight), [Shared beasts](akumalib/entities/beasts.md), [Blade trees](akumalib/utilities/blade-trees.md), [Secret abilities](akumalib/utilities/haki-cost.md#secret)
 - Changed pages: [Logia terrain](akumalib/ability-base-classes/logia-terrain.md#the-librarys-lands-blocks-and-biomes) (the darkness and smoke lands), [Dives and gusts](akumalib/ability-base-classes/dives-and-gusts.md#leapstrikeability) (`LeapStrikeAbility`), [Baton and spear techniques](akumalib/ability-base-classes/weapon-techniques.md#any-other-weapon-in-hand) (a weapon in hand), [Helpers for abilities](akumalib/utilities/ability-helpers.md#cutresistantbody) (bodies that resist cuts), [Effects](akumalib/utilities/effects.md) (the Power cut state), [Races](akumalib/utilities/races.md#body-shape) and [Animations on morphs](akumalib/animations/morphs.md) (hybrids that keep the race body), [Shared particles](akumalib/utilities/particles.md) (discharges), [Second fruits](akumalib/utilities/second-fruits.md#recreated-fruits), [NPC clothes](akumalib/entities/npc-armour.md), [Dimension travel](akumalib/utilities/dimension-travel.md), [Spawn posts](akumalib/utilities/spawn-posts.md)
 - [Getting started](akumalib/getting-started.md#on-1211-neoforge) depends on its 1.21.1 file
 
@@ -107,7 +107,7 @@ AkumaLib 7.2.0 is published for **Minecraft 1.21.1** only, as a release: the 1.2
 
 [Changelog](akumalib/changelog.md#v7-2-0-1-21-1)
 
-- New pages: [Replaced fruits](akumalib/utilities/replaced-fruits.md), [Springs](akumalib/core-concepts/springs.md), [Features that avoid each other](akumalib/utilities/footprints.md), [Does a body get out?](akumalib/utilities/getting-out.md), [Test players](akumalib/utilities/test-players.md), [A matter on the bare skin](akumalib/utilities/bare-skin-matter.md), [Walking onto blocks](akumalib/entities/walking-onto-blocks.md), [How long a form is held](akumalib/entities/form-hold.md)
+- New pages: [Replaced fruits](akumalib/utilities/replaced-fruits.md), [Springs](akumalib/core-concepts/held-inputs.md#springs), [Features that avoid each other](akumalib/utilities/footprints.md), [Does a body get out?](akumalib/utilities/getting-out.md), [Test players](akumalib/utilities/test-players.md), [A matter on the bare skin](akumalib/utilities/bare-skin-matter.md), [Walking onto blocks](akumalib/entities/walking-onto-blocks.md), [How long a form is held](akumalib/entities/form-hold.md)
 - The developer pages brought up to 7.2.0, and [Getting started](akumalib/getting-started.md#on-1211-neoforge) depends on its 1.21.1 file
 
 ## 2026-12-10: the 1.21.1 betas { #2026-12-10-1-21-1 }
@@ -224,7 +224,7 @@ Race Race no Mi 0.5.0 (beta) needs AkumaLib 6.8.0. AkumaLib's network protocol i
 
 [Changelog](akumalib/changelog.md#v6-8-0)
 
-- New pages: [Grafted traits](akumalib/utilities/traits.md), [Double jumps](akumalib/core-concepts/double-jumps.md), [Baton and spear techniques](akumalib/ability-base-classes/weapon-techniques.md), [Shared particles](akumalib/utilities/particles.md)
+- New pages: [Grafted traits](akumalib/utilities/traits.md), [Double jumps](akumalib/core-concepts/held-inputs.md#double-jumps), [Baton and spear techniques](akumalib/ability-base-classes/weapon-techniques.md), [Shared particles](akumalib/utilities/particles.md)
 - Updated: [Races](akumalib/utilities/races.md) (minks), [Spawn posts](akumalib/utilities/spawn-posts.md) (stock, reach), [Prisons](akumalib/utilities/prisons.md) (a sentence for a time), [Devil Fruits on NPCs](akumalib/utilities/npc-fruits.md) (NPC SMILE users), [Getting started](akumalib/getting-started.md)
 
 ## 2026-11-15: Cruise Cruise no Mi 0.8.0 { #2026-11-15 }
@@ -306,7 +306,7 @@ Awaken Awaken no Mi 3.0.2 needs AkumaLib 6.6.0 and Forge 47.4.2. The network pro
 
 - **Armament Haki on posed limbs** in a form that keeps your own body (Gear Fifth during Geppo, Kamisori, Kamie)
 - **`/akumalib faction`** for operators: a player's strikes, highest bounty, prison time and fading bounty
-- For addon makers: [first-person gestures](akumalib/animations/first-person-limbs.md#gestures-in-first-person-armgestures), `PoseAnimation`, `ModeTooltips`, [`AkumaMotion.shoveAway`](akumalib/utilities/motion.md#away-from-the-user), `AkumaSize.damageOf` / `hurtOf`
+- For addon makers: [first-person gestures](akumalib/animations/first-person-limbs.md#gestures-in-first-person-armgestures), `PoseAnimation`, `ModeTooltips`, [`AkumaMotion.shoveAway`](akumalib/utilities/motion.md#push), `AkumaSize.damageOf` / `hurtOf`
 
 ## 2026-11-08: Cruise Cruise no Mi 0.7.0, Sky Island 1.0.2 { #2026-11-08-cruise-sky }
 
@@ -366,7 +366,7 @@ Race Race no Mi 0.4.0 needs AkumaLib 6.5.0. The network protocol is still 17, as
 [Changelog](akumalib/changelog.md#v6-5-0) ·
 [Lower NPC bounties](akumalib/utilities/base-mod-fixes.md#lower-npc-bounties) (`bountyMultiplierNpc`, 0.1 by default) ·
 [Four fishman looks](akumalib/utilities/races.md#fishman-features) ·
-[Size defect 82](akumalib/utilities/size-defects.md) (a small body flies as high as a man)
+a small body flies as high as a man
 
 ## 2026-11-06: AkumaLib 6.4.0, Missing Missing no Mi 7.0.0, Race Race no Mi 0.3.0 { #2026-11-06 }
 
@@ -424,4 +424,4 @@ AkumaLib 6.4.0 has a new network protocol: update the server and every player to
 [A choice screen: `ChoiceScreens`](akumalib/utilities/screens.md#a-choice-screen-choicescreens) ·
 [Merfolk tails](akumalib/utilities/races.md#merfolk-a-tail-in-the-water-legs-on-land) ·
 [A chest that flares](akumalib/utilities/races.md#body-shape) ·
-[Size defects 77 to 81](akumalib/utilities/size-defects.md)
+size defects 77 to 81

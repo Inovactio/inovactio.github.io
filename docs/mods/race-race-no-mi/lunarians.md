@@ -241,4 +241,4 @@ The flame out, the user rushes straight ahead very fast: the first enemy met is 
 - **Hunched**, the techniques reach and hit only as much as a man's.
 - **The flame put out** (4 s, a blow of 25 % of the maximum health) does not depend on the size: the figures are a time and a share.
 
-See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/abilities.md).
+See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/index.md).

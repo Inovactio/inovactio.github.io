@@ -302,4 +302,4 @@ Since 1.0.0, in the base mod's combat mode, a gauge under Drunken Moods' icon on
 - **Guard Breaker** is on AkumaLib's list of techniques that follow the size of a blow (`akumalib:size_melee`); **Horn Toss** lifts only bodies no bigger than the Oni.
 - **Thunder Club**'s reach and the room of its wave grow with the Oni's size too.
 - **Drunken Moods** does not depend on the size: its figures are shares.
-- **Shock Fist** and **Demon Leap** cover distance by the Oni's size: the leap is thrown further, the shock line is longer. See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/abilities.md).
+- **Shock Fist** and **Demon Leap** cover distance by the Oni's size: the leap is thrown further, the shock line is longer. See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/index.md).

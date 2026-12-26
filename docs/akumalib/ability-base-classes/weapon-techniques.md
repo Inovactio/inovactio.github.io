@@ -1,43 +1,47 @@
-# Baton and spear techniques
+---
+title: Weapon techniques
+description: Eight ready-made techniques with a baton or a spear, for your NPCs and your players, and a check that a weapon is in hand.
+classes: [WeaponTechniques]
+---
 
-*Since #969.* Eight techniques of a held weapon, real abilities a player can be given and an NPC can use through its goal. AkumaLib gives them to no one: an addon unlocks them for a player, or arms its NPCs.
+# Weapon techniques
 
-| Weapon | Technique | What it does | NPC goal |
-|---|---|---|---|
-| Baton | Knockout Blow | a cast (0.75 s), then a heavy blow in a line that stuns about 1 s | close melee |
-| Baton | Flurry | three quick blows in a line | close melee |
-| Baton | Sweep | a blow all around that knocks the enemies down | close melee |
-| Baton | Parry | a guard (1.5 s): the first blow from in front is blocked and answered | `GuardWrapperGoal` |
-| Spear | Thrust | a cast (0.5 s), then a thrust 4 blocks out | close melee |
-| Spear | Spear Charge | a rush that hits and throws back what is in the way | dash |
-| Spear | Spear Whirl | one turn, hitting all around | close melee |
-| Spear | Spear Throw | the held spear thrown out and back; it comes back to the hand | projectile |
+Eight techniques with a baton or a spear, ready to use. AkumaLib gives them to nobody: you arm your NPCs with them, or unlock them for a player.
 
-- **Which weapon**: the item tags `akumalib:batons` (the base mod's `mineminenomi:blunts`) and `akumalib:spears` (spear, Nonosama trident, Mogura). A pack adds its own items. Without one in the main hand a technique is refused.
-- **Damage**: the written numbers only (`PHYSICAL`): the weapon held adds nothing.
-- **Size**: areas and lines go through `RangeComponent`, hits through `DealDamageComponent.hurtTarget`, the rush through `DashComponent`; the six close techniques are in `akumalib:size_melee`, the pushes in `akumalib:size_pushes`. Not exempt.
-- **The thrown spear** is the very item (its name and enchantments kept). It goes back to the hand when it ends near its thrower; an NPC gets it back wherever it ends; a player's that ends far away, or a dead thrower's, falls to the ground.
+## Arm an NPC { #arming-an-npc }
 
-## Arming an NPC
+<!-- code: WeaponExamples#arm title="when your NPC spawns" -->
 
-```java
-// a grunt draws 1, a brute 2, a captain 3, as the base mod's style kits
-WeaponTechniques.draw(npc, WeaponTechniques.Weapon.BATON, 2, random, false);
-// a boss knows the four, with a player's cooldowns
-WeaponTechniques.giveAll(npc, WeaponTechniques.Weapon.SPEAR, true);
-```
+`draw` gives some at random, `giveAll` the four of the weapon. The last word is `true` for a player's cooldowns, `false` for longer ones.
 
-The goals go at priority 2. An NPC's cooldowns are `npcRokushikiCooldownMultiplier` (the Rokushiki's NPC multiplier, #598, x2 by default) times a player's, unless armed with `playerCooldowns` true; with `npcRokushiki` false, a player's. The goals are not saved: arm the NPC again when it is read back, from the same random seed.
+!!! warning "Do it again when the NPC is loaded"
+    What an NPC knows this way is not saved. Arm it again as it comes back, with the same random seed, to give it the same techniques.
 
-## Any other weapon in hand
+## The techniques
 
-*Since 7.3.0 (#1377).* An ability outside these two families that needs a weapon checks any item tags, in its own `addCanUseCheck`:
+| Weapon | Technique | What it does |
+|---|---|---|
+| Baton | Knockout Blow | after a cast of 0.75 s, a heavy blow ahead that stuns for about a second |
+| Baton | Flurry | three quick blows ahead |
+| Baton | Sweep | a blow all round that knocks down |
+| Baton | Parry | a guard of 1.5 s: the first close blow from the front is stopped and answered. Arrows go through |
+| Spear | Thrust | after a cast of 0.5 s, a thrust 4 blocks out |
+| Spear | Spear Charge | a rush that hits and throws back |
+| Spear | Spear Whirl | one turn, hitting all round |
+| Spear | Spear Throw | the spear is thrown, then comes back to the hand |
 
-```java
-// refused without a sword or an axe in the main hand, with "You need a sword or an axe in hand!"
-this.addCanUseCheck((user, ability) -> WeaponTechniques.requires(user, WeaponTechniques.NEED_BLADE, ItemTags.SWORDS, ItemTags.AXES));
-// 0, 1 or 2: how many hands hold one (main hand first), to scale a blow on it
-int hands = WeaponTechniques.handsHolding(user, ItemTags.SWORDS, ItemTags.AXES);
-```
+- The weapon must be in the main hand. The item tags `akumalib:batons` and `akumalib:spears` say what counts: a data pack adds its own.
+- The damage is the technique's: the weapon adds nothing.
 
-Only the main hand passes the check: an item in the off hand alone is refused. Batons and spears use the same check.
+## An ability that needs a weapon { #any-other-weapon-in-hand }
+
+*Since 7.3.0, on 1.21.1 only.* For any ability of yours, with any item tags:
+
+<!-- code: NeedsBladeAbility#needs title="in your constructor" -->
+
+Without a sword or an axe in the main hand, the player reads "You need a sword or an axe in hand!". `WeaponTechniques.handsHolding(user, tags...)` counts the hands that hold one: 0, 1 or 2.
+
+## See also
+
+- [Devil Fruits on NPCs](../utilities/npc-fruits.md): fights against NPCs that a player can read
+- [Small helpers](../utilities/ability-helpers.md): bare hands that count as a blade, and claws that ignore the sword in hand

@@ -67,4 +67,4 @@ Some library base classes start an animation for their subclasses, so a subclass
 | `GrabAbility` | the pose returned by `getHoldAnimation()`, for the whole hold |
 
 !!! warning "`InstantDashAbility` stops its animation on cooldown"
-    It never starts one, but its cooldown event **stops** its `animationComponent` right after the teleport. An arrival animation has to start after that: see [Movement](../ability-base-classes/movement.md#instantdashability).
+    It never starts one, but its cooldown event **stops** its `animationComponent` right after the teleport. An arrival animation has to start after that: see [Dashes, stomps, flights](../ability-base-classes/movement.md#instantdashability).

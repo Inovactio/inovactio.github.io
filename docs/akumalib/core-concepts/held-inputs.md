@@ -1,74 +1,74 @@
-# Held inputs
+---
+title: Keys, double jumps, springs
+description: Know that a key is held, jump a second time in the air, bounce off walls. HeldInputs, HeldKey, DoubleJumps, Springs.
+classes: [HeldInputs, HeldKey, DoubleJumps, Springs, SpringBounceEvent, Surfaces]
+---
 
-## A right click in the open air never reaches the server
+# Keys, double jumps, springs
 
-The game tells the server about a right click only when it lands on something: a block, an entity, or an
-item that has a use. **A right click with an empty hand in the open air sends nothing.** An ability
-that is fired with the use key - a cannon grafted on the arm, a held beam - therefore cannot be written
-on the server alone, and an addon should not open a network channel of its own for one key.
-
-`HeldInputs` carries it:
-
-```java
-// Client, once (client set-up or a client-only class): when this addon wants the key reported.
-HeldInputs.watch(HeldInputs.Input.USE,
-        player -> MyMorphs.CANNON.get().isActive(player) && player.getMainHandItem().isEmpty());
-
-// Server, in the ability's continuity tick.
-if (HeldInputs.isHeld(player, HeldInputs.Input.USE)) {
-    fire(player);
-}
-```
-
-For an ability that **one press** sets off, compare `HeldInputs.presses(player, input)` (*since 7.4.0*) with its value of the tick before
-rather than `isHeld`: a click let go before the server's next tick (a late server, an uneven line) is never seen held.
-
-Three keys can be watched: `Input.USE` (right click by default), `Input.ATTACK` (left click) and, since protocol 22, `Input.JUMP` (space: a glide held in the air).
-
-## An ability held by its own slot key
-
-*Since 7.4.0, on 1.21.1 only.* The base mod tells the server of a slot's key presses only, never that the key came up. An ability that goes on while its
-key is down (a charge drawn, a guard raised) implements `HeldKey`, with no client class of its own:
-
-```java
-public class MyChargeAbility extends Ability implements HeldKey {
-
-    @Override
-    public boolean isHeldByKey() {
-        return this.chargeComponent.isCharging();   // asked on the player's client: synced state only
-    }
-}
-```
-
-As the key comes up, the client presses the slot once more, and again every few ticks (`releaseResendTicks()`, 5 by
-default) until the ability has stopped. The ability ends on that second press, in its own use event.
-
-A quick release is heard at once: a player has no global cooldown (his `GCD` attribute is 0). If something gives him one,
-the second press waits for its end, unless the ability calls `setOGCD()`. An NPC holds no key: end its use yourself.
-
-## What is sent, and when
-
-| | |
+| You want | Use |
 |---|---|
-| nothing is watched | nothing is sent, ever |
-| a watch says yes, the key goes down | one packet: held |
-| the key goes up, a screen opens, or every watch says no | one packet: released |
-| the key stays down | nothing more |
+| an ability that goes on while its key is down | [`HeldKey`](#an-ability-held-by-its-own-slot-key) |
+| to know that the right click, left click or jump key is held | [`HeldInputs`](#a-right-click-in-the-open-air-never-reaches-the-server) |
+| a second jump in the air | [`DoubleJumps`](#double-jumps) |
+| a body that bounces off floors and walls | [`Springs`](#springs) |
 
-The predicate handed to `watch` is asked **every client tick**. It can therefore also say "not now" -
-the crosshair is on a chest, an item came into the hand - and the key then counts as released until it
-says yes again. That is how an addon lets a normal interaction win over its ability.
+!!! warning "A key is a wish, not a fact"
+    What the server hears comes from the player's game, which may be modified. Check on the server all that matters: the form, the hand, the ammunition, the delay between two shots. `DoubleJumps` and `Springs` do their own checks.
 
-On the server the state is forgotten when the player logs out, respawns or changes dimension; the
-client starts again from nothing at the same moments.
+## Held while the ability's key is down: `HeldKey` { #an-ability-held-by-its-own-slot-key }
 
-## ⚠️ It is a wish, not a fact
+*Since 7.4.0, on 1.21.1 only.* Mine Mine no Mi tells the server that a key went down, never that it came up. Implement `HeldKey`, and AkumaLib presses the ability once more as the key comes up:
 
-What `isHeld` answers is what the client said. Treat it as a key press: check on the server whatever
-the ability needs - the form still active, the hand still empty, the delay between two shots, the
-ammunition. A modified client can claim the key is held; it must not be able to claim more than that.
+<!-- code: DrawBowAbility#main title="DrawBowAbility.java" -->
 
-## ⚠️ It changed the network protocol
+`isHeldByKey()` is asked in the player's game: read only what it knows too. An NPC holds no key: end its use yourself.
 
-`HeldInputPacket` was added in protocol version 6: a client and a server must both carry a version of
-the library that has it, as for every packet added to `AkumaNetwork`.
+## The click and jump keys: `HeldInputs` { #a-right-click-in-the-open-air-never-reaches-the-server }
+
+A right click in the open air with an empty hand tells the server nothing. Ask for it:
+
+<!-- code: KeyExamples#watch -->
+
+<!-- code: KeyExamples#held -->
+
+- Three keys: `USE` (right click), `ATTACK` (left click) and `JUMP`.
+- The condition is asked every tick in the player's game. It does not stop the click: make it say no when the player looks at a chest, or your ability fires as the chest opens.
+- For an ability that **one press** sets off, compare `HeldInputs.presses(player, input)` with its value of the tick before: a very short click is never seen held. *Since 7.4.0, on 1.21.1.*
+
+## A second jump: `DoubleJumps` { #double-jumps }
+
+<!-- code: KeyExamples#jump -->
+
+In order: its name, who may use it, the jump itself, what the server plays (a sound, particles), and for how many ticks the fall after it does not hurt (`0`: the fall starts again from there).
+
+- One jump until the ground, water, a ladder or a mount. A new press in the air is needed.
+- "In the air" is checked for you. Add your own conditions: the form, no creative flight, no elytra.
+- The jump **replaces** the speed. To keep some, start from `player.getDeltaMovement()`.
+- With two double jumps, the first one registered wins.
+
+## Bounce: `Springs` { #springs }
+
+*Since 7.2.0, on 1.21.1 only.* While a spring is on, the body bounces off the floor, walls and ceilings, keeps its speed, and takes no fall damage.
+
+<!-- code: SpringLegs#spring -->
+
+| Setting | Default | What it does |
+|---|---|---|
+| `restitution` | `0.85` | how much speed is kept. `perfect`: a jump pressed right at the bounce |
+| `maxSpeed` | `2.5` | the most after a bounce, in blocks a tick |
+| `minSpeed` | `0.7` | slower than this, no bounce. 0.7 is a fall of about 4 blocks |
+| `steer` | `35` | how many degrees the look turns the bounce |
+| `perfectWindow` | `3` | how many ticks around the bounce make it perfect |
+| `linger` | `0` | goes off by itself this long after the last bounce, or after it was turned on. `0`: never |
+
+- `Springs.chain(entity)` counts the bounces, `Springs.compression(entity, partialTick)` says how pressed the body is, for your drawing.
+- `SpringBounceEvent` comes once for each bounce, on the server: sounds, a gauge. A crouched landing sends it too, with `getBounce().bounced()` false.
+- Crouching lands without a bounce. An NPC presses with `Springs.press(entity)`.
+- `Surfaces.touching(entity, side, margin)` and `Surfaces.blocked(entity, motion, margin)` tell which face a body is against, for a dash of your own.
+- Whatever `restitution` reads must be known by the player's game too.
+
+## See also
+
+- [Dashes, stomps, flights](../ability-base-classes/movement.md)
+- [Casts and charges](charges.md)

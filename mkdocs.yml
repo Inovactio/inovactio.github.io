@@ -37,6 +37,8 @@ theme:
     - search.highlight
     - content.code.copy
     - content.code.annotate
+    # A version chosen in one example (AkumaLib's tabs) is chosen in every other, on every page.
+    - content.tabs.link
 
 plugins:
   - search:
@@ -61,6 +63,8 @@ hooks:
   - hooks/changelogs.py
   # The fruit pages laid out as cards. It runs after the others, wherever it stands.
   - hooks/fruit_cards.py
+  # AkumaLib's pages: the code in both versions, the list of classes, their own search, the old addresses.
+  - hooks/akumalib_docs.py
 
 # Broken anchors fail the strict build too, not only broken pages.
 validation:
@@ -104,7 +108,8 @@ markdown_extensions:
 
 # The top bar (overrides/partials/tabs.html) holds the general pages, or on a mod's pages that mod's own sections:
 # keep each mod to eight entries at most at its first level, grouped in sections beyond that. The mods themselves are
-# in the bar's "Mods" menu, filled from this list: a top-level entry whose first page is under mods/.
+# in the bar's "Mods" menu, filled from this list: a top-level entry whose first page is under mods/. AkumaLib has its own
+# bar too, one entry per theme, and its side menu shows the open theme only.
 nav:
   - Home: index.md
   - First steps:
@@ -531,159 +536,136 @@ nav:
   - AkumaLib:
       - akumalib/index.md
       - Start:
-          - Getting started: akumalib/getting-started.md
-          - Development: akumalib/development.md
-      - Core concepts:
-          - akumalib/core-concepts/index.md
-          - The registry: akumalib/core-concepts/registry.md
-          - Damage: akumalib/core-concepts/damage.md
-          - What the library registers: akumalib/core-concepts/library-registrations.md
-          - Morph gates and stats: akumalib/core-concepts/morph-gates-and-stats.md
-          - Amplification: akumalib/core-concepts/amplification.md
-          - Charges: akumalib/core-concepts/charges.md
-          - Awakening abilities: akumalib/core-concepts/awakenings.md
-          - Secret abilities: akumalib/core-concepts/secret-abilities.md
-          - Held inputs: akumalib/core-concepts/held-inputs.md
-          - Double jumps: akumalib/core-concepts/double-jumps.md
-          - Springs: akumalib/core-concepts/springs.md
-          - The civilian faction: akumalib/core-concepts/civilian-faction.md
-      - Size system:
-          - akumalib/size/index.md
-          - Reading a size: akumalib/size/reading-size.md
-          - What SIZE does to a body: akumalib/size/body.md
-          - Bodies taller than a man: akumalib/size/big-bodies.md
-          - Race size and slider: akumalib/size/race-size.md
-          - Forms that grow their user: akumalib/size/forms.md
-          - Melee: akumalib/size/melee.md
-          - Abilities that follow the size: akumalib/size/abilities.md
-          - Hits and sizes written by hand: akumalib/size/written-sizes.md
-          - The ability context: akumalib/size/ability-context.md
-          - Settings and tests: akumalib/size/settings-and-tests.md
-          - Size defects register: akumalib/utilities/size-defects.md
+          - "Your first technique": akumalib/getting-started.md
+          - "I want to…": akumalib/i-want-to.md
+          - "Rules to know first": akumalib/core-concepts/index.md
+          - "Work beside the library": akumalib/development.md
+      - Abilities:
+          - "Damage": akumalib/core-concepts/damage.md
+          - "Find a target": akumalib/utilities/targeting.md
+          - "Friends, enemies, owners": akumalib/utilities/sides.md
+          - "Casts and charges": akumalib/core-concepts/charges.md
+          - "Zones": akumalib/ability-base-classes/zones.md
+          - "Zones that change the ground": akumalib/ability-base-classes/spreading-blocks.md
+          - "Waves, blasts, floods, walls": akumalib/ability-base-classes/terrain.md
+          - "Dashes, stomps, flights": akumalib/ability-base-classes/movement.md
+          - "Dives, leaps and gusts": akumalib/ability-base-classes/dives-and-gusts.md
+          - "Under the ground": akumalib/ability-base-classes/underground.md
+          - "Hold and carry a body": akumalib/ability-base-classes/grabs.md
+          - "Pull, push and swallow": akumalib/utilities/motion.md
+          - "Passives": akumalib/ability-base-classes/passives.md
+          - "Items and blocks": akumalib/ability-base-classes/items-and-blocks.md
+          - "Weapon techniques": akumalib/ability-base-classes/weapon-techniques.md
+          - "Keys, double jumps, springs": akumalib/core-concepts/held-inputs.md
+          - "Effects on a body": akumalib/utilities/effects.md
+          - "Haki and secret techniques": akumalib/utilities/haki-cost.md
+          - "Follow the user's size": akumalib/size/index.md
+          - "Tooltips": akumalib/utilities/tooltips.md
+          - "Small helpers": akumalib/utilities/ability-helpers.md
+      - Fruits and forms:
+          - "Devil Fruit boxes": akumalib/loot-injection/devil-fruit-boxes.md
+          - "Loot injection": akumalib/loot-injection/index.md
+          - "Devil Fruits": akumalib/utilities/devil-fruits.md
+          - "Replaced fruits": akumalib/utilities/replaced-fruits.md
+          - "Second fruits": akumalib/utilities/second-fruits.md
+          - "Morph gates and stats": akumalib/core-concepts/morph-gates-and-stats.md
+          - "Amplification": akumalib/core-concepts/amplification.md
+          - "Forms that grow their user": akumalib/size/forms.md
+          - "Form transformations": akumalib/utilities/morph-transitions.md
+          - "Giants of matter": akumalib/ability-base-classes/giants.md
+          - "Awakening abilities": akumalib/core-concepts/awakenings.md
+          - "Awakened Zoan": akumalib/ability-base-classes/awakened-zoan.md
+          - "Logia terrain": akumalib/ability-base-classes/logia-terrain.md
+          - "A blow going through a Logia": akumalib/utilities/logia-dodge.md
+          - "SMILEs": akumalib/utilities/smiles.md
+          - "Form tints": akumalib/utilities/form-tints.md
+      - Look and animation:
+          - "Playing animations": akumalib/animations/index.md
+          - "Choosing a pose": akumalib/animations/choosing-a-pose.md
+          - "Writing an animation": akumalib/animations/writing-an-animation.md
+          - "Animations on morphs": akumalib/animations/morphs.md
+          - "First-person limbs": akumalib/animations/first-person-limbs.md
+          - "Hands and armour": akumalib/animations/hands-and-armour.md
+          - "Shared particles": akumalib/utilities/particles.md
+          - "Zone effects": akumalib/utilities/zone-effects.md
+          - "Drawn fire": akumalib/utilities/drawn-fire.md
+          - "Drawn ground": akumalib/utilities/drawn-ground.md
+          - "Lines": akumalib/utilities/lines.md
+          - "A body in pieces": akumalib/utilities/body-pieces.md
+          - "A matter on the bare skin": akumalib/utilities/bare-skin-matter.md
+          - "Screens": akumalib/utilities/screens.md
+      - Creatures and NPCs:
+          - "Entities": akumalib/entities/index.md
+          - "Projectiles": akumalib/entities/projectiles.md
+          - "Tornadoes": akumalib/entities/tornadoes.md
+          - "Holding spheres": akumalib/entities/holding-spheres.md
+          - "Torn ground": akumalib/entities/torn-ground.md
+          - "Ground marks": akumalib/entities/ground-marks.md
+          - "Decoys": akumalib/entities/decoys.md
+          - "Squads": akumalib/ability-base-classes/squads.md
+          - "Catchable creatures": akumalib/entities/creatures.md
+          - "Writing a catchable creature": akumalib/entities/writing-a-creature.md
+          - "Traps": akumalib/entities/traps.md
+          - "Shared beasts": akumalib/entities/beasts.md
+          - "Dragon Number Thirteen": akumalib/entities/dragon-thirteen.md
+          - "NPC looks": akumalib/entities/npc-looks.md
+          - "NPC clothes": akumalib/entities/npc-armour.md
+          - "NPC names": akumalib/entities/npc-names.md
+          - "Walking onto blocks": akumalib/entities/walking-onto-blocks.md
+          - "Strike, leave, come back": akumalib/entities/hit-and-run.md
+          - "No punch in the middle of a technique": akumalib/entities/held-melee.md
+          - "How long a form is held": akumalib/entities/form-hold.md
+          - "Devil Fruits on NPCs": akumalib/utilities/npc-fruits.md
+          - "Spawn posts": akumalib/utilities/spawn-posts.md
       - Players and races:
-          - Races: akumalib/utilities/races.md
-          - Grafted traits: akumalib/utilities/traits.md
-          - Character creator: akumalib/utilities/character-creator.md
-          - Titles: akumalib/utilities/titles.md
-          - Doriki and Cola: akumalib/utilities/doriki.md
-          - Currency: akumalib/utilities/currency.md
-          - Devil Fruits: akumalib/utilities/devil-fruits.md
-          - Devil Fruits on NPCs: akumalib/utilities/npc-fruits.md
-          - SMILEs: akumalib/utilities/smiles.md
-          - Second fruits: akumalib/utilities/second-fruits.md
-          - Replaced fruits: akumalib/utilities/replaced-fruits.md
-          - Taught arts: akumalib/utilities/taught-arts.md
-          - Form transformations: akumalib/utilities/morph-transitions.md
-          - Races by data pack: akumalib/utilities/races-by-datapack.md
-          - Prisons: akumalib/utilities/prisons.md
-          - Swallowed bodies: akumalib/utilities/swallowed-bodies.md
-          - Suction: akumalib/utilities/suction.md
-          - Hold budget: akumalib/utilities/hold-budget.md
-          - Pinned bodies: akumalib/utilities/pins.md
+          - "Races": akumalib/utilities/races.md
+          - "Race size and slider": akumalib/size/race-size.md
+          - "Races by data pack": akumalib/utilities/races-by-datapack.md
+          - "Grafted traits": akumalib/utilities/traits.md
+          - "Character creator": akumalib/utilities/character-creator.md
+          - "Taught arts": akumalib/utilities/taught-arts.md
+          - "Doriki and Cola": akumalib/utilities/doriki.md
+          - "Currency": akumalib/utilities/currency.md
+          - "Titles": akumalib/utilities/titles.md
+          - "The civilian faction": akumalib/core-concepts/civilian-faction.md
+          - "Prisons": akumalib/utilities/prisons.md
+          - "Professions": akumalib/professions/index.md
+          - "Levels and XP": akumalib/professions/levels-and-xp.md
+          - "Solo and Crew modes": akumalib/professions/solo-and-crew.md
+          - "Screen, perks and boosts": akumalib/professions/screen-perks-and-boosts.md
+          - "Workstations": akumalib/professions/workstations.md
+          - "Gathering": akumalib/professions/gathering.md
+          - "Talent webs": akumalib/professions/talent-webs.md
+      - World:
+          - "Worldgen and dimensions": akumalib/worldgen/index.md
+          - "Cell grids": akumalib/utilities/cells.md
+          - "Features that avoid each other": akumalib/utilities/footprints.md
+          - "Blocks": akumalib/utilities/blocks.md
+          - "Protected areas": akumalib/utilities/protection.md
+          - "Dimension travel": akumalib/utilities/dimension-travel.md
+          - "Asking the overworld": akumalib/utilities/overworld-lookup.md
+          - "Pocket worlds": akumalib/utilities/pocket-worlds.md
+          - "Mending zones": akumalib/utilities/mending-zones.md
+          - "Bodies, seats and places": akumalib/utilities/bodies-and-places.md
           - "Does a body get out?": akumalib/utilities/getting-out.md
-          - Test players: akumalib/utilities/test-players.md
-      - Ability base classes:
-          - akumalib/ability-base-classes/index.md
-          - Zones: akumalib/ability-base-classes/zones.md
-          - Spreading blocks: akumalib/ability-base-classes/spreading-blocks.md
-          - Terrain: akumalib/ability-base-classes/terrain.md
-          - Logia terrain: akumalib/ability-base-classes/logia-terrain.md
-          - Passives: akumalib/ability-base-classes/passives.md
-          - Movement: akumalib/ability-base-classes/movement.md
-          - Under the ground: akumalib/ability-base-classes/underground.md
-          - Baton and spear techniques: akumalib/ability-base-classes/weapon-techniques.md
-          - Grabs: akumalib/ability-base-classes/grabs.md
-          - Carries: akumalib/ability-base-classes/carries.md
-          - Squads: akumalib/ability-base-classes/squads.md
-          - Waves: akumalib/ability-base-classes/waves.md
-          - Dives and gusts: akumalib/ability-base-classes/dives-and-gusts.md
-          - Items and blocks: akumalib/ability-base-classes/items-and-blocks.md
-          - Giants of matter: akumalib/ability-base-classes/giants.md
-          - Awakened Zoan: akumalib/ability-base-classes/awakened-zoan.md
-      - Utilities:
-          - akumalib/utilities/index.md
-          - Targeting: akumalib/utilities/targeting.md
-          - Protected areas: akumalib/utilities/protection.md
-          - Effects: akumalib/utilities/effects.md
-          - Effect owners: akumalib/utilities/effect-owners.md
-          - Short sight and fog: akumalib/utilities/sight-and-fog.md
-          - Haki techniques: akumalib/utilities/haki-cost.md
-          - Attribute bonuses: akumalib/utilities/attribute-bonuses.md
-          - Pulls: akumalib/utilities/motion.md
-          - Sweeps and late steps: akumalib/utilities/late-rushes.md
-          - Deferred work: akumalib/utilities/tick-queue.md
-          - Mixins and new versions of the base mod: akumalib/utilities/mixin-report.md
-          - Other helpers:
-              - akumalib/utilities/other-helpers.md
-              - For abilities: akumalib/utilities/ability-helpers.md
-              - Bodies, seats and places: akumalib/utilities/bodies-and-places.md
-              - Ammo, stores and markers: akumalib/utilities/ammo-stores-and-markers.md
-              - Long rays and heavy work: akumalib/utilities/rays-and-heavy-work.md
-      - Animations:
-          - akumalib/animations/index.md
-          - Choosing a pose: akumalib/animations/choosing-a-pose.md
-          - Writing an animation: akumalib/animations/writing-an-animation.md
-          - Animations on morphs: akumalib/animations/morphs.md
-          - Hands and armour: akumalib/animations/hands-and-armour.md
-          - First-person limbs: akumalib/animations/first-person-limbs.md
-      - Entities:
-          - akumalib/entities/index.md
-          - Projectiles: akumalib/entities/projectiles.md
-          - Tornadoes: akumalib/entities/tornadoes.md
-          - Catchable creatures: akumalib/entities/creatures.md
-          - Writing a catchable creature: akumalib/entities/writing-a-creature.md
-          - Traps: akumalib/entities/traps.md
-          - Decoys: akumalib/entities/decoys.md
-          - Holding spheres: akumalib/entities/holding-spheres.md
-          - Torn ground: akumalib/entities/torn-ground.md
-          - Ground marks: akumalib/entities/ground-marks.md
-          - NPC looks: akumalib/entities/npc-looks.md
-          - NPC clothes: akumalib/entities/npc-armour.md
-          - Walking onto blocks: akumalib/entities/walking-onto-blocks.md
-          - Strike, leave, come back: akumalib/entities/hit-and-run.md
-          - No punch in the middle of a technique: akumalib/entities/held-melee.md
-          - How long a form is held: akumalib/entities/form-hold.md
-          - NPC names: akumalib/entities/npc-names.md
-          - Dragon Number Thirteen: akumalib/entities/dragon-thirteen.md
-          - Shared beasts: akumalib/entities/beasts.md
-      - Professions:
-          - akumalib/professions/index.md
-          - Levels and XP: akumalib/professions/levels-and-xp.md
-          - Screen, perks and boosts: akumalib/professions/screen-perks-and-boosts.md
-          - Solo and Crew modes: akumalib/professions/solo-and-crew.md
-          - Command and saved data: akumalib/professions/command-and-saves.md
-          - Workstations: akumalib/professions/workstations.md
-          - Advancements: akumalib/professions/advancements.md
-          - Gathering: akumalib/professions/gathering.md
-          - Talent webs: akumalib/professions/talent-webs.md
-      - The world:
-          - akumalib/worldgen/index.md
-          - Cell grids: akumalib/utilities/cells.md
-          - Features that avoid each other: akumalib/utilities/footprints.md
-          - Blade trees: akumalib/utilities/blade-trees.md
-          - Asking the overworld: akumalib/utilities/overworld-lookup.md
-          - Dimension travel: akumalib/utilities/dimension-travel.md
-          - Pocket worlds: akumalib/utilities/pocket-worlds.md
-          - Mending zones: akumalib/utilities/mending-zones.md
-          - Spawn posts: akumalib/utilities/spawn-posts.md
-          - Jigsaw pools: akumalib/utilities/jigsaw.md
-          - World events: akumalib/utilities/world-events.md
-          - Loot injection:
-              - akumalib/loot-injection/index.md
-              - Devil Fruit boxes: akumalib/loot-injection/devil-fruit-boxes.md
-              - Chests: akumalib/loot-injection/chests.md
-      - Blocks, visuals and screens:
-          - Blocks: akumalib/utilities/blocks.md
-          - Drawn ground: akumalib/utilities/drawn-ground.md
-          - Lines: akumalib/utilities/lines.md
-          - Shared particles: akumalib/utilities/particles.md
-          - Zone effects: akumalib/utilities/zone-effects.md
-          - Drawn fire: akumalib/utilities/drawn-fire.md
-          - Form tints: akumalib/utilities/form-tints.md
-          - A matter on the bare skin: akumalib/utilities/bare-skin-matter.md
-          - A body in pieces: akumalib/utilities/body-pieces.md
-          - A blow going through a Logia: akumalib/utilities/logia-dodge.md
-          - Tooltips: akumalib/utilities/tooltips.md
-          - Screens: akumalib/utilities/screens.md
-      - Fixes to the base mod: akumalib/utilities/base-mod-fixes.md
-      - Changelog: akumalib/changelog.md
+          - "Chests": akumalib/loot-injection/chests.md
+          - "Jigsaw pools": akumalib/utilities/jigsaw.md
+          - "World events": akumalib/utilities/world-events.md
+          - "Blade trees": akumalib/utilities/blade-trees.md
+      - Reference:
+          - "Every class": akumalib/classes.md
+          - "The registry": akumalib/core-concepts/registry.md
+          - "What the library registers": akumalib/core-concepts/library-registrations.md
+          - "Command and saved data": akumalib/professions/command-and-saves.md
+          - "Advancements": akumalib/professions/advancements.md
+          - "What SIZE does to a body": akumalib/size/body.md
+          - "Bodies taller than a man": akumalib/size/big-bodies.md
+          - "Melee": akumalib/size/melee.md
+          - "Settings and tests": akumalib/size/settings-and-tests.md
+          - "Hits and sizes written by hand": akumalib/size/written-sizes.md
+          - "The ability context": akumalib/size/ability-context.md
+          - "Test players": akumalib/utilities/test-players.md
+          - "Long rays and heavy work": akumalib/utilities/rays-and-heavy-work.md
+          - "Fixes to the base mod": akumalib/utilities/base-mod-fixes.md
+          - "Mixins and new versions of the base mod": akumalib/utilities/mixin-report.md
+          - "Changelog": akumalib/changelog.md

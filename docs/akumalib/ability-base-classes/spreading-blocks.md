@@ -1,80 +1,79 @@
-# Spreading blocks: `SpreadingBlockAbility`
+---
+title: Zones that change the ground
+description: Ice, sand or lava that spreads round the user, acts on whoever stands on it, and is given back at the end. SpreadingBlockAbility.
+classes: [SpreadingBlockAbility]
+---
 
-A zone that replaces the ground under it with a block of your choice as it grows, applies effects to what stands on it, optionally hardens into a second block, and **puts every original block back** when it closes.
+# Zones that change the ground
 
-## What to implement
+Ice, sand, lava: the ground turns into a block of yours as the zone grows, acts on whoever stands on it, and **every block comes back** when the zone closes.
 
-```java
-public class MyGroundZoneAbility extends SpreadingBlockAbility {
+## Example
 
-    public MyGroundZoneAbility(AbilityCore<MyGroundZoneAbility> core) {
-        super(core);
-        this.maxRadius = 30;
-        this.blocksPerTick = 40;
-    }
+<!-- code: IceFieldAbility#main title="IceFieldAbility.java" -->
 
-    @Override
-    protected BlockState getSpreadBlock() {
-        return Blocks.PACKED_ICE.defaultBlockState();
-    }
-
-    @Override
-    protected void onSpreadTick(LivingEntity entity, int elapsedTicks) {
-        // per-tick work while the zone is active
-    }
-
-    @Override
-    protected void applyEffectToLivingEntityInZone(LivingEntity owner, LivingEntity target, int elapsedTicks) {
-        // same rule as ZoneAbility: this is a pulse
-    }
-}
-```
-
-Optional overrides: `getHardenedBlock()` (`null` for no hardening), `onChargeEndTransition`, `easeRadiusProgress` (the shape of the expansion), `canReplaceBlock`, `canReplaceSubSurfaceBlock`, `isSurfaceBlock`, `getEffectsToClearOnEnd`, `onZoneEndBlocks`.
+The player uses it as a [zone](zones.md#lifecycle): press to grow, press again to open it early, press again to close it.
 
 ## Settings
 
-| Field | Default | Meaning |
+| Field | Default | What it does |
 |---|---|---|
-| `maxRadius` | `15` | radius at a full charge |
-| `chargeTime`, `minChargeTime` | `240`, `60` | as for `ZoneAbility` |
-| `zoneTime` | `600` | ticks the zone holds |
-| `minCooldown`, `maxCooldown` | `2400` | the proportional cooldown only rewards an early release when `minCooldown < maxCooldown` |
-| `blocksPerTick` | `3` | propagation budget, in **blocks** |
-| `burstMultiplier` | `3` | cap on a single tick: `burstMultiplier x blocksPerTick` |
-| `surfaceLayers` | `1` | blocks converted per column, from the surface down |
-| `surfaceScanUp`, `surfaceScanDown` | `4`, `8` | vertical window searched for each column's surface |
-| `hardenTicks` | `30` | ticks to lay the hardened block |
-| `restoreTicks` | `30` | ticks to restore the original blocks |
+| `maxRadius` | `15` | radius at a full charge, in blocks |
+| `chargeTime`, `minChargeTime` | `240`, `60` | time to reach it, and the soonest a second press opens it |
+| `zoneTime` | `600` | how long it stays open, in ticks |
+| `minCooldown`, `maxCooldown` | `2400` | the cooldown, by the size reached. To shorten it, lower **both** |
+| `setEffectsTickInterval(ticks)` | `20` | time between two calls on each body |
+| `blocksPerTick` | `3` | how many blocks change each tick |
+| `surfaceLayers` | `1` | how deep, in blocks |
 
-## Throughput: four budgets
+Raise `blocksPerTick` with the radius, or the zone never gets as wide as you wrote.
 
-A large zone touches tens of thousands of blocks, and each phase has its own ceiling. Forgetting one produces a lag spike at a precise moment.
+??? note "Settings for a big zone"
 
-| Phase | Setting | What goes wrong |
-|---|---|---|
-| propagation | `blocksPerTick`, capped by `burstMultiplier` | the front never reaches the advertised radius, or a single tick places thousands of blocks |
-| hardening | `hardenTicks` | the server freezes the moment the zone reaches full size |
-| restore | `restoreTicks` | the default of 30 ticks is thousands of `setBlock` calls per tick on a huge zone |
-| memory | `surfaceLayers` | the original state of **every** converted block is kept for the zone's lifetime |
+    | Field | Default | What it does |
+    |---|---|---|
+    | `burstMultiplier` | `3` | one tick never changes more than this many times `blocksPerTick` |
+    | `hardenTicks` | `30` | time to lay the second block, if you have one, 200 blocks a tick at most |
+    | `restoreTicks` | `30` | time to give everything back |
+    | `surfaceScanUp`, `surfaceScanDown` | `4`, `8` | how far up and down it looks for the ground |
 
-!!! warning "`blocksPerTick` counts blocks, not columns"
-    Going to three layers without raising the budget divides the speed of the front by three. The total work to reach `maxRadius` is fixed: halving `chargeTime` means doubling `blocksPerTick`.
+    - `blocksPerTick` counts blocks, not columns: three layers go three times slower.
+    - Past 40 blocks of radius, hills and valleys are missed: try `8` up and `32` down.
+    - An example for a radius of 110 with three layers, about 114,000 blocks: `chargeTime` 110, `blocksPerTick` 520, `burstMultiplier` 2, `restoreTicks` 160.
 
-For reference, a radius-110 zone with three layers (about 114,000 blocks) runs well at `chargeTime=110`, `blocksPerTick=520`, `burstMultiplier=2`, `hardenTicks=160`, `restoreTicks=160`. Past a radius of about 40, valleys and hollows fall outside the default `+4 / -8` surface window and stay unconverted for good: raise it to around `+8 / -32`.
+## What you write
+
+| Method | What for |
+|---|---|
+| `getSpreadBlock()` | the block it lays |
+| `applyEffectToLivingEntityInZone(owner, target, ticks)` | for **every** body on it but the user, friends too: ask `AkumaAim.mayFight`, as above |
+| `onSpreadTick(owner, ticks)` | each tick while it is open |
+| `getHardenedBlock()` | a second block that replaces the first once the zone is full. `null`: none |
+| `getEffectsToClearOnEnd()` | the effects to take off everybody at the end |
+| `canReplaceBlock`, `canReplaceSubSurfaceBlock` | which blocks may change, on top and below |
+| `onChargeEndTransition(owner)`, `onZoneEndBlocks(level)` | when it opens, when it closes |
+
+From another ability: `getCenterPos()`, `getCurrentRadius()`, `getPlacedBlocks()`. To eat some of the zone, call `consumePlacedBlocks(user, positions)`: removed by hand, those blocks would leave holes for good.
 
 ## Traps
 
-!!! warning "Three rules when you subclass it"
-    1. **Reject your own blocks in `canReplaceBlock`.** The default accepts any block with a solid top face. A zone spreading over blocks another ability of the same fruit placed records them as "original" and puts them back **permanently** at the end.
-    2. **Override both replacement predicates together.** Layers below the surface go through `canReplaceSubSurfaceBlock`, not `canReplaceBlock`. The surface predicate requires a solid top face, which would stop the descent at the first dirt path or leaf block. A subclass overriding one must override the other.
-    3. **Take down the blocks you place yourself in `onZoneEndBlocks`.** The zone only restores what **it** converted. A wall raised from `onChargeEndTransition` is invisible to the restore and would stand forever. Take such blocks down in `onZoneEndBlocks(Level)`, which runs at a normal close **and** on the disconnect path, so it must be safe to run twice.
+!!! danger "Add to `canReplaceBlock`, never replace it"
+    Say no to what you want to spare, then `return super.canReplaceBlock(...)`. Without `super`, chests come back empty, and bedrock and protected areas are changed too.
 
-## Good to know
+!!! warning "Refuse the blocks of your other abilities"
+    The zone would take a block your own fruit has placed for the real ground, and put it back for good. Refuse it in both `canReplaceBlock`, for the top, and `canReplaceSubSurfaceBlock`, for what is below.
 
-- **Zones are restored when their holder leaves.** The restore is normally driven by the ability's own ticks, which stop the moment the holder leaves: a disconnect, a dimension change, a server shutdown. The zone registers itself so it can be restored from outside, and the library's `SpreadingBlockCleanupHandler` does it on `PlayerLoggedOutEvent`, `EntityLeaveLevelEvent` and `ServerStoppingEvent`. You wire nothing. An addon that still ships its own copy of that handler, from before the library had one, can keep it until its next library update: a zone restores once and is found gone the second time.
-- **Reading the zone from another ability.** `getCenterPos()` is where the zone was opened (`null` when it is closed), `getCurrentRadius()` how far it has spread, `getContinuityElapsedTicks()` how long it has been open, and `getPlacedBlocks()` every position it converted and still tracks, as a list that cannot be changed.
-- **Closing zones from outside.** `SpreadingBlockAbility.restoreZonesOf(entity, level)` puts back at once every zone that entity holds, and `restoreAllZones()` every zone of the server. The library calls them itself when a holder leaves and when the server stops; call them from your own code only for a case of your own (an arena that resets, a command).
-- **Eating your own zone's terrain.** To remove some of the zone's blocks during the zone, call `consumePlacedBlocks(entity, positions)`. It restores those positions and stops tracking them. Removing the blocks by hand would leave a permanent hole.
-- **The ragged edge is intentional.** Conversion thins out towards the frontier on purpose, so a zone ends with a scattered rim rather than a clean disc. Genuine holes near the edge, on the other hand, mean the surface window is too small.
-- **Restoring recomputes the block.** Restoring a block goes through `Block.updateFromNeighbourShapes`, so connections and properties like `snowy` are recomputed. Whatever rested on the converted surface (snow layers, flowers, torches) breaks when the block is replaced and does not come back.
+!!! warning "Take down what you build yourself"
+    The zone gives back only what **it** changed. A wall you raise in `onChargeEndTransition` must go in `onZoneEndBlocks`, which may run twice.
+
+??? note "Good to know"
+    - A user who logs out, changes world, or a server that stops: AkumaLib gives the ground back by itself.
+    - The edge is ragged on purpose. Holes near it mean `surfaceScanDown` is too small.
+    - Flowers, torches and snow lying on the ground break and do not come back.
+    - `SpreadingBlockAbility.restoreZonesOf(user, level)` closes somebody's zones at once, `restoreAllZones()` everybody's: for an arena, a command.
+
+## See also
+
+- [Zones](zones.md): a sphere that leaves the ground alone
+- [Logia terrain](logia-terrain.md): a land that grows with a Logia, and may stay
+- [Blocks](../utilities/blocks.md)

@@ -1,0 +1,5485 @@
+{
+"version": "7.4.0",
+"classes": [
+{
+"name": "AbilityContext",
+"package": "util",
+"kind": "class",
+"text": "The ability context: while a body's ability code runs, every entity search it makes grows with that body, in one place, without a call in the kit",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AbilityIdList",
+"package": "util",
+"kind": "class",
+"text": "A list of ability ids kept in a data pack file, such as `akumalib:tags/abilities/size_exempt.json`: read at every data reload (`readAbilityIds`, as a tag is) and handed to its owner",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "AbilityLifecycle",
+"package": "util",
+"kind": "class",
+"text": "What the base mod leaves undone when an ability is cut short",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AbilityModifiers",
+"package": "util",
+"kind": "class",
+"text": "Which ability put an attribute modifier on an entity",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "AbilityProgress",
+"package": "util",
+"kind": "class",
+"text": "How far along an equipped continuous ability is, for a pose or a model that follows it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AboveTargetAbilityWrapperGoal",
+"package": "api.entities.ai",
+"kind": "class",
+"text": "A technique an NPC uses from the air, right over its target",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AirEffects",
+"package": "api.renderers",
+"kind": "class",
+"text": "The drawn pieces of a technique that stand in the air",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "AkumaAbilityHelper",
+"package": "util",
+"kind": "class",
+"text": "Damage and tooltip helpers for abilities built on Mine Mine no Mi",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaAbilityKeys",
+"package": "init",
+"kind": "class",
+"text": "Component keys for the components this library defines",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaAim",
+"package": "util",
+"kind": "class",
+"text": "Whom a Zoan's body technique reaches",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaAmounts",
+"package": "util",
+"kind": "class",
+"text": "How an amount is written where a player reads it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaAnimations",
+"package": "init",
+"kind": "class",
+"text": "Poses with no fruit identity, registered once so consumers do not each write the same line",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaAttachments",
+"package": "init",
+"kind": "class",
+"text": "AkumaLib's own data on entities",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "AkumaAttributes",
+"package": "init",
+"kind": "class",
+"text": "Attributes the library owns",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaBeasts",
+"package": "init",
+"kind": "class",
+"text": "The shared beasts: the Sphinx, the Basilisk, the Manticore, the venomous spider, the puzzle scorpion and the white wolf, each with its spawn egg (in the game's Spawn Eggs tab)",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "AkumaBiomes",
+"package": "worldgen",
+"kind": "class",
+"text": "The library's biomes, for the lands of the Logia awakenings",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaBlockEntities",
+"package": "init",
+"kind": "class",
+"text": "The library's block entity types",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaBlocks",
+"package": "init",
+"kind": "class",
+"text": "The library's blocks: the lands of the Logia awakenings, for every addon",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaBody",
+"package": "api.races",
+"kind": "class",
+"text": "Who has a body of another shape",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaCells",
+"package": "worldgen",
+"kind": "class",
+"text": "A deterministic grid of jittered cells, each of which may hold a round feature of its own",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaCharges",
+"package": "util",
+"kind": "class",
+"text": "Cutting a charge short from outside without firing it and without leaking what it started",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaCrafting",
+"package": "api.common",
+"kind": "class",
+"text": "The player whose crafting grid's result is being worked out, for a recipe that depends on who crafts",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "AkumaCreator",
+"package": "api.creator",
+"kind": "class",
+"text": "The character creator book's extension point",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaCriteria",
+"package": "api.advancements",
+"kind": "class",
+"text": "AkumaLib's advancement triggers, for addons' advancement JSON",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaCurrency",
+"package": "util",
+"kind": "class",
+"text": "Reads, gives and takes the base mod's currencies - Belly and Extol - which are values on the player, not items",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaDataComponents",
+"package": "init",
+"kind": "class",
+"text": "What AkumaLib writes on item stacks",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "AkumaDevilFruits",
+"package": "util",
+"kind": "class",
+"text": "Reads a living entity's Devil Fruit, as Mine Mine no Mi keeps it (read from its bytecode, 0.11.5): which fruit, of which type, whether its user is transformed, and its abilities' cooldowns",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaDials",
+"package": "api.races",
+"kind": "class",
+"text": "A race's mastery of dials, for an addon's own dials (Sky Island's Jet, Ball and Water Dials), so that the addon reads it without depending on the race mod",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaDimensionTravel",
+"package": "worldgen",
+"kind": "class",
+"text": "Moving a body - and whatever it is riding, and whoever is riding it - from one dimension to another, with a velocity that survives the trip",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaDwarves",
+"package": "api.races",
+"kind": "class",
+"text": "Who wears the dwarves' bushy tail and pointed nose (`client.race.DwarfFeaturesModel`)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaEffectGroups",
+"package": "api.effects",
+"kind": "class",
+"text": "Groups of effects that never stack",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaEffects",
+"package": "init",
+"kind": "class",
+"text": "Effects the library owns",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaEntities",
+"package": "init",
+"kind": "class",
+"text": "The library's own entities",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaFishmen",
+"package": "api.races",
+"kind": "class",
+"text": "Who wears the fishman features (muzzle, fins, gills: `client.race.FishmanFeaturesModel`)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaFlight",
+"package": "util",
+"kind": "class",
+"text": "Switching a flight passive on and off with the forms that grant it - what the base mod's `PhoenixFlyPointAbility` does in its continuity start and end events",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaFootprints",
+"package": "worldgen",
+"kind": "class",
+"text": "The overworld features of several addons' `AkumaCells` grids, in one list, so that they avoid each other",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "AkumaGauge",
+"package": "util",
+"kind": "class",
+"text": "The HUD gauge every ability gauge draws",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaHorns",
+"package": "api.races",
+"kind": "class",
+"text": "Who wears curved horns (`client.race.HornsModel`): players of the races declared here, main race or sub-race, by registry name",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaI18n",
+"package": "init",
+"kind": "class",
+"text": "Translation keys owned by the library",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaItems",
+"package": "init",
+"kind": "class",
+"text": "The library's own items",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaJigsaw",
+"package": "worldgen",
+"kind": "class",
+"text": "Adds pieces to jigsaw pools another mod owns - a village's decorations, say - without replacing its pool files (a datapack pool file replaces the whole pool, and breaks at the other mod's next update)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaLayers",
+"package": "init",
+"kind": "class",
+"text": "Attaches the library's render layers to every living entity renderer and every player skin",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaLines",
+"package": "api.common",
+"kind": "class",
+"text": "Lines between two anchors - a rope, a thread, a tether - drawn on the client as real geometry",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaLooks",
+"package": "api.entities.looks",
+"kind": "class",
+"text": "Gives an NPC its generated look, drawn from a seed",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaLootModifiers",
+"package": "init",
+"kind": "class",
+"text": "Global loot modifier codecs the library owns",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaMenus",
+"package": "init",
+"kind": "class",
+"text": "The library's menu types. One `WORKSTATION` serves every workstation of every addon",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaMerfolk",
+"package": "api.races",
+"kind": "class",
+"text": "Who has a fish tail in the water and legs on land",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaMinks",
+"package": "api.races",
+"kind": "class",
+"text": "Who wears the mink features (`client.race.MinkFeaturesModel`: ears, muzzle, tail, a lion's mane, a bull's horns), in place of the base mod's own drawing",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaMotion",
+"package": "util",
+"kind": "class",
+"text": "Moving a body toward a point - a target reeled in, a user thrown at an anchor, loot drawn to hand - or along a direction - a gust, a charge, a thrown bale",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaNpcKinds",
+"package": "api.entities",
+"kind": "class",
+"text": "Men and women among the base mod's NPCs, as Impel Down's prisoners",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaNpcRaces",
+"package": "api.races",
+"kind": "class",
+"text": "The races an addon's NPCs can take, so that an addon placing NPCs (Impel Down's prisoners) gives them a race of a race mod (Race Race no Mi) without depending on it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaParticleProviders",
+"package": "client",
+"kind": "class",
+"text": "The library's particles bound to their drawings, and the motions the base mod's `SimpleParticle` lacks, for any addon's own providers",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaParticles",
+"package": "init",
+"kind": "class",
+"text": "General particles for every addon",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaProfessionRegistry",
+"package": "api.professions",
+"kind": "class",
+"text": "The `akumalib:professions` registry",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaProfessions",
+"package": "api.professions",
+"kind": "class",
+"text": "The entry point for reading and granting profession XP",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaProtection",
+"package": "util",
+"kind": "class",
+"text": "The base mod's protected-area rules, for the positions it does not check itself",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaRaces",
+"package": "api.races",
+"kind": "class",
+"text": "What an addon's race needs from the base mod beyond its registration in the `RACES` registry",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaRacialLooks",
+"package": "api.races",
+"kind": "class",
+"text": "The base mod's own race features (a mink's ears and tail, drawn by its `RacialFeaturesLayer`) on a body that holds a grafted trait (`AkumaTraits`): the trait names the race whose features it wears",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaReactions",
+"package": "api.effects",
+"kind": "class",
+"text": "What happens when an element meets a state",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaRegistry",
+"package": "util",
+"kind": "class",
+"text": "Every `DeferredRegister` a Mine Mine no Mi addon needs, plus the naming conventions that go with them, bound to one mod id",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaRolls",
+"package": "api.entities",
+"kind": "class",
+"text": "One roll for every look picked from an entity",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaRoom",
+"package": "util",
+"kind": "class",
+"text": "Where a body fits: for a technique that leaves its user, or what it moved, somewhere the world may have filled; and whether a body gets out of where it stands (`getsOut`): a prison's cell, a cage, a pocket",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaShapes",
+"package": "api.common",
+"kind": "class",
+"text": "The block shapes an ability lays or replaces, sized by its user",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaSize",
+"package": "util",
+"kind": "class",
+"text": "The size system: how much a big body's abilities grow",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaSnakes",
+"package": "api.races",
+"kind": "class",
+"text": "Who wears a snake over the body (`client.race.SnakeScarfModel`), as the Kuja of Amazon Lily",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaSourceTooltip",
+"package": "util",
+"kind": "class",
+"text": "Text lines for the damage source metadata the base mod's tooltip cannot show",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaSpawnSize",
+"package": "util",
+"kind": "class",
+"text": "The size of what a big body spawns",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaStates",
+"package": "api.effects",
+"kind": "class",
+"text": "States a body can be in, that more than one power answers to",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaStats",
+"package": "util",
+"kind": "class",
+"text": "Reads and grants Mine Mine no Mi's Doriki, as `AkumaCurrency` does the Belly",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaSweep",
+"package": "util",
+"kind": "class",
+"text": "Whom a rush goes through between two places of its user",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "AkumaTalents",
+"package": "api.professions.talents",
+"kind": "class",
+"text": "A player's talents: what he took in each profession's `TalentWeb`, and the points he has left",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaTargeting",
+"package": "util",
+"kind": "class",
+"text": "Picking the one target a technique is aimed at, or the point it is aimed at",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaThirdEyes",
+"package": "api.races",
+"kind": "class",
+"text": "Who wears a third eye on the forehead, as the Three-Eye tribe",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaTickQueue",
+"package": "util",
+"kind": "class",
+"text": "Work to run on a later server tick",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaTitles",
+"package": "api.titles",
+"kind": "class",
+"text": "The entry point for titles (`Title`): registering them, granting them, wearing them",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaTraits",
+"package": "api.races",
+"kind": "class",
+"text": "Traits grafted on a body, over its race (the Lineage Factor: Germa 66's modified children, the Seraphim's Lunarian traits)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AkumaUseChecks",
+"package": "util",
+"kind": "class",
+"text": "Use checks any technique may take, as values for `addCanUseCheck`",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "AkumaWorldEvents",
+"package": "api.events.world",
+"kind": "class",
+"text": "World events: the entry point to register a `WorldEventType`, and to see, start and stop the `WorldEvent`s running",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AmmoSources",
+"package": "util",
+"kind": "class",
+"text": "Places other than the inventory a player's weapons take their ammunition from",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AmplificationBus",
+"package": "api.abilities",
+"kind": "class",
+"text": "How a morph tells the rest of its fruit's kit that it is up",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AmplifiedPresentation",
+"package": "api.abilities",
+"kind": "class",
+"text": "The name and icon a technique wears while its fruit's morph is up",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Animation",
+"package": "api.animations",
+"kind": "class",
+"text": "The base of a pose of your own: about twenty lines that set the angles of the body",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AnimationRenderTracker",
+"package": "client",
+"kind": "class",
+"text": "Tracks entities currently playing animations that should suppress armor/overlay rendering",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ApproachFlightGoal",
+"package": "api.entities.ai",
+"kind": "class",
+"text": "`APPROACH`, the default flight of an NPC fruit user",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "ArmCoating",
+"package": "client.firstperson",
+"kind": "class",
+"text": "The coating the base mod draws on a limb - armament Haki above all - read the way its `BodyCoatingLayer` reads it, so a graft on the hand (Kama Tsume's nails) can be coated too",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ArmGesture",
+"package": "client.firstperson",
+"kind": "interface",
+"text": "One first-person gesture of an `ArmGestures` table",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ArmGestures",
+"package": "client.firstperson",
+"kind": "class",
+"text": "A fruit's gestures in first person",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Arrests",
+"package": "api.factions",
+"kind": "class",
+"text": "A player beaten by a faction is not killed but arrested",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Art",
+"package": "api.arts",
+"kind": "class",
+"text": "A fighting art that is taught",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Arts",
+"package": "api.arts",
+"kind": "class",
+"text": "The arts that are taught: who knows one, the mark a teacher sets, the node condition that closes a technique to who does not know its art, and the count of a technique's uses for a mastery",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ArtTeacherEntity",
+"package": "api.entities",
+"kind": "abstract class",
+"text": "A teacher of an art (`Arts`): the base mod's trainer (its window, its trials), who gives the art's trial to whom may begin it (`canStart`) and keeps it in his list while it is under way, so that any teacher of the art takes it back",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ArtTeachers",
+"package": "api.arts",
+"kind": "class",
+"text": "Where an art's teachers are met",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ArtTrialQuest",
+"package": "api.arts",
+"kind": "class",
+"text": "The trial that teaches an art",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AttributeBonusHelper",
+"package": "util",
+"kind": "class",
+"text": "A modifier's identity is its id on 1.21.1",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AuraAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A passive that acts on every enemy near its user",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AutoAwakenedForms",
+"package": "api.morph",
+"kind": "class",
+"text": "Automatic awakened Zoan forms",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AwakenedLines",
+"package": "api.abilities",
+"kind": "class",
+"text": "Tooltip lines that read a man's number, or the awakened one in gold for who has awakened the fruit the ability comes from",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "Awakenings",
+"package": "api.abilities",
+"kind": "class",
+"text": "Awakening abilities: the techniques a Devil Fruit gives once it is awakened, whichever addon adds them",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AwakenSmoke",
+"package": "api.morph",
+"kind": "class",
+"text": "Where and in what colour a form wears the awakening smoke",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AwakenTooltipHelper",
+"package": "util.tooltip",
+"kind": "class",
+"text": "Tooltip lines for a zone: its size, charge and duration",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AwakenZoanAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "An awakened Zoan form written by hand, with its smoke",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "AwakenZoanMorphRenderer",
+"package": "api.renderers.morphs",
+"kind": "class",
+"text": "A morph renderer that carries the awakened-zoan smoke",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BareHand",
+"package": "util",
+"kind": "class",
+"text": "A blow dealt as if its user held no sword",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "BarkeeperRumourEvent",
+"package": "api.events.world",
+"kind": "abstract class",
+"text": "Fired on NeoForge's bus, server side, when a player asks a Mine Mine no Mi barkeeper for a rumour (`tell`): the place for an addon's own rumours",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "BarrelRollAnimation",
+"package": "api.animations",
+"kind": "class",
+"text": "A barrel roll: the body spins about the axis it is facing along, arms and legs held in",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BaseModAccess",
+"package": "util",
+"kind": "class",
+"text": "The base mod's private fields an addon has to reach, through AkumaLib's accessors instead of reflection by name",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BaseModGuards",
+"package": "util",
+"kind": "class",
+"text": "Safe versions of two things the base mod does to a collection while it reads it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BaseRaceTraits",
+"package": "api.races",
+"kind": "class",
+"text": "The traits of the base mod's races",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BasiliskAbilities",
+"package": "api.entities.beasts.basilisk",
+"kind": "class",
+"text": "The Basilisk's three moves, each a cast of the base mod's charge component timed on its model's key moments",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BasiliskEntity",
+"package": "api.entities.beasts",
+"kind": "class",
+"text": "The Basilisk (since 7.3.0): a rooster before, a snake of some twenty metres behind",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BeastBar",
+"package": "api.entities.beasts",
+"kind": "class",
+"text": "The bar of a boss beast (the Basilisk, or any boss an addon gives one; the Sphinx has its own): over the screens of the players within `RANGE` blocks while it fights",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BeastKeeper",
+"package": "api.entities.beasts",
+"kind": "interface",
+"text": "Who keeps a `WildBeast`: an addon that puts the beasts to work (a prison's guard beasts, a tamer's pets) in place of their wild life",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BeastLeash",
+"package": "api.entities.beasts",
+"kind": "class",
+"text": "The leashed beasts (`WildBeast`s, and any mob an addon `arm`s) against whoever fights them from out of their reach",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BeastMove",
+"package": "api.entities.beasts",
+"kind": "abstract class",
+"text": "A move of a beast (`WildBeast`): a cast through the base mod's charge component, the creature held still and posed meanwhile, then `strike`",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BeastRoar",
+"package": "api.entities.beasts",
+"kind": "class",
+"text": "The roar of a leashed beast at one out of its reach (`BeastLeash`; one roar for all): a cast of `CAST` ticks, the beast still and roaring, then a shock wave runs straight to him, seen and heard, and lands half its blow if he is still in sight",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BigFormsStand",
+"package": "api.morph",
+"kind": "class",
+"text": "A form bigger than a man stays on its feet when its box meets a block",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BiomeFog",
+"package": "api.worldgen",
+"kind": "class",
+"text": "A thick fog per biome: a biome file carries its fog's colour, never its distance, which vanilla thickens only in the Nether, under water, in lava and powder snow, and under blindness or darkness",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BiomeNames",
+"package": "api.common",
+"kind": "class",
+"text": "Biome lists in words, for tooltips (the recipe viewers' \"where\" lines): biome ids and `tags`, the tags resolved on the server into their biomes, each named by its translation key (`biome..`), a few to a line, indented in grey",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlackHoleMarks",
+"package": "util",
+"kind": "class",
+"text": "Gives back the blocks Black Hole has turned to darkness when their user goes",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BladeForest",
+"package": "api.worldgen",
+"kind": "record",
+"text": "A forest of blade trees: red conifers of steel, spaced apart, with glades and a ragged edge, whose needles start two or three blocks up so that one walks under them",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BladeLeavesBlock",
+"package": "api.blocks",
+"kind": "class",
+"text": "The needles of a blade tree",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BladeTreeFeature",
+"package": "api.worldgen",
+"kind": "class",
+"text": "One blade tree in a world, `akumalib:blade_tree`: the shape of `BladeForest`, its kind, height and radius drawn by the feature's random, on a floor that holds it, its needles only where the place is free (air or what a tree replaces)",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BlockHighlightManager",
+"package": "api.common",
+"kind": "class",
+"text": "Outlines a set of block positions through terrain, for one player, for a while",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlockOverlayManager",
+"package": "api.common",
+"kind": "class",
+"text": "Colours blocks on the screen, without changing them",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlockPassageAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A technique during which its user passes through blocks",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlockScan",
+"package": "util",
+"kind": "class",
+"text": "Whether a box of blocks can hold a kind of block at all, asked of the chunk sections instead of every block",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlockShapeSize",
+"package": "util",
+"kind": "class",
+"text": "The base mod's block shapes grow with their user",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlockTravel",
+"package": "util",
+"kind": "class",
+"text": "Ends the travel through blocks of a user whose power is off",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlockTriggerComponent",
+"package": "api.abilities.components",
+"kind": "class",
+"text": "Tells an ability when its user strikes a block",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlockUseAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A state in which striking a block does something",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlockWaveAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "Base class for abilities that process blocks in an outward radial wave",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlockWrites",
+"package": "util",
+"kind": "class",
+"text": "Tells a mod of every block that changes in a dimension it watches, whoever changed it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BlowPushes",
+"package": "events",
+"kind": "class",
+"text": "\"This blow pushes further\": a passive `mark`s the target and a factor when its blow lands (in the hurt), and every knockback that target takes in that same tick (the hurt's own, a sprint's, an enchantment's) is multiplied by it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BodyCutEvent",
+"package": "api.events.combat",
+"kind": "class",
+"text": "A cut landed on a body that resists cuts",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BodyPieces",
+"package": "api.common",
+"kind": "class",
+"text": "A living body drawn in pieces, not wounded",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "BookScreen",
+"package": "client",
+"kind": "abstract class",
+"text": "A screen in Mine Mine no Mi's open book (`book`): two pages, a wooden arrow at the foot of the left one to go back, and - for a book with more than a page - two arrows and a \"2 / 5\" at the foot of the right one",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BoomerangProjectile",
+"package": "api.entities.projectiles",
+"kind": "abstract class",
+"text": "A projectile that flies out, turns around and comes back to whoever threw it, hitting on both legs of the trip",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BurningBlock",
+"package": "api.blocks",
+"kind": "class",
+"text": "A block that burns as wood does (catches 5, spreads 20, as planks): the paper of Missing's Pasa Pasa no Mi land, its weakness",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BurningSheetsBlock",
+"package": "api.blocks",
+"kind": "class",
+"text": "Loose sheets lying on the ground, a carpet's height, burning as `BurningBlock`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "BurrowAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "Travel under the ground: the user dives into it, moves through it, then bursts out",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "BurrowView",
+"package": "util",
+"kind": "class",
+"text": "The view from behind of a body that goes under the ground and comes out of it (`PASS`)",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "CarryAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "Takes a body and carries it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CatchableCreature",
+"package": "api.entities.creatures",
+"kind": "abstract class",
+"text": "A small creature caught rather than killed",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CatchableCreatureRenderer",
+"package": "api.renderers",
+"kind": "class",
+"text": "Renders a `CatchableCreature` with one texture per variant",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CatchableFlyingCreature",
+"package": "api.entities.creatures",
+"kind": "abstract class",
+"text": "A `CatchableCreature` that flutters",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ChallengeBag",
+"package": "util",
+"kind": "class",
+"text": "What goes with a player's bag through a challenge",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "ChallengeWorlds",
+"package": "util",
+"kind": "class",
+"text": "Three things the base mod's challenges leave behind",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ChargeGuard",
+"package": "api.abilities.components",
+"kind": "class",
+"text": "Tells a charge's end event whether the charge actually finished",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ChoiceScreens",
+"package": "api.common",
+"kind": "class",
+"text": "A choice screen shared by the addons",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CivilianFaction",
+"package": "api.factions",
+"kind": "class",
+"text": "The base mod's Civilian faction, made a player's choice",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CivilianReturn",
+"package": "api.factions",
+"kind": "class",
+"text": "A pirate becomes a civilian again, and a civilian who joins a pirate crew is a pirate",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ClaimEvents",
+"package": "util",
+"kind": "class",
+"text": "Asks the other mods before an ability of the base mod changes a block",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ClientDodges",
+"package": "client.pieces",
+"kind": "class",
+"text": "The blows going through the Logias this client sees (`LogiaDodge`): each opens a body (`DodgeCut`), shows its edge, and closes by itself",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "ClientPieces",
+"package": "client.pieces",
+"kind": "class",
+"text": "The bodies drawn in pieces (`BodyPieces`) as this client shows them",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "CommandReceivers",
+"package": "util",
+"kind": "class",
+"text": "One command receiver per creature",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "ConditionalStatPassiveAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "Base class for a passive that grants attribute bonuses while a condition holds (standing on a given ground, light level, weather...)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CooldownFamily",
+"package": "util",
+"kind": "class",
+"text": "Techniques that share one cooldown",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CraftingAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "Turns the materials the user carries into an item",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CreatorDetails",
+"package": "api.creator",
+"kind": "class",
+"text": "What the character creator book shows of one entry beyond what the base mod knows of it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CreatorEntryData",
+"package": "api.creator",
+"kind": "class",
+"text": "Which of the base mod's and the addons' races and fighting styles a datapack offers in the character creator",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CreatorTab",
+"package": "api.creator",
+"kind": "enum",
+"text": "A tab of the character creator",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CreatureAttackGoal",
+"package": "api.entities.creatures",
+"kind": "class",
+"text": "`ATTACK`: once a player scares the creature, it comes at them and hits - `getAttackDamage`, then `onAttackHit` (a sting's poison, say) - every `COOLDOWN_TICKS`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CreatureCaptureEvent",
+"package": "api.entities.creatures",
+"kind": "class",
+"text": "Fired on the Forge bus, server side, when `capture` catches a creature",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CreatureCaptureTrigger",
+"package": "api.advancements",
+"kind": "class",
+"text": "`akumalib:creature_capture`: the player caught a `CatchableCreature`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CreatureHabitats",
+"package": "api.entities.creatures",
+"kind": "class",
+"text": "Where a catchable creature lives, in words, for the recipe viewers (`ProfessionDrops`' \"where\" lines): the biomes it spawns in in the wild (`CreatureSpawns`) and those traps catch it in (`TrapCatches`), their tags resolved on the server into biome names, with the conditions that go with them (the open sky, a height, which traps)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CreaturePerch",
+"package": "api.entities.creatures",
+"kind": "record",
+"text": "Where a `CatchableCreature` waits, still, until something disturbs it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CreatureReaction",
+"package": "api.entities.creatures",
+"kind": "enum",
+"text": "What a `CatchableCreature` does when a player scares it (comes close without sneaking)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CreatureSpawns",
+"package": "api.entities.creatures",
+"kind": "class",
+"text": "Spawns catchable creatures on the surface around players",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "CutResistantBody",
+"package": "util",
+"kind": "class",
+"text": "A body that resists cuts, and what cuts through it",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "DashAbility",
+"package": "api.abilities.components",
+"kind": "abstract class",
+"text": "A dash, with something to do at its start and at its end",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DataMorphInfo",
+"package": "api.morph",
+"kind": "class",
+"text": "A form given as data: its name is its ability's (or a translation key's), and its texture, box, eyes, shadow, camera zoom and rise, render scale, hidden limbs, partial flag and seat are declared with the chained setters below, once, where the form is made",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DeathXpLoss",
+"package": "api.professions",
+"kind": "enum",
+"text": "What a player's professions lose when they die",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DecoyEntity",
+"package": "api.entities",
+"kind": "abstract class",
+"text": "A copy of a player that the monsters around take for him",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DeskRecruiters",
+"package": "api.factions",
+"kind": "class",
+"text": "Who each desk's recruiter is (`RecruiterDesks`), and where he was last, kept with the Overworld (`data/akumalib_desk_recruiters.dat`)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DiveStrikeAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A dive that ends in one blow",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DodgeEdges",
+"package": "api.renderers",
+"kind": "class",
+"text": "The edge of an opening as its family draws it",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "DodgeMatter",
+"package": "api.renderers",
+"kind": "record",
+"text": "What a Logia's body is seen to be made of when a blow goes through it (`LogiaDodge`)",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "DodgeMatters",
+"package": "api.renderers",
+"kind": "class",
+"text": "The `DodgeMatter`s, each under the id its ability gives, and their textures",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "DomainAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "The parent of the zones: their sounds, and who is inside",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DorikiGainEffect",
+"package": "api.effects",
+"kind": "class",
+"text": "More Doriki from fights while it lasts",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DoubleJumps",
+"package": "api.common",
+"kind": "class",
+"text": "A second jump in the air: jump pressed again while in the air, once until the player lands",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DragonThirteenModel",
+"package": "client.models",
+"kind": "class",
+"text": "Dragon Number Thirteen, the red dragon of Punk Hazard, drawn from the anime and the manga",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DrawnGround",
+"package": "api.common",
+"kind": "class",
+"text": "The ground of an area, read to be drawn over",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "DrawnGrounds",
+"package": "api.renderers",
+"kind": "class",
+"text": "What the renderers of a `DrawnGround` share",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "DwarfFeaturesLayer",
+"package": "client.race",
+"kind": "class",
+"text": "The tail and the nose (`DwarfFeaturesModel`) of whoever `AkumaDwarves` says wears them",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DwarfFeaturesModel",
+"package": "client.race",
+"kind": "class",
+"text": "A dwarf's bushy tail, a big round mass off the small of the back, as big as the body or more",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "DyeLayers",
+"package": "util",
+"kind": "class",
+"text": "The dye layer each player has chosen in the crafting grid",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "EffectBudget",
+"package": "api.common",
+"kind": "class",
+"text": "How much of a drawn effect is worth drawing, by how many are on screen and how far this one is",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "EffectCanvas",
+"package": "api.renderers",
+"kind": "class",
+"text": "Where a technique's drawn pieces (`ZoneEffects`) are put for one frame",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "EffectKinds",
+"package": "util",
+"kind": "class",
+"text": "The kinds of the base mod's effects, read as 1.20.1 read them",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "EffectOwners",
+"package": "util",
+"kind": "class",
+"text": "Who applied an effect to whom",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "EffectShapes",
+"package": "api.common",
+"kind": "class",
+"text": "The points of a technique's drawn light, no drawing",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "EffectsHelper",
+"package": "util",
+"kind": "class",
+"text": "Small calls on effects",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "EntityHighlights",
+"package": "api.common",
+"kind": "class",
+"text": "An entity outlined through walls for one player only - a mind read, a scent followed, a mark - where vanilla's glowing effect shows it to everybody",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "EventClock",
+"package": "api.events.world",
+"kind": "class",
+"text": "When an event comes again and how long it stays, from its settings",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ExternalMorphs",
+"package": "api.morph",
+"kind": "class",
+"text": "A morph put on an entity from outside its own abilities - a curse that turns a player into a toy, a fruit that keeps its user a child",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ExtraLivesAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A passive that keeps its user from dying a few times",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FactionRules",
+"package": "api.factions",
+"kind": "class",
+"text": "Who fights whom whatever the base mod's factions say",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FireBrush",
+"package": "api.renderers",
+"kind": "record",
+"text": "Fire in faces: balls, tongues, roads, arches and whole blasts, all cut out of one sheet, so all of it is one batch",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "FirstPersonLimbs",
+"package": "client.firstperson",
+"kind": "class",
+"text": "Draws a morph model's limb in first person, where the player's own limb is",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FlightAbilityWrapperGoal",
+"package": "api.entities.ai",
+"kind": "class",
+"text": "The flight of an NPC that holds a flying form",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FlurryAbility",
+"package": "api.abilities.weapons",
+"kind": "class",
+"text": "Baton: three quick blows at whoever stands close in front",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FlyAwayGoal",
+"package": "api.entities.creatures",
+"kind": "class",
+"text": "`FLEE` for a `CatchableFlyingCreature`: it flies up and away from a scaring player, to a spot in the air (never down to the ground or into water, where vanilla's flee would send a bird over the sea)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FormHold",
+"package": "api.morph",
+"kind": "class",
+"text": "The least time a body that is not a player keeps a form once it has taken it",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "FormLife",
+"package": "api.morph",
+"kind": "class",
+"text": "The life the server alone takes back from a player is no blow to his own game",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "FormMarks",
+"package": "api.morph",
+"kind": "class",
+"text": "Forms an entity counts as wearing without wearing them",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FormSizes",
+"package": "api.morph",
+"kind": "class",
+"text": "A form that makes its user bigger is a `SIZE` modifier",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FormTints",
+"package": "api.entities.morph",
+"kind": "class",
+"text": "A colour laid on a player's Zoan form or morph",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ForwardRollAnimation",
+"package": "api.animations",
+"kind": "class",
+"text": "A ready-made pose: a roll forward",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FruitFlight",
+"package": "util",
+"kind": "class",
+"text": "Ends a Devil Fruit's free flight (`FlyAbility`: sand, gas, smoke...) when its player goes into creative or spectator mode in the air, or no longer has it",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "FruitRegister",
+"package": "util",
+"kind": "class",
+"text": "The Devil Fruits found in a world, read from the base mod's one-fruit-per-world record for the screen of `/fruits` (`client/FruitRegisterScreen`)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FruitReplacements",
+"package": "api.fruits",
+"kind": "class",
+"text": "An addon's fruit that recreates a base mod fruit entirely",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "FruitsData",
+"package": "util",
+"kind": "class",
+"text": "The Devil Fruits a player holds",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "FruitUserWater",
+"package": "util",
+"kind": "class",
+"text": "A mob that holds a Devil Fruit avoids water at all costs",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GameTestChunks",
+"package": "util",
+"kind": "class",
+"text": "Keeps the world round each running GameTest loaded and ticking, as round the spawn",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GameTestJournal",
+"package": "util",
+"kind": "class",
+"text": "On a GameTest server, every block a batch put where there was air goes again before the next batch (and before the server stops), so no test meets what an earlier one built",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GameTestSelection",
+"package": "util",
+"kind": "class",
+"text": "Runs a SELECTION of the game tests, and times every test, for every mod of the family",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "GatedUnlocks",
+"package": "util",
+"kind": "class",
+"text": "Abilities whose unlock check (`setUnlockCheck` on the core) is asked again every few seconds",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GaugePassiveAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A passive that holds one number between zero and a maximum and shows it on the HUD",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GrabAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "Takes hold of another living entity and keeps hold of it, so a subclass only has to say what it does with the body",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GreyedSlots",
+"package": "util",
+"kind": "class",
+"text": "A technique that cannot be used right now is greyed on the bar, for as long as it cannot",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GroundAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "An ability that must start on the ground",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GroundLayerBlock",
+"package": "api.common",
+"kind": "class",
+"text": "A thin layer a technique spreads on the ground as temporary blocks (see `GroundLayers`): syrup, cream, clay, butter",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GroundLayers",
+"package": "util",
+"kind": "class",
+"text": "A thin layer a technique spreads on the ground as temporary blocks (AkumaLib's `TemporaryBlocks`): the Ame Ame no Mi's syrup, the Toro Toro no Mi's trail",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GroundLight",
+"package": "api.common",
+"kind": "record",
+"text": "The light a fire throws on the ground round it",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "GroundLooks",
+"package": "api.renderers",
+"kind": "class",
+"text": "How a `GroundMarkEntity` is drawn, by the look it was given",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "GroundMarkEntity",
+"package": "api.entities",
+"kind": "class",
+"text": "A circle lying on the ground for a while",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "GroundMarkRenderer",
+"package": "api.renderers",
+"kind": "class",
+"text": "A `GroundMarkEntity`, by its look (`GroundLooks`)",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "GroundPatch",
+"package": "api.common",
+"kind": "record",
+"text": "The ground under a circle",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "GroundTrace",
+"package": "api.common",
+"kind": "class",
+"text": "Points along the ground, each at the height of its floor",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "GuardBreakEvent",
+"package": "api.events.combat",
+"kind": "class",
+"text": "A guard was broken by `breakGuard`: posted on the NeoForge bus, server side, after the break, only when something was broken",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "GuardBreaks",
+"package": "util",
+"kind": "class",
+"text": "Breaks a target's guard: the base mod has no such thing",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "GuardWrapperGoal",
+"package": "api.entities.ai",
+"kind": "class",
+"text": "An NPC raises a guard (Parry) when an enemy has just struck him and its target stands within reach",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "GustAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "One great blow of air in front of its user",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HakiCost",
+"package": "util",
+"kind": "class",
+"text": "A technique made with Armament Haki that pays for it out of the base mod's Haki gauge, instead of asking for the Haki to be on in the bar",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HandGraft",
+"package": "client.firstperson",
+"kind": "interface",
+"text": "A partial morph model that grafts something onto the player's hands - Kama Tsume's nails, Hasami's scissors - and draws it in first person through `HandGrafts`, glued to the arm vanilla has just drawn rather than at a rest pose of its own",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HandGrafts",
+"package": "client.firstperson",
+"kind": "class",
+"text": "First-person rendering of the `HandGraft` morphs",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HangingFruitBlock",
+"package": "api.gathering",
+"kind": "class",
+"text": "A fruit hanging under leaves",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HealthLost",
+"package": "util",
+"kind": "class",
+"text": "The health a body really lost to a blow, read in a `LivingDamageEvent.Post` listener",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "HeldInputs",
+"package": "api.common",
+"kind": "class",
+"text": "Whether a player is holding the use or the attack key, known on the server",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HeldKey",
+"package": "api.abilities",
+"kind": "interface",
+"text": "An ability that goes on while its key is down",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "HeldMelee",
+"package": "util",
+"kind": "class",
+"text": "An NPC's fists held back while it is at one of its techniques",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "HiddenArmour",
+"package": "client",
+"kind": "class",
+"text": "Armour pieces a consumer hides for a moment, one slot at a time",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HitAndRunGoal",
+"package": "api.entities.ai",
+"kind": "class",
+"text": "A fighter on the ground that strikes, goes away, and comes back",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "HitScan",
+"package": "util",
+"kind": "class",
+"text": "The base mod's instant shot, stopped by walls and hitting what is nearest",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HoldBudget",
+"package": "api.common",
+"kind": "class",
+"text": "How long one body may be held by another, all its holds together",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "HoldingSphereEntity",
+"package": "api.entities",
+"kind": "abstract class",
+"text": "A sphere that closes over a body and holds it while its air runs out",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Holds",
+"package": "util",
+"kind": "class",
+"text": "A body held by a technique and carried with its holder, tick after tick",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HornsLayer",
+"package": "client.race",
+"kind": "class",
+"text": "The horns (`HornsModel`) of whoever `AkumaHorns` says wears them, in the shape and colour the UUID gives",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HornsModel",
+"package": "client.race",
+"kind": "class",
+"text": "Curved horns on a humanoid head, each one a chain of thinning boxes",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "HurtMathDamage",
+"package": "util",
+"kind": "class",
+"text": "The DAMAGE step of the damage-taken components (`DamageTakenComponent.addOnDamageEvent`) on a blow the base mod deals itself, as 1.20.1 ran it",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "IAmplifiableAbility",
+"package": "api.abilities",
+"kind": "interface",
+"text": "A technique whose numbers and presentation change while its fruit's morph is held",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "IAwakenZoanSmokeLayerColor",
+"package": "api.entities.morph",
+"kind": "interface",
+"text": "Colours the awakened-zoan smoke of a form",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "IAwakenZoanSmokeLayerHeadAnchor",
+"package": "api.entities.morph",
+"kind": "interface",
+"text": "Ties the awakened-zoan smoke to the morph model's head instead of the model origin",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "IAwakenZoanSmokeLayerScaleSize",
+"package": "api.entities.morph",
+"kind": "interface",
+"text": "Sets the size of an awakened form's smoke",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "IAwakenZoanSmokeLayerYOffset",
+"package": "api.entities.morph",
+"kind": "interface",
+"text": "Moves an awakened form's smoke up or down",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "IAwakenZoanSmokeLayerZOffset",
+"package": "api.entities.morph",
+"kind": "interface",
+"text": "Moves an awakened form's smoke forward or back",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "IBladedHandsAbility",
+"package": "api.abilities",
+"kind": "interface",
+"text": "An ability that, while active, makes the user's bare hands count as a sword for the techniques that need one (`AbilityUseConditions.requiresSword`, and `requiresMeleeWeapon` through it)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "IChargeInterruptible",
+"package": "api.abilities",
+"kind": "interface",
+"text": "An ability whose charge leaves something behind that only its charge-end event takes back - most often a `MOVEMENT_BLOCKED` applied at charge start - and which wants to release it when the charge is cut short from outside",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "IHandAnimation",
+"package": "api.animations",
+"kind": "interface",
+"text": "A pose that hides the hand in first person",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "InoHelper",
+"package": "util",
+"kind": "class",
+"text": "Small calls the mods share",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "InstantDashAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A charged teleport that hits what is on its way",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ItemDrawScale",
+"package": "util",
+"kind": "class",
+"text": "An item drawn bigger than it is",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "KeptBodyGrafts",
+"package": "client.race",
+"kind": "class",
+"text": "A hybrid's model on a body it keeps (`keptUnder`), for one drawing of the base mod's partial morph layer",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "KeptForms",
+"package": "util",
+"kind": "class",
+"text": "A form that makes the body bigger and keeps a man's figures",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "KneelPunchGroundAnimation",
+"package": "api.animations",
+"kind": "class",
+"text": "A ready-made pose: one knee down, a fist on the ground",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "KnockoutBlowAbility",
+"package": "api.abilities.weapons",
+"kind": "class",
+"text": "Baton: a heavy blow, wound up through the cast bar, that stuns whoever it lands on for about a second",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LandingGoal",
+"package": "api.entities.creatures",
+"kind": "class",
+"text": "Brings a `CatchableFlyingCreature` that `land` down onto solid ground now and then - never onto water",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LandStructures",
+"package": "util",
+"kind": "class",
+"text": "The base mod's land structures keep off the water",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "LatchingProjectile",
+"package": "api.entities.projectiles",
+"kind": "class",
+"text": "A projectile that latches onto the first living body it meets and hits it several times",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LatchingProjectileRenderer",
+"package": "api.renderers",
+"kind": "class",
+"text": "Draws a `LatchingProjectile` with any other renderer until it latches, then draws nothing",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LateGame",
+"package": "api.testing",
+"kind": "class",
+"text": "A test player's own game, a round trip of so many ticks away",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "LateSteps",
+"package": "util",
+"kind": "class",
+"text": "The last steps of a rush the server leads, for a player whose game is far",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "LeapStrikeAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A leap at a quarry, then a strike",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "LeftInTheAir",
+"package": "util",
+"kind": "class",
+"text": "A flying form and a connection lost in flight, for every `TwoFormFlightAbility`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LightEffects",
+"package": "api.renderers",
+"kind": "class",
+"text": "A technique's drawn light",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "LineAnchor",
+"package": "api.common",
+"kind": "class",
+"text": "One end of a line drawn by `AkumaLines`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LineHandEvent",
+"package": "api.common",
+"kind": "class",
+"text": "Fired on NeoForge's bus, client side, each frame a line of `AkumaLines` leaves from a hand (`HAND`)",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "LineStyle",
+"package": "api.common",
+"kind": "class",
+"text": "How a line drawn by `AkumaLines` looks and how long it lives",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LiquidSyrupBlock",
+"package": "api.blocks",
+"kind": "class",
+"text": "Liquid syrup that never flows",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LivingAttackEvent",
+"package": "api.events.combat",
+"kind": "class",
+"text": "A blow on a player, as it was struck",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "LoadedRay",
+"package": "util",
+"kind": "class",
+"text": "A block ray that stops where the loaded world stops",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LogiaBodyAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A Logia's body whose dodge is seen (`LogiaDodge`): it opens where the blow passes, shows its `matter` and closes",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "LogiaDodge",
+"package": "api.common",
+"kind": "class",
+"text": "A blow that goes through a Logia's body, as it is seen",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "LogiaTerrain",
+"package": "api.abilities",
+"kind": "enum",
+"text": "What the awakening of a Logia that reshapes the land (a forest, a swamp, a desert...) leaves behind, one answer for every addon",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LogiaTerrainLand",
+"package": "api.abilities",
+"kind": "class",
+"text": "The land one cast of a `LogiaTerrainSpread` has changed (a forest, a swamp, a field of ice): one standing for each user whose technique is on",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LogiaTerrainSpread",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "The land round a Logia's user turning to its element while the technique is on, column by column and in tiers",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LogiaTerrainTiers",
+"package": "api.abilities",
+"kind": "class",
+"text": "How far a `LogiaTerrainSpread` has come on each column of ground",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LongBodies",
+"package": "client.race",
+"kind": "class",
+"text": "Lends a body's real parts to a renderer, for one drawing",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Look",
+"package": "api.entities.looks",
+"kind": "class",
+"text": "One NPC's look in a `LookSet`: its kind, the part chosen in each slot, a colour for each channel, and whether it is a child's",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LookCache",
+"package": "api.entities.looks",
+"kind": "class",
+"text": "Which looks the client keeps made",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LookPainter",
+"package": "api.entities.looks",
+"kind": "class",
+"text": "Puts a `Look`'s skin together from its layers",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LookSet",
+"package": "api.entities.looks",
+"kind": "class",
+"text": "The layers and colours an addon's NPCs are drawn from",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LookWinding",
+"package": "util",
+"kind": "class",
+"text": "The whole turns between a body's angle and its look",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LootSummary",
+"package": "api.professions",
+"kind": "class",
+"text": "A loot table read as a list of `ProfessionDrops.Output`s - each item that may come out, how many, and how often - for the recipe viewers",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MakesDrunk",
+"package": "api.effects",
+"kind": "class",
+"text": "Items of `TAG` make their drinker drunk",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "ManticoreAbilities",
+"package": "api.entities.beasts.manticore",
+"kind": "class",
+"text": "A Manticore's two moves, each a cast of the base mod's charge component timed on its model's key moments",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "ManticoreEntity",
+"package": "api.entities.beasts",
+"kind": "class",
+"text": "A Manticore (since 7.3.0), a man-eating lion with a man's face",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "MarinePrison",
+"package": "api.factions",
+"kind": "class",
+"text": "Where a pirate who gave himself up serves his sentence, while no addon registers a prison of its own",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MarineRecruiter",
+"package": "api.factions",
+"kind": "class",
+"text": "The Marine recruiter's desk, beside `CivilianFaction`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MarineRecruiterEntity",
+"package": "api.entities",
+"kind": "class",
+"text": "The Marine recruiter: a Marine behind the front desk of the base mod's Marine bases, in one of its Marine skins, \"Marine recruiter\" above his head",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MarkerEffect",
+"package": "api.effects",
+"kind": "abstract class",
+"text": "An effect that marks a body rather than doing something to it every tick",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Masters",
+"package": "util",
+"kind": "class",
+"text": "Whose a creature is, whatever made it his",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MatterBodyMorphInfo",
+"package": "api.morph",
+"kind": "class",
+"text": "A full morph that is the user's own body in another matter, `scale` times as big",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MatterGiantAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A giant body of some matter built round the user - stone, gold - at one of several sizes",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MatterMorphRenderer",
+"package": "api.renderers.morphs",
+"kind": "class",
+"text": "The renderer of a morph that is the player's own model in another matter - the stone giant's grey, the tree golem's wood",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MatterSource",
+"package": "util",
+"kind": "class",
+"text": "The matter a fruit's techniques are made of, and where it is taken from",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MerfolkTails",
+"package": "client.race",
+"kind": "class",
+"text": "How far each merfolk player's tail is out (`AkumaMerfolk`), stepped each client tick",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MinkFeaturesLayer",
+"package": "client.race",
+"kind": "class",
+"text": "The mink features (`MinkFeaturesModel`) of whoever `AkumaMinks` says wears them, in the colouring the UUID picks, or, when the wearer chose a skin tint in the book, a light fur that tint colours (the base mod's way); AkumaLib adds it to the players' renderers and every humanoid NPC's",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MinkFeaturesModel",
+"package": "client.race",
+"kind": "class",
+"text": "A mink sub-race's features on a humanoid",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MistakenEnemies",
+"package": "util",
+"kind": "class",
+"text": "Bodies the base mod would hold for friends and that a power makes enemies of one another for a while",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MmnmGui",
+"package": "client",
+"kind": "class",
+"text": "Mine Mine no Mi's own GUI textures, drawn from the base mod's jar (referenced, never copied): its parchment, its wooden planks, its open book, its wooden arrows",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MobFruitUsers",
+"package": "util",
+"kind": "class",
+"text": "Any mob spawning naturally may have eaten a Devil Fruit",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ModeTooltips",
+"package": "util.tooltip",
+"kind": "class",
+"text": "The tooltip of an ability with ALT modes, as the base mod writes it (`GomuGomuNoPistolAbility.appendDescription`): one page per mode, opened on the mode in use",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MorphEyes",
+"package": "api.morph",
+"kind": "class",
+"text": "The eyes of a form that keeps its holder's own box",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MorphGates",
+"package": "util",
+"kind": "class",
+"text": "Form gates for a technique that only works while its user is in a particular morph",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MorphStats",
+"package": "util",
+"kind": "class",
+"text": "The attribute block of a morph ability, written once instead of three times",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MorphTransitions",
+"package": "api.morph",
+"kind": "class",
+"text": "A form taken or left is a short transformation, for every form of every mod, without a line in any form class",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MorphTransitionsClient",
+"package": "client",
+"kind": "class",
+"text": "The picture of a transformation",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MoveAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A rush that hurts what it goes through, for as long as it is held",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "MovedGround",
+"package": "api.entities",
+"kind": "class",
+"text": "Ground torn out by `TornColumns` that comes down somewhere else, for good",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "NaturalTrees",
+"package": "util",
+"kind": "class",
+"text": "The natural trees a logia's awakening finds in its land",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NoteScreen",
+"package": "client",
+"kind": "abstract class",
+"text": "A window on Mine Mine no Mi's parchment note (`ParchmentNote`): a sheet in the middle of the screen with its title on the first line, rows of things with their slot squares, one or two of the base mod's plank buttons",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcAbilityGoals",
+"package": "api.entities.ai",
+"kind": "class",
+"text": "The base mod's ability goals, made to hold on an NPC",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcArmour",
+"package": "api.renderers",
+"kind": "class",
+"text": "Armour worn by a humanoid NPC, drawn on the player's armour models",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcBack",
+"package": "api.entities",
+"kind": "class",
+"text": "A piece an NPC wears on its back over its chest piece",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcCurios",
+"package": "api.entities",
+"kind": "class",
+"text": "A piece an NPC wears in a Curios slot",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "NpcFlight",
+"package": "api.entities.ai",
+"kind": "class",
+"text": "How an NPC fruit user flies",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "NpcFruitAura",
+"package": "util",
+"kind": "class",
+"text": "The mark of an NPC that has eaten a Devil Fruit",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcFruitRewards",
+"package": "util",
+"kind": "class",
+"text": "Killing an NPC or a mob that has eaten a Devil Fruit is worth the fight",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcGriefing",
+"package": "util",
+"kind": "class",
+"text": "NPC fruit users break no block with their abilities, unless `npcAbilityGriefing` is true in `akumalib-server.toml`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcMeleeWalk",
+"package": "util",
+"kind": "class",
+"text": "The last blocks of a big-bodied NPC's walk to its target",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "NpcNames",
+"package": "api.entities",
+"kind": "class",
+"text": "Random One Piece-flavoured NPC names, from data pack pools, `data//npc_names/.json`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcPacing",
+"package": "util",
+"kind": "class",
+"text": "Readable fights against NPCs, for the techniques an NPC uses through its AI, the wrapped goals (`mixins.AbilityWrapperGoalMixin`), never a player's nor his summons'",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcRaceRenderers",
+"package": "client.race",
+"kind": "class",
+"text": "The renderers an NPC given a race is drawn by",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcRokushiki",
+"package": "util",
+"kind": "class",
+"text": "Captains and notorious NPCs know fewer Rokushiki and use them from time to time",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcSmiles",
+"package": "util",
+"kind": "class",
+"text": "NPC SMILE users: a pirate captain, notorious NPC, grunt, brute or sniper with no fruit may spawn locked in a failed SMILE's form, and fights with its techniques",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcStrength",
+"package": "api.entities",
+"kind": "record",
+"text": "An NPC's strength drawn once in its life, the way the base mod's own NPCs have it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "NpcStyles",
+"package": "util",
+"kind": "class",
+"text": "Gives a grunt, a brute, a sniper or a captain read back from the save the techniques of its fighting style, and a notorious NPC those of its fruit",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "OceanAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "Floods the place with a block after a charge",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "OutfitItem",
+"package": "api.outfits",
+"kind": "class",
+"text": "A worn outfit piece with a 3D model of its own, for a player or an NPC",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "OutfitModels",
+"package": "api.renderers",
+"kind": "class",
+"text": "The 3D models of `OutfitItem`s (client)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "OutfitPiece",
+"package": "api.outfits",
+"kind": "record",
+"text": "What one worn outfit piece is (`OutfitItem`): its registry name, its armour slot, how many dye layers it has and their colours when nobody dyed it, whether a player may dye it, and whether it has tails that hang on the legs (a coat, an apron, a skirt worn in the chest slot)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Outfits",
+"package": "api.outfits",
+"kind": "class",
+"text": "Dressing NPCs in `OutfitItem`s, server side",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "OverlayEffect",
+"package": "api.effects",
+"kind": "abstract class",
+"text": "A `MarkerEffect` that also tints the body it is on",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "OverworldLookup",
+"package": "worldgen",
+"kind": "class",
+"text": "Asks the overworld a question from anywhere - including from a worldgen thread of another dimension",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "OwnCoatings",
+"package": "client",
+"kind": "class",
+"text": "A body whose own skin already shows an ability's coating",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "PacketChecks",
+"package": "util",
+"kind": "class",
+"text": "What the base mod's screens check and its server does not",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PanelWalls",
+"package": "util",
+"kind": "class",
+"text": "A wall raised in front of its maker as panels a block wide, side by side",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ParchmentNote",
+"package": "client",
+"kind": "class",
+"text": "Mine Mine no Mi's parchment note, as a window",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ParryAbility",
+"package": "api.abilities.weapons",
+"kind": "class",
+"text": "Baton: a guard held for a short time",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ParticleBursts",
+"package": "util",
+"kind": "class",
+"text": "Bursts of an addon's own particles (the base mod's `SimpleParticle`), thrown out all round as the game's block chips are",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PerchGoal",
+"package": "api.entities.creatures",
+"kind": "class",
+"text": "Holds a perched `CatchableCreature` still",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PersonalFurnace",
+"package": "util",
+"kind": "class",
+"text": "A furnace a player carries, no block placed",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PiecesDrawing",
+"package": "client.pieces",
+"kind": "class",
+"text": "One drawing of a body in pieces",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "Pins",
+"package": "api.common",
+"kind": "class",
+"text": "A body nailed where it stands",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "PlayedTicks",
+"package": "util",
+"kind": "class",
+"text": "A clock of the ticks a player's client plays, whatever the server does",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "PlayerBodyMorphs",
+"package": "client",
+"kind": "class",
+"text": "The base mod's morphs that are the player's own body, larger or smaller, drawn by the player's own renderer",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PlayerCopy",
+"package": "api.entities",
+"kind": "interface",
+"text": "An entity drawn as a player",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PlayerCopyRenderer",
+"package": "api.renderers",
+"kind": "abstract class",
+"text": "Draws a `PlayerCopy` - a decoy, a body left behind - as its maker",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PlayerPoses",
+"package": "api.morph",
+"kind": "class",
+"text": "Poses laid on a model at every frame, after its `setupAnim` and the ability animation",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PlayerSkins",
+"package": "client",
+"kind": "class",
+"text": "A player's skin when the player is not there to ask",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PlayerStatsIntegration",
+"package": "client",
+"kind": "class",
+"text": "Adds a \"Professions\", a \"Titles\" and a \"Race\" plank to the base mod's character screen (`PlayerStatsScreen`), beside its own abilities / quests / challenges / crew planks, opening the `ProfessionsScreen`, the `TitlesScreen` and the `RaceSheetScreen`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PlayerStore",
+"package": "util",
+"kind": "class",
+"text": "A store of items that belongs to a player and goes where he goes",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PocketGuests",
+"package": "api.worlds",
+"kind": "class",
+"text": "Who a power has taken into a world of its own, and where each of them goes back to",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PoseAnimation",
+"package": "api.animations",
+"kind": "class",
+"text": "A pose (`PoseTracks`) laid on the user's body over the whole length of the animation",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PoseTracks",
+"package": "api.animations",
+"kind": "class",
+"text": "What a technique's pose on a player's model is written with",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Prisons",
+"package": "api.factions",
+"kind": "class",
+"text": "Where a pirate serves his sentence",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProduceItemAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "Hands the user an item the fruit makes out of itself",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Profession",
+"package": "api.professions",
+"kind": "class",
+"text": "A trade a player levels up in",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionAbilities",
+"package": "api.professions.talents",
+"kind": "class",
+"text": "The trades' abilities have a tab of their own in the base mod's abilities screen, beside the devil fruit's, the haki's and the style's",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionBlockItem",
+"package": "api.gathering",
+"kind": "class",
+"text": "A block item only a profession's practitioners can place, from a level on",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionChangeEvent",
+"package": "api.professions",
+"kind": "class",
+"text": "Fired on the Forge bus, server side, before a player's trades change",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionCraftEvent",
+"package": "api.workstations",
+"kind": "class",
+"text": "Fired on the Forge bus, server side, when a player makes a `ProfessionRecipe`: after every check passed and the ingredients were found, before they are taken",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionCraftTrigger",
+"package": "api.advancements",
+"kind": "class",
+"text": "`akumalib:profession_craft`: the player made a profession recipe at a workstation",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionCropBlock",
+"package": "api.gathering",
+"kind": "class",
+"text": "A crop kept to a profession the way `HangingFruitBlock` is",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionCurve",
+"package": "api.professions",
+"kind": "record",
+"text": "How much XP each level of a profession costs",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionCurves",
+"package": "api.professions",
+"kind": "class",
+"text": "Data pack overrides for profession XP curves, so balance never needs a recompile",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionData",
+"package": "api.professions",
+"kind": "class",
+"text": "A player's profession XP, attached to every player (a data attachment, `com.inovactio.akumalib.init.AkumaAttachments`)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionDrops",
+"package": "api.professions",
+"kind": "class",
+"text": "What a gathering profession gets, and from what",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionKind",
+"package": "api.professions",
+"kind": "enum",
+"text": "What a profession does: make things at a workstation, or take things from the world",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionLevelTrigger",
+"package": "api.advancements",
+"kind": "class",
+"text": "`akumalib:profession_level`: the player is at a level in a profession",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionLevelUpEvent",
+"package": "api.professions",
+"kind": "class",
+"text": "Fired on the Forge bus, server side, once after `addXp` raised a profession's level",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionMode",
+"package": "api.professions",
+"kind": "enum",
+"text": "Whether a player may practise every profession or only the one they chose",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionProgress",
+"package": "api.professions",
+"kind": "record",
+"text": "A player's standing in one profession, as a screen or a tooltip wants it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionRecipe",
+"package": "api.workstations",
+"kind": "class",
+"text": "A recipe made at a `WorkstationBlock`: shapeless ingredients taken from the player's inventory, a result, the profession level it needs and the XP it gives",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionSeedsItem",
+"package": "api.gathering",
+"kind": "class",
+"text": "Seeds only a profession's practitioners can sow, from a level on, with a name of their own (vanilla's `ItemNameBlockItem`, as wheat seeds plant wheat)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionUnlocks",
+"package": "api.professions",
+"kind": "class",
+"text": "What each profession unlocks, and at which level",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionXpBoostEffect",
+"package": "api.professions",
+"kind": "class",
+"text": "\"+X % profession XP\" while it lasts",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProfessionXpEvent",
+"package": "api.professions",
+"kind": "class",
+"text": "Fired on the Forge bus, server side, before `addXp` grants XP",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PropagationHelper",
+"package": "util",
+"kind": "class",
+"text": "Generic helper that computes a BFS propagation order and assigns a target tick per block through an easing curve",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ProtectionRules",
+"package": "util",
+"kind": "class",
+"text": "Two of the base mod's protection rules, applied where they were walked around",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PullProfile",
+"package": "util",
+"kind": "class",
+"text": "How `AkumaMotion` pulls a body",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "PuzzleScorpionEntity",
+"package": "api.entities.beasts",
+"kind": "class",
+"text": "A puzzle scorpion (since 7.3.0)",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "Quarry",
+"package": "util",
+"kind": "class",
+"text": "Making a creature lose the one it is after",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "RaceCovers",
+"package": "client.race",
+"kind": "class",
+"text": "The race layers' parts by the spot of the player they sit on (`Cover`), by name",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "RaisedView",
+"package": "util",
+"kind": "class",
+"text": "The view from behind of a form that asks for it (`cameraRise`): the camera goes up over the body's back, then leans down to what the body's eyes look at, so the middle of the screen is still what a technique meets",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "RandomTeleportHelper",
+"package": "util",
+"kind": "class",
+"text": "Sends a body to a safe place around a point, without freezing the server",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "RaySize",
+"package": "util",
+"kind": "class",
+"text": "The base mod's rays and `Entity.pick` reach as far as their user",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "RecipeItem",
+"package": "api.workstations",
+"kind": "class",
+"text": "A found recipe: the id of a workstation recipe in its `akumalib:recipe` component (read it with `recipeOf`), which a player of that workstation's trade reads once to learn it for good (`learn`); the item is used up",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "RecolouredSkins",
+"package": "client",
+"kind": "class",
+"text": "A player's own skin in another matter - the stone giant's grey, the tree golem's wood",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "RecruiterDesks",
+"package": "api.factions",
+"kind": "class",
+"text": "Where the Marine recruiter stands",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ReplacedFruits",
+"package": "util",
+"kind": "class",
+"text": "Where AkumaLib meets the fruits `FruitReplacements` hides",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "RidersOnPlayers",
+"package": "util",
+"kind": "class",
+"text": "Takes a player off another player's back before he leaves the game",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "RightArmForwardAnimation",
+"package": "api.animations",
+"kind": "class",
+"text": "A ready-made pose: the right arm straight ahead",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "RunningSmashAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A passive: sprinting into bodies hurts them",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "RushThroughAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A rush that goes through everybody in its way and stops for nobody",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "SatietyEffect",
+"package": "api.effects",
+"kind": "class",
+"text": "Hunger drains slower while it lasts",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ScorpionAbilities",
+"package": "api.entities.beasts.scorpion",
+"kind": "class",
+"text": "A puzzle scorpion's two moves, each a cast of the base mod's charge component up to its model's key moment",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "ScorpionTrail",
+"package": "api.entities.beasts.scorpion",
+"kind": "class",
+"text": "The path the head of a puzzle scorpions' centipede walked, server side",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "ScreenMarkers",
+"package": "api.common",
+"kind": "class",
+"text": "Markers on one player's screen pointing at places in the world, for a while",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SecondFruitCarrier",
+"package": "api.secondfruit",
+"kind": "interface",
+"text": "The second fruit a fruit capability holds, added to the base mod's `DevilFruitData` by `DevilFruitBaseSecondFruitMixin`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SecondFruits",
+"package": "api.secondfruit",
+"kind": "class",
+"text": "A second Devil Fruit, held beside the main one",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SecretAbilities",
+"package": "api.abilities",
+"kind": "class",
+"text": "Secret abilities: a Devil Fruit's bonus techniques that its tooltip in the inventory does not name, such as the ones unlocked by Rokushiki or Haki",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "ServerAim",
+"package": "util",
+"kind": "class",
+"text": "A point the server aimed at, told to the client that flies the body there",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ServerScopedMap",
+"package": "util",
+"kind": "class",
+"text": "A static map that belongs to the running server, not to the game",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SharedCooldowns",
+"package": "util",
+"kind": "class",
+"text": "Two abilities that share one cooldown, whoever registered them",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SharedSourceValues",
+"package": "util",
+"kind": "class",
+"text": "The damage values the base mod keeps on a `DamageSource`, read again at each blow",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "SheetBrush",
+"package": "api.renderers",
+"kind": "class",
+"text": "Solid effects cut out of one sheet of drawings",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "ShortSight",
+"package": "api.effects",
+"kind": "class",
+"text": "A body that sees only a few blocks for a while",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "Shots",
+"package": "util",
+"kind": "class",
+"text": "Shots an ability turns back",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SixPowersTechniques",
+"package": "util",
+"kind": "class",
+"text": "A fruit's own versions of the Six Powers",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "SizeAreaCheck",
+"package": "util",
+"kind": "class",
+"text": "The area test. Every ability is used and ticked by a man, then by a body x4 (reach x2), each time on a fresh floor, while `SizeAreas` notes the radius of every entity search it makes and how far from its user it changes blocks",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SizeAreas",
+"package": "util",
+"kind": "class",
+"text": "The area test's recorder: while it records one user, every search for entities an ability of his makes (`LevelAreaMixin`) and every block it changes are noted, while his ability context is open (`AbilityContext`: its use, ticks and hits, and his spawns' ticks)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SizedStep",
+"package": "util",
+"kind": "class",
+"text": "A step a technique adds to its user's (wheels, stilts, a sprint), in proportion to his body",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SizeGrabs",
+"package": "util",
+"kind": "class",
+"text": "A big body's grab holds several",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SizeGuard",
+"package": "util",
+"kind": "class",
+"text": "GameTest guard of the size system",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SizeOwner",
+"package": "util",
+"kind": "interface",
+"text": "An `AttributeMap` that knows its body, so a change of SIZE reaches the body's box at once (`AttributeMapSizeMixin`)",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "SizeScale",
+"package": "util",
+"kind": "class",
+"text": "Reads the size of a body",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SizeServerParticles",
+"package": "util",
+"kind": "class",
+"text": "The particles an ability sends from the server grow with its user",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SizeTooltips",
+"package": "util",
+"kind": "class",
+"text": "Tooltips of the size system as ranges",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SkinMarks",
+"package": "client",
+"kind": "class",
+"text": "Marks painted into the skin a body is drawn in, AFTER `SkinSwaps` chose it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SkinSwaps",
+"package": "client",
+"kind": "class",
+"text": "The skin a player is drawn in instead of his own",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SkinTones",
+"package": "client",
+"kind": "class",
+"text": "The sums behind `tinted`, on plain pixels",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Smash",
+"package": "util",
+"kind": "class",
+"text": "The blocks a body breaks on its way",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SmileCarrier",
+"package": "api.smile",
+"kind": "interface",
+"text": "The SMILE a fruit capability holds, added to the base mod's `DevilFruitData` by `DevilFruitBaseSmileMixin`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SmileColours",
+"package": "client",
+"kind": "class",
+"text": "The other colour of a successful SMILE's forms, on the client",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SmileData",
+"package": "api.smile",
+"kind": "record",
+"text": "What a SMILE is, rolled once when it is made and kept as it is",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SmileForm",
+"package": "api.smile",
+"kind": "class",
+"text": "One odd body a failed SMILE of a Zoan can lock its eater in",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SmileForms",
+"package": "api.smile",
+"kind": "class",
+"text": "What a failed SMILE of each Zoan turns its eater into",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SmileItem",
+"package": "api.smile",
+"kind": "class",
+"text": "The SMILE. A plain item, never a base-mod `AkumaNoMiItem`: that class enrols every instance in the base mod's list of Devil Fruits, and with it in the One Fruit per World rules, the encyclopedia, leaf drops and the fruit boxes",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Smiles",
+"package": "api.smile",
+"kind": "class",
+"text": "SMILEs: artificial fruits made from a sample of a Zoan user, by any addon (Missing's Nomi Nomi no Mi)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SmileSeal",
+"package": "api.smile",
+"kind": "class",
+"text": "Keeps a SMILE item's outcome from every client",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SolidPanelEntity",
+"package": "api.entities",
+"kind": "abstract class",
+"text": "A solid panel a technique raises",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "SparedEffect",
+"package": "api.effects",
+"kind": "class",
+"text": "A hidden mark a technique lays on its user's allies so that its ground layer (`GroundLayerBlock`) lets them through",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SparedFalls",
+"package": "util",
+"kind": "class",
+"text": "The fall after a technique that threw its user is spared",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SpawnedItems",
+"package": "util",
+"kind": "class",
+"text": "Whether an entity carries an item marked as conjured by an ability, read without copying its inventory",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SpawnPost",
+"package": "api.worlds",
+"kind": "class",
+"text": "A place that keeps a few entities standing while a player is near",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SpawnPostBlockEntity",
+"package": "api.worlds",
+"kind": "abstract class",
+"text": "A `SpawnPost` as a block entity, for a marker block of the addon's",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SpearChargeAbility",
+"package": "api.abilities.weapons",
+"kind": "class",
+"text": "Spear: a straight rush, spear first, that runs through the enemies in the way and throws them back",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SpearThrowAbility",
+"package": "api.abilities.weapons",
+"kind": "class",
+"text": "Spear: the held spear thrown ahead; it hits on its way out and on its way back, then comes back to the hand",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SpearWhirlAbility",
+"package": "api.abilities.weapons",
+"kind": "class",
+"text": "Spear: one full turn, spear held out, that hits every enemy around once",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SpentShot",
+"package": "api.entities.projectiles",
+"kind": "class",
+"text": "A projectile spent on its first body, that never touches one its thrower may not fight",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SphinxAbilities",
+"package": "api.entities.beasts.sphinx",
+"kind": "class",
+"text": "The Sphinx's three moves, base-mod abilities so that each wind-up is a cast of the base mod's charge component, timed on its model's animations",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "SphinxEntity",
+"package": "api.entities.beasts",
+"kind": "class",
+"text": "The Sphinx (since 7.3.0): a giant lion with a man's face and feathered wings, who lies at its place and guards it",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "SphinxPart",
+"package": "api.entities.beasts.sphinx",
+"kind": "class",
+"text": "One of the Sphinx's hitboxes, as the Ender Dragon's",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "SpiderAbilities",
+"package": "api.entities.beasts.spider",
+"kind": "class",
+"text": "A venomous spider's two moves, each a cast of the base mod's charge component timed on its model's key moments",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "SpreadingBlockAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A zone that changes the ground under it, then gives it back",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SpreadWork",
+"package": "util",
+"kind": "class",
+"text": "Work the base mod does in one tick, spread over the ticks that follow",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SpringBounceEvent",
+"package": "api.events",
+"kind": "class",
+"text": "A bounce of a spring (`Springs`), counted by the server",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "Springs",
+"package": "api.common",
+"kind": "class",
+"text": "Springs: a body that bounces off what it hits, floor, walls and ceilings, keeping its speed",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "SquadAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A squad that fights for its user while the mode is on, until a second press",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SteadyBiomes",
+"package": "worldgen",
+"kind": "class",
+"text": "A biome read whose answer does not depend on what the thread asked before",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "StillFlameBlock",
+"package": "api.blocks",
+"kind": "class",
+"text": "A flame a power leaves on the ground",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "StillFlames",
+"package": "api.common",
+"kind": "class",
+"text": "Flames a power leaves on the ground for a while",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "StompAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A blow on the ground after a cast, on everybody around",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "StrikeMarks",
+"package": "api.factions",
+"kind": "class",
+"text": "\"This player has struck one of ours\": the mark a guard's rule of targets reads",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "StrongBodies",
+"package": "util",
+"kind": "class",
+"text": "The bodies a hold lasts less on",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "StructureFootprints",
+"package": "util",
+"kind": "class",
+"text": "The footprints of the world's structures (villages, ruins, the base mod's camps...) round a place, for a technique that changes the ground there and must leave them alone, or treat them another way",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "StructureSpawnerPlacement",
+"package": "util",
+"kind": "class",
+"text": "Where a mob from Mine Mine no Mi's structure spawner (`mineminenomi:custom_spawner`) goes, so it does not appear inside a wall",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Suction",
+"package": "util",
+"kind": "class",
+"text": "A breath drawn in, tick after tick",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "SugarCrystalsBlock",
+"package": "api.blocks",
+"kind": "class",
+"text": "A cluster of sugar crystals standing on the ground",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SummonedAllies",
+"package": "util",
+"kind": "class",
+"text": "The rules every mob an ability summons for its user ends up needing - a swarm, a clone, a beast - whatever it extends (`TamableAnimal`, the base mod's `CloneEntity`, a plain `Mob`)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SummonedAlly",
+"package": "api.entities",
+"kind": "interface",
+"text": "A summon built on an animal (a `TamableAnimal`, for its owner's goals) that is nobody's wildlife",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Surfaces",
+"package": "api.common",
+"kind": "class",
+"text": "Whether a body touches a face, read from the blocks around its box, on either side",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "SwallowedBodies",
+"package": "api.common",
+"kind": "class",
+"text": "A living body swallowed by another and given back later",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "SweepAbility",
+"package": "api.abilities.weapons",
+"kind": "class",
+"text": "Baton: one low swing all around that knocks the enemies off their feet",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SwellingBlastAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "An explosion that swells where a breath or a blast ends (Missing's Thorheim and Bolo Breath): a ball whose radius goes as the square root of time, fast then slower, up to its full size in `grow` ticks",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TakeOffEscapeGoal",
+"package": "api.entities.creatures",
+"kind": "class",
+"text": "`TAKE_OFF`: once a player scares the creature, it runs off fast, away from them, for 2 to 3 seconds; then it takes off - no gravity, rising and spinning - and after about a second is removed from the world with the vanilla poof",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TalentEvent",
+"package": "api.professions.talents",
+"kind": "abstract class",
+"text": "What happens to a player's talents, on the server, on the Forge bus",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TalentNode",
+"package": "api.professions.talents",
+"kind": "record",
+"text": "One node of a `TalentWeb`: one point to take it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TalentWeb",
+"package": "api.professions.talents",
+"kind": "record",
+"text": "A profession's talent web",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TalentWebs",
+"package": "api.professions.talents",
+"kind": "class",
+"text": "The talent webs, read from the data packs",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TechniqueClouds",
+"package": "util",
+"kind": "class",
+"text": "Rain, or a storm cloud a technique made, near a user",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TechniquePhysics",
+"package": "util",
+"kind": "class",
+"text": "A player's `noPhysics` is reset before the base mod's techniques run, not after",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "TechniquePose",
+"package": "api.abilities",
+"kind": "class",
+"text": "The pose a technique puts a passive's body parts in (a hydra's necks), one at a time, for a number of ticks, kept on the passive",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Techniques",
+"package": "util",
+"kind": "class",
+"text": "What every kit asks of a technique from outside it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TechniqueSource",
+"package": "util",
+"kind": "class",
+"text": "The source of a technique that strikes with what it makes, not with the hand",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TemporaryBlocks",
+"package": "api.common",
+"kind": "class",
+"text": "Blocks an ability puts in the world for a while and takes back",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TemporaryCrewMembers",
+"package": "util",
+"kind": "class",
+"text": "Takes a dead pirate NPC off its crew's list",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TemporaryRepairs",
+"package": "api.common",
+"kind": "class",
+"text": "What a killed server owes the world",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "TestChallenge",
+"package": "api.testing",
+"kind": "class",
+"text": "A real challenge of the base mod for game tests, AkumaLib's and the addons': the arena is built, the bag saved and put back, by the base mod itself",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "TestPlayers",
+"package": "api.testing",
+"kind": "class",
+"text": "Players for game tests, AkumaLib's and the addons': a `ServerPlayer` with a connection whose packets go nowhere, so that whatever writes to a client finds one",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "TestPlayerTravel",
+"package": "util",
+"kind": "class",
+"text": "A test player has arrived as soon as he changes dimension, on a game test server only",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "ThirdEyePainter",
+"package": "util",
+"kind": "class",
+"text": "The Three-Eye tribe's third eye, painted into a skin",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ThrownBodies",
+"package": "util",
+"kind": "class",
+"text": "A body an ability has just hurled, watched for the moment it slams into something - a wall, the ground, another body",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ThrownSpearProjectile",
+"package": "api.entities.projectiles",
+"kind": "class",
+"text": "The spear of Spear Throw: the very item thrown from the hand, out and back like a boomerang",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ThrownSpearRenderer",
+"package": "api.renderers",
+"kind": "class",
+"text": "A `ThrownSpearProjectile`: the spear item itself, point first along its flight, as the base mod draws its thrown spear",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ThrustAbility",
+"package": "api.abilities.weapons",
+"kind": "class",
+"text": "Spear: a long straight thrust, wound up through the cast bar, about four blocks out",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TimedSizeFormAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A form that lasts a time and comes in several sizes - a fighting golem and its giant, a mech and its colossus",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TimeMarks",
+"package": "util",
+"kind": "class",
+"text": "The moments of a continuity or a cast, each passed once, even on a server under 20 TPS",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Title",
+"package": "api.titles",
+"kind": "class",
+"text": "A title a player may earn and wear",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TitleCondition",
+"package": "api.titles",
+"kind": "interface",
+"text": "When a player holds a `Title`, besides it being granted to them",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TitleData",
+"package": "api.titles",
+"kind": "class",
+"text": "A player's titles, attached to every player (a data attachment, `com.inovactio.akumalib.init.AkumaAttachments`): those granted to them, and the one they wear",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TitleInfo",
+"package": "api.titles",
+"kind": "record",
+"text": "A `Title` as the client knows it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TitleLoader",
+"package": "api.titles",
+"kind": "class",
+"text": "Data pack titles, `data//titles/.json`, the file's id the title's",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ToolTipHelper",
+"package": "util",
+"kind": "class",
+"text": "Tooltip lines for an explosion",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TornadoEntity",
+"package": "api.entities.abilities",
+"kind": "abstract class",
+"text": "A tornado that pulls bodies in, tears blocks out and can be steered",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TornadoModel",
+"package": "client.models",
+"kind": "class",
+"text": "The funnel of a `TornadoEntity`: five stacked boxes widening upwards, each spinning against the one below it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TornColumns",
+"package": "api.entities",
+"kind": "class",
+"text": "Ground torn out column by column for a `TornGroundEntity`: each column from its own surface, with what grows on it, in any shape",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "TornGroundEntity",
+"package": "api.entities",
+"kind": "class",
+"text": "A mass of the world's own blocks torn out of the ground (`tear`), carried over its owner's head and thrown, or thrown at once from where it lies, or held in the air (`floatAt`): it flies and falls, and bursts on the first block or body it meets, hurting its owner's enemies round it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TornGroundRenderer",
+"package": "api.renderers",
+"kind": "class",
+"text": "A `TornGroundEntity`: the blocks of it that are seen, by the sides that are (`shell`), drawn as the game's own block renderer draws them, square to the world",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TraitAbility",
+"package": "api.races",
+"kind": "class",
+"text": "The passive that shows a grafted trait in its bearer's list (`shown`): its words, its numbers and the stage a graft needs",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TransmutationAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "Fires a transmutation projectile, then holds a pose until the projectile is gone",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TransmutationProjectile",
+"package": "api.entities.projectiles",
+"kind": "abstract class",
+"text": "Base class for transmutation projectiles",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TrapBlock",
+"package": "api.traps",
+"kind": "class",
+"text": "A trap for creatures, set on the ground",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TrapBlockEntity",
+"package": "api.traps",
+"kind": "class",
+"text": "A `TrapBlock`'s state: the time left before it springs, then what it caught",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TrapCatches",
+"package": "api.traps",
+"kind": "class",
+"text": "What traps catch: every `data//trapping/*.json`, one creature each",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "TwoFormFlightAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "The flight of a Zoan with two flying forms, in the shape of the base mod's `PhoenixFlightAbility`: a `PropelledFlightAbility` whose speed depends on the form held, allowed only while one of the forms is running",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "UnseenSeat",
+"package": "api.entities",
+"kind": "abstract class",
+"text": "A seat nobody sees: an entity with no shape, ridden by whoever sits there - the game draws a rider seated, and nobody else",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "VanishEffects",
+"package": "util",
+"kind": "class",
+"text": "The base mod's vanish effects (Vanish, Suke's and Doa's invisibility), read as 1.20.1 read them",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "VenomousSpiderEntity",
+"package": "api.entities.beasts",
+"kind": "class",
+"text": "A venomous spider (since 7.3.0)",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "VisualBolts",
+"package": "util",
+"kind": "class",
+"text": "A bolt of lightning that only lights the sky",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WalkOntoGoal",
+"package": "api.entities.ai",
+"kind": "abstract class",
+"text": "A mob walks ONTO blocks, one after another",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"name": "WallAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A technique that raises a wall",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WaveAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A wave that rises in front of its user and runs ahead of him",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WeaponTechnique",
+"package": "api.abilities.weapons",
+"kind": "abstract class",
+"text": "A technique of a baton or a spear",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WeaponTechniques",
+"package": "api.abilities.weapons",
+"kind": "class",
+"text": "The techniques of a baton and of a spear",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WeatherBallCharges",
+"package": "util",
+"kind": "class",
+"text": "The weather balls a Clima-Tact holds, as the base mod's `WEATHER_BALL_CHARGES` component keeps them",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"name": "Whereabouts",
+"package": "api.events.world",
+"kind": "class",
+"text": "Where a thing is, as it is told when no coordinates are given",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WhiteWolfEntity",
+"package": "api.entities.beasts",
+"kind": "class",
+"text": "A white wolf (since 7.3.0)",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "WildBeast",
+"package": "api.entities.beasts",
+"kind": "abstract class",
+"text": "What the shared beasts have in common (the Sphinx, the Basilisk, the Manticore, the venomous spider, the puzzle scorpion, the white wolf, and an addon's own): a home (`place`) and a hunting ground round it (`leash` blocks), a move at a time (`BeastMove`) shown by its pose, the slow healing and the leap of `BeastLeash`, and the life common to all of them",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "Winds",
+"package": "util",
+"kind": "class",
+"text": "Wind blows away what hangs in the air",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WingsLayer",
+"package": "client.race",
+"kind": "class",
+"text": "The sky people's and the Lunarians' wings on a humanoid's back",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WolfAbilities",
+"package": "api.entities.beasts.wolf",
+"kind": "class",
+"text": "A white wolf's two moves, each a cast of the base mod's charge component timed on its model's key moments",
+"lines": [
+"1.21.1"
+],
+"since": "7.3.0"
+},
+{
+"name": "WorkstationBlock",
+"package": "api.workstations",
+"kind": "class",
+"text": "A block where one profession makes its recipes",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WorkstationMenu",
+"package": "api.workstations",
+"kind": "class",
+"text": "The menu behind every workstation screen",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "Workstations",
+"package": "api.workstations",
+"kind": "class",
+"text": "Crafting at a `WorkstationBlock`: which recipes it lists, what state each is in for a player, whether the ingredients are there, and the craft itself",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WorldEvent",
+"package": "api.events.world",
+"kind": "class",
+"text": "One occurrence of a `WorldEventType`: where, from when to when, and its own `data`",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WorldEventRumours",
+"package": "api.events.world",
+"kind": "class",
+"text": "A Mine Mine no Mi barkeeper's rumours, with the world events in them",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WorldEventType",
+"package": "api.events.world",
+"kind": "abstract class",
+"text": "A kind of world event a mod adds",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WorldMending",
+"package": "api.worlds",
+"kind": "class",
+"text": "A dimension that comes back as it was",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "WornHead",
+"package": "api.morph",
+"kind": "class",
+"text": "What a player wears on his head, on the head of a hybrid that has one of its own (a giraffe's at the end of its neck): the form hides his, and his helmet and an Oni's horns stayed at the neck's foot",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "ZoanColours",
+"package": "api.smile",
+"kind": "class",
+"text": "The colours of a Zoan's forms",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ZoanMounts",
+"package": "util",
+"kind": "class",
+"text": "The rules of a Zoan form whose back carries players (the base mod seats one by a click, `MorphsHandler.startRidingZoan`): an addon registers the form (`register`), and while a player is in it",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ZoneAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A sphere that grows around the user, stays, and acts on everybody inside",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "ZoneEffects",
+"package": "api.renderers",
+"kind": "class",
+"text": "The drawn pieces of a zone",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"name": "ZoneSoundSet",
+"package": "api.abilities",
+"kind": "class",
+"text": "The four sounds a `DomainAbility` plays over its lifecycle, declared as data instead of four overridden hooks",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+}
+]
+}

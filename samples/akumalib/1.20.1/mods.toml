@@ -1,0 +1,13 @@
+[[dependencies.mymod]]
+    modId = "akumalib"
+    mandatory = true
+    versionRange = "[7.1.0,)"
+    ordering = "AFTER"
+    side = "BOTH"
+
+[[dependencies.mymod]]
+    modId = "mineminenomi"
+    mandatory = true
+    versionRange = "[0.11.6,)"
+    ordering = "AFTER"
+    side = "BOTH"

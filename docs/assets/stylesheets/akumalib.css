@@ -1,0 +1,176 @@
+/* AkumaLib's pages only (overrides/main.html loads it there). */
+
+/* The menu on a computer: the top bar holds the themes, the side shows the pages of the open one. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary > .md-nav__list > .md-nav__item--active > .md-nav > .md-nav__list > .md-nav__item--section:not(.md-nav__item--active) { display: none; }
+}
+
+/* Home */
+.md-typeset .akl-hero {
+  position: relative;
+  margin: -0.6rem 0 1.2rem;
+  padding: 1.8rem 1.6rem 1.6rem;
+  border-radius: 0.6rem;
+  color: #fff;
+  background: linear-gradient(120deg, #2a1f55, #54309a 70%, #7e56c2);
+}
+.md-typeset .akl-hero h1 { margin: 0 0 0.4rem; color: #fff; font-size: 1.9rem; font-weight: 700; }
+.md-typeset .akl-hero p { max-width: 34rem; margin: 0 0 1rem; font-size: 0.85rem; }
+.md-typeset .akl-hero a { color: #fff; text-decoration: underline; }
+.md-typeset .akl-hero .akl-logo { position: absolute; top: 1.4rem; right: 1.6rem; width: 6rem; height: 6rem; object-fit: contain; }
+.md-typeset .akl-open-search {
+  display: block;
+  max-width: 30rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.4rem;
+  background: #fff;
+  color: #55506a;
+  font-size: 0.8rem;
+  cursor: text;
+}
+.md-typeset :is(.akl-doors, .akl-films, .akl-shapes) > ul {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset .akl-doors > ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.md-typeset :is(.akl-films, .akl-shapes) > ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.md-typeset :is(.akl-doors, .akl-films, .akl-shapes) > ul > li {
+  margin: 0;
+  padding: 0.8rem;
+  border: 0.05rem solid var(--md-default-fg-color--lightest);
+  border-radius: 0.4rem;
+}
+.md-typeset :is(.akl-doors, .akl-films, .akl-shapes) > ul > li > :is(p, img) { margin: 0 0 0.4rem; }
+.md-typeset :is(.akl-doors, .akl-films, .akl-shapes) > ul > li > :last-child { margin-bottom: 0; }
+.md-typeset .akl-doors > ul > li { position: relative; border-top: 0.2rem solid var(--md-accent-fg-color); }
+.md-typeset .akl-doors > ul > li:hover { background: var(--md-code-bg-color); }
+.md-typeset .akl-doors > ul > li > p:first-child a { font-size: 0.95rem; }
+.md-typeset .akl-doors > ul > li > p:first-child a::after { content: ""; position: absolute; inset: 0; }
+.md-typeset .akl-films img { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 0.25rem; object-fit: cover; }
+.md-typeset .akl-films p { font-size: 0.72rem; }
+.md-typeset .akl-shapes img { display: block; width: 100%; height: auto; }
+.md-typeset .akl-shapes p { font-size: 0.72rem; }
+.md-typeset .akl-shapes code { overflow-wrap: anywhere; }
+
+.md-typeset .akl-film { display: block; width: 100%; max-width: 26rem; height: auto; border-radius: 0.3rem; }
+.md-typeset .akl-picture { display: block; width: 100%; max-width: 34rem; height: auto; }
+
+/* Under a page's title: the import line and the versions. */
+.md-typeset ul.akl-imports { margin: -0.4rem 0 1rem; padding: 0; list-style: none; }
+.md-typeset ul.akl-imports > li { margin: 0 0 0.3rem; }
+.md-typeset .akl-imports-many { margin: -0.4rem 0 1rem; padding: 0.3rem 0.7rem; border: 0.05rem solid var(--md-default-fg-color--lightest); box-shadow: none; }
+.md-typeset .akl-imports-many > summary { margin: 0 -0.7rem; padding: 0.2rem 1.8rem 0.2rem 0.7rem; background: none; font-weight: 400; }
+.md-typeset .akl-imports-many > summary::before { display: none; }
+.md-typeset .akl-imports-many > summary::after { top: 0.35rem; }
+.md-typeset .akl-imports-many > ul.akl-imports { margin: 0.4rem 0 0; }
+.md-typeset .akl-import { cursor: copy; overflow-wrap: anywhere; }
+.md-typeset .akl-import.akl-copied::after { content: "  copied"; color: var(--md-accent-fg-color); font-weight: 700; }
+.md-typeset .akl-v {
+  display: inline-block;
+  padding: 0 0.4em;
+  border: 0.05rem solid var(--md-default-fg-color--lighter);
+  border-radius: 1em;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.6rem;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+.md-typeset .akl-new { border-color: #b26a00; color: #a35f00; }
+[data-md-color-scheme="slate"] .md-typeset .akl-new { border-color: #ffb74d; color: #ffb74d; }
+
+/* Code that is the same in both versions. */
+.md-typeset .akl-both { position: relative; margin: 1em 0; }
+.md-typeset .akl-both::before {
+  content: "1.21.1 and 1.20.1";
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.64rem;
+}
+.md-typeset .akl-both > .highlight { margin-top: 0; }
+
+/* The boxes that filter: every class, and the guide. */
+.md-typeset .akl-finder { position: sticky; top: 4.8rem; z-index: 2; margin: 0 0 0.8rem; padding: 0.4rem 0 0.5rem; background: var(--md-default-bg-color); }
+.md-typeset .akl-find {
+  width: 100%;
+  padding: 0.55rem 0.8rem;
+  border: 0.05rem solid var(--md-default-fg-color--light);
+  border-radius: 0.35rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font-size: 0.85rem;
+}
+.md-typeset .akl-find:focus-visible { outline: 2px solid var(--md-accent-fg-color); }
+.md-typeset .akl-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.4rem; }
+.md-typeset .akl-chips :is(button, a) {
+  padding: 0.15rem 0.6rem;
+  border: 0.05rem solid var(--md-default-fg-color--lighter);
+  border-radius: 1rem;
+  color: var(--md-default-fg-color);
+  font-size: 0.68rem;
+  cursor: pointer;
+}
+.md-typeset .akl-chips button[aria-pressed="true"] { border-color: var(--md-primary-fg-color); background: var(--md-primary-fg-color); color: #fff; }
+.md-typeset .akl-finder p { margin: 0.3rem 0 0; color: var(--md-default-fg-color--light); font-size: 0.68rem; }
+
+.md-typeset ul.akl-classes { margin: 0; padding: 0; list-style: none; }
+.md-typeset ul.akl-classes > li:not([hidden]) {
+  display: block;
+  margin: 0;
+  padding: 0.55rem 0;
+  border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
+  scroll-margin-top: 16rem;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 4.2rem;
+}
+.md-typeset ul.akl-classes > li:target { background: var(--md-code-bg-color); }
+.md-typeset ul.akl-classes p { margin: 0.15rem 0; font-size: 0.72rem; }
+.md-typeset .akl-name { background: none; padding: 0; font-size: 0.8rem; font-weight: 700; }
+.md-typeset .akl-where { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.2rem 1rem; font-size: 0.66rem; }
+.md-typeset .akl-page::before { content: "Page: "; color: var(--md-default-fg-color--light); }
+
+/* The guide */
+.md-typeset.akl-guide .md-typeset__table { display: block; margin: 0; padding: 0; }
+.md-typeset.akl-guide .md-typeset__scrollwrap { margin: 0.4rem 0 1rem; }
+.md-typeset.akl-guide table:not([class]) { display: table; width: 100%; font-size: 0.74rem; }
+.md-typeset.akl-guide table:not([class]) thead { display: none; }
+.md-typeset.akl-guide table:not([class]) td { padding: 0.5em 0.8em; }
+.md-typeset.akl-guide table:not([class]) td:first-child { width: 56%; }
+.md-typeset.akl-guide h2 { margin: 1.2em 0 0.3em; }
+
+/* The search box says where it looks. */
+.akl-search-scope { padding: 0.4rem 0.8rem; border-top: 0.05rem solid var(--md-default-fg-color--lightest); background: var(--md-default-bg-color); font-size: 0.68rem; }
+.akl-search-scope a { color: var(--md-typeset-a-color); text-decoration: underline; }
+
+@media screen and (max-width: 44.984375em) {
+  .md-typeset .akl-hero { padding: 1.2rem 1rem; }
+  .md-typeset .akl-hero .akl-logo { position: static; width: 3.4rem; height: 3.4rem; }
+  .md-typeset .akl-hero h1 { font-size: 1.5rem; }
+  .md-typeset .akl-doors > ul { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .akl-films > ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .md-typeset .akl-shapes > ul { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .akl-shapes > ul > li { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0 0.7rem; align-content: start; }
+  .md-typeset .akl-shapes > ul > li > p:first-child { grid-row: 1 / span 9; }
+  .md-typeset .akl-shapes > ul > li > p { margin: 0 0 0.2rem; }
+  .md-typeset .akl-finder { top: 2.4rem; }
+  .md-typeset .akl-finder .akl-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .md-typeset .akl-chips :is(button, a) { flex: none; }
+}
+
+/* The guide on a phone: a class name on one line. */
+@media screen and (max-width: 44.984375em) {
+  .md-typeset.akl-guide table:not([class]) td { padding: 0.5em; }
+  .md-typeset.akl-guide table:not([class]) td:first-child { width: 47%; }
+  .md-typeset.akl-guide table:not([class]) code { padding: 0 0.1em; font-size: 0.62rem; }
+  /* and in the tables that open a page */
+  .md-typeset:has(.akl-imports) table:not([class]) td { padding: 0.6em 0.7em; }
+  .md-typeset:has(.akl-imports) table:not([class]) td a > code { padding: 0 0.1em; font-size: 0.62rem; white-space: nowrap; }
+}
+
+/* Some 95 characters of code to a line on a computer, before it scrolls. */
+@media screen and (min-width: 60em) {
+  .md-typeset .highlight pre > code { font-size: 0.61rem; }
+}

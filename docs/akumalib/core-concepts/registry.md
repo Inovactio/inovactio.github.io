@@ -1,7 +1,7 @@
 # The registry
 
 `AkumaRegistry` is the one object an addon registers everything through: it holds a deferred register for each
-kind of entry, bound to your mod id, and a `register...` method for each. [Getting started](../getting-started.md)
+kind of entry, bound to your mod id, and a `register...` method for each. [Your first technique](../getting-started.md)
 creates it and puts its registers on the event bus; this page lists what it can register.
 
 ```java
@@ -53,7 +53,7 @@ is reported. Without a generator, write the same keys in `en_us.json` yourself.
 | `registerRecipeSerializer(id, serializer)` | a recipe serializer, what a recipe file writes in `"type"` | `id`, as given | none |
 
 Fluids, structures and the worldgen types have no method of their own: register them on the matching register
-(`REGISTRY.FLUIDS.register(...)`), listed in [Getting started](../getting-started.md#3-attach-the-deferred-registers-to-the-event-bus).
+(`REGISTRY.FLUIDS.register(...)`), listed in [Your first technique](../getting-started.md#3-attach-the-deferred-registers-to-the-event-bus).
 
 !!! warning "A fruit is not an item like the others"
     Register a Devil Fruit with `registerFruitItem`, never `registerItem`. As a plain item it loads, drops, is eaten

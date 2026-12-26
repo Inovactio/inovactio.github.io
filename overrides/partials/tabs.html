@@ -1,5 +1,5 @@
 {#-
-  The top bar. On a mod's pages it holds that mod's own sections only; elsewhere, the site's general pages.
+  The top bar. On a mod's pages, and on AkumaLib's, it holds that mod's own sections only; elsewhere, the site's general pages.
   The "Mods" menu, built from the nav, leads to every mod from any page. It is a popover: no script, and the
   bar's own scrolling does not cut it.
 -#}
@@ -10,10 +10,12 @@
   {% if home.url and home.url.startswith("mods/") %}
     {% set ns.mods = ns.mods + [nav_item] %}
     {% if nav_item.active %}{% set ns.current = nav_item %}{% endif %}
+  {% elif home.url and home.url.startswith("akumalib/") and nav_item.active %}
+    {% set ns.current = nav_item %}
   {% endif %}
 {% endfor %}
 {% macro mod_icon(mod) -%}
-  <img alt="" loading="lazy" src="{{ ("assets/icons/menu/" ~ (mod.children | first).url.split("/")[1] ~ ".png") | url }}">
+  <img alt="" loading="lazy" src="{{ ("assets/icons/menu/" ~ ((mod.children | first).url.split("/")[1] or "akumalib") ~ ".png") | url }}">
 {%- endmacro %}
 <nav class="md-tabs" aria-label="{{ lang.t('tabs') }}" data-md-component="tabs">
   <div class="md-grid site-tabs">
