@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="TornadoEntity is a funnel: it pulls everything around it inward and upward, tears blocks loose, and can be walked across the battlefield towards a point.">
+        <meta name="description" content="Call a tornado that pulls bodies in and can be steered, or close a ball of water, mud or sand on somebody.">
       
       
       
@@ -16,7 +16,7 @@
         <link rel="prev" href="../projectiles/">
       
       
-        <link rel="next" href="../holding-spheres/">
+        <link rel="next" href="../torn-ground/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Tornadoes - Inovactio's Minecraft Mods</title>
+        <title>Tornadoes and spheres - Inovactio's Minecraft Mods</title>
       
     
     
@@ -75,13 +75,13 @@
     
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
-    <meta property="og:title" content="Tornadoes · AkumaLib">
-    <meta property="og:description" content="TornadoEntity is a funnel: it pulls everything around it inward and upward, tears blocks loose, and can be walked across the battlefield towards a point.">
+    <meta property="og:title" content="Tornadoes and spheres · AkumaLib">
+    <meta property="og:description" content="Call a tornado that pulls bodies in and can be steered, or close a ball of water, mud or sand on somebody.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/entities/tornadoes/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Tornadoes · AkumaLib">
-    <meta name="twitter:description" content="TornadoEntity is a funnel: it pulls everything around it inward and upward, tears blocks loose, and can be walked across the battlefield towards a point.">
+    <meta name="twitter:title" content="Tornadoes and spheres · AkumaLib">
+    <meta name="twitter:description" content="Call a tornado that pulls bodies in and can be steered, or close a ball of water, mud or sand on somebody.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -104,7 +104,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#tornadoes" class="md-skip">
+        <a href="#tornadoes-and-spheres" class="md-skip">
           Skip to content
         </a>
       
@@ -140,7 +140,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Tornadoes
+              Tornadoes and spheres
             
           </span>
         </div>
@@ -15989,28 +15989,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -16073,7 +16051,7 @@
   <span class="md-ellipsis">
     
   
-    Entities
+    Register an entity
   
 
     
@@ -16138,7 +16116,7 @@
   <span class="md-ellipsis">
     
   
-    Tornadoes
+    Tornadoes and spheres
   
 
     
@@ -16156,7 +16134,7 @@
   <span class="md-ellipsis">
     
   
-    Tornadoes
+    Tornadoes and spheres
   
 
     
@@ -16182,54 +16160,38 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-to-implement" class="md-nav__link">
+  <a href="#tornado" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What to implement
+        A tornado: TornadoEntity
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#spawning-and-steering-it" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Spawning and steering it
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-it-does-each-tick" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What it does each tick
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#water-and-rain" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Water and rain
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="A tornado: TornadoEntity">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#the-model" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The model
+        Its model
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#holding-spheres" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A ball that holds: HoldingSphereEntity
       
     </span>
   </a>
@@ -16237,10 +16199,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#traps" class="md-nav__link">
+  <a href="#see-also" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Traps
+        See also
       
     </span>
   </a>
@@ -16263,34 +16225,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../holding-spheres/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Holding spheres
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../torn-ground/" class="md-nav__link">
         
   
@@ -16298,35 +16232,7 @@
   <span class="md-ellipsis">
     
   
-    Torn ground
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ground-marks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Ground marks
+    Torn ground and marks
   
 
     
@@ -16354,35 +16260,7 @@
   <span class="md-ellipsis">
     
   
-    Decoys
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ability-base-classes/squads/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Squads
+    Decoys and squads
   
 
     
@@ -16410,63 +16288,7 @@
   <span class="md-ellipsis">
     
   
-    Catchable creatures
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../writing-a-creature/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Writing a catchable creature
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../traps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Traps
+    Creatures to catch, traps
   
 
     
@@ -16494,35 +16316,7 @@
   <span class="md-ellipsis">
     
   
-    Shared beasts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../dragon-thirteen/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Dragon Number Thirteen
+    Ready-made beasts
   
 
     
@@ -16550,63 +16344,7 @@
   <span class="md-ellipsis">
     
   
-    NPC looks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../npc-armour/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    NPC clothes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../npc-names/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    NPC names
+    NPCs: looks, clothes, names
   
 
     
@@ -16634,91 +16372,7 @@
   <span class="md-ellipsis">
     
   
-    Walking onto blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../hit-and-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Strike, leave, come back
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../held-melee/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    No punch in the middle of a technique
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../form-hold/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    How long a form is held
+    NPCs: goals
   
 
     
@@ -16746,7 +16400,7 @@
   <span class="md-ellipsis">
     
   
-    Devil Fruits on NPCs
+    NPCs with a Devil Fruit
   
 
     
@@ -16804,20 +16458,6 @@
   
     
     
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -16903,35 +16543,7 @@
   <span class="md-ellipsis">
     
   
-    Races
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/race-size/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Race size and slider
+    Register a race
   
 
     
@@ -17043,7 +16655,7 @@
   <span class="md-ellipsis">
     
   
-    Taught arts
+    Arts taught by a master
   
 
     
@@ -17071,35 +16683,7 @@
   <span class="md-ellipsis">
     
   
-    Doriki and Cola
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/currency/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Currency
+    Doriki, Cola, Belly
   
 
     
@@ -17155,35 +16739,7 @@
   <span class="md-ellipsis">
     
   
-    The civilian faction
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/prisons/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prisons
+    Civilians and prisons
   
 
     
@@ -17232,90 +16788,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../professions/levels-and-xp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Levels and XP
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/solo-and-crew/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Solo and Crew modes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/screen-perks-and-boosts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Screen, perks and boosts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../professions/workstations/" class="md-nav__link">
         
   
@@ -17323,35 +16795,7 @@
   <span class="md-ellipsis">
     
   
-    Workstations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/gathering/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Gathering
+    Workstations and gathering
   
 
     
@@ -17409,20 +16853,6 @@
   
     
     
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -17502,63 +16932,7 @@
   <span class="md-ellipsis">
     
   
-    Worldgen and dimensions
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/cells/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cell grids
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/footprints/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Features that avoid each other
+    Terrain of your own
   
 
     
@@ -17586,35 +16960,7 @@
   <span class="md-ellipsis">
     
   
-    Blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/protection/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Protected areas
+    Blocks placed for a while
   
 
     
@@ -17642,35 +16988,7 @@
   <span class="md-ellipsis">
     
   
-    Dimension travel
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/overworld-lookup/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Asking the overworld
+    Between dimensions
   
 
     
@@ -17698,35 +17016,7 @@
   <span class="md-ellipsis">
     
   
-    Pocket worlds
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/mending-zones/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Mending zones
+    Pocket worlds and mending
   
 
     
@@ -17754,35 +17044,7 @@
   <span class="md-ellipsis">
     
   
-    Bodies, seats and places
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/getting-out/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Does a body get out?
+    Places and seats
   
 
     
@@ -17810,35 +17072,7 @@
   <span class="md-ellipsis">
     
   
-    Chests
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/jigsaw/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Jigsaw pools
+    Chests and village pools
   
 
     
@@ -18495,54 +17729,38 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-to-implement" class="md-nav__link">
+  <a href="#tornado" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What to implement
+        A tornado: TornadoEntity
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#spawning-and-steering-it" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Spawning and steering it
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-it-does-each-tick" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What it does each tick
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#water-and-rain" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Water and rain
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="A tornado: TornadoEntity">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#the-model" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The model
+        Its model
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#holding-spheres" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A ball that holds: HoldingSphereEntity
       
     </span>
   </a>
@@ -18550,10 +17768,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#traps" class="md-nav__link">
+  <a href="#see-also" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Traps
+        See also
       
     </span>
   </a>
@@ -18643,161 +17861,282 @@
 
 
 
-<h1 id="tornadoes">Tornadoes<a class="headerlink" href="#tornadoes" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">Code for 1.20.1</p>
-<p>This page has not been rewritten yet: its code is for Minecraft 1.20.1. On 1.21.1 a few names differ: <a href="../../../moving-to-1.21.1/#addon-developers">Moving to 1.21.1</a>.</p>
-</div>
-<p><code>TornadoEntity</code> is a funnel: it pulls everything around it inward and upward, tears blocks loose, and can be walked across the battlefield towards a point.</p>
-<h2 id="what-to-implement">What to implement<a class="headerlink" href="#what-to-implement" title="Permanent link">&para;</a></h2>
-<div class="highlight"><span class="filename">MyTornadoEntity.java</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">MyTornadoEntity</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">TornadoEntity</span><span class="w"> </span><span class="p">{</span>
+<h1 id="tornadoes-and-spheres">Tornadoes and spheres<a class="headerlink" href="#tornadoes-and-spheres" title="Permanent link">&para;</a></h1>
+<details class="akl-imports-many"><summary>Imports and versions (3 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.entities.abilities.TornadoEntity;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.client.models.TornadoModel;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.HoldingSphereEntity;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+
+<table>
+<thead>
+<tr>
+<th>You want</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a funnel that pulls, lifts, tears blocks loose, and goes where you look</td>
+<td><a href="#tornado"><code>TornadoEntity</code></a></td>
+</tr>
+<tr>
+<td>a ball that closes on a body and takes its air</td>
+<td><a href="#holding-spheres"><code>HoldingSphereEntity</code></a></td>
+</tr>
+</tbody>
+</table>
+<p>Both are entities of yours: <a href="../">register them</a>, and draw them.</p>
+<h2 id="tornado">A tornado: TornadoEntity<a class="headerlink" href="#tornado" title="Permanent link">&para;</a></h2>
+<div class="akl-both">
+<div class="highlight"><span class="filename">SandFunnel.java</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">SandFunnel</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">TornadoEntity</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">MyTornadoEntity</span><span class="p">(</span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">owner</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">MyEntities</span><span class="p">.</span><span class="na">TORNADO</span><span class="p">.</span><span class="na">get</span><span class="p">());</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">SandFunnel</span><span class="p">(</span><span class="n">EntityType</span><span class="o">&lt;?&gt;</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
 <a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">MyTornadoEntity</span><span class="p">(</span><span class="n">EntityType</span><span class="o">&lt;?&gt;</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">SandFunnel</span><span class="p">(</span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">owner</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">MyEntities</span><span class="p">.</span><span class="na">SAND_FUNNEL</span><span class="p">.</span><span class="na">get</span><span class="p">());</span>
 <a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
-<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="nd">@Override</span>
-<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">spawnParticles</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">        </span><span class="c1">// called every 40 ticks, server side</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="cm">/** Every 2 seconds, on the server. */</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">spawnParticles</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="p">}</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">    </span><span class="cm">/** Sand: the rain puts it out. */</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">    </span><span class="nd">@Override</span><span class="w"> </span><span class="kd">protected</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">isQuenchedByRain</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">    </span><span class="cm">/** The ability does the damage. */</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">    </span><span class="nd">@Override</span><span class="w"> </span><span class="kd">protected</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">hurtsOnContact</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="p">}</span>
 </code></pre></div>
-<p>Register its entity type and a renderer of your own. The library has a model, <a href="#the-model">below</a>, but no texture. See <a href="../#registering-an-entity">Entities</a>.</p>
-<h2 id="spawning-and-steering-it">Spawning and steering it<a class="headerlink" href="#spawning-and-steering-it" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">MyTornadoEntity</span><span class="w"> </span><span class="n">funnel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">MyTornadoEntity</span><span class="p">(</span><span class="n">entity</span><span class="p">.</span><span class="na">level</span><span class="p">(),</span><span class="w"> </span><span class="n">entity</span><span class="p">);</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">funnel</span><span class="p">.</span><span class="na">setMaxLife</span><span class="p">(</span><span class="mi">200</span><span class="p">);</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">funnel</span><span class="p">.</span><span class="na">setSize</span><span class="p">(</span><span class="mf">8.0F</span><span class="p">);</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">funnel</span><span class="p">.</span><span class="na">setSpeed</span><span class="p">(</span><span class="o">-</span><span class="mf">2.0F</span><span class="p">);</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="n">funnel</span><span class="p">.</span><span class="na">setPos</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="n">z</span><span class="p">);</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="n">entity</span><span class="p">.</span><span class="na">level</span><span class="p">().</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="n">funnel</span><span class="p">);</span>
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
-<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="c1">// each tick of the ability, walk it towards where the user is looking</span>
-<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="n">funnel</span><span class="p">.</span><span class="na">setVector</span><span class="p">(</span><span class="n">aim</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">10.0</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">));</span>
+</div>
+<p>The ability calls it, steers it, and ends it:</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in the ability</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">private</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">start</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="n">Vec3</span><span class="w"> </span><span class="n">at</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">user</span><span class="p">.</span><span class="na">position</span><span class="p">().</span><span class="na">add</span><span class="p">(</span><span class="n">user</span><span class="p">.</span><span class="na">getLookAngle</span><span class="p">().</span><span class="na">multiply</span><span class="p">(</span><span class="mf">6.0D</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0D</span><span class="p">,</span><span class="w"> </span><span class="mf">6.0D</span><span class="p">));</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">funnel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">SandFunnel</span><span class="p">(</span><span class="n">user</span><span class="p">.</span><span class="na">level</span><span class="p">(),</span><span class="w"> </span><span class="n">user</span><span class="p">);</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">funnel</span><span class="p">.</span><span class="na">setSize</span><span class="p">(</span><span class="mf">8.0F</span><span class="p">);</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">funnel</span><span class="p">.</span><span class="na">setMaxLife</span><span class="p">(</span><span class="mi">260</span><span class="p">);</span><span class="w">    </span><span class="c1">// more than the ability lasts</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">funnel</span><span class="p">.</span><span class="na">setPos</span><span class="p">(</span><span class="n">at</span><span class="p">);</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">    </span><span class="n">user</span><span class="p">.</span><span class="na">level</span><span class="p">().</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">funnel</span><span class="p">);</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="p">}</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="cm">/** Every tick: it goes where the user looks. */</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="kd">private</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">steer</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">funnel</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">null</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">funnel</span><span class="p">.</span><span class="na">setVector</span><span class="p">(</span><span class="n">AkumaTargeting</span><span class="p">.</span><span class="na">aimPoint</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="mf">32.0D</span><span class="p">));</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="p">}</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="kd">private</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">end</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">funnel</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">null</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">funnel</span><span class="p">.</span><span class="na">discard</span><span class="p">();</span>
+<a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a><span class="p">}</span>
 </code></pre></div>
+</div>
 <table>
 <thead>
 <tr>
 <th>Setting</th>
-<th>Default</th>
-<th>Meaning</th>
+<th>If you say nothing</th>
+<th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>setMaxLife(ticks)</code></td>
-<td><code>120</code></td>
-<td>lifetime; <code>0</code> or less for no limit</td>
-</tr>
-<tr>
 <td><code>setSize(size)</code></td>
-<td><code>1.0</code></td>
-<td>width and height of the funnel's area of effect. The hitbox is the size declared on the entity type multiplied by <code>size / 2</code>, so a type declared <code>1 x 1</code> is four blocks across at size 8</td>
+<td>1</td>
+<td>its width and height. With a type declared 1 × 1, a size of 8 makes a box of 4 blocks</td>
 </tr>
 <tr>
-<td><code>setSpeed(speed)</code></td>
-<td><code>1.0</code></td>
-<td>synced to the client for your renderer, typically the spin speed. It does not move the entity</td>
+<td><code>setMaxLife(ticks)</code></td>
+<td>120</td>
+<td>how long it lives. 0: for ever</td>
 </tr>
 <tr>
 <td><code>setVector(point)</code></td>
-<td>none</td>
-<td>the point the funnel walks towards, easing along rather than teleporting</td>
+<td>stays</td>
+<td>where it goes, sideways only: it keeps its height</td>
+</tr>
+<tr>
+<td><code>setSpeed(speed)</code></td>
+<td>1</td>
+<td>how fast it turns, for your drawing</td>
 </tr>
 </tbody>
 </table>
-<p>Let the ability own the lifetime: discard the funnel from the ability when its channel ends, and keep <code>setMaxLife</code> as a backstop longer than the channel, for the case where the ability stops ticking without reaching its end event.</p>
-<h2 id="what-it-does-each-tick">What it does each tick<a class="headerlink" href="#what-it-does-each-tick" title="Permanent link">&para;</a></h2>
+<p>Set its size and its speed before <code>addFreshEntity</code>: players do not see a later change. This one hurts nobody yet: deal the damage in <code>steer</code>.</p>
+<p>What it does by itself, each tick:</p>
+<ul>
+<li>pulls everything to its middle and up, except its owner: within half its size to each side, and its size up and down. <strong>Friends and items too</strong>;</li>
+<li>hurts a body less than 2 blocks away, by a third of its size;</li>
+<li>lifts a few blocks, when ability griefing is on and its owner is a player. Never a chest, bedrock, or a block of a protected area.</li>
+</ul>
 <table>
 <thead>
 <tr>
-<th>Effect</th>
-<th>Details</th>
+<th>Override</th>
+<th>Usual answer</th>
+<th>Answer the other to</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>pull</strong></td>
-<td>every entity within its box except the owner, spectators and flying creative players is drawn towards its centre and upward</td>
+<td><code>hurtsOnContact()</code></td>
+<td>true</td>
+<td>let the ability do the damage. The contact does nothing to a Logia</td>
 </tr>
 <tr>
-<td><strong>contact damage</strong></td>
-<td>a living entity within 2 blocks takes <code>size / 3</code> from a vanilla "fly into wall" source; items, XP orbs, frames and paintings are not hurt</td>
+<td><code>stirsSurroundings()</code></td>
+<td>true</td>
+<td>only draw it: no pull, no damage, no block</td>
 </tr>
-<tr>
-<td><strong>blocks torn loose</strong></td>
-<td>when ability griefing is enabled and the owner is not an NPC, a very small random share of exposed blocks (air above) are lifted as falling blocks, with no item drop. Never a block in a protected area (checked block by block), one that cannot be broken (<code>getDestroySpeed &lt; 0</code>: bedrock, end portal frames, barriers, command blocks), one with a block entity (chests, shulker boxes, spawners, signs) or one in an unloaded chunk</td>
-</tr>
-<tr>
-<td><strong>steering</strong></td>
-<td>moves <strong>horizontally</strong> towards <code>setVector</code>'s point, by about a twentieth of the remaining distance each tick, with no collision. Its height never changes, so spawn it at the height it should travel at</td>
-</tr>
-<tr>
-<td><strong>quench</strong></td>
-<td>checked every 20 ticks: see below</td>
-</tr>
-</tbody>
-</table>
-<p>The block states of falling blocks inside the funnel are collected in <code>getBlocksUsed()</code>, for a renderer that draws debris.</p>
-<div class="admonition danger">
-<p class="admonition-title">The contact damage does not touch Logias</p>
-<p>"Fly into wall" is one of the damage types every Logia is immune to by default. A technique whose funnel must hurt Logias has to deal its damage from the <strong>ability</strong>, through its <code>DealDamageComponent</code>, on a pulse of its own. Remember that it is a pulse: <code>hurtTarget</code>, not <code>hurtBurst</code>. See <a href="../../core-concepts/damage/#which-call-to-use">Damage</a>.</p>
-<p>Then <strong>turn the contact damage off</strong> (<em>since 2.9.0</em>): override <code>hurtsOnContact()</code> to return <code>false</code>. Left on, it still lands on every non-Logia target, which takes the vanilla hit on top of the ability's.</p>
-</div>
-<div class="admonition warning">
-<p class="admonition-title">The pull ignores factions</p>
-<p>Allies, items and loose arrows are pulled like enemies. If the ability deals damage, filter its targets itself, for instance through a <code>RangeComponent</code>.</p>
-</div>
-<div class="admonition tip">
-<p class="admonition-title">A funnel that is only drawn (<em>since 7.0.0</em>)</p>
-<p>When the ability pulls and hurts by itself, override <code>stirsSurroundings()</code> to return <code>false</code>: the pull, the contact damage and the blocks torn loose all stop, and their searches are not made. The lifetime, the steering and the quench stay.</p>
-</div>
-<h2 id="water-and-rain">Water and rain<a class="headerlink" href="#water-and-rain" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Hook</th>
-<th>Default</th>
-<th>Meaning</th>
-</tr>
-</thead>
-<tbody>
 <tr>
 <td><code>isQuenchedByWater()</code></td>
-<td><code>true</code></td>
-<td>the funnel disappears when it stands in water</td>
+<td>true</td>
+<td>let it stand in water</td>
 </tr>
 <tr>
 <td><code>isQuenchedByRain()</code></td>
-<td><code>false</code></td>
-<td>the funnel disappears when it stands in rain</td>
+<td>false</td>
+<td>end it in the rain: sand, ash</td>
 </tr>
 </tbody>
 </table>
-<p>Water putting a funnel out is the universal Devil Fruit weakness, and returning <code>false</code> from <code>isQuenchedByWater</code> should be a deliberate choice. Rain is off by default because a funnel is not made of anything rain washes away; a funnel of sand, dust or ash should override <code>isQuenchedByRain</code> to return <code>true</code>.</p>
-<details class="note">
-<summary>Why the rain default changed</summary>
-<p>The class began as a copy of the base mod's sandstorm, which rain puts out. A subclass written against that behaviour must now opt back in with <code>isQuenchedByRain()</code>.</p>
-</details>
-<h2 id="the-model">The model<a class="headerlink" href="#the-model" title="Permanent link">&para;</a></h2>
-<p><code>TornadoModel</code> (<code>com.inovactio.akumalib.client.models</code>, <em>since 7.0.0</em>) is five stacked boxes widening upwards, each spinning against the one below it at the entity's <code>getSpeed()</code>. Its layer, <code>TornadoModel.LAYER_LOCATION</code> (<code>akumalib:tornado#main</code>), is registered by AkumaLib. Your renderer bakes it, gives it a texture (a 64 x 64 sheet, or a multiple) and sizes it:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kt">float</span><span class="w"> </span><span class="n">wide</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">radius</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">2.0F</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">16.0F</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">WIDTH_PX</span><span class="p">;</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kt">float</span><span class="w"> </span><span class="n">tall</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">height</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">16.0F</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">HEIGHT_PX</span><span class="p">;</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="n">pose</span><span class="p">.</span><span class="na">scale</span><span class="p">(</span><span class="o">-</span><span class="n">wide</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="n">tall</span><span class="p">,</span><span class="w"> </span><span class="n">wide</span><span class="p">);</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="c1">// the ground is at y = 24, and the axis is off the middle</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="n">pose</span><span class="p">.</span><span class="na">translate</span><span class="p">(</span><span class="o">-</span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">AXIS_PX</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">16.0F</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mf">24.0F</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">16.0F</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">AXIS_PX</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">16.0F</span><span class="p">);</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="n">model</span><span class="p">.</span><span class="na">setupAnim</span><span class="p">(</span><span class="n">funnel</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">,</span><span class="w"> </span><span class="n">funnel</span><span class="p">.</span><span class="na">tickCount</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">partialTick</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">);</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="n">model</span><span class="p">.</span><span class="na">renderToBuffer</span><span class="p">(</span><span class="n">pose</span><span class="p">,</span><span class="w"> </span><span class="n">buffers</span><span class="p">.</span><span class="na">getBuffer</span><span class="p">(</span><span class="n">RenderType</span><span class="p">.</span><span class="na">entityTranslucent</span><span class="p">(</span><span class="n">TEXTURE</span><span class="p">)),</span><span class="w"> </span><span class="n">light</span><span class="p">,</span><span class="w"> </span><span class="n">OverlayTexture</span><span class="p">.</span><span class="na">NO_OVERLAY</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.6F</span><span class="p">);</span>
-</code></pre></div>
-<p>A second, smaller draw of the same model with its age run backwards gives the funnel depth.</p>
-<h2 id="traps">Traps<a class="headerlink" href="#traps" title="Permanent link">&para;</a></h2>
-<div class="admonition warning">
-<p class="admonition-title">A funnel loaded from a save disappears at once</p>
-<p>The owner is not saved. A funnel with no owner discards itself on its next tick, so a funnel never survives a chunk reload or a restart. That is usually what a technique wants; do not rely on one outliving its caster's session.</p>
+<div class="admonition note">
+<p class="admonition-title">Not kept in a save</p>
+<p>A tornado loaded from a save has no owner, and disappears.</p>
 </div>
+<h3 id="the-model">Its model<a class="headerlink" href="#the-model" title="Permanent link">&para;</a></h3>
+<p>AkumaLib has a model of five rings that turn, without a texture: draw yours on 64 × 64 pixels. Its layer is registered: in the constructor of your renderer, <code>this.model = new TornadoModel&lt;&gt;(context.bakeLayer(TornadoModel.LAYER_LOCATION))</code>.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label><label for="__tabbed_1_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">in its renderer</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nd">@Override</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">SandFunnel</span><span class="w"> </span><span class="n">funnel</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">yaw</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">partialTick</span><span class="p">,</span><span class="w"> </span><span class="n">PoseStack</span><span class="w"> </span><span class="n">pose</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">        </span><span class="n">MultiBufferSource</span><span class="w"> </span><span class="n">buffers</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">light</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">wide</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">funnel</span><span class="p">.</span><span class="na">getSize</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">16.0F</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">WIDTH_PX</span><span class="p">;</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">tall</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">funnel</span><span class="p">.</span><span class="na">getSize</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">16.0F</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">HEIGHT_PX</span><span class="p">;</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="n">pose</span><span class="p">.</span><span class="na">pushPose</span><span class="p">();</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="n">pose</span><span class="p">.</span><span class="na">scale</span><span class="p">(</span><span class="o">-</span><span class="n">wide</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="n">tall</span><span class="p">,</span><span class="w"> </span><span class="n">wide</span><span class="p">);</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="c1">// the ground of the model is 24 pixels down, and its middle is off to one side</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="n">pose</span><span class="p">.</span><span class="na">translate</span><span class="p">(</span><span class="o">-</span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">AXIS_PX</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">16.0F</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mf">1.5F</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">AXIS_PX</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">16.0F</span><span class="p">);</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">model</span><span class="p">.</span><span class="na">setupAnim</span><span class="p">(</span><span class="n">funnel</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">,</span><span class="w"> </span><span class="n">funnel</span><span class="p">.</span><span class="na">tickCount</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">partialTick</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">);</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">model</span><span class="p">.</span><span class="na">renderToBuffer</span><span class="p">(</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">            </span><span class="n">pose</span><span class="p">,</span><span class="w"> </span><span class="n">buffers</span><span class="p">.</span><span class="na">getBuffer</span><span class="p">(</span><span class="n">RenderType</span><span class="p">.</span><span class="na">entityTranslucent</span><span class="p">(</span><span class="n">TEXTURE</span><span class="p">)),</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">            </span><span class="n">light</span><span class="p">,</span><span class="w"> </span><span class="n">OverlayTexture</span><span class="p">.</span><span class="na">NO_OVERLAY</span><span class="p">,</span><span class="w"> </span><span class="mh">0x99FFFFFF</span><span class="p">);</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="w">    </span><span class="n">pose</span><span class="p">.</span><span class="na">popPose</span><span class="p">();</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="p">}</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>
+<a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="cm">/** Its box is small on the client: without this, it vanishes when its foot is off the screen. */</span>
+<a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="nd">@Override</span>
+<a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="kd">public</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">shouldRender</span><span class="p">(</span><span class="n">SandFunnel</span><span class="w"> </span><span class="n">funnel</span><span class="p">,</span><span class="w"> </span><span class="n">Frustum</span><span class="w"> </span><span class="n">view</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">z</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+<a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">in its renderer</span><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nd">@Override</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">SandFunnel</span><span class="w"> </span><span class="n">funnel</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">yaw</span><span class="p">,</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">partialTick</span><span class="p">,</span><span class="w"> </span><span class="n">PoseStack</span><span class="w"> </span><span class="n">pose</span><span class="p">,</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">        </span><span class="n">MultiBufferSource</span><span class="w"> </span><span class="n">buffers</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">light</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">wide</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">funnel</span><span class="p">.</span><span class="na">getSize</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">16.0F</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">WIDTH_PX</span><span class="p">;</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">tall</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">funnel</span><span class="p">.</span><span class="na">getSize</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">16.0F</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">HEIGHT_PX</span><span class="p">;</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="n">pose</span><span class="p">.</span><span class="na">pushPose</span><span class="p">();</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">    </span><span class="n">pose</span><span class="p">.</span><span class="na">scale</span><span class="p">(</span><span class="o">-</span><span class="n">wide</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="n">tall</span><span class="p">,</span><span class="w"> </span><span class="n">wide</span><span class="p">);</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">    </span><span class="c1">// the ground of the model is 24 pixels down, and its middle is off to one side</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">    </span><span class="n">pose</span><span class="p">.</span><span class="na">translate</span><span class="p">(</span><span class="o">-</span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">AXIS_PX</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">16.0F</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mf">1.5F</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="n">TornadoModel</span><span class="p">.</span><span class="na">AXIS_PX</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">16.0F</span><span class="p">);</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">model</span><span class="p">.</span><span class="na">setupAnim</span><span class="p">(</span><span class="n">funnel</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">,</span><span class="w"> </span><span class="n">funnel</span><span class="p">.</span><span class="na">tickCount</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">partialTick</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">);</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">model</span><span class="p">.</span><span class="na">renderToBuffer</span><span class="p">(</span>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">            </span><span class="n">pose</span><span class="p">,</span><span class="w"> </span><span class="n">buffers</span><span class="p">.</span><span class="na">getBuffer</span><span class="p">(</span><span class="n">RenderType</span><span class="p">.</span><span class="na">entityTranslucent</span><span class="p">(</span><span class="n">TEXTURE</span><span class="p">)),</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="w">            </span><span class="n">light</span><span class="p">,</span><span class="w"> </span><span class="n">OverlayTexture</span><span class="p">.</span><span class="na">NO_OVERLAY</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.6F</span><span class="p">);</span>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="w">    </span><span class="n">pose</span><span class="p">.</span><span class="na">popPose</span><span class="p">();</span>
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="p">}</span>
+<a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a>
+<a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a><span class="cm">/** Its box is small on the client: without this, it vanishes when its foot is off the screen. */</span>
+<a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a><span class="nd">@Override</span>
+<a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a><span class="kd">public</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">shouldRender</span><span class="p">(</span><span class="n">SandFunnel</span><span class="w"> </span><span class="n">funnel</span><span class="p">,</span><span class="w"> </span><span class="n">Frustum</span><span class="w"> </span><span class="n">view</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">z</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-20" name="__codelineno-3-20" href="#__codelineno-3-20"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+<a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p>Draw it a second time, smaller and with its age backwards, to give it depth.</p>
+<h2 id="holding-spheres">A ball that holds: HoldingSphereEntity<a class="headerlink" href="#holding-spheres" title="Permanent link">&para;</a></h2>
+<p>It rises around the target in 6 ticks, shuts with a first blow, then holds it for 3 seconds. The body cannot move, but it can still strike. Its air runs out, and it is hurt every second.</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">MudSphere.java</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">MudSphere</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">HoldingSphereEntity</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">MudSphere</span><span class="p">(</span><span class="n">EntityType</span><span class="o">&lt;?</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">MudSphere</span><span class="o">&gt;</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">MudSphere</span><span class="p">(</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">            </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">AbilityCore</span><span class="o">&lt;?&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">        </span><span class="c1">// 4 health points as it closes, then 2 every second</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">MUD_SPHERE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0F</span><span class="p">);</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>
+<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="w">    </span><span class="cm">/** Every tick, once it is shut. */</span>
+<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">whileShut</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a><span class="w">        </span><span class="n">target</span><span class="p">.</span><span class="na">addEffect</span><span class="p">(</span>
+<a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a><span class="w">                </span><span class="k">new</span><span class="w"> </span><span class="n">MobEffectInstance</span><span class="p">(</span><span class="n">MobEffects</span><span class="p">.</span><span class="na">BLINDNESS</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="kc">false</span><span class="p">));</span>
+<a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a>
+<a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">onShut</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">playSound</span><span class="p">(</span><span class="n">SoundEvents</span><span class="p">.</span><span class="na">MUD_PLACE</span><span class="p">,</span><span class="w"> </span><span class="mf">1.2F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.6F</span><span class="p">);</span>
+<a id="__codelineno-4-23" name="__codelineno-4-23" href="#__codelineno-4-23"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-4-24" name="__codelineno-4-24" href="#__codelineno-4-24"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in the ability, on the server</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">user</span><span class="p">.</span><span class="na">level</span><span class="p">().</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">MudSphere</span><span class="p">(</span><span class="n">user</span><span class="p">.</span><span class="na">level</span><span class="p">(),</span><span class="w"> </span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">));</span>
+</code></pre></div>
+</div>
+<table>
+<thead>
+<tr>
+<th>Override</th>
+<th>Usual answer</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>closeTicks()</code></td>
+<td>6</td>
+<td>the time to close</td>
+</tr>
+<tr>
+<td><code>holdTicks()</code></td>
+<td>60</td>
+<td>the time it holds</td>
+</tr>
+<tr>
+<td><code>smotherInterval()</code></td>
+<td>20</td>
+<td>the ticks between two blows</td>
+</tr>
+<tr>
+<td><code>holds(target)</code></td>
+<td>true</td>
+<td>false: this one can move, and is hurt all the same</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The two damages are in health points: no <code>scaledDamage</code> here.</li>
+<li>It follows its target, and goes with it. It is not kept in a save.</li>
+<li>For a big user, it also closes on the bodies next to the target. On 1.21.1, answer false to <code>spreads()</code> to stop that.</li>
+</ul>
+<p>Draw it yourself: <code>getTarget()</code> is the body, <code>getClose(partialTicks)</code> goes from 0, open, to 1, shut.</p>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../ability-base-classes/grabs/">Hold and carry a body</a>: hold a body in the hand</li>
+<li><a href="../../utilities/motion/">Pull</a></li>
+<li><a href="../../core-concepts/damage/#which-call-to-use">Damage</a>: the blow of a zone, several times</li>
+</ul>
+<script type="application/json" id="akl-moved">{"what-to-implement": "#tornado", "spawning-and-steering-it": "#tornado", "what-it-does-each-tick": "#tornado", "water-and-rain": "#tornado", "traps": "#tornado"}</script>
 
 
 
@@ -18855,13 +18194,13 @@
         
         
           
-          <a href="../holding-spheres/" class="md-footer__link md-footer__link--next" aria-label="Next: Holding spheres">
+          <a href="../torn-ground/" class="md-footer__link md-footer__link--next" aria-label="Next: Torn ground and marks">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Holding spheres
+                Torn ground and marks
               </div>
             </div>
             <div class="md-footer__button md-icon">

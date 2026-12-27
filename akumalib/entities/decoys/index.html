@@ -6,17 +6,17 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="DecoyEntity is the base for a copy of a player that the monsters around take for him: a double drawn in ink, a copy made of spores. Your subclass says what the copy is made of and how it ends. The…">
+        <meta name="description" content="Leave a copy of the player that monsters attack, draw a body in the skin of a player, and lead a squad of summons that comes back when it breaks.">
       
       
       
         <link rel="canonical" href="https://inovactio.github.io/akumalib/entities/decoys/">
       
       
-        <link rel="prev" href="../ground-marks/">
+        <link rel="prev" href="../torn-ground/">
       
       
-        <link rel="next" href="../../ability-base-classes/squads/">
+        <link rel="next" href="../creatures/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Decoys - Inovactio's Minecraft Mods</title>
+        <title>Decoys and squads - Inovactio's Minecraft Mods</title>
       
     
     
@@ -75,13 +75,13 @@
     
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
-    <meta property="og:title" content="Decoys · AkumaLib">
-    <meta property="og:description" content="DecoyEntity is the base for a copy of a player that the monsters around take for him: a double drawn in ink, a copy made of spores. Your subclass says what the copy is made of and how it ends. The…">
+    <meta property="og:title" content="Decoys and squads · AkumaLib">
+    <meta property="og:description" content="Leave a copy of the player that monsters attack, draw a body in the skin of a player, and lead a squad of summons that comes back when it breaks.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/entities/decoys/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Decoys · AkumaLib">
-    <meta name="twitter:description" content="DecoyEntity is the base for a copy of a player that the monsters around take for him: a double drawn in ink, a copy made of spores. Your subclass says what the copy is made of and how it ends. The…">
+    <meta name="twitter:title" content="Decoys and squads · AkumaLib">
+    <meta name="twitter:description" content="Leave a copy of the player that monsters attack, draw a body in the skin of a player, and lead a squad of summons that comes back when it breaks.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -104,7 +104,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#decoys" class="md-skip">
+        <a href="#decoys-and-squads" class="md-skip">
           Skip to content
         </a>
       
@@ -140,7 +140,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Decoys
+              Decoys and squads
             
           </span>
         </div>
@@ -15989,28 +15989,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -16073,7 +16051,7 @@
   <span class="md-ellipsis">
     
   
-    Entities
+    Register an entity
   
 
     
@@ -16129,35 +16107,7 @@
   <span class="md-ellipsis">
     
   
-    Tornadoes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../holding-spheres/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Holding spheres
+    Tornadoes and spheres
   
 
     
@@ -16185,35 +16135,7 @@
   <span class="md-ellipsis">
     
   
-    Torn ground
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ground-marks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Ground marks
+    Torn ground and marks
   
 
     
@@ -16250,7 +16172,7 @@
   <span class="md-ellipsis">
     
   
-    Decoys
+    Decoys and squads
   
 
     
@@ -16268,7 +16190,7 @@
   <span class="md-ellipsis">
     
   
-    Decoys
+    Decoys and squads
   
 
     
@@ -16294,55 +16216,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-the-base-class-does" class="md-nav__link">
+  <a href="#a-copy" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What the base class does
+        A copy: DecoyEntity
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#a-copy-with-a-life-of-its-own" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A copy with a life of its own
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#drawing-it" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Drawing it
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#recolouredskins" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        RecolouredSkins
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="RecolouredSkins">
+    <nav class="md-nav" aria-label="A copy: DecoyEntity">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#a-texture-of-your-own-from-a-skin-download" class="md-nav__link">
+  <a href="#drawing-it" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A texture of your own from a skin: download
+        Draw it
       
     </span>
   </a>
@@ -16350,10 +16239,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#a-colour-laid-on-the-skin-tinted" class="md-nav__link">
+  <a href="#a-body-that-is-not-a-decoy" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A colour laid on the skin: tinted
+        A body that is not a decoy
       
     </span>
   </a>
@@ -16366,10 +16255,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#a-body-that-is-not-a-decoy" class="md-nav__link">
+  <a href="#squads" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A body that is not a decoy
+        A squad: SquadAbility
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A squad: SquadAbility">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-squad-that-grows-with-its-user" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        More soldiers for some users
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -16392,34 +16309,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../ability-base-classes/squads/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Squads
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../creatures/" class="md-nav__link">
         
   
@@ -16427,63 +16316,7 @@
   <span class="md-ellipsis">
     
   
-    Catchable creatures
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../writing-a-creature/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Writing a catchable creature
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../traps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Traps
+    Creatures to catch, traps
   
 
     
@@ -16511,35 +16344,7 @@
   <span class="md-ellipsis">
     
   
-    Shared beasts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../dragon-thirteen/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Dragon Number Thirteen
+    Ready-made beasts
   
 
     
@@ -16567,63 +16372,7 @@
   <span class="md-ellipsis">
     
   
-    NPC looks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../npc-armour/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    NPC clothes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../npc-names/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    NPC names
+    NPCs: looks, clothes, names
   
 
     
@@ -16651,91 +16400,7 @@
   <span class="md-ellipsis">
     
   
-    Walking onto blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../hit-and-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Strike, leave, come back
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../held-melee/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    No punch in the middle of a technique
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../form-hold/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    How long a form is held
+    NPCs: goals
   
 
     
@@ -16763,7 +16428,7 @@
   <span class="md-ellipsis">
     
   
-    Devil Fruits on NPCs
+    NPCs with a Devil Fruit
   
 
     
@@ -16821,20 +16486,6 @@
   
     
     
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -16920,35 +16571,7 @@
   <span class="md-ellipsis">
     
   
-    Races
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/race-size/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Race size and slider
+    Register a race
   
 
     
@@ -17060,7 +16683,7 @@
   <span class="md-ellipsis">
     
   
-    Taught arts
+    Arts taught by a master
   
 
     
@@ -17088,35 +16711,7 @@
   <span class="md-ellipsis">
     
   
-    Doriki and Cola
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/currency/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Currency
+    Doriki, Cola, Belly
   
 
     
@@ -17172,35 +16767,7 @@
   <span class="md-ellipsis">
     
   
-    The civilian faction
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/prisons/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prisons
+    Civilians and prisons
   
 
     
@@ -17249,90 +16816,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../professions/levels-and-xp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Levels and XP
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/solo-and-crew/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Solo and Crew modes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/screen-perks-and-boosts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Screen, perks and boosts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../professions/workstations/" class="md-nav__link">
         
   
@@ -17340,35 +16823,7 @@
   <span class="md-ellipsis">
     
   
-    Workstations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/gathering/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Gathering
+    Workstations and gathering
   
 
     
@@ -17426,20 +16881,6 @@
   
     
     
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -17519,63 +16960,7 @@
   <span class="md-ellipsis">
     
   
-    Worldgen and dimensions
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/cells/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cell grids
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/footprints/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Features that avoid each other
+    Terrain of your own
   
 
     
@@ -17603,35 +16988,7 @@
   <span class="md-ellipsis">
     
   
-    Blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/protection/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Protected areas
+    Blocks placed for a while
   
 
     
@@ -17659,35 +17016,7 @@
   <span class="md-ellipsis">
     
   
-    Dimension travel
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/overworld-lookup/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Asking the overworld
+    Between dimensions
   
 
     
@@ -17715,35 +17044,7 @@
   <span class="md-ellipsis">
     
   
-    Pocket worlds
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/mending-zones/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Mending zones
+    Pocket worlds and mending
   
 
     
@@ -17771,35 +17072,7 @@
   <span class="md-ellipsis">
     
   
-    Bodies, seats and places
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/getting-out/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Does a body get out?
+    Places and seats
   
 
     
@@ -17827,35 +17100,7 @@
   <span class="md-ellipsis">
     
   
-    Chests
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/jigsaw/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Jigsaw pools
+    Chests and village pools
   
 
     
@@ -18512,55 +17757,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-the-base-class-does" class="md-nav__link">
+  <a href="#a-copy" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What the base class does
+        A copy: DecoyEntity
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#a-copy-with-a-life-of-its-own" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        A copy with a life of its own
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#drawing-it" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Drawing it
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#recolouredskins" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        RecolouredSkins
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="RecolouredSkins">
+    <nav class="md-nav" aria-label="A copy: DecoyEntity">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#a-texture-of-your-own-from-a-skin-download" class="md-nav__link">
+  <a href="#drawing-it" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A texture of your own from a skin: download
+        Draw it
       
     </span>
   </a>
@@ -18568,10 +17780,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#a-colour-laid-on-the-skin-tinted" class="md-nav__link">
+  <a href="#a-body-that-is-not-a-decoy" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A colour laid on the skin: tinted
+        A body that is not a decoy
       
     </span>
   </a>
@@ -18584,10 +17796,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#a-body-that-is-not-a-decoy" class="md-nav__link">
+  <a href="#squads" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A body that is not a decoy
+        A squad: SquadAbility
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A squad: SquadAbility">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-squad-that-grows-with-its-user" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        More soldiers for some users
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -18677,138 +17917,261 @@
 
 
 
-<h1 id="decoys">Decoys<a class="headerlink" href="#decoys" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">Code for 1.20.1</p>
-<p>This page has not been rewritten yet: its code is for Minecraft 1.20.1. On 1.21.1 a few names differ: <a href="../../../moving-to-1.21.1/#addon-developers">Moving to 1.21.1</a>.</p>
-</div>
-<p><code>DecoyEntity</code> is the base for a <strong>copy of a player that the monsters around take for him</strong>: a double drawn in ink, a copy made of spores. Your subclass says what the copy is made of and how it ends. The base class brings the rest.</p>
+<h1 id="decoys-and-squads">Decoys and squads<a class="headerlink" href="#decoys-and-squads" title="Permanent link">&para;</a></h1>
+<details class="akl-imports-many"><summary>Imports and versions (5 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.entities.DecoyEntity;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.PlayerCopy;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.renderers.PlayerCopyRenderer;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.client.PlayerSkins;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.SquadAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+
+<p><img width="480" height="269" alt="Three soldiers of biscuit rise in front of their user" class="akl-film" src="../../../mods/missing-missing-no-mi/animations/bisu-hei-810.webp" /></p>
+<p><em>Biscuit Hei, from Missing Missing no Mi: a <code>SquadAbility</code>.</em></p>
 <table>
 <thead>
 <tr>
-<th>Class</th>
+<th>You want</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a copy of the player that monsters take for them</td>
+<td><a href="#a-copy"><code>DecoyEntity</code></a></td>
+</tr>
+<tr>
+<td>a body of yours that wears a player's skin</td>
+<td><a href="#a-body-that-is-not-a-decoy"><code>PlayerCopy</code></a></td>
+</tr>
+<tr>
+<td>summons that fight while the ability is on</td>
+<td><a href="#squads"><code>SquadAbility</code></a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="a-copy">A copy: DecoyEntity<a class="headerlink" href="#a-copy" title="Permanent link">&para;</a></h2>
+<div class="akl-both">
+<div class="highlight"><span class="filename">SporeCopy.java</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">SporeCopy</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">DecoyEntity</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">SporeCopy</span><span class="p">(</span><span class="n">EntityType</span><span class="o">&lt;?</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">SporeCopy</span><span class="o">&gt;</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">AttributeSupplier</span><span class="p">.</span><span class="na">Builder</span><span class="w"> </span><span class="nf">createAttributes</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">createDecoyAttributes</span><span class="p">(</span><span class="mf">8.0D</span><span class="p">);</span><span class="w">    </span><span class="c1">// its health</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="cm">/** Its time is over, or its maker is gone. */</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fade</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">discard</span><span class="p">();</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">    </span><span class="cm">/** Somebody destroyed it. */</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">struckDown</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="w">        </span><span class="n">level</span><span class="p">.</span><span class="na">levelEvent</span><span class="p">(</span><span class="mi">2009</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">blockPosition</span><span class="p">(),</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="w">    </span><span class="c1">// a puff</span>
+<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">discard</span><span class="p">();</span>
+<a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in the ability, on the server</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">SporeCopy</span><span class="w"> </span><span class="n">copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MyEntities</span><span class="p">.</span><span class="na">SPORE_COPY</span><span class="p">.</span><span class="na">get</span><span class="p">().</span><span class="na">create</span><span class="p">(</span><span class="n">player</span><span class="p">.</span><span class="na">level</span><span class="p">());</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">copy</span><span class="p">.</span><span class="na">standFor</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="na">position</span><span class="p">(),</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="na">getYRot</span><span class="p">(),</span><span class="w"> </span><span class="mi">200</span><span class="p">);</span><span class="w">    </span><span class="c1">// for 10 seconds</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">player</span><span class="p">.</span><span class="na">level</span><span class="p">().</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="n">copy</span><span class="p">);</span>
+</code></pre></div>
+</div>
+<p>What it does by itself:</p>
+<ul>
+<li>it stands still, under the name of its maker, and drops nothing;</li>
+<li>twice a second, the monsters within 16 blocks that see it and are enemies of its maker turn on it. <code>callRange()</code> changes the distance, <code>fools(mob)</code> spares a kind of monster;</li>
+<li>its maker cannot hurt it;</li>
+<li><code>fade</code> is called when its time is over or its maker is gone, <code>struckDown</code> when it is destroyed. <strong>Remove it yourself</strong> in both.</li>
+</ul>
+<p>A copy that moulds, melts or is still being drawn: override <code>keeps(level)</code>. While it answers false, the copy does not age and calls nobody. <code>onDecoyTick()</code> runs every tick on both sides.</p>
+<h3 id="drawing-it">Draw it<a class="headerlink" href="#drawing-it" title="Permanent link">&para;</a></h3>
+<div class="akl-both">
+<div class="highlight"><span class="filename">SporeCopyRenderer.java, on the client</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="cm">/** On the client only. */</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">SporeCopyRenderer</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">PlayerCopyRenderer</span><span class="o">&lt;</span><span class="n">SporeCopy</span><span class="o">&gt;</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">SporeCopyRenderer</span><span class="p">(</span><span class="n">EntityRendererProvider</span><span class="p">.</span><span class="na">Context</span><span class="w"> </span><span class="n">context</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">context</span><span class="p">);</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="cm">/** The skin of its maker, turned to purple. `null`: his skin as it is. */</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="nf">skinOf</span><span class="p">(</span><span class="n">AbstractClientPlayer</span><span class="w"> </span><span class="n">maker</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">maker</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod/spore_copy"</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">r</span><span class="p">,</span><span class="w"> </span><span class="n">g</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">            </span><span class="kt">float</span><span class="w"> </span><span class="n">light</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">luminance</span><span class="p">(</span><span class="n">r</span><span class="p">,</span><span class="w"> </span><span class="n">g</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">);</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">rgb</span><span class="p">(</span><span class="n">light</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">0.57F</span><span class="p">,</span><span class="w"> </span><span class="n">light</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">0.38F</span><span class="p">,</span><span class="w"> </span><span class="n">light</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">0.74F</span><span class="p">);</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="w">        </span><span class="p">});</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<p><code>overlay(copy, slim)</code> returns a second texture to lay over the skin: mould, cracks. The other colours of a skin are in <a href="../../utilities/body-pieces/#bare-skin">Bodies: pieces and matter</a>.</p>
+<h3 id="a-body-that-is-not-a-decoy">A body that is not a decoy<a class="headerlink" href="#a-body-that-is-not-a-decoy" title="Permanent link">&para;</a></h3>
+<p>A body left behind, a double that stays when the player leaves: any <code>Mob</code> may be drawn this way. It implements <code>PlayerCopy</code>, whose two methods tell the player's id and profile. Keep both in its synced data and in its save: <code>PlayerCopy.write(player.getGameProfile())</code> makes a tag, <code>PlayerCopy.read(tag)</code> reads it.</p>
+<p>The skin is found even when the player is far away or out of the game, on a server that checks accounts.</p>
+<h2 id="squads">A squad: SquadAbility<a class="headerlink" href="#squads" title="Permanent link">&para;</a></h2>
+<p>The soldiers rise with the ability, fight, and come apart when it ends. Yours are tamed animals: a class that extends <code>TamableAnimal</code>.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label><label for="__tabbed_1_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">ClaySquadAbility.java</span><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kd">public</span><span class="w"> </span><span class="nf">ClaySquadAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">ClaySquadAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">    </span><span class="c1">// 3 soldiers; one that breaks is back after 200 ticks; a cooldown of 600;</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="c1">// one that strays 64 blocks away is lost; they rise 2.5 blocks before the user</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">,</span><span class="w"> </span><span class="n">ClaySoldier</span><span class="p">.</span><span class="na">class</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">200</span><span class="p">,</span><span class="w"> </span><span class="mf">600.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">64.0D</span><span class="p">,</span><span class="w"> </span><span class="mf">2.5D</span><span class="p">);</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="p">}</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="nd">@Override</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="kd">protected</span><span class="w"> </span><span class="n">ClaySoldier</span><span class="w"> </span><span class="nf">create</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">MyEntities</span><span class="p">.</span><span class="na">CLAY_SOLDIER</span><span class="p">.</span><span class="na">get</span><span class="p">().</span><span class="na">create</span><span class="p">(</span><span class="n">level</span><span class="p">);</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="p">}</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="cm">/** `place`: 0, 1 or 2 here. */</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="nd">@Override</span>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">form</span><span class="p">(</span><span class="n">ClaySoldier</span><span class="w"> </span><span class="n">soldier</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">Vec3</span><span class="w"> </span><span class="n">foot</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">place</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="w">    </span><span class="n">soldier</span><span class="p">.</span><span class="na">setOwnerUUID</span><span class="p">(</span><span class="n">owner</span><span class="p">.</span><span class="na">getUUID</span><span class="p">());</span>
+<a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a><span class="w">    </span><span class="n">soldier</span><span class="p">.</span><span class="na">setTame</span><span class="p">(</span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="kc">false</span><span class="p">);</span>
+<a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a><span class="w">    </span><span class="n">soldier</span><span class="p">.</span><span class="na">setPos</span><span class="p">(</span><span class="n">foot</span><span class="p">);</span>
+<a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a><span class="w">    </span><span class="n">SummonedAllies</span><span class="p">.</span><span class="na">prepare</span><span class="p">(</span><span class="n">soldier</span><span class="p">);</span>
+<a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a><span class="p">}</span>
+<a id="__codelineno-3-20" name="__codelineno-3-20" href="#__codelineno-3-20"></a>
+<a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a><span class="nd">@Override</span>
+<a id="__codelineno-3-22" name="__codelineno-3-22" href="#__codelineno-3-22"></a><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">dismiss</span><span class="p">(</span><span class="n">ClaySoldier</span><span class="w"> </span><span class="n">soldier</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-23" name="__codelineno-3-23" href="#__codelineno-3-23"></a><span class="w">    </span><span class="n">SummonedAllies</span><span class="p">.</span><span class="na">leave</span><span class="p">(</span><span class="n">soldier</span><span class="p">);</span>
+<a id="__codelineno-3-24" name="__codelineno-3-24" href="#__codelineno-3-24"></a><span class="p">}</span>
+<a id="__codelineno-3-25" name="__codelineno-3-25" href="#__codelineno-3-25"></a>
+<a id="__codelineno-3-26" name="__codelineno-3-26" href="#__codelineno-3-26"></a><span class="cm">/** The ground one would stand on near `at`, or `NaN` for nowhere. */</span>
+<a id="__codelineno-3-27" name="__codelineno-3-27" href="#__codelineno-3-27"></a><span class="nd">@Override</span>
+<a id="__codelineno-3-28" name="__codelineno-3-28" href="#__codelineno-3-28"></a><span class="kd">protected</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="nf">groundAt</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">Vec3</span><span class="w"> </span><span class="n">at</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-29" name="__codelineno-3-29" href="#__codelineno-3-29"></a><span class="w">    </span><span class="n">BlockPos</span><span class="w"> </span><span class="n">near</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BlockPos</span><span class="p">.</span><span class="na">containing</span><span class="p">(</span><span class="n">at</span><span class="p">);</span>
+<a id="__codelineno-3-30" name="__codelineno-3-30" href="#__codelineno-3-30"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="o">-</span><span class="mi">4</span><span class="p">;</span><span class="w"> </span><span class="n">y</span><span class="o">--</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-31" name="__codelineno-3-31" href="#__codelineno-3-31"></a><span class="w">        </span><span class="n">BlockPos</span><span class="w"> </span><span class="n">foot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">near</span><span class="p">.</span><span class="na">above</span><span class="p">(</span><span class="n">y</span><span class="p">);</span>
+<a id="__codelineno-3-32" name="__codelineno-3-32" href="#__codelineno-3-32"></a><span class="w">        </span><span class="n">BlockPos</span><span class="w"> </span><span class="n">floor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">foot</span><span class="p">.</span><span class="na">below</span><span class="p">();</span>
+<a id="__codelineno-3-33" name="__codelineno-3-33" href="#__codelineno-3-33"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">level</span><span class="p">.</span><span class="na">getBlockState</span><span class="p">(</span><span class="n">floor</span><span class="p">).</span><span class="na">isFaceSturdy</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">floor</span><span class="p">,</span><span class="w"> </span><span class="n">Direction</span><span class="p">.</span><span class="na">UP</span><span class="p">)</span>
+<a id="__codelineno-3-34" name="__codelineno-3-34" href="#__codelineno-3-34"></a><span class="w">                </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">level</span><span class="p">.</span><span class="na">getBlockState</span><span class="p">(</span><span class="n">foot</span><span class="p">).</span><span class="na">getCollisionShape</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">foot</span><span class="p">).</span><span class="na">isEmpty</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-35" name="__codelineno-3-35" href="#__codelineno-3-35"></a><span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="n">foot</span><span class="p">.</span><span class="na">getY</span><span class="p">();</span>
+<a id="__codelineno-3-36" name="__codelineno-3-36" href="#__codelineno-3-36"></a><span class="w">        </span><span class="p">}</span>
+<a id="__codelineno-3-37" name="__codelineno-3-37" href="#__codelineno-3-37"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-3-38" name="__codelineno-3-38" href="#__codelineno-3-38"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">Double</span><span class="p">.</span><span class="na">NaN</span><span class="p">;</span>
+<a id="__codelineno-3-39" name="__codelineno-3-39" href="#__codelineno-3-39"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">ClaySquadAbility.java</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">public</span><span class="w"> </span><span class="nf">ClaySquadAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">ClaySquadAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">    </span><span class="c1">// 3 soldiers; one that breaks is back after 200 ticks; a cooldown of 600;</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="c1">// one that strays 64 blocks away is lost; they rise 2.5 blocks before the user</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">    </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">,</span><span class="w"> </span><span class="n">ClaySoldier</span><span class="p">.</span><span class="na">class</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">200</span><span class="p">,</span><span class="w"> </span><span class="mf">600.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">64.0D</span><span class="p">,</span><span class="w"> </span><span class="mf">2.5D</span><span class="p">);</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="p">}</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="nd">@Override</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="kd">protected</span><span class="w"> </span><span class="n">ClaySoldier</span><span class="w"> </span><span class="nf">create</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">MyEntities</span><span class="p">.</span><span class="na">CLAY_SOLDIER</span><span class="p">.</span><span class="na">get</span><span class="p">().</span><span class="na">create</span><span class="p">(</span><span class="n">level</span><span class="p">);</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="p">}</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="cm">/** `place`: 0, 1 or 2 here. */</span>
+<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="nd">@Override</span>
+<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">form</span><span class="p">(</span><span class="n">ClaySoldier</span><span class="w"> </span><span class="n">soldier</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">Vec3</span><span class="w"> </span><span class="n">foot</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">place</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a><span class="w">    </span><span class="n">soldier</span><span class="p">.</span><span class="na">setOwnerUUID</span><span class="p">(</span><span class="n">owner</span><span class="p">.</span><span class="na">getUUID</span><span class="p">());</span>
+<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a><span class="w">    </span><span class="n">soldier</span><span class="p">.</span><span class="na">setTame</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span>
+<a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a><span class="w">    </span><span class="n">soldier</span><span class="p">.</span><span class="na">setPos</span><span class="p">(</span><span class="n">foot</span><span class="p">);</span>
+<a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a><span class="w">    </span><span class="n">SummonedAllies</span><span class="p">.</span><span class="na">prepare</span><span class="p">(</span><span class="n">soldier</span><span class="p">);</span>
+<a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a><span class="p">}</span>
+<a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a>
+<a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a><span class="nd">@Override</span>
+<a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">dismiss</span><span class="p">(</span><span class="n">ClaySoldier</span><span class="w"> </span><span class="n">soldier</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-23" name="__codelineno-4-23" href="#__codelineno-4-23"></a><span class="w">    </span><span class="n">SummonedAllies</span><span class="p">.</span><span class="na">leave</span><span class="p">(</span><span class="n">soldier</span><span class="p">);</span>
+<a id="__codelineno-4-24" name="__codelineno-4-24" href="#__codelineno-4-24"></a><span class="p">}</span>
+<a id="__codelineno-4-25" name="__codelineno-4-25" href="#__codelineno-4-25"></a>
+<a id="__codelineno-4-26" name="__codelineno-4-26" href="#__codelineno-4-26"></a><span class="cm">/** The ground one would stand on near `at`, or `NaN` for nowhere. */</span>
+<a id="__codelineno-4-27" name="__codelineno-4-27" href="#__codelineno-4-27"></a><span class="nd">@Override</span>
+<a id="__codelineno-4-28" name="__codelineno-4-28" href="#__codelineno-4-28"></a><span class="kd">protected</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="nf">groundAt</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">Vec3</span><span class="w"> </span><span class="n">at</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-29" name="__codelineno-4-29" href="#__codelineno-4-29"></a><span class="w">    </span><span class="n">BlockPos</span><span class="w"> </span><span class="n">near</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BlockPos</span><span class="p">.</span><span class="na">containing</span><span class="p">(</span><span class="n">at</span><span class="p">);</span>
+<a id="__codelineno-4-30" name="__codelineno-4-30" href="#__codelineno-4-30"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="o">-</span><span class="mi">4</span><span class="p">;</span><span class="w"> </span><span class="n">y</span><span class="o">--</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-31" name="__codelineno-4-31" href="#__codelineno-4-31"></a><span class="w">        </span><span class="n">BlockPos</span><span class="w"> </span><span class="n">foot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">near</span><span class="p">.</span><span class="na">above</span><span class="p">(</span><span class="n">y</span><span class="p">);</span>
+<a id="__codelineno-4-32" name="__codelineno-4-32" href="#__codelineno-4-32"></a><span class="w">        </span><span class="n">BlockPos</span><span class="w"> </span><span class="n">floor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">foot</span><span class="p">.</span><span class="na">below</span><span class="p">();</span>
+<a id="__codelineno-4-33" name="__codelineno-4-33" href="#__codelineno-4-33"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">level</span><span class="p">.</span><span class="na">getBlockState</span><span class="p">(</span><span class="n">floor</span><span class="p">).</span><span class="na">isFaceSturdy</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">floor</span><span class="p">,</span><span class="w"> </span><span class="n">Direction</span><span class="p">.</span><span class="na">UP</span><span class="p">)</span>
+<a id="__codelineno-4-34" name="__codelineno-4-34" href="#__codelineno-4-34"></a><span class="w">                </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">level</span><span class="p">.</span><span class="na">getBlockState</span><span class="p">(</span><span class="n">foot</span><span class="p">).</span><span class="na">getCollisionShape</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">foot</span><span class="p">).</span><span class="na">isEmpty</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-35" name="__codelineno-4-35" href="#__codelineno-4-35"></a><span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="n">foot</span><span class="p">.</span><span class="na">getY</span><span class="p">();</span>
+<a id="__codelineno-4-36" name="__codelineno-4-36" href="#__codelineno-4-36"></a><span class="w">        </span><span class="p">}</span>
+<a id="__codelineno-4-37" name="__codelineno-4-37" href="#__codelineno-4-37"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-4-38" name="__codelineno-4-38" href="#__codelineno-4-38"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">Double</span><span class="p">.</span><span class="na">NaN</span><span class="p">;</span>
+<a id="__codelineno-4-39" name="__codelineno-4-39" href="#__codelineno-4-39"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<div class="akl-both">
+<div class="highlight"><span class="filename">ClaySoldier.java</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="cm">/** It tells its squad that it is broken. */</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nd">@Override</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">die</span><span class="p">(</span><span class="n">DamageSource</span><span class="w"> </span><span class="n">source</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">    </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">owner</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">getOwner</span><span class="p">();</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">owner</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">null</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">        </span><span class="n">SquadAbility</span><span class="p">.</span><span class="na">lost</span><span class="p">(</span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">ClaySquadAbility</span><span class="p">.</span><span class="na">CORE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="mi">200</span><span class="p">);</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">    </span><span class="kd">super</span><span class="p">.</span><span class="na">die</span><span class="p">(</span><span class="n">source</span><span class="p">);</span>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="p">}</span>
+<a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>
+<a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="cm">/** Once a second: it leaves if its squad is over. It may be far, or read from a save. */</span>
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="nd">@Override</span>
+<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">aiStep</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a><span class="w">    </span><span class="kd">super</span><span class="p">.</span><span class="na">aiStep</span><span class="p">();</span>
+<a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="k">this</span><span class="p">.</span><span class="na">level</span><span class="p">().</span><span class="na">isClientSide</span><span class="p">()</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">tickCount</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-16" name="__codelineno-5-16" href="#__codelineno-5-16"></a><span class="w">        </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">owner</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">getOwner</span><span class="p">();</span>
+<a id="__codelineno-5-17" name="__codelineno-5-17" href="#__codelineno-5-17"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">owner</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="kc">null</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="o">!</span><span class="n">SquadAbility</span><span class="p">.</span><span class="na">isOn</span><span class="p">(</span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">ClaySquadAbility</span><span class="p">.</span><span class="na">CORE</span><span class="p">.</span><span class="na">get</span><span class="p">()))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-18" name="__codelineno-5-18" href="#__codelineno-5-18"></a><span class="w">            </span><span class="n">SummonedAllies</span><span class="p">.</span><span class="na">leave</span><span class="p">(</span><span class="k">this</span><span class="p">);</span>
+<a id="__codelineno-5-19" name="__codelineno-5-19" href="#__codelineno-5-19"></a><span class="w">        </span><span class="p">}</span>
+<a id="__codelineno-5-20" name="__codelineno-5-20" href="#__codelineno-5-20"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-5-21" name="__codelineno-5-21" href="#__codelineno-5-21"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<ul>
+<li>When the ability ends, the soldiers near the user go. One that is far, or read from a save, must go by itself: that is the second half of the example.</li>
+<li>If an NPC can use the ability, override <code>getOwner()</code> in the soldier: the game only finds a player.</li>
+<li>A broken soldier comes back after its time, each on its own clock, as long as the ability is on.</li>
+<li>The squad is counted every second: one that is lost comes back too.</li>
+<li>A <code>TamableAnimal</code> summoned by an ability should also implement <code>SummonedAlly</code>: on a server without animals, it is removed otherwise. See <a href="../../utilities/bodies-and-places/#summonedallies">Places and seats</a>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Override</th>
 <th>For</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>DecoyEntity</code></td>
-<td>the copy itself: a mob that stands where it was set and draws the monsters</td>
+<td><code>onRaised(level, soldier, foot)</code></td>
+<td>its dust and its sound as it rises</td>
 </tr>
 <tr>
-<td><code>PlayerCopyRenderer</code></td>
-<td>draws it as its maker: his body, his arms, his skin as you dress it</td>
+<td><code>counts(soldier)</code></td>
+<td>false for one that is breaking up</td>
 </tr>
 <tr>
-<td><code>PlayerCopy</code></td>
-<td>what the renderer asks of an entity: whose copy it is, and his profile. A decoy is one; so is any body of your own that should wear a player's skin</td>
-</tr>
-<tr>
-<td><code>RecolouredSkins</code></td>
-<td>a player's own skin in another matter, every pixel recoloured from its light and dark</td>
+<td><code>weight(soldier)</code></td>
+<td>3 for a giant made of three</td>
 </tr>
 </tbody>
 </table>
-<h2 id="what-the-base-class-does">What the base class does<a class="headerlink" href="#what-the-base-class-does" title="Permanent link">&para;</a></h2>
+<h3 id="a-squad-that-grows-with-its-user">More soldiers for some users<a class="headerlink" href="#a-squad-that-grows-with-its-user" title="Permanent link">&para;</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:1"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">1.21.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">1.21.1 only</span><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nd">@Override</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="kd">protected</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">size</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">owner</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">Awakenings</span><span class="p">.</span><span class="na">canUnlock</span><span class="p">(</span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">MyContent</span><span class="p">.</span><span class="na">MY_MY_NO_MI</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="kd">super</span><span class="p">.</span><span class="na">size</span><span class="p">(</span><span class="n">owner</span><span class="p">);</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p><code>returnTicks(owner)</code> does the same for the time of return. A squad that is already there follows within seconds.</p>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>It stands for its maker</strong>: <code>standFor(maker, at, yaw, life)</code> sets it down under his name, as he is shown (team colour and marks), for <code>life</code> ticks. Its maker's id and profile are synced, so the renderer knows whose skin to wear, <strong>even for a client that does not see him</strong>: one too far from him, or in another dimension.</li>
-<li><strong>It does not move</strong>: no speed, full knockback resistance, pushed by nobody, led by no lead, no loot.</li>
-<li><strong>It calls the monsters</strong>: every 10 ticks, each monster within <code>callRange()</code> blocks (16) that is an enemy of its maker, can see it and passes <code>fools(mob)</code> turns on it. The quarry is also written to the brain's memory, for piglins and wardens.</li>
-<li><strong>Its maker's blows do nothing to it.</strong></li>
-<li><strong>It ends your way</strong>: <code>fade(level)</code> when its time is over, its maker is gone, or nobody ever set it (one summoned, or read back from a save); <code>struckDown(level)</code> when its health is gone, in place of the game's own death. Neither removes it for you: discard it, dissolve it, leave a cloud.</li>
+<li><a href="../">Register an entity</a></li>
+<li><a href="../../animations/first-person-limbs/#a-skin-on-the-arm-skinswaps">Skins and tints</a></li>
+<li><a href="../../utilities/sides/">Friends and enemies</a></li>
 </ul>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">SporeCopy</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">DecoyEntity</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">AttributeSupplier</span><span class="p">.</span><span class="na">Builder</span><span class="w"> </span><span class="nf">createAttributes</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">createDecoyAttributes</span><span class="p">(</span><span class="mf">8.0D</span><span class="p">);</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="nd">@Override</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fade</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">discard</span><span class="p">();</span>
-<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
-<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">    </span><span class="nd">@Override</span>
-<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">struckDown</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">        </span><span class="c1">// what it leaves behind</span>
-<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">discard</span><span class="p">();</span>
-<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="p">}</span>
-</code></pre></div>
-<h2 id="a-copy-with-a-life-of-its-own">A copy with a life of its own<a class="headerlink" href="#a-copy-with-a-life-of-its-own" title="Permanent link">&para;</a></h2>
-<p>A copy that is not a decoy from its first tick to its last says so with <code>keeps(level)</code>: while it answers false the copy neither ages nor calls anyone. Do the copy's own work there.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nd">@Override</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kd">protected</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">keeps</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">isDissolving</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">isInWaterOrBubble</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">dissolve</span><span class="p">();</span>
-<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span>
-<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="o">!</span><span class="k">this</span><span class="p">.</span><span class="na">isStillADrawing</span><span class="p">();</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="p">}</span>
-</code></pre></div>
-<p><code>onDecoyTick()</code> runs every tick on both sides, before anything else of the decoy: for a phase the client counts as well.</p>
-<h2 id="drawing-it">Drawing it<a class="headerlink" href="#drawing-it" title="Permanent link">&para;</a></h2>
-<p><code>PlayerCopyRenderer</code> draws the copy with a player's model, wide or slim arms as its maker's skin says. A maker the client cannot see lends nothing: the copy then wears the default skin of his id.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">SporeCopyRenderer</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">PlayerCopyRenderer</span><span class="o">&lt;</span><span class="n">SporeCopy</span><span class="o">&gt;</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">SporeCopyRenderer</span><span class="p">(</span><span class="n">EntityRendererProvider</span><span class="p">.</span><span class="na">Context</span><span class="w"> </span><span class="n">context</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">context</span><span class="p">);</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="nd">@Override</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="nf">skinOf</span><span class="p">(</span><span class="n">AbstractClientPlayer</span><span class="w"> </span><span class="n">maker</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">maker</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod/spore_copy"</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">r</span><span class="p">,</span><span class="w"> </span><span class="n">g</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">            </span><span class="kt">float</span><span class="w"> </span><span class="n">light</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">luminance</span><span class="p">(</span><span class="n">r</span><span class="p">,</span><span class="w"> </span><span class="n">g</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">);</span>
-<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">rgb</span><span class="p">(</span><span class="n">light</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">0.57F</span><span class="p">,</span><span class="w"> </span><span class="n">light</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">0.38F</span><span class="p">,</span><span class="w"> </span><span class="n">light</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">0.74F</span><span class="p">);</span>
-<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">        </span><span class="p">});</span>
-<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>
-<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="w">    </span><span class="nd">@Override</span>
-<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="nf">overlay</span><span class="p">(</span><span class="n">SporeCopy</span><span class="w"> </span><span class="n">copy</span><span class="p">,</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="n">slim</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">slim</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">MOULD_SLIM</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">MOULD</span><span class="p">;</span>
-<a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="p">}</span>
-</code></pre></div>
-<ul>
-<li><code>skinOf</code> returns the skin the copy wears; null for the maker's skin as it is.</li>
-<li><code>overlay</code> is drawn translucent over the skin, on the skin's own layout; null for nothing.</li>
-<li>A model of your own - one that fades - goes through the second constructor: <code>super(context, MyFadingModel::new)</code>, and <code>body(copy)</code> gives the one a copy is drawn with.</li>
-</ul>
-<h2 id="recolouredskins"><code>RecolouredSkins</code><a class="headerlink" href="#recolouredskins" title="Permanent link">&para;</a></h2>
-<p>A tint multiplies colours: a red shirt in "stone" stays a dark red. <code>RecolouredSkins.of(player, name, matter)</code> reads the skin back once, gives every pixel to <code>matter</code> and keeps the result as a texture of its own, so a red shirt becomes a pale one of the new matter.</p>
-<p><code>name</code> is the folder the textures are kept under: start it with your mod id (<code>"mymod/stone"</code>), so that two addons never share one. Call it on the render thread; it answers null for anything that is not a client player.</p>
-<h3 id="a-texture-of-your-own-from-a-skin-download">A texture of your own from a skin: <code>download</code><a class="headerlink" href="#a-texture-of-your-own-from-a-skin-download" title="Permanent link">&para;</a></h3>
-<p><em>Since 7.4.0, on 1.21.1 only.</em> When the matters above are not enough (holes cut in the skin, a face made grey), <code>RecolouredSkins.download(texture)</code> reads any texture back from the graphics card and <code>RecolouredSkins.recolour(image, matter)</code> recolours it in place. The image is yours: check its size, close it once read, and release at logout (<code>ClientPlayerNetworkEvent.LoggingOut</code>) every texture you registered from it, or a long session keeps one per skin ever met.</p>
-<h3 id="a-colour-laid-on-the-skin-tinted">A colour laid on the skin: <code>tinted</code><a class="headerlink" href="#a-colour-laid-on-the-skin-tinted" title="Permanent link">&para;</a></h3>
-<p><code>RecolouredSkins.tinted(player, name, tint)</code> lays a colour on the skin instead, keeping its light and shade: a race's skin colour, a hybrid's scales. Draw the player in the texture it gives INSTEAD of the skin, never with a layer drawing the model a second time over the first (the two copies flicker): register it with <code>SkinSwaps</code>, and AkumaLib draws the player's model and his first-person arm in it (see First-person limbs).</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1">// client setup; null = the player's own skin</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">SkinSwaps</span><span class="p">.</span><span class="na">register</span><span class="p">(</span><span class="n">SkinSwaps</span><span class="p">.</span><span class="na">RACE</span><span class="p">,</span><span class="w"> </span><span class="n">player</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">isFishman</span><span class="p">(</span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">tinted</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod/fishman"</span><span class="p">,</span><span class="w"> </span><span class="n">FISHMAN</span><span class="p">)</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">);</span>
-</code></pre></div>
-<p>One skin wins: the first non-null answer of the highest priority. <code>SkinSwaps.FORM</code> (a hybrid's scales, while the form lasts) is above <code>SkinSwaps.RACE</code> (a race's colour, all the time): a fishman in a half-snake's hybrid is drawn in the snake's scales, laid on his own skin, and in his fishman's colour again when he leaves the form. Same priority: the first registered.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1">// every skin-coloured pixel in a sea green; hair, eyes, mouth and clothes keep theirs</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">tinted</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod/fishman"</span><span class="p">,</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">SkinTint</span><span class="p">.</span><span class="na">skin</span><span class="p">(</span><span class="mh">0x8CBAA2</span><span class="p">));</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="c1">// through a mask laid out as a player skin: red = how much of the colour, green = a scale line in 0x96782E</span>
-<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">tinted</span><span class="p">(</span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod/king_cobra"</span><span class="p">,</span>
-<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">        </span><span class="k">new</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">SkinTint</span><span class="p">(</span><span class="mh">0xECD678</span><span class="p">,</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="p">(</span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"textures/skin_mask.png"</span><span class="p">),</span><span class="w"> </span><span class="mh">0x96782E</span><span class="p">,</span><span class="w"> </span><span class="kc">true</span><span class="p">));</span>
-</code></pre></div>
-<p>The skin's own look is learnt from the skin itself (<code>SkinTones</code>), not from a fixed range of colours. Its tone is the colour the places where skin shows agree on: under the eyes, the cheeks, the sides of the jaw, the hands. A shadow votes for its lighter colour and a colourless pixel, dark pixel or hair colour counts for less, so the shadow of a fringe, a beard or black gloves do not win. Each pixel then takes the colour times its own light against that tone, so the tone itself becomes exactly the colour asked, and its shades stay as much darker or lighter as they were: a sea green comes out the same sea green on a pale skin and on a dark one.</p>
-<p><code>skinOnly</code> keeps the colour to the pixels close to a shade met on the face and hands, or on the tone's line of shades, and not far closer to the colours on top and at the back of the head (none on a bald head). The bounds shrink with a dark tone, whose hair is only a few steps from it. On the trunk, the legs and all that is worn over them only the colours met on the bare places count. A shirt in the skin's very colour still takes it: nothing in the pixels says otherwise. The lines stay everywhere. The copy is 256 px, room for a mask finer than the skin. A skin that is not square cannot be tinted: it answers null, and is not read back again (the game widens a legacy 64 x 32 download before it reaches the graphics card, so those are tinted as any other).</p>
-<h2 id="a-body-that-is-not-a-decoy">A body that is not a decoy<a class="headerlink" href="#a-body-that-is-not-a-decoy" title="Permanent link">&para;</a></h2>
-<p><code>PlayerCopyRenderer</code> draws any <code>Mob</code> that implements <code>PlayerCopy</code>, not only a decoy: a body its player left behind, a double that stays when he leaves the game. Give it the two answers the interface asks, synced and saved:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">LeftBody</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Mob</span><span class="w"> </span><span class="kd">implements</span><span class="w"> </span><span class="n">PlayerCopy</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">EntityDataAccessor</span><span class="o">&lt;</span><span class="n">Optional</span><span class="o">&lt;</span><span class="n">UUID</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">OWNER</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">...;</span>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">EntityDataAccessor</span><span class="o">&lt;</span><span class="n">CompoundTag</span><span class="o">&gt;</span><span class="w"> </span><span class="n">PROFILE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">...;</span><span class="w">   </span><span class="c1">// PlayerCopy.write(player.getGameProfile())</span>
-<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>
-<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">    </span><span class="nd">@Override</span><span class="w"> </span><span class="kd">public</span><span class="w"> </span><span class="n">UUID</span><span class="w"> </span><span class="nf">getMaker</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">entityData</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="n">OWNER</span><span class="p">).</span><span class="na">orElse</span><span class="p">(</span><span class="kc">null</span><span class="p">);</span><span class="w"> </span><span class="p">}</span>
-<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">    </span><span class="nd">@Override</span><span class="w"> </span><span class="kd">public</span><span class="w"> </span><span class="n">GameProfile</span><span class="w"> </span><span class="nf">getMakerProfile</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">PlayerCopy</span><span class="p">.</span><span class="na">read</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">entityData</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="n">PROFILE</span><span class="p">));</span><span class="w"> </span><span class="p">}</span>
-<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="p">}</span>
-</code></pre></div>
-<p>The skin is found in that order: the player himself when this client sees him, the list of players in the game (everyone online, wherever they are), the skin written in the carried profile (a player who has left; only a server that checks accounts knows it), then the default skin of his id. <code>PlayerSkins.skin(profile, id)</code> and <code>PlayerSkins.slim(profile, id)</code> give the last three to a renderer of your own.</p>
+<script type="application/json" id="akl-moved">{"what-the-base-class-does": "#a-copy", "a-copy-with-a-life-of-its-own": "#a-copy", "recolouredskins": "../../utilities/body-pieces/#bare-skin", "a-texture-of-your-own-from-a-skin-download": "../../utilities/body-pieces/#bare-skin", "a-colour-laid-on-the-skin-tinted": "../../utilities/races/#a-peoples-skin-and-hair"}</script>
 
 
 
@@ -18849,7 +18212,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../ground-marks/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Ground marks">
+          <a href="../torn-ground/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Torn ground and marks">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -18859,20 +18222,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Ground marks
+                Torn ground and marks
               </div>
             </div>
           </a>
         
         
           
-          <a href="../../ability-base-classes/squads/" class="md-footer__link md-footer__link--next" aria-label="Next: Squads">
+          <a href="../creatures/" class="md-footer__link md-footer__link--next" aria-label="Next: Creatures to catch, traps">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Squads
+                Creatures to catch, traps
               </div>
             </div>
             <div class="md-footer__button md-icon">

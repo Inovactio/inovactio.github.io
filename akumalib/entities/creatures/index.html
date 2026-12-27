@@ -6,17 +6,17 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CatchableCreature is the base for small creatures a player catches rather than kills: an insect, a lizard, a frog. Your subclass brings the model, the textures and the numbers. The base class brings…">
+        <meta name="description" content="Add an insect, a lizard or a frog that flees players and is caught with a net, make it spawn, and add the trap that catches it.">
       
       
       
         <link rel="canonical" href="https://inovactio.github.io/akumalib/entities/creatures/">
       
       
-        <link rel="prev" href="../../ability-base-classes/squads/">
+        <link rel="prev" href="../decoys/">
       
       
-        <link rel="next" href="../writing-a-creature/">
+        <link rel="next" href="../beasts/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Catchable creatures - Inovactio's Minecraft Mods</title>
+        <title>Creatures to catch, traps - Inovactio's Minecraft Mods</title>
       
     
     
@@ -75,13 +75,13 @@
     
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
-    <meta property="og:title" content="Catchable creatures · AkumaLib">
-    <meta property="og:description" content="CatchableCreature is the base for small creatures a player catches rather than kills: an insect, a lizard, a frog. Your subclass brings the model, the textures and the numbers. The base class brings…">
+    <meta property="og:title" content="Creatures to catch, traps · AkumaLib">
+    <meta property="og:description" content="Add an insect, a lizard or a frog that flees players and is caught with a net, make it spawn, and add the trap that catches it.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/entities/creatures/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Catchable creatures · AkumaLib">
-    <meta name="twitter:description" content="CatchableCreature is the base for small creatures a player catches rather than kills: an insect, a lizard, a frog. Your subclass brings the model, the textures and the numbers. The base class brings…">
+    <meta name="twitter:title" content="Creatures to catch, traps · AkumaLib">
+    <meta name="twitter:description" content="Add an insect, a lizard or a frog that flees players and is caught with a net, make it spawn, and add the trap that catches it.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -104,7 +104,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#catchable-creatures" class="md-skip">
+        <a href="#creatures-to-catch-traps" class="md-skip">
           Skip to content
         </a>
       
@@ -140,7 +140,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Catchable creatures
+              Creatures to catch, traps
             
           </span>
         </div>
@@ -15989,28 +15989,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -16073,7 +16051,7 @@
   <span class="md-ellipsis">
     
   
-    Entities
+    Register an entity
   
 
     
@@ -16129,35 +16107,7 @@
   <span class="md-ellipsis">
     
   
-    Tornadoes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../holding-spheres/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Holding spheres
+    Tornadoes and spheres
   
 
     
@@ -16185,35 +16135,7 @@
   <span class="md-ellipsis">
     
   
-    Torn ground
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ground-marks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Ground marks
+    Torn ground and marks
   
 
     
@@ -16241,35 +16163,7 @@
   <span class="md-ellipsis">
     
   
-    Decoys
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ability-base-classes/squads/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Squads
+    Decoys and squads
   
 
     
@@ -16306,7 +16200,7 @@
   <span class="md-ellipsis">
     
   
-    Catchable creatures
+    Creatures to catch, traps
   
 
     
@@ -16324,7 +16218,7 @@
   <span class="md-ellipsis">
     
   
-    Catchable creatures
+    Creatures to catch, traps
   
 
     
@@ -16350,10 +16244,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-the-base-class-does" class="md-nav__link">
+  <a href="#writing-one" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What the base class does
+        Write one
       
     </span>
   </a>
@@ -16361,10 +16255,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#reactions" class="md-nav__link">
+  <a href="#registering-it" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Reactions
+        Register it
       
     </span>
   </a>
@@ -16372,10 +16266,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#a-players-quiet-step" class="md-nav__link">
+  <a href="#spawning" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A player's quiet step
+        Make it appear
       
     </span>
   </a>
@@ -16383,32 +16277,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#perches" class="md-nav__link">
+  <a href="#capturing-it" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Perches
+        Catch it
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#flying-creatures-that-land" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Flying creatures that land
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="Catch it">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#released-creatures" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Released creatures
+        Let it go
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-players-quiet-step" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A hunter's light step
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#declaring-a-trap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A trap
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -16431,62 +16353,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../writing-a-creature/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Writing a catchable creature
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../traps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Traps
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../beasts/" class="md-nav__link">
         
   
@@ -16494,35 +16360,7 @@
   <span class="md-ellipsis">
     
   
-    Shared beasts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../dragon-thirteen/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Dragon Number Thirteen
+    Ready-made beasts
   
 
     
@@ -16550,63 +16388,7 @@
   <span class="md-ellipsis">
     
   
-    NPC looks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../npc-armour/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    NPC clothes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../npc-names/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    NPC names
+    NPCs: looks, clothes, names
   
 
     
@@ -16634,91 +16416,7 @@
   <span class="md-ellipsis">
     
   
-    Walking onto blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../hit-and-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Strike, leave, come back
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../held-melee/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    No punch in the middle of a technique
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../form-hold/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    How long a form is held
+    NPCs: goals
   
 
     
@@ -16746,7 +16444,7 @@
   <span class="md-ellipsis">
     
   
-    Devil Fruits on NPCs
+    NPCs with a Devil Fruit
   
 
     
@@ -16804,20 +16502,6 @@
   
     
     
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -16903,35 +16587,7 @@
   <span class="md-ellipsis">
     
   
-    Races
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/race-size/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Race size and slider
+    Register a race
   
 
     
@@ -17043,7 +16699,7 @@
   <span class="md-ellipsis">
     
   
-    Taught arts
+    Arts taught by a master
   
 
     
@@ -17071,35 +16727,7 @@
   <span class="md-ellipsis">
     
   
-    Doriki and Cola
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/currency/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Currency
+    Doriki, Cola, Belly
   
 
     
@@ -17155,35 +16783,7 @@
   <span class="md-ellipsis">
     
   
-    The civilian faction
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/prisons/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prisons
+    Civilians and prisons
   
 
     
@@ -17232,90 +16832,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../professions/levels-and-xp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Levels and XP
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/solo-and-crew/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Solo and Crew modes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/screen-perks-and-boosts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Screen, perks and boosts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../professions/workstations/" class="md-nav__link">
         
   
@@ -17323,35 +16839,7 @@
   <span class="md-ellipsis">
     
   
-    Workstations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/gathering/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Gathering
+    Workstations and gathering
   
 
     
@@ -17409,20 +16897,6 @@
   
     
     
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -17502,63 +16976,7 @@
   <span class="md-ellipsis">
     
   
-    Worldgen and dimensions
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/cells/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cell grids
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/footprints/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Features that avoid each other
+    Terrain of your own
   
 
     
@@ -17586,35 +17004,7 @@
   <span class="md-ellipsis">
     
   
-    Blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/protection/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Protected areas
+    Blocks placed for a while
   
 
     
@@ -17642,35 +17032,7 @@
   <span class="md-ellipsis">
     
   
-    Dimension travel
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/overworld-lookup/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Asking the overworld
+    Between dimensions
   
 
     
@@ -17698,35 +17060,7 @@
   <span class="md-ellipsis">
     
   
-    Pocket worlds
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/mending-zones/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Mending zones
+    Pocket worlds and mending
   
 
     
@@ -17754,35 +17088,7 @@
   <span class="md-ellipsis">
     
   
-    Bodies, seats and places
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/getting-out/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Does a body get out?
+    Places and seats
   
 
     
@@ -17810,35 +17116,7 @@
   <span class="md-ellipsis">
     
   
-    Chests
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/jigsaw/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Jigsaw pools
+    Chests and village pools
   
 
     
@@ -18495,10 +17773,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-the-base-class-does" class="md-nav__link">
+  <a href="#writing-one" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What the base class does
+        Write one
       
     </span>
   </a>
@@ -18506,10 +17784,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#reactions" class="md-nav__link">
+  <a href="#registering-it" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Reactions
+        Register it
       
     </span>
   </a>
@@ -18517,10 +17795,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#a-players-quiet-step" class="md-nav__link">
+  <a href="#spawning" class="md-nav__link">
     <span class="md-ellipsis">
       
-        A player's quiet step
+        Make it appear
       
     </span>
   </a>
@@ -18528,32 +17806,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#perches" class="md-nav__link">
+  <a href="#capturing-it" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Perches
+        Catch it
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#flying-creatures-that-land" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Flying creatures that land
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="Catch it">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#released-creatures" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Released creatures
+        Let it go
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-players-quiet-step" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A hunter's light step
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#declaring-a-trap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A trap
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -18643,114 +17949,410 @@
 
 
 
-<h1 id="catchable-creatures">Catchable creatures<a class="headerlink" href="#catchable-creatures" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">Code for 1.20.1</p>
-<p>This page has not been rewritten yet: its code is for Minecraft 1.20.1. On 1.21.1 a few names differ: <a href="../../../moving-to-1.21.1/#addon-developers">Moving to 1.21.1</a>.</p>
-</div>
-<p><code>CatchableCreature</code> is the base for small creatures a player <strong>catches</strong> rather than kills: an insect, a lizard, a frog. Your subclass brings the model, the textures and the numbers. The base class brings the AI, rare variants, a render-distance fix and the capture itself.</p>
+<h1 id="creatures-to-catch-traps">Creatures to catch, traps<a class="headerlink" href="#creatures-to-catch-traps" title="Permanent link">&para;</a></h1>
+<details class="akl-imports-many"><summary>Imports and versions (8 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.entities.creatures.CatchableCreature;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.creatures.CatchableFlyingCreature;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.creatures.CreatureReaction;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.creatures.CreaturePerch;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.renderers.CatchableCreatureRenderer;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.creatures.CreatureCaptureEvent;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.traps.TrapBlock;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.traps.TrapCatches;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+
+<p>A small creature that players catch rather than kill. You bring the model, the textures and the numbers.</p>
 <table>
 <thead>
 <tr>
-<th>Class</th>
-<th>For</th>
+<th>You want</th>
+<th>Use</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>CatchableCreature</code></td>
 <td>a creature that walks: a lizard, a frog</td>
+<td><code>CatchableCreature</code></td>
 </tr>
 <tr>
+<td>a creature that flies: a beetle, a bird</td>
 <td><code>CatchableFlyingCreature</code></td>
-<td>a creature that flutters: a beetle, a firefly. Parrot-style flight, no fall damage</td>
 </tr>
 <tr>
-<td><code>CatchableCreatureRenderer</code></td>
-<td>a renderer with one texture per variant</td>
+<td>make it appear in the world</td>
+<td><a href="#spawning">a JSON file</a></td>
+</tr>
+<tr>
+<td>a net</td>
+<td><a href="#capturing-it"><code>capture</code></a></td>
+</tr>
+<tr>
+<td>a trap</td>
+<td><a href="#declaring-a-trap"><code>TrapBlock</code></a></td>
 </tr>
 </tbody>
 </table>
-<h2 id="what-the-base-class-does">What the base class does<a class="headerlink" href="#what-the-base-class-does" title="Permanent link">&para;</a></h2>
-<ul>
-<li><strong>AI</strong>: wanders, looks around, and <strong>reacts to players, unless they sneak</strong>. Sneaking up is how a player gets close enough to catch it. Creative and spectator players never scare it. How it reacts is its <a href="#reactions">reaction</a>.</li>
-<li><strong>Variants</strong>: a variant id, synced and saved, picked at spawn by <code>pickVariant</code>. By default the variant is <code>1</code> with a <code>getRareVariantChance()</code> chance, else <code>0</code>. A rare variant is a texture swap.</li>
-<li><strong>Render distance</strong>: vanilla renders an entity within <code>bounding box size × 64</code> blocks, so a 0.1-block insect disappears past <strong>6.4 blocks</strong>. This class never renders nearer than a 0.75-block entity would, which is 48 blocks at default settings.</li>
-<li><strong>Capture</strong>: <code>capture(player, tool)</code> rolls a loot table, fires <code>CreatureCaptureEvent</code>, gives the loot and removes the creature.</li>
-</ul>
-<h2 id="reactions">Reactions<a class="headerlink" href="#reactions" title="Permanent link">&para;</a></h2>
-<p><code>getReaction()</code> says what the creature does once a player scares it:</p>
+<h2 id="writing-one">Write one<a class="headerlink" href="#writing-one" title="Permanent link">&para;</a></h2>
+<div class="akl-both">
+<div class="highlight"><span class="filename">HerculesBeetle.java</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">HerculesBeetle</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">CatchableFlyingCreature</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">HerculesBeetle</span><span class="p">(</span><span class="n">EntityType</span><span class="o">&lt;?</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">HerculesBeetle</span><span class="o">&gt;</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">AttributeSupplier</span><span class="p">.</span><span class="na">Builder</span><span class="w"> </span><span class="nf">createAttributes</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">createCatchableFlyingAttributes</span><span class="p">();</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="nd">@Override</span><span class="w"> </span><span class="kd">public</span><span class="w"> </span><span class="n">CreatureReaction</span><span class="w"> </span><span class="nf">getReaction</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">CreatureReaction</span><span class="p">.</span><span class="na">TAKE_OFF</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">    </span><span class="cm">/** One in twenty has the second texture. */</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">    </span><span class="nd">@Override</span><span class="w"> </span><span class="kd">protected</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="nf">getRareVariantChance</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="mf">0.05F</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">    </span><span class="cm">/** It waits on the side of a trunk. */</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="n">CreaturePerch</span><span class="w"> </span><span class="nf">getPerch</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">CreaturePerch</span><span class="p">.</span><span class="na">onSide</span><span class="p">(</span><span class="n">BlockTags</span><span class="p">.</span><span class="na">LOGS</span><span class="p">);</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<p>It sees players come, unless they sneak or are in creative: try it in survival. How it reacts:</p>
 <table>
 <thead>
 <tr>
-<th><code>CreatureReaction</code></th>
-<th>Behaviour</th>
+<th><code>getReaction()</code></th>
+<th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>FLEE</code> (default)</td>
-<td>keeps its distance, and calms down once the player is gone</td>
+<td><code>FLEE</code></td>
+<td>keeps its distance, and calms down</td>
 </tr>
 <tr>
 <td><code>TAKE_OFF</code></td>
-<td>the Unlimited Cruise escape: runs off fast, away from the player, for 2 to 3 seconds, then takes off, rises spinning for about a second and <strong>vanishes for good</strong> (the entity is removed, with the vanilla poof). Nothing stops it once started; a net can still catch it on the way</td>
+<td>runs for 2 or 3 seconds, rises, and vanishes for good. A net can still catch it on the way</td>
 </tr>
 <tr>
 <td><code>ATTACK</code></td>
-<td>comes at the player and hits them every 25 ticks (<code>getAttackDamage()</code>, then your <code>onAttackHit(target)</code>: a poison, a sound), <code>getMaxAttacks()</code> times (3), then escapes as <code>TAKE_OFF</code>. It leaves a player who sneaks or runs far</td>
+<td>comes and strikes 3 times, then goes as <code>TAKE_OFF</code></td>
 </tr>
 </tbody>
 </table>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nd">@Override</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kd">public</span><span class="w"> </span><span class="n">CreatureReaction</span><span class="w"> </span><span class="nf">getReaction</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">CreatureReaction</span><span class="p">.</span><span class="na">TAKE_OFF</span><span class="p">;</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="p">}</span>
-</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Override</th>
+<th>If you say nothing</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>getFleeDistance()</code></td>
+<td>6 blocks</td>
+<td>how near a player may come</td>
+</tr>
+<tr>
+<td><code>getEscapeSpeed()</code></td>
+<td>1.8</td>
+<td>how fast a <code>TAKE_OFF</code> runs</td>
+</tr>
+<tr>
+<td><code>getRareVariantChance()</code></td>
+<td>0</td>
+<td>how often it is the rare one, variant 1</td>
+</tr>
+<tr>
+<td><code>pickVariant(random)</code></td>
+<td>0 or 1</td>
+<td>more than two variants</td>
+</tr>
+<tr>
+<td><code>getPerch()</code></td>
+<td>none</td>
+<td>where it waits, still: <code>onSide(tag)</code> on a trunk, <code>onTop(tag, height)</code> on a flower</td>
+</tr>
+<tr>
+<td><code>getMaxAttacks()</code>, <code>getAttackDamage()</code>, <code>onAttackHit(target)</code></td>
+<td>3, 1, nothing</td>
+<td>for an <code>ATTACK</code></td>
+</tr>
+<tr>
+<td><code>canLand()</code></td>
+<td>false</td>
+<td>for a flying one: it comes down to rest</td>
+</tr>
+<tr>
+<td><code>canBeCapturedWith(tool)</code></td>
+<td>true</td>
+<td>only with a certain tool</td>
+</tr>
+</tbody>
+</table>
 <div class="admonition warning">
-<p class="admonition-title">Return a constant</p>
-<p><code>getReaction()</code> is read from <code>registerGoals</code>, which the <code>Mob</code> constructor calls before any field of your subclass is set.</p>
+<p class="admonition-title">Return a constant from <code>getReaction()</code>, <code>canLand()</code> and <code>getFleeDistance()</code></p>
+<p>The game asks before the fields of your class are set.</p>
 </div>
-<p>While it takes off, <code>isTakingOff()</code> is true on both sides (synced), so the model can animate it. <code>getEscapeSpeed()</code> (default <code>1.8</code>) sets how fast it runs. A creature caught between take-off and vanishing is not saved.</p>
-<p>A flying creature flees <strong>up into the air</strong> (<code>FlyAwayGoal</code>): vanilla's flee aims at the ground, which is the sea floor for a bird at sea.</p>
-<h2 id="a-players-quiet-step">A player's quiet step<a class="headerlink" href="#a-players-quiet-step" title="Permanent link">&para;</a></h2>
-<p><em>Since 4.6.0.</em> Who scares a creature, and from how far, is the creature's own. An addon can still let some players come closer - a hunter's light step - without touching any creature:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// once, at mod construction</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">CatchableCreature</span><span class="p">.</span><span class="na">addQuietStep</span><span class="p">(</span><span class="n">player</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">isHunter</span><span class="p">(</span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mf">2.0D</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mf">0.0D</span><span class="p">);</span><span class="w">   </span><span class="c1">// blocks closer before it reacts</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">CatchableCreature</span><span class="p">.</span><span class="na">addLinger</span><span class="p">(</span><span class="n">player</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">isHunter</span><span class="p">(</span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="w">           </span><span class="c1">// ticks more before it takes off</span>
+<p>A creature on its perch leaves it when a player comes, when it is hurt, or when the block is broken. One creature to a block.</p>
+<h2 id="registering-it">Register it<a class="headerlink" href="#registering-it" title="Permanent link">&para;</a></h2>
+<p>Its type, its health, its renderer, and where it may stand:</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">MyCreatures.java</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">Supplier</span><span class="o">&lt;</span><span class="n">EntityType</span><span class="o">&lt;</span><span class="n">HerculesBeetle</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">HERCULES_BEETLE</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerEntityType</span><span class="p">(</span><span class="s">"Hercules Beetle"</span><span class="p">,</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">                </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">AkumaRegistry</span><span class="p">.</span><span class="o">&lt;</span><span class="n">HerculesBeetle</span><span class="o">&gt;</span><span class="n">createMobType</span><span class="p">(</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">                                </span><span class="nl">HerculesBeetle</span><span class="p">::</span><span class="k">new</span><span class="p">,</span><span class="w"> </span><span class="n">MobCategory</span><span class="p">.</span><span class="na">AMBIENT</span><span class="p">)</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">                        </span><span class="p">.</span><span class="na">sized</span><span class="p">(</span><span class="mf">0.4F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.3F</span><span class="p">)</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">                        </span><span class="p">.</span><span class="na">build</span><span class="p">(</span><span class="s">"mymod:hercules_beetle"</span><span class="p">));</span>
 </code></pre></div>
-<p>The answers of all addons add up, and never go under 0. A creature reacts to a player when <code>notices(player)</code> is true: he scares it, and stands within its flee distance less his quiet step. The flee, attack, fly-away and take-off goals all ask it; with no addon's say nothing changes.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>A creature still looks at its nearest player only: one who comes quietly between it and another hides him.</p>
 </div>
-<h2 id="perches">Perches<a class="headerlink" href="#perches" title="Permanent link">&para;</a></h2>
-<p>A creature can wait <strong>still</strong>, on a flower or a trunk, until something disturbs it. Give it a <code>CreaturePerch</code>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">CreaturePerch</span><span class="w"> </span><span class="n">PERCH</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">CreaturePerch</span><span class="p">.</span><span class="na">onSide</span><span class="p">(</span><span class="n">BlockTags</span><span class="p">.</span><span class="na">LOGS</span><span class="p">);</span><span class="w">     </span><span class="c1">// clings to a trunk, head up</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="c1">// or CreaturePerch.onTop(MY_FLOWERS_TAG, 0.5F): sits on top of the plant</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nd">@Override</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="kd">public</span><span class="w"> </span><span class="n">CreaturePerch</span><span class="w"> </span><span class="nf">getPerch</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">PERCH</span><span class="p">;</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="p">}</span>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label><label for="__tabbed_1_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">your listeners, on the mod&#x27;s bus</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="cm">/** Your listeners, on the mod's bus. */</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">attributes</span><span class="p">(</span><span class="n">EntityAttributeCreationEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="n">event</span><span class="p">.</span><span class="na">put</span><span class="p">(</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">            </span><span class="n">MyCreatures</span><span class="p">.</span><span class="na">HERCULES_BEETLE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">HerculesBeetle</span><span class="p">.</span><span class="na">createAttributes</span><span class="p">().</span><span class="na">build</span><span class="p">());</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="p">}</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">placement</span><span class="p">(</span><span class="n">RegisterSpawnPlacementsEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="n">event</span><span class="p">.</span><span class="na">register</span><span class="p">(</span><span class="n">MyCreatures</span><span class="p">.</span><span class="na">HERCULES_BEETLE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">            </span><span class="n">SpawnPlacementTypes</span><span class="p">.</span><span class="na">ON_GROUND</span><span class="p">,</span><span class="w"> </span><span class="n">Heightmap</span><span class="p">.</span><span class="na">Types</span><span class="p">.</span><span class="na">MOTION_BLOCKING_NO_LEAVES</span><span class="p">,</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">            </span><span class="c1">// on the ground, with a trunk less than 8 blocks away</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">            </span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">reason</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">random</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">                    </span><span class="n">Mob</span><span class="p">.</span><span class="na">checkMobSpawnRules</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">reason</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">random</span><span class="p">)</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">                            </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">CreaturePerch</span><span class="p">.</span><span class="na">onSide</span><span class="p">(</span><span class="n">BlockTags</span><span class="p">.</span><span class="na">LOGS</span><span class="p">).</span><span class="na">isNear</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">),</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="w">            </span><span class="n">RegisterSpawnPlacementsEvent</span><span class="p">.</span><span class="na">Operation</span><span class="p">.</span><span class="na">REPLACE</span><span class="p">);</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="p">}</span>
 </code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">your listeners, on the mod&#x27;s bus</span><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="cm">/** Your listeners, on the mod's bus. */</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">attributes</span><span class="p">(</span><span class="n">EntityAttributeCreationEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="n">event</span><span class="p">.</span><span class="na">put</span><span class="p">(</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">            </span><span class="n">MyCreatures</span><span class="p">.</span><span class="na">HERCULES_BEETLE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">HerculesBeetle</span><span class="p">.</span><span class="na">createAttributes</span><span class="p">().</span><span class="na">build</span><span class="p">());</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="p">}</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">placement</span><span class="p">(</span><span class="n">SpawnPlacementRegisterEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">    </span><span class="n">event</span><span class="p">.</span><span class="na">register</span><span class="p">(</span><span class="n">MyCreatures</span><span class="p">.</span><span class="na">HERCULES_BEETLE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">            </span><span class="n">SpawnPlacements</span><span class="p">.</span><span class="na">Type</span><span class="p">.</span><span class="na">ON_GROUND</span><span class="p">,</span><span class="w"> </span><span class="n">Heightmap</span><span class="p">.</span><span class="na">Types</span><span class="p">.</span><span class="na">MOTION_BLOCKING_NO_LEAVES</span><span class="p">,</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="w">            </span><span class="c1">// on the ground, with a trunk less than 8 blocks away</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">            </span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">reason</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">random</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">                    </span><span class="n">Mob</span><span class="p">.</span><span class="na">checkMobSpawnRules</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">reason</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">random</span><span class="p">)</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="w">                            </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">CreaturePerch</span><span class="p">.</span><span class="na">onSide</span><span class="p">(</span><span class="n">BlockTags</span><span class="p">.</span><span class="na">LOGS</span><span class="p">).</span><span class="na">isNear</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">),</span>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="w">            </span><span class="n">SpawnPlacementRegisterEvent</span><span class="p">.</span><span class="na">Operation</span><span class="p">.</span><span class="na">REPLACE</span><span class="p">);</span>
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">1.21.1</label><label for="__tabbed_2_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">on the client</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">renderers</span><span class="p">(</span><span class="n">EntityRenderersEvent</span><span class="p">.</span><span class="na">RegisterRenderers</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">    </span><span class="n">event</span><span class="p">.</span><span class="na">registerEntityRenderer</span><span class="p">(</span><span class="n">MyCreatures</span><span class="p">.</span><span class="na">HERCULES_BEETLE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">            </span><span class="n">context</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">CatchableCreatureRenderer</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">context</span><span class="p">,</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">                    </span><span class="k">new</span><span class="w"> </span><span class="n">BoneModel</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">context</span><span class="p">.</span><span class="na">bakeLayer</span><span class="p">(</span><span class="n">BoneModel</span><span class="p">.</span><span class="na">LAYER</span><span class="p">)),</span><span class="w"> </span><span class="mf">0.2F</span><span class="p">,</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">                    </span><span class="c1">// one texture for each variant</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">                    </span><span class="n">texture</span><span class="p">(</span><span class="s">"hercules"</span><span class="p">),</span><span class="w"> </span><span class="n">texture</span><span class="p">(</span><span class="s">"golden"</span><span class="p">)));</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="p">}</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="nf">texture</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">fromNamespaceAndPath</span><span class="p">(</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">            </span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"textures/entity/"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">".png"</span><span class="p">);</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">on the client</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">renderers</span><span class="p">(</span><span class="n">EntityRenderersEvent</span><span class="p">.</span><span class="na">RegisterRenderers</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">    </span><span class="n">event</span><span class="p">.</span><span class="na">registerEntityRenderer</span><span class="p">(</span><span class="n">MyCreatures</span><span class="p">.</span><span class="na">HERCULES_BEETLE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">            </span><span class="n">context</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">CatchableCreatureRenderer</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">context</span><span class="p">,</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">                    </span><span class="k">new</span><span class="w"> </span><span class="n">BoneModel</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">context</span><span class="p">.</span><span class="na">bakeLayer</span><span class="p">(</span><span class="n">BoneModel</span><span class="p">.</span><span class="na">LAYER</span><span class="p">)),</span><span class="w"> </span><span class="mf">0.2F</span><span class="p">,</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">                    </span><span class="c1">// one texture for each variant</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">                    </span><span class="n">texture</span><span class="p">(</span><span class="s">"hercules"</span><span class="p">),</span><span class="w"> </span><span class="n">texture</span><span class="p">(</span><span class="s">"golden"</span><span class="p">)));</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="p">}</span>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="nf">texture</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="p">(</span>
+<a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="w">            </span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"textures/entity/"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">".png"</span><span class="p">);</span>
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p>The model needs <a href="../#4-a-renderer-and-a-layer-definition-for-a-custom-model">its layer</a>. However small it is, players see it from 48 blocks.</p>
+<h2 id="spawning">Make it appear<a class="headerlink" href="#spawning" title="Permanent link">&para;</a></h2>
+<div class="highlight"><span class="filename">data/mymod/creature_spawns/hercules_beetle.json</span><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="p">{</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">  </span><span class="nt">"entity"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mymod:hercules_beetle"</span><span class="p">,</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">  </span><span class="nt">"biomes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"#minecraft:is_jungle"</span><span class="p">,</span><span class="w"> </span><span class="s2">"minecraft:forest"</span><span class="p">],</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">  </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.7</span><span class="p">,</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">  </span><span class="nt">"group"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"min"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"max"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="p">}</span>
+</code></pre></div>
+<p>Every 5 seconds, for each player and each file, <code>chance</code> is drawn. Then a place is looked for on the surface, 16 to 48 blocks away.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>If absent</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>biomes</code></td>
+<td>everywhere</td>
+<td>ids, or tags with <code>#</code></td>
+</tr>
+<tr>
+<td><code>chance</code></td>
+<td>0.5</td>
+<td>from 0 to 1</td>
+</tr>
+<tr>
+<td><code>group</code></td>
+<td>1</td>
+<td>how many together</td>
+</tr>
+<tr>
+<td><code>max_nearby</code></td>
+<td>6</td>
+<td>never more than this around a player</td>
+</tr>
+<tr>
+<td><code>requires_sky</code></td>
+<td>true</td>
+<td>outside: leaves are allowed over it</td>
+</tr>
+<tr>
+<td><code>altitude</code></td>
+<td>on the ground</td>
+<td><code>{"min": 6, "max": 12}</code>: that high, for a bird. Its placement must then ask for no ground: <code>NO_RESTRICTIONS</code>, and a rule of yours</td>
+</tr>
+<tr>
+<td><code>min_y</code>, <code>max_y</code></td>
+<td>none</td>
+<td>the lowest and highest height</td>
+</tr>
+<tr>
+<td><code>time</code></td>
+<td><code>any</code></td>
+<td><code>day</code> or <code>night</code></td>
+</tr>
+<tr>
+<td><code>underground</code></td>
+<td>false</td>
+<td>in a cave, between <code>min_y</code> and <code>max_y</code>. Write <code>"requires_sky": false</code> too, or nothing appears</td>
+</tr>
+<tr>
+<td><code>dimensions</code></td>
+<td>the Overworld</td>
+<td>a list of dimensions. Empty: all of them</td>
+</tr>
+</tbody>
+</table>
+<p>The rule <code>doMobSpawning</code> still holds. The usual biome modifiers work too, but they look for a place at any height: our beetle, which wants a trunk, is refused most of the time.</p>
+<h2 id="capturing-it">Catch it<a class="headerlink" href="#capturing-it" title="Permanent link">&para;</a></h2>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:2"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><input id="__tabbed_3_2" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">1.21.1</label><label for="__tabbed_3_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">in your net</span><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nd">@Override</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="kd">public</span><span class="w"> </span><span class="n">InteractionResult</span><span class="w"> </span><span class="nf">interactLivingEntity</span><span class="p">(</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">        </span><span class="n">ItemStack</span><span class="w"> </span><span class="n">net</span><span class="p">,</span><span class="w"> </span><span class="n">Player</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">InteractionHand</span><span class="w"> </span><span class="n">hand</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">CatchableCreature</span><span class="w"> </span><span class="n">creature</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">InteractionResult</span><span class="p">.</span><span class="na">PASS</span><span class="p">;</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">player</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">ServerPlayer</span><span class="w"> </span><span class="n">server</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">creature</span><span class="p">.</span><span class="na">capture</span><span class="p">(</span><span class="n">server</span><span class="p">,</span><span class="w"> </span><span class="n">net</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="w">        </span><span class="n">net</span><span class="p">.</span><span class="na">hurtAndBreak</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="p">.</span><span class="na">getSlotForHand</span><span class="p">(</span><span class="n">hand</span><span class="p">));</span>
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">InteractionResult</span><span class="p">.</span><span class="na">sidedSuccess</span><span class="p">(</span><span class="n">player</span><span class="p">.</span><span class="na">level</span><span class="p">().</span><span class="na">isClientSide</span><span class="p">());</span>
+<a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">in your net</span><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nd">@Override</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kd">public</span><span class="w"> </span><span class="n">InteractionResult</span><span class="w"> </span><span class="nf">interactLivingEntity</span><span class="p">(</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">        </span><span class="n">ItemStack</span><span class="w"> </span><span class="n">net</span><span class="p">,</span><span class="w"> </span><span class="n">Player</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">InteractionHand</span><span class="w"> </span><span class="n">hand</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">CatchableCreature</span><span class="w"> </span><span class="n">creature</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">InteractionResult</span><span class="p">.</span><span class="na">PASS</span><span class="p">;</span>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">player</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">ServerPlayer</span><span class="w"> </span><span class="n">server</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">creature</span><span class="p">.</span><span class="na">capture</span><span class="p">(</span><span class="n">server</span><span class="p">,</span><span class="w"> </span><span class="n">net</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="w">        </span><span class="n">net</span><span class="p">.</span><span class="na">hurtAndBreak</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">player</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">user</span><span class="p">.</span><span class="na">broadcastBreakEvent</span><span class="p">(</span><span class="n">hand</span><span class="p">));</span>
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">InteractionResult</span><span class="p">.</span><span class="na">sidedSuccess</span><span class="p">(</span><span class="n">player</span><span class="p">.</span><span class="na">level</span><span class="p">().</span><span class="na">isClientSide</span><span class="p">());</span>
+<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p>What it gives is a loot table, <code>capture/&lt;name&gt;.json</code>: in <code>data/mymod/loot_table/</code> on 1.21.1, in <code>data/mymod/loot_tables/</code> on 1.20.1.</p>
+<div class="highlight"><span class="filename">hercules_beetle.json</span><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="p">{</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"minecraft:gift"</span><span class="p">,</span>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">  </span><span class="nt">"pools"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="w">    </span><span class="p">{</span>
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="w">      </span><span class="nt">"rolls"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="w">      </span><span class="nt">"entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"minecraft:item"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"minecraft:honeycomb"</span><span class="w"> </span><span class="p">}]</span>
+<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="w">  </span><span class="p">]</span>
+<a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a><span class="p">}</span>
+</code></pre></div>
+<p>Without the file, the creature is caught, and the player gets nothing.</p>
+<p>To add to it, to refuse it, or to give experience to a <a href="../../professions/">profession</a>:</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">CreatureCaptureEvent</span><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="cm">/** Your listener, on the game's bus. */</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">captured</span><span class="p">(</span><span class="n">CreatureCaptureEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="p">.</span><span class="na">getCreature</span><span class="p">().</span><span class="na">getVariant</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">        </span><span class="n">event</span><span class="p">.</span><span class="na">getLoot</span><span class="p">().</span><span class="na">add</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">ItemStack</span><span class="p">(</span><span class="n">Items</span><span class="p">.</span><span class="na">GOLD_NUGGET</span><span class="p">));</span>
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<h3 id="released-creatures">Let it go<a class="headerlink" href="#released-creatures" title="Permanent link">&para;</a></h3>
+<div class="akl-both">
+<div class="highlight"><span class="filename">on the server</span><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1">// the last number is its variant</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="n">CatchableCreature</span><span class="p">.</span><span class="na">release</span><span class="p">(</span>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">        </span><span class="n">MyCreatures</span><span class="p">.</span><span class="na">HERCULES_BEETLE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">at</span><span class="p">,</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="na">getYRot</span><span class="p">(),</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</code></pre></div>
+</div>
+<p>A creature let go does not fear players and never disappears. Check <code>isReleased()</code> if it must not pay twice.</p>
+<h3 id="a-players-quiet-step">A hunter's light step<a class="headerlink" href="#a-players-quiet-step" title="Permanent link">&para;</a></h3>
+<div class="akl-both">
+<div class="highlight"><span class="filename">your mod&#x27;s constructor</span><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="c1">// once, in your mod's constructor: such a player comes 2 blocks closer</span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="n">CatchableCreature</span><span class="p">.</span><span class="na">addQuietStep</span><span class="p">(</span><span class="n">player</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">MySupport</span><span class="p">.</span><span class="na">hasFruit</span><span class="p">(</span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mf">2.0D</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mf">0.0D</span><span class="p">);</span>
+<a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="c1">// and has a second more before it flies away</span>
+<a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="n">CatchableCreature</span><span class="p">.</span><span class="na">addLinger</span><span class="p">(</span><span class="n">player</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">MySupport</span><span class="p">.</span><span class="na">hasFruit</span><span class="p">(</span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+</code></pre></div>
+</div>
+<h2 id="declaring-a-trap">A trap<a class="headerlink" href="#declaring-a-trap" title="Permanent link">&para;</a></h2>
+<p>A block that waits, then closes on a creature. The player comes back and takes it.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="4:2"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio" /><input id="__tabbed_4_2" name="__tabbed_4" type="radio" /><div class="tabbed-labels"><label for="__tabbed_4_1">1.21.1</label><label for="__tabbed_4_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MyCreatures.java</span><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DeferredHolder</span><span class="o">&lt;</span><span class="n">Block</span><span class="p">,</span><span class="w"> </span><span class="n">TrapBlock</span><span class="o">&gt;</span><span class="w"> </span><span class="n">TRAP</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerBlock</span><span class="p">(</span><span class="s">"Trap"</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">TrapBlock</span><span class="p">(</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="w">                </span><span class="n">BlockBehaviour</span><span class="p">.</span><span class="na">Properties</span><span class="p">.</span><span class="na">of</span><span class="p">().</span><span class="na">strength</span><span class="p">(</span><span class="mf">0.5F</span><span class="p">).</span><span class="na">noOcclusion</span><span class="p">(),</span>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="w">                </span><span class="mi">2400</span><span class="p">,</span><span class="w"> </span><span class="mi">6000</span><span class="p">,</span><span class="w">    </span><span class="c1">// it waits 2 to 5 minutes</span>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="w">                </span><span class="kc">true</span><span class="p">));</span><span class="w">        </span><span class="c1">// gone once its catch is taken</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MyCreatures.java</span><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">TrapBlock</span><span class="o">&gt;</span><span class="w"> </span><span class="n">TRAP</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerBlock</span><span class="p">(</span><span class="s">"Trap"</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">TrapBlock</span><span class="p">(</span>
+<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="w">                </span><span class="n">BlockBehaviour</span><span class="p">.</span><span class="na">Properties</span><span class="p">.</span><span class="na">of</span><span class="p">().</span><span class="na">strength</span><span class="p">(</span><span class="mf">0.5F</span><span class="p">).</span><span class="na">noOcclusion</span><span class="p">(),</span>
+<a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="w">                </span><span class="mi">2400</span><span class="p">,</span><span class="w"> </span><span class="mi">6000</span><span class="p">,</span><span class="w">    </span><span class="c1">// it waits 2 to 5 minutes</span>
+<a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a><span class="w">                </span><span class="kc">true</span><span class="p">));</span><span class="w">        </span><span class="c1">// gone once its catch is taken</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p>A fifth argument, a <a href="../../professions/">profession</a>, keeps it for that trade. The block needs four <code>facing</code> models, and the same four with <code>caught=true</code>.</p>
+<p>What it may catch:</p>
+<div class="highlight"><span class="filename">data/mymod/trapping/hercules_beetle.json</span><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="p">{</span>
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="w">  </span><span class="nt">"entity"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mymod:hercules_beetle"</span><span class="p">,</span>
+<a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="w">  </span><span class="nt">"weight"</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span>
+<a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="w">  </span><span class="nt">"biomes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"#minecraft:is_jungle"</span><span class="p">],</span>
+<a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="w">  </span><span class="nt">"requires_sky"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a><span class="w">  </span><span class="nt">"traps"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"mymod:trap"</span><span class="p">]</span>
+<a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="p">}</span>
+</code></pre></div>
+<p><code>traps</code> and <code>biomes</code> may be left out: any trap, any biome of the Overworld. <code>dimensions</code> works as above, and <code>requires_sky</code> is false if absent. The catch goes through <code>capture</code>, with the same loot and the same event.</p>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
 <ul>
-<li>When it spawns (8 blocks around a natural spawn, 3 around a spawn egg; never for a trap's catch) it settles on a free perch, if there is one: no gravity, not pushable, pinned in place, facing the block for a side perch.</li>
-<li>On top of a plant it sits <strong>on the plant's outline</strong> (a tall plant's upper half), so a net aimed at it hits the creature, not the plant.</li>
-<li><strong>One creature to a block</strong>: a flower or a log holds at most one; the perch search skips blocks another creature holds.</li>
-<li>It leaves the perch when its reaction starts or when it is hurt. <strong>Breaking its perch</strong> (or the block right above or below it: the other half of a tall flower, the next log) <strong>startles</strong> it: it flees at once, from the player who broke it even if they sneak (<code>startle(player)</code>, for 2 seconds). A perch that goes by itself makes a <code>TAKE_OFF</code> creature take off in any direction. Released creatures are not perched.</li>
-<li><code>CatchableCreatureRenderer</code> draws a side-perched creature tilted nose up, its belly on the block.</li>
-<li><code>isPerched()</code> and <code>getPerchFace()</code> are synced: a model can fold its wings while perched.</li>
-<li><code>PERCH.isNear(level, pos, radius)</code> makes a spawn rule that only lets it spawn near a perch.</li>
+<li><a href="../beasts/">Ready-made beasts</a></li>
+<li><a href="../">Register an entity</a></li>
+<li><a href="../../professions/command-and-saves/">Command and saved data</a>: the advancement of a capture</li>
 </ul>
-<h2 id="flying-creatures-that-land">Flying creatures that land<a class="headerlink" href="#flying-creatures-that-land" title="Permanent link">&para;</a></h2>
-<p>A <code>CatchableFlyingCreature</code> spawned in the air stays airborne. One that overrides <code>canLand()</code> to <code>true</code> (a bird, a butterfly) comes down now and then onto <strong>solid ground</strong> (never water: over the sea it keeps flying), rests 20 to 60 seconds, then flies again. <code>isResting()</code>, <code>land()</code> and <code>takeOff()</code> expose it.</p>
-<h2 id="released-creatures">Released creatures<a class="headerlink" href="#released-creatures" title="Permanent link">&para;</a></h2>
-<p>A creature item can put its creature back into the world:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">HerculesBeetleEntity</span><span class="w"> </span><span class="n">beetle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">CatchableCreature</span><span class="p">.</span><span class="na">release</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">HERCULES_BEETLE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">serverLevel</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="na">getYRot</span><span class="p">(),</span><span class="w"> </span><span class="n">variant</span><span class="p">);</span>
-</code></pre></div>
-<p>A released creature (<code>isReleased()</code>, saved) <strong>does not react to players</strong> and never despawns. Check <code>isReleased()</code> in your <code>CreatureCaptureEvent</code> handler if catching it again should not pay twice.</p>
-<p>Writing, registering, spawning and capturing one: <a href="../writing-a-creature/">Writing a catchable creature</a>.</p>
+<script type="application/json" id="akl-moved">{"what-the-base-class-does": "#writing-one", "reactions": "#writing-one", "perches": "#writing-one", "flying-creatures-that-land": "#writing-one"}</script>
 
 
 
@@ -18791,7 +18393,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../../ability-base-classes/squads/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Squads">
+          <a href="../decoys/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Decoys and squads">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -18801,20 +18403,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Squads
+                Decoys and squads
               </div>
             </div>
           </a>
         
         
           
-          <a href="../writing-a-creature/" class="md-footer__link md-footer__link--next" aria-label="Next: Writing a catchable creature">
+          <a href="../beasts/" class="md-footer__link md-footer__link--next" aria-label="Next: Ready-made beasts">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Writing a catchable creature
+                Ready-made beasts
               </div>
             </div>
             <div class="md-footer__button md-icon">

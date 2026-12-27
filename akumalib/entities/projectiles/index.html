@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Both library projectiles extend the base mod's NuProjectileEntity. Its rules apply to them, and to any projectile of your own.">
+        <meta name="description" content="Throw something that comes back, something that sticks and cuts again, or something that changes a body, and the rules of any projectile of Mine Mine no Mi.">
       
       
       
@@ -76,12 +76,12 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
     <meta property="og:title" content="Projectiles · AkumaLib">
-    <meta property="og:description" content="Both library projectiles extend the base mod's NuProjectileEntity. Its rules apply to them, and to any projectile of your own.">
+    <meta property="og:description" content="Throw something that comes back, something that sticks and cuts again, or something that changes a body, and the rules of any projectile of Mine Mine no Mi.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/entities/projectiles/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Projectiles · AkumaLib">
-    <meta name="twitter:description" content="Both library projectiles extend the base mod's NuProjectileEntity. Its rules apply to them, and to any projectile of your own.">
+    <meta name="twitter:description" content="Throw something that comes back, something that sticks and cuts again, or something that changes a body, and the rules of any projectile of Mine Mine no Mi.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -15989,28 +15989,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -16073,7 +16051,7 @@
   <span class="md-ellipsis">
     
   
-    Entities
+    Register an entity
   
 
     
@@ -16154,74 +16132,13 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#rules-for-any-nuprojectileentity" class="md-nav__link">
+  <a href="#throw-it" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Rules for any NuProjectileEntity
+        Throw it
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Rules for any NuProjectileEntity">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#pass-the-ability-and-scale-the-damage" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Pass the ability, and scale the damage
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#onhitentity-is-the-classs-own-method-not-a-hook" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        onHitEntity is the class's own method, not a hook
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#entity-hits-repeat-every-tick" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Entity hits repeat every tick
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#block-hits-remove-the-projectile-for-you" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Block hits remove the projectile for you
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#an-explosion-needs-the-component-on-the-parent-ability" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        An explosion needs the component on the parent ability
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -16229,27 +16146,10 @@
   <a href="#boomerangprojectile" class="md-nav__link">
     <span class="md-ellipsis">
       
-        BoomerangProjectile
+        Comes back: BoomerangProjectile
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="BoomerangProjectile">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#how-the-trip-works" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        How the trip works
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -16257,7 +16157,7 @@
   <a href="#latchingprojectile" class="md-nav__link">
     <span class="md-ellipsis">
       
-        LatchingProjectile
+        Sticks and hits again: LatchingProjectile
       
     </span>
   </a>
@@ -16268,7 +16168,79 @@
   <a href="#transmutationprojectile" class="md-nav__link">
     <span class="md-ellipsis">
       
-        TransmutationProjectile
+        Changes a body: TransmutationProjectile
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The rules of any projectile
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The rules of any projectile">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pass-the-ability-and-scale-the-damage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Damage
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#onhitentity-is-the-classs-own-method-not-a-hook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Something more on a hit
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#block-hits-remove-the-projectile-for-you" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        On a block
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#an-explosion-needs-the-component-on-the-parent-ability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        An explosion
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -16298,35 +16270,7 @@
   <span class="md-ellipsis">
     
   
-    Tornadoes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../holding-spheres/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Holding spheres
+    Tornadoes and spheres
   
 
     
@@ -16354,35 +16298,7 @@
   <span class="md-ellipsis">
     
   
-    Torn ground
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ground-marks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Ground marks
+    Torn ground and marks
   
 
     
@@ -16410,35 +16326,7 @@
   <span class="md-ellipsis">
     
   
-    Decoys
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ability-base-classes/squads/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Squads
+    Decoys and squads
   
 
     
@@ -16466,63 +16354,7 @@
   <span class="md-ellipsis">
     
   
-    Catchable creatures
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../writing-a-creature/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Writing a catchable creature
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../traps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Traps
+    Creatures to catch, traps
   
 
     
@@ -16550,35 +16382,7 @@
   <span class="md-ellipsis">
     
   
-    Shared beasts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../dragon-thirteen/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Dragon Number Thirteen
+    Ready-made beasts
   
 
     
@@ -16606,63 +16410,7 @@
   <span class="md-ellipsis">
     
   
-    NPC looks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../npc-armour/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    NPC clothes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../npc-names/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    NPC names
+    NPCs: looks, clothes, names
   
 
     
@@ -16690,91 +16438,7 @@
   <span class="md-ellipsis">
     
   
-    Walking onto blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../hit-and-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Strike, leave, come back
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../held-melee/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    No punch in the middle of a technique
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../form-hold/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    How long a form is held
+    NPCs: goals
   
 
     
@@ -16802,7 +16466,7 @@
   <span class="md-ellipsis">
     
   
-    Devil Fruits on NPCs
+    NPCs with a Devil Fruit
   
 
     
@@ -16860,20 +16524,6 @@
   
     
     
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -16959,35 +16609,7 @@
   <span class="md-ellipsis">
     
   
-    Races
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/race-size/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Race size and slider
+    Register a race
   
 
     
@@ -17099,7 +16721,7 @@
   <span class="md-ellipsis">
     
   
-    Taught arts
+    Arts taught by a master
   
 
     
@@ -17127,35 +16749,7 @@
   <span class="md-ellipsis">
     
   
-    Doriki and Cola
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/currency/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Currency
+    Doriki, Cola, Belly
   
 
     
@@ -17211,35 +16805,7 @@
   <span class="md-ellipsis">
     
   
-    The civilian faction
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/prisons/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prisons
+    Civilians and prisons
   
 
     
@@ -17288,90 +16854,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../professions/levels-and-xp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Levels and XP
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/solo-and-crew/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Solo and Crew modes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/screen-perks-and-boosts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Screen, perks and boosts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../professions/workstations/" class="md-nav__link">
         
   
@@ -17379,35 +16861,7 @@
   <span class="md-ellipsis">
     
   
-    Workstations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/gathering/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Gathering
+    Workstations and gathering
   
 
     
@@ -17465,20 +16919,6 @@
   
     
     
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -17558,63 +16998,7 @@
   <span class="md-ellipsis">
     
   
-    Worldgen and dimensions
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/cells/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cell grids
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/footprints/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Features that avoid each other
+    Terrain of your own
   
 
     
@@ -17642,35 +17026,7 @@
   <span class="md-ellipsis">
     
   
-    Blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/protection/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Protected areas
+    Blocks placed for a while
   
 
     
@@ -17698,35 +17054,7 @@
   <span class="md-ellipsis">
     
   
-    Dimension travel
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/overworld-lookup/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Asking the overworld
+    Between dimensions
   
 
     
@@ -17754,35 +17082,7 @@
   <span class="md-ellipsis">
     
   
-    Pocket worlds
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/mending-zones/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Mending zones
+    Pocket worlds and mending
   
 
     
@@ -17810,35 +17110,7 @@
   <span class="md-ellipsis">
     
   
-    Bodies, seats and places
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/getting-out/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Does a body get out?
+    Places and seats
   
 
     
@@ -17866,35 +17138,7 @@
   <span class="md-ellipsis">
     
   
-    Chests
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/jigsaw/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Jigsaw pools
+    Chests and village pools
   
 
     
@@ -18551,74 +17795,13 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#rules-for-any-nuprojectileentity" class="md-nav__link">
+  <a href="#throw-it" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Rules for any NuProjectileEntity
+        Throw it
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Rules for any NuProjectileEntity">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#pass-the-ability-and-scale-the-damage" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Pass the ability, and scale the damage
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#onhitentity-is-the-classs-own-method-not-a-hook" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        onHitEntity is the class's own method, not a hook
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#entity-hits-repeat-every-tick" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Entity hits repeat every tick
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#block-hits-remove-the-projectile-for-you" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Block hits remove the projectile for you
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#an-explosion-needs-the-component-on-the-parent-ability" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        An explosion needs the component on the parent ability
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -18626,27 +17809,10 @@
   <a href="#boomerangprojectile" class="md-nav__link">
     <span class="md-ellipsis">
       
-        BoomerangProjectile
+        Comes back: BoomerangProjectile
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="BoomerangProjectile">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#how-the-trip-works" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        How the trip works
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -18654,7 +17820,7 @@
   <a href="#latchingprojectile" class="md-nav__link">
     <span class="md-ellipsis">
       
-        LatchingProjectile
+        Sticks and hits again: LatchingProjectile
       
     </span>
   </a>
@@ -18665,7 +17831,79 @@
   <a href="#transmutationprojectile" class="md-nav__link">
     <span class="md-ellipsis">
       
-        TransmutationProjectile
+        Changes a body: TransmutationProjectile
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The rules of any projectile
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The rules of any projectile">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pass-the-ability-and-scale-the-damage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Damage
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#onhitentity-is-the-classs-own-method-not-a-hook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Something more on a hit
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#block-hits-remove-the-projectile-for-you" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        On a block
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#an-explosion-needs-the-component-on-the-parent-ability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        An explosion
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -18756,239 +17994,239 @@
 
 
 <h1 id="projectiles">Projectiles<a class="headerlink" href="#projectiles" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">Code for 1.20.1</p>
-<p>This page has not been rewritten yet: its code is for Minecraft 1.20.1. On 1.21.1 a few names differ: <a href="../../../moving-to-1.21.1/#addon-developers">Moving to 1.21.1</a>.</p>
-</div>
-<p>Both library projectiles extend the base mod's <code>NuProjectileEntity</code>. Its rules apply to them, and to any projectile of your own.</p>
-<h2 id="rules-for-any-nuprojectileentity">Rules for any <code>NuProjectileEntity</code><a class="headerlink" href="#rules-for-any-nuprojectileentity" title="Permanent link">&para;</a></h2>
-<h3 id="pass-the-ability-and-scale-the-damage">Pass the ability, and scale the damage<a class="headerlink" href="#pass-the-ability-and-scale-the-damage" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="nf">MyProjectile</span><span class="p">(</span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">IAbility</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">    </span><span class="kd">super</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">MY_PROJECTILE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">);</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">setDamage</span><span class="p">(</span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">DAMAGE</span><span class="p">));</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">setMaxLife</span><span class="p">(</span><span class="mi">40</span><span class="p">);</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="p">}</span>
-</code></pre></div>
-<p>Passing the ability makes the damage source carry the <code>AbilityCore</code>, with its Haki nature, element and source types. Without it, Logias can ignore the projectile and Haki interactions do not work. It also turns on the <code>x0.4</code> factor, which is why <code>setDamage</code> takes a scaled value. See <a href="../../core-concepts/damage/">Damage</a>.</p>
-<p>Quote the damage in the tooltip with <code>AkumaAbilityHelper.getProjectileTooltipsScaled()</code>.</p>
-<h3 id="onhitentity-is-the-classs-own-method-not-a-hook"><code>onHitEntity</code> is the class's own method, not a hook<a class="headerlink" href="#onhitentity-is-the-classs-own-method-not-a-hook" title="Permanent link">&para;</a></h3>
-<p><code>NuProjectileEntity</code> declares <code>onHitEntity(EntityHitResult)</code> <strong>and</strong> a nested interface <code>IOnHitEntityEvent</code> with the same method. Writing <code>implements IOnHitEntityEvent</code> plus an <code>onHitEntity</code> method <strong>overrides the class method</strong>; it does not register a listener.</p>
-<p>What <code>super.onHitEntity</code> does, and what an override without <code>super</code> silently throws away:</p>
+<details class="akl-imports-many"><summary>Imports and versions (4 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.entities.projectiles.BoomerangProjectile;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.projectiles.LatchingProjectile;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.renderers.LatchingProjectileRenderer;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.projectiles.TransmutationProjectile;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+
 <table>
 <thead>
 <tr>
-<th>Step</th>
-<th>Lost without <code>super</code></th>
+<th>You want</th>
+<th>Use</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>the protected-area check</td>
-<td>the projectile hurts inside protected areas</td>
+<td>it flies out, turns, and comes back</td>
+<td><a href="#boomerangprojectile"><code>BoomerangProjectile</code></a></td>
 </tr>
 <tr>
-<td><strong>the damage</strong> from <code>setDamage</code></td>
-<td><code>setDamage</code> becomes dead code</td>
+<td>it stops on the first body and hits it several times</td>
+<td><a href="#latchingprojectile"><code>LatchingProjectile</code></a></td>
 </tr>
 <tr>
-<td>the knockback from <code>setKnockback</code></td>
-<td>no knockback</td>
+<td>it puts an effect on a body, longer on a weaker one</td>
+<td><a href="#transmutationprojectile"><code>TransmutationProjectile</code></a></td>
 </tr>
 <tr>
-<td>the removal on the target</td>
-<td>a non pass-through projectile flies on through it</td>
+<td>anything else</td>
+<td><code>NuProjectileEntity</code>, of Mine Mine no Mi, with <a href="#rules">the rules below</a></td>
 </tr>
 </tbody>
 </table>
-<div class="admonition danger">
-<p class="admonition-title">Call <code>super</code>, or deal the damage yourself: never neither</p>
-<p>An override that adds an effect and forgets <code>super</code> lands the effect and never the damage, while the tooltip still advertises it.</p>
-</div>
-<div class="admonition warning">
-<p class="admonition-title">Do not also register yourself as a listener</p>
-<p>If an <code>onHitEntity</code> override calls <code>super</code>, do not add the same method with <code>addEntityHitEvent</code>: <code>super</code> dispatches the listeners, which call your method, which calls <code>super</code>, forever.</p>
-</div>
-<div class="admonition warning">
-<p class="admonition-title">An entity hit can fire your block impact</p>
-<p><code>super.onHitEntity</code> also calls your <code>onHitBlock</code> at the target's position. A projectile overriding both gets its block impact triggered by an entity hit; guard it with a flag.</p>
-</div>
-<h3 id="entity-hits-repeat-every-tick">Entity hits repeat every tick<a class="headerlink" href="#entity-hits-repeat-every-tick" title="Permanent link">&para;</a></h3>
-<p>Each tick, the projectile sweeps its path and calls <code>onHitEntity</code> for <strong>every</strong> entity it finds, keeping no record of what it already hit. The only thing that normally stops a second hit is the removal at the end of <code>super.onHitEntity</code>, and that is skipped when:</p>
-<ul>
-<li>the projectile passes through entities;</li>
-<li>the shot is point-blank (its first two ticks);</li>
-<li>the override does not call <code>super</code>.</li>
-</ul>
-<div class="admonition danger">
-<p class="admonition-title">A pass-through projectile hits once per target per tick</p>
-<p>If the impact must happen once, track the targets yourself in a <code>Set&lt;UUID&gt;</code>, as <code>BoomerangProjectile</code> does.</p>
-</div>
-<h3 id="block-hits-remove-the-projectile-for-you">Block hits remove the projectile for you<a class="headerlink" href="#block-hits-remove-the-projectile-for-you" title="Permanent link">&para;</a></h3>
-<p>After your <code>onHitBlock</code>, <code>onHit</code> removes a projectile that does not pass through blocks. You do not need <code>discard()</code> for a block impact, and an early <code>return</code> from <code>onHitBlock</code> does <strong>not</strong> keep the projectile alive: override <code>onHit</code> for that, as <code>BoomerangProjectile</code> does.</p>
-<h3 id="an-explosion-needs-the-component-on-the-parent-ability">An explosion needs the component on the parent ability<a class="headerlink" href="#an-explosion-needs-the-component-on-the-parent-ability" title="Permanent link">&para;</a></h3>
-<p>A projectile calling <code>ExplosionComponent.createExplosion(ability, ...)</code> depends on <strong>the ability</strong> having registered an <code>ExplosionComponent</code>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">private</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">ExplosionComponent</span><span class="w"> </span><span class="n">explosionComponent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ExplosionComponent</span><span class="p">(</span><span class="k">this</span><span class="p">);</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="c1">// in the ability's constructor</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="k">this</span><span class="p">.</span><span class="na">addComponents</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">projectileComponent</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">explosionComponent</span><span class="p">);</span>
+<p>Each one is registered like <a href="../">any entity</a>.</p>
+<h2 id="throw-it">Throw it<a class="headerlink" href="#throw-it" title="Permanent link">&para;</a></h2>
+<div class="akl-both">
+<div class="highlight"><span class="filename">BoneThrowAbility.java</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">BoneThrowAbility</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Ability</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">ProjectileComponent</span><span class="w"> </span><span class="n">projectiles</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ProjectileComponent</span><span class="p">(</span><span class="k">this</span><span class="p">,</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">            </span><span class="n">user</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">BoneProjectile</span><span class="p">(</span><span class="n">user</span><span class="p">.</span><span class="na">level</span><span class="p">(),</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">));</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">BoneThrowAbility</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">BoneThrowAbility</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">addComponents</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">projectiles</span><span class="p">);</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">addUseEvent</span><span class="p">((</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">            </span><span class="k">this</span><span class="p">.</span><span class="na">projectiles</span><span class="p">.</span><span class="na">shoot</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="mf">1.6F</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0F</span><span class="p">);</span><span class="w">    </span><span class="c1">// its speed, then its spread</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">            </span><span class="kd">super</span><span class="p">.</span><span class="na">cooldownComponent</span><span class="p">.</span><span class="na">startCooldown</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="mf">100.0F</span><span class="p">);</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">        </span><span class="p">});</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="p">}</span>
 </code></pre></div>
-<div class="admonition danger">
-<p class="admonition-title">Forget it and nothing explodes</p>
-<p>The helper throws, prints the stack trace to the console, and returns. The projectile flies and expires normally, and nothing reaches the log files. Treat a silent no-op from a base mod component helper as a missing <code>addComponents</code> until proven otherwise.</p>
 </div>
-<h2 id="boomerangprojectile"><code>BoomerangProjectile</code><a class="headerlink" href="#boomerangprojectile" title="Permanent link">&para;</a></h2>
-<p>A projectile that flies out, turns around and comes back to whoever threw it, <strong>hitting on both legs</strong> of the trip. It reuses the steering of the base mod's chakram, but extends <code>NuProjectileEntity</code>, so its damage goes through the ability pipeline like any Devil Fruit technique.</p>
-<div class="highlight"><span class="filename">MyBoneProjectile.java</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">MyBoneProjectile</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">BoomerangProjectile</span><span class="w"> </span><span class="p">{</span>
+<p><code>ProjectileComponent</code> shoots it from the user, where they look.</p>
+<h2 id="boomerangprojectile">Comes back: BoomerangProjectile<a class="headerlink" href="#boomerangprojectile" title="Permanent link">&para;</a></h2>
+<div class="akl-both">
+<div class="highlight"><span class="filename">BoneProjectile.java</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">BoneProjectile</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">BoomerangProjectile</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="cm">/** The game makes the entity with this one. */</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">BoneProjectile</span><span class="p">(</span><span class="n">EntityType</span><span class="o">&lt;?</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">BoneProjectile</span><span class="o">&gt;</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">    </span><span class="cm">/** Your ability throws it with this one. */</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">BoneProjectile</span><span class="p">(</span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">IAbility</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">BONE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">);</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">        </span><span class="c1">// on the way out, and back</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">setDamage</span><span class="p">(</span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="mf">6.0F</span><span class="p">));</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">setOutboundTicks</span><span class="p">(</span><span class="mi">15</span><span class="p">);</span><span class="w">                                </span><span class="c1">// then it turns</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<ul>
+<li>It flies straight, goes through bodies, and hits each of them once on the way out and once on the way back.</li>
+<li>It turns after <code>setOutboundTicks</code> ticks (20 if you say nothing), or on the first block. On the way back, a block ends it.</li>
+<li>The thrower catches it 2 blocks away. If they die or leave, it disappears.</li>
+<li><code>turnBack()</code> turns it now. <code>isReturning()</code> tells which way it goes.</li>
+</ul>
+<h2 id="latchingprojectile">Sticks and hits again: LatchingProjectile<a class="headerlink" href="#latchingprojectile" title="Permanent link">&para;</a></h2>
+<p>A saw, a drill: it stops on the first body and hits it several times.</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">BladeProjectile.java</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">BladeProjectile</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">LatchingProjectile</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">DAMAGE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">6.0F</span><span class="p">;</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">MyBoneProjectile</span><span class="p">(</span><span class="n">EntityType</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">MyBoneProjectile</span><span class="p">(</span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">IAbility</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">BONE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">);</span>
-<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">setDamage</span><span class="p">(</span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">DAMAGE</span><span class="p">));</span>
-<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">setOutboundTicks</span><span class="p">(</span><span class="mi">15</span><span class="p">);</span>
-<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="p">}</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">BladeProjectile</span><span class="p">(</span><span class="n">EntityType</span><span class="o">&lt;?</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">BladeProjectile</span><span class="o">&gt;</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">BladeProjectile</span><span class="p">(</span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">IAbility</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">BLADE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">);</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">setDamage</span><span class="p">(</span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="mf">3.0F</span><span class="p">));</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">setLatchHits</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">11</span><span class="p">);</span><span class="w">    </span><span class="c1">// three blows, 11 ticks apart</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">    </span><span class="cm">/** After each blow: a mark and a sound if you leave it out. */</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">onLatchedHit</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">index</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="w">        </span><span class="n">target</span><span class="p">.</span><span class="na">playSound</span><span class="p">(</span><span class="n">SoundEvents</span><span class="p">.</span><span class="na">SHEEP_SHEAR</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.2F</span><span class="p">);</span>
+<a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="p">}</span>
 </code></pre></div>
-<p>Fire it like any projectile, through the ability's <code>ProjectileComponent</code>.</p>
-<h3 id="how-the-trip-works">How the trip works<a class="headerlink" href="#how-the-trip-works" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>Phase</th>
-<th>Behaviour</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>out</td>
-<td>flies flat (no gravity) and passes through entities</td>
-</tr>
-<tr>
-<td>turn</td>
-<td>after <code>setOutboundTicks</code> ticks (default <code>20</code>), or when it hits a block on the way out</td>
-</tr>
-<tr>
-<td>back</td>
-<td>steers towards the thrower's eyes, slowing slightly each tick</td>
-</tr>
-<tr>
-<td>end</td>
-<td>caught within 2 blocks of the thrower, or dropped if it hits a block on the way back</td>
-</tr>
-</tbody>
-</table>
-<ul>
-<li><strong>Each target is hit once per leg</strong>: the record of hit targets is cleared at the turn.</li>
-<li><strong>The lifetime follows the outbound time</strong>: four times it, so a long throw cannot expire on the way home. <code>setOutboundTicks</code> keeps both in step.</li>
-<li><strong>A thrower who died, logged out or became a spectator</strong> makes the boomerang disappear rather than circle forever.</li>
-<li><code>turnBack()</code> turns it around early; calling it twice does nothing. <code>isReturning()</code> tells which leg it is on.</li>
-</ul>
-<div class="admonition warning">
-<p class="admonition-title">Call <code>super</code> in your own <code>onHitEntity</code></p>
-<p>The class overrides <code>onHitEntity</code> to allow one hit per target per leg, and <code>super</code> there is what deals the damage. An override of your own must call <code>super.onHitEntity(result)</code> too.</p>
 </div>
-<h2 id="latchingprojectile"><code>LatchingProjectile</code><a class="headerlink" href="#latchingprojectile" title="Permanent link">&para;</a></h2>
-<p><em>Since 2.11.0.</em> A projectile that <strong>latches</strong> onto the first living body it meets and hits it several times: a blade
-that keeps cutting, a drill that keeps boring. Each hit goes through <code>NuProjectileEntity#onHitEntity</code>, so the whole
-ability pipeline applies (the ×0.4 factor, Haki, source types, hit events).</p>
-<div class="highlight"><span class="filename">MyBladeProjectile.java</span><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">MyBladeProjectile</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">LatchingProjectile</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
-<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">DAMAGE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">3.0F</span><span class="p">;</span>
-<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>
-<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">MyBladeProjectile</span><span class="p">(</span><span class="n">EntityType</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
-<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>
-<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">MyBladeProjectile</span><span class="p">(</span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">IAbility</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">BLADE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">);</span>
-<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">setDamage</span><span class="p">(</span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">DAMAGE</span><span class="p">));</span>
-<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">setLatchHits</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">);</span><span class="w">   </span><span class="c1">// three hits, the contact one included, 10 ticks apart</span>
-<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="p">}</span>
-</code></pre></div>
-<p>Wrap its renderer so it stops being drawn once it has latched:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">event</span><span class="p">.</span><span class="na">registerEntityRenderer</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">BLADE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">LatchingProjectileRenderer</span><span class="p">.</span><span class="na">hidingWhenLatched</span><span class="p">(</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">        </span><span class="k">new</span><span class="w"> </span><span class="n">NuProjectileRenderer</span><span class="p">.</span><span class="na">Factory</span><span class="p">().</span><span class="na">setModel</span><span class="p">(...).</span><span class="na">setColor</span><span class="p">(...)));</span>
-</code></pre></div>
-<table>
-<thead>
-<tr>
-<th>Member</th>
-<th>Does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>setLatchHits(hits, interval)</code></td>
-<td>how many hits in all, and the ticks between two; the interval is raised to <code>MIN_INTERVAL</code> (10)</td>
-</tr>
-<tr>
-<td><code>isLatched()</code></td>
-<td>whether it has met its body; synced, the renderer reads it</td>
-</tr>
-<tr>
-<td><code>getLatchedTarget()</code></td>
-<td>the body it latched onto, server side</td>
-</tr>
-<tr>
-<td><code>onLatchedHit(target, index)</code></td>
-<td>what each hit shows, right after its damage; a sweep mark and sound by default, override for a drill or a burn</td>
-</tr>
-</tbody>
-</table>
 <ul>
-<li><strong>Before contact</strong> it flies like any pass-through projectile. <strong>While latched</strong> it rides its target, so a step back
-  does not leave it behind, and ignores every other body it overlaps.</li>
-<li><strong>The interval is never under 10 ticks.</strong> Vanilla drops a blow landing while the target's <code>invulnerableTime</code> is above
-  10, so a shorter interval would silently lose hits. No i-frame is ever cleared.</li>
-<li><strong>It is not drawn once latched.</strong> A model frozen on the target reads as something stuck in it, not as repeated cuts:
-  each hit shows itself through <code>onLatchedHit</code> instead.</li>
+<li><code>setLatchHits(blows, ticks)</code>: the first contact counts as a blow. Never less than 10 ticks between two: sooner, the game ignores the blow.</li>
+<li>Once it has stopped on a body, it follows it and hits nobody else.</li>
+<li><code>isLatched()</code> and <code>getLatchedTarget()</code> tell where it is.</li>
 </ul>
-<h2 id="transmutationprojectile"><code>TransmutationProjectile</code><a class="headerlink" href="#transmutationprojectile" title="Permanent link">&para;</a></h2>
-<p>A projectile applying a transmutation effect, whose duration grows with the <strong>Doriki gap</strong> between the thrower and the target.</p>
-<div class="highlight"><span class="filename">MyTransmutationProjectile.java</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">MyTransmutationProjectile</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">TransmutationProjectile</span><span class="w"> </span><span class="p">{</span>
+<p>Hide it while it is on the body, or it looks planted there:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label><label for="__tabbed_1_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">your listener of RegisterRenderers, on the client</span><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">event</span><span class="p">.</span><span class="na">registerEntityRenderer</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">BLADE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">        </span><span class="n">LatchingProjectileRenderer</span><span class="p">.</span><span class="na">hidingWhenLatched</span><span class="p">(</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">                </span><span class="k">new</span><span class="w"> </span><span class="n">NuProjectileRenderer</span><span class="p">.</span><span class="na">Factory</span><span class="o">&lt;</span><span class="n">BladeProjectile</span><span class="o">&gt;</span><span class="p">()</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">                        </span><span class="p">.</span><span class="na">setModel</span><span class="p">(</span><span class="n">context</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">                                </span><span class="k">new</span><span class="w"> </span><span class="n">BoneModel</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">context</span><span class="p">.</span><span class="na">bakeLayer</span><span class="p">(</span><span class="n">BoneModel</span><span class="p">.</span><span class="na">LAYER</span><span class="p">)))</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">                        </span><span class="p">.</span><span class="na">setTexture</span><span class="p">(</span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">fromNamespaceAndPath</span><span class="p">(</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">                                </span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"textures/entity/blade.png"</span><span class="p">))));</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">your listener of RegisterRenderers, on the client</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">event</span><span class="p">.</span><span class="na">registerEntityRenderer</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">BLADE</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">        </span><span class="n">LatchingProjectileRenderer</span><span class="p">.</span><span class="na">hidingWhenLatched</span><span class="p">(</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">                </span><span class="k">new</span><span class="w"> </span><span class="n">NuProjectileRenderer</span><span class="p">.</span><span class="na">Factory</span><span class="o">&lt;</span><span class="n">BladeProjectile</span><span class="o">&gt;</span><span class="p">()</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">                        </span><span class="p">.</span><span class="na">setModel</span><span class="p">(</span><span class="n">context</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">                                </span><span class="k">new</span><span class="w"> </span><span class="n">BoneModel</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">context</span><span class="p">.</span><span class="na">bakeLayer</span><span class="p">(</span><span class="n">BoneModel</span><span class="p">.</span><span class="na">LAYER</span><span class="p">)))</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">                        </span><span class="p">.</span><span class="na">setTexture</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="p">(</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">                                </span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"textures/entity/blade.png"</span><span class="p">))));</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<h2 id="transmutationprojectile">Changes a body: TransmutationProjectile<a class="headerlink" href="#transmutationprojectile" title="Permanent link">&para;</a></h2>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">1.21.1</label><label for="__tabbed_2_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">TransmutingShot.java</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">TransmutingShot</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">TransmutationProjectile</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">MyTransmutationProjectile</span><span class="p">(</span><span class="n">EntityType</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">TransmutingShot</span><span class="p">(</span><span class="n">EntityType</span><span class="o">&lt;?</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">TransmutingShot</span><span class="o">&gt;</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
 <a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>
-<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">MyTransmutationProjectile</span><span class="p">(</span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">Ability</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">TRANSMUTATION</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">);</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">TransmutingShot</span><span class="p">(</span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">Ability</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">TRANSMUTING_SHOT</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">);</span>
 <a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>
 <a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="w">    </span><span class="nd">@Override</span>
-<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="n">MobEffect</span><span class="w"> </span><span class="nf">getTransmutationEffect</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">MyEffects</span><span class="p">.</span><span class="na">TRANSMUTED</span><span class="p">.</span><span class="na">get</span><span class="p">();</span>
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="n">Holder</span><span class="o">&lt;</span><span class="n">MobEffect</span><span class="o">&gt;</span><span class="w"> </span><span class="nf">getTransmutationEffect</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">MobEffects</span><span class="p">.</span><span class="na">MOVEMENT_SLOWDOWN</span><span class="p">;</span><span class="w">    </span><span class="c1">// yours, here</span>
 <a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a><span class="p">}</span>
 </code></pre></div>
-<p>The firing constructor sets a lifetime of <code>32</code> ticks and <code>15</code> real HP of damage, already scaled. On an entity hit, after <code>super</code> has dealt the damage, the effect is applied for:</p>
-<table>
-<thead>
-<tr>
-<th>Doriki of the thrower minus the target</th>
-<th>Duration</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>zero or less</td>
-<td><code>150</code> ticks (7.5 seconds)</td>
-</tr>
-<tr>
-<td>between 0 and 10,000</td>
-<td>linear between the two</td>
-</tr>
-<tr>
-<td>10,000 or more</td>
-<td><code>1200</code> ticks (1 minute)</td>
-</tr>
-</tbody>
-</table>
-<p>Override <code>calculateEffectDuration(target)</code> for a different formula. Fire it from a <a href="../../ability-base-classes/items-and-blocks/#transmutationability"><code>TransmutationAbility</code></a>.</p>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">TransmutingShot.java</span><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">TransmutingShot</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">TransmutationProjectile</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">TransmutingShot</span><span class="p">(</span><span class="n">EntityType</span><span class="o">&lt;?</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">TransmutingShot</span><span class="o">&gt;</span><span class="w"> </span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">type</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">TransmutingShot</span><span class="p">(</span><span class="n">Level</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">Ability</span><span class="w"> </span><span class="n">ability</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">TRANSMUTING_SHOT</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">thrower</span><span class="p">,</span><span class="w"> </span><span class="n">ability</span><span class="p">);</span>
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a>
+<a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-6-12" name="__codelineno-6-12" href="#__codelineno-6-12"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="n">MobEffect</span><span class="w"> </span><span class="nf">getTransmutationEffect</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-13" name="__codelineno-6-13" href="#__codelineno-6-13"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">MobEffects</span><span class="p">.</span><span class="na">MOVEMENT_SLOWDOWN</span><span class="p">;</span><span class="w">    </span><span class="c1">// yours, here</span>
+<a id="__codelineno-6-14" name="__codelineno-6-14" href="#__codelineno-6-14"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-6-15" name="__codelineno-6-15" href="#__codelineno-6-15"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p>15 damage, a flight of 32 ticks, then the effect. It lasts 7.5 seconds on a body as strong as the thrower or stronger, up to 1 minute when the thrower has 10,000 Doriki more. For your own rule, override <code>calculateEffectDuration(target)</code>. The ability that goes with it is <a href="../../ability-base-classes/items-and-blocks/#transmutationability"><code>TransmutationAbility</code></a>.</p>
+<h2 id="rules">The rules of any projectile<a class="headerlink" href="#rules" title="Permanent link">&para;</a></h2>
+<p>They hold for a class of yours that extends <code>NuProjectileEntity</code>, and for the three above.</p>
+<h3 id="pass-the-ability-and-scale-the-damage">Damage<a class="headerlink" href="#pass-the-ability-and-scale-the-damage" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Give the ability to the constructor. Without it the blow has no Haki and no element, and a Logia may ignore it.</li>
+<li><code>setDamage(AkumaAbilityHelper.scaledDamage(6.0F))</code> for 6 health points: <a href="../../core-concepts/damage/">Damage</a>.</li>
+<li>In the tooltip, show it with <code>AkumaAbilityHelper.getProjectileTooltipsScaled()</code>.</li>
+</ul>
+<h3 id="onhitentity-is-the-classs-own-method-not-a-hook">Something more on a hit<a class="headerlink" href="#onhitentity-is-the-classs-own-method-not-a-hook" title="Permanent link">&para;</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:2"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><input id="__tabbed_3_2" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">1.21.1</label><label for="__tabbed_3_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">in your projectile</span><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="kd">private</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="n">done</span><span class="p">;</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="cm">/** On a body. */</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="nd">@Override</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">onHitEntity</span><span class="p">(</span><span class="n">EntityHitResult</span><span class="w"> </span><span class="n">hit</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="w">    </span><span class="kd">super</span><span class="p">.</span><span class="na">onHitEntity</span><span class="p">(</span><span class="n">hit</span><span class="p">);</span><span class="w">    </span><span class="c1">// the damage, the push, the end of the projectile</span>
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="w">    </span><span class="c1">// once, and not where the place is protected</span>
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="k">this</span><span class="p">.</span><span class="na">done</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">canHurtInProtectedArea</span><span class="p">(</span><span class="n">hit</span><span class="p">)</span>
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="w">            </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">hit</span><span class="p">.</span><span class="na">getEntity</span><span class="p">()</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">done</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+<a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a><span class="w">        </span><span class="n">target</span><span class="p">.</span><span class="na">igniteForSeconds</span><span class="p">(</span><span class="mf">3.0F</span><span class="p">);</span>
+<a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">in your projectile</span><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kd">private</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="n">done</span><span class="p">;</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="cm">/** On a body. */</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="nd">@Override</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">onHitEntity</span><span class="p">(</span><span class="n">EntityHitResult</span><span class="w"> </span><span class="n">hit</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">    </span><span class="kd">super</span><span class="p">.</span><span class="na">onHitEntity</span><span class="p">(</span><span class="n">hit</span><span class="p">);</span><span class="w">    </span><span class="c1">// the damage, the push, the end of the projectile</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="w">    </span><span class="c1">// once, and not where the place is protected</span>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="k">this</span><span class="p">.</span><span class="na">done</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">canHurtInProtectedArea</span><span class="p">(</span><span class="n">hit</span><span class="p">)</span>
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="w">            </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">hit</span><span class="p">.</span><span class="na">getEntity</span><span class="p">()</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">done</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="w">        </span><span class="n">target</span><span class="p">.</span><span class="na">setSecondsOnFire</span><span class="p">(</span><span class="mi">3</span><span class="p">);</span>
+<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">Keep the line <code>super.onHitEntity(hit)</code></p>
+<p>It deals the damage, pushes the body, respects the protected areas and ends the projectile. Without it, the projectile shows a damage it never deals.</p>
+</div>
+<ul>
+<li>A projectile that goes through bodies touches the same one <strong>every tick</strong>. Remember whom you have hit.</li>
+<li>A hit on a body also calls your <code>onHitBlock</code>, at the place of the body.</li>
+<li>Do not write <code>addEntityHitEvent(100, this::onHitEntity)</code>: it would call itself for ever.</li>
+</ul>
+<h3 id="block-hits-remove-the-projectile-for-you">On a block<a class="headerlink" href="#block-hits-remove-the-projectile-for-you" title="Permanent link">&para;</a></h3>
+<p>The projectile ends by itself after <code>onHitBlock</code>, unless <code>setPassThroughBlocks()</code> was called. To keep it alive, override <code>onHit</code>.</p>
+<h3 id="an-explosion-needs-the-component-on-the-parent-ability">An explosion<a class="headerlink" href="#an-explosion-needs-the-component-on-the-parent-ability" title="Permanent link">&para;</a></h3>
+<p>The <strong>ability</strong> must have an <code>ExplosionComponent</code> among its components. Without it nothing explodes, and the error is only in the console.</p>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../">Register an entity</a></li>
+<li><a href="../torn-ground/">Torn ground and marks</a>: throw a piece of the ground</li>
+<li><a href="../../ability-base-classes/weapon-techniques/"><code>WeaponTechniques</code></a></li>
+</ul>
+<script type="application/json" id="akl-moved">{"rules-for-any-nuprojectileentity": "#rules", "entity-hits-repeat-every-tick": "#onhitentity-is-the-classs-own-method-not-a-hook", "how-the-trip-works": "#boomerangprojectile"}</script>
 
 
 
@@ -19029,7 +18267,7 @@ ability pipeline applies (the ×0.4 factor, Haki, source types, hit events).</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Entities">
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Register an entity">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -19039,20 +18277,20 @@ ability pipeline applies (the ×0.4 factor, Haki, source types, hit events).</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Entities
+                Register an entity
               </div>
             </div>
           </a>
         
         
           
-          <a href="../tornadoes/" class="md-footer__link md-footer__link--next" aria-label="Next: Tornadoes">
+          <a href="../tornadoes/" class="md-footer__link md-footer__link--next" aria-label="Next: Tornadoes and spheres">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Tornadoes
+                Tornadoes and spheres
               </div>
             </div>
             <div class="md-footer__button md-icon">

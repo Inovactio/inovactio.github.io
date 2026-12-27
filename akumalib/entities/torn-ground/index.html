@@ -6,17 +6,17 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Since 6.0.0. TornGroundEntity is a mass of the world's own blocks torn out of the ground: carried over its owner's head, then thrown; or thrown at once from where it lies. It flies and falls, and…">
+        <meta name="description" content="Tear a rock or a slab out of the ground, carry it and throw it, and lay a mark or a puddle on the ground.">
       
       
       
         <link rel="canonical" href="https://inovactio.github.io/akumalib/entities/torn-ground/">
       
       
-        <link rel="prev" href="../holding-spheres/">
+        <link rel="prev" href="../tornadoes/">
       
       
-        <link rel="next" href="../ground-marks/">
+        <link rel="next" href="../decoys/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Torn ground - Inovactio's Minecraft Mods</title>
+        <title>Torn ground and marks - Inovactio's Minecraft Mods</title>
       
     
     
@@ -75,13 +75,13 @@
     
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
-    <meta property="og:title" content="Torn ground · AkumaLib">
-    <meta property="og:description" content="Since 6.0.0. TornGroundEntity is a mass of the world's own blocks torn out of the ground: carried over its owner's head, then thrown; or thrown at once from where it lies. It flies and falls, and…">
+    <meta property="og:title" content="Torn ground and marks · AkumaLib">
+    <meta property="og:description" content="Tear a rock or a slab out of the ground, carry it and throw it, and lay a mark or a puddle on the ground.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/entities/torn-ground/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Torn ground · AkumaLib">
-    <meta name="twitter:description" content="Since 6.0.0. TornGroundEntity is a mass of the world's own blocks torn out of the ground: carried over its owner's head, then thrown; or thrown at once from where it lies. It flies and falls, and…">
+    <meta name="twitter:title" content="Torn ground and marks · AkumaLib">
+    <meta name="twitter:description" content="Tear a rock or a slab out of the ground, carry it and throw it, and lay a mark or a puddle on the ground.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -104,7 +104,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#torn-ground" class="md-skip">
+        <a href="#torn-ground-and-marks" class="md-skip">
           Skip to content
         </a>
       
@@ -140,7 +140,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Torn ground
+              Torn ground and marks
             
           </span>
         </div>
@@ -15989,28 +15989,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -16073,7 +16051,7 @@
   <span class="md-ellipsis">
     
   
-    Entities
+    Register an entity
   
 
     
@@ -16129,35 +16107,7 @@
   <span class="md-ellipsis">
     
   
-    Tornadoes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../holding-spheres/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Holding spheres
+    Tornadoes and spheres
   
 
     
@@ -16194,7 +16144,7 @@
   <span class="md-ellipsis">
     
   
-    Torn ground
+    Torn ground and marks
   
 
     
@@ -16212,7 +16162,7 @@
   <span class="md-ellipsis">
     
   
-    Torn ground
+    Torn ground and marks
   
 
     
@@ -16241,7 +16191,7 @@
   <a href="#tearing-the-ground" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Tearing the ground
+        Lift a rock and throw it
       
     </span>
   </a>
@@ -16249,43 +16199,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#tearing-a-slope-or-a-shape" class="md-nav__link">
+  <a href="#columns" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Tearing a slope, or a shape
+        A disc, a slope, a slab: TornColumns
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#moved-for-good" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Moved for good
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#carried-then-thrown" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Carried, then thrown
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="A disc, a slope, a slab: TornColumns">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#lifted-then-smashed-on-a-place" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lifted, then smashed on a place
+        A slab dropped on a place
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moved-for-good" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moved for good: MovedGround
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ground-marks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A mark on the ground: GroundMarkEntity
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -16308,34 +16275,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../ground-marks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Ground marks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../decoys/" class="md-nav__link">
         
   
@@ -16343,35 +16282,7 @@
   <span class="md-ellipsis">
     
   
-    Decoys
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ability-base-classes/squads/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Squads
+    Decoys and squads
   
 
     
@@ -16399,63 +16310,7 @@
   <span class="md-ellipsis">
     
   
-    Catchable creatures
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../writing-a-creature/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Writing a catchable creature
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../traps/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Traps
+    Creatures to catch, traps
   
 
     
@@ -16483,35 +16338,7 @@
   <span class="md-ellipsis">
     
   
-    Shared beasts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../dragon-thirteen/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Dragon Number Thirteen
+    Ready-made beasts
   
 
     
@@ -16539,63 +16366,7 @@
   <span class="md-ellipsis">
     
   
-    NPC looks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../npc-armour/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    NPC clothes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../npc-names/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    NPC names
+    NPCs: looks, clothes, names
   
 
     
@@ -16623,91 +16394,7 @@
   <span class="md-ellipsis">
     
   
-    Walking onto blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../hit-and-run/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Strike, leave, come back
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../held-melee/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    No punch in the middle of a technique
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../form-hold/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    How long a form is held
+    NPCs: goals
   
 
     
@@ -16735,7 +16422,7 @@
   <span class="md-ellipsis">
     
   
-    Devil Fruits on NPCs
+    NPCs with a Devil Fruit
   
 
     
@@ -16793,20 +16480,6 @@
   
     
     
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -16892,35 +16565,7 @@
   <span class="md-ellipsis">
     
   
-    Races
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/race-size/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Race size and slider
+    Register a race
   
 
     
@@ -17032,7 +16677,7 @@
   <span class="md-ellipsis">
     
   
-    Taught arts
+    Arts taught by a master
   
 
     
@@ -17060,35 +16705,7 @@
   <span class="md-ellipsis">
     
   
-    Doriki and Cola
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/currency/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Currency
+    Doriki, Cola, Belly
   
 
     
@@ -17144,35 +16761,7 @@
   <span class="md-ellipsis">
     
   
-    The civilian faction
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/prisons/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prisons
+    Civilians and prisons
   
 
     
@@ -17221,90 +16810,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../professions/levels-and-xp/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Levels and XP
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/solo-and-crew/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Solo and Crew modes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/screen-perks-and-boosts/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Screen, perks and boosts
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../professions/workstations/" class="md-nav__link">
         
   
@@ -17312,35 +16817,7 @@
   <span class="md-ellipsis">
     
   
-    Workstations
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../professions/gathering/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Gathering
+    Workstations and gathering
   
 
     
@@ -17398,20 +16875,6 @@
   
     
     
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
       
         
       
@@ -17491,63 +16954,7 @@
   <span class="md-ellipsis">
     
   
-    Worldgen and dimensions
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/cells/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cell grids
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/footprints/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Features that avoid each other
+    Terrain of your own
   
 
     
@@ -17575,35 +16982,7 @@
   <span class="md-ellipsis">
     
   
-    Blocks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/protection/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Protected areas
+    Blocks placed for a while
   
 
     
@@ -17631,35 +17010,7 @@
   <span class="md-ellipsis">
     
   
-    Dimension travel
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/overworld-lookup/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Asking the overworld
+    Between dimensions
   
 
     
@@ -17687,35 +17038,7 @@
   <span class="md-ellipsis">
     
   
-    Pocket worlds
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/mending-zones/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Mending zones
+    Pocket worlds and mending
   
 
     
@@ -17743,35 +17066,7 @@
   <span class="md-ellipsis">
     
   
-    Bodies, seats and places
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/getting-out/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Does a body get out?
+    Places and seats
   
 
     
@@ -17799,35 +17094,7 @@
   <span class="md-ellipsis">
     
   
-    Chests
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/jigsaw/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Jigsaw pools
+    Chests and village pools
   
 
     
@@ -18487,7 +17754,7 @@
   <a href="#tearing-the-ground" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Tearing the ground
+        Lift a rock and throw it
       
     </span>
   </a>
@@ -18495,43 +17762,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#tearing-a-slope-or-a-shape" class="md-nav__link">
+  <a href="#columns" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Tearing a slope, or a shape
+        A disc, a slope, a slab: TornColumns
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#moved-for-good" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Moved for good
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#carried-then-thrown" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Carried, then thrown
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="A disc, a slope, a slab: TornColumns">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#lifted-then-smashed-on-a-place" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lifted, then smashed on a place
+        A slab dropped on a place
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moved-for-good" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moved for good: MovedGround
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ground-marks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A mark on the ground: GroundMarkEntity
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -18621,178 +17905,303 @@
 
 
 
-<h1 id="torn-ground">Torn ground<a class="headerlink" href="#torn-ground" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">Code for 1.20.1</p>
-<p>This page has not been rewritten yet: its code is for Minecraft 1.20.1. On 1.21.1 a few names differ: <a href="../../../moving-to-1.21.1/#addon-developers">Moving to 1.21.1</a>.</p>
-</div>
-<p><em>Since 6.0.0.</em> <code>TornGroundEntity</code> is a mass of the world's own blocks torn out of the ground: carried over its owner's head, then thrown; or thrown at once from where it lies. It flies and falls, and bursts on the first block or body it meets, hurting its owner's enemies round it. Missing's Mountain Throw, Rock Volley and Move! and Race's Boulder Throw are all this one entity.</p>
-<p>Unlike the other entities of this section, the library <strong>registers it and draws it</strong> (<code>akumalib:torn_ground</code>, <code>TornGroundRenderer</code>: each block by the game's own block renderer, without the sides and the blocks another full block of the mass hides, so a mass of thousands of blocks costs its shell). Nothing to register in your addon.</p>
-<h2 id="tearing-the-ground">Tearing the ground<a class="headerlink" href="#tearing-the-ground" title="Permanent link">&para;</a></h2>
-<p><code>TornGroundEntity.tear</code> cuts the blocks into a <a href="../../utilities/blocks/"><code>TemporaryBlocks</code></a> group and returns them as the pieces of a mass. The blocks are not lost: they come back when the group is removed, so the hole closes.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">TemporaryBlocks</span><span class="p">.</span><span class="na">Group</span><span class="w"> </span><span class="n">hole</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TemporaryBlocks</span><span class="p">.</span><span class="na">open</span><span class="p">(</span><span class="n">entity</span><span class="p">);</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="c1">// 2 x half + 1 wide, high deep, from the block under `top` down</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">List</span><span class="o">&lt;</span><span class="n">TornGroundEntity</span><span class="p">.</span><span class="na">Piece</span><span class="o">&gt;</span><span class="w"> </span><span class="n">pieces</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TornGroundEntity</span><span class="p">.</span><span class="na">tear</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">hole</span><span class="p">,</span><span class="w"> </span><span class="n">top</span><span class="p">,</span><span class="w"> </span><span class="n">half</span><span class="p">,</span><span class="w"> </span><span class="n">high</span><span class="p">,</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="p">(</span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">state</span><span class="p">.</span><span class="na">getDestroySpeed</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mf">10.0F</span><span class="p">);</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">pieces</span><span class="p">.</span><span class="na">size</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">LEAST</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="n">hole</span><span class="p">.</span><span class="na">remove</span><span class="p">();</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="c1">// tell him why</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">    </span><span class="k">return</span><span class="p">;</span>
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="p">}</span>
-</code></pre></div>
-<ul>
-<li>A block is taken when it is neither air nor fluid, your predicate accepts it, and the zones' rule (<code>CORE_FOLIAGE_ORE</code>) lets him cut it there.</li>
-<li>A piece sits from the mass's middle bottom: <code>x</code> and <code>z</code> from <code>-half</code> to <code>half</code>, <code>y</code> from 0 (the deepest layer) to <code>high - 1</code>.</li>
-</ul>
-<h2 id="tearing-a-slope-or-a-shape">Tearing a slope, or a shape<a class="headerlink" href="#tearing-a-slope-or-a-shape" title="Permanent link">&para;</a></h2>
-<p><em>Since 7.4.0, on 1.21.1 only.</em> <code>tear</code> cuts a flat square, all in one tick: right for a rock of a few dozen blocks. <code>TornColumns</code> tears column by column, <strong>each from its own surface</strong>, in any shape, with what grows on it, and spreads the work:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// the places each layer takes, from the surface down, counted from the middle column</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">List</span><span class="o">&lt;</span><span class="n">List</span><span class="o">&lt;</span><span class="n">TornColumns</span><span class="p">.</span><span class="na">Column</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">layers</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">...;</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">TornColumns</span><span class="w"> </span><span class="n">ground</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TornColumns</span><span class="p">.</span><span class="na">read</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">home</span><span class="p">,</span><span class="w"> </span><span class="n">layers</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">isGround</span><span class="p">(</span><span class="n">state</span><span class="p">));</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ground</span><span class="p">.</span><span class="na">size</span><span class="p">()</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">LEAST</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="c1">// nothing was taken: tell him why</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="k">return</span><span class="p">;</span>
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="p">}</span>
-<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="c1">// each tick, until it says true: 400 blocks at most, the surface last</span>
-<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ground</span><span class="p">.</span><span class="na">cut</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="mi">400</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">    </span><span class="n">TornGroundEntity</span><span class="w"> </span><span class="n">mass</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">TornGroundEntity</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ground</span><span class="p">.</span><span class="na">pieces</span><span class="p">(),</span><span class="w"> </span><span class="n">half</span><span class="p">,</span><span class="w"> </span><span class="n">ground</span><span class="p">.</span><span class="na">high</span><span class="p">(),</span><span class="w"> </span><span class="n">ground</span><span class="p">.</span><span class="na">bottom</span><span class="p">());</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="p">}</span>
-<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="c1">// at the end, a layer a call from the deepest, until it says true</span>
-<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="n">ground</span><span class="p">.</span><span class="na">close</span><span class="p">();</span>
-</code></pre></div>
-<ul>
-<li><strong>What stands on the ground stays</strong>: a column is left whole under a tree, a wall, a chest or water, and where its surface is more than <code>step</code> blocks over or under the middle's.</li>
-<li><strong>What grows on it goes with it</strong>: flowers, tall grass, snow layers, up to 4 blocks high. They are pieces of the mass too; <code>size()</code> does not count them.</li>
-<li><strong>Never the same ground twice</strong>: a hole that will close and what stands on a temporary block are left out, so a second tear beside the first takes only untouched ground.</li>
-<li><strong>The deepest layer goes first and the surface last, whole in one call</strong> whatever its size: until then nothing is seen from above, and who stands there still does.</li>
-<li><strong>Shown before it tears</strong>: <code>surface()</code> gives the surface blocks it will take, to crack them or raise dust there.</li>
-<li><strong>It comes back by itself</strong> when its owner dies or leaves, as a chunk unloads and as the server stops, as every group does; <code>isUndone()</code> then says so. At any other end of your technique call <code>closeAll()</code>.</li>
-</ul>
-<h2 id="moved-for-good">Moved for good<a class="headerlink" href="#moved-for-good" title="Permanent link">&para;</a></h2>
-<p><em>Since 7.4.0, on 1.21.1 only.</em> Ground torn by <code>TornColumns</code> always comes back to its place. <code>MovedGround</code> brings it down <strong>somewhere else, for good</strong>: swallowed then spat out in a ring, thrown on a heap. No block is lost and none is doubled.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">MovedGround</span><span class="p">.</span><span class="na">allowed</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">home</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="n">ground</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TornColumns</span><span class="p">.</span><span class="na">read</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">home</span><span class="p">,</span><span class="w"> </span><span class="n">layers</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">MovedGround</span><span class="p">.</span><span class="na">isLoose</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">));</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="n">ground</span><span class="p">.</span><span class="na">cut</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="mi">200</span><span class="p">);</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="p">}</span><span class="w">   </span><span class="c1">// else: the same technique, with debris that is only drawn</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="c1">// ... the blocks are in the air: draw them as you like ...</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="c1">// at the end: where each block starts to fall from, given its old place; null sends it home</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="n">List</span><span class="o">&lt;</span><span class="n">BlockPos</span><span class="o">&gt;</span><span class="w"> </span><span class="n">landed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MovedGround</span><span class="p">.</span><span class="na">land</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ground</span><span class="p">,</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">above</span><span class="p">(</span><span class="n">from</span><span class="p">));</span>
-</code></pre></div>
-<ul>
-<li><strong>Until <code>land</code>, nothing has moved</strong>: the hole is a temporary one and closes by itself when its owner dies or leaves, as a chunk unloads, as the server stops, and on a killed server when the chunk is read again. <code>land</code> makes the whole change in one tick.</li>
-<li><strong><code>allowed</code> first</strong>: with ability griefing off, in a zone that keeps its blocks, or for an NPC without <code>npcAbilityGriefing</code>, it is false. An NPC may still <code>cut</code> a hole that closes, so <code>cut</code> alone does not tell.</li>
-<li><strong><code>isLoose</code></strong> is the ground that may go: as hard as stone at most, with a shape, nothing inside, no water. Never a chest, obsidian or bedrock.</li>
-<li>A block <strong>falls straight down</strong> from the place you give, onto the first block under it or on those that landed before; the surface lands last. Grass and snow layers give way under it. What grew on it lands with it, or drops as an item where it cannot stand.</li>
-<li>A block <strong>goes home</strong> where it cannot come down: a body in the way, water, nothing under it within 24 blocks, a temporary block, a place of its own hole, a zone or a claim that refuses it.</li>
-</ul>
-<div class="admonition warning">
-<p class="admonition-title">A server killed right after the landing</p>
-<p>The game saves chunks one by one. A server killed in the seconds after <code>land</code>, between the save of the chunk a block left and the save of the one it reached, may lose that block or have it twice, as with a vanilla piston.</p>
-</div>
-<h2 id="carried-then-thrown">Carried, then thrown<a class="headerlink" href="#carried-then-thrown" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="k">this</span><span class="p">.</span><span class="na">mass</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">TornGroundEntity</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">pieces</span><span class="p">,</span><span class="w"> </span><span class="n">half</span><span class="p">,</span><span class="w"> </span><span class="n">high</span><span class="p">)</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">        </span><span class="p">.</span><span class="na">blow</span><span class="p">(</span><span class="n">INSTANCE</span><span class="p">,</span><span class="w"> </span><span class="n">DAMAGE</span><span class="p">,</span><span class="w"> </span><span class="n">RADIUS</span><span class="p">)</span>
-<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">        </span><span class="p">.</span><span class="na">carrying</span><span class="p">(</span><span class="n">HOLD</span><span class="p">);</span>
-<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="n">level</span><span class="p">.</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">mass</span><span class="p">);</span>
-<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>
-<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="c1">// later: the second press, or the time running out</span>
-<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="n">Vec3</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">mass</span><span class="p">.</span><span class="na">position</span><span class="p">().</span><span class="na">add</span><span class="p">(</span><span class="mf">0.0D</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">mass</span><span class="p">.</span><span class="na">high</span><span class="p">()</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">0.5D</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0D</span><span class="p">);</span>
-<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="k">this</span><span class="p">.</span><span class="na">mass</span><span class="p">.</span><span class="na">hurl</span><span class="p">(</span><span class="n">AkumaTargeting</span><span class="p">.</span><span class="na">aimPoint</span><span class="p">(</span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="mf">48.0D</span><span class="p">).</span><span class="na">subtract</span><span class="p">(</span><span class="n">from</span><span class="p">).</span><span class="na">normalize</span><span class="p">().</span><span class="na">scale</span><span class="p">(</span><span class="mf">1.6D</span><span class="p">));</span>
-<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="n">AkumaTickQueue</span><span class="p">.</span><span class="na">runIn</span><span class="p">(</span><span class="mi">400</span><span class="p">,</span><span class="w"> </span><span class="n">hole</span><span class="p">::</span><span class="n">remove</span><span class="p">);</span>
-</code></pre></div>
-<p>A mass made with the second constructor, <code>new TornGroundEntity(level, entity, pieces, half, high, at)</code>, lies at <code>at</code> (its middle bottom) and is never carried: <code>hurl</code> it at once.</p>
-<p><em>Since 7.4.0</em>, <code>floatAt(spot)</code> holds it in the air, its middle bottom at <code>spot</code>, instead of over his head: ground a power lifts from afar. Call it each tick to move it, then <code>hurl</code> it. It passes through what it meets while it floats, and goes when its owner dies or its <code>carrying</code> time is over.</p>
-<p><code>drawn(scale)</code>, new in 7.4.0 too, draws it that many times bigger or smaller round its middle, for a giant's throw. Only its look: what it meets, its blow and its dust stay those of its blocks.</p>
-<h2 id="lifted-then-smashed-on-a-place">Lifted, then smashed on a place<a class="headerlink" href="#lifted-then-smashed-on-a-place" title="Permanent link">&para;</a></h2>
-<p><em>Since 7.4.0, on 1.21.1 only.</em> For a slab too wide to be thrown like a rock: its box would burst on the first slope or tree beside its owner. It is lifted with who stands on it, rests on his hands, and falls on the place he looks at, turned over.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1">// as the last blocks come out (see TornColumns)</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="k">this</span><span class="p">.</span><span class="na">mass</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">TornGroundEntity</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">ground</span><span class="p">.</span><span class="na">pieces</span><span class="p">(),</span><span class="w"> </span><span class="n">half</span><span class="p">,</span><span class="w"> </span><span class="n">ground</span><span class="p">.</span><span class="na">high</span><span class="p">())</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">        </span><span class="p">.</span><span class="na">blow</span><span class="p">(</span><span class="n">INSTANCE</span><span class="p">,</span><span class="w"> </span><span class="mf">30.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">8.0D</span><span class="p">)</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">        </span><span class="p">.</span><span class="na">resting</span><span class="p">(</span><span class="mf">1.92D</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">1.8D</span><span class="p">).</span><span class="na">clearing</span><span class="p">(</span><span class="mf">0.7D</span><span class="p">).</span><span class="na">dusting</span><span class="p">(</span><span class="mi">40</span><span class="p">)</span>
-<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">        </span><span class="p">.</span><span class="na">landing</span><span class="p">((</span><span class="n">torn</span><span class="p">,</span><span class="w"> </span><span class="n">at</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">heaps</span><span class="p">(</span><span class="n">torn</span><span class="p">.</span><span class="na">pieces</span><span class="p">(),</span><span class="w"> </span><span class="n">at</span><span class="p">))</span>
-<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">        </span><span class="p">.</span><span class="na">lifted</span><span class="p">(</span><span class="n">ground</span><span class="p">.</span><span class="na">bottom</span><span class="p">(),</span><span class="w"> </span><span class="mi">14</span><span class="p">,</span><span class="w"> </span><span class="n">ground</span><span class="p">.</span><span class="na">standing</span><span class="p">());</span>
-<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="n">level</span><span class="p">.</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">mass</span><span class="p">);</span>
-<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>
-<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="c1">// the second press: a wind-up of 6 ticks, then its way of 15</span>
-<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="k">this</span><span class="p">.</span><span class="na">mass</span><span class="p">.</span><span class="na">swing</span><span class="p">(</span><span class="mi">6</span><span class="p">);</span>
-<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="c1">// 6 ticks later</span>
-<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="k">this</span><span class="p">.</span><span class="na">mass</span><span class="p">.</span><span class="na">smashAt</span><span class="p">(</span><span class="n">point</span><span class="p">,</span><span class="w"> </span><span class="mi">15</span><span class="p">);</span>
-</code></pre></div>
-<ul>
-<li><code>lifted(from, ticks, bodies)</code>: it rises from <code>from</code> onto his hands, up first, then over him. It <strong>holds the bodies</strong> given: each stays at its column through the lift, the carry and the smash, unable to act (<code>GRABBED</code>), and is set down in the first room of its place as the mass bursts, its fall spared. One that dies, that another power takes or that a ceiling keeps away is let go; all are when the mass goes, whatever ends it.</li>
-<li><code>swing(ticks)</code>: the wind-up, in his hands still. It tips back, then forward.</li>
-<li><code>smashAt(point, ticks)</code>: an arc onto <code>point</code>, a place <strong>on the ground</strong>, half a turn on the way: its top lands against the ground. Neither block nor body stops it, so aim it with a ray. It bursts there once, round <code>point</code> and not round its middle; whom it held is hurt with the others wherever they stood on it, if he may fight them. Where the zones forbid the technique at <code>point</code>, it hurts nobody.</li>
-<li><code>place(partialTicks)</code> tells where it is and how it tips at any moment of this, on both sides.</li>
-<li>Each client sets the bodies it holds on it itself, where it draws it: told by the server alone, they trailed it by some blocks in a leap. A held player sees himself where the server puts him.</li>
-</ul>
+<h1 id="torn-ground-and-marks">Torn ground and marks<a class="headerlink" href="#torn-ground-and-marks" title="Permanent link">&para;</a></h1>
+<details class="akl-imports-many"><summary>Imports and versions (6 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.entities.TornGroundEntity;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.TornColumns;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.MovedGround;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.GroundMarkEntity;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.renderers.GroundLooks;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.common.GroundPatch;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li></ul></details>
+
+<p><img width="480" height="320" alt="A giant tears a boulder out of the ground and throws it" class="akl-film" src="../../../mods/race-race-no-mi/animations/giant-boulder-throw.webp" /></p>
+<p><em>The giants' Boulder Throw, from Race Race no Mi: a <code>TornGroundEntity</code>.</em></p>
 <table>
 <thead>
 <tr>
-<th>Call</th>
-<th>What it sets</th>
-<th>Default</th>
+<th>You want</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lift a rock and throw it</td>
+<td><a href="#tearing-the-ground"><code>TornGroundEntity</code></a></td>
+</tr>
+<tr>
+<td>tear a disc, a slope, a big slab</td>
+<td><a href="#columns"><code>TornColumns</code></a>, 1.21.1 only</td>
+</tr>
+<tr>
+<td>bring the ground down elsewhere, for good</td>
+<td><a href="#moved-for-good"><code>MovedGround</code></a>, 1.21.1 only</td>
+</tr>
+<tr>
+<td>a circle on the ground: a blow to come, a puddle</td>
+<td><a href="#ground-marks"><code>GroundMarkEntity</code></a>, 1.21.1 only</td>
+</tr>
+</tbody>
+</table>
+<p>AkumaLib registers and draws these entities: nothing to do in your addon.</p>
+<h2 id="tearing-the-ground">Lift a rock and throw it<a class="headerlink" href="#tearing-the-ground" title="Permanent link">&para;</a></h2>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in the ability</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">private</span><span class="w"> </span><span class="n">TornGroundEntity</span><span class="w"> </span><span class="n">rock</span><span class="p">;</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="cm">/** The first press: the rock is over his head. */</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="kd">private</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">lift</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="n">TemporaryBlocks</span><span class="p">.</span><span class="na">Group</span><span class="w"> </span><span class="n">hole</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TemporaryBlocks</span><span class="p">.</span><span class="na">open</span><span class="p">(</span><span class="n">user</span><span class="p">);</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="c1">// 3 blocks ahead, at the height of his feet</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="n">BlockPos</span><span class="w"> </span><span class="n">top</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BlockPos</span><span class="p">.</span><span class="na">containing</span><span class="p">(</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">            </span><span class="n">user</span><span class="p">.</span><span class="na">position</span><span class="p">().</span><span class="na">add</span><span class="p">(</span><span class="n">user</span><span class="p">.</span><span class="na">getLookAngle</span><span class="p">().</span><span class="na">multiply</span><span class="p">(</span><span class="mf">3.0D</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0D</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0D</span><span class="p">)));</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="c1">// 3 blocks wide (1 on each side of the middle), 3 deep, nothing harder than stone</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">    </span><span class="n">List</span><span class="o">&lt;</span><span class="n">TornGroundEntity</span><span class="p">.</span><span class="na">Piece</span><span class="o">&gt;</span><span class="w"> </span><span class="n">pieces</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">            </span><span class="n">TornGroundEntity</span><span class="p">.</span><span class="na">tear</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">hole</span><span class="p">,</span><span class="w"> </span><span class="n">top</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">            </span><span class="p">(</span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">state</span><span class="p">.</span><span class="na">getDestroySpeed</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mf">2.0F</span><span class="p">);</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">pieces</span><span class="p">.</span><span class="na">isEmpty</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">        </span><span class="k">return</span><span class="p">;</span><span class="w">    </span><span class="c1">// no ground there, too hard, or the place is protected</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">rock</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">TornGroundEntity</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">pieces</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">            </span><span class="p">.</span><span class="na">blow</span><span class="p">(</span><span class="n">CORE</span><span class="p">,</span><span class="w"> </span><span class="mf">14.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0D</span><span class="p">)</span><span class="w">    </span><span class="c1">// the ability, its damage, its radius</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">            </span><span class="p">.</span><span class="na">carrying</span><span class="p">(</span><span class="mi">200</span><span class="p">);</span><span class="w">             </span><span class="c1">// ten seconds at most</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">    </span><span class="n">level</span><span class="p">.</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">rock</span><span class="p">);</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="w">    </span><span class="n">AkumaTickQueue</span><span class="p">.</span><span class="na">runIn</span><span class="p">(</span><span class="mi">400</span><span class="p">,</span><span class="w"> </span><span class="n">hole</span><span class="p">::</span><span class="n">remove</span><span class="p">);</span><span class="w">    </span><span class="c1">// the ground comes back</span>
+<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="p">}</span>
+<a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>
+<a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="cm">/** The second press. */</span>
+<a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a><span class="kd">private</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">hurl</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="w">    </span><span class="n">Vec3</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">rock</span><span class="p">.</span><span class="na">position</span><span class="p">();</span>
+<a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a><span class="w">    </span><span class="n">Vec3</span><span class="w"> </span><span class="n">way</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaTargeting</span><span class="p">.</span><span class="na">aimPoint</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="mf">48.0D</span><span class="p">).</span><span class="na">subtract</span><span class="p">(</span><span class="n">from</span><span class="p">).</span><span class="na">normalize</span><span class="p">();</span>
+<a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">rock</span><span class="p">.</span><span class="na">hurl</span><span class="p">(</span><span class="n">way</span><span class="p">.</span><span class="na">scale</span><span class="p">(</span><span class="mf">1.6D</span><span class="p">));</span>
+<a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">rock</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
+<a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<p>It flies, falls, and bursts on the first block or body.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>If you say nothing</th>
+<th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>blow(core, damage, radius)</code></td>
-<td>the burst: <code>damage</code> as the tooltip shows it (<code>scaledDamage</code> applied by the entity) to his enemies within <code>radius</code> blocks, a hit of <code>core</code>'s</td>
-<td>none: without it the burst hurts nobody</td>
+<td>no damage</td>
+<td>the damage, as the tooltip shows it, to the enemies within the radius</td>
 </tr>
 <tr>
 <td><code>carrying(ticks)</code></td>
-<td>the longest it is carried: a mass nobody threw by then (and one second for the throw's swing) goes</td>
 <td>no limit</td>
+<td>how long it may be carried</td>
 </tr>
 <tr>
 <td><code>pushing(push, lift)</code></td>
-<td>how hard the burst throws a body away and up</td>
 <td>1.4, 0.6</td>
+<td>how hard the bodies are thrown away and up</td>
 </tr>
 <tr>
 <td><code>falling(gravity)</code></td>
-<td>what it falls by each tick in flight</td>
 <td>0.02</td>
+<td>how fast it falls</td>
 </tr>
 <tr>
 <td><code>flying(ticks)</code></td>
-<td>the longest it flies before it bursts where it is</td>
 <td>100</td>
-</tr>
-<tr>
-<td><code>resting(share)</code></td>
-<td>carried with its middle bottom at <code>share</code> times his height over his feet, swaying a little (a man's hands: 1.05)</td>
-<td>0.4 block over his head, still</td>
-</tr>
-<tr>
-<td><code>clearing(blocks)</code></td>
-<td>in his own first-person view only, never drawn less than that over his eyes while carried</td>
-<td>where it is</td>
-</tr>
-<tr>
-<td><code>dusting(most)</code></td>
-<td>the most of its blocks that go to dust in the burst, a packet each</td>
-<td>all</td>
-</tr>
-<tr>
-<td><code>landing(then)</code></td>
-<td>called once in the tick it bursts, after its blow, with the place it burst at, on the server</td>
-<td>nothing</td>
+<td>after that, it bursts where it is</td>
 </tr>
 </tbody>
 </table>
-<p>What the entity takes care of:</p>
 <ul>
-<li><strong>carried</strong>, it follows its owner, drawn from his own place each frame; it goes when he dies or leaves;</li>
-<li><strong>thrown</strong>, it bursts on the first body along the whole way it went in the tick (a fast chunk never flies through one), on the first block its box meets, or at the end of its flight;</li>
-<li><strong>the burst grows with its owner's size</strong>, in the tick it bursts (<code>AkumaSize.reachOf</code> for the radius, the damage factor for the hit), and touches only the bodies <code>AkumaAim.mayFight</code> allows;</li>
-<li>a mass of one block (<code>half</code> 0) is a chunk of a volley: measured to a body's box, a puff and a stone sound instead of an explosion;</li>
-<li><strong>it is never saved</strong>, and its type sits in <code>akumalib:size_exempt</code>: its size is the blocks it took. A bigger user tears more of them: size <code>half</code> and <code>high</code> yourself, <code>AkumaSize.reach(user, ability, base)</code> rounded.</li>
+<li>The damage and the radius of the burst grow with the user. The rock is as big as what you tear: for a big user, tear more, with <a href="../../size/"><code>AkumaSize.reach</code></a>.</li>
+<li><code>new TornGroundEntity(level, user, pieces, half, high, at)</code> lies at <code>at</code> instead of being carried: <code>hurl</code> it at once.</li>
+<li>It is not kept in a save.</li>
 </ul>
 <div class="admonition warning">
-<p class="admonition-title">Close the hole yourself</p>
-<p>The entity does not own the group. Remove it when you want the ground back (<code>AkumaTickQueue.runIn(ticks, hole::remove)</code>), whether the mass flew or not.</p>
+<p class="admonition-title">Give the ground back</p>
+<p>The hole is a <a href="../../utilities/blocks/#temporaryblocks"><code>TemporaryBlocks</code></a> group, and it is yours: remove it, whether the rock flew or not.</p>
 </div>
+<h2 id="columns">A disc, a slope, a slab: TornColumns<a class="headerlink" href="#columns" title="Permanent link">&para;</a></h2>
+<p><code>tear</code> cuts a flat square. <code>TornColumns</code> takes each column from its own surface, with the flowers and the snow on it, and spreads the work over several ticks.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:1"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">1.21.1 only</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="cm">/** A disc, three blocks deep: the columns of each layer, from the surface down. */</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kd">static</span><span class="w"> </span><span class="n">List</span><span class="o">&lt;</span><span class="n">List</span><span class="o">&lt;</span><span class="n">TornColumns</span><span class="p">.</span><span class="na">Column</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="nf">disc</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="n">List</span><span class="o">&lt;</span><span class="n">TornColumns</span><span class="p">.</span><span class="na">Column</span><span class="o">&gt;</span><span class="w"> </span><span class="n">layer</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;&gt;</span><span class="p">();</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">-</span><span class="n">HALF</span><span class="p">;</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">HALF</span><span class="p">;</span><span class="w"> </span><span class="n">x</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">z</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">-</span><span class="n">HALF</span><span class="p">;</span><span class="w"> </span><span class="n">z</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">HALF</span><span class="p">;</span><span class="w"> </span><span class="n">z</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">x</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">z</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">z</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">HALF</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">HALF</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">                </span><span class="n">layer</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">TornColumns</span><span class="p">.</span><span class="na">Column</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">z</span><span class="p">));</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">            </span><span class="p">}</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">        </span><span class="p">}</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">List</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">layer</span><span class="p">,</span><span class="w"> </span><span class="n">layer</span><span class="p">,</span><span class="w"> </span><span class="n">layer</span><span class="p">);</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="p">}</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="cm">/** At the press: nothing moves yet. `middle` is the ground, not the air over it. */</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="kt">boolean</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">BlockPos</span><span class="w"> </span><span class="n">middle</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="w">    </span><span class="c1">// 2: a column 2 blocks higher or lower than the middle is still taken</span>
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TornColumns</span><span class="p">.</span><span class="na">read</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">middle</span><span class="p">,</span><span class="w"> </span><span class="n">disc</span><span class="p">(),</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span>
+<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="w">            </span><span class="p">(</span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">state</span><span class="p">.</span><span class="na">getDestroySpeed</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mf">2.0F</span><span class="p">);</span>
+<a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">.</span><span class="na">size</span><span class="p">()</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">20</span><span class="p">;</span><span class="w">    </span><span class="c1">// or tell the user why nothing happens</span>
+<a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a><span class="p">}</span>
+<a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>
+<a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a><span class="cm">/** Then every tick, until it answers true: 400 blocks at a time. */</span>
+<a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a><span class="kt">boolean</span><span class="w"> </span><span class="nf">cut</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">.</span><span class="na">cut</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="mi">400</span><span class="p">);</span>
+<a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a><span class="p">}</span>
+<a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a>
+<a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a><span class="n">TornGroundEntity</span><span class="w"> </span><span class="nf">mass</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">TornGroundEntity</span><span class="p">(</span>
+<a id="__codelineno-1-29" name="__codelineno-1-29" href="#__codelineno-1-29"></a><span class="w">            </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">.</span><span class="na">pieces</span><span class="p">(),</span><span class="w"> </span><span class="n">HALF</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">.</span><span class="na">high</span><span class="p">(),</span>
+<a id="__codelineno-1-30" name="__codelineno-1-30" href="#__codelineno-1-30"></a><span class="w">            </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">.</span><span class="na">bottom</span><span class="p">());</span>
+<a id="__codelineno-1-31" name="__codelineno-1-31" href="#__codelineno-1-31"></a><span class="p">}</span>
+<a id="__codelineno-1-32" name="__codelineno-1-32" href="#__codelineno-1-32"></a>
+<a id="__codelineno-1-33" name="__codelineno-1-33" href="#__codelineno-1-33"></a><span class="cm">/** At the end, every tick until it answers true: the ground comes back. */</span>
+<a id="__codelineno-1-34" name="__codelineno-1-34" href="#__codelineno-1-34"></a><span class="kt">boolean</span><span class="w"> </span><span class="nf">giveBack</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-35" name="__codelineno-1-35" href="#__codelineno-1-35"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">.</span><span class="na">close</span><span class="p">();</span>
+<a id="__codelineno-1-36" name="__codelineno-1-36" href="#__codelineno-1-36"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<ul>
+<li>Read first, then cut: <code>size()</code> tells how much ground there is before anything moves.</li>
+<li>What stands on the ground stays: a tree, a wall, a chest, water.</li>
+<li>The surface goes last, all at once.</li>
+<li><code>closeAll()</code> gives it all back at once. If the user dies or leaves, the ground comes back by itself.</li>
+</ul>
+<h3 id="lifted-then-smashed-on-a-place">A slab dropped on a place<a class="headerlink" href="#lifted-then-smashed-on-a-place" title="Permanent link">&para;</a></h3>
+<p>Too wide to be thrown: it rises onto the hands of the user, with whoever stands on it, and falls upside down on the place you give.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:1"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">1.21.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">1.21.1 only</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="cm">/** As the last blocks come out. It rises onto his hands, with whoever stands on it. */</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">TornGroundEntity</span><span class="w"> </span><span class="nf">lift</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="n">TornGroundEntity</span><span class="w"> </span><span class="n">slab</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">TornGroundEntity</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">.</span><span class="na">pieces</span><span class="p">(),</span><span class="w"> </span><span class="n">HALF</span><span class="p">,</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">            </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">.</span><span class="na">high</span><span class="p">())</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">            </span><span class="p">.</span><span class="na">blow</span><span class="p">(</span><span class="n">MyAbilities</span><span class="p">.</span><span class="na">CLAW_STRIKE</span><span class="p">,</span><span class="w"> </span><span class="mf">30.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">8.0D</span><span class="p">)</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">            </span><span class="p">.</span><span class="na">resting</span><span class="p">(</span><span class="mf">1.07D</span><span class="p">)</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">            </span><span class="p">.</span><span class="na">lifted</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">.</span><span class="na">bottom</span><span class="p">(),</span><span class="w"> </span><span class="mi">14</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">.</span><span class="na">standing</span><span class="p">());</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="n">level</span><span class="p">.</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="n">slab</span><span class="p">);</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">slab</span><span class="p">;</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="p">}</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="cm">/** The second press: he swings it for 6 ticks, then it falls for 15. */</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="kt">void</span><span class="w"> </span><span class="nf">smash</span><span class="p">(</span><span class="n">TornGroundEntity</span><span class="w"> </span><span class="n">slab</span><span class="p">,</span><span class="w"> </span><span class="n">Vec3</span><span class="w"> </span><span class="n">onTheGround</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="w">    </span><span class="n">slab</span><span class="p">.</span><span class="na">swing</span><span class="p">(</span><span class="mi">6</span><span class="p">);</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="w">    </span><span class="n">AkumaTickQueue</span><span class="p">.</span><span class="na">runIn</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">slab</span><span class="p">.</span><span class="na">smashAt</span><span class="p">(</span><span class="n">onTheGround</span><span class="p">,</span><span class="w"> </span><span class="mi">15</span><span class="p">));</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p><code>resting(1.07)</code> carries it at 1.07 times the user's height. Those who stand on it cannot act until it bursts. Aim at a place <strong>on the ground</strong>: nothing stops it on the way.</p>
+<p>On 1.21.1, <code>floatAt(place)</code>, each tick, holds a rock in the air away from its owner. <code>drawn(2)</code> draws it twice as big.</p>
+<h3 id="moved-for-good">Moved for good: MovedGround<a class="headerlink" href="#moved-for-good" title="Permanent link">&para;</a></h3>
+<p>The ground of <code>TornColumns</code> always comes back. <code>MovedGround</code> brings it down somewhere else, and it stays there. No block is lost.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:1"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">1.21.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">1.21.1 only</span><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="cm">/** The ground is swallowed here. Then `cut` it, every tick, as above. */</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kt">boolean</span><span class="w"> </span><span class="nf">swallow</span><span class="p">(</span><span class="n">ServerLevel</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">BlockPos</span><span class="w"> </span><span class="n">middle</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">MovedGround</span><span class="p">.</span><span class="na">allowed</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">middle</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">        </span><span class="c1">// griefing is off, or the place is protected: do it without blocks</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TornColumns</span><span class="p">.</span><span class="na">read</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">middle</span><span class="p">,</span><span class="w"> </span><span class="n">disc</span><span class="p">(),</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">            </span><span class="p">(</span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">MovedGround</span><span class="p">.</span><span class="na">isLoose</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">pos</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">));</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="p">}</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="cm">/** Once it is all cut: it comes down 10 blocks further, for good. */</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="kt">void</span><span class="w"> </span><span class="nf">spitOut</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">user</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="w">    </span><span class="c1">// from where each block falls: not over its own hole. `null` sends it home</span>
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="w">    </span><span class="n">MovedGround</span><span class="p">.</span><span class="na">land</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">ground</span><span class="p">,</span><span class="w"> </span><span class="n">from</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">from</span><span class="p">.</span><span class="na">offset</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mi">12</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">));</span>
+<a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<ul>
+<li>Until <code>land</code>, the hole is a temporary one: if something goes wrong, the ground comes back.</li>
+<li>A block that finds no place to land goes home.</li>
+<li>An NPC may not move ground for good, unless the server allows it.</li>
+</ul>
+<h2 id="ground-marks">A mark on the ground: GroundMarkEntity<a class="headerlink" href="#ground-marks" title="Permanent link">&para;</a></h2>
+<div class="tabbed-set tabbed-alternate" data-tabs="4:1"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio" /><div class="tabbed-labels"><label for="__tabbed_4_1">1.21.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">1.21.1 only, on the server</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1">// a blow lands here in 30 ticks, 4 blocks around</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="kt">double</span><span class="w"> </span><span class="n">blow</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaSize</span><span class="p">.</span><span class="na">reachOf</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0D</span><span class="p">);</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">level</span><span class="p">.</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="n">GroundMarkEntity</span><span class="p">.</span><span class="na">circle</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">at</span><span class="p">,</span><span class="w"> </span><span class="n">blow</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">,</span><span class="w"> </span><span class="n">MARK</span><span class="p">));</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="c1">// a puddle for 6 seconds: every 10 ticks, each enemy whose feet are in it</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="kt">double</span><span class="w"> </span><span class="n">radius</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaSize</span><span class="p">.</span><span class="na">reachOf</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0D</span><span class="p">);</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="n">level</span><span class="p">.</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="n">GroundMarkEntity</span><span class="p">.</span><span class="na">zone</span><span class="p">(</span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">,</span><span class="w"> </span><span class="n">at</span><span class="p">,</span><span class="w"> </span><span class="n">radius</span><span class="p">,</span><span class="w"> </span><span class="mi">120</span><span class="p">,</span><span class="w"> </span><span class="n">PUDDLE</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">                </span><span class="p">(</span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">body</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">                        </span><span class="n">body</span><span class="p">.</span><span class="na">addEffect</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">MobEffectInstance</span><span class="p">(</span><span class="n">MobEffects</span><span class="p">.</span><span class="na">POISON</span><span class="p">,</span><span class="w"> </span><span class="mi">60</span><span class="p">)))</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">        </span><span class="p">.</span><span class="na">growing</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">)</span><span class="w">       </span><span class="c1">// spreads in 6 ticks, shrinks in its last 10</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">        </span><span class="p">.</span><span class="na">whilst</span><span class="p">(</span><span class="n">MySupport</span><span class="p">::</span><span class="n">hasFruit</span><span class="p">));</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p>It follows the ground, step by step. What you see is what is touched.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>circle</code></td>
+<td>a mark that does nothing: a blow to come</td>
+</tr>
+<tr>
+<td><code>zone</code></td>
+<td>acts on the enemies whose feet are in it. It spreads like a liquid, and does not go through walls</td>
+</tr>
+<tr>
+<td><code>growing(in, out)</code></td>
+<td>it spreads, then shrinks</td>
+</tr>
+<tr>
+<td><code>bright()</code></td>
+<td>seen in the dark</td>
+</tr>
+<tr>
+<td><code>following(body)</code></td>
+<td>stays under that body</td>
+</tr>
+<tr>
+<td><code>whilst(test)</code></td>
+<td>gone as soon as the user fails the test</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The radius is final: make it grow with the user yourself, once, with <code>AkumaSize.reachOf</code>.</li>
+<li><code>MARK</code> and <code>PUDDLE</code> are textures, named in full: <code>mymod:textures/entity/mark.png</code>. A square seen from above.</li>
+<li>Keep the entity to <code>discard()</code> it sooner. It is not kept in a save.</li>
+</ul>
+<p>To draw more than a texture, a rim or bubbles:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="5:1"><input checked="checked" id="__tabbed_5_1" name="__tabbed_5" type="radio" /><div class="tabbed-labels"><label for="__tabbed_5_1">1.21.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">1.21.1 only, client setup</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">GroundLooks</span><span class="p">.</span><span class="na">register</span><span class="p">(</span><span class="n">PUDDLE</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">mark</span><span class="p">,</span><span class="w"> </span><span class="n">patch</span><span class="p">,</span><span class="w"> </span><span class="n">centre</span><span class="p">,</span><span class="w"> </span><span class="n">radius</span><span class="p">,</span><span class="w"> </span><span class="n">age</span><span class="p">,</span><span class="w"> </span><span class="n">stack</span><span class="p">,</span><span class="w"> </span><span class="n">buffers</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">    </span><span class="n">GroundLooks</span><span class="p">.</span><span class="na">sheet</span><span class="p">(</span><span class="n">mark</span><span class="p">,</span><span class="w"> </span><span class="n">patch</span><span class="p">,</span><span class="w"> </span><span class="n">centre</span><span class="p">,</span><span class="w"> </span><span class="n">radius</span><span class="p">,</span><span class="w"> </span><span class="n">PUDDLE</span><span class="p">,</span><span class="w"> </span><span class="mf">0.8F</span><span class="p">,</span><span class="w"> </span><span class="n">stack</span><span class="p">,</span><span class="w"> </span><span class="n">buffers</span><span class="p">);</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="c1">// your own parts here: the pose is at the middle of the circle, in blocks</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="p">});</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../utilities/blocks/">Blocks placed for a while</a></li>
+<li><a href="../../ability-base-classes/terrain/">Waves and walls</a></li>
+<li><a href="../../utilities/zone-effects/">Zones drawn</a></li>
+</ul>
+<script type="application/json" id="akl-moved">{"tearing-a-slope-or-a-shape": "#columns", "carried-then-thrown": "#tearing-the-ground"}</script>
 
 
 
@@ -18833,7 +18242,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../holding-spheres/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Holding spheres">
+          <a href="../tornadoes/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Tornadoes and spheres">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -18843,20 +18252,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Holding spheres
+                Tornadoes and spheres
               </div>
             </div>
           </a>
         
         
           
-          <a href="../ground-marks/" class="md-footer__link md-footer__link--next" aria-label="Next: Ground marks">
+          <a href="../decoys/" class="md-footer__link md-footer__link--next" aria-label="Next: Decoys and squads">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Ground marks
+                Decoys and squads
               </div>
             </div>
             <div class="md-footer__button md-icon">
