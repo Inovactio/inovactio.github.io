@@ -18261,7 +18261,7 @@
 <li><strong>Missing Missing no Mi's infusion bonuses</strong> (which bonus a weapon gets from each Zoan fruit) are a data map on 1.21.1: <code>data/inomissing/data_maps/item/infusion_bonuses.json</code>, with an object <code>values</code> from a fruit's item id to its bonus, for example <code>"mineminenomi:zou_zou_no_mi": "knockback"</code>. On 1.20.1 they were files of <code>data/&lt;namespace&gt;/infusion_bonuses/</code>.</li>
 </ul>
 <h2 id="addon-developers">Addon developers<a class="headerlink" href="#addon-developers" title="Permanent link">&para;</a></h2>
-<p>An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.3.0 for 1.21.1 (7.1.0 is enough for an addon that needs nothing newer). In short:</p>
+<p>An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.4.0 for 1.21.1 (7.1.0 is enough for an addon that needs nothing newer). In short:</p>
 <ul>
 <li><strong>Build</strong>: ModDevGradle (<code>net.neoforged.moddev</code>) instead of ForgeGradle, NeoForge 21.1.208, Java 21. NeoForge runs on Mojang's names: no <code>fg.deobf</code>, no reobfuscation, no refmap.</li>
 <li><strong>Versions</strong>: take AkumaLib and Mine Mine no Mi from CurseForge, as <a href="../akumalib/getting-started/#1-add-the-dependencies">Your first technique</a> shows. The file name carries Minecraft's version, while the game sees the mod version (<code>7.4.0</code>, <code>0.11.1</code>). A version range in your mod file uses the mod version: <code>[7.1.0,)</code> for AkumaLib.</li>
