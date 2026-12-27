@@ -117,4 +117,4 @@ A server turns it all off with `morphTransitions = false` in [`akumalib-server.t
 
 - [Forms: stats and locks](../core-concepts/morph-gates-and-stats.md)
 - [Follow the user's size](index.md)
-- [What SIZE does to a body](body.md)
+- [What size changes](body.md)

@@ -46,7 +46,7 @@ From level L to the next: 50 × L^1.5. So 50 for the first level, 49,252 for the
 | a data pack | `data/mymod/professions/fisher.json`: `{"base_xp": 40, "exponent": 1.4}` |
 | the server | <span id="server-settings-curves-and-xp-multipliers"></span>`curves`, in [`akumalib-server.toml`](../core-concepts/index.md#server-file). It wins over the two others |
 
-Only the experience is saved. Change the curve, and the levels of everybody follow.
+Only the experience is saved, through death too. Change the curve, and the levels of everybody follow. Remove the mod of a profession, and its experience waits for it.
 
 In the same file: `xpMultiplier` for all the trades, <span id="what-a-death-costs"></span>`deathXpLoss` for what a death costs (`KEEP`, `PERCENT` or `ALL`).
 
@@ -81,4 +81,5 @@ The **K** key opens the list, and a click opens the page of a trade. It shows:
 
 - [Workstations and gathering](workstations.md)
 - [Talent webs](talent-webs.md)
-- [Command and saved data](command-and-saves.md)
+- [The command `/profession`](../reference/commands.md#profession)
+- [Advancements](advancements.md)

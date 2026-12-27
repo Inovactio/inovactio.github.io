@@ -1,45 +1,38 @@
-# Long rays, heavy work, the fruits taken
+---
+title: Rays and heavy work
+description: A long ray that never loads a chunk, thousands of blocks or hundreds of entities over a few ticks, and the Devil Fruits already taken in a world.
+classes: [LoadedRay, SpreadWork, FruitRegister]
+---
 
-Four helpers that AkumaLib's own [fixes to the base mod](base-mod-fixes.md) use, and an addon can call.
+# Rays and heavy work
 
-**The base mod's own aiming, corrected.** With their switches on, two of `WyHelper`'s calls are already corrected for
-every addon that uses them, with nothing to call:
+## A long ray { #loadedray }
 
-- `WyHelper.rayTraceEntities` (guns and instant shots) stops at the first wall and hits the nearest target crossed,
-  one at arm's length included (`fixHitScan`, through `HitScan.nearest`). For an addon's own aiming,
-  [`AkumaTargeting`](targeting.md) remains the helper to use.
-- `WyHelper.rayTraceBlocksAndEntities` no longer loads or generates chunks along a long ray (`fixAbilityWorldWork`,
-  through `LoadedRay.clip`).
+`Level.clip` reads every block on its way, and loads or makes each chunk it crosses: 64 of them for 1024 blocks. `LoadedRay` stops where the loaded world stops:
 
-**`LoadedRay`: a long ray that stays in the loaded world.** `Level.clip` reads every block along the ray, and reading
-a block of a chunk that is not loaded loads it, or generates it, on the server thread: a 1024-block ray over the sea
-crosses some 64 chunks.
+<!-- code: HeavyWork#ray title="LoadedRay" -->
 
-```java
-BlockHitResult hit = LoadedRay.clip(level, new ClipContext(from, to, ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, user), user);
-double loaded = LoadedRay.loadedShare(level, from, to);   // 0 to 1: how much of the segment runs through loaded chunks
-```
+Where the loaded world stops, it looks for solid blocks only, whatever your `ClipContext` says.
 
-What the ray meets before the first chunk that is not loaded is a hit as with `clip`; past it, a miss at the end asked
-for.
+Mine Mine no Mi's own rays are already corrected, unless the server turned that off: `WyHelper.rayTraceBlocksAndEntities` loads nothing ([`fixAbilityWorldWork`](../reference/settings.md#fixAbilityWorldWork)), and `rayTraceEntities` stops at walls ([`fixHitScan`](../reference/settings.md#fixHitScan)).
 
-**`SpreadWork`: very large work spread over a few ticks.** For a sphere of hundreds of thousands of block writes, or a
-volley of hundreds of entities, in one tick:
+## Too much for one tick { #spreadwork }
 
-- `SpreadWork.carve(level, placer, origin)` queues a whole sphere of the base mod's `SimpleBlockPlacer` around
-  `origin`. Each tick gives the level's spheres 15 ms; blocks that are air already are passed over, the others go
-  through the placer and its rule.
-- `SpreadWork.add(level, entity)` queues an entity to enter the level, 64 per tick in the order they came; it answers
-  what `addFreshEntity` would for a new entity.
+<!-- code: HeavyWork#spread title="on the server" -->
 
-The end result is the same, it arrives over a few ticks. Neither looks at a switch: call them where you want the work
-spread.
+The result is the same, a few ticks later. Each tick gives 15 ms to the balls of a world.
 
-**`FruitRegister`: the Devil Fruits that are not free.** What the `/fruits` screen shows, read from the base mod's
-one-fruit-per-world record:
+For a small job that you cut in pieces yourself: [the tick queue](ability-helpers.md#tick-queue).
 
-- `FruitRegister.ruleOn()`: whether the base mod keeps one fruit of each kind per world. Without it nothing is
-  recorded.
-- `FruitRegister.taken(server, operator)`: one `Entry` per fruit that is lying in the world, held, or eaten (its
-  `State`), with who has it. Where it lies and when it last changed hands are filled for an operator only, as with
-  the base mod's `/check_fruits`. A fruit the record calls lost is free again and left out.
+## The fruits already taken { #fruitregister }
+
+What the book of `/fruits` shows:
+
+<!-- code: HeavyWork#fruits title="on the server" -->
+
+An `Entry` has the fruit, its state (on the ground, held, eaten) and who has it. With `true`, for an operator, also where it lies and since when.
+
+## See also
+
+- [Find a target](targeting.md)
+- [Blocks placed for a while](blocks.md)

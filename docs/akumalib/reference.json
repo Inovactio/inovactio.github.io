@@ -1,0 +1,3479 @@
+{
+"versions": {
+"1.21.1": "7.4.0",
+"1.20.1": "7.1.0"
+},
+"sections": [
+{
+"file": "server",
+"name": "professions",
+"text": [
+"The trades of the players: how many, how fast, and what a death costs.",
+"professions/index.md",
+"Professions"
+]
+},
+{
+"file": "server",
+"name": "devilFruitBoxes",
+"text": [
+"What the Devil Fruit boxes give.",
+"loot-injection/devil-fruit-boxes.md",
+"Devil Fruit boxes"
+]
+},
+{
+"file": "server",
+"name": "replacedFruits",
+"text": [
+"Which fruit wins when an addon recreates one of Mine Mine no Mi's.",
+"utilities/replaced-fruits.md",
+"Fruits that replace another"
+]
+},
+{
+"file": "server",
+"name": "npcFruitUsers",
+"text": [
+"NPCs and animals that have eaten a Devil Fruit, and what beating one gives.",
+"utilities/npc-fruits.md#settings",
+"NPCs with a Devil Fruit"
+]
+},
+{
+"file": "server",
+"name": "smiles",
+"text": [
+"How often a SMILE works.",
+"utilities/smiles.md",
+"SMILEs"
+]
+},
+{
+"file": "server",
+"name": "formTint",
+"text": [
+"Who may use `/akumalib tint`.",
+"utilities/form-tints.md",
+"Form tints"
+]
+},
+{
+"file": "server",
+"name": "morphTransitions",
+"text": [
+"The short transformation between two forms.",
+"size/forms.md#transformations",
+"Transformations"
+]
+},
+{
+"file": "server",
+"name": "traits",
+"text": [
+"The traits grafted on a body.",
+"utilities/traits.md#stability",
+"Grafted traits"
+]
+},
+{
+"file": "server",
+"name": "bounties",
+"text": [
+"The bounties of NPC pirates.",
+"",
+"Bounties of NPCs"
+]
+},
+{
+"file": "server",
+"name": "npcRokushiki",
+"text": [
+"The Rokushiki of captains and notorious NPCs.",
+"utilities/npc-fruits.md#readable-fights-against-npcs",
+"Rokushiki of NPCs"
+]
+},
+{
+"file": "server",
+"name": "npcPacing",
+"text": [
+"The rhythm of an NPC's techniques.",
+"utilities/npc-fruits.md#readable-fights-against-npcs",
+"Rhythm of NPCs"
+]
+},
+{
+"file": "server",
+"name": "awakenedFruits",
+"text": [
+"What an awakening adds, and what it leaves on the land.",
+"core-concepts/awakenings.md",
+"Awakenings"
+]
+},
+{
+"file": "server",
+"name": "logiaDodge",
+"text": [
+"The body of a Logia that opens under a blow.",
+"utilities/logia-dodge.md",
+"Logia bodies"
+]
+},
+{
+"file": "server",
+"name": "sizeSystem",
+"text": [
+"Everything that follows the size of a body. An exponent bends the curve: 0 changes nothing, 0.5 is a square root, 1 is in proportion. A ceiling stops it.",
+"size/index.md",
+"Size"
+]
+},
+{
+"file": "server",
+"name": "baseModFixes",
+"text": [
+"AkumaLib's corrections of Mine Mine no Mi. Each has its switch: `false` gives Mine Mine no Mi's own behaviour back.",
+"utilities/base-mod-fixes.md",
+"Fixes to the base mod"
+]
+},
+{
+"file": "client",
+"name": "overlay",
+"text": [
+"The light laid on the blocks of a zone.",
+"ability-base-classes/zones.md",
+"Light on a zone"
+]
+},
+{
+"file": "client",
+"name": "baseModFixes",
+"text": [
+"The corrections of what the player sees.",
+"utilities/base-mod-fixes.md",
+"Fixes to what is drawn"
+]
+},
+{
+"file": "client",
+"name": "characterCreator",
+"text": [
+"The book of the character creator.",
+"utilities/character-creator.md",
+"Character creator"
+]
+}
+],
+"settings": [
+{
+"key": "professionMode",
+"file": "server",
+"section": "professions",
+"text": "SOLO: every profession can be practised. CREW: a player practises only the professions he took (see maxTrades). AUTO: SOLO in singleplayer and LAN, CREW on a dedicated server.",
+"default": "\"AUTO\"",
+"values": [
+"AUTO",
+"SOLO",
+"CREW"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "maxTrades",
+"file": "server",
+"section": "professions",
+"text": "Crew mode: how many professions a player may hold. 1 is one profession per player.",
+"default": "1",
+"range": [
+"1",
+"14"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "nextTradeLevel",
+"file": "server",
+"section": "professions",
+"text": "Crew mode: the level a player needs in his last profession to take the next one.",
+"default": "25",
+"range": [
+"1",
+"100"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "xpMultiplier",
+"file": "server",
+"section": "professions",
+"text": "Multiplies the XP players gain in every profession: 2.0 levels twice as fast, 0.5 half as fast. Commands that set XP or levels are not affected.",
+"default": "1.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "deathXpLoss",
+"file": "server",
+"section": "professions",
+"text": "What a player's professions lose when they die. KEEP: nothing. PERCENT: deathXpLossPercent of every profession's XP, so levels can go down. ALL: every profession goes back to level 1. The chosen profession and the recipes learned are always kept. Level titles follow the level.",
+"default": "\"KEEP\"",
+"values": [
+"KEEP",
+"PERCENT",
+"ALL"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "deathXpLossPercent",
+"file": "server",
+"section": "professions",
+"text": "With deathXpLoss = PERCENT: the share of every profession's XP lost on death, from 0 to 100.",
+"default": "10.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "curves",
+"file": "server",
+"section": "professions",
+"text": "One line per profession: \"<profession id> = <base_xp>, <exponent>, <xp_multiplier>\". Going from level L to L+1 costs base_xp * L^exponent XP. xp_multiplier scales the XP gained in that profession, on top of xpMultiplier. Changing a curve moves every player's level; their XP is kept. Every installed profession is listed here when the server starts, with its mod's (or data pack's) curve. A line you never changed follows its mod when an update changes it; a line you changed stays yours. Delete a line to get the mod's curve back.",
+"default": "[]",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "curvesAsShipped",
+"file": "server",
+"section": "professions",
+"text": "Written by AkumaLib, do not edit: the lines above as it last wrote them, to tell yours from the mods'.",
+"default": "[]",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "disabledProfessions",
+"file": "server",
+"section": "professions",
+"text": "Professions turned off on this server, by id (e.g. \"inocruise:tailor\"). A profession turned off gives no XP, no talents and no abilities, its workstations do not open and it cannot be chosen; a player who had it loses it (in Crew mode he chooses another), its XP and talents with it. What its trade made stays and works.",
+"default": "[]",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fruitBoxMode",
+"file": "server",
+"section": "devilFruitBoxes",
+"text": "Which fruits each Devil Fruit box draws from. NORMAL: its own, the tiers of Mine Mine no Mi. MIXED: every fruit is in every box, no tier. Every fruit of every installed mod is taken. Read when the server starts; to change it while the server runs, use /akumalib fruitboxes mode <normal|mixed>.",
+"default": "\"NORMAL\"",
+"values": [
+"NORMAL",
+"MIXED"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fruitBoxKeepWeights",
+"file": "server",
+"section": "devilFruitBoxes",
+"text": "With MIXED. false: every fruit has the same chance. true: each fruit keeps the weight its mod or a datapack gave it, so a fruit made rare stays rare. While the server runs: /akumalib fruitboxes weights <equal|kept>.",
+"default": "false",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "keptFruits",
+"file": "server",
+"section": "replacedFruits",
+"text": "When an addon recreates a Mine Mine no Mi fruit, its fruit is used and the original is hidden and converted into it. List here, by id, the fruit to keep instead (e.g. \"mineminenomi:kame_kame_no_mi\" to keep the original): the others of its place are then hidden and converted into it. Read when the server starts.",
+"default": "[]",
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"key": "troopFruitGruntChance",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The chance, 0.0 to 100.0 %, that a grunt (pirates, Marines, bandits) spawns with a tier 1 Devil Fruit (wooden box), whatever fruitBoxMode says, and uses its techniques. Decimals allowed: grunts spawn about 20 times as often as captains, so 0.5 already gives some fruit users. 0: off. Captains and notorious NPCs keep Mine Mine no Mi's own setting, \"Open World Fruit Users Chance\". No fruit is dropped on death.",
+"default": "0.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "troopFruitBruteSniperChance",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The same for brutes and snipers, with a tier 1 or 2 fruit (wooden or iron box). They spawn about 4 times as often as captains: 2.0 is a fair start. 0: off.",
+"default": "0.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "mobFruitChance",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The chance, 0.0 to 100.0 %, that any other mob (zombie, creeper, spider, cow, pig...) spawning naturally has eaten a tier 1 Devil Fruit and uses its techniques. A peaceful mob stays calm and turns on whoever hits it. Never: bosses, water mobs, Mine Mine no Mi's NPCs, mobs from spawners, spawn eggs, /summon or breeding. Mobs spawn by the thousands: 0.01 is about one in 10,000. 0: off. No fruit is dropped on death.",
+"default": "0.01",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcSmileChance",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The chance, 0.0 to 100.0 %, that a pirate (captain, notorious, grunt, brute or sniper) with no Devil Fruit spawns as a failed SMILE user: locked in the odd form of a Zoan, it fights with that form's techniques. Any Zoan with a failure form, then one of its forms. Pirates only: Marines and bandits never. Grunts spawn about 20 times as often as captains: 3.0 already gives a few. 0: off. No SMILE is dropped on death.",
+"default": "0.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcFruitAura",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "Whether an NPC or a mob that has eaten a Devil Fruit (or a SMILE) shows it before the fight: a few faint particles around it, coloured by the fruit's type (Logia, Paramecia, Zoan), never which fruit. Players never show it. false: no aura.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcFruitDorikiTier1",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "Killing an NPC or a mob with a tier 1 fruit (wooden box) gives this many times the usual Doriki. Usually, Mine Mine no Mi gives 1 % of the victim's Doriki, and only 0.01 % to a killer who already has more. 1: the same as any NPC. The fruit is never dropped.",
+"default": "2.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcFruitDorikiTier2",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The same for a tier 2 fruit (iron box).",
+"default": "3.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcFruitDorikiTier3",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The same for a tier 3 fruit (golden box).",
+"default": "4.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcFruitBellyTier1",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The same for the belly Mine Mine no Mi gives for the kill (the victim's belly), tier 1 fruit.",
+"default": "2.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcFruitBellyTier2",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The same for the belly, tier 2 fruit.",
+"default": "3.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcFruitBellyTier3",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The same for the belly, tier 3 fruit.",
+"default": "4.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcFruitBountyTier1",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The same for the bounty Mine Mine no Mi adds to a killer who can have one (the victim's Doriki / 20), tier 1 fruit.",
+"default": "2.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcFruitBountyTier2",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The same for the bounty, tier 2 fruit.",
+"default": "3.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcFruitBountyTier3",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "The same for the bounty, tier 3 fruit.",
+"default": "4.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcAbilityGriefing",
+"file": "server",
+"section": "npcFruitUsers",
+"text": "Whether the abilities of NPCs (captains, troops, notorious NPCs, any creature with a fruit) may break or replace blocks. false: their abilities still hit, but leave the terrain alone; blocks they lay into air, and walls that are taken down again, still appear. Players stay under Mine Mine no Mi's own \"Ability Griefing\".",
+"default": "false",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "smileSuccessChanceTier1",
+"file": "server",
+"section": "smiles",
+"text": "The chance, 0.0 to 100.0 %, that a SMILE of a tier 1 Zoan (wooden box) is made a success: whoever eats it gets an identical copy of that Zoan (in another colour), outside the One Fruit per World rule. Otherwise a failure: its eater is locked for good in one of the odd forms that Zoan declared, or gets no power at all if it declared none. Drawn once, when the SMILE is made: changing it never changes a SMILE already made.",
+"default": "50.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "smileSuccessChanceTier2",
+"file": "server",
+"section": "smiles",
+"text": "The same for a tier 2 Zoan (iron box).",
+"default": "35.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "smileSuccessChanceTier3",
+"file": "server",
+"section": "smiles",
+"text": "The same for a tier 3 Zoan (golden box): the rarest, Mythical and most Ancient ones.",
+"default": "15.0",
+"range": [
+"0.0",
+"100.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "formTintPermission",
+"file": "server",
+"section": "formTint",
+"text": "The permission level /akumalib tint asks for, to tint any player's Zoan form or morph, clear it and read it (0: everyone, 2: operators, the default; 4: the server owner only).",
+"default": "2",
+"range": [
+"0",
+"4"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "formTintSelf",
+"file": "server",
+"section": "formTint",
+"text": "true: a player below that level may still use /akumalib tint on himself only (his own form).",
+"default": "false",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "morphTransitions",
+"file": "server",
+"section": "morphTransitions",
+"text": "true: taking or leaving a form (Zoan or other, of any mod) is a short transformation: the box, the eyes and the model go from the old size to the new one, with particles, and the body can neither use an ability nor strike meanwhile (it can still move). Durations by form in the data pack data/<namespace>/akumalib/morph_transitions. false: forms change in one tick, as in the base mod.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "traitsKeptOnDeath",
+"file": "server",
+"section": "traits",
+"text": "Whether a player keeps the traits grafted on him (Lineage Factor) when he dies.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "stableTraits",
+"file": "server",
+"section": "traits",
+"text": "How many grafted traits a body holds with no backlash. Each one over makes it unstable.",
+"default": "3",
+"range": [
+"0",
+"100"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "unstableHealthLoss",
+"file": "server",
+"section": "traits",
+"text": "The share of max health each trait over the stable ones takes away (0.1 = 10 %).",
+"default": "0.1",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "unstableWeakening",
+"file": "server",
+"section": "traits",
+"text": "The share of every trait's numbers each trait over the stable ones takes away (0.15 = 15 %).",
+"default": "0.15",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "bountyMultiplierNpc",
+"file": "server",
+"section": "bounties",
+"text": "What the bounty of an NPC pirate (a notorious captain) is multiplied by when it is set and each time it grows: 0.1 is a tenth (a captain who would reach 300,000,000 reaches about 30,000,000), 1 is Mine Mine no Mi's. A wanted poster shows that bounty and a bounty hunter gets exactly what it shows. Bounties already saved keep their value. Players' bounties are Mine Mine no Mi's.",
+"default": "0.1",
+"range": [
+"0.0",
+"1000.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcRokushiki",
+"file": "server",
+"section": "npcRokushiki",
+"text": "Captains (pirates, Marines, bandit leaders) and notorious NPCs (vice admirals, notorious captains) know fewer Rokushiki and use them from time to time: the draw below, Soru no more likely than Shigan, and the cooldowns below, which also apply to any other NPC given this draw (an addon's jailers). Named bosses (Morgan, Kuro, Mr. 1...) are not concerned. false: Mine Mine no Mi's own draw (3 techniques, 2 for a bandit leader, Soru first) and cooldowns.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcRokushikiNone",
+"file": "server",
+"section": "npcRokushiki",
+"text": "How many Rokushiki techniques such an NPC knows: the weight of none, one, two and three. A notorious NPC knows two at most: its weight of three goes to two.",
+"default": "25",
+"range": [
+"0",
+"100"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcRokushikiOne",
+"file": "server",
+"section": "npcRokushiki",
+"text": "The weight of one: see npcRokushikiNone.",
+"default": "55",
+"range": [
+"0",
+"100"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcRokushikiTwo",
+"file": "server",
+"section": "npcRokushiki",
+"text": "The weight of two: see npcRokushikiNone.",
+"default": "15",
+"range": [
+"0",
+"100"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcRokushikiThree",
+"file": "server",
+"section": "npcRokushiki",
+"text": "The weight of three: see npcRokushikiNone.",
+"default": "5",
+"range": [
+"0",
+"100"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcRokuoganChance",
+"file": "server",
+"section": "npcRokushiki",
+"text": "Rokuogan, the master's technique: the chance, in percent, that an NPC that drew all it can know (three for a captain, two for a notorious NPC) knows Rokuogan too, on top of them. 0: never.",
+"default": "20",
+"range": [
+"0",
+"100"
+],
+"lines": [
+"1.21.1"
+],
+"since": "7.2.0"
+},
+{
+"key": "npcSoruCooldown",
+"file": "server",
+"section": "npcRokushiki",
+"text": "The least time, in seconds, between two Soru of such an NPC (a player's Soru has 5 dashes in a row).",
+"default": "15.0",
+"range": [
+"0.0",
+"600.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcRokushikiCooldownMultiplier",
+"file": "server",
+"section": "npcRokushiki",
+"text": "What such an NPC's Rokushiki cooldowns are multiplied by, against a player's. 1: the same.",
+"default": "2.0",
+"range": [
+"1.0",
+"10.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcCooldownMultiplier",
+"file": "server",
+"section": "npcPacing",
+"text": "What the cooldowns of an NPC's techniques are multiplied by, against a player's: only the techniques an NPC uses through its AI (wrapped goals), never a player's nor his summons'. Captains' Rokushiki and weapon techniques keep npcRokushikiCooldownMultiplier instead. 1: the same as a player's.",
+"default": "1.5",
+"range": [
+"1.0",
+"10.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcWindUpTicks",
+"file": "server",
+"section": "npcPacing",
+"text": "How long, in ticks, an NPC visibly prepares a heavy technique (an area, a leap, a dive from above) before it strikes: it stops, faces its target, holds its arms out, with sparks and a sound. 20 ticks = 1 s. 0: no wind-up.",
+"default": "10",
+"range": [
+"0",
+"100"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "npcAbilityGapTicks",
+"file": "server",
+"section": "npcPacing",
+"text": "The least time, in ticks, between the starts of two techniques of the same NPC (the base mod already waits 20). Passives, haki and guards are not held back. 0: no gap.",
+"default": "40",
+"range": [
+"0",
+"400"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "awakenedDamage",
+"file": "server",
+"section": "awakenedFruits",
+"text": "What the damage of an awakened fruit's own Devil Fruit abilities is multiplied by (hits, projectiles and explosions), on top of the size. Never fighting styles, Haki, races, weapons, another fruit's abilities nor the awakening abilities themselves. Only while Mine Mine no Mi's \"Enable Awakenings\" is on. 1: off.",
+"default": "1.5",
+"range": [
+"1.0",
+"10.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "logiaAwakeningTerrain",
+"file": "server",
+"section": "awakenedFruits",
+"text": "What the awakening of a Logia that reshapes the land leaves behind (today: Missing Missing no Mi's Mori Mori no Mi, Daishinrin). PERMANENT: the land stays changed, biome included. TEMPORARY: every block and the biome come back when the technique ends. OFF: the technique cannot be used. Read at each cast.",
+"default": "\"PERMANENT\"",
+"values": [
+"PERMANENT",
+"TEMPORARY",
+"OFF"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "logiaAwakeningTerrainFruits",
+"file": "server",
+"section": "awakenedFruits",
+"text": "Fruits that do not follow logiaAwakeningTerrain, one line each: the fruit's item id, =, its own mode. Example: [\"inomissing:mori_mori_no_mi=TEMPORARY\"]. A line that reads wrong is skipped.",
+"default": "[]",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "logiaDodge",
+"file": "server",
+"section": "logiaDodge",
+"text": "Whether a blow that goes through a Logia's body is seen: the body opens where it passes, shows its element, and closes. Mine Mine no Mi's own Logias too. false: only the particles they had before. What goes through and what hurts is the same either way; but an arrow or a trident let through goes on its way, and may strike who stands behind. false: it bounces off, as in the base game.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"key": "enabled",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether the abilities of a big body follow its size: a player taller than a man (a giant, an enlarging fruit, a big form) reaches further and hits harder. Size = height of the body / 1.8. A smaller body never goes under the normal figures. Creatures follow only when listed in the entity type tag akumalib:size_followers; abilities listed in data/akumalib/tags/abilities/size_exempt.json never follow. false: every family below is off.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "reach",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether the range of areas and the distance and width of lines follow the size.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "reachExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Reach = size to this power. 0.5: a square root, a body x4 reaches x2.",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "reachCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most the reach is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "damage",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether the damage of abilities (areas, lines, projectiles) follows the size.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "damageExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Damage = size to this power. 0.5: a square root, a body x4 (a giant) hits x2.",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "damageCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most the damage is multiplied by (3: reached at size 9).",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "stepHeight",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether a body taller than a man steps over a quarter of its height (a 12-block giant: 3 blocks). Never under what the body steps already. Walking speed and jump are not touched.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "melee",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether a big body's blows follow its size: the reach to hit and to break or place blocks, and the damage of its blows, weapons included, and a slower swing. Added to what a form declares. A smaller body never hits shorter or weaker than a man. Hybrids do not count, as for abilities.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "meleeArmPower",
+"file": "server",
+"section": "sizeSystem",
+"text": "A big body reaches its own feet plus an arm: the arm is the base reach x size to this power. 0.661: x2.5 at SIZE 4, the giant. 0.5: a square root. 1: the arm in proportion. The reach of the melee skills of akumalib:size_melee follows the same curve.",
+"default": "0.661",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "meleeArmCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most the arm of the melee and block reach is multiplied by.",
+"default": "10.0",
+"range": [
+"1.0",
+"50.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "meleeDamageExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Melee damage = size to this power. 0.5: a square root, as the damage of abilities (a giant x4 hits x2).",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "meleeDamageCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most the melee damage is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "meleeAttackSpeedExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Melee attack speed = divided by size to this power, the counterweight of the melee damage. 0.5: a square root, a giant x4 swings twice as slowly. 0: as a man.",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "meleeAttackSpeedCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most the melee attack speed is divided by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "hearing",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether a body taller than a man hears as big as it is: from the middle of its body, and at full volume up to its melee reach plus hearingMargin, then fading over the usual distance. A man hears as before.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "explosion",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether the explosions of a big body's abilities follow its size: the area touched, the blocks broken and the damage. The griefing setting and protected areas still apply.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "explosionExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Explosion radius = size to this power. 0.333: a cube root, softer than the reach (a body x8 blows x2).",
+"default": "0.333",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "explosionCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most an explosion's radius is multiplied by.",
+"default": "2.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "explosionDamageExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Explosion damage = size to this power. 0.5: a square root, as the damage of abilities (a giant x4 hurts x2).",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "explosionDamageCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most an explosion's damage is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "hearingMargin",
+"file": "server",
+"section": "sizeSystem",
+"text": "Blocks added to the melee reach before sounds start to fade, for a big body (a 12-block giant: 12.9 + 4).",
+"default": "4.0",
+"range": [
+"0.0",
+"64.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "visuals",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether the particles and sounds of a big body's abilities follow its size: particle effects grown by the reach factor (spread, speed, particle size), sounds heard further by the same factor and lower (pitch divided by the cube root of the size, never under 0.5). A man's look and sound as before.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "body",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether a body grown by its SIZE (a race, an effect) walks slower, jumps higher, falls further without harm, has more health, heals more from a full stomach and is harder to push. SIZE only: a form's height does not count, forms declare their own. Health keeps its share when the size changes. A man, or a smaller body, as before.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "walkSlowExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Walking, running and in-air speed (a jump's steering, a flight's) divided by size to this power: a big body is slower than a man. 0.0833: a twelfth root, a body x4 walks / 1.12. Under 1, the creator's slider: a little faster. Abilities' moves and swimming keep theirs.",
+"default": "0.08333333333333333",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "walkSlowCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most the walking speed is divided by.",
+"default": "1.25",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "jumpExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Jump height = a man's 1.25 blocks x size to this power. 1: in proportion, a body x4 jumps 5 blocks.",
+"default": "1.0",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "jumpCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most the jump height is multiplied by (8: 10 blocks).",
+"default": "8.0",
+"range": [
+"1.0",
+"50.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fallExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Height fallen without harm = a man's 3 blocks x size to this power. 1: in proportion.",
+"default": "1.0",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fallCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most the height fallen without harm is multiplied by (10: 30 blocks).",
+"default": "10.0",
+"range": [
+"1.0",
+"50.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "healthExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Max health = size to this power, Doriki and forms included. 0.5: a square root, a body x4 has x2.",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "healthCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most the max health is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "regenExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Each heal of the natural regeneration (a full stomach, saturation) = size to this power, at the same rhythm and for the same hunger. 0.5: a square root, as the max health (a giant x4 heals x2). Potions and abilities heal as before.",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "regenCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most each heal of the natural regeneration is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sturdinessExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "A push the body takes (the knockback of a blow or a hit, the pushes of akumalib:size_pushes) is divided by size to this power. 0.5: a square root, a giant x4 is pushed half as far.",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sturdinessCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most a push the body takes is divided by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "knockback",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether a big body pushes as big as it is: the knockback of its blows and ability hits, and the pushes of the abilities listed in akumalib:size_pushes, go further (sideways by the factor, upwards by its square root, so the whole flight grows by the factor). A man pushes as before.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "knockbackExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Knockback = size to this power. 0.5: a square root, as the reach (a 12-block giant pushes x2.58).",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "knockbackCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most a knockback is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "movement",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether a big body's dashes, leaps and charges cover distance by its size: the abilities with a dash component, AkumaLib's move abilities and those listed in akumalib:size_moves throw their user further (sideways by the factor, upwards by its square root, so a leap's whole arc grows by it). A man moves as before.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "movementExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Movement = size to this power. 0.5: a square root, as the reach (a 12-block giant dashes x2.58).",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "movementCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most a movement is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "spotted",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether a body grown by its SIZE (a race, an effect) is spotted from farther: mobs see it and keep following it from their follow range x the factor below. A man, or a smaller body, as before.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "spottedExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Distance a body is spotted and followed from = the mob's follow range x size to this power. 0.5: a square root, a giant x4 is spotted twice as far.",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "spottedCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most that distance is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "cooldownExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "An ability's cooldown = size to this power, players and NPCs. 0.2165: a body x4 (a giant) waits x1.35, x2 waits x1.16. 0: as a man. An exempt ability (akumalib:size_exempt) waits as a man's.",
+"default": "0.2165",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "cooldownCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most a cooldown is multiplied by.",
+"default": "1.5",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fallDamageExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "Past the safe height (a man's 3 blocks x SIZE), each block fallen hurts x size to this power. 0.5: a square root, a giant x4 takes x2 a block. Only while body is true.",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fallDamageCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most each block fallen is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sprintExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "The hunger a sprint costs (running, a sprinting jump) = x size to this power. 0.5: a giant x4 tires x2. Walking, resting and healing cost as before. Only while body is true.",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sprintCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most a sprint's hunger is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sinkExponent",
+"file": "server",
+"section": "sizeSystem",
+"text": "How fast the body sinks in water while it does not swim up (no jump key) = x size to this power: the water's pull on it, so its sinking speed. 0.5: a square root, a giant x4 sinks x2. Swimming up, rising and a fruit user's own pull as before. Only while body is true.",
+"default": "0.5",
+"range": [
+"0.0",
+"1.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sinkCeiling",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most the sinking speed is multiplied by.",
+"default": "3.0",
+"range": [
+"1.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "liftRatio",
+"file": "server",
+"section": "sizeSystem",
+"text": "A grab does not take a body more than this many times bigger than its user (size against size): a man cannot lift a giant x4, a giant lifts a man. 0: no limit.",
+"default": "2.0",
+"range": [
+"0.0",
+"50.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sizeCurveStart",
+"file": "server",
+"section": "sizeSystem",
+"text": "The curve of the size. A body's base (its race x the slider, its own size) is never braked; what forms and effects add is free while the total stays under this, then past max(base, this) it grows as softness x ln(1 + excess / softness): a man in a form +3.44 is 4.40, a body of 6.67 in it 8.67. Box, drawing, body and abilities alike.",
+"default": "4.0",
+"range": [
+"1.0",
+"50.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sizeCurveSoftness",
+"file": "server",
+"section": "sizeSystem",
+"text": "How gently the curve above bends. 2 makes 16 past the start +4.39. 0: no curve.",
+"default": "2.0",
+"range": [
+"0.0",
+"50.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sizeLimit",
+"file": "server",
+"section": "sizeSystem",
+"text": "The most any body's size ever reaches, a guard against piled-up sizes (16: 28.8 blocks high). 0: none. Minecraft's own scale stops at 16 in any case.",
+"default": "16.0",
+"range": [
+"0.0",
+"16.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"on 1.20.1": {
+"range": [
+"0.0",
+"50.0"
+]
+}
+},
+{
+"key": "mountMaxSize",
+"file": "server",
+"section": "sizeSystem",
+"text": "A body whose SIZE is over this cannot ride a vanilla mount or vehicle (horse, boat, minecart...) and gets off one it rides. 2.125 is a SIZE 2 race at the top of its slider (+6.25 %). Mods' own mounts are not touched. 0: no limit.",
+"default": "2.125",
+"range": [
+"0.0",
+"50.0"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sizeSlider",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether the character creator shows its size slider and the players' bodies take the share it gives. false: no slider in the book, every player at his race's size; each player's setting is kept, not erased, and comes back when this is true again. Applied at a config reload or a restart, to the players online too.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "raceBaseSizes",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether a race's declared base size counts (AkumaRaces.setSize: a fishman 1.25, a giant 4). false: every race has a man's size (1), giants too; the slider, if on, works on 1. For one race only, use a data pack. Applied at a config reload or a restart, to the players online too.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sizeSliderUnderOne",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether a body the slider made smaller than a man follows the curves below 1 (less health, reach...). false: such a body is only smaller, with a man's figures.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "sizeInPvp",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether the damage and the knockback between two players follow the size. false: a player hits and pushes another as a man would; the body, the reach and the rest still follow. Mobs and NPCs: no change.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "bodyReachMenus",
+"file": "server",
+"section": "sizeSystem",
+"text": "Whether a wandering trader's trade goes on as far as a big body reaches. false: a man's 4 blocks, giants too. A chest's menu (and every block that holds things) follows the body's reach either way: Minecraft measures it so.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixStructureSpawnerPlacement",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi's structure spawners (camps, bases, trainers' houses) move each mob up to two blocks aside without looking, so mobs often appear inside walls. true: AkumaLib places each mob where its whole body fits, on solid ground, near the spawner. false: the base mod's own placement.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixCapabilityLookups",
+"file": "server",
+"section": "baseModFixes",
+"text": "Every time anything reads Mine Mine no Mi's data on an entity (stats, fruit, haki, abilities...), each of its 15 data holders builds a new object, whether it is the one asked for or not: tens of them per mob and per tick. true: each holder builds its answer once and hands the same one back. false: the base mod's own behaviour. Nothing changes in game either way; this only saves memory churn.",
+"default": "true",
+"lines": [
+"1.20.1"
+]
+},
+{
+"key": "fixInventoryScan",
+"file": "server",
+"section": "baseModFixes",
+"text": "Every tick, for every living entity, Mine Mine no Mi copies the whole inventory into a new list and looks in it for items conjured by an ability that has ended. Nothing in the base mod marks an item that way, so the search never finds anything. true: AkumaLib first checks, without copying, whether any item carries the mark, and only then lets the base mod's search run. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixParticlePackets",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi sends each of its plain particles to every player of the dimension, however far: its distance test compares each player with themselves. true: a particle goes to the players within 512 blocks of it, which is the distance the base mod wrote. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixWorldgenMobs",
+"file": "server",
+"section": "baseModFixes",
+"text": "Minecraft creates the animals of a new chunk on a world generation thread. Mine Mine no Mi's Humandrill reads a chunk while it is created there, which can freeze world creation at 'Preparing spawn area' for good on some seeds; its gorillas use the world's own random generator from that thread. true: both are created without reaching into the world. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixMotionPackets",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi lifts Minecraft's limit on the speed a server sends to its clients, but the packet still holds it in 16 bits: above 4.096 blocks a tick the number wraps round, and the other players see a launch go the opposite way (multiplayer only). true: such a speed is sent as the largest the packet can hold, in the right direction. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixCrashGuards",
+"file": "server",
+"section": "baseModFixes",
+"text": "Guards eight places where Mine Mine no Mi can crash the game, kick a player or freeze the server: a list changed while it is read (the 'In Event' effect, a lookout animal's memory), a combat bar slot past the last one, an owner-bound item with no owner, a weighted pick that loops for ever, a packet meant for the server sent to a client at respawn, a boss hit or checked before its revenge meters exist, and a Yami Yami no Mi stock of absorbed blocks too big for a client to read at login, capped at 30 000 blocks. true: each is handled without the fault. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixSaveLoad",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi saves several things one way and reads them back another: loyalty is rounded down at every login, the list of active transformations keeps only the first, a cooldown bar restarts full after a sync, the blocks absorbed by the Yami Yami no Mi are shuffled between kinds, and its NPCs are healed to full and stop despawning at every reload. true: each is read back as it was saved. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixAbilityEvents",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi sets up every part of an ability again each time parts are added to it, two or three times per ability. With 'Anime Scream' on, many techniques are shouted twice in chat; the stack counter is counted twice; and on screen the ready and cooldown flashes of the combat bar are drawn two or three times a frame. true: each part is set up once. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixAbilitiesAcrossDeath",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi ends none of a player's running techniques when they die, or when they leave the End. The technique is saved as 'running' and comes back that way on the new body, without ever having been started there: its bonuses are missing, it keeps draining, and some techniques stay stuck until the player logs out. true: every running technique is ended first, as the base mod does at logout. false: the base mod's own behaviour (addon techniques that asked to be stopped at death still are).",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixCombatChecks",
+"file": "server",
+"section": "baseModFixes",
+"text": "Three tests of Mine Mine no Mi's combat code look in the wrong place or the wrong way round: an explosion set off at a distance looks for victims around its caster, so it hurts nobody (Gastanet, Death Wink); the fire ring of Dai Enkai spares enemies and hits allies; and an NPC that blows blocks up with its own body as the source vanishes once it has broken enough of them; and its projectiles go through a creature made of several parts (the Ender Dragon, a big boss) without hurting it. true: each is put right. A sword's sweep also no longer deals the main blow's technique damage to the bodies beside it. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixLostItems",
+"file": "server",
+"section": "baseModFixes",
+"text": "Four things of Mine Mine no Mi destroy what they should not: the MH5 gas cloud kills everything within 100 blocks whenever it leaves the world, even when its chunk merely unloads; a Straw Doll lying below Y = -1 takes its owner's totems away on every tick; a Sake Cup used from the off hand wipes the enchantments and name of the item in the main hand; and a dropped Devil Fruit vanishes near a hopper or a fox even when 'One Fruit per World' is off. true: each is put right. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixPartLookups",
+"file": "server",
+"section": "baseModFixes",
+"text": "Every time the game measures the distance to a living entity - several times per mob and per tick, for targeting, looking and despawning - Mine Mine no Mi searches that entity's abilities two or three times for a transformation made of several parts. true: the answer is kept for the tick. false: the base mod's own behaviour. Nothing changes in game either way.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixAbilityDataReads",
+"file": "server",
+"section": "baseModFixes",
+"text": "To answer the simplest question about an entity's abilities - is this one unlocked, is that one equipped, which ones are there - Mine Mine no Mi copies the whole list first, and it asks on every tick for every living entity, animals and monsters with no ability included. true: the lists are read in place. false: the base mod's own behaviour. Nothing changes in game either way.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixWeaknessResync",
+"file": "server",
+"section": "baseModFixes",
+"text": "While a Devil Fruit user stands in water or near kairoseki, Mine Mine no Mi applies the weakness effect again and disables every ability again on every tick, and sends both to the player and to everyone who sees them: 40 packets a second per player. true: each is renewed when half its time is left, which is about 3 packets a second. false: the base mod's own behaviour. The weakness never lapses either way.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixAbilityWorldWork",
+"file": "server",
+"section": "baseModFixes",
+"text": "Some Mine Mine no Mi abilities aim with a ray 1024 blocks long, which loads or generates every chunk it crosses, and queue their blocks in a list that is moved whole for each block placed. true: the ray stops where the loaded world stops, the queue is emptied without moving it, and a world with no protected area is not searched for one. false: the base mod's own behaviour. Abilities hit and build the same either way.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixNpcBookkeeping",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi keeps every pirate NPC that ever spawned in a list it walks whenever two pirates meet, and its sea animals search for coated boats on every try and read about 30 000 blocks a second each looking for kairoseki. true: a dead pirate leaves the list, the boat search runs once a second as written, and the block search is skipped where no such block can be. false: the base mod's own behaviour. NPCs behave the same either way.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixPacketChecks",
+"file": "server",
+"section": "baseModFixes",
+"text": "Several things a Mine Mine no Mi screen refuses - selling to a trader that takes no more, buying with a full inventory, healing in the wrong place, starting a challenge in combat - are refused by the screen only. true: the server checks them too. false: the base mod's own behaviour. Nothing changes for a player who uses the screens.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixProtectionRules",
+"file": "server",
+"section": "baseModFixes",
+"text": "An explosion that goes off beside a Mine Mine no Mi protected area destroys inside it, and the extended One Fruit rule reads half a million blocks each time a player closes a container, then empties containers without saving them, but lets a fruit be hung in an item frame; its captains and notorious NPCs draw fruits already taken. true: each block of an explosion is asked for its own area, the containers are read from the chunks and saved, no fruit stays in a frame under that rule, an NPC draws only a fruit nobody has. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixChallengeWorlds",
+"file": "server",
+"section": "baseModFixes",
+"text": "A Mine Mine no Mi challenge keeps 99 chunks of its arena loaded for good once it has ended, in every player's challenge dimension, and in single player a second world opened in the same session uses the challenge data of the first. true: the chunks are released, and each world uses its own data. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixHitScan",
+"file": "server",
+"section": "baseModFixes",
+"text": "Guns and the instant techniques of Mine Mine no Mi shoot through walls, and of two targets in line can hit the farther one. true: the shot stops at the first block and hits the nearest target. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixModeKey",
+"file": "server",
+"section": "baseModFixes",
+"text": "In Mine Mine no Mi, the key that changes a technique's mode first asks whether the technique can be used, and for a transformation that question ends the transformation that is running, even another one. It also refuses while the technique is on cooldown, disabled, or cannot be used where the player stands. true: the mode is a choice for later, changed whatever the technique's state, and nothing is stopped. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixImbuingDurability",
+"file": "server",
+"section": "baseModFixes",
+"text": "While imbuing Haki is on, Mine Mine no Mi stops every item of the user from wearing out: the weapon, but also armour, shield, elytra and tools. true: only the item held, in either hand, is spared. false: the base mod's own behaviour, nothing wears out.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixAbilitySpikes",
+"file": "server",
+"section": "baseModFixes",
+"text": "Three things Mine Mine no Mi does in a single tick, freezing the server meanwhile: Raigo's crater (up to 735 000 blocks), Liberation's volley (up to 1024 projectiles), and the block queue of Ice Age and others, which takes the whole tick. true: the crater is dug and the volley falls over a few ticks, and the queue takes 15 ms per tick. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixLogiaAbsoluteDamage",
+"file": "server",
+"section": "baseModFixes",
+"text": "A Mine Mine no Mi Logia body lets the void and the /kill command through no more than a sword: a Logia who falls out of the world falls for ever, and an operator cannot kill one. true: the damage Minecraft marks as passing every invulnerability (the void, /kill) is taken. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.20.1"
+]
+},
+{
+"key": "fixRefusedPress",
+"file": "server",
+"section": "baseModFixes",
+"text": "In Mine Mine no Mi, pressing a lasting technique first stops the other lasting techniques of the player, and only then asks the technique whether it may start: a press that is refused (nothing in reach, nothing to give back, no ammunition) still ends the technique that was running, and starts its cooldown. true: the technique is asked first, and a refused press stops nothing. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixChestTheft",
+"file": "server",
+"section": "baseModFixes",
+"text": "In a marine or a revolutionary building, Mine Mine no Mi takes every chest window a player opens for a theft from the building: his own ender chest, or a store of his own that a mod shows in a chest window, cost a marine loyalty or set the guards on anyone else. true: only a chest that stands in the world (a block, a chest boat or minecart) counts. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixRiderLeaving",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi lets a player ride a player whose form carries. When the rider leaves the game, Minecraft removes his mount with him, as it does a horse: the carrying player is taken out of the world while still connected, until he logs in again. true: the rider is taken off first. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixBlockTravel",
+"file": "server",
+"section": "baseModFixes",
+"text": "A Logia travels through the blocks of its element (sand, ice, snow...). In Mine Mine no Mi the travel goes on while its user's abilities are disabled (seastone, a net, handcuffs, water), in a protected area that refuses it, and its flight stays when the power is taken away inside a block. true: the blocks close, the flight ends, and he smothers in a block like anybody. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixDoubleThrow",
+"file": "server",
+"section": "baseModFixes",
+"text": "A technique that hurts a player and then throws him sends that player his throw twice in the same tick. Now and then his game applies both, and he flies nearly twice as far and higher. true: the throw is sent once. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixMorphPoseSize",
+"file": "server",
+"section": "baseModFixes",
+"text": "When the game asks how big a transformed body would be in another pose, Mine Mine no Mi answers with the size of the pose it is in now. A form that is smaller crouched than standing (most Zoan forms) therefore stands up under a ceiling too low for it, takes suffocation damage there, and can no longer crouch until the form is dropped. true: the size of the pose asked about, as the game expects. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixNpcMeleeWalk",
+"file": "server",
+"section": "baseModFixes",
+"text": "A Mine Mine no Mi NPC with a big body (a full Zoan form, a giant) counts as arrived a block or two before its target, just out of its own melee reach, and stands there without a blow as long as the target does not move. true: it walks those last blocks. false: the game's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"key": "fixLateServerTechniques",
+"file": "server",
+"section": "baseModFixes",
+"text": "On a late server, Mine Mine no Mi moves a lasting technique and a charge by the real time each tick took, and runs the technique's work again in the same tick to make up: its blows come closer than the 10 ticks a target is invulnerable after a hit, and some of them are lost. true: a technique and a charge move one game tick a tick, as the world around them does; a cooldown keeps the real time. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixFlightSpeedPacket",
+"file": "server",
+"section": "baseModFixes",
+"text": "While a Devil Fruit flight is on, Mine Mine no Mi tells the game the player's flying speed is 0. A player who goes into creative mode during that flight keeps that 0 for good: creative flight switches on and never climbs. true: his game is always sent his real flying speed. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixFlightLeftOn",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi never ends a Devil Fruit's free flight (sand, gas, smoke...) when its player goes into creative or spectator mode in the air: he hangs with no gravity, creative flight does not move him, and the fruit's flight is still on when he is back in survival. true: that flight ends with the mode, and nothing of it stays once the ability is gone. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"key": "fixFlightKick",
+"file": "server",
+"section": "baseModFixes",
+"text": "On a server that does not allow flying (allow-flight=false in server.properties, the default), a player who ends a Devil Fruit flight in the air after more than 4 seconds is kicked for floating too long. true: the time spent in that flight is not counted; the time in the air after it is. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.4.0"
+},
+{
+"key": "fixClimaTactTag",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi's Art of Weather techniques (Weather Ball, Weather Egg, Gust Sword and the tempos) accept only its own three Clima-Tacts, although its item tag mineminenomi:clima_tacts already gives the weather-ball charges to any weapon in it. true: any item in that tag can use the techniques (a data pack adds a weapon to the tag). false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixLandStructures",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi starts its land structures (camps, arenas, forts, bandit houses, marine bases and towers, the trainers' buildings) on the first block from the sky, water included: a camp on a lake, a fort half in the sea. true: such a start is checked at its centre and its four corners (no water, river or beach, an allowed biome) and over its whole ground (under a quarter below sea level); a bad one is moved up to 32 blocks, the same way for a given seed, and dropped only when no place nearby passes. Only new chunks change. false: the base mod's own placement. Ships keep to the water either way.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"key": "fixNpcSeats",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi 1.21.1 seats whoever rides one of its NPCs under the NPC's feet, and an NPC on a mount higher than a player on it. true: a rider sits on top of the NPC, as on any mob, and an NPC on a mount sits as a player does, as in Mine Mine no Mi 1.20.1. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"key": "fixEffectKinds",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi 1.21.1 asks what kind an effect is in a way that is never true, so the rules that hang on it stopped: Vanish and the Suke and Doa invisibility hide nothing, handcuffs and nets neither hold nor wear down, a key opens nothing, a cola quenches no thirst, riders share no effect, bound NPCs still use abilities... true: the effect is read as Mine Mine no Mi 1.20.1 read it. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"key": "fixTechniquePhysics",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi 1.21.1 runs its techniques before the player's own tick, which then makes the player collide again: Free Swimming, a body out of itself and the techniques that pass through blocks stop at every wall. true: that reset is done before the techniques, as in Mine Mine no Mi 1.20.1, so they pass through. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"key": "fixRespawnAbilities",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi 1.21.1 empties the ability bar at a death: the respawned player is given a copy of his ability data first, and the base mod's own death rules then read the old data over that copy, which loses the equipped abilities. true: the death rules start from fresh ability data, as in Mine Mine no Mi 1.20.1, so the bar and its cooldowns come back. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.1.0"
+},
+{
+"key": "abilityBlockEvents",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi's abilities change blocks without telling the other mods, so a mod that protects claimed land (FTB Chunks and the like) cannot stop them. true: a block changed by an ability in a player's or a mob's name posts the usual Forge block event, and is left alone when a mod cancels it. Other mods count those events too (statistics, quests), and each block costs one. false, the default: the base mod's own behaviour.",
+"default": "false",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "overlayEnabled",
+"file": "client",
+"section": "overlay",
+"text": "Enable or disable the block zone overlay. When active, blocks affected by a zone ability are highlighted (for instance a zone that makes the blocks it covers hurt to stand on).",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixInfiniteEffects",
+"file": "client",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi's rendering code takes every effect of endless duration off an entity as soon as it is drawn: the icon goes, and the client no longer knows the effect is there. true: endless effects are left alone. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixClientState",
+"file": "client",
+"section": "baseModFixes",
+"text": "Three things Mine Mine no Mi's client loses track of: the hotbar keys you chose are put back to 1-9 when you leave combat mode, and stay unbound if you leave a server while in it; the Drums of Liberation are silent and never stop; and a list of ability icons grows for the whole session. Also drawing faults: glowing entities lose their team's colour; what is drawn after the handcuffs or Punk Cross is shifted; frozen mobs of a kind all face the same way; lightning discharges share their bolts; and under a partial morph (Gear Fifth) a punching arm's Haki hangs by the side, and full-body Haki is not drawn; a morph on one mob hides parts of every mob of its kind (a fruit-using Marine captain left every captain without a torso); and arrows stuck in a full form whose parts are hidden (a missile, a beast's run form) crash the game; and in first person with an item in hand, your full form is drawn as the man in the inventory. true: all are put right. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixRenderTypes",
+"file": "client",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi builds a new render type each time it draws an ability effect on a body. true: each is built once and kept. false: the base mod's own behaviour. Nothing changes on screen.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixMorphSkins",
+"file": "client",
+"section": "baseModFixes",
+"text": "In nine Mine Mine no Mi morphs that keep the player's own body (Mini, Deka, Gomu Gigant, Hana wings...), a player with a wide-armed skin is drawn with the slim-armed model. true: each skin gets its own model. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixPlayerBodyMorphs",
+"file": "client",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi's forms that are the player's own body, larger or smaller (Deka, Gomu Gigant, Hito Daibutsu, Mini, Inga Zarashi, Volt Amaru, and addons' forms made the same way), are drawn with the armour as the only thing on the body: cape, head slot and every layer other mods add to players are lost. true: the player's own renderer draws them, at the form's size, with all of it. false: the base mod's own behaviour. Nothing changes on the server.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixArmorTextureLookups",
+"file": "client",
+"section": "baseModFixes",
+"text": "For each dyeable armour piece of each entity, on each frame, Mine Mine no Mi asks the resource packs whether the piece has a plain texture. true: the answer is remembered until resources are reloaded. false: the base mod's own behaviour. Nothing changes on screen.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "skipIdleLayers",
+"file": "client",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi adds fifteen drawing layers to every living entity. For each entity on screen, on each frame, each of them works out whether it has something to draw, and for nearly every mob it has not. true: an entity with no effect, no equipped ability, no morph and no race to draw is passed over by all fifteen at once. false: the base mod's own behaviour. Nothing changes on screen.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixNpcArmour",
+"file": "client",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi draws the armour of its humanoid NPCs (and of every addon's NPC drawn the same way) on the NPC's own body model: a cloth piece (a uniform, a jacket, trousers) lies flat on the skin with half its texture, and mostly vanishes. true: they wear it on the player's armour models, as a player does. false: the base mod's own behaviour. Pieces with a model of their own (hats, masks, capes) look the same.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "fixClothes",
+"file": "client",
+"section": "baseModFixes",
+"text": "Fixes of Mine Mine no Mi's clothes. true: a captain's or fluffy cape worn in Curios over a top is drawn around it (it vanished under it); a player's 2D tops and belts sit just outside the skin's second layer (they flickered with it or went under it), and so do 2D hats and glasses worn in Curios; coplanar cubes of some 3D pieces no longer flicker (read at a resource reload, F3+T); the Marine shirt has short sleeves and an undyed bandana is dark grey. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"key": "gridBook",
+"file": "client",
+"section": "characterCreator",
+"text": "true: the character creator is AkumaLib's book, each tab a grid of choices with the chosen one's details and a preview of the character. false: Mine Mine no Mi's own screen, with its arrows.",
+"default": "true",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+}
+],
+"commands": [
+{
+"command": "/akumalib art teach <student> <art>",
+"level": 0,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"A master offers to teach an art to a player close by.",
+"utilities/taught-arts.md"
+]
+},
+{
+"command": "/akumalib art accept",
+"level": 0,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"The student accepts the lesson.",
+"utilities/taught-arts.md"
+]
+},
+{
+"command": "/akumalib art grant <player> <art>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Gives an art, without a master or a trial.",
+"utilities/taught-arts.md"
+]
+},
+{
+"command": "/akumalib art revoke <player> <art>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Takes it back.",
+"utilities/taught-arts.md"
+]
+},
+{
+"command": "/akumalib faction strikes show [<player>]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"The strikes of a civilian today.",
+"core-concepts/civilian-faction.md"
+]
+},
+{
+"command": "/akumalib faction strikes clear [<player>]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Forgets them.",
+"core-concepts/civilian-faction.md"
+]
+},
+{
+"command": "/akumalib faction peak show [<player>]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"The highest bounty the player ever had, against what lets them become a civilian again.",
+"core-concepts/civilian-faction.md"
+]
+},
+{
+"command": "/akumalib faction peak set <amount> [<player>]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Changes that figure.",
+"core-concepts/civilian-faction.md"
+]
+},
+{
+"command": "/akumalib faction prison send [<player> [<minutes> [<level>]]]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Sends a pirate to prison now. Without minutes, for the time their bounty gives. When the time is over, they come out a civilian: to keep them a pirate, use `lift` before. The level, 1 to 6, is for a prison that has levels.",
+"core-concepts/civilian-faction.md"
+]
+},
+{
+"command": "/akumalib faction prison end [<player>]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"The time is served: they come out a civilian.",
+"core-concepts/civilian-faction.md"
+]
+},
+{
+"command": "/akumalib faction prison lift [<player>]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"They come out, still a pirate.",
+"core-concepts/civilian-faction.md"
+]
+},
+{
+"command": "/akumalib faction fading show [<player>]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Where the fading of their bounty stands.",
+"core-concepts/civilian-faction.md"
+]
+},
+{
+"command": "/akumalib faction fading skip_quiet [<player>]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Ends the quiet days that come before the fading.",
+"core-concepts/civilian-faction.md"
+]
+},
+{
+"command": "/akumalib faction fading skip_day [<player>]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Goes one day further in the fading.",
+"core-concepts/civilian-faction.md"
+]
+},
+{
+"command": "/akumalib tint set <targets> <settings>",
+"level": "canUse",
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Colours the forms of these players. The settings: one colour or two, then an opacity, a mode, and the parts.",
+"utilities/form-tints.md"
+]
+},
+{
+"command": "/akumalib tint clear <targets> [<parts>]",
+"level": "canUse",
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Takes the colour off, or off these parts only.",
+"utilities/form-tints.md"
+]
+},
+{
+"command": "/akumalib tint show <target>",
+"level": "canUse",
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"The colours a player has.",
+"utilities/form-tints.md"
+]
+},
+{
+"command": "/akumalib fruitboxes",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"How the Devil Fruit boxes draw now.",
+"loot-injection/devil-fruit-boxes.md"
+]
+},
+{
+"command": "/akumalib fruitboxes mode normal",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Each box draws from its own fruits.",
+"loot-injection/devil-fruit-boxes.md"
+]
+},
+{
+"command": "/akumalib fruitboxes mode mixed",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Every fruit is in every box.",
+"loot-injection/devil-fruit-boxes.md"
+]
+},
+{
+"command": "/akumalib fruitboxes weights equal",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"In a mixed box, every fruit has the same chance.",
+"loot-injection/devil-fruit-boxes.md"
+]
+},
+{
+"command": "/akumalib fruitboxes weights kept",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"In a mixed box, a rare fruit stays rare.",
+"loot-injection/devil-fruit-boxes.md"
+]
+},
+{
+"command": "/akumalib npcfruit <targets> clear",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Takes it off.",
+"utilities/npc-fruits.md#akumalib-npcfruit"
+]
+},
+{
+"command": "/akumalib npcfruit <targets> <fruit>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Gives a Devil Fruit to NPCs or creatures, and lists the abilities they will use.",
+"utilities/npc-fruits.md#akumalib-npcfruit"
+]
+},
+{
+"command": "/akumalib smile give <targets> <zoan>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Gives a SMILE of this Zoan, drawn as usual.",
+"utilities/smiles.md#test-it"
+]
+},
+{
+"command": "/akumalib smile give <targets> <zoan> random",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"The same.",
+"utilities/smiles.md#test-it"
+]
+},
+{
+"command": "/akumalib smile give <targets> <zoan> success",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Gives one that works.",
+"utilities/smiles.md#test-it"
+]
+},
+{
+"command": "/akumalib smile give <targets> <zoan> failure [<form>]",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Gives one that fails, into this form if you name one.",
+"utilities/smiles.md#test-it"
+]
+},
+{
+"command": "/akumalib smile identify <targets>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"The SMILE in the hand of these players then names its Zoan. Not whether it works.",
+"utilities/smiles.md#test-it"
+]
+},
+{
+"command": "/akumalib smile info",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"What the SMILE in your hand will do.",
+"utilities/smiles.md#test-it"
+]
+},
+{
+"command": "/akumalib spawnsize <targets>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"How much these entities grew with the one who made them, and why.",
+"size/written-sizes.md"
+]
+},
+{
+"command": "/akumalib searchsize <player>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Lists the last searches of this player's abilities, and whether they grew with their size. The first call starts it.",
+"size/written-sizes.md#searches"
+]
+},
+{
+"command": "/akumalib events list",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"What runs, and when the next ones come.",
+"utilities/world-events.md"
+]
+},
+{
+"command": "/akumalib events start <type>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Starts one near you, now.",
+"utilities/world-events.md"
+]
+},
+{
+"command": "/akumalib events stop <id>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Stops one. Its number is in the list.",
+"utilities/world-events.md"
+]
+},
+{
+"command": "/akumalib events next <type> <seconds>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Changes when the next one comes.",
+"utilities/world-events.md"
+]
+},
+{
+"command": "/fruits",
+"level": "FruitRegister.permission",
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Opens the book of every fruit: free, on the ground, carried or eaten. Only when Mine Mine no Mi keeps one fruit of each kind per world.",
+"loot-injection/devil-fruit-boxes.md"
+]
+},
+{
+"command": "/profession choose <profession>",
+"level": 0,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Takes a first profession, in Crew mode, or the next one when `maxTrades` allows it. To change one, ask an operator to reset you.",
+"professions/index.md"
+]
+},
+{
+"command": "/profession mode",
+"level": 0,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"The mode of the server, and your own professions.",
+"professions/index.md"
+]
+},
+{
+"command": "/profession reset <player>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Takes every profession back, with its level.",
+"professions/index.md"
+]
+},
+{
+"command": "/profession get <player> <profession>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"A level and its XP.",
+"professions/index.md"
+]
+},
+{
+"command": "/profession set <player> <profession> <level>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Writes a level, whatever the mode.",
+"professions/index.md"
+]
+},
+{
+"command": "/profession addxp <player> <profession> <amount>",
+"level": 2,
+"lines": [
+"1.21.1",
+"1.20.1"
+],
+"text": [
+"Gives XP as the game does: the multipliers and the mode count.",
+"professions/index.md"
+]
+}
+],
+"tags": [
+{
+"name": "abilities/form_keeps_reach",
+"text": [
+"Forms whose own bonus of reach stays, on top of what their size gives.",
+"size/body.md#melee"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "abilities/npc_no_gap",
+"text": [
+"An NPC may use these at once after another technique.",
+"utilities/npc-fruits.md#readable-fights-against-npcs"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "abilities/npc_no_wind_up",
+"text": [
+"An NPC never announces these.",
+"utilities/npc-fruits.md#readable-fights-against-npcs"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "abilities/npc_wind_up",
+"text": [
+"An NPC always announces these.",
+"utilities/npc-fruits.md#readable-fights-against-npcs"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "abilities/size_body_shapes",
+"text": [
+"Shapes of blocks that shut their user in, a dome or a cage: they follow the whole body, not its reach.",
+"size/written-sizes.md#searches"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "abilities/size_exempt",
+"text": [
+"Never follow the size: Haki, a fixed amount, a heal.",
+"size/index.md#hand"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "abilities/size_form_made",
+"text": [
+"Made for one form, whose size is in their figures already: they follow `SIZE` alone.",
+"size/forms.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "abilities/size_melee",
+"text": [
+"Close blows: they reach as far as the arm of the body.",
+"size/body.md#melee"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "abilities/size_moves",
+"text": [
+"Throw their user with a speed of their own.",
+"size/index.md#hand"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "abilities/size_pushes",
+"text": [
+"Throw a body with a speed of their own.",
+"size/index.md#hand"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "abilities/size_search_exempt",
+"text": [
+"Their searches for bodies are left as written.",
+"size/written-sizes.md#searches"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "block/logia_land_decor",
+"text": [
+"What a Logia's land stands on its ground: canes, stacks. Another land takes it away.",
+"ability-base-classes/logia-terrain.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "block/logia_land_ground",
+"text": [
+"The ground a Logia's land lays: other lands take it as ground.",
+"ability-base-classes/logia-terrain.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "block/logia_soil",
+"text": [
+"Ground wherever it lies, in a building too: dirt, sand, snow.",
+"ability-base-classes/logia-terrain.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "block/logia_terrain",
+"text": [
+"What a Logia's land may take: soil, rock, ice, ores.",
+"ability-base-classes/logia-terrain.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "block/underground/around",
+"text": [
+"Passed beside the ground you travel in, never alone: rock, roots, trunks.",
+"ability-base-classes/underground.md"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "block/underground/hard",
+"text": [
+"Stone and ores: for those who travel through more than earth.",
+"ability-base-classes/underground.md"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "block/underground/never",
+"text": [
+"Never passed and never dug: bedrock, obsidian.",
+"ability-base-classes/underground.md"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "block/underground/soft",
+"text": [
+"Earth, sand, gravel, clay.",
+"ability-base-classes/underground.md"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "entity_type/blown_away",
+"text": [
+"Clouds that a wind blows away.",
+"utilities/effects.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "entity_type/bosses",
+"text": [
+"A hold lasts less long on these.",
+"utilities/bodies-and-places.md#shots"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "entity_type/humanoid_fruit_users",
+"text": [
+"Have a human body: they can take a Zoan and its hybrid.",
+"utilities/npc-fruits.md#akumalib-npcfruit"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "entity_type/size_exempt",
+"text": [
+"Never grow with the one who made them.",
+"size/written-sizes.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "entity_type/size_followers",
+"text": [
+"Creatures that follow the size system as players do. Empty at first.",
+"size/index.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "entity_type/size_inherits_by_call",
+"text": [
+"Grow by a call of their own code. A note for AkumaLib's own tests: it changes nothing in play.",
+"size/written-sizes.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "entity_type/size_life_exempt",
+"text": [
+"Projectiles of a big body that do not live longer to fly farther: they slow down and hover.",
+"size/written-sizes.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "entity_type/technique_clouds",
+"text": [
+"Storm clouds, for a technique that calls its lightning from the sky.",
+""
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "entity_type/thrown_weapons",
+"text": [
+"Thrown weapons. Turned back, they still belong to the one who threw them.",
+"utilities/bodies-and-places.md#shots"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "item/batons",
+"text": [
+"Batons, for the weapon techniques.",
+"ability-base-classes/weapon-techniques.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "item/blades",
+"text": [
+"What cuts, for a body that cuts hardly hurt.",
+"utilities/ability-helpers.md"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "item/makes_drunk",
+"text": [
+"Drinks that make drunk.",
+"utilities/effects.md"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "item/spears",
+"text": [
+"Spears, for the weapon techniques.",
+"ability-base-classes/weapon-techniques.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "item/turns_civilian_pirate",
+"text": [
+"A civilian who steals one becomes a pirate at once.",
+"core-concepts/civilian-faction.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "mob_effect/metal",
+"text": [
+"The body is of metal: lightning runs through it, rust bites it.",
+"utilities/effects.md#reactions"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "mob_effect/power_cut",
+"text": [
+"Cuts a Devil Fruit's power: the sea, seastone, a net.",
+"utilities/effects.md"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "mob_effect/rustproof",
+"text": [
+"A metal that rust does not bite.",
+"utilities/effects.md#reactions"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "mob_effect/silenced",
+"text": [
+"No sound reaches the body, none leaves it.",
+"utilities/effects.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "mob_effect/soaked",
+"text": [
+"The body is wet: lightning hurts it more.",
+"utilities/effects.md#reactions"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "mob_effect/unsociable",
+"text": [
+"Nobody warms to the body. For the mods with traders or a reputation, which ask `AkumaStates.unsociable`. Empty at first.",
+"utilities/effects.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "worldgen/structure/logia_land_open",
+"text": [
+"Structures whose ground a Logia's land takes. The buildings stay.",
+"ability-base-classes/logia-terrain.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+}
+],
+"folders": [
+{
+"name": "akumalib/dfboxes",
+"text": [
+"The fruits of the Devil Fruit boxes.",
+"loot-injection/devil-fruit-boxes.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "akumalib/fighting_styles",
+"text": [
+"The fighting styles on offer in the character creator.",
+"utilities/races-by-datapack.md#fighting-styles"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "akumalib/morph_transitions",
+"text": [
+"How long a form takes to come and go.",
+"size/forms.md#transformations"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "akumalib/races",
+"text": [
+"The races on offer, and their sizes.",
+"utilities/races-by-datapack.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "creature_spawns",
+"text": [
+"Where a creature or an NPC appears by itself.",
+"entities/creatures.md#spawning"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "data_maps/worldgen/biome/fog",
+"text": [
+"The fog of a biome. The folder is `akumalib` here, not your id.",
+"utilities/effects.md#shortsight"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "npc_kinds",
+"text": [
+"The share of women among NPCs.",
+"entities/npc-looks.md#women-among-the-base-mods-npcs"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "npc_names",
+"text": [
+"The names of NPCs.",
+"entities/npc-looks.md#names"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "professions",
+"text": [
+"The XP curve of a profession.",
+"professions/index.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "talent_webs",
+"text": [
+"The talents of a profession.",
+"professions/talent-webs.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "titles",
+"text": [
+"The titles players can wear.",
+"utilities/titles.md"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "trapping",
+"text": [
+"What a trap catches.",
+"entities/creatures.md#declaring-a-trap"
+],
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+}
+]
+}

@@ -152,4 +152,4 @@ What it may catch:
 
 - [Ready-made beasts](beasts.md)
 - [Register an entity](index.md)
-- [Command and saved data](../professions/command-and-saves.md): the advancement of a capture
+- [Advancements](../professions/advancements.md#akumalibcreature_capture): one for a capture

@@ -15,6 +15,8 @@ classes: [BoomerangProjectile, LatchingProjectile, LatchingProjectileRenderer, T
 
 Each one is registered like [any entity](index.md).
 
+For a shot that ends on the first body, and never touches a friend, call `SpentShot` in yours.
+
 ## Throw it
 
 <!-- code: BoneThrowAbility#main title="BoneThrowAbility.java" -->

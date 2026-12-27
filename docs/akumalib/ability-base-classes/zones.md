@@ -64,6 +64,8 @@ Set them in your constructor. Times are in ticks: 20 ticks are one second.
 | `endChargeBlocks`, `continuityTickBlocks`, `continuityEndBlocks` | when the zone opens, each tick (return `true`), when it closes: for work on blocks |
 | `affectsNonLivingEntities()` and `applyEffectToNonLivingEntityInZone(owner, target)` | for items, arrows, boats: write both, the first one returning `true` |
 
+For a zone that is no sphere, start from `DomainAbility`, its parent. To light the blocks of a place on the screen, `BlockOverlayManager`.
+
 To ask about the zone: `isEntityInZone(entity)`, `isPositionInZone(pos)`, `getZoneSize()`, `getCenterBlock()`.
 
 ## Sounds { #zone-sounds-zonesoundset }

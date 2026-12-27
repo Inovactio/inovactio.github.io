@@ -1,76 +1,55 @@
-# Test players
+---
+title: Test your addon
+description: Players for your game tests, a real challenge, a player far from the server, and a test that finds the sizes you forgot.
+classes: [TestPlayers, TestChallenge, LateGame, SizeAreaCheck, SizeGuard]
+---
 
-!!! note "AkumaLib 7.2.0, on 1.21.1 only"
-    New in AkumaLib 7.2.0, published for Minecraft 1.21.1 (NeoForge) only. The 1.20.1 line stays on 7.1.0, without it.
+# Test your addon
 
-*Since 7.2.0.* `com.inovactio.akumalib.api.testing.TestPlayers` gives an addon's game tests the players AkumaLib's own tests use. Each is a real `ServerPlayer` with a connection whose packets go nowhere, so whatever writes to a client (an ability, a screen, a sync) finds one. Not a `FakePlayer`: advancements, abilities and the player events take him as a player.
+For the game tests of your addon. To run only a few of them: [Work beside the library](../development.md#running-some-of-an-addons-game-tests).
 
-```java
-ServerPlayer visitor = TestPlayers.silent(helper.getLevel(), "visitor", helper.absoluteVec(new Vec3(2.5, 2, 2.5)));
-TestPlayers.among(visitor);              // now getNearestPlayer sees him
-try {
-    // ...
-} finally {
-    TestPlayers.leave(visitor);          // or the level keeps him after the test
-}
-```
+## A player { #a-player }
+
+*Since 7.2.0, on 1.21.1 only.* A real `ServerPlayer`, whose packets go nowhere. Abilities, advancements and events take it as any player. On 1.20.1, use the game's own `helper.makeMockServerPlayerInLevel()`.
+
+<!-- code: TestExamples#holder title="on the class of your tests" -->
+
+<!-- code: TestExamples#player title="1.21.1 only" -->
 
 | Method | What it gives |
 |---|---|
-| `silent(level, name, at)` | a player standing there, a new id each call (the n-th of a run has the same id each run, so the same looks) |
-| `silent(level, profile, at)` | the same, of that profile: for a check that makes thousands of players, which the server would keep the advancements of, one per id |
-| `recording(level, name, at, sent)` | a silent player, each packet sent to him handed to `sent` |
-| `among(player)`, `leave(player)` | puts him among his level's players, and takes him out: what looks for the nearest player (`getNearestPlayer`, a spawner, a mob's despawn) sees him only between the two |
-| `hurtable(player)` | without the three seconds a player who just joined takes no blow in: he is never ticked to wear them off |
-| `reborn(old, death)` | the body the game gives a player back, after a death or not, as the player list does it |
-| `sized(helper, name, size)` | a silent player on the test's (2, 2, 2), of that SIZE |
-| `mocked(connection)` | a connection set up as NeoForge's own tests do, on a channel of its own unless it has one |
+| `silent(level, name, at)`, `silent(level, profile, at)` | a player standing there |
+| `recording(level, name, at, sent)` | the same, and each packet sent to them goes to `sent` |
+| `sized(helper, name, size)` | a player of that `SIZE` |
+| `hurtable(player)` | without the three seconds when a new player takes no blow |
+| `among(player)`, `leave(player)` | in the world for `getNearestPlayer`, then out of it |
+| `reborn(old, death)` | their next body, after a death or not |
+| `mocked(connection)` | a connection to log a player in yourself |
 
-- A silent player is in **no player list**, and nothing ticks him. For one who logged in (the player list, his saved data, travel between dimensions), place a mocked connection with `PlayerList.placeNewPlayer` and remove him at the end.
-- AkumaLib's `gametest` package is not in its jar: this class is in `api/testing`, so an addon built against the released jar finds it.
+Nothing ticks such a player, and they are in no player list. For a check that makes thousands of them, give `silent` the same profile each time.
 
-## A real challenge
+## A real challenge { #a-real-challenge }
 
-*Since 7.4.0.* `com.inovactio.akumalib.api.testing.TestChallenge` takes players who logged in through a challenge of the base mod: its arena is built, the bag saved and put back, by the base mod itself.
+*Since 7.4.0, on 1.21.1 only.* Mine Mine no Mi builds the arena, keeps the bag and gives it back:
 
-```java
-@GameTest(template = "empty", batch = "my_challenge", timeoutTicks = 4000)
-public static void storeComesBack(GameTestHelper helper) {
-    TestChallenge challenge = new TestChallenge(helper, 1);
-    ServerPlayer player = challenge.player(0);
-    STORE.of(player).setItem(0, new ItemStack(Items.DIAMOND));
-    challenge.fight(() -> {                       // once the fight is on; it has to end it
-        STORE.of(player).clearContent();
-        player.kill();
-    }, () -> helper.assertTrue(STORE.of(player).getItem(0).is(Items.DIAMOND), "lost"));   // once he is home
-}
-```
+<!-- code: TestExamples#challenge title="1.21.1 only" -->
 
-| Method | What it does |
-|---|---|
-| `player(i)`, `players()` | the players' bodies now, the first one the owner of the challenge |
-| `win()` | every enemy dies |
-| `rejoin(i)` | logged out and in again at once: he has a new body |
-| `outlast()` | the owner logged out, and in again once the challenge is over |
-| `TestChallenge.caching(on)` | challenge caching off and back, in a `@BeforeBatch` and an `@AfterBatch` |
+`win()` kills every enemy. `rejoin(i)` logs a player out and in again. `outlast()` leaves the owner out until the challenge is over. `TestChallenge.caching(false)`, in a `@BeforeBatch`, plays without the bag being given back. `caching(true)`, in an `@AfterBatch`, goes back to what the config says.
 
-## A player whose game is far
+## A player far from the server { #a-player-whose-game-is-far }
 
-*Since 7.4.0.* The server moves no player: a test player stands where he is, whatever velocity he is sent. `com.inovactio.akumalib.api.testing.LateGame` plays his own game, a round trip of so many ticks away.
+*Since 7.4.0, on 1.21.1 only.* The server never moves a player: their own game does, and it is late. `LateGame` plays that game:
 
-```java
-ServerPlayer player = LateGame.login(helper.getLevel(), "far", at);
-LateGame game = new LateGame(player, 3);        // 150 ms
-helper.onEachTick(() -> {
-    game.tick();                                // ticks the player too
-    if (helper.getTick() == 20) {
-        game.start();
-        game.between(() -> press(player));      // the server reads his keys, as his steps, between two of its ticks
-    }
-});
-// ... game.furthest(): how far he went along +x; game.leave() at the end
-```
+<!-- code: TestExamples#late title="1.21.1 only" -->
 
-- `new LateGame(player, late, said)`: the server believes another round trip than the real one, as after a hiccup.
-- `freeze(ticks)`: his game stands still, then plays them all at once. `stumble()`: it misses one step.
-- He stands on a flat floor, the one he starts on; he knows no wall.
+`freeze(ticks)` stops their game, then plays it all at once. `stumble()` loses one step. The player walks on a flat floor, and knows no wall.
+
+## Sizes you forgot { #sizes }
+
+*On both versions.* Two checks for [what does not grow](../size/written-sizes.md) with a giant.
+
+<!-- code: TestExamples#area title="in a game test of its own, with a long timeout" -->
+
+It writes `size-areas.txt` in the run folder: every ability that searches or changes blocks no farther for a big body, and those it could not run. `run(helper, "mymod", 1, 4)` does a quarter of them.
+
+And at each blow of any test, `SizeGuard` looks whether the damage went through the size. It lists the others in `size-guard.txt`. To make a test fail on them, add `-Dakumalib.sizeGuard.strict=mymod` to the run.

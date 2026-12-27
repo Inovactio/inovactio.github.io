@@ -265,7 +265,7 @@
 "name": "AkumaDevilFruits",
 "package": "util",
 "kind": "class",
-"text": "Reads a living entity's Devil Fruit, as Mine Mine no Mi keeps it (read from its bytecode, 0.11.5): which fruit, of which type, whether its user is transformed, and its abilities' cooldowns",
+"text": "Reads a living entity's Devil Fruit: which one, of which type, whether its user is transformed, and its abilities' cooldowns",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -1195,7 +1195,7 @@
 "name": "BiomeNames",
 "package": "api.common",
 "kind": "class",
-"text": "Biome lists in words, for tooltips (the recipe viewers' \"where\" lines): biome ids and `tags`, the tags resolved on the server into their biomes, each named by its translation key (`biome..`), a few to a line, indented in grey",
+"text": "Biome lists in words, for tooltips (the recipe viewers' \"where\" lines): biome ids and `tags`, the tags resolved on the server into their biomes, each named by its translation key (`biome.<namespace>.<path>`), a few to a line, indented in grey",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -3072,6 +3072,16 @@
 ]
 },
 {
+"name": "MixinReport",
+"package": "api.mixins",
+"kind": "class",
+"text": "Names, at the end of the game's loading, every optional injection (`0`) that did not apply",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
 "name": "MmnmGui",
 "package": "client",
 "kind": "class",
@@ -3275,7 +3285,7 @@
 "name": "NpcNames",
 "package": "api.entities",
 "kind": "class",
-"text": "Random One Piece-flavoured NPC names, from data pack pools, `data//npc_names/.json`",
+"text": "Random One Piece-flavoured NPC names, from data pack pools, `data/<namespace>/npc_names/<kind>.json`",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -3842,6 +3852,16 @@
 ]
 },
 {
+"name": "Protection",
+"package": "api.mixins",
+"kind": "annotation",
+"text": "Marks an optional injection (`0`) that protects the game, a server check above all",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
 "name": "ProtectionRules",
 "package": "util",
 "kind": "class",
@@ -4155,7 +4175,7 @@
 "name": "SizeAreaCheck",
 "package": "util",
 "kind": "class",
-"text": "The area test. Every ability is used and ticked by a man, then by a body x4 (reach x2), each time on a fresh floor, while `SizeAreas` notes the radius of every entity search it makes and how far from its user it changes blocks",
+"text": "A game test that uses every ability as a man, then as a body x4, and lists those that reach no farther",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -4166,6 +4186,16 @@
 "package": "util",
 "kind": "class",
 "text": "The area test's recorder: while it records one user, every search for entities an ability of his makes (`LevelAreaMixin`) and every block it changes are noted, while his ability context is open (`AbilityContext`: its use, ticks and hits, and his spawns' ticks)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "SizeBodyStats",
+"package": "events",
+"kind": "class",
+"text": "A body grown by its `SIZE` walks, jumps, falls and lasts as big as it is, by attribute modifiers as its step height",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -4195,7 +4225,7 @@
 "name": "SizeGuard",
 "package": "util",
 "kind": "class",
-"text": "GameTest guard of the size system",
+"text": "In game tests, lists the blows of an ability that do not grow with their user",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -4849,7 +4879,7 @@
 "lines": [
 "1.21.1"
 ],
-"since": "7.1.0"
+"since": "7.2.0"
 },
 {
 "name": "TestPlayerTravel",
@@ -4975,7 +5005,7 @@
 "name": "TitleLoader",
 "package": "api.titles",
 "kind": "class",
-"text": "Data pack titles, `data//titles/.json`, the file's id the title's",
+"text": "Data pack titles, `data/<namespace>/titles/<path>.json`, the file's id the title's",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -5095,7 +5125,7 @@
 "name": "TrapCatches",
 "package": "api.traps",
 "kind": "class",
-"text": "What traps catch: every `data//trapping/*.json`, one creature each",
+"text": "What traps catch: every `data/<namespace>/trapping/*.json`, one creature each",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -5345,7 +5375,7 @@
 "name": "WornHead",
 "package": "api.morph",
 "kind": "class",
-"text": "What a player wears on his head, on the head of a hybrid that has one of its own (a giraffe's at the end of its neck): the form hides his, and his helmet and an Oni's horns stayed at the neck's foot",
+"text": "What a player wears on the head, drawn on the head of a hybrid that has one of its own, such as a giraffe's at the end of its neck",
 "lines": [
 "1.21.1"
 ],
@@ -5365,7 +5395,7 @@
 "name": "ZoanMounts",
 "package": "util",
 "kind": "class",
-"text": "The rules of a Zoan form whose back carries players (the base mod seats one by a click, `MorphsHandler.startRidingZoan`): an addon registers the form (`register`), and while a player is in it",
+"text": "Players carried on the back of a Zoan form: who may get on, and how they fight and get off without harm",
 "lines": [
 "1.21.1",
 "1.20.1"

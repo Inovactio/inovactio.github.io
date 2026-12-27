@@ -14,6 +14,7 @@ A passive is registered as any ability, with `AbilityType.PASSIVE`: see `INSTANC
 | to act on whoever stands near | [`AuraAbility`](#auraability) |
 | to hurt what the user sprints into | [`RunningSmashAbility`](#runningsmashability) |
 | a number that fills and empties, shown on the screen | [`GaugePassiveAbility`](#gaugepassiveability) |
+| a user who survives a deadly blow a few times | `ExtraLivesAbility`: write `onLifeLost` |
 | a bonus from an ability that is no passive | [`AttributeBonusHelper`](#a-bonus-from-anywhere) |
 
 ## A bonus under a condition { #conditionalstatpassiveability }

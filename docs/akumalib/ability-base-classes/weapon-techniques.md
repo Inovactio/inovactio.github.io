@@ -21,17 +21,18 @@ Eight techniques with a baton or a spear, ready to use. AkumaLib gives them to n
 
 | Weapon | Technique | What it does |
 |---|---|---|
-| Baton | Knockout Blow | after a cast of 0.75 s, a heavy blow ahead that stuns for about a second |
-| Baton | Flurry | three quick blows ahead |
-| Baton | Sweep | a blow all round that knocks down |
-| Baton | Parry | a guard of 1.5 s: the first close blow from the front is stopped and answered. Arrows go through |
-| Spear | Thrust | after a cast of 0.5 s, a thrust 4 blocks out |
-| Spear | Spear Charge | a rush that hits and throws back |
-| Spear | Spear Whirl | one turn, hitting all round |
-| Spear | Spear Throw | the spear is thrown, then comes back to the hand |
+| Baton | Knockout Blow, `KnockoutBlowAbility` | after a cast of 0.75 s, a heavy blow ahead that stuns for about a second |
+| Baton | Flurry, `FlurryAbility` | three quick blows ahead |
+| Baton | Sweep, `SweepAbility` | a blow all round that knocks down |
+| Baton | Parry, `ParryAbility` | a guard of 1.5 s: the first close blow from the front is stopped and answered. Arrows go through |
+| Spear | Thrust, `ThrustAbility` | after a cast of 0.5 s, a thrust 4 blocks out |
+| Spear | Spear Charge, `SpearChargeAbility` | a rush that hits and throws back |
+| Spear | Spear Whirl, `SpearWhirlAbility` | one turn, hitting all round |
+| Spear | Spear Throw, `SpearThrowAbility` | the spear is thrown, then comes back to the hand |
 
 - The weapon must be in the main hand. The item tags `akumalib:batons` and `akumalib:spears` say what counts: a data pack adds its own.
 - The damage is the technique's: the weapon adds nothing.
+- `WeaponTechnique` is the parent of all eight, for one of yours.
 
 ## An ability that needs a weapon { #any-other-weapon-in-hand }
 

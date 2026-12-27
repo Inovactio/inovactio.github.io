@@ -116,6 +116,8 @@ One line for each, on both sides. `AkumaMinks` and `AkumaFishmen` take the id of
 - `AkumaMinks.feral(test)`: white fur and red eyes for whoever passes the test. `AkumaMinks.players()` gives these drawings to Mine Mine no Mi's own minks.
 - Without `AkumaFishmen.players()`, no player wears a fishman's look, not even in your sub-race.
 - `AkumaThirdEyes.awakeWhen(test)`: the eye turns gold.
+- `AkumaSnakes.declare(race)`: a snake worn over the shoulders.
+- `AkumaDials.register(bonus)`: your race uses the dials of any addon better. An addon with dials reads `AkumaDials.power(user)`.
 - Wings are a layer that you add to the player's renderer: `new WingsLayer<>(renderer, event.getEntityModels(), WingsLayer.Kind.LUNARIAN, test)`.
 
 ### A look of your own that differs from one player to another { #looks-rolled-from-the-uuid-akumarolls }
