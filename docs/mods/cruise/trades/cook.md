@@ -9,7 +9,7 @@ The Cook turns the other trades' harvest into the islands' dishes at the **Kitch
 | Workstation | ![](../block-models/kitchen.png){ .block-mini }**Kitchen** |
 | How it is made | crafting table, no level: a Cauldron, a Furnace and planks |
 | Levels | 1 to 100; recipes up to level 50 |
-| XP | every dish cooked: 10 + 2 × the recipe's level |
+| XP | every dish cooked: 10 + 2 × the recipe's level, [less](../trades-and-levels.md#where-the-xp-comes-from) for a recipe more than ten levels under yours |
 
 **Devil Fruits** (since 0.8.0): the Kuku Kuku no Mi (one more) and the [Bisu Bisu no Mi](../../missing-missing-no-mi/fruits/bisu-bisu-no-mi.md) (an ingredient back) help this trade. Its user earns 15 % more of its XP: see [Devil Fruits that help a trade](../trades-and-levels.md#devil-fruits-that-help-a-trade).
 

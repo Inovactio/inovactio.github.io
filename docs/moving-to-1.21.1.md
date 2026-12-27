@@ -231,7 +231,7 @@ A datapack written for the 1.20.1 versions needs a few changes on 1.21.1:
 
 ## Addon developers { #addon-developers }
 
-An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.3.0 for 1.21.1 (7.1.0 is enough for an addon that needs nothing newer). In short:
+An addon for the 1.21.1 line is a NeoForge 1.21.1 mod built on AkumaLib 7.4.0 for 1.21.1 (7.1.0 is enough for an addon that needs nothing newer). In short:
 
 - **Build**: ModDevGradle (`net.neoforged.moddev`) instead of ForgeGradle, NeoForge 21.1.208, Java 21. NeoForge runs on Mojang's names: no `fg.deobf`, no reobfuscation, no refmap.
 - **Versions**: take AkumaLib and Mine Mine no Mi from CurseForge, as [Your first technique](akumalib/getting-started.md#1-add-the-dependencies) shows. The file name carries Minecraft's version, while the game sees the mod version (`7.4.0`, `0.11.1`). A version range in your mod file uses the mod version: `[7.1.0,)` for AkumaLib.

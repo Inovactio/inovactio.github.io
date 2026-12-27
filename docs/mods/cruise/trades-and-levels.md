@@ -51,12 +51,12 @@ A server can change each trade's curve and set an XP multiplier: see [Configurat
 
 | Trade | XP for |
 |---|---|
-| **Makers** (every workstation) | every recipe: **10 + 2 × its level** (12 XP for a level-1 recipe, 70 at level 30, 110 at level 50); the one exception is the Carpenter's Auction House (level 15, 36 XP) |
+| **Makers** (every workstation) | every recipe: **10 + 2 × its level** (12 XP for a level-1 recipe, 70 at level 30, 110 at level 50), in full up to ten levels above the recipe, then 10 % less for each level, down to a tenth; three recipes pay a little apart: the Carpenter's Auction House (level 15, 36 XP) and Repopulation Plan (level 30, 80 XP), and the Navigator's Poneglyph Compass (level 50, 120 XP) |
 | **Fisher** | every Cruise catch (more for a bigger one), a bonus for the first of each kind, every Sea King hooked and every Sea King killed |
 | **Hunter** | every creature caught (a rare variant pays more), a bonus for the first of each kind, the Tannery's recipes; from level 30, every beast of Mine Mine no Mi hunted with a weapon, with a bonus for the first of each kind |
 | **Farmer** | every ripe crop harvested (half of 5 + the crop's level), every fruit picked (half of 4 + the tree's level); a Fine or Superb harvest pays more, a plant far under your level pays less |
 | **Miner** | breaking ores with the right pickaxe, every find that turns up in the rock, the Masonry's recipes |
-| **Lumberjack** | every log felled from a standing, naturally grown tree (1 for ordinary wood, 2 for a fruit tree, 3 Kuuigosu, 4 Burning Tree, 6 Adam), 1 for planting a sapling; placed logs pay nothing |
+| **Lumberjack** | every log felled from a standing, naturally grown tree (1 for ordinary wood, 2 for a fruit tree, 3 Kuuigosu, 4 Burning Tree, 6 Adam), 1 for a sapling you planted, once it grows into a tree; placed logs pay nothing |
 | **Merchant** | for each piece sold to Cruise's merchants or at the Auction House, a tenth of its price up to 100 Belly, then the square root of its price: 1 000 Belly give 32 XP, 60 000 give 245 (since 0.7.0); every treasure dug up (100, 400 or 1 200 by the map's grade) |
 | **Navigator** | 2 for each chunk never visited, 25 for each new biome in the Log Book, 50 for each new kind of place, 20 for drawing a Sea Chart, 40 for calibrating an Eternal Pose, the Chart Table's recipes |
 | **Musician** | writing scores, and playing them: 10 + the tune's level + 10 for each crewmate who hears it (up to 8) |

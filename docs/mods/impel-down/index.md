@@ -35,7 +35,7 @@ tags:
 | [Race Race no Mi](../race-race-no-mi/index.md) | optional (1.1.0 for 1.21.1): prisoners of other races, giants included | optional, the same |
 | Lootr | optional (1.21.1-1.11.38 or later): each player his own loot | — |
 
-Client **and** server. **Update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0** on the server and on every client together with Impel Down 1.0.0: it does not start with Mine Mine no Mi 0.11.0. A world from 0.2.0 for 1.21.1 keeps working: each tower is rebuilt to the new layout at its next [mending](the-tower.md#the-tower-mends-itself). On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#impel-down).
+Client **and** server. **Update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0 or newer** (7.4.0 is the latest) on the server and on every client together with Impel Down 1.0.0: it does not start with Mine Mine no Mi 0.11.0. A world from 0.2.0 for 1.21.1 keeps working: each tower is rebuilt to the new layout at its next [mending](the-tower.md#the-tower-mends-itself). On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#impel-down).
 
 ## The prison
 

@@ -101,13 +101,13 @@ In the `merchants` section, a server can change how often they try (`tryEveryTic
 
 ## His purse
 
-Each merchant arrives with a purse of **5 000 to 100 000 Belly** (the Travelling Cook **20 000 to 250 000**). He does not buy what he cannot pay for. A merchant of a town's market hall carries twice as much. The purse refills all at once at the start of the next in-game day (sleeping through the night counts), not bit by bit. From Merchant level 40 his purse no longer limits what he buys from you.
+Each merchant arrives with a purse of **5 000 to 100 000 Belly** (the Travelling Cook **20 000 to 250 000**). He does not buy what he cannot pay for. A merchant of a town's market hall carries twice as much. The purse refills all at once at the start of the next in-game day (sleeping through the night counts), not bit by bit. With the Merchant's **[Credit](trades/merchant.md#talents)** talent, his purse no longer limits what he buys from you.
 
 ## Selling
 
 Open the **Sell** window. Its nine slots take only what he buys, and the window shows his offer and what is left in his purse; press **Sell**. You have to stay within 8 blocks of him. Whatever he does not buy goes back to your inventory when you close the window.
 
-Items are priced one by one: the deal stops at the first one that his purse, or your Belly cap, cannot cover.
+Items are priced one by one, slot by slot. When his purse, or your Belly cap, cannot cover the next one of a slot, the rest of that slot stays with you and he goes on with the cheaper goods of the next slots (since 0.7.0). What he cannot pay for is shown in red, and its tooltip says why.
 
 ### The market fills up
 
@@ -305,7 +305,7 @@ A dish is worth the higher of two prices: its place on the Cook's scale (from 20
 Every merchant arrives with **three contracts** (**five** in a town's market hall): orders for goods of **his own trade**. The Fishmonger orders fish, the Prospector minerals, the Travelling Cook any dish (feasts included, not only the basic ones). To see them, open his Sell window and press the **Contracts** button at the top right.
 
 - Each contract asks for a number of one good ("3 x Fire Hercules"). The rarer the good, the less often it is ordered and the fewer are asked for (up to 8 of a common good). A merchant's contracts are all for different goods.
-- **Reward**: 1.5 to 1.8 times what he would pay for the goods, paid **in full** and **not out of his purse**, with no drop for a filling market. A Merchant's price bonus raises it (up to +25 %).
+- **Reward**: 1.5 to 1.8 times what he would pay for the goods, paid **in full** and **not out of his purse**, with no drop for a filling market. A Merchant's price bonus raises it (up to +25 %). The goods count at their [price in his land](#regional-prices-and-trade-routes) (since 0.7.0): a contract pays less for a local good (0.7 times) and more for a wanted one (1.5 times).
 - **Treasure maps**: a public contract adds a **Torn Rumor Map** to its reward 20 % of the time ("Pays … Belly + a map").
 - **The last contract is kept for Merchants** with the **Trade Network** talent (the third; the fifth in a market hall). It always pays the top premium (×1.8), and adds a **Torn Old Map** 50 % of the time. Other players see "One more, kept for Merchants with Trade Network".
 
