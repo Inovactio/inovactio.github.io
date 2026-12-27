@@ -20,6 +20,8 @@ A small creature that players catch rather than kill. You bring the model, the t
 
 <!-- code: HerculesBeetle#main title="HerculesBeetle.java" -->
 
+One that walks extends `CatchableCreature`, and its `createAttributes()` returns `createCatchableAttributes()`.
+
 It sees players come, unless they sneak or are in creative: try it in survival. How it reacts:
 
 | `getReaction()` | What it does |
@@ -30,7 +32,7 @@ It sees players come, unless they sneak or are in creative: try it in survival. 
 
 | Override | If you say nothing | What |
 |---|---|---|
-| `getFleeDistance()` | 6 blocks | how near a player may come |
+| `float getFleeDistance()` | 6 blocks | how near a player may come |
 | `getEscapeSpeed()` | 1.8 | how fast a `TAKE_OFF` runs |
 | `getRareVariantChance()` | 0 | how often it is the rare one, variant 1 |
 | `pickVariant(random)` | 0 or 1 | more than two variants |
@@ -57,6 +59,8 @@ Its type, its health, its renderer, and where it may stand:
 The model needs [its layer](index.md#4-a-renderer-and-a-layer-definition-for-a-custom-model). However small it is, players see it from 48 blocks.
 
 ## Make it appear { #spawning }
+
+This file works for any creature or NPC, not only for those to catch:
 
 ```json title="data/mymod/creature_spawns/hercules_beetle.json"
 {
@@ -124,7 +128,11 @@ A block that waits, then closes on a creature. The player comes back and takes i
 
 <!-- code: MyCreatures#trap title="MyCreatures.java" -->
 
-A fifth argument, a [profession](../professions/index.md), keeps it for that trade. The block needs four `facing` models, and the same four with `caught=true`.
+A fifth argument, a [profession](../professions/index.md), keeps it for that trade. In your mod's constructor, register `BLOCKS`, and `ITEMS` for the block in hand.
+
+The block turns with `facing` and changes with `caught`: two models, open and closed, and this file.
+
+<!-- code: trap.json title="assets/mymod/blockstates/trap.json" -->
 
 What it may catch:
 

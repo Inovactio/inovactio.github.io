@@ -31,7 +31,7 @@ Then give it a name:
 
 It plays as any other: `animation.start(user, MyAnimations.REACH_OUT, 12)`.
 
-`DEATH_ROLL` above is ready made: `BarrelRollAnimation` rolls any body on its side, `ForwardRollAnimation` makes a man tumble forward. Both take degrees per tick.
+`BodyStretchAnimation` is [on the next page](morphs.md#level-1-whole-body-transforms). `DEATH_ROLL` is ready made: `BarrelRollAnimation` rolls any body on its side, `ForwardRollAnimation` makes a man tumble forward. Both take degrees per tick.
 
 ## With keys { #a-techniques-pose-posetracks }
 

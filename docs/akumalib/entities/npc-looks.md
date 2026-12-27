@@ -6,6 +6,8 @@ classes: [LookSet, Look, AkumaLooks, AkumaNpcKinds, NpcArmour, NpcBack, NpcCurio
 
 # NPCs: looks, clothes, names
 
+For an NPC that you have already: [Your first NPC](first-npc.md) writes one from start to end.
+
 | You want | Use |
 |---|---|
 | a different face for each guard | [`LookSet`](#declaring-a-set) |
@@ -22,7 +24,7 @@ You say what may be drawn, in layers. Each NPC draws its own.
 
 <!-- code: Guard#spawn title="in an NPC that extends OPEntity" -->
 
-Register its renderer **without** a texture of its own, or all of them wear that one: `new OPHumanoidRenderer.Factory<Guard>(context)`.
+Give its [renderer](first-npc.md#4-its-renderer) **no** texture: with `setTexture`, all of them wear the same.
 
 !!! danger "The class must be loaded on the client too"
     Here, call `NpcLooks.GUARD.id()` in your mod's constructor. Otherwise only the server loads it, and the client draws the missing texture.

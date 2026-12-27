@@ -29,12 +29,14 @@ public class DamageExamples extends Ability {
     }
     // --8<-- [end:real]
 
+    // --8<-- [start:fields]
     private final DealDamageComponent dealDamageComponent = new DealDamageComponent(this);
 
     public DamageExamples(AbilityCore<DamageExamples> core) {
         super(core);
         this.addComponents(this.dealDamageComponent);
     }
+    // --8<-- [end:fields]
 
     static void tooltip(AbilityCore.Builder<DamageExamples> builder) {
         // --8<-- [start:tooltip]

@@ -23,7 +23,7 @@ Its name is the text `trait.mymod.steel_skin`.
 | `nativeTo(races)` | those who have it already: never grafted on them |
 | `excludes(traits)` | never together with these |
 | `shown(ability)` | a passive ability that comes and goes with it |
-| `fromRaces(races)`, `fromSubRaces(races)` | the trait **is** what this race is: its people carry it, and it is not grafted on them |
+| `fromRaces(races)`, `fromSubRaces(races)` | the trait **is** what this race is: its people carry it, and it is not grafted on them. The stats go to those who are grafted: its people have theirs from [a passive of the race](races.md#own-techniques) |
 
 A bonus that only counts at some moments, on 1.21.1:
 

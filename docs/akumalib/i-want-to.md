@@ -16,6 +16,7 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | hit the enemy the user looks at | [`AkumaAim`](utilities/targeting.md) |
 | hit everybody around, ahead, or in a cone | [`AkumaAim`](utilities/targeting.md) |
 | write damage in real health points | [`AkumaAbilityHelper`](core-concepts/damage.md) |
+| strike after a charge, with a pose | [`ChargeGuard`](core-concepts/charges.md#whole) |
 | slam the ground after a cast | [`StompAbility`](ability-base-classes/movement.md#stompability) |
 | dive on a target from the air | [`DiveStrikeAbility`](ability-base-classes/dives-and-gusts.md#divestrikeability) |
 | leap at a target from the ground | [`LeapStrikeAbility`](ability-base-classes/dives-and-gusts.md#leapstrikeability) |
@@ -45,8 +46,8 @@ Find your need, open the class. Every line leads to the page that shows how to u
 
 | I want to… | Use |
 |---|---|
-| dash | [`DashAbility`](ability-base-classes/movement.md#dashability) |
-| rush for as long as the key is held | [`MoveAbility`](ability-base-classes/movement.md#moveability) |
+| dash, and hurt what is on the way | [`MoveAbility`](ability-base-classes/movement.md#moveability) |
+| make Mine Mine no Mi's own short dash | [`DashAbility`](ability-base-classes/movement.md#dashability) |
 | teleport, and hit what is on the way | [`InstantDashAbility`](ability-base-classes/movement.md#instantdashability) |
 | fly in one form and in another | [`TwoFormFlightAbility`](ability-base-classes/movement.md#twoformflightability) |
 | walk through walls | [`BlockPassageAbility`](ability-base-classes/movement.md#blockpassageability) |
@@ -149,12 +150,13 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | I want to… | Use |
 |---|---|
 | register an entity | [`AkumaRegistry`](entities/index.md) |
+| add an NPC that fights, from start to end | [Your first NPC](entities/first-npc.md) |
 | fight with a squad | [`SquadAbility`](entities/decoys.md#squads) |
 | leave a copy that monsters attack | [`DecoyEntity`](entities/decoys.md#a-copy) |
 | add a small creature to catch | [`CatchableCreature`](entities/creatures.md) |
 | make a creature appear in the world | [a spawn file](entities/creatures.md#spawning) |
 | set a trap for it | [`TrapBlock`](entities/creatures.md#declaring-a-trap) |
-| put wolves, a basilisk or a sphinx in the world | [the ready-made beasts](entities/beasts.md) |
+| put wolves, a basilisk or a sphinx in the world, on 1.21.1 | [the ready-made beasts](entities/beasts.md) |
 | give NPCs a face and clothes | [`LookSet`](entities/npc-looks.md) |
 | give an NPC a cape or a cigar | [`NpcBack`, `NpcCurios`](entities/npc-looks.md#clothes) |
 | name NPCs | [`NpcNames`](entities/npc-looks.md#names) |
@@ -171,6 +173,7 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | I want to… | Use |
 |---|---|
 | add a race | [`AkumaRaces`](utilities/races.md) |
+| give a race a technique or a bonus | [`setUnlockCheck`](utilities/races.md#own-techniques) |
 | give a race horns, ears or a tail | [the looks](utilities/races.md#looks) |
 | give a race long legs or a broad chest | [`AkumaBody`](utilities/races.md#body-shape) |
 | choose the races on offer, without code | [a data pack](utilities/races-by-datapack.md) |

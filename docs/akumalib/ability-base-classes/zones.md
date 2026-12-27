@@ -16,7 +16,7 @@ A field of cold, up to 20 blocks, that slows every enemy inside:
 
 <!-- code: FrostZoneAbility#zone title="FrostZoneAbility.java" -->
 
-Register it like any ability: [Your first technique](../getting-started.md#4-the-ability).
+Register it like any ability: [Your first technique](../getting-started.md#4-the-ability). `applyOrRefresh` takes the effect, its length in ticks, its level less one, then `ambient` and `showParticles`, as `MobEffectInstance` does.
 
 ## What the player does { #lifecycle }
 
@@ -36,7 +36,7 @@ Set them in your constructor. Times are in ticks: 20 ticks are one second.
 |---|---|---|
 | `maxZoneSize` | `128` | radius at a full charge, in blocks |
 | `chargeTime` | `240` | time to reach it |
-| `minChargeTime` | `60` | how long before a second press opens the zone early |
+| `minChargeTime` | `60` | how long before a second press opens the zone early. With a shorter `chargeTime`, a second press does nothing |
 | `zoneTime` | `1200` | how long it stays open |
 | `minCooldown`, `maxCooldown` | `2400` | the cooldown, by the size reached. Equal, as they are by default, the size changes nothing. For a shorter one, lower **both** |
 | `zoneColor` | white, see-through | the sphere's colour, with its alpha |

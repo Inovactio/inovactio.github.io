@@ -10,9 +10,9 @@ public class CreatorExamples {
     static void describe() {
         // --8<-- [start:describe]
         // once, in the common setup, on both sides
-        AkumaCreator.describe(CreatorTab.RACE, MyRaces.GIANT)
-                .description(Component.translatable("race.mymod.giant.description"))
-                .stat(Component.literal("Height: 7.2 blocks"))
+        AkumaCreator.describe(CreatorTab.RACE, MyRaces.LONGLEG.getId())
+                .description(Component.translatable("race.mymod.longleg.description"))
+                .stat(Component.literal("Height: 2.7 blocks"))
                 .technique(MyAbilities.CLAW_STRIKE)
                 .lockedUnless(player -> player.experienceLevel >= 30,
                         Component.literal("Needs 30 levels of experience"));

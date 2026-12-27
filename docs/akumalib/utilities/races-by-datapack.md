@@ -53,8 +53,6 @@ The same, without `sizes`, in `data/<your pack>/akumalib/fighting_styles/`:
 - A race that no mod registers is skipped, with a line in the log. When that is normal, write `{ "id": "racemod:wotan", "required": false }` in `add` or `remove`: no line.
 - At least one race and one style always stay.
 
-A pack that is ready to copy is in [AkumaLib's repository](https://github.com/Inovactio/AkumaLib/tree/develop/examples/races-datapack).
-
 ## In a mod { #for-a-mod }
 
 `AkumaRaces.size(race, subRace)` already gives the size of the files. To list the races on offer, ask `race.isInBook()`, or `AkumaCreator.book(tab)`.

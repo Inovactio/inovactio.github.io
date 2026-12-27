@@ -18,10 +18,23 @@ Put `MyRaces.RACES.register(modEventBus)` in your mod's constructor. The race is
 |---|---|
 | it pays the price of a human for a technique | [`countAs`](#counts-as) |
 | a taller or smaller race | [`setSize`](#size) |
+| a technique, a passive or a bonus of its own | [an ability with a condition](#own-techniques) |
 | long arms, a long neck, a broad chest | [`AkumaBody`](#body-shape) |
 | ears, fins, horns, a tail, wings | [looks](#looks) |
 | another colour of skin | [`SkinSwaps`](#a-peoples-skin-and-hair) |
 | NPCs of this race | [`AkumaNpcRaces`](#npcs-of-a-race) |
+
+## Its techniques and its bonuses { #own-techniques }
+
+Any ability becomes a race's own with one line, `setUnlockCheck`. Here a passive, faster legs for every Longleg:
+
+<!-- code: LongStridePassive#main title="LongStridePassive.java" -->
+
+- Add `load(LongStridePassive.INSTANCE)` in `MyContent`, and its name in the lang file: `ability.mymod.long_stride`.
+- Mine Mine no Mi asks the question as the player enters the world and as the race changes, then gives the ability or takes it back.
+- For a technique with a key, leave `AbilityType.PASSIVE` out.
+- `addTopAbilities`, above, only **shows** it on the page of the race.
+- The bonus is any attribute: `Attributes.MAX_HEALTH`, `ModAttributes.PUNCH_DAMAGE`. More passives: [Passives](../ability-base-classes/passives.md).
 
 ## Counts as another race { #counts-as }
 

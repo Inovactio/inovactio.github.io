@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,caught=false": { "model": "mymod:block/trap" },
+    "facing=east,caught=false": { "model": "mymod:block/trap", "y": 90 },
+    "facing=south,caught=false": { "model": "mymod:block/trap", "y": 180 },
+    "facing=west,caught=false": { "model": "mymod:block/trap", "y": 270 },
+    "facing=north,caught=true": { "model": "mymod:block/trap_caught" },
+    "facing=east,caught=true": { "model": "mymod:block/trap_caught", "y": 90 },
+    "facing=south,caught=true": { "model": "mymod:block/trap_caught", "y": 180 },
+    "facing=west,caught=true": { "model": "mymod:block/trap_caught", "y": 270 }
+  }
+}

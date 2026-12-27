@@ -24,10 +24,10 @@ public class NpcFruitExamples {
         // --8<-- [end:give]
     }
 
-    static void aim(LivingEntity user) {
+    static void aim(LivingEntity user, AbilityCore<?> core) {
         // --8<-- [start:aim]
-        // a player: the first body he looks at. An NPC: its target, if it sees it. `null`: nobody
-        LivingEntity target = NpcAbilityGoals.target(user, 6.0F, body -> body.isAlive());
+        // a player: the enemy they look at. An NPC: its target, if it sees it. `null`: nobody
+        LivingEntity target = NpcAbilityGoals.inSight(user, 6.0F, core);
         Vec3 point = NpcAbilityGoals.aimPoint(user, 32.0D);
         // --8<-- [end:aim]
     }

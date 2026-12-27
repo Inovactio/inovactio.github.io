@@ -1,6 +1,7 @@
 ---
 title: Rules to know first
-description: Six mistakes that compile, run, and quietly do the wrong thing. Read them before your second ability.
+description: Six mistakes that compile, run, and quietly do the wrong thing, and where the code of a page goes in your mod.
+classes: []
 ---
 
 # Rules to know first
@@ -13,7 +14,7 @@ Mine Mine no Mi multiplies the damage of every ability by 0.4: a 10 deals 4. Wri
 
 ## 2. A body just hit takes nothing { #frames }
 
-For half a second after a blow, the game ignores any weaker one. A big technique can then deal zero, and still start its cooldown. For a single blow, use `hurtBurst`. For damage that comes back every tick, never: use `hurtTarget`. [Which call to use](damage.md#which-call-to-use)
+For half a second after a blow, the game ignores any weaker one. A big technique can then deal zero, and still start its cooldown. For a single blow, use `hurtBurst`: `StompAbility` does it for you. For damage that comes back every tick, never: use `hurtTarget`. [Which call to use](damage.md#which-call-to-use)
 
 ## 3. Register everything on time { #register }
 
@@ -30,6 +31,27 @@ A speed set by the server alone is lost. Use `AkumaMotion`, or Mine Mine no Mi's
 ## 6. Think of the giants { #size }
 
 A player can be four times the size of a man. Most of what you write grows by itself, as long as you search and strike through AkumaLib or the base mod's components. [Follow the user's size](../size/index.md)
+
+## Where the code of a page goes { #where }
+
+The line above a block of code says where to put it. Most often, it is a method for the game to call: you have to tell the game about it.
+
+<!-- code: MyListeners#main title="MyListeners.java" -->
+
+<!-- code: MyClientListeners#main title="MyClientListeners.java" -->
+
+| Above the code | Where |
+|---|---|
+| in your mod's constructor | in `MyMod`, after the `register` lines |
+| your listeners, on the mod's bus | a method, and its `modEventBus.addListener` line |
+| your listener, on the game's bus | the same, on `EVENT_BUS` |
+| common setup | in the `enqueueWork` of `FMLCommonSetupEvent` |
+| on the client, client setup | in a class that only the client loads, as `MyClientListeners` |
+| on the server | anywhere, once you have checked `!level.isClientSide` |
+| in your ability | in the class of the ability, [with its components](damage.md#components) |
+
+!!! danger "Forget the line, and nothing happens"
+    A listener that is not attached is never called, and nothing says so.
 
 ## Where the server's settings are { #server-file }
 

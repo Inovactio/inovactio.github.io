@@ -8,14 +8,26 @@ import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraftforge.registries.RegistryObject;
+import xyz.pixelatedw.mineminenomi.api.abilities.AbilityCategory;
 import xyz.pixelatedw.mineminenomi.api.abilities.AbilityCore;
+import xyz.pixelatedw.mineminenomi.api.abilities.AbilityType;
 import xyz.pixelatedw.mineminenomi.init.ModAttributes;
 
 // --8<-- [start:main]
 public class SandWalkerPassive extends ConditionalStatPassiveAbility {
 
-    private static final UUID SPEED = UUID.fromString("7a2b2c0e-5b1e-4a39-9a55-0d1f6a0c2f11");
-    private static final UUID PUNCH = UUID.fromString("c1d5f1f4-3c57-4f0b-8a5d-6f0a3e9b7d22");
+    public static final RegistryObject<AbilityCore<SandWalkerPassive>>
+            INSTANCE = MyContent.REGISTRY.registerAbility(
+                    "sand_walker", "Sand Walker", (id, name) ->
+                    new AbilityCore.Builder<>(id, name, AbilityCategory.DEVIL_FRUITS,
+                            AbilityType.PASSIVE, SandWalkerPassive::new)
+                            .build("mymod"));
+
+    private static final UUID SPEED =
+            UUID.fromString("7a2b2c0e-5b1e-4a39-9a55-0d1f6a0c2f11");
+    private static final UUID PUNCH =
+            UUID.fromString("c1d5f1f4-3c57-4f0b-8a5d-6f0a3e9b7d22");
 
     public SandWalkerPassive(AbilityCore<SandWalkerPassive> core) {
         super(core);

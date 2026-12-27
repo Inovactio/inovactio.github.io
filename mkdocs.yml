@@ -585,6 +585,7 @@ nav:
           - "Screens": akumalib/utilities/screens.md
       - Creatures and NPCs:
           - "Register an entity": akumalib/entities/index.md
+          - "Your first NPC": akumalib/entities/first-npc.md
           - "Projectiles": akumalib/entities/projectiles.md
           - "Tornadoes and spheres": akumalib/entities/tornadoes.md
           - "Torn ground and marks": akumalib/entities/torn-ground.md

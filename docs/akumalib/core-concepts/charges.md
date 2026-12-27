@@ -8,6 +8,14 @@ classes: [ChargeGuard, IChargeInterruptible, AkumaCharges]
 
 A cast can be cut: by the user, by water, by seastone, by a blow. Two small tools make sure a cut cast does not strike anyway, and leaves nothing behind.
 
+## A charged blow, whole { #whole }
+
+The user stands still for two seconds, then strikes the enemy in front. The parts are explained below.
+
+??? example "ChargedBlowAbility.java"
+
+    <!-- code: ChargedBlowAbility -->
+
 ## Was it a full charge? { #chargeguard }
 
 The end event of Mine Mine no Mi's `ChargeComponent` runs at the end of the charge, **and also when it is stopped halfway**. Without a check, two ticks of charge give the whole effect. `ChargeGuard` tells them apart:
