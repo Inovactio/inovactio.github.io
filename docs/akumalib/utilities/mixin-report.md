@@ -1,7 +1,7 @@
 # Mixins and new versions of the base mod
 
 AkumaLib accepts any newer Mine Mine no Mi. Its mixins must not stop the game when one of those versions moves
-something, and nobody may lose a fix without being told. Three things see to that.
+something, and nobody may lose a fix without being told. Two things see to that.
 
 ## Stable targets first
 
@@ -43,49 +43,22 @@ An addon gets the same report from its mixin config, with nothing to list:
 The report loads the target classes of optional injections, without initialising them, because a mixin applies only
 when its target loads. It reads what really happened, another mod's mixin included.
 
-An addon's MixinExtras injectors are read the same way (#825): a `@WrapOperation`, applied after every other injector,
+An addon's MixinExtras injectors are read the same way: a `@WrapOperation`, applied after every other injector,
 and any injector with `@Local`, whose annotation MixinExtras rewrites. The report reads the handlers from the mixin's
 own class file, and the target only once its class is defined.
 
 The other injections stay required: they name methods the base mod chose, Minecraft or Forge, and moving one is a real
-change that the check below shows before anyone plays it.
-
-## The check for a new version
-
-```bash
-./gradlew checkMixinTargets -PbaseModJar=<a jar of Mine Mine no Mi>
-```
-
-Add `-PmodJar=<jar>` to check another mod's released jar. It needs no game, and compares every mixin target with that
-jar: classes, methods, lambdas, ordinals, calls, constants, shadows and accessors. It ends with a tally, and exits with
-an error when something is missing. `[required]` means the game will not start with that version; `[optional]` means one
-fix is lost, and the report will name it.
-
-Run it first at each new version of Mine Mine no Mi. `releaseJar` runs it too, against the base mod the library builds
-against.
-
-For AkumaLib itself it also compares, in `mixin-occurrences.txt`, how many times each hook's point occurs in each target
-method: every call, constant, field or store of the type, whatever the ordinal (#1133). One more `2.0D` or `Map.get` in
-the base mod moves an ordinal, or adds a spot to a hook that takes them all, and the game still starts: the count that
-moved is reported `MISSING [changed]`. Read the base mod's change at that spot, fix the hook if it needs it, then write
-the counts again:
-
-```bash
-./gradlew checkMixinTargets -PbaseModJar=<the new jar> -PwriteMixinReference
-```
-
-A new hook, or one removed, is only a note. It still cannot see a lambda renumbered to another of the same shape: read
-the base mod's changes to the hooked lambdas too.
+change, for a new version of AkumaLib to follow.
 
 ## Other mods on the same calls
 
-Forge 47 does not ship MixinExtras (checked on 47.4.18 and 47.4.28); AkumaLib carries it inside its jar since #1013, and
+Forge 47 does not ship MixinExtras; AkumaLib carries it inside its jar, and
 its hooks on Minecraft classes chain with other mods' (`@WrapOperation`, `@ModifyReturnValue`). Three hooks can still meet another mod:
 They are optional: whichever of the two mods is skipped loses only that hook, and AkumaLib's is named in the report.
 
 | Mixin | Call | Who may hook it | Without it |
 | --- | --- | --- | --- |
-| `SoundEngineHearingMixin` | `Camera.getPosition` in `SoundEngine.updateSource` (a `@WrapOperation` since #1013: skipped only by a mod that replaces the method) | sound mods | a big body hears from the camera |
+| `SoundEngineHearingMixin` | `Camera.getPosition` in `SoundEngine.updateSource` (skipped only by a mod that replaces the method) | sound mods | a big body hears from the camera |
 | `ProjectileDrawSizeMixin` | `EntityRenderer.render` in `EntityRenderDispatcher.render` | render mods | what an ability spawned for a big body is drawn at its normal size |
 | `DeferredRegisterMixin` | `Map.putIfAbsent` in `DeferredRegister.register` | mods on Forge's registers | two mods registering at once can lose entries (a protection: the report says it loud) |
 
@@ -101,4 +74,4 @@ owns the method, our check with it.
 
 | Mixin | Left to | Why | Without it |
 | --- | --- | --- | --- |
-| `CEquipAbilityPacketMixin` | Mine Mine Extra Slots (`minemineextraslots`, #841) | it rewrites `CEquipAbilityPacket.handle` for its 160 slots | a passive can be put into a slot; a slot past the last is still refused by `fixCrashGuards` (#350) |
+| `CEquipAbilityPacketMixin` | Mine Mine Extra Slots (`minemineextraslots`) | it rewrites `CEquipAbilityPacket.handle` for its 160 slots | a passive can be put into a slot; a slot past the last is still refused by `fixCrashGuards` |
