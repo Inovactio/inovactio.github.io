@@ -9,7 +9,7 @@ The Chemist compounds the islands' remedies at the **Laboratory**: candies and t
 | Workstation | ![](../block-models/laboratory.png){ .block-mini }**Laboratory** |
 | How it is made | crafting table, no level: a Brewing Stand, a Glass Bottle and planks |
 | Levels | 1 to 100; recipes up to level 50 |
-| XP | every recipe compounded: 10 + 2 × its level; and the remedies brought to a village's doctor during a [fever](../village-events.md#a-fever-in-the-village) |
+| XP | every recipe compounded: 10 + 2 × its level, [less](../trades-and-levels.md#where-the-xp-comes-from) for a recipe more than ten levels under yours; the remedies brought to a village's doctor during a [fever](../village-events.md#a-fever-in-the-village); and, since 0.8.0, curing a villager [sick in bed](../village-reputation.md#sick-in-bed) |
 
 **Devil Fruits** (since 0.8.0): the Chiyu Chiyu no Mi (one more), the Doku Doku no Mi (an ingredient back) and the Ope Ope no Mi (faster techniques) help this trade. Its user earns 15 % more of its XP: see [Devil Fruits that help a trade](../trades-and-levels.md#devil-fruits-that-help-a-trade).
 
@@ -165,6 +165,8 @@ Taking an ability talent puts its ability in the **Profession** tab of the abili
 | **Acid Flask** | With your Experiment Equipment in your bag throw a flask of acid. It bursts where it lands. Every enemy within 3 blocks is burnt and poisoned for 4 seconds. A player or a boss half as long | Experiment Equipment in your bag | 12 s | 25 | 3 blocks |
 | **Field Dressing** | With your Experiment Equipment in your bag dress your wounds. You get 10 health back and are cured of poison and wither | Experiment Equipment in your bag | 25 s | — | — |
 | **Smoke Screen** | With your Experiment Equipment in your bag break a smoke flask at your feet. Every enemy within 5 blocks is blinded and slowed for 6 seconds and loses you. A player or a boss half as long | Experiment Equipment in your bag | 15 s | — | 5 blocks |
+
+Since 0.7.0 **Field Dressing** is refused, with a message, when you are not hurt, poisoned or withered, so its cooldown is not wasted.
 
 #### Their moves
 

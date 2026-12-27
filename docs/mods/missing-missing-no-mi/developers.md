@@ -18,7 +18,7 @@ Everything in that package follows [semantic versioning](https://semver.org/); n
 |---|---|
 | Since | Missing **4.1.0** |
 | API version | `ZoanBeasts.API_VERSION` = `1.3.0` on 1.21.1 since Missing 9.2.0 (`1.2.0` on 1.20.1). 1.1.0 added the base mod's animal Zoans, 1.2.0 every Zoan of both mods, 1.3.0 the fruit an addon recreates a Zoan with (AkumaLib's fruit replacements): `fruits()` and `isZoan` know it, read as the Zoan it recreates, with that Zoan's kit on the new fruit's own techniques |
-| Needs | On 1.20.1: AkumaLib **5.0.0** or later, Mine Mine no Mi 0.11.6 or later. On 1.21.1: AkumaLib **7.3.0 for 1.21.1** or later, Mine Mine no Mi `1.21.1-0.11.1` (Missing 9.2.0) ([Moving to 1.21.1](../../moving-to-1.21.1.md#addon-developers)) |
+| Needs | On 1.20.1: AkumaLib **5.0.0** or later, Mine Mine no Mi 0.11.6 or later. On 1.21.1: AkumaLib **7.4.0 for 1.21.1** or later, Mine Mine no Mi `1.21.1-0.11.1` or later (Missing 10.0.0) ([Moving to 1.21.1](../../moving-to-1.21.1.md#addon-developers)) |
 
 ## Zoan beasts
 

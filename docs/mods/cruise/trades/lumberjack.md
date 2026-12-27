@@ -24,7 +24,7 @@ Felling pays per log, by the tree it came from:
 | Burning Tree | 4 |
 | Treasure Tree Adam | 6 |
 
-The log, the wood block and both stripped forms all count. **Planting any sapling** pays 1 XP (not in Creative).
+The log, the wood block and both stripped forms all count. **Any sapling you plant** pays 1 XP once it has grown into a tree, if you are in the same world at that moment (not one planted in Creative). Since 0.7.0, planting it alone pays nothing.
 
 **Only wood that grew counts.**
 

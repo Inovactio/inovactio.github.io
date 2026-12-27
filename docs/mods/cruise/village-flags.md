@@ -123,7 +123,7 @@ Collect it at the hall: the crew's captain, or for the Marines and the Revolutio
 
 ## Hired guards
 
-A town has its guards, a village has none. Since 0.4.2 the coffer of a **village under your flag** can pay for some.
+A town has the guards of its barracks; a village has only [2 of its own](village-crimes.md#a-village-defends-itself) (since 0.7.0), and a barracks once it is [Prosperous](village-growth.md#prosperity-a-village-grows). Since 0.4.2 the coffer of a **village under your flag** can pay for more.
 
 - **Up to 4**, hired one by one at the village's head by whoever collects its coffer: two buttons in the flag's part of his window, "Hire a guard" and "Send a guard away". Not in a town, which has its own.
 - **Each is paid the rent of 5 villagers a day** out of the coffer, once the day's rent came in: 200 Belly in a village that trusts you, 100 in one that fears you.

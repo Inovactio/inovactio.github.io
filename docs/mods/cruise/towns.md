@@ -52,7 +52,7 @@ tags:
 
 # Towns
 
-One new place in three is a **town** (one in four in a world made before 0.6.0): a [village](villages.md) with quarters round it, a wall, guards, and four buildings no village has. Everything a village does, a town does too; this page tells what it has more.
+One new place in three is a **town** (one in four in a world made before 0.6.0): a [village](villages.md) with quarters round it, a wall, a garrison, and [four buildings](#the-four-buildings) a new village does not have. Everything a village does, a town does too; this page tells what it has more.
 
 Since 0.7.0 a village also **becomes a town** when its [prosperity](village-growth.md#prosperity-a-village-grows) reaches 150 points: its walls, bank, bounty office, colosseum and plots are built one by one before your eyes. A town that falls back under 150 is a village again by name: its bank, inn, warehouse, market hall, colosseum and bounty office close and their keepers leave, its barracks' guards too, but nothing is destroyed. A town the world made starts at 150.
 
@@ -68,9 +68,9 @@ A town is a village's square, tavern and hall with quarters round them: streets 
 | Houses | a village's | about twice as many |
 | People | a village's | more than twice as many |
 | Workshops | four to six trades | one of every trade |
-| Wall and guards | none | a wall with gates, guards at the barracks |
+| Wall and guards | no wall; 2 guards of its own, and a barracks once Prosperous | a wall with gates, guards at the barracks and 2 more round the square |
 | Merchants | they come and go | always there, in the market hall |
-| Its own buildings | none | a market hall, a barracks, a warehouse and an inn; since 0.6.0 also a bank, a colosseum, a black market, a bounty office and a quarter of plots |
+| Its own buildings | none at first; it builds some as it [grows](village-growth.md#prosperity-a-village-grows) | a market hall, a barracks, a warehouse and an inn; since 0.6.0 also a bank, a colosseum, a black market, a bounty office and a quarter of plots |
 
 A town stands where the land has room for it; elsewhere the place is the village it would have been. Towns grow in the five lands, each in its land's look, and the one at its head has his land's title: see [Five lands, five looks](villages.md#five-lands-five-looks).
 
@@ -100,7 +100,7 @@ Those who come for a town (raiders, reinforcements, a crew that assaults it) com
 
 ## The four buildings
 
-A town has four buildings no village has, each drawn in the five lands' looks and furnished.
+A town has four buildings a new village does not have, each drawn in the five lands' looks and furnished. Since 0.7.0 a village builds them as it [grows](village-growth.md#prosperity-a-village-grows): the barracks once it is Prosperous (30 points), then the inn, the warehouse and the market hall once it is Flourishing (80 points).
 
 | Building | What it is |
 |---|---|

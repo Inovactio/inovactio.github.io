@@ -140,6 +140,8 @@ You earn XP two ways:
 - **Playing**: each performance pays **10 + the score's level + 10 for each crewmate who heard it** (up to 8 crewmates).
 - **On the stage of a [concert](../village-events.md#a-concert-on-the-square)**: the tune is for every player within reach, the villagers who came to listen count as listeners (up to 16), and the performance pays **twice** that.
 
+A score or a tune far under your level pays less: in full up to ten levels above it, then 10 % less for each level, down to a tenth.
+
 ## Talents
 
 Every 5 Musician levels give you a **talent point** (10 at level 50, 20 at level 100). Spend them in the Musician's web of talents, opened by the **Talents** button on the trade's page of the trades book or with the **Talents** key (**J** by default). Each talent costs one point. You can take a talent that starts the web, or one linked to a talent you already have. Small talents of one kind add up. A point stays spent until a [Potion of Second Thoughts](chemist.md#the-potion-of-second-thoughts) gives them back. See [Talents](../trades-and-levels.md#talents).

@@ -34,7 +34,7 @@ tags:
 | [Race Race no Mi](../race-race-no-mi/index.md) | optional | optional (1.1.0 for 1.21.1) |
 | [Valkyrien Skies 2](https://www.curseforge.com/minecraft/mc-mods/valkyrien-skies) | optional (2.4.11 or later) | none: Valkyrien Skies has no 1.21.1 version |
 
-Client **and** server. On 1.21.1, update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0 **on the server and on every client** together with Sky Island 1.1.1. A 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#sky-island).
+Client **and** server. On 1.21.1, update Mine Mine no Mi to 0.11.1 and AkumaLib to 7.3.0 or newer (7.4.0 is the latest) **on the server and on every client** together with Sky Island 1.1.1. A 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#sky-island).
 
 !!! note "The base mod's sky islands"
     Mine Mine no Mi's own sky islands no longer generate in the overworld: Skypiea takes their place. Those already generated in an existing world stay where they are.

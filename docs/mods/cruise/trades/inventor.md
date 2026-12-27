@@ -10,7 +10,7 @@ The Inventor builds the crew's gear at the **Workshop**: the Fisher's rods and p
 | How it is made | crafting table, no level: Iron Ingots, a Crafting Table and planks |
 | Second bench | ![](../block-models/upgrade-bench.png){ .block-mini }**Upgrade Bench**, to fit parts |
 | Levels | 1 to 100; recipes up to level 50 |
-| XP | every recipe built: 10 + 2 × its level |
+| XP | every recipe built: 10 + 2 × its level, [less](../trades-and-levels.md#where-the-xp-comes-from) for a recipe more than ten levels under yours |
 
 **Devil Fruits** (since 0.8.0): the [Gutsu Gutsu no Mi](../../missing-missing-no-mi/fruits/gutsu-gutsu-no-mi.md) (one more) and the [Gasha Gasha no Mi](../../missing-missing-no-mi/fruits/gasha-gasha-no-mi.md) (an ingredient back) help this trade. Its user earns 15 % more of its XP: see [Devil Fruits that help a trade](../trades-and-levels.md#devil-fruits-that-help-a-trade).
 

@@ -157,4 +157,4 @@ Parts are fitted at the ![](block-models/upgrade-bench.png){ .block-mini }**Upgr
 
 ## Speed
 
-The hull, the shape, the sail and a [Navigator](trades/navigator.md) at the tiller all multiply a boat's speed. A Navigator of level 10 makes the Carpenter's boats they steer 1 % faster on any water, and 2 % from level 40 (vanilla boats get nothing). The total is capped, so these bonuses do not stack without limit.
+The hull, the shape, the sail and a [Navigator](trades/navigator.md) at the tiller all multiply a boat's speed. A Navigator with the **Fair Wind** talent makes the Carpenter's boats they steer 1 % faster on any water, and 2 % with **Trade Winds** too (vanilla boats get nothing). The total is capped, so these bonuses do not stack without limit.

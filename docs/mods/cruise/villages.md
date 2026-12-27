@@ -107,7 +107,7 @@ A village on a slope has roads that climb from house to house: every door is joi
 
 **Every village has a name**: Honey Village, Anchor Town, Komura... It comes up on your screen as you walk in, and the Navigator's [Log Book](bestiary-and-logbook.md) keeps the names of the villages you have been to. A place made since 0.4.0 whose name is a word is called a Village or a Town for what it is; villages already made keep their names.
 
-**One place in four is a town**: about twice a village's houses, more than twice its people, a workshop of every trade, a wall, guards, and four buildings no village has. See [Towns](towns.md).
+**One place in three is a town** (one in four in a world made before 0.6.0): about twice a village's houses, more than twice its people, a workshop of every trade, a wall, a garrison, and four buildings a village only gets as it [grows](village-growth.md#prosperity-a-village-grows). See [Towns](towns.md).
 
 ## The hall and its flag
 
