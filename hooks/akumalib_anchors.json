@@ -354,5 +354,26 @@
  },
  "utilities/mixin-report.md": {
   "the-check-for-a-new-version": "utilities/mixin-report.md"
+ },
+ "core-concepts/registry.md": {
+  "entity-type-builders": "entities/index.md#1-the-entity-type"
+ },
+ "core-concepts/library-registrations.md": {
+  "shared-registrations": "core-concepts/registry.md#shared-registrations",
+  "driving-an-entitys-size-yourself": "size/index.md#reading",
+  "what-the-library-deliberately-does-not-register": "core-concepts/registry.md#shared-registrations",
+  "the-librarys-own-touch-list": "getting-started.md#4-touch-your-holder-classes",
+  "naming-conventions": "core-concepts/registry.md#names-and-ids"
+ },
+ "professions/command-and-saves.md": {
+  "the-profession-command": "reference/commands.md#profession",
+  "what-is-saved": "professions/index.md#levels-and-the-xp-curve"
+ },
+ "size/settings-and-tests.md": {
+  "settings": "reference/settings.md#server-sizesystem",
+  "who-follows-exemptions-and-test-tools": "utilities/test-players.md#sizes"
+ },
+ "size/written-sizes.md": {
+  "sizes-an-ability-writes-the-size-aware-blocks": "size/written-sizes.md"
  }
 }

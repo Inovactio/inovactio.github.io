@@ -36,7 +36,7 @@ Then name the tests you want:
 - Without `-Ptests`, every test runs. A name that matches nothing stops the server.
 - Each test writes its own time in the log: `[test-timing] <test> <ms> ms`.
 
-For players in your tests: [Test players](utilities/test-players.md).
+For players in your tests: [Test your addon](utilities/test-players.md).
 
 ## Have the code beside yours { #developing-an-addon-alongside-the-library }
 

@@ -56,5 +56,11 @@
  "utilities/overworld-lookup.md": "utilities/dimension-travel.md#overworld-lookup",
  "utilities/mending-zones.md": "utilities/pocket-worlds.md#mending-zones",
  "utilities/getting-out.md": "utilities/bodies-and-places.md#getting-out",
- "utilities/jigsaw.md": "loot-injection/chests.md#jigsaw"
+ "utilities/jigsaw.md": "loot-injection/chests.md#jigsaw",
+ "core-concepts/library-registrations.md": "core-concepts/registry.md#shared-registrations",
+ "professions/command-and-saves.md": "reference/commands.md#profession",
+ "size/big-bodies.md": "size/body.md",
+ "size/melee.md": "size/body.md#melee",
+ "size/settings-and-tests.md": "reference/settings.md#server-sizesystem",
+ "size/ability-context.md": "size/written-sizes.md#searches"
 }

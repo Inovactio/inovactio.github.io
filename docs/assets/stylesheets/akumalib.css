@@ -116,10 +116,10 @@
 .md-typeset .akl-chips button[aria-pressed="true"] { border-color: var(--md-primary-fg-color); background: var(--md-primary-fg-color); color: #fff; }
 .md-typeset .akl-finder p { margin: 0.3rem 0 0; color: var(--md-default-fg-color--light); font-size: 0.68rem; }
 /* a title of the guide stops under its box, not behind it */
-.md-typeset.akl-guide h2[id] { scroll-margin-top: 6.2rem; }
+.md-typeset:is(.akl-guide, .akl-boxed) h2[id] { scroll-margin-top: 6.2rem; }
 @media screen and (min-width: 76.25em) {
   .md-typeset .akl-finder { top: 4.8rem; }
-  .md-typeset.akl-guide h2[id] { scroll-margin-top: 8.6rem; }
+  .md-typeset:is(.akl-guide, .akl-boxed) h2[id] { scroll-margin-top: 8.6rem; }
 }
 
 .md-typeset ul.akl-classes { margin: 0; padding: 0; list-style: none; }
@@ -133,7 +133,12 @@
   contain-intrinsic-size: auto 4.2rem;
 }
 .md-typeset ul.akl-classes > li:target { background: var(--md-code-bg-color); }
+.md-typeset .akl-own { margin-top: 1.5rem; }
+.md-typeset .akl-own[hidden] { display: none; }
 .md-typeset ul.akl-classes p { margin: 0.15rem 0; font-size: 0.72rem; }
+.md-typeset ul.akl-settings > li:not([hidden]) { scroll-margin-top: 6.2rem; }
+.md-typeset ul.akl-settings .akl-default { margin-left: 0.4rem; font-size: 0.7rem; }
+@media screen and (min-width: 76.25em) { .md-typeset ul.akl-settings > li:not([hidden]) { scroll-margin-top: 8.6rem; } }
 .md-typeset .akl-name { background: none; padding: 0; font-size: 0.8rem; font-weight: 700; }
 .md-typeset .akl-where { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.2rem 1rem; font-size: 0.66rem; }
 .md-typeset .akl-page::before { content: "Page: "; color: var(--md-default-fg-color--light); }

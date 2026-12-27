@@ -20,11 +20,11 @@ ROOT = "src/main/java/com/inovactio/akumalib/"
 PRIVATE = ("gametest/", "mixins/", "network/", "events/", "commands/", "compat/", "config/", "loot/", "renderers/layers/",
            "client/", "effects/", "AkumaLibMod", "api/mixins/")
 # parts of client/ an addon calls
-KEPT = ("client/firstperson/", "client/pieces/")
+KEPT = ("client/firstperson/", "client/pieces/", "api/mixins/")
 DECLARATION = re.compile(r"^public (?:(abstract|final|sealed|non-sealed) )*(class|interface|enum|record|@interface) (\w+)", re.M)
 DOCS = Path(__file__).parent.parent / "docs/akumalib"
 OUT = DOCS / "classes.json"
-# the classes with no comment of their own in the code
+# the classes with no comment of their own in the code, or whose comment speaks to us alone
 TEXTS = json.loads(Path(__file__).with_name("akumalib_texts.json").read_text(encoding="utf-8"))
 
 
@@ -33,7 +33,7 @@ def sentence(comment):
     text = re.sub(r"^\s*\*? ?", "", comment, flags=re.M)
     text = re.split(r"\n\s*@\w+ |<p>|<ul>|<pre>|\n\s*\n", text)[0]
     text = re.sub(r"\{@(?:link|linkplain|code|value)\s+([^}]*)\}", lambda m: "`%s`" % re.sub(r"^.*#|\(.*$", "", m[1].split()[-1]), text)
-    text = re.sub(r"<[^>]+>", "", text)
+    text = re.sub(r"</?(?:p|b|i|em|ul|ol|li|pre|br|code|strong|h\d)/?>", "", text)
     # what only we can read: ticket numbers, dates, who asked
     text = re.sub(r"\s*\([^()]*(?:#\d+|maintainer|\d{4}-\d\d-\d\d)[^()]*\)", "", text)
     text = re.sub(r"\s+", " ", text).replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&").strip()
@@ -92,7 +92,7 @@ def since(folder, names):
     tags = sorted((t for t in git("tag") if re.search(r"1\.21\.1-v?\d+\.\d+\.\d+$", t)),
                   key=lambda t: [int(n) for n in re.findall(r"\d+", t.rsplit("-", 1)[1])])
     for tag in tags:
-        there = {Path(p).stem for p in git("ls-tree", "-r", "--name-only", tag, ROOT)}
+        there = {Path(p).stem for p in git("ls-tree", "-r", "--name-only", tag, ROOT) if "/gametest/" not in p}
         for name in names & there:
             first.setdefault(name, re.search(r"[\d.]+$", tag)[0])
     return first
@@ -109,7 +109,7 @@ def main(new, old):
         entry = {"name": name, **(here.get(name) or there[name])}
         if not entry["text"] and name in there:
             entry["text"] = there[name]["text"]
-        entry["text"] = entry["text"] or TEXTS.get(name, "")
+        entry["text"] = TEXTS.get(name) or entry["text"]
         entry["lines"] = [line for line, side in (("1.21.1", here), ("1.20.1", there)) if name in side]
         if name not in here and name not in shown:
             continue  # gone from the current version, and no page speaks of it

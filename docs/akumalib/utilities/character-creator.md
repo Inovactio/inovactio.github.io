@@ -27,7 +27,7 @@ AkumaLib replaces Mine Mine no Mi's screen with a book: a tab for the faction, t
 | `previewSize(size)` | the size of the race, beside a man |
 | `lockedUnless(test, reason)` | open to all |
 
-A locked entry has a padlock, and the server refuses it as well. The test is asked on the client and on the server: read only what both know. On a server set to give races at random, a locked race can still come out.
+`describe` gives a `CreatorDetails`, which takes these calls in a row. A locked entry has a padlock, and the server refuses it as well. The test is asked on the client and on the server: read only what both know. On a server set to give races at random, a locked race can still come out.
 
 ## Force a choice { #forcing-a-tab }
 

@@ -100,8 +100,12 @@ It returns whether there was a guard, and posts a `GuardBreakEvent`.
 | `Smash` | breaks through blocks with every rule of the base mod |
 | `Holds` | carries a held body beside its holder, never into blocks |
 | `GroundLayers` | lays a thin layer on the ground, column by column, for a while |
+| `MatterSource` | a technique made of a matter: taken from the ground around, or from the bag |
+| `BaseModAccess` | three private fields of the base mod: the pose of a flight, the thrower of a projectile, the wait of a volley |
+| `AkumaCrafting.crafter()` | who is crafting, in a recipe that depends on it. *On 1.21.1* |
+| `EffectKinds.is(effect, SomeEffect.class)` | whether an effect is of that class: `instanceof` is never true for it *on 1.21.1* |
 
 ## See also
 
 - [Every class](../classes.md)
-- [Long rays and heavy work](rays-and-heavy-work.md): spread a long job over several ticks
+- [Rays and heavy work](rays-and-heavy-work.md): spread a long job over several ticks

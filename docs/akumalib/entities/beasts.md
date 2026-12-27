@@ -23,7 +23,7 @@ Six beasts, with their model, their moves and their egg, on **1.21.1 only**. And
 | `akumalib:puzzle_scorpion` | two or three after the same prey join into a centipede |
 | `akumalib:white_wolf` | hunts in packs: bite, leap |
 
-They are [Impel Down's beasts](../../mods/impel-down/beasts.md).
+They are [Impel Down's beasts](../../mods/impel-down/beasts.md). In code, their types are in `AkumaBeasts`.
 
 ## Put them in the world { #wild }
 

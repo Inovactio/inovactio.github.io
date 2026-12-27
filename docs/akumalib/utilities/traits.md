@@ -54,7 +54,7 @@ The server sets it in [`akumalib-server.toml`](../core-concepts/index.md#server-
 
 The looks of a race also take the id of a trait: `AkumaHorns.declare(trait)` gives horns to whoever has it. It is true of [all of them](races.md#looks). For the ears and the tail of Mine Mine no Mi's own minks, `AkumaRacialLooks.declare(trait, body -> race)`.
 
-Two traits are ready: Human Lineage, and Mink Lineage.
+Two traits are ready, in `BaseRaceTraits`: Human Lineage, and Mink Lineage.
 
 `TraitAbility.entry(...)` makes the passive ability of a trait, with its text and its icon, to give to `shown`.
 

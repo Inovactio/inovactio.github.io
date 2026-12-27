@@ -1,10 +1,11 @@
 {
+  "AkumaDevilFruits": "Reads a living entity's Devil Fruit: which one, of which type, whether its user is transformed, and its abilities' cooldowns",
   "AkumaLooks": "Gives an NPC its generated look, drawn from a seed",
   "Animation": "The base of a pose of your own: about twenty lines that set the angles of the body",
   "AuraAbility": "A passive that acts on every enemy near its user",
   "AwakenTooltipHelper": "Tooltip lines for a zone: its size, charge and duration",
-  "AwakenZoanSmokeLayer": "Draws the smoke round an awakened Zoan form",
   "AwakenZoanAbility": "An awakened Zoan form written by hand, with its smoke",
+  "AwakenZoanSmokeLayer": "Draws the smoke round an awakened Zoan form",
   "BlockOverlayManager": "Colours blocks on the screen, without changing them",
   "BlockTriggerComponent": "Tells an ability when its user strikes a block",
   "BlockUseAbility": "A state in which striking a block does something",
@@ -28,10 +29,14 @@
   "RandomTeleportHelper": "Sends a body to a safe place around a point, without freezing the server",
   "RightArmForwardAnimation": "A ready-made pose: the right arm straight ahead",
   "RunningSmashAbility": "A passive: sprinting into bodies hurts them",
+  "SizeAreaCheck": "A game test that uses every ability as a man, then as a body x4, and lists those that reach no farther",
+  "SizeGuard": "In game tests, lists the blows of an ability that do not grow with their user",
   "SizeScale": "Reads the size of a body",
   "SpreadingBlockAbility": "A zone that changes the ground under it, then gives it back",
   "StompAbility": "A blow on the ground after a cast, on everybody around",
   "ToolTipHelper": "Tooltip lines for an explosion",
   "TornadoEntity": "A tornado that pulls bodies in, tears blocks out and can be steered",
+  "WornHead": "What a player wears on the head, drawn on the head of a hybrid that has one of its own, such as a giraffe's at the end of its neck",
+  "ZoanMounts": "Players carried on the back of a Zoan form: who may get on, and how they fight and get off without harm",
   "ZoneAbility": "A sphere that grows around the user, stays, and acts on everybody inside"
 }

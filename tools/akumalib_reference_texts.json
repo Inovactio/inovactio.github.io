@@ -1,0 +1,526 @@
+{
+ "settings": {
+  "npcRokushikiOne": {
+   "for": "da39a3ee",
+   "text": "The weight of one: see npcRokushikiNone."
+  },
+  "npcRokushikiTwo": {
+   "for": "da39a3ee",
+   "text": "The weight of two: see npcRokushikiNone."
+  },
+  "npcRokushikiThree": {
+   "for": "da39a3ee",
+   "text": "The weight of three: see npcRokushikiNone."
+  },
+  "meleeArmPower": {
+   "for": "68b5ef1e",
+   "text": "A big body reaches its own feet plus an arm: the arm is the base reach x size to this power. 0.661: x2.5 at SIZE 4, the giant. 0.5: a square root. 1: the arm in proportion. The reach of the melee skills of akumalib:size_melee follows the same curve."
+  },
+  "enabled": {
+   "for": "6d1de2a0",
+   "text": "Whether the abilities of a big body follow its size: a player taller than a man (a giant, an enlarging fruit, a big form) reaches further and hits harder. Size = height of the body / 1.8. A smaller body never goes under the normal figures. Creatures follow only when listed in the entity type tag akumalib:size_followers; abilities listed in data/akumalib/tags/abilities/size_exempt.json never follow. false: every family below is off."
+  },
+  "sizeCurveSoftness": {
+   "for": "fe6c8b5d",
+   "text": "How gently the curve above bends. 2 makes 16 past the start +4.39. 0: no curve."
+  },
+  "raceBaseSizes": {
+   "for": "df4771c8",
+   "text": "Whether a race's declared base size counts (AkumaRaces.setSize: a fishman 1.25, a giant 4). false: every race has a man's size (1), giants too; the slider, if on, works on 1. For one race only, use a data pack. Applied at a config reload or a restart, to the players online too."
+  },
+  "npcFruitDorikiTier1": {
+   "for": "d5b929e5",
+   "text": "Killing an NPC or a mob with a tier 1 fruit (wooden box) gives this many times the usual Doriki. Usually, Mine Mine no Mi gives 1 % of the victim's Doriki, and only 0.01 % to a killer who already has more. 1: the same as any NPC. The fruit is never dropped."
+  },
+  "fallDamageExponent": {
+   "for": "590d3fb9",
+   "text": "Past the safe height (a man's 3 blocks x SIZE), each block fallen hurts x size to this power. 0.5: a square root, a giant x4 takes x2 a block. Only while body is true."
+  },
+  "sprintExponent": {
+   "for": "af58cbb0",
+   "text": "The hunger a sprint costs (running, a sprinting jump) = x size to this power. 0.5: a giant x4 tires x2. Walking, resting and healing cost as before. Only while body is true."
+  },
+  "sinkExponent": {
+   "for": "478e5d2c",
+   "text": "How fast the body sinks in water while it does not swim up (no jump key) = x size to this power: the water's pull on it, so its sinking speed. 0.5: a square root, a giant x4 sinks x2. Swimming up, rising and a fruit user's own pull as before. Only while body is true."
+  }
+ },
+ "sections": {
+  "server professions": [
+   "The trades of the players: how many, how fast, and what a death costs.",
+   "professions/index.md",
+   "Professions"
+  ],
+  "server devilFruitBoxes": [
+   "What the Devil Fruit boxes give.",
+   "loot-injection/devil-fruit-boxes.md",
+   "Devil Fruit boxes"
+  ],
+  "server replacedFruits": [
+   "Which fruit wins when an addon recreates one of Mine Mine no Mi's.",
+   "utilities/replaced-fruits.md",
+   "Fruits that replace another"
+  ],
+  "server npcFruitUsers": [
+   "NPCs and animals that have eaten a Devil Fruit, and what beating one gives.",
+   "utilities/npc-fruits.md#settings",
+   "NPCs with a Devil Fruit"
+  ],
+  "server smiles": [
+   "How often a SMILE works.",
+   "utilities/smiles.md",
+   "SMILEs"
+  ],
+  "server formTint": [
+   "Who may use `/akumalib tint`.",
+   "utilities/form-tints.md",
+   "Form tints"
+  ],
+  "server morphTransitions": [
+   "The short transformation between two forms.",
+   "size/forms.md#transformations",
+   "Transformations"
+  ],
+  "server traits": [
+   "The traits grafted on a body.",
+   "utilities/traits.md#stability",
+   "Grafted traits"
+  ],
+  "server bounties": [
+   "The bounties of NPC pirates.",
+   "",
+   "Bounties of NPCs"
+  ],
+  "server npcRokushiki": [
+   "The Rokushiki of captains and notorious NPCs.",
+   "utilities/npc-fruits.md#readable-fights-against-npcs",
+   "Rokushiki of NPCs"
+  ],
+  "server npcPacing": [
+   "The rhythm of an NPC's techniques.",
+   "utilities/npc-fruits.md#readable-fights-against-npcs",
+   "Rhythm of NPCs"
+  ],
+  "server awakenedFruits": [
+   "What an awakening adds, and what it leaves on the land.",
+   "core-concepts/awakenings.md",
+   "Awakenings"
+  ],
+  "server logiaDodge": [
+   "The body of a Logia that opens under a blow.",
+   "utilities/logia-dodge.md",
+   "Logia bodies"
+  ],
+  "server sizeSystem": [
+   "Everything that follows the size of a body. An exponent bends the curve: 0 changes nothing, 0.5 is a square root, 1 is in proportion. A ceiling stops it.",
+   "size/index.md",
+   "Size"
+  ],
+  "server baseModFixes": [
+   "AkumaLib's corrections of Mine Mine no Mi. Each has its switch: `false` gives Mine Mine no Mi's own behaviour back.",
+   "utilities/base-mod-fixes.md",
+   "Fixes to the base mod"
+  ],
+  "client overlay": [
+   "The light laid on the blocks of a zone.",
+   "ability-base-classes/zones.md",
+   "Light on a zone"
+  ],
+  "client baseModFixes": [
+   "The corrections of what the player sees.",
+   "utilities/base-mod-fixes.md",
+   "Fixes to what is drawn"
+  ],
+  "client characterCreator": [
+   "The book of the character creator.",
+   "utilities/character-creator.md",
+   "Character creator"
+  ]
+ },
+ "commands": {
+  "/akumalib art teach <student> <art>": [
+   "A master offers to teach an art to a player close by.",
+   "utilities/taught-arts.md"
+  ],
+  "/akumalib art accept": [
+   "The student accepts the lesson.",
+   "utilities/taught-arts.md"
+  ],
+  "/akumalib art grant <player> <art>": [
+   "Gives an art, without a master or a trial.",
+   "utilities/taught-arts.md"
+  ],
+  "/akumalib art revoke <player> <art>": [
+   "Takes it back.",
+   "utilities/taught-arts.md"
+  ],
+  "/akumalib faction strikes show [<player>]": [
+   "The strikes of a civilian today.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "/akumalib faction strikes clear [<player>]": [
+   "Forgets them.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "/akumalib faction peak show [<player>]": [
+   "The highest bounty the player ever had, against what lets them become a civilian again.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "/akumalib faction peak set <amount> [<player>]": [
+   "Changes that figure.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "/akumalib faction prison send [<player> [<minutes> [<level>]]]": [
+   "Sends a pirate to prison now. Without minutes, for the time their bounty gives. When the time is over, they come out a civilian: to keep them a pirate, use `lift` before. The level, 1 to 6, is for a prison that has levels.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "/akumalib faction prison end [<player>]": [
+   "The time is served: they come out a civilian.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "/akumalib faction prison lift [<player>]": [
+   "They come out, still a pirate.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "/akumalib faction fading show [<player>]": [
+   "Where the fading of their bounty stands.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "/akumalib faction fading skip_quiet [<player>]": [
+   "Ends the quiet days that come before the fading.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "/akumalib faction fading skip_day [<player>]": [
+   "Goes one day further in the fading.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "/akumalib tint set <targets> <settings>": [
+   "Colours the forms of these players. The settings: one colour or two, then an opacity, a mode, and the parts.",
+   "utilities/form-tints.md"
+  ],
+  "/akumalib tint clear <targets> [<parts>]": [
+   "Takes the colour off, or off these parts only.",
+   "utilities/form-tints.md"
+  ],
+  "/akumalib tint show <target>": [
+   "The colours a player has.",
+   "utilities/form-tints.md"
+  ],
+  "/akumalib fruitboxes": [
+   "How the Devil Fruit boxes draw now.",
+   "loot-injection/devil-fruit-boxes.md"
+  ],
+  "/akumalib fruitboxes mode normal": [
+   "Each box draws from its own fruits.",
+   "loot-injection/devil-fruit-boxes.md"
+  ],
+  "/akumalib fruitboxes mode mixed": [
+   "Every fruit is in every box.",
+   "loot-injection/devil-fruit-boxes.md"
+  ],
+  "/akumalib fruitboxes weights equal": [
+   "In a mixed box, every fruit has the same chance.",
+   "loot-injection/devil-fruit-boxes.md"
+  ],
+  "/akumalib fruitboxes weights kept": [
+   "In a mixed box, a rare fruit stays rare.",
+   "loot-injection/devil-fruit-boxes.md"
+  ],
+  "/akumalib npcfruit <targets> <fruit>": [
+   "Gives a Devil Fruit to NPCs or creatures, and lists the abilities they will use.",
+   "utilities/npc-fruits.md#akumalib-npcfruit"
+  ],
+  "/akumalib npcfruit <targets> clear": [
+   "Takes it off.",
+   "utilities/npc-fruits.md#akumalib-npcfruit"
+  ],
+  "/akumalib smile give <targets> <zoan>": [
+   "Gives a SMILE of this Zoan, drawn as usual.",
+   "utilities/smiles.md#test-it"
+  ],
+  "/akumalib smile give <targets> <zoan> random": [
+   "The same.",
+   "utilities/smiles.md#test-it"
+  ],
+  "/akumalib smile give <targets> <zoan> success": [
+   "Gives one that works.",
+   "utilities/smiles.md#test-it"
+  ],
+  "/akumalib smile give <targets> <zoan> failure [<form>]": [
+   "Gives one that fails, into this form if you name one.",
+   "utilities/smiles.md#test-it"
+  ],
+  "/akumalib smile identify <targets>": [
+   "The SMILE in the hand of these players then names its Zoan. Not whether it works.",
+   "utilities/smiles.md#test-it"
+  ],
+  "/akumalib smile info": [
+   "What the SMILE in your hand will do.",
+   "utilities/smiles.md#test-it"
+  ],
+  "/akumalib spawnsize <targets>": [
+   "How much these entities grew with the one who made them, and why.",
+   "size/written-sizes.md"
+  ],
+  "/akumalib searchsize <player>": [
+   "Lists the last searches of this player's abilities, and whether they grew with their size. The first call starts it.",
+   "size/written-sizes.md#searches"
+  ],
+  "/akumalib events list": [
+   "What runs, and when the next ones come.",
+   "utilities/world-events.md"
+  ],
+  "/akumalib events start <type>": [
+   "Starts one near you, now.",
+   "utilities/world-events.md"
+  ],
+  "/akumalib events stop <id>": [
+   "Stops one. Its number is in the list.",
+   "utilities/world-events.md"
+  ],
+  "/akumalib events next <type> <seconds>": [
+   "Changes when the next one comes.",
+   "utilities/world-events.md"
+  ],
+  "/fruits": [
+   "Opens the book of every fruit: free, on the ground, carried or eaten. Only when Mine Mine no Mi keeps one fruit of each kind per world.",
+   "loot-injection/devil-fruit-boxes.md"
+  ],
+  "/profession choose <profession>": [
+   "Takes a first profession, in Crew mode, or the next one when `maxTrades` allows it. To change one, ask an operator to reset you.",
+   "professions/index.md"
+  ],
+  "/profession mode": [
+   "The mode of the server, and your own professions.",
+   "professions/index.md"
+  ],
+  "/profession reset <player>": [
+   "Takes every profession back, with its level.",
+   "professions/index.md"
+  ],
+  "/profession get <player> <profession>": [
+   "A level and its XP.",
+   "professions/index.md"
+  ],
+  "/profession set <player> <profession> <level>": [
+   "Writes a level, whatever the mode.",
+   "professions/index.md"
+  ],
+  "/profession addxp <player> <profession> <amount>": [
+   "Gives XP as the game does: the multipliers and the mode count.",
+   "professions/index.md"
+  ]
+ },
+ "tags": {
+  "abilities/form_keeps_reach": [
+   "Forms whose own bonus of reach stays, on top of what their size gives.",
+   "size/body.md#melee"
+  ],
+  "abilities/npc_no_gap": [
+   "An NPC may use these at once after another technique.",
+   "utilities/npc-fruits.md#readable-fights-against-npcs"
+  ],
+  "abilities/npc_no_wind_up": [
+   "An NPC never announces these.",
+   "utilities/npc-fruits.md#readable-fights-against-npcs"
+  ],
+  "abilities/npc_wind_up": [
+   "An NPC always announces these.",
+   "utilities/npc-fruits.md#readable-fights-against-npcs"
+  ],
+  "abilities/size_body_shapes": [
+   "Shapes of blocks that shut their user in, a dome or a cage: they follow the whole body, not its reach.",
+   "size/written-sizes.md#searches"
+  ],
+  "abilities/size_exempt": [
+   "Never follow the size: Haki, a fixed amount, a heal.",
+   "size/index.md#hand"
+  ],
+  "abilities/size_form_made": [
+   "Made for one form, whose size is in their figures already: they follow `SIZE` alone.",
+   "size/forms.md"
+  ],
+  "abilities/size_melee": [
+   "Close blows: they reach as far as the arm of the body.",
+   "size/body.md#melee"
+  ],
+  "abilities/size_moves": [
+   "Throw their user with a speed of their own.",
+   "size/index.md#hand"
+  ],
+  "abilities/size_pushes": [
+   "Throw a body with a speed of their own.",
+   "size/index.md#hand"
+  ],
+  "abilities/size_search_exempt": [
+   "Their searches for bodies are left as written.",
+   "size/written-sizes.md#searches"
+  ],
+  "block/logia_land_decor": [
+   "What a Logia's land stands on its ground: canes, stacks. Another land takes it away.",
+   "ability-base-classes/logia-terrain.md"
+  ],
+  "block/logia_land_ground": [
+   "The ground a Logia's land lays: other lands take it as ground.",
+   "ability-base-classes/logia-terrain.md"
+  ],
+  "block/logia_soil": [
+   "Ground wherever it lies, in a building too: dirt, sand, snow.",
+   "ability-base-classes/logia-terrain.md"
+  ],
+  "block/logia_terrain": [
+   "What a Logia's land may take: soil, rock, ice, ores.",
+   "ability-base-classes/logia-terrain.md"
+  ],
+  "block/underground/around": [
+   "Passed beside the ground you travel in, never alone: rock, roots, trunks.",
+   "ability-base-classes/underground.md"
+  ],
+  "block/underground/hard": [
+   "Stone and ores: for those who travel through more than earth.",
+   "ability-base-classes/underground.md"
+  ],
+  "block/underground/never": [
+   "Never passed and never dug: bedrock, obsidian.",
+   "ability-base-classes/underground.md"
+  ],
+  "block/underground/soft": [
+   "Earth, sand, gravel, clay.",
+   "ability-base-classes/underground.md"
+  ],
+  "entity_type/blown_away": [
+   "Clouds that a wind blows away.",
+   "utilities/effects.md"
+  ],
+  "entity_type/bosses": [
+   "A hold lasts less long on these.",
+   "utilities/bodies-and-places.md#shots"
+  ],
+  "entity_type/humanoid_fruit_users": [
+   "Have a human body: they can take a Zoan and its hybrid.",
+   "utilities/npc-fruits.md#akumalib-npcfruit"
+  ],
+  "entity_type/size_exempt": [
+   "Never grow with the one who made them.",
+   "size/written-sizes.md"
+  ],
+  "entity_type/size_followers": [
+   "Creatures that follow the size system as players do. Empty at first.",
+   "size/index.md"
+  ],
+  "entity_type/size_inherits_by_call": [
+   "Grow by a call of their own code. A note for AkumaLib's own tests: it changes nothing in play.",
+   "size/written-sizes.md"
+  ],
+  "entity_type/size_life_exempt": [
+   "Projectiles of a big body that do not live longer to fly farther: they slow down and hover.",
+   "size/written-sizes.md"
+  ],
+  "entity_type/technique_clouds": [
+   "Storm clouds, for a technique that calls its lightning from the sky.",
+   ""
+  ],
+  "entity_type/thrown_weapons": [
+   "Thrown weapons. Turned back, they still belong to the one who threw them.",
+   "utilities/bodies-and-places.md#shots"
+  ],
+  "item/batons": [
+   "Batons, for the weapon techniques.",
+   "ability-base-classes/weapon-techniques.md"
+  ],
+  "item/blades": [
+   "What cuts, for a body that cuts hardly hurt.",
+   "utilities/ability-helpers.md"
+  ],
+  "item/makes_drunk": [
+   "Drinks that make drunk.",
+   "utilities/effects.md"
+  ],
+  "item/spears": [
+   "Spears, for the weapon techniques.",
+   "ability-base-classes/weapon-techniques.md"
+  ],
+  "item/turns_civilian_pirate": [
+   "A civilian who steals one becomes a pirate at once.",
+   "core-concepts/civilian-faction.md"
+  ],
+  "mob_effect/metal": [
+   "The body is of metal: lightning runs through it, rust bites it.",
+   "utilities/effects.md#reactions"
+  ],
+  "mob_effect/power_cut": [
+   "Cuts a Devil Fruit's power: the sea, seastone, a net.",
+   "utilities/effects.md"
+  ],
+  "mob_effect/rustproof": [
+   "A metal that rust does not bite.",
+   "utilities/effects.md#reactions"
+  ],
+  "mob_effect/silenced": [
+   "No sound reaches the body, none leaves it.",
+   "utilities/effects.md"
+  ],
+  "mob_effect/soaked": [
+   "The body is wet: lightning hurts it more.",
+   "utilities/effects.md#reactions"
+  ],
+  "mob_effect/unsociable": [
+   "Nobody warms to the body. For the mods with traders or a reputation, which ask `AkumaStates.unsociable`. Empty at first.",
+   "utilities/effects.md"
+  ],
+  "worldgen/structure/logia_land_open": [
+   "Structures whose ground a Logia's land takes. The buildings stay.",
+   "ability-base-classes/logia-terrain.md"
+  ]
+ },
+ "folders": {
+  "akumalib/dfboxes": [
+   "The fruits of the Devil Fruit boxes.",
+   "loot-injection/devil-fruit-boxes.md"
+  ],
+  "akumalib/fighting_styles": [
+   "The fighting styles on offer in the character creator.",
+   "utilities/races-by-datapack.md#fighting-styles"
+  ],
+  "akumalib/morph_transitions": [
+   "How long a form takes to come and go.",
+   "size/forms.md#transformations"
+  ],
+  "akumalib/races": [
+   "The races on offer, and their sizes.",
+   "utilities/races-by-datapack.md"
+  ],
+  "creature_spawns": [
+   "Where a creature or an NPC appears by itself.",
+   "entities/creatures.md#spawning"
+  ],
+  "data_maps/worldgen/biome/fog": [
+   "The fog of a biome. The folder is `akumalib` here, not your id.",
+   "utilities/effects.md#shortsight"
+  ],
+  "npc_kinds": [
+   "The share of women among NPCs.",
+   "entities/npc-looks.md#women-among-the-base-mods-npcs"
+  ],
+  "npc_names": [
+   "The names of NPCs.",
+   "entities/npc-looks.md#names"
+  ],
+  "professions": [
+   "The XP curve of a profession.",
+   "professions/index.md"
+  ],
+  "talent_webs": [
+   "The talents of a profession.",
+   "professions/talent-webs.md"
+  ],
+  "titles": [
+   "The titles players can wear.",
+   "utilities/titles.md"
+  ],
+  "trapping": [
+   "What a trap catches.",
+   "entities/creatures.md#declaring-a-trap"
+  ]
+ }
+}

@@ -14,7 +14,10 @@ classes: [TemporaryBlocks, StillFlames, AkumaProtection, BlockWrites, Propagatio
 | change hundreds of blocks in a wave | [`PropagationHelper`](#propagationhelper) |
 | show ores through the ground | [`BlockHighlightManager`](#blockhighlightmanager) |
 | show a body through walls | [`EntityHighlights`](#entityhighlights) |
-| count the trees around | [`BlockScan`](#counting-and-finding-blocks-of-a-kind) |
+| a layer of cream or mud on the ground | [`GroundLayers`](ability-helpers.md#others), with a `GroundLayerBlock` of yours. A `SparedEffect` lets the user's friends through |
+| blocks ready to lay | `StillFlameBlock`, `BurningBlock`, `BurningSheetsBlock`, `LiquidSyrupBlock`, `SugarCrystalsBlock` |
+| leave villages and camps alone | `StructureFootprints.around(level, centre, radius, which, …)` |
+| count the trees around | [`BlockScan`](#counting-and-finding-blocks-of-a-kind), or `NaturalTrees` for a whole tree |
 | be told of every change in a dimension | [`BlockWrites`](#blockwrites) |
 
 ## Place, and give back: TemporaryBlocks { #temporaryblocks }

@@ -34,7 +34,7 @@ As long as you go through these, there is nothing to do:
 { "values": [ "mymod:tail_sweep" ] }
 ```
 
-More, for zones, blocks and grabs written by hand: [Hits and sizes written by hand](written-sizes.md).
+More, for blocks, spawned entities and grabs of your own: [Sizes you write by hand](written-sizes.md).
 
 ## By how much { #factors }
 
@@ -67,4 +67,4 @@ Never read the attribute itself: past 4 times a man, what forms and effects add 
 
 - [Forms that grow](forms.md): a form bigger than a man
 - [Register a race](../utilities/races.md): a race's own size
-- [What SIZE does to a body](body.md): the body, its walk, its health, every setting
+- [What size changes](body.md): the walk, the health, the blows of a big body

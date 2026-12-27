@@ -6,7 +6,10 @@
 - A page not rewritten yet, which names no classes, says that its code is for 1.20.1.
 - A page that names its classes (`classes:` in its front matter) says under its title how to import them, and from which
   version they exist. The other classes of AkumaLib and those of Mine Mine no Mi that its code uses are listed with them.
-- The list of every class (akumalib/classes.md), from docs/akumalib/classes.json, each with its page.
+- The list of every class (akumalib/classes.md), from docs/akumalib/classes.json, each with its page. Those the library
+  keeps for itself are apart, named in akumalib_own_classes.json: a class with no page has to be in it.
+- The settings, the commands and the files of a data pack ([settings], [commands], [folders], [tags] in a page), from
+  docs/akumalib/reference.json, which tools/akumalib_reference.py reads from the released code.
 - A search of their own: on AkumaLib's pages the search box reads an index with those pages and the classes only
   (overrides/main.html asks for it).
 - The old addresses: akumalib_moves.json, for whole pages; akumalib_anchors.json, for the parts of a page.
@@ -30,6 +33,7 @@ CODE = re.compile(r'^( *)<!-- code: ([\w./-]+?)(?:#([\w-]+))?(?: title="([^"]*)"
 LANGUAGES = {"gradle": "groovy"}
 
 MOVED = json.loads((HERE / "akumalib_moves.json").read_text(encoding="utf-8"))
+OWN = set(json.loads((HERE / "akumalib_own_classes.json").read_text(encoding="utf-8")))
 ANCHORS = json.loads((HERE / "akumalib_anchors.json").read_text(encoding="utf-8"))
 
 
@@ -48,14 +52,15 @@ PACKAGES = [("api.abilities", "Abilities"), ("api.effects", "Abilities"), ("api.
             ("api.blocks", "World"), ("api.events.world", "World"), ("api.", "Players and races")]
 # pages that name many classes without being theirs
 LISTS = ("changelog.md", "i-want-to.md", "classes.md", "core-concepts/index.md", "utilities/base-mod-fixes.md", "utilities/size-defects.md",
-         "development.md", "index.md", "utilities/mixin-report.md", "core-concepts/library-registrations.md")
+         "development.md", "index.md", "reference/settings.md", "reference/commands.md", "reference/data-packs.md")
 
 state = {}
 
 
 def on_config(config, **kwargs):
     data = json.loads((Path(config.docs_dir) / "akumalib/classes.json").read_text(encoding="utf-8"))
-    state.update(classes={c["name"]: c for c in data["classes"]}, pages={}, sections={})
+    reference = json.loads((Path(config.docs_dir) / "akumalib/reference.json").read_text(encoding="utf-8"))
+    state.update(classes={c["name"]: c for c in data["classes"]}, pages={}, sections={}, titles={}, reference=reference)
 
 
 class Listed(Page):
@@ -69,6 +74,7 @@ def on_nav(nav, **kwargs):
             for section in item.children:
                 for page in section.children or []:
                     state["sections"][page.file.src_uri] = section.title
+                    state["titles"][page.file.src_uri] = page.title
                     page.__class__ = Listed
 
 
@@ -151,6 +157,9 @@ def imports(names, page, others):
             log.warning("%s names a class AkumaLib does not have: %s", page.file.src_uri, name)
             continue
         rows.append('<li><code class="akl-import">import %s;</code> %s</li>' % (full_name(entry), versions(entry)))
+    # a class the list leaves out, that the code uses all the same
+    rows += ['<li><code class="akl-import">import %s;</code></li>' % full for full in sorted(others)
+             if full.startswith("com.inovactio") and full.rsplit(".", 1)[1] not in state["classes"]]
     base = ['<li><code class="akl-import">import %s;</code>%s</li>' % (
         full, "" if len(others[full]) == 2 else ' <span class="akl-v">in the %s code</span>' % min(others[full]))
         for full in sorted(others) if full.startswith("xyz.pixelatedw")]
@@ -162,6 +171,103 @@ def imports(names, page, others):
     ours = '<ul class="akl-imports">%s</ul>' % "".join(rows) if rows else ""
     return '<details class="akl-imports-many"><summary>Imports and versions (%d %s)</summary>%s%s</details>\n' % (
         len(rows) + len(base), "class" if len(rows) + len(base) == 1 else "classes", ours, more)
+
+
+# ---------------------------------------------------------------- what the released code says of itself
+
+def badge(entry):
+    """Nothing for what both versions have."""
+    if len(entry["lines"]) == 2:
+        return ""
+    if entry["lines"] == ["1.20.1"]:
+        return ' <span class="akl-v">1.20.1 only</span>'
+    return ' <span class="akl-v akl-new">1.21.1 only%s</span>' % (", since " + entry["since"] if entry.get("since") else "")
+
+
+def told(text, page):
+    """A text and the page that says more: ["The boxes.", "loot-injection/devil-fruit-boxes.md"] """
+    words, more = text[:2] if isinstance(text, list) else (text, "")
+    if not more:
+        return words, ""
+    path, _, part = more.partition("#")
+    title = state["titles"].get("akumalib/" + path)
+    if not title:
+        log.warning("reference.json leads to a page that is not in the menu: %s", more)
+    return words, "[%s](%s%s)" % (title, posixpath.relpath("akumalib/" + path, posixpath.dirname(page.file.src_uri)), "#" + part if part else "")
+
+
+def shown_settings(page):
+    data, blocks = state["reference"], []
+    for section in data["sections"]:
+        words, more = told(section["text"], page)
+        rows = []
+        for e in data["settings"]:
+            if (e["file"], e["section"]) != (section["file"], section["name"]):
+                continue
+            text = html.escape(e["text"], quote=False)
+            text = re.sub(r"\b(true|false|%s):" % "|".join(e.get("values", ["true"])), r"<code>\1</code>:", text)
+            figures = "<code>%s</code>" % html.escape(e["default"], quote=False)
+            if "range" in e:
+                figures += ", from %s to %s" % tuple(figure.removesuffix(".0") for figure in e["range"])
+                other = e.get("on 1.20.1", {}).get("range")
+                figures += " (%s to %s on 1.20.1)" % tuple(figure.removesuffix(".0") for figure in other) if other else ""
+            elif "values" in e:
+                figures += ", or " + ", ".join("<code>%s</code>" % v for v in e["values"] if '"%s"' % v != e["default"])
+            own = "size-" + e["key"] if section["name"] == "sizeSystem" and re.fullmatch("[a-z]+", e["key"]) else e["key"]
+            rows.append('<li id="%s"><div><code class="akl-name">%s</code> <span class="akl-default">%s</span>%s</div><p>%s</p></li>'
+                        % (own, e["key"], figures, badge(e), text))
+        blocks.append('## %s { #%s-%s }\n\n%s%s\n\n`[%s]` in `akumalib-%s.toml`\n\n<ul class="akl-classes akl-settings">%s</ul>' % (
+            section["text"][2], section["file"], section["name"].lower(), words, " More: %s." % more if more else "",
+            section["name"], section["file"], "".join(rows)))
+    return '<div class="akl-finder" data-for="akl-settings"></div>\n\n' + "\n\n".join(blocks)
+
+
+def shown_commands(page):
+    data, groups = state["reference"], {}
+    for e in data["commands"]:
+        parts = e["command"].split()
+        groups.setdefault(" ".join(parts[:2]) if parts[0] == "/akumalib" else parts[0], []).append(e)
+    blocks = []
+    for group, entries in groups.items():
+        more = told(entries[0]["text"], page)[1]
+        rows = ["| `%s` | %s | %s |" % (e["command"], told(e["text"], page)[0], WHO.get(e["level"], e["level"])) for e in entries]
+        blocks.append("## `%s` { #%s }\n\n%s\n\n| Command | What it does | Who |\n|---|---|---|\n%s" % (
+            group, group.split()[-1].strip("/"), more, "\n".join(rows)))
+    return "\n\n".join(blocks)
+
+
+WHO = {0: "everyone", 2: "operators", "canUse": "operators. Everybody on themselves with [`formTintSelf`](settings.md#formTintSelf)",
+       "FruitRegister.permission": "operators, or everyone when Mine Mine no Mi's `/check_fruits` is open to all"}
+
+
+def shown_folders(page):
+    rows = []
+    for e in state["reference"]["folders"]:
+        words, more = told(e["text"], page)
+        file = "data/akumalib/%s.json" % e["name"] if e["name"].startswith("data_maps") else "data/mymod/%s/<name>.json" % e["name"]
+        rows.append("| `%s` | %s%s | %s |" % (file, words, badge(e), more))
+    return "| File | What | More |\n|---|---|---|\n" + "\n".join(rows)
+
+
+KINDS = {"abilities": "Abilities", "block": "Blocks", "entity_type": "Entities", "item": "Items", "mob_effect": "Effects", "worldgen/structure": "Structures"}
+
+
+def shown_tags(page):
+    blocks = []
+    for kind, title in KINDS.items():
+        rows = []
+        for e in state["reference"]["tags"]:
+            if e["name"].startswith(kind + "/"):
+                words, more = told(e["text"], page)
+                rows.append("| `%s` | %s%s | %s |" % (e["name"][len(kind) + 1:], words, badge(e), more))
+        blocks.append("### %s: `tags/%s/` { #tags-%s }\n\n| Tag | What it holds | More |\n|---|---|---|\n%s" % (title, kind, kind.split("/")[-1].replace("_", "-"), "\n".join(rows)))
+    left = [e["name"] for e in state["reference"]["tags"] if not e["name"].startswith(tuple(k + "/" for k in KINDS))]
+    if left:
+        log.warning("tags of a kind the page does not know: %s", ", ".join(left))
+    return "\n\n".join(blocks)
+
+
+SHOWN = {"[settings]": shown_settings, "[commands]": shown_commands, "[folders]": shown_folders, "[tags]": shown_tags}
 
 
 OLD_CODE = """!!! note "Code for 1.20.1"
@@ -176,6 +282,9 @@ def on_page_markdown(markdown, page, **kwargs):
         return markdown
     others = used(markdown)
     markdown = CODE.sub(code, markdown)
+    for place, shown in SHOWN.items():
+        if re.search(r"^%s$" % re.escape(place), markdown, re.M):
+            markdown = re.sub(r"^%s$" % re.escape(place), lambda m: shown(page), markdown, flags=re.M)
     under = imports(page.meta.get("classes") or [], page, others)
     if not under and "classes" not in page.meta and "```java" in markdown and "on 1.21.1 only" not in markdown[:700]:
         under = OLD_CODE % posixpath.relpath("moving-to-1.21.1.md", posixpath.dirname(uri))
@@ -244,18 +353,24 @@ def on_env(env, config, files, **kwargs):
     if not target:
         return
     page = target.page
-    rows, counts = [], {}
+    rows, own, counts = [], [], {}
+    for name in sorted(OWN - set(state["classes"])):
+        log.warning("akumalib_own_classes.json names a class AkumaLib does not have: %s", name)
     for entry in state["classes"].values():
         found = state["pages"].get(entry["name"])
+        if not found:
+            if entry["name"] not in OWN:
+                log.warning("no page speaks of %s: name it on one, or put it in akumalib_own_classes.json", entry["name"])
+            own.append('<li id="%s"><div><code class="akl-name">%s</code> %s</div><p>%s</p></li>' % (
+                entry["name"], entry["name"], versions(entry), words(entry["text"])))
+            continue
         kind = theme(entry)
         counts[kind] = counts.get(kind, 0) + 1
-        link = ""
-        if found:
-            _, there, anchor = found[0]
-            link = '<a class="akl-page" href="%s%s">%s</a>' % (posixpath.relpath(there.url, page.url) + "/", anchor, html.escape(there.title))
-        rows.append('<li id="%s" data-theme="%s" data-lines="%s"%s><div><code class="akl-name">%s</code> %s</div><p>%s</p>'
+        _, there, anchor = found[0]
+        link = '<a class="akl-page" href="%s%s">%s</a>' % (posixpath.relpath(there.url, page.url) + "/", anchor, html.escape(there.title))
+        rows.append('<li id="%s" data-theme="%s" data-lines="%s"><div><code class="akl-name">%s</code> %s</div><p>%s</p>'
                     '<div class="akl-where"><code class="akl-import">import %s;</code>%s</div></li>' % (
-                        entry["name"], html.escape(kind), " ".join(entry["lines"]), "" if found else " data-bare", entry["name"],
+                        entry["name"], html.escape(kind), " ".join(entry["lines"]), entry["name"],
                         versions(entry), words(entry["text"]), full_name(entry), link))
     order = list(dict.fromkeys(state["sections"].values()))
     chips = "".join('<button type="button" data-theme="%s" aria-pressed="false">%s <small>%d</small></button>' % (name, name, counts[name])
@@ -263,8 +378,10 @@ def on_env(env, config, files, **kwargs):
     box = ('<div class="akl-finder" data-for="akl-classes"><input type="search" class="akl-find" placeholder="A class, or what it does: grab, dash, NPC…" '
            'aria-label="Find a class"><div class="akl-chips" role="group" aria-label="Theme">%s</div>'
            '<div class="akl-chips" role="group" aria-label="Version"><button type="button" data-line="1.20.1" aria-pressed="false">Exists on 1.20.1</button>'
-           '<button type="button" data-paged aria-pressed="true">Has a page</button></div><p role="status"></p></div>' % chips)
-    page.content = page.content.replace("<p>[classes]</p>", box + '<ul id="akl-classes" class="akl-classes">%s</ul>' % "".join(rows))
+           '</div><p role="status"></p></div>' % chips)
+    page.content = page.content.replace("<p>[classes]</p>", box + '<ul id="akl-classes" class="akl-classes">%s</ul>'
+        '<details class="akl-own"><summary>AkumaLib\'s own (%d classes)</summary><p>They run the library. Any version may change them, or take them away: '
+        'do not build on them.</p><ul class="akl-classes">%s</ul></details>' % ("".join(rows), len(own), "".join(own)))
 
 
 # ---------------------------------------------------------------- the search of these pages, the old addresses
@@ -285,7 +402,7 @@ def on_post_build(config, **kwargs):
     docs = [doc for doc in index["docs"] if doc["location"].startswith("akumalib/") and not doc["location"].startswith("akumalib/classes/")]
     docs.append({"location": "akumalib/classes/", "title": "Every class", "text": ""})
     docs += [{"location": "akumalib/classes/#" + entry["name"], "title": entry["name"], "text": words(entry["text"]), "boost": 0.4}
-             for entry in state["classes"].values()]
+             for entry in state["classes"].values() if state["pages"].get(entry["name"])]
     (site / "search/akumalib_index.json").write_text(json.dumps({**index, "docs": docs}, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
     for old, new in MOVED.items():
         url = address(old)

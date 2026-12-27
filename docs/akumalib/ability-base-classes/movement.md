@@ -136,7 +136,7 @@ The user passes through blocks and breaks nothing.
     - Call `steps.forget()` when something stopped the rush: a wall, a second press, its first blow.
     - For an NPC, or a player close to the server, `finish` does nothing.
     - A subclass of `MoveAbility` with a tick of its own calls `lateSteps.heard` and `lateSteps.sent` in it.
-    - To test it as a player far from the server: [Test players](../utilities/test-players.md#a-player-whose-game-is-far).
+    - To test it as a player far from the server: [Test your addon](../utilities/test-players.md#a-player-whose-game-is-far).
 
 ## Traps
 

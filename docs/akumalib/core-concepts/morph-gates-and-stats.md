@@ -15,6 +15,8 @@ A form is two things in Mine Mine no Mi: a `MorphInfo`, what it looks like, and 
 | an ability for this form only | [`MorphGates`](#morphgates) |
 | a grey slot while an ability cannot be used | [`GreyedSlots`](#greyedslots) |
 | other abilities that get stronger in the form | [`AmplificationBus`](#amplification) |
+| players carried on the back of the form | `ZoanMounts.register(test, ability)` |
+| a creature that counts as wearing the form, with its own body | `FormMarks.add(test)` |
 
 ## What it looks like: `DataMorphInfo` { #datamorphinfo }
 

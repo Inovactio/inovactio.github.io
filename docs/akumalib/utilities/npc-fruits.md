@@ -29,7 +29,7 @@ An ability without a goal is never used by an NPC, and a fruit without one goal 
 | `Repeater` | throws several |
 | `Area` | hits all around |
 | `Dash`, `Jump` | rushes, leaps |
-| `ActiveGuard`, `AntiProjectile` | guards, stops a shot |
+| `ActiveGuard`, `AntiProjectile` | guards, stops a shot. `GuardWrapperGoal`, a class of its own: guards once it has just been struck |
 | `ActiveBuff` | helps its user for a while |
 | `Morph` | is a form |
 

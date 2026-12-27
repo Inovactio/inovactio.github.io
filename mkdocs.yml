@@ -619,18 +619,15 @@ nav:
           - "Blade trees": akumalib/utilities/blade-trees.md
       - Reference:
           - "Every class": akumalib/classes.md
+          - "Settings": akumalib/reference/settings.md
+          - "Commands": akumalib/reference/commands.md
+          - "Data pack files": akumalib/reference/data-packs.md
           - "The registry": akumalib/core-concepts/registry.md
-          - "What the library registers": akumalib/core-concepts/library-registrations.md
-          - "Command and saved data": akumalib/professions/command-and-saves.md
+          - "What size changes": akumalib/size/body.md
+          - "Sizes you write by hand": akumalib/size/written-sizes.md
+          - "Rays and heavy work": akumalib/utilities/rays-and-heavy-work.md
           - "Advancements": akumalib/professions/advancements.md
-          - "What SIZE does to a body": akumalib/size/body.md
-          - "Bodies taller than a man": akumalib/size/big-bodies.md
-          - "Melee": akumalib/size/melee.md
-          - "Settings and tests": akumalib/size/settings-and-tests.md
-          - "Hits and sizes written by hand": akumalib/size/written-sizes.md
-          - "The ability context": akumalib/size/ability-context.md
-          - "Test players": akumalib/utilities/test-players.md
-          - "Long rays and heavy work": akumalib/utilities/rays-and-heavy-work.md
+          - "Test your addon": akumalib/utilities/test-players.md
           - "Fixes to the base mod": akumalib/utilities/base-mod-fixes.md
           - "Mixins and new versions of the base mod": akumalib/utilities/mixin-report.md
           - "Changelog": akumalib/changelog.md
