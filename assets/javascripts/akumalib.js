@@ -1,4 +1,4 @@
-/* AkumaLib's pages only (overrides/main.html loads it there): the filters of the class list and of the guide, an import
+/* AkumaLib's pages only (overrides/main.html loads it there): the filters of the class list, of the guide and of the settings, an import
  * line copied by a click, the search box's own words, the parts that moved to another page. No dependency. */
 (function () {
   // a part of a page that moved: its old address, kept by links from elsewhere
@@ -22,28 +22,32 @@
   function classes(list) {
     const finder = document.querySelector('.akl-finder[data-for="akl-classes"]');
     const input = finder.querySelector("input"), count = finder.querySelector("[role=status]");
-    const buttons = Array.from(finder.querySelectorAll("button")), paged = finder.querySelector("[data-paged]");
-    const rows = Array.from(list.children).map(function (row) { return { row: row, name: row.id.toLowerCase(), text: searched(row.textContent) }; });
+    const buttons = Array.from(finder.querySelectorAll("button"));
+    const read = function (row) { return { row: row, name: row.id.toLowerCase(), text: searched(row.textContent) }; };
+    const rows = Array.from(list.children).map(read);
+    // the library's own, apart: they are searched too, and open when nothing else answers
+    const own = document.querySelector(".akl-own"), theirs = Array.from(own.querySelectorAll("li")).map(read);
     function apply() {
       const query = input.value.trim().toLowerCase(), fits = matcher(query);
       const pressed = buttons.filter(function (b) { return b.getAttribute("aria-pressed") === "true"; });
-      let shown = [], bare = 0;
+      let shown = [], apart = 0;
       rows.forEach(function (r) {
-        const fit = fits(r.text) && pressed.every(function (b) {
+        const ok = fits(r.text) && pressed.every(function (b) {
           if (b.dataset.theme) return r.row.dataset.theme === b.dataset.theme;
           if (b.dataset.line) return r.row.dataset.lines.split(" ").includes(b.dataset.line);
           return true;
         });
-        const ok = fit && !(pressed.includes(paged) && "bare" in r.row.dataset);
-        if (fit && !ok) bare++;
         r.row.hidden = !ok;
         if (ok) shown.push(r);
       });
-      // the name first, then those with a page, then the alphabet
-      const rank = function (r) { return (query && r.name.includes(query) ? 0 : 2) + ("bare" in r.row.dataset ? 1 : 0); };
+      theirs.forEach(function (r) { r.row.hidden = !fits(r.text); if (!r.row.hidden) apart++; });
+      own.hidden = !apart;
+      own.open = Boolean(query) && !shown.length;
+      // the name first, then the alphabet
+      const rank = function (r) { return query && r.name.includes(query) ? 0 : 1; };
       if (query) shown = shown.map(function (r, i) { return [rank(r), i, r]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
       (query ? shown : rows).forEach(function (r) { list.appendChild(r.row); });
-      count.textContent = shown.length + (shown.length === 1 ? " class" : " classes") + (bare ? ", and " + bare + " without a page of their own" : "");
+      count.textContent = shown.length + (shown.length === 1 ? " class" : " classes") + (query && apart ? ", and " + apart + " of AkumaLib's own, below" : "");
     }
     buttons.forEach(function (button) {
       button.addEventListener("click", function () {
@@ -58,9 +62,8 @@
     // opened on one class, from the search
     function open() {
       const row = document.getElementById(location.hash.slice(1));
-      if (!row || row.parentNode !== list) return;
+      if (!row || row.parentNode !== list && !own.contains(row)) return;
       input.value = row.id;
-      if ("bare" in row.dataset) paged.setAttribute("aria-pressed", "false");
       apply();
       window.scrollTo(0, 0);
     }
@@ -96,6 +99,30 @@
     });
   }
 
+  // the settings: a list under each title, one box for them all
+  function settings(finder) {
+    finder.innerHTML = '<input type="search" class="akl-find" placeholder="fruit, Haki, reach, spawner…" aria-label="Find a setting"><p role="status"></p>';
+    finder.closest("article").classList.add("akl-boxed");
+    const input = finder.querySelector("input"), count = finder.querySelector("p");
+    const parts = Array.from(document.querySelectorAll("ul.akl-settings")).map(function (list) {
+      const above = [];
+      for (let e = list.previousElementSibling; e && e !== finder; e = e.previousElementSibling) { above.push(e); if (e.tagName === "H2") break; }
+      return { list: list, above: above, rows: Array.from(list.children).map(function (row) { return { row: row, words: searched(row.textContent) }; }) };
+    });
+    input.addEventListener("input", function () {
+      const fits = matcher(input.value);
+      let total = 0;
+      parts.forEach(function (part) {
+        let shown = 0;
+        part.rows.forEach(function (r) { r.row.hidden = !fits(r.words); if (!r.row.hidden) shown++; });
+        part.list.hidden = !shown;
+        part.above.forEach(function (e) { e.hidden = !shown; });
+        total += shown;
+      });
+      count.textContent = input.value.trim() ? total + (total === 1 ? " setting" : " settings") : "";
+    });
+  }
+
   function search() {
     const input = document.querySelector(".md-search__input"), output = document.querySelector(".md-search__output");
     if (!input || !output) return;
@@ -120,6 +147,8 @@
     if (list) classes(list);
     const place = Array.from(document.querySelectorAll("article p")).find(function (p) { return p.textContent === "[finder]"; });
     if (place) guide(place);
+    const box = document.querySelector('.akl-finder[data-for="akl-settings"]');
+    if (box) settings(box);
     search();
     document.addEventListener("click", function (event) {
       const line = event.target.closest && event.target.closest(".akl-import");

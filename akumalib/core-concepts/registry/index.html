@@ -6,17 +6,17 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="AkumaRegistry is the one object an addon registers everything through: it holds a deferred register for each kind of entry, bound to your mod id, and a register... method for each. Your first…">
+        <meta name="description" content="Everything AkumaRegistry registers for an addon, the id and the translation key of each thing, and what AkumaLib registers for all addons.">
       
       
       
         <link rel="canonical" href="https://inovactio.github.io/akumalib/core-concepts/registry/">
       
       
-        <link rel="prev" href="../../classes/">
+        <link rel="prev" href="../../reference/data-packs/">
       
       
-        <link rel="next" href="../library-registrations/">
+        <link rel="next" href="../../size/body/">
       
       
         
@@ -76,12 +76,12 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
     <meta property="og:title" content="The registry · AkumaLib">
-    <meta property="og:description" content="AkumaRegistry is the one object an addon registers everything through: it holds a deferred register for each kind of entry, bound to your mod id, and a register... method for each. Your first…">
+    <meta property="og:description" content="Everything AkumaRegistry registers for an addon, the id and the translation key of each thing, and what AkumaLib registers for all addons.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/core-concepts/registry/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="The registry · AkumaLib">
-    <meta name="twitter:description" content="AkumaRegistry is the one object an addon registers everything through: it holds a deferred register for each kind of entry, bound to your mod id, and a register... method for each. Your first…">
+    <meta name="twitter:description" content="Everything AkumaRegistry registers for an addon, the id and the translation key of each thing, and what AkumaLib registers for all addons.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -17118,12 +17118,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
     
     
     
@@ -17187,6 +17181,90 @@
     
   
     Every class
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/data-packs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data pack files
   
 
     
@@ -17270,7 +17348,7 @@
   <a href="#names-and-ids" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Names and ids
+        A name gives an id
       
     </span>
   </a>
@@ -17281,7 +17359,7 @@
   <a href="#what-each-method-registers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What each method registers
+        The methods
       
     </span>
   </a>
@@ -17300,10 +17378,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#entity-type-builders" class="md-nav__link">
+  <a href="#shared-registrations" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Entity type builders
+        What AkumaLib registers for everybody
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -17326,14 +17415,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../library-registrations/" class="md-nav__link">
+      <a href="../../size/body/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    What the library registers
+    What size changes
   
 
     
@@ -17354,14 +17443,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../../professions/command-and-saves/" class="md-nav__link">
+      <a href="../../size/written-sizes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Command and saved data
+    Sizes you write by hand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/rays-and-heavy-work/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rays and heavy work
   
 
     
@@ -17410,174 +17527,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../size/body/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    What SIZE does to a body
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/big-bodies/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Bodies taller than a man
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/melee/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Melee
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/settings-and-tests/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Settings and tests
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/written-sizes/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hits and sizes written by hand
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../size/ability-context/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    The ability context
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../utilities/test-players/" class="md-nav__link">
         
   
@@ -17585,35 +17534,7 @@
   <span class="md-ellipsis">
     
   
-    Test players
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/rays-and-heavy-work/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Long rays and heavy work
+    Test your addon
   
 
     
@@ -17756,7 +17677,7 @@
   <a href="#names-and-ids" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Names and ids
+        A name gives an id
       
     </span>
   </a>
@@ -17767,7 +17688,7 @@
   <a href="#what-each-method-registers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What each method registers
+        The methods
       
     </span>
   </a>
@@ -17786,10 +17707,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#entity-type-builders" class="md-nav__link">
+  <a href="#shared-registrations" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Entity type builders
+        What AkumaLib registers for everybody
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -17880,193 +17812,155 @@
 
 
 <h1 id="the-registry">The registry<a class="headerlink" href="#the-registry" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">Code for 1.20.1</p>
-<p>This page has not been rewritten yet: its code is for Minecraft 1.20.1. On 1.21.1 a few names differ: <a href="../../../moving-to-1.21.1/#addon-developers">Moving to 1.21.1</a>.</p>
-</div>
-<p><code>AkumaRegistry</code> is the one object an addon registers everything through: it holds a deferred register for each
-kind of entry, bound to your mod id, and a <code>register...</code> method for each. <a href="../../getting-started/">Your first technique</a>
-creates it and puts its registers on the event bus; this page lists what it can register.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">AkumaRegistry</span><span class="w"> </span><span class="n">REGISTRY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">AkumaRegistry</span><span class="p">(</span><span class="n">MyMod</span><span class="p">.</span><span class="na">MODID</span><span class="p">);</span>
+<details class="akl-imports-many"><summary>Imports and versions (3 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaRegistry;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.init.AkumaAttributes;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.init.AkumaEffects;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+
+<p><code>AkumaRegistry</code> registers everything your addon adds. Make one, and keep it: <a href="../../getting-started/#2-create-your-registry">Your first technique</a>.</p>
+<h2 id="names-and-ids">A name gives an id<a class="headerlink" href="#names-and-ids" title="Permanent link">&para;</a></h2>
+<p>Most methods take the <strong>name</strong> a player reads, and make the id from it: small letters, <code>_</code> for a space, <code>and</code> for <code>&amp;</code>, and no <code>,</code> <code>:</code> <code>-</code> <code>'</code> <code>#</code> <code>(</code> <code>)</code>. "Ushi Ushi no Mi, Model: Giraffe" is <code>ushi_ushi_no_mi_model_giraffe</code>.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label><label for="__tabbed_1_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MySounds.java, loaded in your mod&#x27;s constructor as MyContent is</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// the id is the name: knock_up</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DeferredHolder</span><span class="o">&lt;</span><span class="n">SoundEvent</span><span class="p">,</span><span class="w"> </span><span class="n">SoundEvent</span><span class="o">&gt;</span><span class="w"> </span><span class="n">KNOCK_UP</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerSound</span><span class="p">(</span><span class="s">"Knock Up"</span><span class="p">);</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="c1">// the id is given: a name in capitals or in another alphabet</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DeferredHolder</span><span class="o">&lt;</span><span class="n">MobEffect</span><span class="p">,</span><span class="w"> </span><span class="n">SaltedEffect</span><span class="o">&gt;</span><span class="w"> </span><span class="n">SALTED</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerEffect</span><span class="p">(</span><span class="s">"Très salé"</span><span class="p">,</span><span class="w"> </span><span class="s">"salted"</span><span class="p">,</span><span class="w"> </span><span class="n">SaltedEffect</span><span class="p">::</span><span class="k">new</span><span class="p">);</span>
 </code></pre></div>
-<h2 id="names-and-ids">Names and ids<a class="headerlink" href="#names-and-ids" title="Permanent link">&para;</a></h2>
-<p>Most methods take a <strong>display name</strong> and derive the registry id from it, the way the base mod does
-(<code>WyHelper.getResourceName</code>): lower case, spaces to <code>_</code>, and <code>, : - ' #</code> dropped. <code>"Ushi Ushi no Mi, Model: Giraffe"</code>
-becomes <code>ushi_ushi_no_mi_model_giraffe</code>.</p>
-<div class="admonition warning">
-<p class="admonition-title">A hyphen disappears from the id</p>
-<p><code>"Knock-Up Core"</code> registers as <code>knockup_core</code>. To keep the two words apart in the id, register <code>"Knock Up Core"</code>
-and write the hyphen in the language file.</p>
 </div>
-<p>The display name is also recorded in <code>getLangMap()</code>, under the translation key the game will look up. Nothing reads
-that map at runtime: it is there for your language data generator, and in a debug environment a key recorded twice
-is reported. Without a generator, write the same keys in <code>en_us.json</code> yourself.</p>
-<h2 id="what-each-method-registers">What each method registers<a class="headerlink" href="#what-each-method-registers" title="Permanent link">&para;</a></h2>
-<table data-cards style="--h2:&quot;Registers&quot;;--h3:&quot;Id&quot;;--h4:&quot;Translation key recorded&quot;;">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MySounds.java, loaded in your mod&#x27;s constructor as MyContent is</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// the id is the name: knock_up</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">SoundEvent</span><span class="o">&gt;</span><span class="w"> </span><span class="n">KNOCK_UP</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerSound</span><span class="p">(</span><span class="s">"Knock Up"</span><span class="p">);</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="c1">// the id is given: a name in capitals or in another alphabet</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">SaltedEffect</span><span class="o">&gt;</span><span class="w"> </span><span class="n">SALTED</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerEffect</span><span class="p">(</span><span class="s">"Très salé"</span><span class="p">,</span><span class="w"> </span><span class="s">"salted"</span><span class="p">,</span><span class="w"> </span><span class="n">SaltedEffect</span><span class="p">::</span><span class="k">new</span><span class="p">);</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<p>The file of a sound is declared in <code>assets/mymod/sounds.json</code>, as in any mod.</p>
+<div class="admonition warning">
+<p class="admonition-title">A hyphen disappears</p>
+<p>"Knock-Up Core" is <code>knockup_core</code>. To keep the two words apart, register "Knock Up Core" and write the hyphen in the lang file.</p>
+</div>
+<p>The name is not shown to anybody: the player reads your lang file, under the key below. <code>getLangMap()</code> holds the names, for a tool of yours that writes that file.</p>
+<div class="admonition danger">
+<p class="admonition-title">Never change the id of something published</p>
+<p>Worlds are saved with it. A new id is a new thing, and the old one is gone from every world.</p>
+</div>
+<h2 id="what-each-method-registers">The methods<a class="headerlink" href="#what-each-method-registers" title="Permanent link">&para;</a></h2>
+<table>
 <thead>
 <tr>
 <th>Method</th>
 <th>Registers</th>
-<th>Id</th>
-<th>Translation key recorded</th>
+<th>Key in the lang file</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>registerAbility(id, name, core)</code></td>
-<td>an ability core</td>
-<td><code>id</code>, as given</td>
-<td><code>ability.&lt;modid&gt;.&lt;id&gt;</code></td>
+<td>an ability</td>
+<td><code>ability.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
 <td><code>registerAbilityName(key, name)</code></td>
-<td>a name only, for an ability's other names (an <a href="../morph-gates-and-stats/#amplification">amplified</a> form, a mode)</td>
-<td>none</td>
-<td><code>ability.&lt;modid&gt;.&lt;key&gt;</code>, returned</td>
-</tr>
-<tr>
-<td><code>registerName(category, key, name)</code></td>
-<td>a name only, in any of the base mod's categories</td>
-<td>none</td>
-<td><code>&lt;category&gt;.&lt;modid&gt;.&lt;key&gt;</code>, returned</td>
+<td>only a name: another mode of an ability</td>
+<td><code>ability.mymod.&lt;key&gt;</code>, returned</td>
 </tr>
 <tr>
 <td><code>registerFruitItem(name, item)</code></td>
-<td>a Devil Fruit, and its ability group</td>
-<td>from the name</td>
-<td><code>item.&lt;modid&gt;.&lt;id&gt;</code></td>
+<td>a Devil Fruit</td>
+<td><code>item.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
 <td><code>registerItem(name, item)</code></td>
 <td>an item</td>
-<td>from the name</td>
-<td><code>item.&lt;modid&gt;.&lt;id&gt;</code></td>
+<td><code>item.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
-<td><code>registerSpawnEggItem(entityName, egg)</code></td>
-<td>a spawn egg, <code>&lt;entity&gt;_spawn_egg</code></td>
-<td>from the entity's name</td>
-<td><code>item.&lt;modid&gt;.&lt;id&gt;</code>, as "Spawn <em>entity</em>"</td>
+<td><code>registerSpawnEggItem(entity, egg)</code></td>
+<td>the egg <code>&lt;entity&gt;_spawn_egg</code></td>
+<td><code>item.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
 <td><code>registerBlock(name, block)</code></td>
-<td>a block <strong>and its item</strong></td>
-<td>from the name</td>
-<td><code>block.&lt;modid&gt;.&lt;id&gt;</code></td>
-</tr>
-<tr>
-<td><code>registerBlock(name, block, properties)</code></td>
-<td>the same, with the item's properties</td>
-<td>from the name</td>
-<td><code>block.&lt;modid&gt;.&lt;id&gt;</code></td>
-</tr>
-<tr>
-<td><code>registerBlock(name, block, itemFunction)</code></td>
-<td>the same, with an item of your own class</td>
-<td>from the name</td>
-<td><code>block.&lt;modid&gt;.&lt;id&gt;</code></td>
+<td>a block <strong>and its item</strong>. A third argument: the item's properties, or a function that makes it</td>
+<td><code>block.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
 <td><code>registerBlockOnly(name, block)</code></td>
-<td>a block with <strong>no item</strong>: nothing can hold it</td>
-<td>from the name</td>
-<td><code>block.&lt;modid&gt;.&lt;id&gt;</code></td>
+<td>a block that nobody can hold</td>
+<td><code>block.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
 <td><code>registerEffect(name, effect)</code></td>
-<td>a status effect</td>
-<td>from the name</td>
-<td><code>effect.&lt;modid&gt;.&lt;id&gt;</code></td>
-</tr>
-<tr>
-<td><code>registerEffect(name, key, effect)</code></td>
-<td>the same, with an id that differs from the name</td>
-<td>from <code>key</code></td>
-<td><code>effect.&lt;modid&gt;.&lt;id&gt;</code></td>
+<td>an effect. <code>(name, id, effect)</code> to give its id</td>
+<td><code>effect.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
 <td><code>registerEntityType(name, type)</code></td>
-<td>an entity type</td>
-<td>from the name</td>
-<td><code>entity.&lt;modid&gt;.&lt;id&gt;</code></td>
-</tr>
-<tr>
-<td><code>registerEntityType(name, id, type)</code></td>
-<td>the same, with an id of your own</td>
-<td><code>id</code>, as given</td>
-<td><code>entity.&lt;modid&gt;.&lt;id&gt;</code></td>
+<td>an entity. <code>(name, id, type)</code> to give its id</td>
+<td><code>entity.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
 <td><code>registerProfession(name, profession)</code></td>
 <td>a <a href="../../professions/">profession</a></td>
-<td>from the name</td>
-<td><code>profession.&lt;modid&gt;.&lt;id&gt;</code></td>
+<td><code>profession.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
 <td><code>registerAttribute(name, attribute)</code></td>
-<td>an attribute, <code>generic.&lt;id&gt;</code></td>
-<td>from the name</td>
-<td><code>attribute.name.generic.&lt;modid&gt;.&lt;id&gt;</code></td>
+<td>an attribute, <code>mymod:generic.&lt;id&gt;</code></td>
+<td><code>attribute.name.generic.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
 <td><code>registerSound(name)</code></td>
-<td>a sound event of variable range</td>
-<td>from the name</td>
-<td><code>&lt;modid&gt;.subtitle.&lt;id&gt;</code></td>
+<td>a sound</td>
+<td><code>mymod.subtitle.&lt;id&gt;</code></td>
+</tr>
+<tr>
+<td><code>registerQuest(id, name, quest)</code></td>
+<td>a quest of a trainer</td>
+<td><code>quest.mymod.&lt;id&gt;</code></td>
 </tr>
 <tr>
 <td><code>registerCreativeTab(name, tab)</code></td>
 <td>a creative tab</td>
-<td>from the name</td>
-<td>none: the tab carries its own title</td>
+<td>the title you give it</td>
 </tr>
 <tr>
 <td><code>registerMorph(id, morph)</code></td>
-<td>a morph (a Zoan form, a transformation)</td>
-<td><code>id</code>, as given</td>
-<td>none</td>
-</tr>
-<tr>
-<td><code>registerParticleEffect(name, effect)</code></td>
-<td>one of the base mod's particle effects, <code>particle_effect.&lt;modid&gt;.&lt;id&gt;</code></td>
-<td>from the name</td>
+<td>a form</td>
 <td>none</td>
 </tr>
 <tr>
 <td><code>registerParticleType(name, type)</code></td>
-<td>a particle type</td>
-<td>from the name</td>
+<td>a kind of particle</td>
 <td>none</td>
 </tr>
 <tr>
-<td><code>registerMenu(id, menu)</code></td>
-<td>a container menu, for a <a href="../../professions/workstations/">workstation</a> screen</td>
-<td><code>id</code>, as given</td>
+<td><code>registerParticleEffect(name, effect)</code></td>
+<td>an effect made of particles, <code>particle_effect.mymod.&lt;id&gt;</code></td>
 <td>none</td>
 </tr>
 <tr>
-<td><code>registerBlockEntityType(id, type)</code></td>
-<td>a block entity type</td>
-<td><code>id</code>, as given</td>
-<td>none</td>
-</tr>
-<tr>
-<td><code>registerRecipeType(id)</code></td>
-<td>a recipe type, what <code>RecipeManager</code> looks recipes up by</td>
-<td><code>id</code>, as given</td>
-<td>none</td>
-</tr>
-<tr>
-<td><code>registerRecipeSerializer(id, serializer)</code></td>
-<td>a recipe serializer, what a recipe file writes in <code>"type"</code></td>
-<td><code>id</code>, as given</td>
+<td><code>registerMenu</code>, <code>registerBlockEntityType</code>, <code>registerRecipeType</code>, <code>registerRecipeSerializer</code>, each with an <code>id</code></td>
+<td>for a <a href="../../professions/workstations/">workstation</a> or a block of yours</td>
 <td>none</td>
 </tr>
 </tbody>
 </table>
+<p><code>registerName(category, key, name)</code> records any other name, and returns its key.</p>
+<div class="admonition warning">
+<p class="admonition-title">A fruit is never <code>registerItem</code></p>
+<p>It would load, drop and work, but the ability menu would show its abilities one by one, with no title. Nothing says so.</p>
+</div>
+<p>For the type of an entity, <code>createMobType</code>, <code>createProjectileType</code> and <code>createEntityType</code>: <a href="../../entities/#1-the-entity-type">Register an entity</a>.</p>
 <h2 id="registers">The registers<a class="headerlink" href="#registers" title="Permanent link">&para;</a></h2>
-<p>One line for each kind of thing you add, in your mod's constructor: <code>MyContent.REGISTRY.BLOCKS.register(modEventBus)</code>.
-Without it, what you registered never appears.</p>
+<p>One line for each kind of thing you add, in your mod's constructor: <code>MyContent.REGISTRY.BLOCKS.register(modEventBus)</code>. Without it, what you registered never appears.</p>
 <table>
 <thead>
 <tr>
@@ -18092,7 +17986,7 @@ Without it, what you registered never appears.</p>
 <td><code>ENTITY_TYPES</code></td>
 </tr>
 <tr>
-<td>status effects</td>
+<td>effects</td>
 <td><code>EFFECTS</code></td>
 </tr>
 <tr>
@@ -18141,60 +18035,63 @@ Without it, what you registered never appears.</p>
 </tr>
 </tbody>
 </table>
-<p>Fluids, structures and the worldgen types have no method of their own: register them on the register itself,
-<code>REGISTRY.FLUIDS.register(...)</code>. A race is registered on <a href="../../utilities/races/">a register of Mine Mine no Mi's</a>.</p>
-<div class="admonition warning">
-<p class="admonition-title">A fruit is not an item like the others</p>
-<p>Register a Devil Fruit with <code>registerFruitItem</code>, never <code>registerItem</code>. As a plain item it loads, drops, is eaten
-and grants its abilities, but they are never grouped: the ability menu shows the fruit's moves scattered. Nothing
-logs the difference.</p>
-<p>Its texture goes in <code>assets/&lt;modid&gt;/textures/items/&lt;id&gt;.png</code> (<strong>items</strong>, plural, as the base mod's own), and it
-reaches a Devil Fruit box through a <a href="../../loot-injection/devil-fruit-boxes/">data file</a>: a fruit no box holds is
-named in the log.</p>
+<p>Fluids, structures and terrain have no method: register them on the register itself.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">1.21.1</label><label for="__tabbed_2_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MyFluids.java</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1">// no method for a fluid or a structure: on the register itself</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DeferredHolder</span><span class="o">&lt;</span><span class="n">Fluid</span><span class="p">,</span><span class="w"> </span><span class="n">Fluid</span><span class="o">&gt;</span><span class="w"> </span><span class="n">BROTH</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">FLUIDS</span><span class="p">.</span><span class="na">register</span><span class="p">(</span><span class="s">"broth"</span><span class="p">,</span><span class="w"> </span><span class="n">EmptyFluid</span><span class="p">::</span><span class="k">new</span><span class="p">);</span>
+</code></pre></div>
 </div>
-<div class="admonition note">
-<p class="admonition-title">A menu that needs data when it opens</p>
-<p>For a menu that must know something from the server as it opens (the block's position, typically), register
-<code>() -&gt; IForgeMenuType.create(MyMenu::new)</code> and open it with <code>NetworkHooks.openScreen</code>.</p>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MyFluids.java</span><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1">// no method for a fluid or a structure: on the register itself</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">Fluid</span><span class="o">&gt;</span><span class="w"> </span><span class="n">BROTH</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">        </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">FLUIDS</span><span class="p">.</span><span class="na">register</span><span class="p">(</span><span class="s">"broth"</span><span class="p">,</span><span class="w"> </span><span class="n">EmptyFluid</span><span class="p">::</span><span class="k">new</span><span class="p">);</span>
+</code></pre></div>
 </div>
-<h2 id="entity-type-builders">Entity type builders<a class="headerlink" href="#entity-type-builders" title="Permanent link">&para;</a></h2>
-<p>Three static helpers start an <code>EntityType.Builder</code> with the settings this family of mods uses: tracked from 64
-blocks, velocity sent, updated every tick. They touch no register: pass the built type to <code>registerEntityType</code>.</p>
+</div>
+</div>
+<p>A race goes on <a href="../../utilities/races/">a register of Mine Mine no Mi's</a>.</p>
+<h2 id="shared-registrations">What AkumaLib registers for everybody<a class="headerlink" href="#shared-registrations" title="Permanent link">&para;</a></h2>
+<p>One for all the addons, so that they see each other. Use these, do not make your own:</p>
 <table>
 <thead>
 <tr>
-<th>Helper</th>
-<th>Category</th>
-<th>Size</th>
+<th></th>
+<th>What for</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>AkumaRegistry.createEntityType(factory)</code></td>
-<td><code>MISC</code></td>
-<td>0.6 × 1.8</td>
+<td><code>AkumaAttributes.SIZE</code></td>
+<td>the size of a body. A second attribute would size it twice</td>
 </tr>
 <tr>
-<td><code>AkumaRegistry.createEntityType(factory, category)</code></td>
-<td>yours</td>
-<td>0.6 × 1.8</td>
+<td><code>AkumaEffects.INVULNERABLE</code></td>
+<td>a body that <a href="../damage/#invulnerability-frames"><code>hurtBurst</code></a> leaves alone. It does not stop the damage of others</td>
 </tr>
 <tr>
-<td><code>AkumaRegistry.createMobType(factory, category)</code></td>
-<td>yours</td>
-<td>0.6 × 1.8</td>
+<td><code>AkumaAnimations.RIGHT_ARM_FORWARD</code>, <code>KNEEL_PUNCH_GROUND</code></td>
+<td>two poses, ready to play</td>
 </tr>
 <tr>
-<td><code>AkumaRegistry.createProjectileType(factory)</code></td>
-<td><code>MISC</code></td>
-<td>0.75 × 0.75</td>
+<td>the registry <code>akumalib:professions</code></td>
+<td>every addon's professions: one screen and one command for all</td>
+</tr>
+<tr>
+<td>the menu <code>akumalib:workstation</code></td>
+<td>the screen of every <a href="../../professions/workstations/">workstation</a></td>
 </tr>
 </tbody>
 </table>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">EntityType</span><span class="o">&lt;</span><span class="n">MyProjectile</span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="n">MY_PROJECTILE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MyRegistry</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerEntityType</span><span class="p">(</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">        </span><span class="s">"My Projectile"</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">AkumaRegistry</span><span class="p">.</span><span class="na">createProjectileType</span><span class="p">(</span><span class="n">MyProjectile</span><span class="p">::</span><span class="k">new</span><span class="p">).</span><span class="na">build</span><span class="p">(</span><span class="s">"mymod:my_projectile"</span><span class="p">));</span>
-</code></pre></div>
-<p>Change the size with <code>.sized(width, height)</code> on the builder before <code>build</code>.</p>
+<p>You keep your own network channel, and your own <code>ForwardRollAnimation</code> and <code>BarrelRollAnimation</code>: each takes a speed.</p>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../#where">Where the code of a page goes</a></li>
+<li><a href="../../classes/">Every class</a></li>
+</ul>
+<script type="application/json" id="akl-moved">{"entity-type-builders": "../../entities/#1-the-entity-type"}</script>
 
 
 
@@ -18235,7 +18132,7 @@ blocks, velocity sent, updated every tick. They touch no register: pass the buil
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../../classes/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Every class">
+          <a href="../../reference/data-packs/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Data pack files">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -18245,20 +18142,20 @@ blocks, velocity sent, updated every tick. They touch no register: pass the buil
                 Previous
               </span>
               <div class="md-ellipsis">
-                Every class
+                Data pack files
               </div>
             </div>
           </a>
         
         
           
-          <a href="../library-registrations/" class="md-footer__link md-footer__link--next" aria-label="Next: What the library registers">
+          <a href="../../size/body/" class="md-footer__link md-footer__link--next" aria-label="Next: What size changes">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                What the library registers
+                What size changes
               </div>
             </div>
             <div class="md-footer__button md-icon">

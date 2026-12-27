@@ -6,17 +6,17 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="A hit that calls hurt itself, or AkumaAbilityHelper.hurtBurst without a component, does not grow on its own. Route it through AkumaSize…">
+        <meta name="description" content="Blows, radii, rounds of blocks, spawned entities and searches that you write yourself, and how each one grows with a giant. AkumaShapes, AkumaSpawnSize, AbilityContext.">
       
       
       
         <link rel="canonical" href="https://inovactio.github.io/akumalib/size/written-sizes/">
       
       
-        <link rel="prev" href="../settings-and-tests/">
+        <link rel="prev" href="../body/">
       
       
-        <link rel="next" href="../ability-context/">
+        <link rel="next" href="../../utilities/rays-and-heavy-work/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Hits and sizes written by hand - Inovactio's Minecraft Mods</title>
+        <title>Sizes you write by hand - Inovactio's Minecraft Mods</title>
       
     
     
@@ -75,13 +75,13 @@
     
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
-    <meta property="og:title" content="Hits and sizes written by hand · AkumaLib">
-    <meta property="og:description" content="A hit that calls hurt itself, or AkumaAbilityHelper.hurtBurst without a component, does not grow on its own. Route it through AkumaSize…">
+    <meta property="og:title" content="Sizes you write by hand · AkumaLib">
+    <meta property="og:description" content="Blows, radii, rounds of blocks, spawned entities and searches that you write yourself, and how each one grows with a giant. AkumaShapes, AkumaSpawnSize, AbilityContext.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/size/written-sizes/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Hits and sizes written by hand · AkumaLib">
-    <meta name="twitter:description" content="A hit that calls hurt itself, or AkumaAbilityHelper.hurtBurst without a component, does not grow on its own. Route it through AkumaSize…">
+    <meta name="twitter:title" content="Sizes you write by hand · AkumaLib">
+    <meta name="twitter:description" content="Blows, radii, rounds of blocks, spawned entities and searches that you write yourself, and how each one grows with a giant. AkumaShapes, AkumaSpawnSize, AbilityContext.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -104,7 +104,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#hits-and-sizes-an-ability-writes-by-hand" class="md-skip">
+        <a href="#sizes-you-write-by-hand" class="md-skip">
           Skip to content
         </a>
       
@@ -140,7 +140,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Hits and sizes written by hand
+              Sizes you write by hand
             
           </span>
         </div>
@@ -17118,12 +17118,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
     
     
     
@@ -17207,6 +17201,90 @@
   
   
     <li class="md-nav__item">
+      <a href="../../reference/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commands
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/data-packs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data pack files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../core-concepts/registry/" class="md-nav__link">
         
   
@@ -17235,14 +17313,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../core-concepts/library-registrations/" class="md-nav__link">
+      <a href="../body/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    What the library registers
+    What size changes
   
 
     
@@ -17260,17 +17338,169 @@
                 
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="../../professions/command-and-saves/" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sizes you write by hand
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    Command and saved data
+    Sizes you write by hand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#direct-hits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A blow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A round of blocks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#around" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bodies around a spot
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#spawns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What you spawn
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#searches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A search
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#grabs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A grab
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../utilities/rays-and-heavy-work/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rays and heavy work
   
 
     
@@ -17319,243 +17549,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../body/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    What SIZE does to a body
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../big-bodies/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Bodies taller than a man
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../melee/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Melee
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../settings-and-tests/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Settings and tests
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hits and sizes written by hand
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hits and sizes written by hand
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#direct-hits" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Direct hits
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#sizes-an-ability-writes-the-size-aware-blocks" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Sizes an ability writes: the size-aware blocks
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../ability-context/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    The ability context
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../utilities/test-players/" class="md-nav__link">
         
   
@@ -17563,35 +17556,7 @@
   <span class="md-ellipsis">
     
   
-    Test players
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../utilities/rays-and-heavy-work/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Long rays and heavy work
+    Test your addon
   
 
     
@@ -17734,7 +17699,7 @@
   <a href="#direct-hits" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Direct hits
+        A blow
       
     </span>
   </a>
@@ -17742,10 +17707,65 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#sizes-an-ability-writes-the-size-aware-blocks" class="md-nav__link">
+  <a href="#blocks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Sizes an ability writes: the size-aware blocks
+        A round of blocks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#around" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bodies around a spot
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#spawns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What you spawn
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#searches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A search
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#grabs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A grab
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See also
       
     </span>
   </a>
@@ -17835,105 +17855,141 @@
 
 
 
-<h1 id="hits-and-sizes-an-ability-writes-by-hand">Hits and sizes an ability writes by hand<a class="headerlink" href="#hits-and-sizes-an-ability-writes-by-hand" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">Code for 1.20.1</p>
-<p>This page has not been rewritten yet: its code is for Minecraft 1.20.1. On 1.21.1 a few names differ: <a href="../../../moving-to-1.21.1/#addon-developers">Moving to 1.21.1</a>.</p>
-</div>
-<h2 id="direct-hits">Direct hits<a class="headerlink" href="#direct-hits" title="Permanent link">&para;</a></h2>
-<p>A hit that calls <code>hurt</code> itself, or <code>AkumaAbilityHelper.hurtBurst</code> without a component, does not grow on its own. Route it through <code>AkumaSize</code>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">AkumaSize</span><span class="p">.</span><span class="na">hurt</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">damage</span><span class="p">);</span><span class="w">          </span><span class="c1">// target.hurt(source, damage x the damage factor)</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kt">float</span><span class="w"> </span><span class="n">grown</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaSize</span><span class="p">.</span><span class="na">damage</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">damage</span><span class="p">);</span><span class="w">           </span><span class="c1">// the grown figure, for any other path</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">hurtBurst</span><span class="p">(</span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">grown</span><span class="p">);</span>
-</code></pre></div>
-<p>Pass the ability (<code>this</code>) so the exempt list applies. Never use them on a hit that goes through <code>DealDamageComponent.hurtTarget</code>: it would grow twice.</p>
-<p><em>Since 6.6.0.</em> A hit that only knows its technique's core (a piece, a projectile, a thrown body, a helper shared by a kit) uses <code>AkumaSize.hurtOf(user, core, target, source, damage)</code> / <code>AkumaSize.damageOf(user, core, damage)</code>: the user's own instance is looked up, so the exempt list applies, and a creature's technique (no equipped ability) tells the size guard by its core. With no living user the damage stays as written. A radius known by the core alone: <code>AkumaSize.reachOf(user, core, base)</code>.</p>
-<p>AkumaLib's own bases (<code>GustAbility</code>, <code>WaveAbility</code>, <code>AuraAbility</code>, <code>DiveStrikeAbility</code>, <code>RushThroughAbility</code>, the blocks of <code>StompAbility</code>, <code>ZoneAbility</code>, <code>SpreadingBlockAbility</code>, <code>BlockWaveAbility</code>) already size their own areas.</p>
-<h2 id="sizes-an-ability-writes-the-size-aware-blocks">Sizes an ability writes: the size-aware blocks<a class="headerlink" href="#sizes-an-ability-writes-the-size-aware-blocks" title="Permanent link">&para;</a></h2>
-<p>A radius, a width, a reach or a round of blocks written as a number stays a man's for a giant: only the hits that go through the size path grow. <strong>Every size an ability writes goes through AkumaLib</strong>. A man gets exactly the number written, so moving a size to these blocks changes nothing for him; an exempt ability keeps it too.</p>
-<table data-cards style="--h2:&quot;Block&quot;;--h3:&quot;Before (stays a man&#x27;s)&quot;;--h4:&quot;After (grows with the user)&quot;;">
+<h1 id="sizes-you-write-by-hand">Sizes you write by hand<a class="headerlink" href="#sizes-you-write-by-hand" title="Permanent link">&para;</a></h1>
+<details class="akl-imports-many"><summary>Imports and versions (7 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.common.AkumaShapes;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaSpawnSize;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.SizeGrabs;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AbilityContext;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaAim;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaSize;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaTargeting;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+
+<p>Most of an ability <a href="../#free">grows by itself</a>. This page is for the rest. Write the figure of a man: he keeps it exactly.</p>
+<table>
 <thead>
 <tr>
-<th>What</th>
-<th>Block</th>
-<th>Before (stays a man's)</th>
-<th>After (grows with the user)</th>
+<th>You write</th>
+<th>Do</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>A radius, a width, a distance</td>
-<td><code>AkumaSize.reach(user, ability, base)</code></td>
-<td><code>double r = RADIUS;</code></td>
-<td><code>double r = AkumaSize.reach(user, this, RADIUS);</code></td>
+<td>a blow without <code>DealDamageComponent</code></td>
+<td><a href="#direct-hits"><code>AkumaSize.hurt</code></a></td>
 </tr>
 <tr>
-<td>A round, a ball, a strip of blocks</td>
-<td><code>AkumaShapes.disc / ball / strip</code></td>
-<td><code>for (dx = -R; dx &lt;= R; dx++) for (dz ...) if (dx*dx + dz*dz &lt;= R*R + 1)</code></td>
-<td><code>for (BlockPos pos : AkumaShapes.disc(user, this, centre, R))</code></td>
+<td>a radius, a distance</td>
+<td><code>AkumaSize.reach(user, this, 5.0)</code></td>
 </tr>
 <tr>
-<td>A layer on the ground (cream, syrup, mud)</td>
-<td><code>AkumaShapes.layDisc(group, user, ability, level, centre, radius, layer, up, down)</code></td>
-<td>the loop above with <code>GroundLayers.layOn</code></td>
-<td>one call, same rules (<code>TemporaryBlocks</code>, <code>GroundLayers</code>)</td>
+<td>a round of blocks</td>
+<td><a href="#blocks"><code>AkumaShapes</code></a></td>
 </tr>
 <tr>
-<td>Targets around a point that is not the user (a tentacle, a crest)</td>
-<td><code>AkumaTargeting.around(user, ability, centre, radius, filter)</code></td>
-<td><code>getEntitiesOfClass(..., box.inflate(REACH), ...)</code></td>
-<td>the same bodies within the sized radius</td>
+<td>bodies around a spot: a tentacle, a crater</td>
+<td><a href="#around"><code>AkumaTargeting.around</code></a></td>
 </tr>
 <tr>
-<td>The aim of a targeted technique (the one he looks at, the point he aims at)</td>
-<td><code>AkumaTargeting.firstInSight / aimPoint</code>, or <code>AkumaTargeting.aimRange(user, range)</code> for a ray of the kit's own</td>
-<td><code>WyHelper.rayTraceBlocksAndEntities(user, RANGE)</code> (inside the user's ability it grows by itself; outside it, it does not)</td>
-<td>the ray grown by the reach factor: a giant aims at his feet</td>
+<td>an entity you spawn</td>
+<td><a href="#spawns">nothing, or one line</a></td>
 </tr>
 <tr>
-<td>What the ability spawns (a wave, a tentacle, a construct)</td>
-<td><code>AkumaSpawnSize.sized(entity, user, ability)</code></td>
-<td><code>new WaveEntity(..., HALF_WIDTH)</code></td>
-<td><code>AkumaSpawnSize.sized(new WaveEntity(..., HALF_WIDTH), user, this)</code></td>
+<td>a search of your own with <code>getEntitiesOfClass</code></td>
+<td><a href="#searches">nothing, while your ability runs</a></td>
 </tr>
 <tr>
-<td>A wall's panels, as big as the body that raises them</td>
-<td><code>PanelWalls.raise(...)</code> (by itself), or <code>AkumaSpawnSize.bodySized(entity, user, ability)</code> and <code>PanelWalls.size(user)</code> for the spacing</td>
-<td>panels a block wide, 2 blocks from the feet: a giant's wall in his body</td>
-<td>a man's wall grown by <code>SIZE</code> around the feet: each panel, the gaps and the distance ahead; 48 blocks wide at most</td>
-</tr>
-<tr>
-<td>That spawn's own reach</td>
-<td><code>AkumaSpawnSize.reach(spawn, base)</code></td>
-<td><code>inflate(REACH)</code> around the tentacle</td>
-<td><code>inflate(AkumaSpawnSize.reach(this, REACH))</code></td>
+<td>a grab of your own</td>
+<td><a href="#grabs"><code>SizeGrabs</code></a></td>
 </tr>
 </tbody>
 </table>
-<ul>
-<li><strong>Every entity a player spawns inherits his size by itself</strong>: when it joins the world, an entity whose owner is a player takes his reach factor, once. The owner is read where Minecraft keeps it: a projectile's owner (arrows, tridents, snowballs and fireballs included), a tamed summon's (<code>OwnableEntity</code>), the owner a construct or a summon declares (<code>TraceableEntity</code>; AkumaLib's <code>TornadoEntity</code>, <code>HoldingSphereEntity</code> and <code>DecoyEntity</code> declare theirs). Along a chain the factor is inherited, never multiplied: a giant's turret at x3 gives x3 to its shell. Creatures of <code>akumalib:size_followers</code> count as players; other NPCs and mobs, not yet.</li>
-<li>An entity that keeps its owner in a field of its own, or gets it after joining the world, calls <code>AkumaSpawnSize.inherit(entity, owner)</code> right after it has one (or implements <code>TraceableEntity</code>). <code>sized</code> stamps one before it joins; neither grows an entity twice. List such types in <code>akumalib:size_inherits_by_call</code>. <code>/akumalib spawnsize &lt;targets&gt;</code> shows an entity's factor and where it came from.</li>
-<li>A change of dimension stamps nothing new: an entity that joined the world unstamped (a pet tamed after it joined) stays unstamped in the next dimension. A stamped one keeps its factor.</li>
-<li>What grows: the box (against entities and blocks), the drawing, on every client; the factor is saved with the entity. A grown vanilla projectile strikes the creatures its box touches; against blocks it still flies on a line from its centre.</li>
-<li><strong>A living summon is as big as its user</strong>: its body is its user's size (<code>SIZE</code> x the user's size, a small user's too: a Doru clone of a SIZE 6.667 player is 6.667 high, of a SIZE 0.5 one 0.5), so its box, drawing and eyes are those of a player of that size. The rest follows from that body once, as for that player: blows (<code>ATTACK_DAMAGE</code>) by the melee damage curve, walk and max health by <code>SizeBodyStats</code>, its own abilities through <code>AkumaSize.factor</code>, which reads its master's size. A summon of <code>akumalib:size_followers</code> gets its blows from the size rule itself, not twice. Saved once: read back from a save it does not grow again. Its own numbers keep the reach factor (below).</li>
-<li>Never grown: the entity types of <code>akumalib:size_exempt</code> (markers, item and XP drops, vanilla pets and mounts, what lives in a dimension of its own). A pack adds to it.</li>
-<li>The spawn's own numbers (a pull distance, a search box, a radius) read its factor, one line each: <code>AkumaSpawnSize.reach(this, base)</code>, <code>AkumaSpawnSize.factor(this, Family.DAMAGE)</code>. AkumaLib does it for its own bases (tornado's funnel and touch, a hold's slack and smothering hits, a decoy's call, a boomerang's catch) and for the base mod's Raigo (crater, shockwave), Ursus Shock (crater, blast, push), Dai Enkai Entei (boiled water) and MH5 (gas).</li>
-<li><code>WaveAbility</code> takes the factor as its wave leaves: the wave is wider and, since 6.1.0, runs further by it (the crest's step x <code>waveScale()</code>). <code>sizedHalfWidth()</code> is for what the subclass draws or lays across the wave in <code>onWaveTick</code>. Give the entity it spawns in <code>onWaveStart</code> the same with <code>AkumaSpawnSize.sized(wave, user, this)</code>.</li>
-<li>An area that already uses a <code>RangeComponent</code> needs nothing: its range carries the size bonus.</li>
-<li><strong>A big body's grab holds several</strong> (<code>SizeGrabs</code>): as many bodies as the reach factor, rounded (<code>SizeGrabs.count</code>: 1 up to SIZE 2.25, 3 for a giant at 6.667 and at the cap, 1 for an exempt ability), the others nearest the user's line of sight and no further along it than the first (<code>SizeGrabs.more</code>), each taking the full blows. <code>HoldingSphereEntity</code> closes a copy of itself on each by itself (a subclass with plain fields copies them in <code>copyTo</code>); a technique that already closes on several at once (an area) is not grown again. One that picks its bodies itself answers <code>false</code> to <code>spreads()</code> and stays on the body it was given. <code>GrabAbility</code> and <code>CarryAbility</code> hold the others beside the first and pass them every blow the user lands on it; their hooks only see the first. A grab of a kit's own takes <code>count</code> / <code>more</code> for its pick and a <code>SizeGrabs.Held</code> (<code>take</code>, <code>tick</code>, <code>release</code>) for its hold. A big user holds the grabbed body at the edge of his own, not inside his box (<code>SizeGrabs.heldOutward</code>, on every <code>GrabEntityComponent</code>): out along his facing by the half-width his SIZE added. A man unchanged. A forwarded blow opens the others' frames when the first's are open (a <code>hurtBurst</code> bite lands on each). A hold that stops ticking (death, logout, unequip) forwards nothing more. A grab's first body: <code>SizeGrabs.firstInSight</code> / <code>SizeGrabs.inSight</code> (in place of <code>AkumaTargeting.firstInSight</code> / <code>AkumaAim.inSight</code>) take the body the sight meets, and for a bigger body that meets none, the one nearest his line of sight within the same lane, as far as his sight reaches (from a giant's eyes a body at his feet is a small mark). A man, a smaller body or an exempt ability: the sight alone.</li>
-</ul>
-<p>Example, a round of cream:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// before: a man's 8 blocks, whatever the user's size</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">dx</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">-</span><span class="n">RADIUS</span><span class="p">;</span><span class="w"> </span><span class="n">dx</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">RADIUS</span><span class="p">;</span><span class="w"> </span><span class="n">dx</span><span class="o">++</span><span class="p">)</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">dz</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">-</span><span class="n">RADIUS</span><span class="p">;</span><span class="w"> </span><span class="n">dz</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">RADIUS</span><span class="p">;</span><span class="w"> </span><span class="n">dz</span><span class="o">++</span><span class="p">)</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">dx</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">dx</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">dz</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">dz</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">RADIUS</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">RADIUS</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">            </span><span class="n">GroundLayers</span><span class="p">.</span><span class="na">layOn</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">flood</span><span class="p">,</span><span class="w"> </span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">centre</span><span class="p">.</span><span class="na">offset</span><span class="p">(</span><span class="n">dx</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">dz</span><span class="p">),</span><span class="w"> </span><span class="n">cream</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="c1">// after: 8 blocks for a man, 16 for a body x4 (reach x2)</span>
-<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="n">AkumaShapes</span><span class="p">.</span><span class="na">layDisc</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">flood</span><span class="p">,</span><span class="w"> </span><span class="n">entity</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">centre</span><span class="p">,</span><span class="w"> </span><span class="n">RADIUS</span><span class="p">,</span><span class="w"> </span><span class="n">cream</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
+<p>The classes of these pages (zones, waves, gusts, stomps, dives…) and any <code>RangeComponent</code> have done it already: do not do it twice.</p>
+<h2 id="direct-hits">A blow<a class="headerlink" href="#direct-hits" title="Permanent link">&para;</a></h2>
+<p><code>AkumaSize.hurt(user, this, target, source, damage)</code>, as in <a href="../#hand">Follow the user's size</a>. Never for a blow that goes through <code>DealDamageComponent.hurtTarget</code>: it would grow twice.</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">where there is no ability</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// no ability at hand, a projectile for example: its core is enough</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">AkumaSize</span><span class="p">.</span><span class="na">hurtOf</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">,</span><span class="w"> </span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">damage</span><span class="p">);</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kt">double</span><span class="w"> </span><span class="n">reach</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaSize</span><span class="p">.</span><span class="na">reachOf</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">,</span><span class="w"> </span><span class="mf">5.0</span><span class="p">);</span>
 </code></pre></div>
+</div>
+<h2 id="blocks">A round of blocks<a class="headerlink" href="#blocks" title="Permanent link">&para;</a></h2>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in your ability</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// 8 blocks around for a man, 16 for a body x4</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">BlockPos</span><span class="w"> </span><span class="n">pos</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">AkumaShapes</span><span class="p">.</span><span class="na">disc</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">centre</span><span class="p">,</span><span class="w"> </span><span class="n">RADIUS</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="c1">// ...</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="p">}</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="c1">// the same round, laid as a thin layer on the ground, up to 2 blocks higher or lower</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="n">AkumaShapes</span><span class="p">.</span><span class="na">layDisc</span><span class="p">(</span><span class="n">group</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">level</span><span class="p">,</span><span class="w"> </span><span class="n">centre</span><span class="p">,</span><span class="w"> </span><span class="n">RADIUS</span><span class="p">,</span><span class="w"> </span><span class="n">cream</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
+</code></pre></div>
+</div>
+<p><code>group</code> is a <a href="../../utilities/blocks/#temporaryblocks"><code>TemporaryBlocks</code></a> group, <code>cream</code> the block of your layer. <code>ball</code> and <code>strip</code> work as <code>disc</code>. They stop at 48 blocks. A shape of Mine Mine no Mi's placers (<code>SimpleBlockPlacer</code>, <code>RandomBlockPlacer</code>) grows by itself.</p>
+<p>A dome or a cage closed on its user follows the whole body, not the reach. Put the ability in the tag <a href="../../reference/data-packs/#tags-abilities"><code>size_body_shapes</code></a>.</p>
+<h2 id="around">Bodies around a spot<a class="headerlink" href="#around" title="Permanent link">&para;</a></h2>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in your ability</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">AkumaTargeting</span><span class="p">.</span><span class="na">around</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">spot</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0</span><span class="p">,</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">        </span><span class="n">other</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">AkumaAim</span><span class="p">.</span><span class="na">mayFight</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">other</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="na">getCore</span><span class="p">())))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="c1">// ...</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<p>For a ray of your own, <code>AkumaTargeting.aimRange(user, range)</code>: <a href="../../utilities/targeting/#a-big-bodys-aim">Find a target</a>.</p>
+<h2 id="spawns">What you spawn<a class="headerlink" href="#spawns" title="Permanent link">&para;</a></h2>
+<p>An entity grows with the player who made it as it joins the world: its box and its drawing, for everybody, and in its save. A thing grows as the reach does: twice as big for a body four times a man's. AkumaLib finds that player when the entity is a projectile, an <code>OwnableEntity</code> or a <code>TraceableEntity</code>. The game's own pets and mounts never grow.</p>
+<p>Otherwise, tell it. Before it joins:</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in your ability</span><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">SandFunnel</span><span class="w"> </span><span class="n">funnel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">SandFunnel</span><span class="p">(</span><span class="n">MyEntities</span><span class="p">.</span><span class="na">SAND_FUNNEL</span><span class="p">.</span><span class="na">get</span><span class="p">(),</span><span class="w"> </span><span class="n">level</span><span class="p">);</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">level</span><span class="p">.</span><span class="na">addFreshEntity</span><span class="p">(</span><span class="n">AkumaSpawnSize</span><span class="p">.</span><span class="na">sized</span><span class="p">(</span><span class="n">funnel</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">));</span>
+</code></pre></div>
+</div>
+<p>Or after:</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in the entity</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1">// as soon as it has its owner, when it keeps them in a field of its own</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">AkumaSpawnSize</span><span class="p">.</span><span class="na">inherit</span><span class="p">(</span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">owner</span><span class="p">);</span>
+</code></pre></div>
+</div>
+<p>Its own figures, a pull or a search, need one line each:</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in the entity</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c1">// in the entity: 3 blocks for a man's, more for a giant's</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="kt">double</span><span class="w"> </span><span class="n">reach</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaSpawnSize</span><span class="p">.</span><span class="na">reach</span><span class="p">(</span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="mf">3.0</span><span class="p">);</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="kt">float</span><span class="w"> </span><span class="n">damage</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">6.0F</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">AkumaSpawnSize</span><span class="p">.</span><span class="na">factor</span><span class="p">(</span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaSize</span><span class="p">.</span><span class="na">Family</span><span class="p">.</span><span class="na">DAMAGE</span><span class="p">);</span>
+</code></pre></div>
+</div>
+<ul>
+<li>A <strong>living</strong> summon is as big as its master, and so are its health, its blows and its walk.</li>
+<li>A wall is as wide as the body that raises it: <code>AkumaSpawnSize.bodySized(entity, user, this)</code>.</li>
+<li>What must never grow, a marker for example, goes in the tag <a href="../../reference/data-packs/#tags-entity-type"><code>size_exempt</code></a> of the entities.</li>
+<li><code>/akumalib spawnsize &lt;targets&gt;</code> tells how much an entity grew, and why.</li>
+</ul>
+<h2 id="searches">A search<a class="headerlink" href="#searches" title="Permanent link">&para;</a></h2>
+<p>While an ability runs, and while something it spawned ticks, <code>getEntitiesOfClass</code> grows with the user, and so do the distances its filter measures. <code>box.inflate(4)</code> with <code>distanceTo(user) &lt;= 4</code> reaches farther for a giant, with nothing to write. The rays of Mine Mine no Mi (<code>WyHelper.rayTraceBlocksAndEntities</code> and the others) and <code>Entity.pick</code> do the same.</p>
+<p>These stay as you wrote them:</p>
+<ul>
+<li>a box that only touches the body, 1.5 blocks around it at most;</li>
+<li>a box or a ray of 48 blocks and more;</li>
+<li>a radius that <code>AkumaSize.reach</code> gave you: it has grown already;</li>
+<li>a test you make <strong>after</strong> the search, in your own loop. Use <code>AkumaSize.reach</code> there;</li>
+<li>an ability in the tag <a href="../../reference/data-packs/#tags-abilities"><code>size_search_exempt</code></a> or <code>size_exempt</code>.</li>
+</ul>
+<p>To keep one search as it is:</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in your ability</span><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="c1">// exactly this box, whatever the size of the user</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="k">return</span><span class="w"> </span><span class="n">AbilityContext</span><span class="p">.</span><span class="na">fixed</span><span class="p">(()</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">        </span><span class="n">user</span><span class="p">.</span><span class="na">level</span><span class="p">().</span><span class="na">getEntitiesOfClass</span><span class="p">(</span><span class="n">LivingEntity</span><span class="p">.</span><span class="na">class</span><span class="p">,</span><span class="w"> </span><span class="n">box</span><span class="p">));</span>
+</code></pre></div>
+</div>
+<p><code>/akumalib searchsize &lt;player&gt;</code> lists the last searches of a player: what grew, and what did not.</p>
+<h2 id="grabs">A grab<a class="headerlink" href="#grabs" title="Permanent link">&para;</a></h2>
+<p>A giant holds several bodies: as many as its reach factor, rounded. <code>GrabAbility</code>, <code>CarryAbility</code> and <code>HoldingSphereEntity</code> do it. For a grab of your own:</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">where the grab begins</span><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="n">LivingEntity</span><span class="w"> </span><span class="n">first</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">SizeGrabs</span><span class="p">.</span><span class="na">inSight</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0F</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">first</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">null</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">    </span><span class="c1">// 1 for a man, 2 for a body x4, 3 at most</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">hands</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">SizeGrabs</span><span class="p">.</span><span class="na">count</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="w">    </span><span class="n">List</span><span class="o">&lt;</span><span class="n">LivingEntity</span><span class="o">&gt;</span><span class="w"> </span><span class="n">others</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">SizeGrabs</span><span class="p">.</span><span class="na">more</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">,</span><span class="w"> </span><span class="n">first</span><span class="p">,</span><span class="w"> </span><span class="n">LivingEntity</span><span class="p">::</span><span class="n">isAlive</span><span class="p">);</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<p><code>SizeGrabs.Held</code> keeps them for you: <code>take</code>, <code>tick</code>, <code>release</code>. <code>SizeGrabs.heldOutward(user)</code> is how far out to hold them, so that they are not inside the giant.</p>
+<h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../utilities/test-players/#sizes">Test your addon</a>: find the figures you forgot</li>
+<li><a href="../body/">What size changes</a></li>
+</ul>
+<script type="application/json" id="akl-moved">{"sizes-an-ability-writes-the-size-aware-blocks": "#"}</script>
 
 
 
@@ -17974,7 +18030,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../settings-and-tests/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Settings and tests">
+          <a href="../body/" class="md-footer__link md-footer__link--prev" aria-label="Previous: What size changes">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -17984,20 +18040,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Settings and tests
+                What size changes
               </div>
             </div>
           </a>
         
         
           
-          <a href="../ability-context/" class="md-footer__link md-footer__link--next" aria-label="Next: The ability context">
+          <a href="../../utilities/rays-and-heavy-work/" class="md-footer__link md-footer__link--next" aria-label="Next: Rays and heavy work">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                The ability context
+                Rays and heavy work
               </div>
             </div>
             <div class="md-footer__button md-icon">
