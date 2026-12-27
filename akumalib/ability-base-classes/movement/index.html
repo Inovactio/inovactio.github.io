@@ -16152,6 +16152,8 @@
       
         
       
+        
+      
     
     
     
@@ -16215,6 +16217,34 @@
     
   
     Register an entity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/first-npc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first NPC
   
 
     
@@ -17994,7 +18024,7 @@
 
 
 <h1 id="dashes-stomps-flights">Dashes, stomps, flights<a class="headerlink" href="#dashes-stomps-flights" title="Permanent link">&para;</a></h1>
-<details class="akl-imports-many"><summary>Imports and versions (11 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.MoveAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.components.DashAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.InstantDashAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.StompAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.GroundAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.TwoFormFlightAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaFlight;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.ai.FlightAbilityWrapperGoal;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.BlockPassageAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaSweep;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.LateSteps;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li></ul></details>
+<details class="akl-imports-many"><summary>Imports and versions (19 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.MoveAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.components.DashAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.InstantDashAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.StompAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.GroundAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.TwoFormFlightAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaFlight;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.ai.FlightAbilityWrapperGoal;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.BlockPassageAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaSweep;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.LateSteps;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaAbilityHelper;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaAim;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaMotion;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul><p>Of Mine Mine no Mi, in the code of this page:</p><ul class="akl-imports"><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.AbilityCategory;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.AbilityCore;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.AbilityType;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.IAbility;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.helpers.AbilityHelper;</code> <span class="akl-v">in the 1.21.1 code</span></li></ul></details>
 
 <table>
 <thead>
@@ -18061,7 +18091,49 @@
 <li><code>isParallel()</code>: <code>true</code> to run beside other lasting abilities.</li>
 </ul>
 <h2 id="dashability">The base mod's dash: <code>DashAbility</code><a class="headerlink" href="#dashability" title="Permanent link">&para;</a></h2>
-<p>The same dash as Mine Mine no Mi's, with two methods to fill in: <code>startContinuityEvent</code>, right after the user has moved, and <code>endContinuityEvent</code>, right after the stop. <code>onTargetHit</code> is yours to write.</p>
+<p>The same dash as Mine Mine no Mi's: one push ahead, not a rush that lasts. For your first dash, take <a href="#moveability"><code>MoveAbility</code></a>.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>float getSpeed()</code></td>
+<td>the push. To write</td>
+</tr>
+<tr>
+<td><code>float getDamage()</code></td>
+<td>before the 0.4: pass it through <code>scaledDamage</code>. To write</td>
+</tr>
+<tr>
+<td><code>float getDashCooldown()</code></td>
+<td>the cooldown. To write</td>
+</tr>
+<tr>
+<td><code>onTargetHit(user, target, damage, source)</code></td>
+<td>for each body it hurt. To write</td>
+</tr>
+<tr>
+<td><code>float getRange()</code></td>
+<td>0: only the bodies it touches</td>
+</tr>
+<tr>
+<td><code>int getHoldTime()</code></td>
+<td>10: how long it strikes, in ticks</td>
+</tr>
+<tr>
+<td><code>startContinuityEvent(user, ability)</code></td>
+<td>right after the user has moved</td>
+</tr>
+<tr>
+<td><code>endContinuityEvent(user, ability)</code></td>
+<td>right after the stop</td>
+</tr>
+</tbody>
+</table>
 <h2 id="instantdashability">A teleport: <code>InstantDashAbility</code><a class="headerlink" href="#instantdashability" title="Permanent link">&para;</a></h2>
 <p><img width="480" height="320" alt="A sky dweller vanishes and appears behind a villager" class="akl-film" src="../../../mods/race-race-no-mi/animations/sky-divine-stride.webp" /></p>
 <div class="akl-both">

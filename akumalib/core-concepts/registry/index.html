@@ -15987,6 +15987,8 @@
       
         
       
+        
+      
     
     
     
@@ -16050,6 +16052,34 @@
     
   
     Register an entity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/first-npc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first NPC
   
 
     
@@ -17259,6 +17289,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#registers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The registers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#entity-type-builders" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -17734,6 +17775,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#registers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The registers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#entity-type-builders" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -18012,8 +18064,85 @@ is reported. Without a generator, write the same keys in <code>en_us.json</code>
 </tr>
 </tbody>
 </table>
-<p>Fluids, structures and the worldgen types have no method of their own: register them on the matching register
-(<code>REGISTRY.FLUIDS.register(...)</code>), listed in <a href="../../getting-started/#3-attach-the-deferred-registers-to-the-event-bus">Your first technique</a>.</p>
+<h2 id="registers">The registers<a class="headerlink" href="#registers" title="Permanent link">&para;</a></h2>
+<p>One line for each kind of thing you add, in your mod's constructor: <code>MyContent.REGISTRY.BLOCKS.register(modEventBus)</code>.
+Without it, what you registered never appears.</p>
+<table>
+<thead>
+<tr>
+<th>You add</th>
+<th>Registers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>abilities</td>
+<td><code>ABILITIES</code></td>
+</tr>
+<tr>
+<td>fruits, items, spawn eggs</td>
+<td><code>ITEMS</code></td>
+</tr>
+<tr>
+<td>blocks</td>
+<td><code>BLOCKS</code> and <code>ITEMS</code>, <code>BLOCK_ENTITY_TYPES</code> for a block entity</td>
+</tr>
+<tr>
+<td>creatures, NPCs, projectiles</td>
+<td><code>ENTITY_TYPES</code></td>
+</tr>
+<tr>
+<td>status effects</td>
+<td><code>EFFECTS</code></td>
+</tr>
+<tr>
+<td>attributes</td>
+<td><code>ATTRIBUTES</code></td>
+</tr>
+<tr>
+<td>sounds</td>
+<td><code>SOUNDS</code></td>
+</tr>
+<tr>
+<td>particles</td>
+<td><code>PARTICLE_TYPES</code>, <code>PARTICLE_EFFECTS</code></td>
+</tr>
+<tr>
+<td>forms</td>
+<td><code>MORPHS</code></td>
+</tr>
+<tr>
+<td>a creative tab</td>
+<td><code>CREATIVE_MODE_TABS</code></td>
+</tr>
+<tr>
+<td>a screen with slots</td>
+<td><code>MENUS</code></td>
+</tr>
+<tr>
+<td>recipes of a workstation</td>
+<td><code>RECIPE_TYPES</code>, <code>RECIPE_SERIALIZERS</code></td>
+</tr>
+<tr>
+<td>professions</td>
+<td><code>PROFESSIONS</code></td>
+</tr>
+<tr>
+<td>quests</td>
+<td><code>QUESTS</code></td>
+</tr>
+<tr>
+<td>fluids</td>
+<td><code>FLUIDS</code>, <code>FLUID_TYPES</code></td>
+</tr>
+<tr>
+<td>terrain and structures</td>
+<td><code>FEATURES</code>, <code>PLACEMENT_MODIFIER_TYPES</code>, <code>STRUCTURE_TYPES</code>, <code>STRUCTURE_PIECE_TYPES</code>, <code>STRUCTURE_PLACEMENT_TYPES</code>, <code>BIOME_SOURCES</code>, <code>CHUNK_GENERATORS</code>, <code>DENSITY_FUNCTION_TYPES</code></td>
+</tr>
+</tbody>
+</table>
+<p>Fluids, structures and the worldgen types have no method of their own: register them on the register itself,
+<code>REGISTRY.FLUIDS.register(...)</code>. A race is registered on <a href="../../utilities/races/">a register of Mine Mine no Mi's</a>.</p>
 <div class="admonition warning">
 <p class="admonition-title">A fruit is not an item like the others</p>
 <p>Register a Devil Fruit with <code>registerFruitItem</code>, never <code>registerItem</code>. As a plain item it loads, drops, is eaten

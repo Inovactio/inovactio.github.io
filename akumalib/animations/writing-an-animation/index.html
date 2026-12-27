@@ -16080,6 +16080,8 @@
       
         
       
+        
+      
     
     
     
@@ -16143,6 +16145,34 @@
     
   
     Register an entity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/first-npc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first NPC
   
 
     
@@ -17850,7 +17880,7 @@
 
 
 <h1 id="write-a-pose">Write a pose<a class="headerlink" href="#write-a-pose" title="Permanent link">&para;</a></h1>
-<details class="akl-imports-many"><summary>Imports and versions (5 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.animations.Animation;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.animations.ForwardRollAnimation;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.animations.BarrelRollAnimation;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.animations.PoseAnimation;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.animations.PoseTracks;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+<details class="akl-imports-many"><summary>Imports and versions (7 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.animations.Animation;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.animations.ForwardRollAnimation;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.animations.BarrelRollAnimation;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.animations.PoseAnimation;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.animations.PoseTracks;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul><p>Of Mine Mine no Mi, in the code of this page:</p><ul class="akl-imports"><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.animations.Animation;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.animations.AnimationId;</code></li></ul></details>
 
 <p>Two ways: a class that turns the parts itself, or a table of keys. The second moves more smoothly.</p>
 <h2 id="with-a-class">With a class<a class="headerlink" href="#with-a-class" title="Permanent link">&para;</a></h2>
@@ -17958,7 +17988,7 @@
 <p>Forget it, and the pose plays in single player but not on a server. On 1.21.1 the player's log says <code>Missing animation with id</code>, on 1.20.1 nothing does.</p>
 </div>
 <p>It plays as any other: <code>animation.start(user, MyAnimations.REACH_OUT, 12)</code>.</p>
-<p><code>DEATH_ROLL</code> above is ready made: <code>BarrelRollAnimation</code> rolls any body on its side, <code>ForwardRollAnimation</code> makes a man tumble forward. Both take degrees per tick.</p>
+<p><code>BodyStretchAnimation</code> is <a href="../morphs/#level-1-whole-body-transforms">on the next page</a>. <code>DEATH_ROLL</code> is ready made: <code>BarrelRollAnimation</code> rolls any body on its side, <code>ForwardRollAnimation</code> makes a man tumble forward. Both take degrees per tick.</p>
 <h2 id="a-techniques-pose-posetracks">With keys<a class="headerlink" href="#a-techniques-pose-posetracks" title="Permanent link">&para;</a></h2>
 <p>For several moves in one pose. <code>t</code> goes from 0 to 1, and <code>track</code> goes smoothly from one value to the next:</p>
 <div class="akl-both">

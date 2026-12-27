@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Six mistakes that compile, run, and quietly do the wrong thing. Read them before your second ability.">
+        <meta name="description" content="Six mistakes that compile, run, and quietly do the wrong thing, and where the code of a page goes in your mod.">
       
       
       
@@ -76,12 +76,12 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
     <meta property="og:title" content="Rules to know first · AkumaLib">
-    <meta property="og:description" content="Six mistakes that compile, run, and quietly do the wrong thing. Read them before your second ability.">
+    <meta property="og:description" content="Six mistakes that compile, run, and quietly do the wrong thing, and where the code of a page goes in your mod.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/core-concepts/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Rules to know first · AkumaLib">
-    <meta name="twitter:description" content="Six mistakes that compile, run, and quietly do the wrong thing. Read them before your second ability.">
+    <meta name="twitter:description" content="Six mistakes that compile, run, and quietly do the wrong thing, and where the code of a page goes in your mod.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -14632,6 +14632,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#where" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where the code of a page goes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#server-file" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -16124,6 +16135,8 @@
       
         
       
+        
+      
     
     
     
@@ -16187,6 +16200,34 @@
     
   
     Register an entity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entities/first-npc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first NPC
   
 
     
@@ -17833,6 +17874,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#where" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where the code of a page goes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#server-file" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -17942,7 +17994,7 @@
 <h2 id="damage">1. Write damage in real health<a class="headerlink" href="#damage" title="Permanent link">&para;</a></h2>
 <p>Mine Mine no Mi multiplies the damage of every ability by 0.4: a 10 deals 4. Write the health points you want, and pass them through <code>AkumaAbilityHelper.scaledDamage(...)</code>, in the blow and in the tooltip. <a href="damage/">Damage</a></p>
 <h2 id="frames">2. A body just hit takes nothing<a class="headerlink" href="#frames" title="Permanent link">&para;</a></h2>
-<p>For half a second after a blow, the game ignores any weaker one. A big technique can then deal zero, and still start its cooldown. For a single blow, use <code>hurtBurst</code>. For damage that comes back every tick, never: use <code>hurtTarget</code>. <a href="damage/#which-call-to-use">Which call to use</a></p>
+<p>For half a second after a blow, the game ignores any weaker one. A big technique can then deal zero, and still start its cooldown. For a single blow, use <code>hurtBurst</code>: <code>StompAbility</code> does it for you. For damage that comes back every tick, never: use <code>hurtTarget</code>. <a href="damage/#which-call-to-use">Which call to use</a></p>
 <h2 id="register">3. Register everything on time<a class="headerlink" href="#register" title="Permanent link">&para;</a></h2>
 <p>An ability, an item or a sound whose class is loaded too late crashes the game. One whose <code>register</code> line is missing never appears, and nothing says so. <a href="../getting-started/#3-attach-the-deferred-registers-to-the-event-bus">Your first technique</a></p>
 <h2 id="charges">4. A cut charge must give everything back<a class="headerlink" href="#charges" title="Permanent link">&para;</a></h2>
@@ -17951,6 +18003,120 @@
 <p>A speed set by the server alone is lost. Use <code>AkumaMotion</code>, or Mine Mine no Mi's <code>AbilityHelper.setDeltaMovement</code>: they tell the player's game too. For a dash, a dive or a rush, start from a class that already does it. <a href="../ability-base-classes/movement/">Dashes, stomps, flights</a></p>
 <h2 id="size">6. Think of the giants<a class="headerlink" href="#size" title="Permanent link">&para;</a></h2>
 <p>A player can be four times the size of a man. Most of what you write grows by itself, as long as you search and strike through AkumaLib or the base mod's components. <a href="../size/">Follow the user's size</a></p>
+<h2 id="where">Where the code of a page goes<a class="headerlink" href="#where" title="Permanent link">&para;</a></h2>
+<p>The line above a block of code says where to put it. Most often, it is a method for the game to call: you have to tell the game about it.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label><label for="__tabbed_1_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MyListeners.java</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="cm">/** Called from your mod's constructor: MyListeners.register(modEventBus). */</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">register</span><span class="p">(</span><span class="n">IEventBus</span><span class="w"> </span><span class="n">modEventBus</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="c1">// "your listeners, on the mod's bus": what happens while the game starts</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="n">modEventBus</span><span class="p">.</span><span class="na">addListener</span><span class="p">(</span><span class="n">EntityEvents</span><span class="p">::</span><span class="n">attributes</span><span class="p">);</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="c1">// "common setup": once, on both sides, when everything is registered</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="n">modEventBus</span><span class="p">.</span><span class="na">addListener</span><span class="p">((</span><span class="n">FMLCommonSetupEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">            </span><span class="n">event</span><span class="p">.</span><span class="na">enqueueWork</span><span class="p">(</span><span class="n">MyRaces</span><span class="p">::</span><span class="n">setup</span><span class="p">));</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">    </span><span class="c1">// "your listener, on the game's bus": what happens while people play</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="n">NeoForge</span><span class="p">.</span><span class="na">EVENT_BUS</span><span class="p">.</span><span class="na">addListener</span><span class="p">(</span><span class="n">CreatureEvents</span><span class="p">::</span><span class="n">captured</span><span class="p">);</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MyListeners.java</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="cm">/** Called from your mod's constructor: MyListeners.register(modEventBus). */</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">register</span><span class="p">(</span><span class="n">IEventBus</span><span class="w"> </span><span class="n">modEventBus</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="c1">// "your listeners, on the mod's bus": what happens while the game starts</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="n">modEventBus</span><span class="p">.</span><span class="na">addListener</span><span class="p">(</span><span class="n">EntityEvents</span><span class="p">::</span><span class="n">attributes</span><span class="p">);</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="c1">// "common setup": once, on both sides, when everything is registered</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="n">modEventBus</span><span class="p">.</span><span class="na">addListener</span><span class="p">((</span><span class="n">FMLCommonSetupEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">            </span><span class="n">event</span><span class="p">.</span><span class="na">enqueueWork</span><span class="p">(</span><span class="n">MyRaces</span><span class="p">::</span><span class="n">setup</span><span class="p">));</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">    </span><span class="c1">// "your listener, on the game's bus": what happens while people play</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">    </span><span class="n">MinecraftForge</span><span class="p">.</span><span class="na">EVENT_BUS</span><span class="p">.</span><span class="na">addListener</span><span class="p">(</span><span class="n">CreatureEvents</span><span class="p">::</span><span class="n">captured</span><span class="p">);</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">1.21.1</label><label for="__tabbed_2_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MyClientListeners.java</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="cm">/** "On the client": found by itself, and never loaded by a server. */</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nd">@EventBusSubscriber</span><span class="p">(</span><span class="n">modid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"mymod"</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">        </span><span class="n">bus</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">EventBusSubscriber</span><span class="p">.</span><span class="na">Bus</span><span class="p">.</span><span class="na">MOD</span><span class="p">,</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Dist</span><span class="p">.</span><span class="na">CLIENT</span><span class="p">)</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">MyClientListeners</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="nd">@SubscribeEvent</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">renderers</span><span class="p">(</span><span class="n">EntityRenderersEvent</span><span class="p">.</span><span class="na">RegisterRenderers</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">        </span><span class="n">EntityClient</span><span class="p">.</span><span class="na">renderers</span><span class="p">(</span><span class="n">event</span><span class="p">);</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">    </span><span class="nd">@SubscribeEvent</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">setup</span><span class="p">(</span><span class="n">FMLClientSetupEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">        </span><span class="n">event</span><span class="p">.</span><span class="na">enqueueWork</span><span class="p">(</span><span class="n">CreatorExamples</span><span class="p">::</span><span class="n">force</span><span class="p">);</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">MyClientListeners.java</span><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="cm">/** "On the client": found by itself, and never loaded by a server. */</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nd">@Mod.EventBusSubscriber</span><span class="p">(</span><span class="n">modid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"mymod"</span><span class="p">,</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">        </span><span class="n">bus</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Mod</span><span class="p">.</span><span class="na">EventBusSubscriber</span><span class="p">.</span><span class="na">Bus</span><span class="p">.</span><span class="na">MOD</span><span class="p">,</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Dist</span><span class="p">.</span><span class="na">CLIENT</span><span class="p">)</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">MyClientListeners</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="nd">@SubscribeEvent</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">renderers</span><span class="p">(</span><span class="n">EntityRenderersEvent</span><span class="p">.</span><span class="na">RegisterRenderers</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">        </span><span class="n">EntityClient</span><span class="p">.</span><span class="na">renderers</span><span class="p">(</span><span class="n">event</span><span class="p">);</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">    </span><span class="nd">@SubscribeEvent</span>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">setup</span><span class="p">(</span><span class="n">FMLClientSetupEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="w">        </span><span class="n">event</span><span class="p">.</span><span class="na">enqueueWork</span><span class="p">(</span><span class="n">CreatorExamples</span><span class="p">::</span><span class="n">force</span><span class="p">);</span>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<table>
+<thead>
+<tr>
+<th>Above the code</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>in your mod's constructor</td>
+<td>in <code>MyMod</code>, after the <code>register</code> lines</td>
+</tr>
+<tr>
+<td>your listeners, on the mod's bus</td>
+<td>a method, and its <code>modEventBus.addListener</code> line</td>
+</tr>
+<tr>
+<td>your listener, on the game's bus</td>
+<td>the same, on <code>EVENT_BUS</code></td>
+</tr>
+<tr>
+<td>common setup</td>
+<td>in the <code>enqueueWork</code> of <code>FMLCommonSetupEvent</code></td>
+</tr>
+<tr>
+<td>on the client, client setup</td>
+<td>in a class that only the client loads, as <code>MyClientListeners</code></td>
+</tr>
+<tr>
+<td>on the server</td>
+<td>anywhere, once you have checked <code>!level.isClientSide</code></td>
+</tr>
+<tr>
+<td>in your ability</td>
+<td>in the class of the ability, <a href="damage/#components">with its components</a></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition danger">
+<p class="admonition-title">Forget the line, and nothing happens</p>
+<p>A listener that is not attached is never called, and nothing says so.</p>
+</div>
 <h2 id="server-file">Where the server's settings are<a class="headerlink" href="#server-file" title="Permanent link">&para;</a></h2>
 <p>Some pages name a setting of <code>akumalib-server.toml</code>.</p>
 <table>

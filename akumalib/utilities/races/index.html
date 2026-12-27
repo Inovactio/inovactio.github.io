@@ -15987,6 +15987,8 @@
       
         
       
+        
+      
     
     
     
@@ -16050,6 +16052,34 @@
     
   
     Register an entity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/first-npc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first NPC
   
 
     
@@ -16497,6 +16527,17 @@
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#own-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Its techniques and its bonuses
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#counts-as" class="md-nav__link">
@@ -17790,6 +17831,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#own-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Its techniques and its bonuses
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#counts-as" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -17984,7 +18036,7 @@
 
 
 <h1 id="register-a-race">Register a race<a class="headerlink" href="#register-a-race" title="Permanent link">&para;</a></h1>
-<details class="akl-imports-many"><summary>Imports and versions (13 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaRaces;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.events.RaceSizes;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaBody;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaFishmen;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaMinks;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaHorns;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaDwarves;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaMerfolk;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaThirdEyes;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.client.race.WingsLayer;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaNpcRaces;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.client.race.NpcRaceRenderers;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.AkumaRolls;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+<details class="akl-imports-many"><summary>Imports and versions (23 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaRaces;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.events.RaceSizes;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaBody;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaFishmen;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaMinks;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaHorns;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaDwarves;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaMerfolk;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaThirdEyes;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.client.race.WingsLayer;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.races.AkumaNpcRaces;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.client.race.NpcRaceRenderers;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.AkumaRolls;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.ConditionalStatPassiveAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.client.RecolouredSkins;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.client.SkinSwaps;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul><p>Of Mine Mine no Mi, in the code of this page:</p><ul class="akl-imports"><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.WyRegistry;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.AbilityCategory;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.AbilityCore;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.AbilityType;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.entities.charactercreator.CharacterCreatorSelectionInfo;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.entities.charactercreator.Race;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.init.ModRaces;</code></li></ul></details>
 
 <p>The race itself is registered with Mine Mine no Mi. AkumaLib gives it what the base mod does not: a size, a body, a look, and a way to count as another race.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">1.21.1</label><label for="__tabbed_1_2">1.20.1</label></div>
@@ -18067,6 +18119,10 @@
 <td><a href="#size"><code>setSize</code></a></td>
 </tr>
 <tr>
+<td>a technique, a passive or a bonus of its own</td>
+<td><a href="#own-techniques">an ability with a condition</a></td>
+</tr>
+<tr>
 <td>long arms, a long neck, a broad chest</td>
 <td><a href="#body-shape"><code>AkumaBody</code></a></td>
 </tr>
@@ -18084,13 +18140,86 @@
 </tr>
 </tbody>
 </table>
+<h2 id="own-techniques">Its techniques and its bonuses<a class="headerlink" href="#own-techniques" title="Permanent link">&para;</a></h2>
+<p>Any ability becomes a race's own with one line, <code>setUnlockCheck</code>. Here a passive, faster legs for every Longleg:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:2"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><input id="__tabbed_3_2" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">1.21.1</label><label for="__tabbed_3_2">1.20.1</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">LongStridePassive.java</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">LongStridePassive</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">ConditionalStatPassiveAbility</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DeferredHolder</span><span class="o">&lt;</span><span class="n">AbilityCore</span><span class="o">&lt;?&gt;</span><span class="p">,</span><span class="w"> </span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">LongStridePassive</span><span class="o">&gt;&gt;</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">            </span><span class="n">INSTANCE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerAbility</span><span class="p">(</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">                    </span><span class="s">"long_stride"</span><span class="p">,</span><span class="w"> </span><span class="s">"Long Stride"</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">                    </span><span class="k">new</span><span class="w"> </span><span class="n">AbilityCore</span><span class="p">.</span><span class="na">Builder</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">,</span><span class="w"> </span><span class="n">AbilityCategory</span><span class="p">.</span><span class="na">RACIAL</span><span class="p">,</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">                            </span><span class="n">AbilityType</span><span class="p">.</span><span class="na">PASSIVE</span><span class="p">,</span><span class="w"> </span><span class="n">LongStridePassive</span><span class="p">::</span><span class="k">new</span><span class="p">)</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">                            </span><span class="c1">// who has it</span>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">                            </span><span class="p">.</span><span class="na">setUnlockCheck</span><span class="p">(</span><span class="n">user</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">                                    </span><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">is</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">MyRaces</span><span class="p">.</span><span class="na">LONGLEG</span><span class="p">.</span><span class="na">get</span><span class="p">()))</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">                            </span><span class="p">.</span><span class="na">build</span><span class="p">(</span><span class="s">"mymod"</span><span class="p">));</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>
+<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">ResourceLocation</span><span class="w"> </span><span class="n">SPEED</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="w">            </span><span class="n">ResourceLocation</span><span class="p">.</span><span class="na">fromNamespaceAndPath</span><span class="p">(</span><span class="s">"mymod"</span><span class="p">,</span><span class="w"> </span><span class="s">"long_stride"</span><span class="p">);</span>
+<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>
+<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">LongStridePassive</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">LongStridePassive</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">addStatBonus</span><span class="p">(</span><span class="n">StatBonus</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">Attributes</span><span class="p">.</span><span class="na">MOVEMENT_SPEED</span><span class="p">,</span><span class="w"> </span><span class="n">SPEED</span><span class="p">,</span><span class="w"> </span><span class="s">"Long Stride"</span><span class="p">,</span>
+<a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a><span class="w">                </span><span class="mf">0.15</span><span class="p">,</span><span class="w"> </span><span class="n">AttributeModifier</span><span class="p">.</span><span class="na">Operation</span><span class="p">.</span><span class="na">ADD_MULTIPLIED_BASE</span><span class="p">));</span>
+<a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a>
+<a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a><span class="w">    </span><span class="cm">/** 1: all the time. */</span>
+<a id="__codelineno-4-23" name="__codelineno-4-23" href="#__codelineno-4-23"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-4-24" name="__codelineno-4-24" href="#__codelineno-4-24"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">getCurrentTier</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">entity</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-25" name="__codelineno-4-25" href="#__codelineno-4-25"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<a id="__codelineno-4-26" name="__codelineno-4-26" href="#__codelineno-4-26"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-4-27" name="__codelineno-4-27" href="#__codelineno-4-27"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><span class="filename">LongStridePassive.java</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">LongStridePassive</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">ConditionalStatPassiveAbility</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">RegistryObject</span><span class="o">&lt;</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">LongStridePassive</span><span class="o">&gt;&gt;</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">            </span><span class="n">INSTANCE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">registerAbility</span><span class="p">(</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">                    </span><span class="s">"long_stride"</span><span class="p">,</span><span class="w"> </span><span class="s">"Long Stride"</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">                    </span><span class="k">new</span><span class="w"> </span><span class="n">AbilityCore</span><span class="p">.</span><span class="na">Builder</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">,</span><span class="w"> </span><span class="n">AbilityCategory</span><span class="p">.</span><span class="na">RACIAL</span><span class="p">,</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">                            </span><span class="n">AbilityType</span><span class="p">.</span><span class="na">PASSIVE</span><span class="p">,</span><span class="w"> </span><span class="n">LongStridePassive</span><span class="p">::</span><span class="k">new</span><span class="p">)</span>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">                            </span><span class="c1">// who has it</span>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="w">                            </span><span class="p">.</span><span class="na">setUnlockCheck</span><span class="p">(</span><span class="n">user</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="w">                                    </span><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">is</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">MyRaces</span><span class="p">.</span><span class="na">LONGLEG</span><span class="p">.</span><span class="na">get</span><span class="p">()))</span>
+<a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="w">                            </span><span class="p">.</span><span class="na">build</span><span class="p">(</span><span class="s">"mymod"</span><span class="p">));</span>
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a>
+<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">UUID</span><span class="w"> </span><span class="n">SPEED</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a><span class="w">            </span><span class="n">UUID</span><span class="p">.</span><span class="na">fromString</span><span class="p">(</span><span class="s">"2f0c5a3d-8d1b-4c55-9a7e-61b7c2f4e9a0"</span><span class="p">);</span>
+<a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a>
+<a id="__codelineno-5-16" name="__codelineno-5-16" href="#__codelineno-5-16"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">LongStridePassive</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">LongStridePassive</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-17" name="__codelineno-5-17" href="#__codelineno-5-17"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-5-18" name="__codelineno-5-18" href="#__codelineno-5-18"></a><span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="na">addStatBonus</span><span class="p">(</span><span class="n">StatBonus</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">Attributes</span><span class="p">.</span><span class="na">MOVEMENT_SPEED</span><span class="p">,</span><span class="w"> </span><span class="n">SPEED</span><span class="p">,</span><span class="w"> </span><span class="s">"Long Stride"</span><span class="p">,</span>
+<a id="__codelineno-5-19" name="__codelineno-5-19" href="#__codelineno-5-19"></a><span class="w">                </span><span class="mf">0.15</span><span class="p">,</span><span class="w"> </span><span class="n">AttributeModifier</span><span class="p">.</span><span class="na">Operation</span><span class="p">.</span><span class="na">MULTIPLY_BASE</span><span class="p">));</span>
+<a id="__codelineno-5-20" name="__codelineno-5-20" href="#__codelineno-5-20"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-5-21" name="__codelineno-5-21" href="#__codelineno-5-21"></a>
+<a id="__codelineno-5-22" name="__codelineno-5-22" href="#__codelineno-5-22"></a><span class="w">    </span><span class="cm">/** 1: all the time. */</span>
+<a id="__codelineno-5-23" name="__codelineno-5-23" href="#__codelineno-5-23"></a><span class="w">    </span><span class="nd">@Override</span>
+<a id="__codelineno-5-24" name="__codelineno-5-24" href="#__codelineno-5-24"></a><span class="w">    </span><span class="kd">protected</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">getCurrentTier</span><span class="p">(</span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">entity</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-25" name="__codelineno-5-25" href="#__codelineno-5-25"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<a id="__codelineno-5-26" name="__codelineno-5-26" href="#__codelineno-5-26"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-5-27" name="__codelineno-5-27" href="#__codelineno-5-27"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+</div>
+</div>
+<ul>
+<li>Add <code>load(LongStridePassive.INSTANCE)</code> in <code>MyContent</code>, and its name in the lang file: <code>ability.mymod.long_stride</code>.</li>
+<li>Mine Mine no Mi asks the question as the player enters the world and as the race changes, then gives the ability or takes it back.</li>
+<li>For a technique with a key, leave <code>AbilityType.PASSIVE</code> out.</li>
+<li><code>addTopAbilities</code>, above, only <strong>shows</strong> it on the page of the race.</li>
+<li>The bonus is any attribute: <code>Attributes.MAX_HEALTH</code>, <code>ModAttributes.PUNCH_DAMAGE</code>. More passives: <a href="../../ability-base-classes/passives/">Passives</a>.</li>
+</ul>
 <h2 id="counts-as">Counts as another race<a class="headerlink" href="#counts-as" title="Permanent link">&para;</a></h2>
 <p>Without <code>countAs</code>, Mine Mine no Mi knows its own races only: your race pays the full price for every technique, and passes none of its checks.</p>
 <div class="akl-both">
-<div class="highlight"><span class="filename">on both sides</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kt">boolean</span><span class="w"> </span><span class="n">longleg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">is</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="n">MyRaces</span><span class="p">.</span><span class="na">LONGLEG</span><span class="p">.</span><span class="na">get</span><span class="p">());</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="c1">// a human, or a race that you declared with `countAs`</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="kt">boolean</span><span class="w"> </span><span class="n">human</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">is</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="n">ModRaces</span><span class="p">.</span><span class="na">HUMAN</span><span class="p">.</span><span class="na">get</span><span class="p">())</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">        </span><span class="o">||</span><span class="w"> </span><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">countsAs</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="n">ModRaces</span><span class="p">.</span><span class="na">HUMAN</span><span class="p">.</span><span class="na">get</span><span class="p">());</span>
+<div class="highlight"><span class="filename">on both sides</span><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kt">boolean</span><span class="w"> </span><span class="n">longleg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">is</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="n">MyRaces</span><span class="p">.</span><span class="na">LONGLEG</span><span class="p">.</span><span class="na">get</span><span class="p">());</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="c1">// a human, or a race that you declared with `countAs`</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="kt">boolean</span><span class="w"> </span><span class="n">human</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">is</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="n">ModRaces</span><span class="p">.</span><span class="na">HUMAN</span><span class="p">.</span><span class="na">get</span><span class="p">())</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">        </span><span class="o">||</span><span class="w"> </span><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">countsAs</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="n">ModRaces</span><span class="p">.</span><span class="na">HUMAN</span><span class="p">.</span><span class="na">get</span><span class="p">());</span>
 </code></pre></div>
 </div>
 <p><code>is</code> reads the race, <code>isSub</code> the sub-race. <code>countsAs</code> is true only for a race declared with <code>countAs</code>: ask both.</p>
@@ -18098,8 +18227,8 @@
 <h2 id="size">Size<a class="headerlink" href="#size" title="Permanent link">&para;</a></h2>
 <p>1 is a man, 1.8 blocks. Around it, the player chooses with a slider: a quarter less to a quarter more.</p>
 <div class="akl-both">
-<div class="highlight"><span class="filename">common setup</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c1">// 4 times a man; the player may add 0, 10 or 20 %</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">setSize</span><span class="p">(</span><span class="n">GIANT</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0D</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0D</span><span class="p">,</span><span class="w"> </span><span class="mf">0.2D</span><span class="p">,</span><span class="w"> </span><span class="mf">0.1D</span><span class="p">);</span>
+<div class="highlight"><span class="filename">common setup</span><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="c1">// 4 times a man; the player may add 0, 10 or 20 %</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">setSize</span><span class="p">(</span><span class="n">GIANT</span><span class="p">,</span><span class="w"> </span><span class="mf">4.0D</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0D</span><span class="p">,</span><span class="w"> </span><span class="mf">0.2D</span><span class="p">,</span><span class="w"> </span><span class="mf">0.1D</span><span class="p">);</span>
 </code></pre></div>
 </div>
 <p>The rest follows: box, eyes, reach, health, damage. See <a href="../../size/">Follow the user's size</a>.</p>
@@ -18130,11 +18259,11 @@
 </table>
 <p><em>The Longleg, the Longarm, the Snakeneck and the Buccaneer of <a href="../../../mods/race-race-no-mi/">Race Race no Mi</a>.</em></p>
 <div class="akl-both">
-<div class="highlight"><span class="filename">common setup</span><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="w"> </span><span class="n">longArms</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="p">.</span><span class="na">MAN</span><span class="p">.</span><span class="na">arms</span><span class="p">(</span><span class="mf">20.0F</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span><span class="w">    </span><span class="c1">// two elbows</span>
-<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="w"> </span><span class="n">longNeck</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="p">.</span><span class="na">MAN</span><span class="p">.</span><span class="na">neck</span><span class="p">(</span><span class="mf">6.0F</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">);</span><span class="w">     </span><span class="c1">// it bends in 3 places</span>
-<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="w"> </span><span class="n">broad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="p">.</span><span class="na">MAN</span><span class="p">.</span><span class="na">chest</span><span class="p">(</span><span class="mf">3.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.5F</span><span class="p">)</span><span class="w">     </span><span class="c1">// shoulders</span>
-<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">        </span><span class="p">.</span><span class="na">waist</span><span class="p">(</span><span class="mf">1.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0F</span><span class="p">);</span><span class="w">                                       </span><span class="c1">// over a narrower waist</span>
-<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">broad</span><span class="p">);</span>
+<div class="highlight"><span class="filename">common setup</span><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="w"> </span><span class="n">longArms</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="p">.</span><span class="na">MAN</span><span class="p">.</span><span class="na">arms</span><span class="p">(</span><span class="mf">20.0F</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span><span class="w">    </span><span class="c1">// two elbows</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="w"> </span><span class="n">longNeck</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="p">.</span><span class="na">MAN</span><span class="p">.</span><span class="na">neck</span><span class="p">(</span><span class="mf">6.0F</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">);</span><span class="w">     </span><span class="c1">// it bends in 3 places</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="w"> </span><span class="n">broad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Shape</span><span class="p">.</span><span class="na">MAN</span><span class="p">.</span><span class="na">chest</span><span class="p">(</span><span class="mf">3.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.5F</span><span class="p">)</span><span class="w">     </span><span class="c1">// shoulders</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">        </span><span class="p">.</span><span class="na">waist</span><span class="p">(</span><span class="mf">1.0F</span><span class="p">,</span><span class="w"> </span><span class="mf">1.0F</span><span class="p">);</span><span class="w">                                       </span><span class="c1">// over a narrower waist</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">broad</span><span class="p">);</span>
 </code></pre></div>
 </div>
 <table>
@@ -18178,13 +18307,13 @@
 <p><code>AkumaBody.declare</code> also takes the type of an NPC.</p>
 <h3 id="keeps-body">Under a Zoan's hybrid<a class="headerlink" href="#keeps-body" title="Permanent link">&para;</a></h3>
 <p>A hybrid is drawn on a man's body, unless it says that it keeps the player's:</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="3:1"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">1.21.1</label></div>
+<div class="tabbed-set tabbed-alternate" data-tabs="4:1"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio" /><div class="tabbed-labels"><label for="__tabbed_4_1">1.21.1</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="highlight"><span class="filename">1.21.1 only, on both sides</span><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="c1">// a hybrid that is the player, with wings on: he keeps the body of his race</span>
-<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">keptUnder</span><span class="p">(</span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">HYBRID</span><span class="p">);</span>
-<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="c1">// its wings take the place of the wings of a race</span>
-<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">covers</span><span class="p">(</span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">HYBRID</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Cover</span><span class="p">.</span><span class="na">BACK</span><span class="p">);</span>
+<div class="highlight"><span class="filename">1.21.1 only, on both sides</span><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="c1">// a hybrid that is the player, with wings on: he keeps the body of his race</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">keptUnder</span><span class="p">(</span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">HYBRID</span><span class="p">);</span>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="c1">// its wings take the place of the wings of a race</span>
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="n">AkumaBody</span><span class="p">.</span><span class="na">covers</span><span class="p">(</span><span class="n">MyMorphs</span><span class="p">.</span><span class="na">HYBRID</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaBody</span><span class="p">.</span><span class="na">Cover</span><span class="p">.</span><span class="na">BACK</span><span class="p">);</span>
 </code></pre></div>
 </div>
 </div>
@@ -18194,19 +18323,19 @@
 <h2 id="looks">Looks<a class="headerlink" href="#looks" title="Permanent link">&para;</a></h2>
 <p>One line for each, on both sides. <code>AkumaMinks</code> and <code>AkumaFishmen</code> take the id of a <strong>sub-race</strong>. The others take a race or a sub-race.</p>
 <div class="akl-both">
-<div class="highlight"><span class="filename">common setup</span><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="c1">// ears, muzzle and tail: for a sub-race</span>
-<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="n">AkumaMinks</span><span class="p">.</span><span class="na">declareSubRace</span><span class="p">(</span><span class="n">subRace</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaMinks</span><span class="p">.</span><span class="na">Look</span><span class="p">.</span><span class="na">CAT</span><span class="p">);</span>
-<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="c1">// fins, gills, jaws: for a sub-race. The second line, once, for the players</span>
-<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="n">AkumaFishmen</span><span class="p">.</span><span class="na">declareSubRace</span><span class="p">(</span><span class="n">subRace</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaFishmen</span><span class="p">.</span><span class="na">Look</span><span class="p">.</span><span class="na">HAMMERHEAD</span><span class="p">);</span>
-<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="n">AkumaFishmen</span><span class="p">.</span><span class="na">players</span><span class="p">();</span>
-<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="c1">// one of all the horns, drawn for each player</span>
-<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="n">AkumaHorns</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaHorns</span><span class="p">.</span><span class="na">Shape</span><span class="p">.</span><span class="na">values</span><span class="p">());</span>
-<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="c1">// a bushy tail and a pointed nose</span>
-<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="n">AkumaDwarves</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">id</span><span class="p">);</span>
-<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="c1">// a fish tail in the water, legs on land</span>
-<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="n">AkumaMerfolk</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="mh">0xF08A8A</span><span class="p">);</span>
-<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a><span class="c1">// an eye on the forehead</span>
-<a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a><span class="n">AkumaThirdEyes</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">id</span><span class="p">);</span>
+<div class="highlight"><span class="filename">common setup</span><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="c1">// ears, muzzle and tail: for a sub-race</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="n">AkumaMinks</span><span class="p">.</span><span class="na">declareSubRace</span><span class="p">(</span><span class="n">subRace</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaMinks</span><span class="p">.</span><span class="na">Look</span><span class="p">.</span><span class="na">CAT</span><span class="p">);</span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="c1">// fins, gills, jaws: for a sub-race. The second line, once, for the players</span>
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="n">AkumaFishmen</span><span class="p">.</span><span class="na">declareSubRace</span><span class="p">(</span><span class="n">subRace</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaFishmen</span><span class="p">.</span><span class="na">Look</span><span class="p">.</span><span class="na">HAMMERHEAD</span><span class="p">);</span>
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="n">AkumaFishmen</span><span class="p">.</span><span class="na">players</span><span class="p">();</span>
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="c1">// one of all the horns, drawn for each player</span>
+<a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="n">AkumaHorns</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaHorns</span><span class="p">.</span><span class="na">Shape</span><span class="p">.</span><span class="na">values</span><span class="p">());</span>
+<a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="c1">// a bushy tail and a pointed nose</span>
+<a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="n">AkumaDwarves</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">id</span><span class="p">);</span>
+<a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a><span class="c1">// a fish tail in the water, legs on land</span>
+<a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a><span class="n">AkumaMerfolk</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="mh">0xF08A8A</span><span class="p">);</span>
+<a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="c1">// an eye on the forehead</span>
+<a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a><span class="n">AkumaThirdEyes</span><span class="p">.</span><span class="na">declare</span><span class="p">(</span><span class="n">id</span><span class="p">);</span>
 </code></pre></div>
 </div>
 <table data-cards style="--h2:&quot;Hammerhead&quot;;--h3:&quot;Oni&quot;;--h4:&quot;Lunarian&quot;;">
@@ -18266,33 +18395,33 @@
 </ul>
 <h3 id="looks-rolled-from-the-uuid-akumarolls">A look of your own that differs from one player to another<a class="headerlink" href="#looks-rolled-from-the-uuid-akumarolls" title="Permanent link">&para;</a></h3>
 <div class="akl-both">
-<div class="highlight"><span class="filename">AkumaRolls</span><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="c1">// 0, 1 or 2: always the same for this body in this world, on both sides</span>
-<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="kt">int</span><span class="w"> </span><span class="n">kind</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaRolls</span><span class="p">.</span><span class="na">pick</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod_horn_kind"</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">);</span>
-<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="kt">boolean</span><span class="w"> </span><span class="n">scarred</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaRolls</span><span class="p">.</span><span class="na">chance</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod_scar"</span><span class="p">,</span><span class="w"> </span><span class="mf">0.25D</span><span class="p">);</span>
+<div class="highlight"><span class="filename">AkumaRolls</span><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1">// 0, 1 or 2: always the same for this body in this world, on both sides</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="kt">int</span><span class="w"> </span><span class="n">kind</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaRolls</span><span class="p">.</span><span class="na">pick</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod_horn_kind"</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">);</span>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="kt">boolean</span><span class="w"> </span><span class="n">scarred</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AkumaRolls</span><span class="p">.</span><span class="na">chance</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod_scar"</span><span class="p">,</span><span class="w"> </span><span class="mf">0.25D</span><span class="p">);</span>
 </code></pre></div>
 </div>
 <p>Nothing to save and nothing to send. Use another word for each thing you draw.</p>
 <h2 id="a-peoples-skin-and-hair">Colour of the skin<a class="headerlink" href="#a-peoples-skin-and-hair" title="Permanent link">&para;</a></h2>
 <div class="akl-both">
-<div class="highlight"><span class="filename">on the client</span><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="c1">// client setup: a green skin. The hair and the clothes stay as they are</span>
-<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="n">SkinSwaps</span><span class="p">.</span><span class="na">registerLiving</span><span class="p">(</span><span class="n">SkinSwaps</span><span class="p">.</span><span class="na">RACE</span><span class="p">,</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="o">-&gt;</span>
-<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">        </span><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">is</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="n">MyRaces</span><span class="p">.</span><span class="na">LONGLEG</span><span class="p">.</span><span class="na">get</span><span class="p">())</span>
-<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">        </span><span class="o">?</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">tinted</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod/longleg"</span><span class="p">,</span>
-<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="w">                </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">SkinTint</span><span class="p">.</span><span class="na">skin</span><span class="p">(</span><span class="mh">0x8CBAA2</span><span class="p">))</span>
-<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="w">        </span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">);</span>
+<div class="highlight"><span class="filename">on the client</span><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="c1">// client setup: a green skin. The hair and the clothes stay as they are</span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="n">SkinSwaps</span><span class="p">.</span><span class="na">registerLiving</span><span class="p">(</span><span class="n">SkinSwaps</span><span class="p">.</span><span class="na">RACE</span><span class="p">,</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="o">-&gt;</span>
+<a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">        </span><span class="n">AkumaRaces</span><span class="p">.</span><span class="na">is</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="n">MyRaces</span><span class="p">.</span><span class="na">LONGLEG</span><span class="p">.</span><span class="na">get</span><span class="p">())</span>
+<a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="w">        </span><span class="o">?</span><span class="w"> </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">tinted</span><span class="p">(</span><span class="n">body</span><span class="p">,</span><span class="w"> </span><span class="s">"mymod/longleg"</span><span class="p">,</span>
+<a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="w">                </span><span class="n">RecolouredSkins</span><span class="p">.</span><span class="na">SkinTint</span><span class="p">.</span><span class="na">skin</span><span class="p">(</span><span class="mh">0x8CBAA2</span><span class="p">))</span>
+<a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="w">        </span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">);</span>
 </code></pre></div>
 </div>
 <p><code>SkinTint.skinAndHair(skin, hair)</code> colours the hair too. <code>SkinTint.spotted(skin, mask, spots)</code> adds spots, through a mask laid out as a skin.</p>
 <h2 id="npcs-of-a-race">NPCs of a race<a class="headerlink" href="#npcs-of-a-race" title="Permanent link">&para;</a></h2>
 <p>The mod that has the race registers it. Any mod that places NPCs may then draw it, without depending on yours:</p>
 <div class="akl-both">
-<div class="highlight"><span class="filename">both mods</span><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1">// the race mod, in the common setup: an NPC may be one</span>
-<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="n">AkumaNpcRaces</span><span class="p">.</span><span class="na">register</span><span class="p">(</span><span class="n">ID</span><span class="p">);</span>
-<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>
-<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="c1">// the mod that places the NPC: 3 times out of 10</span>
-<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="n">ResourceLocation</span><span class="w"> </span><span class="n">race</span><span class="w"> </span><span class="o">=</span>
-<a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="w">        </span><span class="n">AkumaNpcRaces</span><span class="p">.</span><span class="na">draw</span><span class="p">(</span><span class="n">Map</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">AkumaNpcRaces</span><span class="p">.</span><span class="na">HUMAN</span><span class="p">,</span><span class="w"> </span><span class="mi">70</span><span class="p">,</span><span class="w"> </span><span class="n">ID</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">),</span><span class="w"> </span><span class="n">random</span><span class="p">);</span>
-<a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="n">AkumaNpcRaces</span><span class="p">.</span><span class="na">apply</span><span class="p">(</span><span class="n">npc</span><span class="p">,</span><span class="w"> </span><span class="n">race</span><span class="p">);</span>
+<div class="highlight"><span class="filename">both mods</span><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="c1">// the race mod, in the common setup: an NPC may be one</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="n">AkumaNpcRaces</span><span class="p">.</span><span class="na">register</span><span class="p">(</span><span class="n">ID</span><span class="p">);</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="c1">// the mod that places the NPC: 3 times out of 10</span>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="n">ResourceLocation</span><span class="w"> </span><span class="n">race</span><span class="w"> </span><span class="o">=</span>
+<a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="w">        </span><span class="n">AkumaNpcRaces</span><span class="p">.</span><span class="na">draw</span><span class="p">(</span><span class="n">Map</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">AkumaNpcRaces</span><span class="p">.</span><span class="na">HUMAN</span><span class="p">,</span><span class="w"> </span><span class="mi">70</span><span class="p">,</span><span class="w"> </span><span class="n">ID</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">),</span><span class="w"> </span><span class="n">random</span><span class="p">);</span>
+<a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="n">AkumaNpcRaces</span><span class="p">.</span><span class="na">apply</span><span class="p">(</span><span class="n">npc</span><span class="p">,</span><span class="w"> </span><span class="n">race</span><span class="p">);</span>
 </code></pre></div>
 </div>
 <p>When the race is not installed, or a <a href="../races-by-datapack/">data pack</a> removes it, its share goes to the humans. <code>apply</code> gives the NPC the race and its size. <code>AkumaNpcRaces.size(race)</code> tells how tall it will be: check that there is room.</p>

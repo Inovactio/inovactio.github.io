@@ -15987,6 +15987,8 @@
       
         
       
+        
+      
     
     
     
@@ -16050,6 +16052,34 @@
     
   
     Register an entity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/first-npc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first NPC
   
 
     
@@ -17850,7 +17880,7 @@
 
 
 <h1 id="character-creator">Character creator<a class="headerlink" href="#character-creator" title="Permanent link">&para;</a></h1>
-<ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.creator.AkumaCreator;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul>
+<details class="akl-imports-many"><summary>Imports and versions (2 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.creator.AkumaCreator;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.creator.CreatorTab;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
 
 <p>AkumaLib replaces Mine Mine no Mi's screen with a book: a tab for the faction, the race, the fighting style and the profession.</p>
 <p><img width="720" height="424" alt="The book, open on the Longleg: its preview, its size, its techniques" src="../../../mods/race-race-no-mi/ingame/book-longleg.webp" /></p>
@@ -17859,9 +17889,9 @@
 <h2 id="describing-an-entry">Say more about an entry<a class="headerlink" href="#describing-an-entry" title="Permanent link">&para;</a></h2>
 <div class="akl-both">
 <div class="highlight"><span class="filename">common setup</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// once, in the common setup, on both sides</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">AkumaCreator</span><span class="p">.</span><span class="na">describe</span><span class="p">(</span><span class="n">CreatorTab</span><span class="p">.</span><span class="na">RACE</span><span class="p">,</span><span class="w"> </span><span class="n">MyRaces</span><span class="p">.</span><span class="na">GIANT</span><span class="p">)</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">        </span><span class="p">.</span><span class="na">description</span><span class="p">(</span><span class="n">Component</span><span class="p">.</span><span class="na">translatable</span><span class="p">(</span><span class="s">"race.mymod.giant.description"</span><span class="p">))</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="p">.</span><span class="na">stat</span><span class="p">(</span><span class="n">Component</span><span class="p">.</span><span class="na">literal</span><span class="p">(</span><span class="s">"Height: 7.2 blocks"</span><span class="p">))</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">AkumaCreator</span><span class="p">.</span><span class="na">describe</span><span class="p">(</span><span class="n">CreatorTab</span><span class="p">.</span><span class="na">RACE</span><span class="p">,</span><span class="w"> </span><span class="n">MyRaces</span><span class="p">.</span><span class="na">LONGLEG</span><span class="p">.</span><span class="na">getId</span><span class="p">())</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">        </span><span class="p">.</span><span class="na">description</span><span class="p">(</span><span class="n">Component</span><span class="p">.</span><span class="na">translatable</span><span class="p">(</span><span class="s">"race.mymod.longleg.description"</span><span class="p">))</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="p">.</span><span class="na">stat</span><span class="p">(</span><span class="n">Component</span><span class="p">.</span><span class="na">literal</span><span class="p">(</span><span class="s">"Height: 2.7 blocks"</span><span class="p">))</span>
 <a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">        </span><span class="p">.</span><span class="na">technique</span><span class="p">(</span><span class="n">MyAbilities</span><span class="p">.</span><span class="na">CLAW_STRIKE</span><span class="p">)</span>
 <a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">        </span><span class="p">.</span><span class="na">lockedUnless</span><span class="p">(</span><span class="n">player</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="na">experienceLevel</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">30</span><span class="p">,</span>
 <a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">                </span><span class="n">Component</span><span class="p">.</span><span class="na">literal</span><span class="p">(</span><span class="s">"Needs 30 levels of experience"</span><span class="p">));</span>
@@ -17881,7 +17911,7 @@
 </tr>
 <tr>
 <td><code>description(text)</code></td>
-<td>the text <code>race.mymod.giant.description</code>, if it exists</td>
+<td>the text <code>race.mymod.longleg.description</code>, if it exists</td>
 </tr>
 <tr>
 <td><code>stat(text)</code></td>

@@ -16113,6 +16113,8 @@
       
         
       
+        
+      
     
     
     
@@ -16176,6 +16178,34 @@
     
   
     Register an entity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/first-npc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first NPC
   
 
     
@@ -17916,7 +17946,7 @@
 
 
 <h1 id="zones">Zones<a class="headerlink" href="#zones" title="Permanent link">&para;</a></h1>
-<details class="akl-imports-many"><summary>Imports and versions (2 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.ZoneAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.ZoneSoundSet;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul></details>
+<details class="akl-imports-many"><summary>Imports and versions (3 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.ZoneAbility;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.abilities.ZoneSoundSet;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul><p>Of Mine Mine no Mi, in the code of this page:</p><ul class="akl-imports"><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.AbilityCore;</code></li></ul></details>
 
 <p>A sphere that grows around the user while they charge, then stays and acts on everybody inside: slow them, heal them, push them out.</p>
 <p><img alt="The zone grows during the charge, holds, then closes" class="akl-picture" src="../../../assets/akumalib/zone-life.svg" /></p>
@@ -17982,7 +18012,7 @@
 </div>
 </div>
 </div>
-<p>Register it like any ability: <a href="../../getting-started/#4-the-ability">Your first technique</a>.</p>
+<p>Register it like any ability: <a href="../../getting-started/#4-the-ability">Your first technique</a>. <code>applyOrRefresh</code> takes the effect, its length in ticks, its level less one, then <code>ambient</code> and <code>showParticles</code>, as <code>MobEffectInstance</code> does.</p>
 <h2 id="lifecycle">What the player does<a class="headerlink" href="#lifecycle" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -18031,7 +18061,7 @@
 <tr>
 <td><code>minChargeTime</code></td>
 <td><code>60</code></td>
-<td>how long before a second press opens the zone early</td>
+<td>how long before a second press opens the zone early. With a shorter <code>chargeTime</code>, a second press does nothing</td>
 </tr>
 <tr>
 <td><code>zoneTime</code></td>

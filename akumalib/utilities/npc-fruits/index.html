@@ -15989,6 +15989,8 @@
       
         
       
+        
+      
     
     
     
@@ -16052,6 +16054,34 @@
     
   
     Register an entity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/first-npc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first NPC
   
 
     
@@ -18056,13 +18086,14 @@
 </tbody>
 </table>
 <ul>
-<li>Each one does what the goal of the same name does in Mine Mine no Mi, and ends when the ability does. <code>limit(ticks)</code> sets the longest it may hold: 600 if you say nothing. <code>Shot</code> and <code>AntiProjectile</code> have none. Call it before <code>setActivationDistance</code>.</li>
+<li>How far from its target: <code>setActivationDistance</code> for <code>CloseMelee</code>, <code>setMinDistance</code> and <code>setMaxDistance</code> for <code>Shot</code>, <code>Area</code>, <code>ActiveGuard</code> and <code>Morph</code>. The others have their own distances: a dash from 15 blocks, a leap from 4 to 15.</li>
+<li>Each one does what the goal of the same name does in Mine Mine no Mi, and ends when the ability does. <code>limit(ticks)</code> sets the longest it may hold: 600 if you say nothing. <code>Shot</code> and <code>AntiProjectile</code> have none. Call it before the distances.</li>
 <li><code>NpcAbilityGoals.offGlobalCooldown(goal)</code>: for an ability that never gets its turn.</li>
 </ul>
-<p>In the ability itself, an NPC does not look where it aims as a player does:</p>
+<p>In the ability itself, an NPC does not look where it aims as a player does. For an ability that both may use, take <code>NpcAbilityGoals.inSight</code> in place of <a href="../targeting/#firstinsight"><code>AkumaAim.inSight</code></a>: for a player it is the same.</p>
 <div class="akl-both">
-<div class="highlight"><span class="filename">in the ability</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// a player: the first body he looks at. An NPC: its target, if it sees it. `null`: nobody</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">NpcAbilityGoals</span><span class="p">.</span><span class="na">target</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="mf">6.0F</span><span class="p">,</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">body</span><span class="p">.</span><span class="na">isAlive</span><span class="p">());</span>
+<div class="highlight"><span class="filename">in the ability</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// a player: the enemy they look at. An NPC: its target, if it sees it. `null`: nobody</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">LivingEntity</span><span class="w"> </span><span class="n">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">NpcAbilityGoals</span><span class="p">.</span><span class="na">inSight</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="mf">6.0F</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">);</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">Vec3</span><span class="w"> </span><span class="n">point</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">NpcAbilityGoals</span><span class="p">.</span><span class="na">aimPoint</span><span class="p">(</span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="mf">32.0D</span><span class="p">);</span>
 </code></pre></div>
 </div>
@@ -18076,7 +18107,7 @@
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">NpcStyles</span><span class="p">.</span><span class="na">takeFruit</span><span class="p">(</span><span class="n">mob</span><span class="p">);</span>
 </code></pre></div>
 </div>
-<p>The fruit and its goals are kept after a restart.</p>
+<p>The fruit and its goals are kept after a restart: give it once, in <code>finalizeSpawn</code>, as <a href="../../entities/first-npc/">Your first NPC</a> does.</p>
 <div class="admonition note">
 <p class="admonition-title">Try it on yourself, in survival</p>
 <p>Against a zombie or another monster, an NPC uses no ability.</p>

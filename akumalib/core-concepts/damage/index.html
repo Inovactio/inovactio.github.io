@@ -14740,6 +14740,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#components" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The component that strikes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-x04-factor" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -16136,6 +16147,8 @@
       
         
       
+        
+      
     
     
     
@@ -16199,6 +16212,34 @@
     
   
     Register an entity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entities/first-npc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first NPC
   
 
     
@@ -17790,6 +17831,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#components" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The component that strikes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-x04-factor" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -17962,7 +18014,7 @@
 
 
 <h1 id="damage">Damage<a class="headerlink" href="#damage" title="Permanent link">&para;</a></h1>
-<details class="akl-imports-many"><summary>Imports and versions (3 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaAbilityHelper;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.HealthLost;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.events.combat.LivingAttackEvent;</code> <span class="akl-v akl-new">1.21.1 only, since 7.1.0</span></li></ul></details>
+<details class="akl-imports-many"><summary>Imports and versions (8 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaAbilityHelper;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.HealthLost;</code> <span class="akl-v akl-new">1.21.1 only, since 7.4.0</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.events.combat.LivingAttackEvent;</code> <span class="akl-v akl-new">1.21.1 only, since 7.1.0</span></li></ul><p>Of Mine Mine no Mi, in the code of this page:</p><ul class="akl-imports"><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.AbilityCore;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.AbilityDescriptionLine;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.components.DealDamageComponent;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.init.ModDamageSources;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.init.ModEffects;</code></li></ul></details>
 
 <p>Two things change the damage you write, and neither says so: Mine Mine no Mi's factor of 0.4, and the half second when a body just hit takes nothing.</p>
 <h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
@@ -18000,11 +18052,27 @@
 <li><code>scaledDamage</code> turns real health points into the number Mine Mine no Mi expects.</li>
 <li><code>hurtBurst</code> lands the blow even on a body that was just hit, and says whether it landed.</li>
 </ul>
+<h2 id="components">The component that strikes<a class="headerlink" href="#components" title="Permanent link">&para;</a></h2>
+<p><code>dealDamageComponent</code> is a field of <strong>your</strong> class. Declare it, and give it to the ability in its constructor:</p>
+<div class="akl-both">
+<div class="highlight"><span class="filename">in the same ability</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">private</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">DealDamageComponent</span><span class="w"> </span><span class="n">dealDamageComponent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">DealDamageComponent</span><span class="p">(</span><span class="k">this</span><span class="p">);</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="kd">public</span><span class="w"> </span><span class="nf">DamageExamples</span><span class="p">(</span><span class="n">AbilityCore</span><span class="o">&lt;</span><span class="n">DamageExamples</span><span class="o">&gt;</span><span class="w"> </span><span class="n">core</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="kd">super</span><span class="p">(</span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="k">this</span><span class="p">.</span><span class="na">addComponents</span><span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="na">dealDamageComponent</span><span class="p">);</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="p">}</span>
+</code></pre></div>
+</div>
+<p>It is the same for every component you see on these pages: <code>chargeComponent</code>, <code>rangeComponent</code>, <code>animationComponent</code>. Only <code>cooldownComponent</code> is there already.</p>
+<div class="admonition danger">
+<p class="admonition-title">Forget <code>addComponents</code>, and the blow never lands</p>
+<p>Nothing says so.</p>
+</div>
 <h2 id="the-x04-factor">The 0.4 factor<a class="headerlink" href="#the-x04-factor" title="Permanent link">&para;</a></h2>
 <p>Mine Mine no Mi multiplies the damage of <strong>every ability</strong> by 0.4, before armour: a 10 deals 4. So keep your figures in real health, and call <code>scaledDamage</code> where you use them, in the tooltip too:</p>
 <div class="akl-both">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">builder</span><span class="p">.</span><span class="na">addAdvancedDescriptionLine</span><span class="p">(</span><span class="n">AbilityDescriptionLine</span><span class="p">.</span><span class="na">NEW_LINE</span><span class="p">,</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">        </span><span class="n">DealDamageComponent</span><span class="p">.</span><span class="na">getTooltip</span><span class="p">(</span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">DAMAGE</span><span class="p">)));</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">builder</span><span class="p">.</span><span class="na">addAdvancedDescriptionLine</span><span class="p">(</span><span class="n">AbilityDescriptionLine</span><span class="p">.</span><span class="na">NEW_LINE</span><span class="p">,</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">        </span><span class="n">DealDamageComponent</span><span class="p">.</span><span class="na">getTooltip</span><span class="p">(</span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">DAMAGE</span><span class="p">)));</span>
 </code></pre></div>
 </div>
 <p>For a projectile, give <code>setDamage</code> the scaled number, and show it with <code>AkumaAbilityHelper.getProjectileTooltipsScaled()</code>.</p>
@@ -18085,26 +18153,26 @@
 <div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">1.21.1</label><label for="__tabbed_2_2">1.20.1</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">DamageSource</span><span class="w"> </span><span class="n">source</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ModDamageSources</span><span class="p">.</span><span class="na">getInstance</span><span class="p">(</span><span class="n">target</span><span class="p">.</span><span class="na">level</span><span class="p">()).</span><span class="na">ability</span><span class="p">(</span><span class="n">shot</span><span class="p">,</span><span class="w"> </span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">);</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">hurtBurst</span><span class="p">(</span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">DAMAGE</span><span class="p">));</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">DamageSource</span><span class="w"> </span><span class="n">source</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ModDamageSources</span><span class="p">.</span><span class="na">getInstance</span><span class="p">(</span><span class="n">target</span><span class="p">.</span><span class="na">level</span><span class="p">()).</span><span class="na">ability</span><span class="p">(</span><span class="n">shot</span><span class="p">,</span><span class="w"> </span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">hurtBurst</span><span class="p">(</span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">DAMAGE</span><span class="p">));</span>
 </code></pre></div>
 </div>
 <div class="tabbed-block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">DamageSource</span><span class="w"> </span><span class="n">source</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ModDamageSources</span><span class="p">.</span><span class="na">getInstance</span><span class="p">().</span><span class="na">ability</span><span class="p">(</span><span class="n">shot</span><span class="p">,</span><span class="w"> </span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">);</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">hurtBurst</span><span class="p">(</span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">DAMAGE</span><span class="p">));</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">DamageSource</span><span class="w"> </span><span class="n">source</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ModDamageSources</span><span class="p">.</span><span class="na">getInstance</span><span class="p">().</span><span class="na">ability</span><span class="p">(</span><span class="n">shot</span><span class="p">,</span><span class="w"> </span><span class="n">owner</span><span class="p">,</span><span class="w"> </span><span class="n">core</span><span class="p">);</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">hurtBurst</span><span class="p">(</span><span class="n">target</span><span class="p">,</span><span class="w"> </span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">scaledDamage</span><span class="p">(</span><span class="n">DAMAGE</span><span class="p">));</span>
 </code></pre></div>
 </div>
 </div>
 </div>
 <p>For a blow dealt by something else just after, a creature's own bite for example, <code>openFrames</code> only opens the way:</p>
 <div class="akl-both">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nd">@Override</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="kd">public</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">doHurtTarget</span><span class="p">(</span><span class="n">Entity</span><span class="w"> </span><span class="n">target</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="o">!</span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">openFrames</span><span class="p">(</span><span class="n">body</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span><span class="w">    </span><span class="c1">// made invulnerable by an ability</span>
-<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="kd">super</span><span class="p">.</span><span class="na">doHurtTarget</span><span class="p">(</span><span class="n">target</span><span class="p">);</span>
-<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nd">@Override</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="kd">public</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">doHurtTarget</span><span class="p">(</span><span class="n">Entity</span><span class="w"> </span><span class="n">target</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">target</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">LivingEntity</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="o">!</span><span class="n">AkumaAbilityHelper</span><span class="p">.</span><span class="na">openFrames</span><span class="p">(</span><span class="n">body</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span><span class="w">    </span><span class="c1">// made invulnerable by an ability</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="kd">super</span><span class="p">.</span><span class="na">doHurtTarget</span><span class="p">(</span><span class="n">target</span><span class="p">);</span>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="p">}</span>
 </code></pre></div>
 </div>
 <h2 id="the-health-a-blow-really-took">Read a blow in an event<a class="headerlink" href="#the-health-a-blow-really-took" title="Permanent link">&para;</a></h2>
@@ -18113,11 +18181,11 @@
 <div class="tabbed-set tabbed-alternate" data-tabs="3:1"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">1.21.1</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nd">@SubscribeEvent</span>
-<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">onStruck</span><span class="p">(</span><span class="n">LivingDamageEvent</span><span class="p">.</span><span class="na">Post</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">lost</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">HealthLost</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">event</span><span class="p">);</span><span class="w">     </span><span class="c1">// the health, after armour, protection and Haki</span>
-<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">felt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">HealthLost</span><span class="p">.</span><span class="na">felt</span><span class="p">(</span><span class="n">event</span><span class="p">);</span><span class="w">   </span><span class="c1">// the same, golden hearts counted</span>
-<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nd">@SubscribeEvent</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">onStruck</span><span class="p">(</span><span class="n">LivingDamageEvent</span><span class="p">.</span><span class="na">Post</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">lost</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">HealthLost</span><span class="p">.</span><span class="na">of</span><span class="p">(</span><span class="n">event</span><span class="p">);</span><span class="w">     </span><span class="c1">// the health, after armour, protection and Haki</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">    </span><span class="kt">float</span><span class="w"> </span><span class="n">felt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">HealthLost</span><span class="p">.</span><span class="na">felt</span><span class="p">(</span><span class="n">event</span><span class="p">);</span><span class="w">   </span><span class="c1">// the same, golden hearts counted</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="p">}</span>
 </code></pre></div>
 </div>
 </div>
@@ -18127,13 +18195,13 @@
 <div class="tabbed-set tabbed-alternate" data-tabs="4:1"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio" /><div class="tabbed-labels"><label for="__tabbed_4_1">1.21.1</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nd">@SubscribeEvent</span>
-<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">onBlow</span><span class="p">(</span><span class="n">LivingAttackEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="p">.</span><span class="na">getEntity</span><span class="p">()</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">Player</span><span class="w"> </span><span class="n">player</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">puppetOf</span><span class="p">(</span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">null</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">        </span><span class="n">event</span><span class="p">.</span><span class="na">setCanceled</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span>
-<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="w">        </span><span class="n">puppetOf</span><span class="p">(</span><span class="n">player</span><span class="p">).</span><span class="na">hurt</span><span class="p">(</span><span class="n">event</span><span class="p">.</span><span class="na">getSource</span><span class="p">(),</span><span class="w"> </span><span class="n">event</span><span class="p">.</span><span class="na">getAmount</span><span class="p">());</span><span class="w">    </span><span class="c1">// the blow as struck</span>
-<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nd">@SubscribeEvent</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">onBlow</span><span class="p">(</span><span class="n">LivingAttackEvent</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="p">.</span><span class="na">getEntity</span><span class="p">()</span><span class="w"> </span><span class="k">instanceof</span><span class="w"> </span><span class="n">Player</span><span class="w"> </span><span class="n">player</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">puppetOf</span><span class="p">(</span><span class="n">player</span><span class="p">)</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">null</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">        </span><span class="n">event</span><span class="p">.</span><span class="na">setCanceled</span><span class="p">(</span><span class="kc">true</span><span class="p">);</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">        </span><span class="n">puppetOf</span><span class="p">(</span><span class="n">player</span><span class="p">).</span><span class="na">hurt</span><span class="p">(</span><span class="n">event</span><span class="p">.</span><span class="na">getSource</span><span class="p">(),</span><span class="w"> </span><span class="n">event</span><span class="p">.</span><span class="na">getAmount</span><span class="p">());</span><span class="w">    </span><span class="c1">// the blow as struck</span>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="p">}</span>
 </code></pre></div>
 </div>
 </div>

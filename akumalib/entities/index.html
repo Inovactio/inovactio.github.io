@@ -16,7 +16,7 @@
         <link rel="prev" href="../utilities/screens/">
       
       
-        <link rel="next" href="projectiles/">
+        <link rel="next" href="first-npc/">
       
       
         
@@ -15989,6 +15989,8 @@
       
         
       
+        
+      
     
     
     
@@ -16173,6 +16175,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="first-npc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first NPC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -17894,6 +17924,8 @@
 
 
 <h1 id="register-an-entity">Register an entity<a class="headerlink" href="#register-an-entity" title="Permanent link">&para;</a></h1>
+<details class="akl-imports-many"><summary>Imports and versions (5 classes)</summary><ul class="akl-imports"><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaAbilityHelper;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.util.AkumaRegistry;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li><li><code class="akl-import">import com.inovactio.akumalib.api.entities.projectiles.BoomerangProjectile;</code> <span class="akl-v">1.21.1</span> <span class="akl-v">1.20.1</span></li></ul><p>Of Mine Mine no Mi, in the code of this page:</p><ul class="akl-imports"><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.abilities.IAbility;</code></li><li><code class="akl-import">import xyz.pixelatedw.mineminenomi.api.entities.NuProjectileRenderer;</code></li></ul></details>
+
 <p>A projectile, a tornado, a creature, an NPC: each needs the same four things. Forget one, and it fails in its own way.</p>
 <table>
 <thead>
@@ -17903,6 +17935,10 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>an NPC that fights, from start to end</td>
+<td><a href="first-npc/">Your first NPC</a></td>
+</tr>
 <tr>
 <td>throw something that comes back, or that cuts again and again</td>
 <td><a href="projectiles/">Projectiles</a></td>
@@ -17924,7 +17960,7 @@
 <td><a href="creatures/">Creatures to catch, traps</a></td>
 </tr>
 <tr>
-<td>a beast that is ready</td>
+<td>a beast that is ready, on 1.21.1</td>
 <td><a href="beasts/">Ready-made beasts</a></td>
 </tr>
 <tr>
@@ -17990,6 +18026,7 @@
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">MyContent</span><span class="p">.</span><span class="na">REGISTRY</span><span class="p">.</span><span class="na">ENTITY_TYPES</span><span class="p">.</span><span class="na">register</span><span class="p">(</span><span class="n">modEventBus</span><span class="p">);</span>
 </code></pre></div>
 </div>
+<p><code>init()</code> is an empty static method of <code>MyEntities</code>. Calling it loads the class in time.</p>
 <div class="admonition warning">
 <p class="admonition-title">The first entity of an addon</p>
 <p>Without this line there is no error in the code: the game stops, or the entity does not exist, when you ask for it.</p>
@@ -18020,6 +18057,7 @@
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="p">}</span>
 </code></pre></div>
 </div>
+<p><a href="../core-concepts/#where">Where a listener goes</a>.</p>
 <h2 id="4-a-renderer-and-a-layer-definition-for-a-custom-model">4. Its renderer<a class="headerlink" href="#4-a-renderer-and-a-layer-definition-for-a-custom-model" title="Permanent link">&para;</a></h2>
 <div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">1.21.1</label><label for="__tabbed_2_2">1.20.1</label></div>
 <div class="tabbed-content">
@@ -18055,6 +18093,7 @@
 </div>
 </div>
 </div>
+<p><code>BoneModel</code> is a model made in Blockbench. One of the game's own needs no second method: <code>new SilverfishModel&lt;&gt;(context.bakeLayer(ModelLayers.SILVERFISH))</code>.</p>
 <div class="admonition danger">
 <p class="admonition-title">An entity without a renderer, a model without its layer</p>
 <p>Both crash the game: the first when the entity comes into view, the second as the game starts.</p>
@@ -18142,13 +18181,13 @@
         
         
           
-          <a href="projectiles/" class="md-footer__link md-footer__link--next" aria-label="Next: Projectiles">
+          <a href="first-npc/" class="md-footer__link md-footer__link--next" aria-label="Next: Your first NPC">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Projectiles
+                Your first NPC
               </div>
             </div>
             <div class="md-footer__button md-icon">
