@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="AkumaLib accepts any newer Mine Mine no Mi. Its mixins must not stop the game when one of those versions moves something, and nobody may lose a fix without being told. Three things see to that.">
+        <meta name="description" content="AkumaLib accepts any newer Mine Mine no Mi. Its mixins must not stop the game when one of those versions moves something, and nobody may lose a fix without being told. Two things see to that.">
       
       
       
@@ -76,12 +76,12 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Inovactio's Minecraft Mods">
     <meta property="og:title" content="Mixins and new versions of the base mod · AkumaLib">
-    <meta property="og:description" content="AkumaLib accepts any newer Mine Mine no Mi. Its mixins must not stop the game when one of those versions moves something, and nobody may lose a fix without being told. Three things see to that.">
+    <meta property="og:description" content="AkumaLib accepts any newer Mine Mine no Mi. Its mixins must not stop the game when one of those versions moves something, and nobody may lose a fix without being told. Two things see to that.">
     <meta property="og:url" content="https://inovactio.github.io/akumalib/utilities/mixin-report/">
     <meta property="og:image" content="https://inovactio.github.io/assets/icons/akumalib.png">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Mixins and new versions of the base mod · AkumaLib">
-    <meta name="twitter:description" content="AkumaLib accepts any newer Mine Mine no Mi. Its mixins must not stop the game when one of those versions moves something, and nobody may lose a fix without being told. Three things see to that.">
+    <meta name="twitter:description" content="AkumaLib accepts any newer Mine Mine no Mi. Its mixins must not stop the game when one of those versions moves something, and nobody may lose a fix without being told. Two things see to that.">
     <meta name="twitter:image" content="https://inovactio.github.io/assets/icons/akumalib.png"><meta name="theme-color" content="#7e56c2">
   
 
@@ -17653,17 +17653,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-check-for-a-new-version" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The check for a new version
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#other-mods-on-the-same-calls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -17792,17 +17781,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-check-for-a-new-version" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The check for a new version
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#other-mods-on-the-same-calls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -17919,7 +17897,7 @@
 <p>This page has not been rewritten yet: its code is for Minecraft 1.20.1. On 1.21.1 a few names differ: <a href="../../../moving-to-1.21.1/#addon-developers">Moving to 1.21.1</a>.</p>
 </div>
 <p>AkumaLib accepts any newer Mine Mine no Mi. Its mixins must not stop the game when one of those versions moves
-something, and nobody may lose a fix without being told. Three things see to that.</p>
+something, and nobody may lose a fix without being told. Two things see to that.</p>
 <h2 id="stable-targets-first">Stable targets first<a class="headerlink" href="#stable-targets-first" title="Permanent link">&para;</a></h2>
 <p>A compiled lambda is called <code>lambda$handle$5</code>: the number depends on the code around it, and any new lambda moves it. A
 mixin does not aim at one when it has a choice. A check on a packet wraps the work that the packet's <code>handle</code> queues,
@@ -17950,31 +17928,13 @@ the game whatever <code>require</code> says.</p>
 </code></pre></div>
 <p>The report loads the target classes of optional injections, without initialising them, because a mixin applies only
 when its target loads. It reads what really happened, another mod's mixin included.</p>
-<p>An addon's MixinExtras injectors are read the same way (#825): a <code>@WrapOperation</code>, applied after every other injector,
+<p>An addon's MixinExtras injectors are read the same way: a <code>@WrapOperation</code>, applied after every other injector,
 and any injector with <code>@Local</code>, whose annotation MixinExtras rewrites. The report reads the handlers from the mixin's
 own class file, and the target only once its class is defined.</p>
 <p>The other injections stay required: they name methods the base mod chose, Minecraft or Forge, and moving one is a real
-change that the check below shows before anyone plays it.</p>
-<h2 id="the-check-for-a-new-version">The check for a new version<a class="headerlink" href="#the-check-for-a-new-version" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>./gradlew<span class="w"> </span>checkMixinTargets<span class="w"> </span>-PbaseModJar<span class="o">=</span>&lt;a<span class="w"> </span>jar<span class="w"> </span>of<span class="w"> </span>Mine<span class="w"> </span>Mine<span class="w"> </span>no<span class="w"> </span>Mi&gt;
-</code></pre></div>
-<p>Add <code>-PmodJar=&lt;jar&gt;</code> to check another mod's released jar. It needs no game, and compares every mixin target with that
-jar: classes, methods, lambdas, ordinals, calls, constants, shadows and accessors. It ends with a tally, and exits with
-an error when something is missing. <code>[required]</code> means the game will not start with that version; <code>[optional]</code> means one
-fix is lost, and the report will name it.</p>
-<p>Run it first at each new version of Mine Mine no Mi. <code>releaseJar</code> runs it too, against the base mod the library builds
-against.</p>
-<p>For AkumaLib itself it also compares, in <code>mixin-occurrences.txt</code>, how many times each hook's point occurs in each target
-method: every call, constant, field or store of the type, whatever the ordinal (#1133). One more <code>2.0D</code> or <code>Map.get</code> in
-the base mod moves an ordinal, or adds a spot to a hook that takes them all, and the game still starts: the count that
-moved is reported <code>MISSING [changed]</code>. Read the base mod's change at that spot, fix the hook if it needs it, then write
-the counts again:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>./gradlew<span class="w"> </span>checkMixinTargets<span class="w"> </span>-PbaseModJar<span class="o">=</span>&lt;the<span class="w"> </span>new<span class="w"> </span>jar&gt;<span class="w"> </span>-PwriteMixinReference
-</code></pre></div>
-<p>A new hook, or one removed, is only a note. It still cannot see a lambda renumbered to another of the same shape: read
-the base mod's changes to the hooked lambdas too.</p>
+change, for a new version of AkumaLib to follow.</p>
 <h2 id="other-mods-on-the-same-calls">Other mods on the same calls<a class="headerlink" href="#other-mods-on-the-same-calls" title="Permanent link">&para;</a></h2>
-<p>Forge 47 does not ship MixinExtras (checked on 47.4.18 and 47.4.28); AkumaLib carries it inside its jar since #1013, and
+<p>Forge 47 does not ship MixinExtras; AkumaLib carries it inside its jar, and
 its hooks on Minecraft classes chain with other mods' (<code>@WrapOperation</code>, <code>@ModifyReturnValue</code>). Three hooks can still meet another mod:
 They are optional: whichever of the two mods is skipped loses only that hook, and AkumaLib's is named in the report.</p>
 <table data-cards style="--h2:&quot;Call&quot;;--h3:&quot;Who may hook it&quot;;--h4:&quot;Without it&quot;;">
@@ -17989,7 +17949,7 @@ They are optional: whichever of the two mods is skipped loses only that hook, an
 <tbody>
 <tr>
 <td><code>SoundEngineHearingMixin</code></td>
-<td><code>Camera.getPosition</code> in <code>SoundEngine.updateSource</code> (a <code>@WrapOperation</code> since #1013: skipped only by a mod that replaces the method)</td>
+<td><code>Camera.getPosition</code> in <code>SoundEngine.updateSource</code> (skipped only by a mod that replaces the method)</td>
 <td>sound mods</td>
 <td>a big body hears from the camera</td>
 </tr>
@@ -18026,12 +17986,13 @@ owns the method, our check with it.</p>
 <tbody>
 <tr>
 <td><code>CEquipAbilityPacketMixin</code></td>
-<td>Mine Mine Extra Slots (<code>minemineextraslots</code>, #841)</td>
+<td>Mine Mine Extra Slots (<code>minemineextraslots</code>)</td>
 <td>it rewrites <code>CEquipAbilityPacket.handle</code> for its 160 slots</td>
-<td>a passive can be put into a slot; a slot past the last is still refused by <code>fixCrashGuards</code> (#350)</td>
+<td>a passive can be put into a slot; a slot past the last is still refused by <code>fixCrashGuards</code></td>
 </tr>
 </tbody>
 </table>
+<script type="application/json" id="akl-moved">{"the-check-for-a-new-version": "#"}</script>
 
 
 

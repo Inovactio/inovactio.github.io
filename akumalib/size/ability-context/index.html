@@ -17841,7 +17841,7 @@
 <tr>
 <td><code>GroundLayers.spareAround(..., radius, ...)</code></td>
 <td>its search, as any search in the context</td>
-<td>a radius from <code>AkumaSize.reach</code> (Missing's Kuri Kuri) is kept</td>
+<td>a radius from <code>AkumaSize.reach</code> is kept</td>
 </tr>
 <tr>
 <td>The base mod's <code>WyHelper.getNearbyBlocks(Entity or BlockPos, ..., radius)</code></td>
@@ -17851,7 +17851,7 @@
 </tbody>
 </table>
 <p>Of the base mod's 18 callers of <code>getNearbyBlocks</code>, 13 run inside an ability and grow: the tramples of Deka and Mammoth, Karakuni's fire (9; AkumaLib reads only the fire, where a chunk section may hold some), Cien Fleur Stomp and Ancient Stomp (where the stomps rise, what they break), Gourmet Snipe, Mogura Tonpo, Ivory Dart, Ryu no Ibuki, Rust Break, Takt, Hana's feet (with their stamp). Nekkai Jigoku's water (30) stays a man's. Four never run in an ability and never move: the fruit reborn in a chest, the poneglyph, the mobs' block avoidance, the Blue Sword's fire.</p>
-<p>The base mod's rays read the same context (<code>RaySize</code>): <code>WyHelper.rayTraceBlocksAndEntities(entity, length[, box])</code>, <code>rayTraceBlocks</code>, <code>rayTraceEntities</code> (the instant shot), <code>rayTraceBlockSafe</code>, and vanilla's <code>Entity.pick(length, ...)</code>, cast from the user whose ability runs, reach the length x its reach factor: a giant's ray of 4 ends 10.3 blocks from its eyes. Their callers in the base mod (40), Missing (2) and InoFruits (11), the six default-length ones aside, and Missing's 9 <code>pick</code>, follow without a change.</p>
+<p>The base mod's rays read the same context (<code>RaySize</code>): <code>WyHelper.rayTraceBlocksAndEntities(entity, length[, box])</code>, <code>rayTraceBlocks</code>, <code>rayTraceEntities</code> (the instant shot), <code>rayTraceBlockSafe</code>, and vanilla's <code>Entity.pick(length, ...)</code>, cast from the user whose ability runs, reach the length x its reach factor: a giant's ray of 4 ends 10.3 blocks from its eyes. What already calls them follows without a change.</p>
 <table>
 <thead>
 <tr>
@@ -17887,7 +17887,7 @@
 </tbody>
 </table>
 <p>The grown length is marked sized, so the ray's own entity search round the user is not grown a second time.</p>
-<p><code>/akumalib searchsize &lt;player&gt;</code> starts noting that player's searches (nothing is noted before it, so a server pays nothing), then lists his last searches: grown from what to what, or kept and why. In GameTests <code>size-guard.txt</code> lists the searches grown per ability, and the area test (<code>size-areas.txt</code>) measures them grown.</p>
+<p><code>/akumalib searchsize &lt;player&gt;</code> starts noting that player's searches (nothing is noted before it, so a server pays nothing), then lists his last searches: grown from what to what, or kept and why.</p>
 
 
 
