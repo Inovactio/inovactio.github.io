@@ -92,8 +92,8 @@
 }
 .md-typeset .akl-both > .highlight { margin-top: 0; }
 
-/* The boxes that filter: every class, and the guide. */
-.md-typeset .akl-finder { position: sticky; top: 4.8rem; z-index: 2; margin: 0 0 0.8rem; padding: 0.4rem 0 0.5rem; background: var(--md-default-bg-color); }
+/* The boxes that filter: every class, and the guide. They stand under the header, 2.4rem high, 4.8rem with the tabs of a wide screen. */
+.md-typeset .akl-finder { position: sticky; top: 2.4rem; z-index: 2; margin: 0 0 0.8rem; padding: 0.4rem 0 0.5rem; background: var(--md-default-bg-color); }
 .md-typeset .akl-find {
   width: 100%;
   padding: 0.55rem 0.8rem;
@@ -115,6 +115,12 @@
 }
 .md-typeset .akl-chips button[aria-pressed="true"] { border-color: var(--md-primary-fg-color); background: var(--md-primary-fg-color); color: #fff; }
 .md-typeset .akl-finder p { margin: 0.3rem 0 0; color: var(--md-default-fg-color--light); font-size: 0.68rem; }
+/* a title of the guide stops under its box, not behind it */
+.md-typeset.akl-guide h2[id] { scroll-margin-top: 6.2rem; }
+@media screen and (min-width: 76.25em) {
+  .md-typeset .akl-finder { top: 4.8rem; }
+  .md-typeset.akl-guide h2[id] { scroll-margin-top: 8.6rem; }
+}
 
 .md-typeset ul.akl-classes { margin: 0; padding: 0; list-style: none; }
 .md-typeset ul.akl-classes > li:not([hidden]) {
@@ -155,7 +161,6 @@
   .md-typeset .akl-shapes > ul > li { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0 0.7rem; align-content: start; }
   .md-typeset .akl-shapes > ul > li > p:first-child { grid-row: 1 / span 9; }
   .md-typeset .akl-shapes > ul > li > p { margin: 0 0 0.2rem; }
-  .md-typeset .akl-finder { top: 2.4rem; }
   .md-typeset .akl-finder .akl-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .md-typeset .akl-chips :is(button, a) { flex: none; }
 }
