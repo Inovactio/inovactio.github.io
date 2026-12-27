@@ -23,7 +23,7 @@ public class TraitExamples {
                 // whose blood carries it: for your syringe
                 .source(body -> body.getType() == EntityType.IRON_GOLEM)
                 // a race that has it already
-                .nativeTo(MyRaces.GIANT));
+                .nativeTo(MyRaces.LONGLEG.getId()));
         // --8<-- [end:register]
     }
 

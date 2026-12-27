@@ -68,6 +68,8 @@ A blow on the enemy the user looks at, up to 12 blocks away:
 
 <!-- code: TargetingExamples#minimal title="in your ability" -->
 
+`dealDamageComponent` and `rangeComponent` are fields that [you declare](../core-concepts/damage.md#components).
+
 A press that finds nobody still costs half a second: without it, a key held down searches at every tick.
 
 === "Line"

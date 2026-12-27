@@ -5,7 +5,7 @@
   written "1.21.1's | 1.20.1's".
 - A page not rewritten yet, which names no classes, says that its code is for 1.20.1.
 - A page that names its classes (`classes:` in its front matter) says under its title how to import them, and from which
-  version they exist.
+  version they exist. The other classes of AkumaLib and those of Mine Mine no Mi that its code uses are listed with them.
 - The list of every class (akumalib/classes.md), from docs/akumalib/classes.json, each with its page.
 - A search of their own: on AkumaLib's pages the search box reads an index with those pages and the classes only
   (overrides/main.html asks for it).
@@ -90,6 +90,21 @@ def piece(line, name, part):
     return "\n".join(row[margin:] for row in text.split("\n")), path.suffix[1:]
 
 
+def used(markdown):
+    """The classes of the two mods that the code of a page uses without showing their import: {full name: its versions}"""
+    found = {}
+    for match in CODE.finditer(markdown):
+        for line in LINES:
+            text, kind = piece(line, match[2], match[3])
+            if kind != "java" or re.search(r"^import ", text, re.M):
+                continue
+            whole = (SAMPLES / line / "com/example/mymod" / (match[2] + ".java")).read_text(encoding="utf-8")
+            for full, name in re.findall(r"^import ((?:com\.inovactio|xyz\.pixelatedw)[\w.]*\.(\w+));", whole, re.M):
+                if re.search(r"(?<![\w.])%s\b" % name, text):
+                    found.setdefault(full, set()).add(line)
+    return found
+
+
 def code(match):
     indent, name, part, title = match.groups()
     found = {line: piece(line, name, part) for line in LINES}
@@ -127,19 +142,26 @@ def full_name(entry):
     return ".".join(part for part in ("com.inovactio.akumalib", entry["package"], entry["name"]) if part)
 
 
-def imports(names, page):
+def imports(names, page, others):
     rows = []
-    for name in names:
+    ours = [full.rsplit(".", 1)[1] for full in others if full.startswith("com.inovactio")]
+    for name in list(names) + sorted(n for n in ours if n not in names and n in state["classes"]):
         entry = state["classes"].get(name)
         if not entry:
             log.warning("%s names a class AkumaLib does not have: %s", page.file.src_uri, name)
             continue
         rows.append('<li><code class="akl-import">import %s;</code> %s</li>' % (full_name(entry), versions(entry)))
-    if not rows:
-        return ""
-    if len(rows) == 1:
+    base = ['<li><code class="akl-import">import %s;</code>%s</li>' % (
+        full, "" if len(others[full]) == 2 else ' <span class="akl-v">in the %s code</span>' % min(others[full]))
+        for full in sorted(others) if full.startswith("xyz.pixelatedw")]
+    if len(rows) == 1 and not base:
         return '<ul class="akl-imports">%s</ul>\n' % rows[0]
-    return '<details class="akl-imports-many"><summary>Imports and versions (%d classes)</summary><ul class="akl-imports">%s</ul></details>\n' % (len(rows), "".join(rows))
+    if not rows and not base:
+        return ""
+    more = '<p>Of Mine Mine no Mi, in the code of this page:</p><ul class="akl-imports">%s</ul>' % "".join(base) if base else ""
+    ours = '<ul class="akl-imports">%s</ul>' % "".join(rows) if rows else ""
+    return '<details class="akl-imports-many"><summary>Imports and versions (%d %s)</summary>%s%s</details>\n' % (
+        len(rows) + len(base), "class" if len(rows) + len(base) == 1 else "classes", ours, more)
 
 
 OLD_CODE = """!!! note "Code for 1.20.1"
@@ -152,8 +174,9 @@ def on_page_markdown(markdown, page, **kwargs):
     uri = page.file.src_uri
     if not uri.startswith("akumalib/"):
         return markdown
+    others = used(markdown)
     markdown = CODE.sub(code, markdown)
-    under = imports(page.meta.get("classes") or [], page)
+    under = imports(page.meta.get("classes") or [], page, others)
     if not under and "classes" not in page.meta and "```java" in markdown and "on 1.21.1 only" not in markdown[:700]:
         under = OLD_CODE % posixpath.relpath("moving-to-1.21.1.md", posixpath.dirname(uri))
     if under:

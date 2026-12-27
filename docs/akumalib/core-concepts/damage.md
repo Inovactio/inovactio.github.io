@@ -15,6 +15,17 @@ Two things change the damage you write, and neither says so: Mine Mine no Mi's f
 - `scaledDamage` turns real health points into the number Mine Mine no Mi expects.
 - `hurtBurst` lands the blow even on a body that was just hit, and says whether it landed.
 
+## The component that strikes { #components }
+
+`dealDamageComponent` is a field of **your** class. Declare it, and give it to the ability in its constructor:
+
+<!-- code: DamageExamples#fields title="in the same ability" -->
+
+It is the same for every component you see on these pages: `chargeComponent`, `rangeComponent`, `animationComponent`. Only `cooldownComponent` is there already.
+
+!!! danger "Forget `addComponents`, and the blow never lands"
+    Nothing says so.
+
 ## The 0.4 factor { #the-x04-factor }
 
 Mine Mine no Mi multiplies the damage of **every ability** by 0.4, before armour: a 10 deals 4. So keep your figures in real health, and call `scaledDamage` where you use them, in the tooltip too:

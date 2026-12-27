@@ -1,7 +1,7 @@
 ---
 title: Character creator
 description: What AkumaLib's character creator shows of your races, factions, styles and professions, and how to describe, lock or force an entry.
-classes: [AkumaCreator]
+classes: [AkumaCreator, CreatorTab]
 ---
 
 # Character creator
@@ -21,7 +21,7 @@ AkumaLib replaces Mine Mine no Mi's screen with a book: a tab for the faction, t
 | Call | If you leave it out |
 |---|---|
 | `icon(texture)` | the middle of its picture |
-| `description(text)` | the text `race.mymod.giant.description`, if it exists |
+| `description(text)` | the text `race.mymod.longleg.description`, if it exists |
 | `stat(text)` | no line |
 | `technique(ability)` | those of its page |
 | `previewSize(size)` | the size of the race, beside a man |

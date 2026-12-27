@@ -35,11 +35,11 @@ compile() {  # version, release, jars...
 
 code=0
 compile 1.21.1 21 "$(lib curse.maven/akumalib-1678152/10631280)" "$(newest "$build"/build/moddev/artifacts/neoforge-*-merged.jar)" \
-  "$(lib curse.maven/mine-mine-no-mi-78726/10414196)" "$(lib net.neoforged/bus/8.0.5)" "$(lib net.neoforged.fancymodloader/loader/4.0.45)" \
+  "$(lib curse.maven/mine-mine-no-mi-78726/10414196)" "$(lib net.neoforged/bus/8.0.5)" "$(newest "$files"/net.neoforged/mergetool/*/*/*-api.jar)" "$(lib net.neoforged.fancymodloader/loader/4.0.45)" \
   "$(lib com.mojang/datafixerupper/8.0.16)" "$(lib com.mojang/brigadier/1.3.10)" $(for l in $common; do lib $l; done) || code=1
 compile 1.20.1 17 "$(newest "$forge"/deobf_dependencies/curse/maven/akumalib-1678152/10137430_mapped_official_1.20.1/*.jar)" \
   "$(newest "$forge"/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.18_mapped_official_1.20.1/*-recomp.jar)" \
   "$(newest "$forge"/deobf_dependencies/curse/maven/mine-mine-no-mi-78726/9108443_mapped_official_1.20.1/*.jar)" \
-  "$(lib net.minecraftforge/eventbus/6.2.33)" "$(lib net.minecraftforge/javafmllanguage/1.20.1-47.4.18)" \
+  "$(lib net.minecraftforge/eventbus/6.2.33)" "$(newest "$files"/net.minecraftforge/mergetool/*/*/*-api.jar)" "$(lib net.minecraftforge/javafmllanguage/1.20.1-47.4.18)" \
   "$(lib net.minecraftforge/fmlcore/1.20.1-47.4.18)" "$(lib com.mojang/datafixerupper/6.0.8)" "$(lib com.mojang/brigadier/1.1.8)" $(for l in $common; do lib $l; done) || code=1
 exit $code

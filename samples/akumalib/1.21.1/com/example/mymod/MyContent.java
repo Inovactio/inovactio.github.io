@@ -10,7 +10,8 @@ public class MyContent {
 
     public static final AkumaRegistry REGISTRY = new AkumaRegistry(MyMod.MODID);
 
-    // the 1 is the fruit's tier: wooden box
+    // its id is its name: my_my_no_mi. The 1 is its tier: wooden box.
+    // a second ability goes after the first one: GroundSlamAbility.INSTANCE, MyDash.INSTANCE
     public static final DeferredHolder<Item, AkumaNoMiItem> MY_MY_NO_MI =
             REGISTRY.registerFruitItem("My My no Mi", () -> new AkumaNoMiItem(
                     1, FruitType.PARAMECIA, GroundSlamAbility.INSTANCE));

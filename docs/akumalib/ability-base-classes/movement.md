@@ -28,7 +28,18 @@ A dive, a leap or a rush through a crowd: [Dives, leaps and gusts](dives-and-gus
 
 ## The base mod's dash: `DashAbility` { #dashability }
 
-The same dash as Mine Mine no Mi's, with two methods to fill in: `startContinuityEvent`, right after the user has moved, and `endContinuityEvent`, right after the stop. `onTargetHit` is yours to write.
+The same dash as Mine Mine no Mi's: one push ahead, not a rush that lasts. For your first dash, take [`MoveAbility`](#moveability).
+
+| Method | |
+|---|---|
+| `float getSpeed()` | the push. To write |
+| `float getDamage()` | before the 0.4: pass it through `scaledDamage`. To write |
+| `float getDashCooldown()` | the cooldown. To write |
+| `onTargetHit(user, target, damage, source)` | for each body it hurt. To write |
+| `float getRange()` | 0: only the bodies it touches |
+| `int getHoldTime()` | 10: how long it strikes, in ticks |
+| `startContinuityEvent(user, ability)` | right after the user has moved |
+| `endContinuityEvent(user, ability)` | right after the stop |
 
 ## A teleport: `InstantDashAbility` { #instantdashability }
 

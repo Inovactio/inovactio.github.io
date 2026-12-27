@@ -6,6 +6,8 @@ classes: [ConditionalStatPassiveAbility, AuraAbility, RunningSmashAbility, Gauge
 
 # Passives
 
+A passive is registered as any ability, with `AbilityType.PASSIVE`: see `INSTANCE` in the first example. It then goes in the list of its fruit, with a `load` line. For a race, it is [a line in the passive](../utilities/races.md#own-techniques) that says who has it.
+
 | You want | Use |
 |---|---|
 | a bonus while a condition holds: on sand, at night, in the rain | [`ConditionalStatPassiveAbility`](#conditionalstatpassiveability) |
@@ -16,7 +18,7 @@ classes: [ConditionalStatPassiveAbility, AuraAbility, RunningSmashAbility, Gauge
 
 ## A bonus under a condition { #conditionalstatpassiveability }
 
-Faster on sand, and stronger too on red sand:
+Faster on sand, and stronger too on red sand. For a bonus that always holds, `getCurrentTier` returns 1.
 
 <!-- code: SandWalkerPassive#main title="SandWalkerPassive.java" -->
 

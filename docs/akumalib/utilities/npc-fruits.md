@@ -33,10 +33,11 @@ An ability without a goal is never used by an NPC, and a fruit without one goal 
 | `ActiveBuff` | helps its user for a while |
 | `Morph` | is a form |
 
-- Each one does what the goal of the same name does in Mine Mine no Mi, and ends when the ability does. `limit(ticks)` sets the longest it may hold: 600 if you say nothing. `Shot` and `AntiProjectile` have none. Call it before `setActivationDistance`.
+- How far from its target: `setActivationDistance` for `CloseMelee`, `setMinDistance` and `setMaxDistance` for `Shot`, `Area`, `ActiveGuard` and `Morph`. The others have their own distances: a dash from 15 blocks, a leap from 4 to 15.
+- Each one does what the goal of the same name does in Mine Mine no Mi, and ends when the ability does. `limit(ticks)` sets the longest it may hold: 600 if you say nothing. `Shot` and `AntiProjectile` have none. Call it before the distances.
 - `NpcAbilityGoals.offGlobalCooldown(goal)`: for an ability that never gets its turn.
 
-In the ability itself, an NPC does not look where it aims as a player does:
+In the ability itself, an NPC does not look where it aims as a player does. For an ability that both may use, take `NpcAbilityGoals.inSight` in place of [`AkumaAim.inSight`](targeting.md#firstinsight): for a player it is the same.
 
 <!-- code: NpcFruitExamples#aim title="in the ability" -->
 
@@ -51,7 +52,7 @@ The same by code:
 
 <!-- code: NpcFruitExamples#give title="on the server" -->
 
-The fruit and its goals are kept after a restart.
+The fruit and its goals are kept after a restart: give it once, in `finalizeSpawn`, as [Your first NPC](../entities/first-npc.md) does.
 
 !!! note "Try it on yourself, in survival"
     Against a zombie or another monster, an NPC uses no ability.

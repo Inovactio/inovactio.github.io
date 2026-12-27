@@ -26,7 +26,7 @@ As long as you go through these, there is nothing to do:
 
 <!-- code: SizeExamples#hand title="in your ability" -->
 
-- **A list for pushes.** An ability that throws a body with a speed of its own goes in `data/akumalib/tags/abilities/size_pushes.json`.
+- **A list for pushes.** An ability that throws a body with a speed of its own goes in `data/akumalib/tags/abilities/size_pushes.json`. Without it, a giant throws no farther than a man.
 - **A list for moves.** One that throws its **user** goes in `size_moves.json`. Not those built on `MoveAbility`, `DiveStrikeAbility` or `RushThroughAbility` (1.21.1).
 - **A list for those that must not grow.** Haki, a weapon's technique, a fixed amount, a heal: `size_exempt.json`.
 

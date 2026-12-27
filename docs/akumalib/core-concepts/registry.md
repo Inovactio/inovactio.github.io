@@ -52,8 +52,32 @@ is reported. Without a generator, write the same keys in `en_us.json` yourself.
 | `registerRecipeType(id)` | a recipe type, what `RecipeManager` looks recipes up by | `id`, as given | none |
 | `registerRecipeSerializer(id, serializer)` | a recipe serializer, what a recipe file writes in `"type"` | `id`, as given | none |
 
-Fluids, structures and the worldgen types have no method of their own: register them on the matching register
-(`REGISTRY.FLUIDS.register(...)`), listed in [Your first technique](../getting-started.md#3-attach-the-deferred-registers-to-the-event-bus).
+## The registers { #registers }
+
+One line for each kind of thing you add, in your mod's constructor: `MyContent.REGISTRY.BLOCKS.register(modEventBus)`.
+Without it, what you registered never appears.
+
+| You add | Registers |
+|---|---|
+| abilities | `ABILITIES` |
+| fruits, items, spawn eggs | `ITEMS` |
+| blocks | `BLOCKS` and `ITEMS`, `BLOCK_ENTITY_TYPES` for a block entity |
+| creatures, NPCs, projectiles | `ENTITY_TYPES` |
+| status effects | `EFFECTS` |
+| attributes | `ATTRIBUTES` |
+| sounds | `SOUNDS` |
+| particles | `PARTICLE_TYPES`, `PARTICLE_EFFECTS` |
+| forms | `MORPHS` |
+| a creative tab | `CREATIVE_MODE_TABS` |
+| a screen with slots | `MENUS` |
+| recipes of a workstation | `RECIPE_TYPES`, `RECIPE_SERIALIZERS` |
+| professions | `PROFESSIONS` |
+| quests | `QUESTS` |
+| fluids | `FLUIDS`, `FLUID_TYPES` |
+| terrain and structures | `FEATURES`, `PLACEMENT_MODIFIER_TYPES`, `STRUCTURE_TYPES`, `STRUCTURE_PIECE_TYPES`, `STRUCTURE_PLACEMENT_TYPES`, `BIOME_SOURCES`, `CHUNK_GENERATORS`, `DENSITY_FUNCTION_TYPES` |
+
+Fluids, structures and the worldgen types have no method of their own: register them on the register itself,
+`REGISTRY.FLUIDS.register(...)`. A race is registered on [a register of Mine Mine no Mi's](../utilities/races.md).
 
 !!! warning "A fruit is not an item like the others"
     Register a Devil Fruit with `registerFruitItem`, never `registerItem`. As a plain item it loads, drops, is eaten

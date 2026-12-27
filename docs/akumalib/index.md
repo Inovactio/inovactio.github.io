@@ -58,7 +58,7 @@ Each film is an ability of a published addon, built on the class under it.
 
 -   ![A man becomes a giant of chains](../mods/missing-missing-no-mi/animations/gigantea-900.webp)
 
-    A giant form: [`TimedSizeFormAbility`](size/forms.md#mattergiantability)
+    A giant form: [`TimedSizeFormAbility`](size/forms.md#timedsizeformability)
 
 -   ![A dragon turns and three tornadoes tear the ground up](../mods/missing-missing-no-mi/animations/seiryu-dragon-tatsumaki.webp)
 

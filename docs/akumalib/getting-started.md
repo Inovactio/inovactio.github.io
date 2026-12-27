@@ -35,7 +35,9 @@ With the NeoForge template, the file is in `src/main/templates/META-INF/`.
 
 <!-- code: MyMod title="MyMod.java" -->
 
-One `register` line for each kind of thing you add: abilities and items here. For sounds, effects or entities, add `SOUNDS`, `EFFECTS`, `ENTITY_TYPES`: [the whole list](core-concepts/registry.md).
+One `register` line for each kind of thing you add: abilities and items here. For sounds, effects or entities, add `SOUNDS`, `EFFECTS`, `ENTITY_TYPES`: [the whole list](core-concepts/registry.md#registers).
+
+Later, a page may give you *a listener* or a line for the *common setup*: [where the code of a page goes](core-concepts/index.md#where).
 
 ## 3. The fruit { #2-create-your-registry }
 
@@ -62,12 +64,14 @@ One `register` line for each kind of thing you add: abilities and items here. Fo
 
 <!-- code: my_my_no_mi.json title="src/main/resources/assets/mymod/models/item/my_my_no_mi.json" -->
 
+What the player reads is the lang file. The names and the description written in the Java code only serve a tool that would generate it: change them in the lang file.
+
 Two pictures to draw, in `src/main/resources/assets/mymod/textures/`:
 
 | File | What |
 |---|---|
-| `items/my_my_no_mi.png` | the fruit. The folder is `items`, with an **s** |
-| `abilities/ground_slam.png` | the ability's icon |
+| `items/my_my_no_mi.png` | the fruit, 128 × 128 pixels in Mine Mine no Mi. The folder is `items`, with an **s** |
+| `abilities/ground_slam.png` | the ability's icon, 64 × 64 |
 
 To find the fruit in the wooden Devil Fruit boxes:
 
@@ -92,6 +96,7 @@ To find the fruit in the wooden Devil Fruit boxes:
 
 ## Next
 
+- A second ability on the same fruit: after the first in the fruit's list, with its own `load` line, icon and lines in the lang file. [A blow with a cast, written whole](core-concepts/charges.md#whole)
 - Make something else: [I want to…](i-want-to.md)
 - Before you publish: [the rules to know first](core-concepts/index.md)
 - Work on your addon with AkumaLib's own code open beside it: [Work beside the library](development.md)
