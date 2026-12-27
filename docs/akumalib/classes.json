@@ -1562,6 +1562,16 @@
 "since": "7.4.0"
 },
 {
+"name": "ClientEntityHighlights",
+"package": "client",
+"kind": "class",
+"text": "Entities outlined through walls for the local player only",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
 "name": "ClientPieces",
 "package": "client.pieces",
 "kind": "class",
@@ -1870,26 +1880,6 @@
 "1.21.1"
 ],
 "since": "7.4.0"
-},
-{
-"name": "DwarfFeaturesLayer",
-"package": "client.race",
-"kind": "class",
-"text": "The tail and the nose (`DwarfFeaturesModel`) of whoever `AkumaDwarves` says wears them",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
-"name": "DwarfFeaturesModel",
-"package": "client.race",
-"kind": "class",
-"text": "A dwarf's bushy tail, a big round mass off the small of the back, as big as the body or more",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
 },
 {
 "name": "DyeLayers",
@@ -2512,26 +2502,6 @@
 ]
 },
 {
-"name": "HornsLayer",
-"package": "client.race",
-"kind": "class",
-"text": "The horns (`HornsModel`) of whoever `AkumaHorns` says wears them, in the shape and colour the UUID gives",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
-"name": "HornsModel",
-"package": "client.race",
-"kind": "class",
-"text": "Curved horns on a humanoid head, each one a chain of thinning boxes",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
 "name": "HurtMathDamage",
 "package": "util",
 "kind": "class",
@@ -2660,16 +2630,6 @@
 "1.21.1",
 "1.20.1"
 ]
-},
-{
-"name": "KeptBodyGrafts",
-"package": "client.race",
-"kind": "class",
-"text": "A hybrid's model on a body it keeps (`keptUnder`), for one drawing of the base mod's partial morph layer",
-"lines": [
-"1.21.1"
-],
-"since": "7.3.0"
 },
 {
 "name": "KeptForms",
@@ -2922,16 +2882,6 @@
 ]
 },
 {
-"name": "LongBodies",
-"package": "client.race",
-"kind": "class",
-"text": "Lends a body's real parts to a renderer, for one drawing",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
 "name": "Look",
 "package": "api.entities.looks",
 "kind": "class",
@@ -3106,36 +3056,6 @@
 "package": "util",
 "kind": "class",
 "text": "The matter a fruit's techniques are made of, and where it is taken from",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
-"name": "MerfolkTails",
-"package": "client.race",
-"kind": "class",
-"text": "How far each merfolk player's tail is out (`AkumaMerfolk`), stepped each client tick",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
-"name": "MinkFeaturesLayer",
-"package": "client.race",
-"kind": "class",
-"text": "The mink features (`MinkFeaturesModel`) of whoever `AkumaMinks` says wears them, in the colouring the UUID picks, or, when the wearer chose a skin tint in the book, a light fur that tint colours (the base mod's way); AkumaLib adds it to the players' renderers and every humanoid NPC's",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
-"name": "MinkFeaturesModel",
-"package": "client.race",
-"kind": "class",
-"text": "A mink sub-race's features on a humanoid",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -3602,16 +3522,6 @@
 "since": "7.4.0"
 },
 {
-"name": "PlayerBodyMorphs",
-"package": "client",
-"kind": "class",
-"text": "The base mod's morphs that are the player's own body, larger or smaller, drawn by the player's own renderer",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
 "name": "PlayerCopy",
 "package": "api.entities",
 "kind": "interface",
@@ -3972,14 +3882,14 @@
 ]
 },
 {
-"name": "RaceCovers",
-"package": "client.race",
+"name": "RaceSizes",
+"package": "events",
 "kind": "class",
-"text": "The race layers' parts by the spot of the player they sit on (`Cover`), by name",
+"text": "A player's race size and the character creator's size slider",
 "lines": [
-"1.21.1"
-],
-"since": "7.3.0"
+"1.21.1",
+"1.20.1"
+]
 },
 {
 "name": "RaisedView",
@@ -4326,16 +4236,6 @@
 "package": "util",
 "kind": "class",
 "text": "Tooltips of the size system as ranges",
-"lines": [
-"1.21.1",
-"1.20.1"
-]
-},
-{
-"name": "SkinMarks",
-"package": "client",
-"kind": "class",
-"text": "Marks painted into the skin a body is drawn in, AFTER `SkinSwaps` chose it",
 "lines": [
 "1.21.1",
 "1.20.1"

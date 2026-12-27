@@ -1,93 +1,147 @@
-# Catchable creatures
+---
+title: Creatures to catch, traps
+description: Add an insect, a lizard or a frog that flees players and is caught with a net, make it spawn, and add the trap that catches it.
+classes: [CatchableCreature, CatchableFlyingCreature, CreatureReaction, CreaturePerch, CatchableCreatureRenderer, CreatureCaptureEvent, TrapBlock, TrapCatches]
+---
 
-`CatchableCreature` is the base for small creatures a player **catches** rather than kills: an insect, a lizard, a frog. Your subclass brings the model, the textures and the numbers. The base class brings the AI, rare variants, a render-distance fix and the capture itself.
+# Creatures to catch, traps
 
-| Class | For |
+A small creature that players catch rather than kill. You bring the model, the textures and the numbers.
+
+| You want | Use |
 |---|---|
-| `CatchableCreature` | a creature that walks: a lizard, a frog |
-| `CatchableFlyingCreature` | a creature that flutters: a beetle, a firefly. Parrot-style flight, no fall damage |
-| `CatchableCreatureRenderer` | a renderer with one texture per variant |
+| a creature that walks: a lizard, a frog | `CatchableCreature` |
+| a creature that flies: a beetle, a bird | `CatchableFlyingCreature` |
+| make it appear in the world | [a JSON file](#spawning) |
+| a net | [`capture`](#capturing-it) |
+| a trap | [`TrapBlock`](#declaring-a-trap) |
 
-## What the base class does
+## Write one { #writing-one }
 
-- **AI**: wanders, looks around, and **reacts to players, unless they sneak**. Sneaking up is how a player gets close enough to catch it. Creative and spectator players never scare it. How it reacts is its [reaction](#reactions).
-- **Variants**: a variant id, synced and saved, picked at spawn by `pickVariant`. By default the variant is `1` with a `getRareVariantChance()` chance, else `0`. A rare variant is a texture swap.
-- **Render distance**: vanilla renders an entity within `bounding box size × 64` blocks, so a 0.1-block insect disappears past **6.4 blocks**. This class never renders nearer than a 0.75-block entity would, which is 48 blocks at default settings.
-- **Capture**: `capture(player, tool)` rolls a loot table, fires `CreatureCaptureEvent`, gives the loot and removes the creature.
+<!-- code: HerculesBeetle#main title="HerculesBeetle.java" -->
 
-## Reactions
+It sees players come, unless they sneak or are in creative: try it in survival. How it reacts:
 
-`getReaction()` says what the creature does once a player scares it:
-
-| `CreatureReaction` | Behaviour |
+| `getReaction()` | What it does |
 |---|---|
-| `FLEE` (default) | keeps its distance, and calms down once the player is gone |
-| `TAKE_OFF` | the Unlimited Cruise escape: runs off fast, away from the player, for 2 to 3 seconds, then takes off, rises spinning for about a second and **vanishes for good** (the entity is removed, with the vanilla poof). Nothing stops it once started; a net can still catch it on the way |
-| `ATTACK` | comes at the player and hits them every 25 ticks (`getAttackDamage()`, then your `onAttackHit(target)`: a poison, a sound), `getMaxAttacks()` times (3), then escapes as `TAKE_OFF`. It leaves a player who sneaks or runs far |
+| `FLEE` | keeps its distance, and calms down |
+| `TAKE_OFF` | runs for 2 or 3 seconds, rises, and vanishes for good. A net can still catch it on the way |
+| `ATTACK` | comes and strikes 3 times, then goes as `TAKE_OFF` |
 
-```java
-@Override
-public CreatureReaction getReaction() {
-    return CreatureReaction.TAKE_OFF;
+| Override | If you say nothing | What |
+|---|---|---|
+| `getFleeDistance()` | 6 blocks | how near a player may come |
+| `getEscapeSpeed()` | 1.8 | how fast a `TAKE_OFF` runs |
+| `getRareVariantChance()` | 0 | how often it is the rare one, variant 1 |
+| `pickVariant(random)` | 0 or 1 | more than two variants |
+| `getPerch()` | none | where it waits, still: `onSide(tag)` on a trunk, `onTop(tag, height)` on a flower |
+| `getMaxAttacks()`, `getAttackDamage()`, `onAttackHit(target)` | 3, 1, nothing | for an `ATTACK` |
+| `canLand()` | false | for a flying one: it comes down to rest |
+| `canBeCapturedWith(tool)` | true | only with a certain tool |
+
+!!! warning "Return a constant from `getReaction()`, `canLand()` and `getFleeDistance()`"
+    The game asks before the fields of your class are set.
+
+A creature on its perch leaves it when a player comes, when it is hurt, or when the block is broken. One creature to a block.
+
+## Register it { #registering-it }
+
+Its type, its health, its renderer, and where it may stand:
+
+<!-- code: MyCreatures#type title="MyCreatures.java" -->
+
+<!-- code: CreatureEvents#bus title="your listeners, on the mod's bus" -->
+
+<!-- code: CreatureClient#main title="on the client" -->
+
+The model needs [its layer](index.md#4-a-renderer-and-a-layer-definition-for-a-custom-model). However small it is, players see it from 48 blocks.
+
+## Make it appear { #spawning }
+
+```json title="data/mymod/creature_spawns/hercules_beetle.json"
+{
+  "entity": "mymod:hercules_beetle",
+  "biomes": ["#minecraft:is_jungle", "minecraft:forest"],
+  "chance": 0.7,
+  "group": { "min": 1, "max": 2 }
 }
 ```
 
-!!! warning "Return a constant"
-    `getReaction()` is read from `registerGoals`, which the `Mob` constructor calls before any field of your subclass is set.
+Every 5 seconds, for each player and each file, `chance` is drawn. Then a place is looked for on the surface, 16 to 48 blocks away.
 
-While it takes off, `isTakingOff()` is true on both sides (synced), so the model can animate it. `getEscapeSpeed()` (default `1.8`) sets how fast it runs. A creature caught between take-off and vanishing is not saved.
+| Key | If absent | What |
+|---|---|---|
+| `biomes` | everywhere | ids, or tags with `#` |
+| `chance` | 0.5 | from 0 to 1 |
+| `group` | 1 | how many together |
+| `max_nearby` | 6 | never more than this around a player |
+| `requires_sky` | true | outside: leaves are allowed over it |
+| `altitude` | on the ground | `{"min": 6, "max": 12}`: that high, for a bird. Its placement must then ask for no ground: `NO_RESTRICTIONS`, and a rule of yours |
+| `min_y`, `max_y` | none | the lowest and highest height |
+| `time` | `any` | `day` or `night` |
+| `underground` | false | in a cave, between `min_y` and `max_y`. Write `"requires_sky": false` too, or nothing appears |
+| `dimensions` | the Overworld | a list of dimensions. Empty: all of them |
 
-A flying creature flees **up into the air** (`FlyAwayGoal`): vanilla's flee aims at the ground, which is the sea floor for a bird at sea.
+The rule `doMobSpawning` still holds. The usual biome modifiers work too, but they look for a place at any height: our beetle, which wants a trunk, is refused most of the time.
 
-## A player's quiet step
+## Catch it { #capturing-it }
 
-*Since 4.6.0.* Who scares a creature, and from how far, is the creature's own. An addon can still let some players come closer - a hunter's light step - without touching any creature:
+<!-- code: NetItem#main title="in your net" -->
 
-```java
-// once, at mod construction
-CatchableCreature.addQuietStep(player -> isHunter(player) ? 2.0D : 0.0D);   // blocks closer before it reacts
-CatchableCreature.addLinger(player -> isHunter(player) ? 20 : 0);           // ticks more before it takes off
-```
+What it gives is a loot table, `capture/<name>.json`: in `data/mymod/loot_table/` on 1.21.1, in `data/mymod/loot_tables/` on 1.20.1.
 
-The answers of all addons add up, and never go under 0. A creature reacts to a player when `notices(player)` is true: he scares it, and stands within its flee distance less his quiet step. The flee, attack, fly-away and take-off goals all ask it; with no addon's say nothing changes.
-
-!!! note
-    A creature still looks at its nearest player only: one who comes quietly between it and another hides him.
-
-## Perches
-
-A creature can wait **still**, on a flower or a trunk, until something disturbs it. Give it a `CreaturePerch`:
-
-```java
-public static final CreaturePerch PERCH = CreaturePerch.onSide(BlockTags.LOGS);     // clings to a trunk, head up
-// or CreaturePerch.onTop(MY_FLOWERS_TAG, 0.5F): sits on top of the plant
-
-@Override
-public CreaturePerch getPerch() {
-    return PERCH;
+```json title="hercules_beetle.json"
+{
+  "type": "minecraft:gift",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [{ "type": "minecraft:item", "name": "minecraft:honeycomb" }]
+    }
+  ]
 }
 ```
 
-- When it spawns (8 blocks around a natural spawn, 3 around a spawn egg; never for a trap's catch) it settles on a free perch, if there is one: no gravity, not pushable, pinned in place, facing the block for a side perch.
-- On top of a plant it sits **on the plant's outline** (a tall plant's upper half), so a net aimed at it hits the creature, not the plant.
-- **One creature to a block**: a flower or a log holds at most one; the perch search skips blocks another creature holds.
-- It leaves the perch when its reaction starts or when it is hurt. **Breaking its perch** (or the block right above or below it: the other half of a tall flower, the next log) **startles** it: it flees at once, from the player who broke it even if they sneak (`startle(player)`, for 2 seconds). A perch that goes by itself makes a `TAKE_OFF` creature take off in any direction. Released creatures are not perched.
-- `CatchableCreatureRenderer` draws a side-perched creature tilted nose up, its belly on the block.
-- `isPerched()` and `getPerchFace()` are synced: a model can fold its wings while perched.
-- `PERCH.isNear(level, pos, radius)` makes a spawn rule that only lets it spawn near a perch.
+Without the file, the creature is caught, and the player gets nothing.
 
-## Flying creatures that land
+To add to it, to refuse it, or to give experience to a [profession](../professions/index.md):
 
-A `CatchableFlyingCreature` spawned in the air stays airborne. One that overrides `canLand()` to `true` (a bird, a butterfly) comes down now and then onto **solid ground** (never water: over the sea it keeps flying), rests 20 to 60 seconds, then flies again. `isResting()`, `land()` and `takeOff()` expose it.
+<!-- code: CreatureEvents#captured title="CreatureCaptureEvent" -->
 
-## Released creatures
+### Let it go { #released-creatures }
 
-A creature item can put its creature back into the world:
+<!-- code: CreatureEvents#release title="on the server" -->
 
-```java
-HerculesBeetleEntity beetle = CatchableCreature.release(MyEntities.HERCULES_BEETLE.get(), serverLevel, pos, player.getYRot(), variant);
+A creature let go does not fear players and never disappears. Check `isReleased()` if it must not pay twice.
+
+### A hunter's light step { #a-players-quiet-step }
+
+<!-- code: CreatureEvents#quiet title="your mod's constructor" -->
+
+## A trap { #declaring-a-trap }
+
+A block that waits, then closes on a creature. The player comes back and takes it.
+
+<!-- code: MyCreatures#trap title="MyCreatures.java" -->
+
+A fifth argument, a [profession](../professions/index.md), keeps it for that trade. The block needs four `facing` models, and the same four with `caught=true`.
+
+What it may catch:
+
+```json title="data/mymod/trapping/hercules_beetle.json"
+{
+  "entity": "mymod:hercules_beetle",
+  "weight": 10,
+  "biomes": ["#minecraft:is_jungle"],
+  "requires_sky": true,
+  "traps": ["mymod:trap"]
+}
 ```
 
-A released creature (`isReleased()`, saved) **does not react to players** and never despawns. Check `isReleased()` in your `CreatureCaptureEvent` handler if catching it again should not pay twice.
+`traps` and `biomes` may be left out: any trap, any biome of the Overworld. `dimensions` works as above, and `requires_sky` is false if absent. The catch goes through `capture`, with the same loot and the same event.
 
-Writing, registering, spawning and capturing one: [Writing a catchable creature](writing-a-creature.md).
+## See also
+
+- [Ready-made beasts](beasts.md)
+- [Register an entity](index.md)
+- [Command and saved data](../professions/command-and-saves.md): the advancement of a capture

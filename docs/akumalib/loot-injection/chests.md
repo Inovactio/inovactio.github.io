@@ -1,97 +1,116 @@
-# Chests: `akumalib:roll_table`
+---
+title: Chests and village pools
+description: Add your items to the chests of the game or of another mod with JSON files, and your buildings to another mod's villages.
+classes: [AkumaJigsaw]
+---
 
-A chest places **every** stack it rolled, so extending one from the outside is simply adding a roll on top. Forge's global loot modifiers are the supported way to do that, and they need a codec registered in Java. That codec is the same for every addon, so AkumaLib registers it as `akumalib:roll_table` and your addon ships JSON only.
+# Chests and village pools
 
-!!! danger "Not for Devil Fruit boxes"
-    Boxes are handled automatically, and a modifier on a box gives the wrong odds. See [Devil Fruit boxes](devil-fruit-boxes.md).
-
-## The three files
-
-Copy-ready templates live in `examples/loot-injection/` in the repository, each with its instructions in a `_comment` key. Minecraft ignores unknown keys in these files, so the comments cost nothing at runtime.
-
-| File | Goes to |
+| You want | Use |
 |---|---|
-| Forge's modifier index | `data/forge/loot_modifiers/global_loot_modifiers.json` |
-| the modifier | `data/<yourmod>/loot_modifiers/<name>.json` |
-| the table it rolls | `data/<yourmod>/loot_tables/<path>.json` |
+| my item in the chests of dungeons | [three JSON files](#the-three-files) |
+| my tree or my house in another mod's village | [`AkumaJigsaw`](#jigsaw) |
+| my fruit in the Devil Fruit boxes | [the box files](devil-fruit-boxes.md), not this |
 
-### 1. The index
+## In a chest { #the-three-files }
 
-```json title="data/forge/loot_modifiers/global_loot_modifiers.json"
-{
-  "replace": false,
-  "entries": [
-    "yourmod:simple_dungeon"
-  ]
-}
-```
+No Java. AkumaLib has the piece that is missing, `akumalib:roll_table`.
 
-This is the one file Forge **merges** across every installed mod.
+### 1. The list { #1-the-index }
 
-!!! danger "Keep `replace` at `false`"
-    `"replace": true` discards every loot modifier declared by every other mod.
+=== "Minecraft 1.21.1"
 
-!!! warning "A modifier that is not listed here is never read"
-    No error and no warning: an unlisted modifier file simply does nothing. It is the first thing to check when a modifier seems ignored.
-
-### 2. The modifier
-
-```json title="data/yourmod/loot_modifiers/simple_dungeon.json"
-{
-  "type": "akumalib:roll_table",
-  "conditions": [
+    ```json title="data/neoforge/loot_modifiers/global_loot_modifiers.json"
     {
-      "condition": "forge:loot_table_id",
-      "loot_table_id": "minecraft:chests/simple_dungeon"
+      "replace": false,
+      "entries": ["mymod:simple_dungeon"]
     }
-  ],
-  "table": "yourmod:inject/simple_dungeon"
-}
-```
+    ```
 
-!!! note "On 1.21.1 (NeoForge)"
-    The index is `data/neoforge/loot_modifiers/global_loot_modifiers.json`, the condition `neoforge:loot_table_id`, and your tables go in `loot_table`, singular. The rest is the same, `akumalib:roll_table` included. See [Datapacks](../../moving-to-1.21.1.md#datapacks).
+=== "Minecraft 1.20.1"
 
-- `conditions` aims the modifier. `forge:loot_table_id` passes only while the named table is the one being rolled; without it, the modifier fires on every loot table in the game.
-- `table` is the table of yours to roll on top.
-- `mode` is optional; see below.
+    ```json title="data/forge/loot_modifiers/global_loot_modifiers.json"
+    {
+      "replace": false,
+      "entries": ["mymod:simple_dungeon"]
+    }
+    ```
 
-### 3. The table it rolls
+!!! danger "`replace` stays at `false`"
+    With `true`, the chests of all the other mods lose their additions.
 
-```json title="data/yourmod/loot_tables/inject/simple_dungeon.json"
+### 2. Which chest { #2-the-modifier }
+
+=== "Minecraft 1.21.1"
+
+    ```json title="data/mymod/loot_modifiers/simple_dungeon.json"
+    {
+      "type": "akumalib:roll_table",
+      "conditions": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/simple_dungeon"
+        }
+      ],
+      "table": "mymod:inject/simple_dungeon"
+    }
+    ```
+
+=== "Minecraft 1.20.1"
+
+    ```json title="data/mymod/loot_modifiers/simple_dungeon.json"
+    {
+      "type": "akumalib:roll_table",
+      "conditions": [
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "minecraft:chests/simple_dungeon"
+        }
+      ],
+      "table": "mymod:inject/simple_dungeon"
+    }
+    ```
+
+Without the condition, your items go in every loot table of the game: the chests, the monsters, the blocks.
+
+### 3. What it adds { #3-the-table-it-rolls }
+
+The folder is `loot_table` on 1.21.1, `loot_tables` on 1.20.1:
+
+```json title="data/mymod/loot_table/inject/simple_dungeon.json"
 {
-  "type": "minecraft:empty",
+  "type": "minecraft:chest",
   "pools": [
     {
       "rolls": 1,
-      "bonus_rolls": 0.0,
-      "conditions": [
-        { "condition": "minecraft:random_chance", "chance": 0.2 }
-      ],
-      "entries": [
-        { "type": "minecraft:item", "name": "yourmod:my_item" }
-      ]
+      "conditions": [{ "condition": "minecraft:random_chance", "chance": 0.2 }],
+      "entries": [{ "type": "minecraft:item", "name": "minecraft:diamond" }]
     }
   ]
 }
 ```
 
-In a chest, both numbers mean what they look like: `chance` is how often your pool adds anything at all, and `rolls` is how many items it adds when it does.
+One chest out of five has one.
 
-!!! warning "Rolling your table"
-    1. **The table's own top-level `functions` are skipped.** The table is rolled the way vanilla nests one table inside another, which does not apply table-wide functions. Pool-level and entry-level conditions and functions do apply, so put anything table-wide on the pool instead.
-    2. **A typo in `table` is silent.** An unknown table id rolls as an empty table: the chest generates its normal loot and yours never appears.
+For a Devil Fruit, put `"functions": [{ "function": "mineminenomi:fruit_already_exists" }]` on the entry, as Mine Mine no Mi does. Without it, a world with one fruit of each kind gets a second one.
 
-## `mode`
+| Nothing in the chest? | Look at |
+|---|---|
+| the modifier does nothing | the list of step 1: a file that is not in it is never read |
+| the chest has its usual loot only | the name in `table`: a wrong one gives an empty table, without an error |
+| the `functions` at the top of the table do nothing | write them in the pool |
 
-| `"mode"` | Where your roll goes | For |
-|---|---|---|
-| `"append"` (default) | after the existing loot | chests, and any container that places everything |
-| `"compete"` | **before** the existing loot | a container that keeps only its first match |
+`"mode": "compete"` puts your items first instead of last, for a container that keeps only one. In a chest, leave it out.
 
-An unknown mode is an error, not a silent fall back to `append`.
+## In a village: AkumaJigsaw { #jigsaw }
 
-!!! warning "`compete` changes what the odds mean"
-    In `compete`, the chance of your table stops meaning "how many of mine" and starts meaning "the share of the one stack the container hands out that is mine". A table written for `compete` wants a **single** pool with a single chance: a second pool can only replace the first at the front of the list.
+A village is made of pools of pieces. A data pack can only replace the whole pool of another mod. This adds to it:
 
-    Use `compete` only for a container that behaves like a box but whose pool you cannot reach. For Devil Fruit boxes, the automatic injection is strictly better.
+<!-- code: JigsawExamples#main title="your mod's constructor" -->
+
+The first form places a placed feature, a tree for example: give it one without a biome or a rarity of its own. The number is its weight among the others. A pool that does not exist is skipped, with a line in the log.
+
+## See also
+
+- [Devil Fruit boxes](devil-fruit-boxes.md)
+- [Terrain of your own](../worldgen/index.md)

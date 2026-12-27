@@ -83,6 +83,6 @@ A body sinks in `LIQUID_SYRUP` and wades slowly. Give `AkumaEffects.LIQUID_SYRUP
 
 ## See also
 
-- [Blocks](../utilities/blocks.md): `TemporaryBlocks`, for a smaller change
+- [Blocks placed for a while](../utilities/blocks.md): `TemporaryBlocks`, for a smaller change
 - [Zones that change the ground](spreading-blocks.md)
 - [Fog of a biome](../utilities/effects.md#shortsight)

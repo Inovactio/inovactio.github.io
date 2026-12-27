@@ -96,5 +96,5 @@ A name, a place, a colour, and how long, in ticks. Each marker sits at the top o
 
 ## See also
 
-- [Blocks](../utilities/blocks.md)
-- [Protected areas](../utilities/protection.md)
+- [Blocks placed for a while](../utilities/blocks.md)
+- [Protected areas](../utilities/blocks.md#protection)

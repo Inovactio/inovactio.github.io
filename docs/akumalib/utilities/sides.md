@@ -57,4 +57,4 @@ Wolves, cats, horses and the creatures tamed by Mine Mine no Mi are known alread
 ## See also
 
 - [Find a target](targeting.md)
-- [Decoys](../entities/decoys.md)
+- [Decoys and squads](../entities/decoys.md)

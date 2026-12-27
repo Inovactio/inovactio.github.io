@@ -1,61 +1,84 @@
+---
+title: Professions
+description: Add a trade that players level up in, give its experience, set its curve and its perks, and follow the server's choice of one trade or all of them.
+classes: [Profession, ProfessionKind, ProfessionCurve, ProfessionProgress, AkumaProfessions, ProfessionXpEvent, ProfessionLevelUpEvent, ProfessionChangeEvent, ProfessionUnlocks, ProfessionXpBoostEffect, AkumaAmounts]
+---
+
 # Professions
 
-AkumaLib gives an addon **professions**: trades a player levels up in by doing things, such as a cook, a fisher or a hunter. The library owns the registry, the player's XP, the levels, the client sync and a test command. Your addon declares the professions and decides what grants XP.
+A cook, a fisher, a hunter: trades with levels, from 1 to 100. AkumaLib keeps the experience, the levels, the screen and the save. You say which trades there are, and what gives experience.
 
-!!! tip "Crafting professions"
-    For the block where a crafting profession makes its recipes, see [Workstations](workstations.md).
+## Declare one { #declaring-a-profession }
 
-!!! info "Nothing here is tied to one addon"
-    The library ships no profession of its own. Two addons can each declare theirs, and a player levels in all of them side by side.
+<!-- code: MyProfessions#main title="MyProfessions.java" -->
 
-## Declaring a profession
+Load the class in your mod's constructor, and put `MyContent.REGISTRY.PROFESSIONS` on the bus. Without that, the profession does not exist, or the game stops as it starts. Its name is the text `profession.mymod.fisher`.
 
-Professions live in the `akumalib:professions` registry. Your `AkumaRegistry` carries a `PROFESSIONS` deferred register for it:
+`ProfessionKind.CRAFTING` makes things at a [workstation](workstations.md), `GATHERING` takes them from the world.
 
-```java
-public class MyProfessions {
+## Give experience { #reading-and-granting-xp }
 
-    public static final RegistryObject<Profession> FISHER = MyRegistry.REGISTRY.registerProfession(
-            "Fisher", () -> new Profession(ProfessionKind.GATHERING));
+<!-- code: MyProfessions#xp title="server; the level is known on both sides" -->
 
-    public static final RegistryObject<Profession> COOK = MyRegistry.REGISTRY.registerProfession(
-            "Cook", () -> new Profession(ProfessionKind.CRAFTING));
+`getProgress(player, profession)` has what a bar needs. On the client, only the player's own levels are known.
 
-    public static void init() {
-    }
-}
-```
+In Crew mode, `addXp` gives nothing for a trade the player does not have: no need to check first. For a tool, a door or a screen, check:
 
-```java
-// in your mod constructor
-MyRegistry.REGISTRY.PROFESSIONS.register(modEventBus);
-MyProfessions.init();
-```
+<!-- code: MyProfessions#may title="on both sides" -->
 
-!!! warning "Put `PROFESSIONS` on your mod bus"
-    A deferred register that never reaches the bus fails silently: the professions are simply never registered, and `/profession` does not list them.
+### Change what is given { #events }
 
-The registry name comes from the display name (`"Fisher"` gives `fisher`). The display name is read from the key `profession.<modid>.<name>`, which your `en_us.json` must define:
+<!-- code: MyProfessions#event title="ProfessionXpEvent" -->
 
-```json
-"profession.mymod.fisher": "Fisher"
-```
+`ProfessionLevelUpEvent` comes after a level: one gain may pass several, so compare `getOldLevel()` and `getNewLevel()`.
 
-| Constructor argument | Default | Meaning |
-|---|---|---|
-| `ProfessionKind` | required | `CRAFTING` (makes things at a workstation) or `GATHERING` (takes things from the world) |
-| `maxLevel` | `100` | the last level |
-| `defaultCurve` | `ProfessionCurve.DEFAULT` | the XP curve used when no data pack overrides it |
+A dish that gives more experience:
 
-## In this section
+<!-- code: MyProfessions#boost title="for a meal" -->
 
-| Page | What it covers |
+## The curve { #levels-and-the-xp-curve }
+
+From level L to the next: 50 × L^1.5. So 50 for the first level, 49,252 for the last, and 1,975,061 in all.
+
+| Where | How |
 |---|---|
-| [Levels and XP](levels-and-xp.md) | the XP curve, data pack curves, server settings and XP multipliers, what a death costs, reading and granting XP, events |
-| [The screen, perks and XP boosts](screen-perks-and-boosts.md) | the professions screen, perks and unlocks, XP boosts from effects |
-| [Solo and Crew modes](solo-and-crew.md) | `canPractice`, choosing and changing a profession |
-| [The `/profession` command and what is saved](command-and-saves.md) | the test command, the player's saved data |
-| [Workstations](workstations.md) | the block where a crafting profession makes its recipes |
-| [Advancements](advancements.md) | the three advancement triggers AkumaLib fires: levels, workstation crafts, creature captures |
-| [Gathering](gathering.md) | fruit trees, crops and profession-only blocks |
-| [Talent webs](talent-webs.md) | points spent in a profession's network of nodes |
+| your code | `new Profession(kind, 100, new ProfessionCurve(40, 1.4))` |
+| a data pack | `data/mymod/professions/fisher.json`: `{"base_xp": 40, "exponent": 1.4}` |
+| the server | <span id="server-settings-curves-and-xp-multipliers"></span>`curves`, in [`akumalib-server.toml`](../core-concepts/index.md#server-file). It wins over the two others |
+
+Only the experience is saved. Change the curve, and the levels of everybody follow.
+
+In the same file: `xpMultiplier` for all the trades, <span id="what-a-death-costs"></span>`deathXpLoss` for what a death costs (`KEEP`, `PERCENT` or `ALL`).
+
+## All of them, or one? { #solo-and-crew }
+
+`professionMode`, in the same file:
+
+| Mode | What |
+|---|---|
+| `SOLO` | a player practises them all |
+| `CREW` | one per player, chosen in the [character creator](../utilities/character-creator.md) or on the professions screen |
+| `AUTO` | Solo when playing alone or on a local network, Crew on a server |
+
+`maxTrades` lets a player have more than one in Crew mode, the next one at level `nextTradeLevel` of the last.
+
+!!! danger "`choose` and `reset` set all the trades back to zero"
+    To add a trade, use `takeNext`; to change one, `forget(player, old, new)`. `ProfessionChangeEvent` comes before each of them, and may refuse it.
+
+## Its page { #perks-and-unlocks }
+
+The **K** key opens the list, and a click opens the page of a trade. It shows:
+
+- the **perks**, given by `withPerk(level, text)`. It is only a line: giving the bonus is your work;
+- the **titles**, given by [`withTitle`](../utilities/titles.md);
+- what each level opens: AkumaLib lists its recipes, seeds and blocks by itself. For anything else:
+
+<!-- code: MyProfessions#unlock title="your mod's constructor" -->
+
+`withIconTexture` gives a picture instead of an item.
+
+## See also
+
+- [Workstations and gathering](workstations.md)
+- [Talent webs](talent-webs.md)
+- [Command and saved data](command-and-saves.md)

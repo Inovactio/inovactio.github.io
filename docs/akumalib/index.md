@@ -46,7 +46,7 @@ Each film is an ability of a published addon, built on the class under it.
 
 -   ![Biscuit soldiers fight for their user](../mods/missing-missing-no-mi/animations/bisu-hei-810.webp)
 
-    A squad: [`SquadAbility`](ability-base-classes/squads.md)
+    A squad: [`SquadAbility`](entities/decoys.md#squads)
 
 -   ![The Nue flies off with a body](../mods/missing-missing-no-mi/animations/nue-abduction-900.webp)
 

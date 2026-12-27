@@ -1,185 +1,86 @@
+---
+title: Projectiles
+description: Throw something that comes back, something that sticks and cuts again, or something that changes a body, and the rules of any projectile of Mine Mine no Mi.
+classes: [BoomerangProjectile, LatchingProjectile, LatchingProjectileRenderer, TransmutationProjectile]
+---
+
 # Projectiles
 
-Both library projectiles extend the base mod's `NuProjectileEntity`. Its rules apply to them, and to any projectile of your own.
-
-## Rules for any `NuProjectileEntity`
-
-### Pass the ability, and scale the damage
-
-```java
-public MyProjectile(Level level, LivingEntity thrower, IAbility ability) {
-    super(MyEntities.MY_PROJECTILE.get(), level, thrower, ability);
-    this.setDamage(AkumaAbilityHelper.scaledDamage(DAMAGE));
-    this.setMaxLife(40);
-}
-```
-
-Passing the ability makes the damage source carry the `AbilityCore`, with its Haki nature, element and source types. Without it, Logias can ignore the projectile and Haki interactions do not work. It also turns on the `x0.4` factor, which is why `setDamage` takes a scaled value. See [Damage](../core-concepts/damage.md).
-
-Quote the damage in the tooltip with `AkumaAbilityHelper.getProjectileTooltipsScaled()`.
-
-### `onHitEntity` is the class's own method, not a hook
-
-`NuProjectileEntity` declares `onHitEntity(EntityHitResult)` **and** a nested interface `IOnHitEntityEvent` with the same method. Writing `implements IOnHitEntityEvent` plus an `onHitEntity` method **overrides the class method**; it does not register a listener.
-
-What `super.onHitEntity` does, and what an override without `super` silently throws away:
-
-| Step | Lost without `super` |
+| You want | Use |
 |---|---|
-| the protected-area check | the projectile hurts inside protected areas |
-| **the damage** from `setDamage` | `setDamage` becomes dead code |
-| the knockback from `setKnockback` | no knockback |
-| the removal on the target | a non pass-through projectile flies on through it |
+| it flies out, turns, and comes back | [`BoomerangProjectile`](#boomerangprojectile) |
+| it stops on the first body and hits it several times | [`LatchingProjectile`](#latchingprojectile) |
+| it puts an effect on a body, longer on a weaker one | [`TransmutationProjectile`](#transmutationprojectile) |
+| anything else | `NuProjectileEntity`, of Mine Mine no Mi, with [the rules below](#rules) |
 
-!!! danger "Call `super`, or deal the damage yourself: never neither"
-    An override that adds an effect and forgets `super` lands the effect and never the damage, while the tooltip still advertises it.
+Each one is registered like [any entity](index.md).
 
-!!! warning "Do not also register yourself as a listener"
-    If an `onHitEntity` override calls `super`, do not add the same method with `addEntityHitEvent`: `super` dispatches the listeners, which call your method, which calls `super`, forever.
+## Throw it
 
-!!! warning "An entity hit can fire your block impact"
-    `super.onHitEntity` also calls your `onHitBlock` at the target's position. A projectile overriding both gets its block impact triggered by an entity hit; guard it with a flag.
+<!-- code: BoneThrowAbility#main title="BoneThrowAbility.java" -->
 
-### Entity hits repeat every tick
+`ProjectileComponent` shoots it from the user, where they look.
 
-Each tick, the projectile sweeps its path and calls `onHitEntity` for **every** entity it finds, keeping no record of what it already hit. The only thing that normally stops a second hit is the removal at the end of `super.onHitEntity`, and that is skipped when:
+## Comes back: BoomerangProjectile { #boomerangprojectile }
 
-- the projectile passes through entities;
-- the shot is point-blank (its first two ticks);
-- the override does not call `super`.
+<!-- code: BoneProjectile#main title="BoneProjectile.java" -->
 
-!!! danger "A pass-through projectile hits once per target per tick"
-    If the impact must happen once, track the targets yourself in a `Set<UUID>`, as `BoomerangProjectile` does.
+- It flies straight, goes through bodies, and hits each of them once on the way out and once on the way back.
+- It turns after `setOutboundTicks` ticks (20 if you say nothing), or on the first block. On the way back, a block ends it.
+- The thrower catches it 2 blocks away. If they die or leave, it disappears.
+- `turnBack()` turns it now. `isReturning()` tells which way it goes.
 
-### Block hits remove the projectile for you
+## Sticks and hits again: LatchingProjectile { #latchingprojectile }
 
-After your `onHitBlock`, `onHit` removes a projectile that does not pass through blocks. You do not need `discard()` for a block impact, and an early `return` from `onHitBlock` does **not** keep the projectile alive: override `onHit` for that, as `BoomerangProjectile` does.
+A saw, a drill: it stops on the first body and hits it several times.
 
-### An explosion needs the component on the parent ability
+<!-- code: BladeProjectile#main title="BladeProjectile.java" -->
 
-A projectile calling `ExplosionComponent.createExplosion(ability, ...)` depends on **the ability** having registered an `ExplosionComponent`:
+- `setLatchHits(blows, ticks)`: the first contact counts as a blow. Never less than 10 ticks between two: sooner, the game ignores the blow.
+- Once it has stopped on a body, it follows it and hits nobody else.
+- `isLatched()` and `getLatchedTarget()` tell where it is.
 
-```java
-private final ExplosionComponent explosionComponent = new ExplosionComponent(this);
-// in the ability's constructor
-this.addComponents(this.projectileComponent, this.explosionComponent);
-```
+Hide it while it is on the body, or it looks planted there:
 
-!!! danger "Forget it and nothing explodes"
-    The helper throws, prints the stack trace to the console, and returns. The projectile flies and expires normally, and nothing reaches the log files. Treat a silent no-op from a base mod component helper as a missing `addComponents` until proven otherwise.
+<!-- code: EntityClient#blade title="your listener of RegisterRenderers, on the client" -->
 
-## `BoomerangProjectile`
+## Changes a body: TransmutationProjectile { #transmutationprojectile }
 
-A projectile that flies out, turns around and comes back to whoever threw it, **hitting on both legs** of the trip. It reuses the steering of the base mod's chakram, but extends `NuProjectileEntity`, so its damage goes through the ability pipeline like any Devil Fruit technique.
+<!-- code: TransmutingShot#main title="TransmutingShot.java" -->
 
-```java title="MyBoneProjectile.java"
-public class MyBoneProjectile extends BoomerangProjectile {
+15 damage, a flight of 32 ticks, then the effect. It lasts 7.5 seconds on a body as strong as the thrower or stronger, up to 1 minute when the thrower has 10,000 Doriki more. For your own rule, override `calculateEffectDuration(target)`. The ability that goes with it is [`TransmutationAbility`](../ability-base-classes/items-and-blocks.md#transmutationability).
 
-    private static final float DAMAGE = 6.0F;
+## The rules of any projectile { #rules }
 
-    public MyBoneProjectile(EntityType type, Level level) {
-        super(type, level);
-    }
+They hold for a class of yours that extends `NuProjectileEntity`, and for the three above.
 
-    public MyBoneProjectile(Level level, LivingEntity thrower, IAbility ability) {
-        super(MyEntities.BONE.get(), level, thrower, ability);
-        this.setDamage(AkumaAbilityHelper.scaledDamage(DAMAGE));
-        this.setOutboundTicks(15);
-    }
-}
-```
+### Damage { #pass-the-ability-and-scale-the-damage }
 
-Fire it like any projectile, through the ability's `ProjectileComponent`.
+- Give the ability to the constructor. Without it the blow has no Haki and no element, and a Logia may ignore it.
+- `setDamage(AkumaAbilityHelper.scaledDamage(6.0F))` for 6 health points: [Damage](../core-concepts/damage.md).
+- In the tooltip, show it with `AkumaAbilityHelper.getProjectileTooltipsScaled()`.
 
-### How the trip works
+### Something more on a hit { #onhitentity-is-the-classs-own-method-not-a-hook }
 
-| Phase | Behaviour |
-|---|---|
-| out | flies flat (no gravity) and passes through entities |
-| turn | after `setOutboundTicks` ticks (default `20`), or when it hits a block on the way out |
-| back | steers towards the thrower's eyes, slowing slightly each tick |
-| end | caught within 2 blocks of the thrower, or dropped if it hits a block on the way back |
+<!-- code: OwnProjectile#hit title="in your projectile" -->
 
-- **Each target is hit once per leg**: the record of hit targets is cleared at the turn.
-- **The lifetime follows the outbound time**: four times it, so a long throw cannot expire on the way home. `setOutboundTicks` keeps both in step.
-- **A thrower who died, logged out or became a spectator** makes the boomerang disappear rather than circle forever.
-- `turnBack()` turns it around early; calling it twice does nothing. `isReturning()` tells which leg it is on.
+!!! danger "Keep the line `super.onHitEntity(hit)`"
+    It deals the damage, pushes the body, respects the protected areas and ends the projectile. Without it, the projectile shows a damage it never deals.
 
-!!! warning "Call `super` in your own `onHitEntity`"
-    The class overrides `onHitEntity` to allow one hit per target per leg, and `super` there is what deals the damage. An override of your own must call `super.onHitEntity(result)` too.
+- A projectile that goes through bodies touches the same one **every tick**. Remember whom you have hit.
+- A hit on a body also calls your `onHitBlock`, at the place of the body.
+- Do not write `addEntityHitEvent(100, this::onHitEntity)`: it would call itself for ever.
 
-## `LatchingProjectile`
+### On a block { #block-hits-remove-the-projectile-for-you }
 
-*Since 2.11.0.* A projectile that **latches** onto the first living body it meets and hits it several times: a blade
-that keeps cutting, a drill that keeps boring. Each hit goes through `NuProjectileEntity#onHitEntity`, so the whole
-ability pipeline applies (the ×0.4 factor, Haki, source types, hit events).
+The projectile ends by itself after `onHitBlock`, unless `setPassThroughBlocks()` was called. To keep it alive, override `onHit`.
 
-```java title="MyBladeProjectile.java"
-public class MyBladeProjectile extends LatchingProjectile {
+### An explosion { #an-explosion-needs-the-component-on-the-parent-ability }
 
-    private static final float DAMAGE = 3.0F;
+The **ability** must have an `ExplosionComponent` among its components. Without it nothing explodes, and the error is only in the console.
 
-    public MyBladeProjectile(EntityType type, Level level) {
-        super(type, level);
-    }
+## See also
 
-    public MyBladeProjectile(Level level, LivingEntity thrower, IAbility ability) {
-        super(MyEntities.BLADE.get(), level, thrower, ability);
-        this.setDamage(AkumaAbilityHelper.scaledDamage(DAMAGE));
-        this.setLatchHits(3, 10);   // three hits, the contact one included, 10 ticks apart
-    }
-}
-```
-
-Wrap its renderer so it stops being drawn once it has latched:
-
-```java
-event.registerEntityRenderer(MyEntities.BLADE.get(), LatchingProjectileRenderer.hidingWhenLatched(
-        new NuProjectileRenderer.Factory().setModel(...).setColor(...)));
-```
-
-| Member | Does |
-|---|---|
-| `setLatchHits(hits, interval)` | how many hits in all, and the ticks between two; the interval is raised to `MIN_INTERVAL` (10) |
-| `isLatched()` | whether it has met its body; synced, the renderer reads it |
-| `getLatchedTarget()` | the body it latched onto, server side |
-| `onLatchedHit(target, index)` | what each hit shows, right after its damage; a sweep mark and sound by default, override for a drill or a burn |
-
-- **Before contact** it flies like any pass-through projectile. **While latched** it rides its target, so a step back
-  does not leave it behind, and ignores every other body it overlaps.
-- **The interval is never under 10 ticks.** Vanilla drops a blow landing while the target's `invulnerableTime` is above
-  10, so a shorter interval would silently lose hits. No i-frame is ever cleared.
-- **It is not drawn once latched.** A model frozen on the target reads as something stuck in it, not as repeated cuts:
-  each hit shows itself through `onLatchedHit` instead.
-
-## `TransmutationProjectile`
-
-A projectile applying a transmutation effect, whose duration grows with the **Doriki gap** between the thrower and the target.
-
-```java title="MyTransmutationProjectile.java"
-public class MyTransmutationProjectile extends TransmutationProjectile {
-
-    public MyTransmutationProjectile(EntityType type, Level level) {
-        super(type, level);
-    }
-
-    public MyTransmutationProjectile(Level level, LivingEntity thrower, Ability ability) {
-        super(MyEntities.TRANSMUTATION.get(), level, thrower, ability);
-    }
-
-    @Override
-    protected MobEffect getTransmutationEffect() {
-        return MyEffects.TRANSMUTED.get();
-    }
-}
-```
-
-The firing constructor sets a lifetime of `32` ticks and `15` real HP of damage, already scaled. On an entity hit, after `super` has dealt the damage, the effect is applied for:
-
-| Doriki of the thrower minus the target | Duration |
-|---|---|
-| zero or less | `150` ticks (7.5 seconds) |
-| between 0 and 10,000 | linear between the two |
-| 10,000 or more | `1200` ticks (1 minute) |
-
-Override `calculateEffectDuration(target)` for a different formula. Fire it from a [`TransmutationAbility`](../ability-base-classes/items-and-blocks.md#transmutationability).
+- [Register an entity](index.md)
+- [Torn ground and marks](torn-ground.md): throw a piece of the ground
+- [`WeaponTechniques`](../ability-base-classes/weapon-techniques.md)

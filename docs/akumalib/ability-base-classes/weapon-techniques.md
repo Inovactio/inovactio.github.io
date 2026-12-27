@@ -43,5 +43,5 @@ Without a sword or an axe in the main hand, the player reads "You need a sword o
 
 ## See also
 
-- [Devil Fruits on NPCs](../utilities/npc-fruits.md): fights against NPCs that a player can read
+- [NPCs with a Devil Fruit](../utilities/npc-fruits.md): fights against NPCs that a player can read
 - [Small helpers](../utilities/ability-helpers.md): bare hands that count as a blade, and claws that ignore the sword in hand

@@ -66,5 +66,5 @@ Never read the attribute itself: past 4 times a man, what forms and effects add 
 ## See also
 
 - [Forms that grow](forms.md): a form bigger than a man
-- [Races](../utilities/races.md): a race's own size
+- [Register a race](../utilities/races.md): a race's own size
 - [What SIZE does to a body](body.md): the body, its walk, its health, every setting

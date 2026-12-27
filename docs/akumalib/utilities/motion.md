@@ -93,4 +93,4 @@ The two numbers are the push along the ground and the lift, in blocks a tick. Th
 
 - [Hold and carry a body](../ability-base-classes/grabs.md)
 - [Dives, leaps and gusts](../ability-base-classes/dives-and-gusts.md): `GustAbility` blows a whole crowd back
-- [Protected areas](protection.md): before you move somebody out of one
+- [Protected areas](blocks.md#protection): before you move somebody out of one

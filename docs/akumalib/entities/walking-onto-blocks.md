@@ -1,49 +1,82 @@
-# Walking onto blocks
+---
+title: "NPCs: goals"
+description: Make an NPC walk its rounds, strike and step back, keep its fists still during a technique, and stay in a form long enough.
+classes: [WalkOntoGoal, HitAndRunGoal, HeldMelee, FormHold]
+---
 
-!!! note "AkumaLib 7.2.0, on 1.21.1 only"
-    New in AkumaLib 7.2.0, published for Minecraft 1.21.1 (NeoForge) only. The 1.20.1 line stays on 7.1.0, without it.
+# NPCs: goals
 
-*Since 7.2.0 (#904).* `com.inovactio.akumalib.api.entities.ai.WalkOntoGoal` walks a mob ONTO one block after another: a waiter to his posts, a prisoner along his way out, a guard on his rounds. Its subclass says where to stand next and what to do once there; the goal finds the way, waits when there is none, and tries again.
+!!! note "Minecraft 1.21.1 only"
+    These four classes are not in AkumaLib 7.1.0, for 1.20.1.
 
-```java
-final class RoundsGoal extends WalkOntoGoal {
-    RoundsGoal(Waiter waiter) {
-        super(waiter, 0.85D, 40, false);   // speed, ticks to wait after a way that stops short, walk it anyway
-    }
-
-    @Override
-    public boolean canUse() {
-        return ((Waiter) this.mob).post() != null;
-    }
-
-    @Override
-    protected BlockPos target() {          // asked each tick: null, nothing to do
-        return ((Waiter) this.mob).post();
-    }
-
-    @Override
-    protected void arrived(BlockPos post) {
-        ((Waiter) this.mob).nextPost();
-    }
-}
-```
-
-## What it does for you
-
-- **Onto the block itself.** The way is searched with a reach of 0 (`createPath(pos, 0)`). The game's `moveTo(x, y, z, speed)` is content with the block beside its target: a mob stopped a block short, never "arrived", and stood there until its patience ran out.
-- **A way that stops short** (`!path.canReach()`, or no path at all, as for a mob off the ground) is not walked by default: such a way ended on a chair's top. The mob waits `wait` ticks and searches again. With `walksShort`, it walks it as far as it goes first, then waits: a crowd at a door thins as it comes. `fellShort(target, n)` is told each time, `n` counted since it last arrived: give the target up there, or break out.
-- **No search while a path is under way** to the same block: asked again then, `createPath` hands back the path in progress, whatever it reaches, and sets the navigation's target as it does. A new target stops the old path first.
-- It is **ticked every tick**, and stands a `target()` that is not there yet: a goal's `tick()` runs in the very tick it starts.
-
-## What you may change
-
-| Method | By default |
+| You want | Use |
 |---|---|
-| `on(target)` | the feet in that very block, flat, and less than a block from its level (a slab, a carpet). Wider for a crowd or a big body |
-| `path(target, wide)` | the mob's navigation, reach 0, whatever `wide` |
-| `widens()` | false. True: a search that stops short is followed at once by a wide one, `path(target, true)` (a longer search range), before any wait |
-| `maySearch()` | true. A share of searches between many walkers: false, and it searches at a later tick |
-| `fellShort(target, n)` | nothing |
-| `speed()` | the speed given to the constructor |
+| walk onto a block, then onto another | [`WalkOntoGoal`](#walkontogoal) |
+| strike, go away, come back | [`HitAndRunGoal`](#hitandrungoal) |
+| no punch in the middle of a technique | [`HeldMelee`](#heldmelee) |
+| keep a form for a while | [`FormHold`](#formhold) |
 
-The goal takes the `MOVE` flag. `canUse`, `canContinueToUse`, `start` and `stop` are yours.
+For the goal that uses an ability, see [NPCs with a Devil Fruit](../utilities/npc-fruits.md#ability-goals-that-hold-on-an-npc).
+
+## Walk onto a block: WalkOntoGoal { #walkontogoal }
+
+A guard on his rounds, a waiter, a prisoner on his way out.
+
+<!-- code: RoundsGoal#main title="RoundsGoal.java, 1.21.1 only" -->
+
+It stops **on** the block. The game's own `moveTo` stops on the one beside it, and an NPC that waits to have arrived then waits for ever.
+
+When there is no way, it waits, and searches again.
+
+| Override | Usual answer | For |
+|---|---|---|
+| `on(target)` | its feet are in that block | a wider arrival, for a crowd |
+| `fellShort(target, times)` | nothing | give up, or break a wall |
+| `widens()` | false | a longer search when the first one fails: answer true, and override `path(target, wide)`, which makes it when `wide` is true |
+| `maySearch()` | true | fewer searches at once, with many walkers |
+
+## Strike and go away: HitAndRunGoal { #hitandrungoal }
+
+<!-- code: FightGoals#away title="where you build the ability, 1.21.1 only" -->
+
+| Setting | If you say nothing | What |
+|---|---|---|
+| `setNear(blocks)` | 3 | how close it fights |
+| `setStay(ticks)` | 50 | how long, before it goes |
+| `setFar(blocks)` | 10 | how far it goes |
+| `setSpeed(share)` | 1.2 | how fast, against its walk |
+| `setGiveUp(ticks)` | 60 | the longest it walks away |
+| `setRest(ticks)` | 60 | the time before it may go again |
+
+In a corner, with nowhere to go, it stays and fights. For an NPC that flies, see [`NpcFlight`](../utilities/npc-fruits.md#how-npc-fruit-users-fly).
+
+## No punch during a technique: HeldMelee { #heldmelee }
+
+An NPC goes on punching while it charges or gallops. Say when it must not:
+
+<!-- code: FightGoals#held title="1.21.1 only" -->
+
+It still walks and looks at its target. Only the punch waits.
+
+## Keep a form: FormHold { #formhold }
+
+An NPC that changes its form after each blow looks broken. Say how long it keeps each one:
+
+<!-- code: FightGoals#form title="1.21.1 only" -->
+
+| Constant | Seconds | For |
+|---|---|---|
+| `HEART`, `HEART_LONG` | 30, 40 | the form the fruit is about |
+| `MAIN` | 20 | a form to fight in. The time of a form you did not declare |
+| `SHORT`, `BURST` | 15, 10 | a charge, a way to move |
+
+Then ask before you take it off:
+
+<!-- code: FightGoals#leave title="1.21.1 only" -->
+
+`usable` says whether a technique of that form can still be used. The answer is yes when the time is over and none can. `FormHold.foe(mob, last)` gives its target, or the last one while it lives, within 64 blocks: when it answers `null`, drop the form at once. A player is never held.
+
+## See also
+
+- [NPCs with a Devil Fruit](../utilities/npc-fruits.md)
+- [Forms and their techniques](../core-concepts/morph-gates-and-stats.md)

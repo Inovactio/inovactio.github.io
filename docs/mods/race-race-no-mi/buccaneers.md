@@ -267,4 +267,4 @@ The user punches the nearest enemy in front of them and throws it far. The more 
 ## What follows the size
 
 - **Damage and reach** of every technique grow with the Buccaneer's size, and shrink back to a man's when they hunch.
-- **Cooldowns** are a little longer for a bigger body. See [Race size and slider](../../akumalib/size/race-size.md) and [Abilities that follow the size](../../akumalib/size/index.md).
+- **Cooldowns** are a little longer for a bigger body. See [Race size and slider](../../akumalib/utilities/races.md#size) and [Abilities that follow the size](../../akumalib/size/index.md).

@@ -322,7 +322,7 @@ He never uses Geppo nor Kamisori. Like every NPC's, his techniques are paced by 
 ## NPCs who use Rokushiki { #npcs }
 
 - **The Rokushiki Instructor**, above: all of the art but Geppo and Kamisori.
-- **Captains** (pirate, Marine, bandit leader) and **notorious NPCs** (vice admiral, notorious captain) of the base mod: AkumaLib has each one draw how many Rokushiki it knows, 0 to 3 (a notorious NPC 2 at most), and use them from time to time, with longer cooldowns than a player's. A captain draws from Soru, Shigan, Tekkai, Rankyaku and Kami-E; a notorious NPC from Soru, Shigan, Tekkai, Rankyaku, Geppo and Kami-E. The weights and cooldowns are a server setting: see [Fewer Rokushiki for captains and notorious NPCs](../../akumalib/utilities/npc-fruits.md#fewer-rokushiki-for-captains-and-notorious-npcs).
+- **Captains** (pirate, Marine, bandit leader) and **notorious NPCs** (vice admiral, notorious captain) of the base mod: AkumaLib has each one draw how many Rokushiki it knows, 0 to 3 (a notorious NPC 2 at most), and use them from time to time, with longer cooldowns than a player's. A captain draws from Soru, Shigan, Tekkai, Rankyaku and Kami-E; a notorious NPC from Soru, Shigan, Tekkai, Rankyaku, Geppo and Kami-E. The weights and cooldowns are a server setting: see [Fewer Rokushiki for captains and notorious NPCs](../../akumalib/utilities/npc-fruits.md#readable-fights-against-npcs).
 - **The base mod's named bosses** keep the kit and the cooldowns the base mod gives them.
 
 Rokushiki an NPC uses are the same techniques as a player's: Tekkai and Tekkai Gō guard the same, and Rokuogan goes through them the same.
