@@ -351,5 +351,8 @@
  },
  "worldgen/index.md": {
   "the-tools": "worldgen/index.md"
+ },
+ "utilities/mixin-report.md": {
+  "the-check-for-a-new-version": "utilities/mixin-report.md"
  }
 }

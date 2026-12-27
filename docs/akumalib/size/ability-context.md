@@ -32,12 +32,12 @@ The small helpers read the same context: a kit passes the man's figure, and it g
 | A shape that shuts its user in (`akumalib:size_body_shapes`: Candle House, a crouching Kamakura and Kamakura Jussoshi, a Barrier Ball laid on oneself, Great Cage, Torikago) | follows the **body**, not the reach: the whole size (`BlockShapeSize.factor(centre)`), 48 at most, when the shape is centred within a block of the user's box; the same ability aimed elsewhere keeps the reach factor. Candle House, laid by hand, is laid again grown (`BlockShapeSize.layRoundBody`), its walls as thick in proportion. A kit lists its ability in its own `size_body_shapes.json`; a hand-laid enclosure passes its man's blocks to `layRoundBody` | as the placers |
 | `AkumaShapes.disc / ball` | the radius (`AkumaSize.reach`), up to 48 | pass the man's figure |
 | `AkumaShapes.strip(..., halfWidth, length)`, `layDisc`'s `up`, `down` | by `AkumaSize.factor`, up to 48: lengths, not search radii, so not taken for a kit's sized radius | `WaveAbility.sizedHalfWidth()` or a value from `AkumaSize.reach` stays |
-| `GroundLayers.spareAround(..., radius, ...)` | its search, as any search in the context | a radius from `AkumaSize.reach` (Missing's Kuri Kuri) is kept |
+| `GroundLayers.spareAround(..., radius, ...)` | its search, as any search in the context | a radius from `AkumaSize.reach` is kept |
 | The base mod's `WyHelper.getNearbyBlocks(Entity or BlockPos, ..., radius)` | the radius (or the three sizes), up to 48; the scan reads its cube | a scan inside `BlockScan.manSize(() -> ...)` stays: water, safe ground (Nekkai Jigoku's water) |
 
 Of the base mod's 18 callers of `getNearbyBlocks`, 13 run inside an ability and grow: the tramples of Deka and Mammoth, Karakuni's fire (9; AkumaLib reads only the fire, where a chunk section may hold some), Cien Fleur Stomp and Ancient Stomp (where the stomps rise, what they break), Gourmet Snipe, Mogura Tonpo, Ivory Dart, Ryu no Ibuki, Rust Break, Takt, Hana's feet (with their stamp). Nekkai Jigoku's water (30) stays a man's. Four never run in an ability and never move: the fruit reborn in a chest, the poneglyph, the mobs' block avoidance, the Blue Sword's fire.
 
-The base mod's rays read the same context (`RaySize`): `WyHelper.rayTraceBlocksAndEntities(entity, length[, box])`, `rayTraceBlocks`, `rayTraceEntities` (the instant shot), `rayTraceBlockSafe`, and vanilla's `Entity.pick(length, ...)`, cast from the user whose ability runs, reach the length x its reach factor: a giant's ray of 4 ends 10.3 blocks from its eyes. Their callers in the base mod (40), Missing (2) and InoFruits (11), the six default-length ones aside, and Missing's 9 `pick`, follow without a change.
+The base mod's rays read the same context (`RaySize`): `WyHelper.rayTraceBlocksAndEntities(entity, length[, box])`, `rayTraceBlocks`, `rayTraceEntities` (the instant shot), `rayTraceBlockSafe`, and vanilla's `Entity.pick(length, ...)`, cast from the user whose ability runs, reach the length x its reach factor: a giant's ray of 4 ends 10.3 blocks from its eyes. What already calls them follows without a change.
 
 | Left as written | Why |
 |---|---|
@@ -50,4 +50,4 @@ The base mod's rays read the same context (`RaySize`): `WyHelper.rayTraceBlocksA
 
 The grown length is marked sized, so the ray's own entity search round the user is not grown a second time.
 
-`/akumalib searchsize <player>` starts noting that player's searches (nothing is noted before it, so a server pays nothing), then lists his last searches: grown from what to what, or kept and why. In GameTests `size-guard.txt` lists the searches grown per ability, and the area test (`size-areas.txt`) measures them grown.
+`/akumalib searchsize <player>` starts noting that player's searches (nothing is noted before it, so a server pays nothing), then lists his last searches: grown from what to what, or kept and why.
