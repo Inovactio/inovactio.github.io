@@ -116,7 +116,7 @@ Every Devil Fruit: [Missing Missing no Mi](mods/missing-missing-no-mi/fruits/ind
 
     <span class="mc-version">1.20.1</span>
 
--   ![](assets/home/awaken-path.webp){ .model .fruit loading=lazy width=253 height=220 }
+-   ![](assets/home/awaken-path.webp){ .model .fruit loading=lazy width=128 height=128 }
 
     ![](assets/icons/awaken-path.png){ .card-icon } **[Awaken Path](mods/awaken-path/index.md)**
 
