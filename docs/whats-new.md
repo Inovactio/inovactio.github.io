@@ -9,6 +9,14 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
+## 2026-12-28: Sky Island 1.1.2 for 1.21.1 { #sky-island-1-1-2 }
+
+Sky Island 1.1.2 is published for **Minecraft 1.21.1** only: fixes for the fight against Enel. The requirements do not change (Mine Mine no Mi 1.21.1-0.11.1, AkumaLib 7.3.0 for 1.21.1 or newer), and a world played with 1.1.1 goes on as it is. Update the server and every client. The 1.20.1 line stays on 1.1.0.
+
+[Changelog](mods/sky-island/changelog.md#v1-1-2-1-21-1)
+
+- [Enel's Ordeal](mods/sky-island/upper-yards.md#enels-ordeal): his lightning is seen at every cast and no longer flickers, and Raigo's ball is seen before every fall
+
 ## 2026-12-26: Rework Rework no Mi 2.0.0, Missing Missing no Mi 10.0.0, Race Race no Mi 1.1.1, AkumaLib 7.4.0 for 1.21.1 { #release-2026-12-26 }
 
 Four mods move together, for **Minecraft 1.21.1** only: update them at the same time, on the server and in every player's game. The three addons do not start with an AkumaLib older than 7.4.0, whose network protocol is 31. They need Mine Mine no Mi 1.21.1-0.11.1; Sky Island, Impel Down, InoFruits and Awaken Path run on AkumaLib 7.4.0 as they are. The files and requirements: [Moving to 1.21.1](moving-to-1.21.1.md#files).
