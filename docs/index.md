@@ -52,7 +52,7 @@ Every Devil Fruit: [Missing Missing no Mi](mods/missing-missing-no-mi/fruits/ind
 
 <div class="mods" markdown>
 
--   ![](assets/home/missing-missing-no-mi.webp){ .model width=264 height=280 }
+-   ![](assets/home/missing-missing-no-mi.webp){ .model width=301 height=280 }
 
     ![](assets/icons/missing-missing-no-mi.png){ .card-icon } **[Missing Missing no Mi](mods/missing-missing-no-mi/index.md)**
 
