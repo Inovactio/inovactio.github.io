@@ -14,10 +14,10 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **1.1.2** on Minecraft 1.21.1, **1.1.0** on Minecraft 1.20.1 |
+| Version documented | **1.1.2**, on Minecraft 1.21.1 and on Minecraft 1.20.1 |
 | Mod id | `inosky` |
-| Minecraft | 1.20.1 (Forge, 1.1.0, `inosky-1.1.0.jar`) and 1.21.1 (NeoForge, 1.1.2, `inosky-1.21.1-1.1.2.jar`, a release since 1.1.1, no longer a beta): see [Moving to 1.21.1](../../moving-to-1.21.1.md#sky-island) |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island) · [1.1.0](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10138250) · [1.1.2 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10679952) · [changelog](changelog.md) |
+| Minecraft | 1.20.1 (Forge, 1.1.2, `inosky-1.1.2.jar`) and 1.21.1 (NeoForge, 1.1.2, `inosky-1.21.1-1.1.2.jar`, a release since 1.1.1, no longer a beta): see [Moving to 1.21.1](../../moving-to-1.21.1.md#sky-island) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island) · [1.1.2 for 1.20.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10699981) · [1.1.2 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10679952) · [changelog](changelog.md) |
 | Languages | English, French |
 
 !!! note "Worlds"
@@ -25,12 +25,12 @@ tags:
 
 ## Requirements
 
-| Mod | On 1.20.1 (Sky Island 1.1.0) | On 1.21.1 (Sky Island 1.1.2) |
+| Mod | On 1.20.1 (Sky Island 1.1.2) | On 1.21.1 (Sky Island 1.1.2) |
 |---|---|---|
 | Minecraft | 1.20.1 | 1.21.1 |
 | Loader | Forge **47.4.2** or later | NeoForge **21.1.208** or later, Java 21 |
 | [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | 0.11.6: an older one is refused at start, with its name | **`1.21.1-0.11.1`** or later: Sky Island 1.1.1 and newer do not start with 0.11.0 |
-| [AkumaLib](../../akumalib/index.md) | **7.1.0** or later | **7.3.0 for 1.21.1** or later |
+| [AkumaLib](../../akumalib/index.md) | **7.1.0** or later (7.1.1 is recommended) | **7.3.0 for 1.21.1** or later |
 | [Race Race no Mi](../race-race-no-mi/index.md) | optional | optional (1.1.0 for 1.21.1) |
 | [Valkyrien Skies 2](https://www.curseforge.com/minecraft/mc-mods/valkyrien-skies) | optional (2.4.11 or later) | none: Valkyrien Skies has no 1.21.1 version |
 

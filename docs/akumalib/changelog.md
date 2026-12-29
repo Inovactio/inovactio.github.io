@@ -1,6 +1,27 @@
 # Changelog
 
-Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). Up to 7.1.0, the 1.21.1 files kept the version number of the 1.20.1 version they were ported from; 7.2.0, 7.3.0 and 7.4.0 are published for 1.21.1 only. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). Up to 7.1.0, the 1.21.1 files kept the version number of the 1.20.1 version they were ported from; 7.2.0, 7.3.0 and 7.4.0 are published for 1.21.1 only, and 7.1.1 for 1.20.1 only. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+
+## 7.1.1 { #v7-1-1 }
+
+<small>Released for Minecraft 1.20.1 (Forge), 2026-12-28 · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/10699972)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Six fixes for Minecraft 1.20.1.</strong> No new content and no balance change.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer and <strong>Mine Mine no Mi 0.11.6</strong> or newer. JEI, EMI and Curios
+are optional.</p>
+<p>The network protocol is the same as in 7.1.0, and worlds are kept. The fixes work from the server.</p>
+<hr />
+<h2>Fixed</h2>
+<ul>
+<li><strong>Flying with a Devil Fruit</strong> for more than 4 seconds no longer kicks you from servers with <code>allow-flight=false</code>.</li>
+<li><strong>Challenges</strong>: personal stores and furnaces from addons are no longer lost or doubled in a challenge.</li>
+<li><strong>Server freeze</strong>: the server no longer freezes when an NPC's target is teleported far away.</li>
+<li><strong>Server crash</strong>: the server no longer crashes when some bosses are hit just as they spawn.</li>
+<li><strong>Long-bodied forms</strong>: you keep your ability bar if you log out while in one.</li>
+<li><strong>Marines' prison</strong>: the world border no longer kills prisoners.</li>
+</ul>
+</div>
 
 ## 7.4.0 for Minecraft 1.21.1 { #v7-4-0-1-21-1 }
 

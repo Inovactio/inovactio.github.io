@@ -1,6 +1,47 @@
 # Changelog
 
-Every Missing Missing no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 9.1.0 for 1.21.1 was a beta; 9.2.0, the first stable version on 1.21.1, and 10.0.0 are for 1.21.1 only, and 1.20.1 stays at 9.1.0. The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all).
+Every Missing Missing no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 9.1.0 for 1.21.1 was a beta; 9.2.0, the first stable version on 1.21.1, and 10.0.0 are for 1.21.1 only, and 9.1.1 and 9.1.2 are for 1.20.1 only. The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all).
+
+## 9.1.2 { #v9-1-2 }
+
+<small>Released for Minecraft 1.20.1 (Forge), 2026-12-29 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10700866)</small>
+
+<div class="changelog-body" markdown="0">
+<p>The 26 new Devil Fruit icons were missing from 9.1.1. They are here now.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib 7.1.0</strong> or newer.
+Client and server. Curios is optional, 5.2.0 or newer.</p>
+<p>Worlds are kept. Nothing else changes from 9.1.1.</p>
+<hr />
+<h2>Fixed</h2>
+<ul>
+<li><strong>26 Devil Fruits</strong> now show their new icons.</li>
+</ul>
+</div>
+
+## 9.1.1 { #v9-1-1 }
+
+<small>Released for Minecraft 1.20.1 (Forge), 2026-12-28 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10699977)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>New fruit icons, new looks for the failed SMILEs, and fixes for Minecraft 1.20.1.</strong> No new fruit and no balance change.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi 0.11.6</strong> and <strong>AkumaLib 7.1.0</strong> or newer.
+Client and server. Curios is optional, 5.2.0 or newer.</p>
+<p>Missing 9.1.1 works with AkumaLib 7.1.0, but updating both together is recommended: AkumaLib 7.1.1 has fixes for flying
+fruits and long-bodied forms.</p>
+<p>Worlds are kept. Players need this version to see the new icons and models.</p>
+<hr />
+<h2>Changed</h2>
+<ul>
+<li><strong>26 Devil Fruits</strong> have new icons.</li>
+<li><strong>The 48 failed SMILE forms</strong> have new models and textures, closer to Minecraft's own style. Their techniques and stats
+  are unchanged.</li>
+</ul>
+<h2>Fixed</h2>
+<ul>
+<li><strong>Uo Uo no Mi, Model: Seiryu</strong>: if you die as the dragon, you now really die and can respawn at once.</li>
+<li><strong>Tatsumaki, Tatsumaki Kaifu and Karasu Hiko</strong> no longer get players kicked from servers with <code>allow-flight=false</code>.</li>
+</ul>
+</div>
 
 ## 10.0.0 for Minecraft 1.21.1 { #v10-0-0-1-21-1 }
 

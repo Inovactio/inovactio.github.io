@@ -1,6 +1,24 @@
 # Changelog
 
-Every Sky Island release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 1.1.0 for 1.21.1 was a beta and kept the version number of the 1.20.1 version it was ported from; 1.1.1 and 1.1.2 are published for 1.21.1 only, and 1.1.1 is the first release (no longer a beta) there. Both lines are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all).
+Every Sky Island release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 1.1.0 for 1.21.1 was a beta and kept the version number of the 1.20.1 version it was ported from; 1.1.1 is published for 1.21.1 only, and is the first release (no longer a beta) there; 1.1.2 is on both, each with its own notes. Both lines are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/all).
+
+## 1.1.2 { #v1-1-2 }
+
+<small>Released for Minecraft 1.20.1 (Forge), 2026-12-28 · [Download](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island/files/10699981)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Enel's lightning can be seen at every attack.</strong> A small update for the fight against Enel on Minecraft 1.20.1.</p>
+<p>Requires Minecraft <strong>1.20.1</strong>, Forge <strong>47.4.2</strong> or newer, <strong>Mine Mine no Mi</strong> 0.11.6 and <strong>AkumaLib 7.1.0</strong> or newer (7.1.1 is recommended). Client and server. Race Race no Mi is optional.</p>
+<p>Worlds are kept. There is no 1.1.1 for Minecraft 1.20.1: this version follows 1.1.0.</p>
+<hr />
+<h2>Fixed</h2>
+<ul>
+<li><strong>Enel's lightning</strong>: El Thor, Sango, Hino and Julungul now show their lightning every time he uses them. Before, only the first ones of a fight could be seen.</li>
+<li><strong>Raigo</strong>: Enel's ball now shows before every fall, not only the first one.</li>
+<li><strong>Hard Ordeal</strong>: if Enel's giant form ends, he can now take it again after 50 seconds. Before, it never came back.</li>
+<li><strong>Flickering</strong>: Enel's lightning is easier on the eyes. It no longer changes shape many times a second, and the rays of Raigo's ball stay away from your face. His flames now wait for his lightning to end. Damage is the same.</li>
+</ul>
+</div>
 
 ## 1.1.2 for Minecraft 1.21.1 { #v1-1-2-1-21-1 }
 
