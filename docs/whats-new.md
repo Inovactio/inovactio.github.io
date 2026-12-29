@@ -9,11 +9,12 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
-## 2026-12-28: fixes for 1.20.1 { #fixes-1-20-1 }
+## 2026-12-29: fixes for 1.20.1 { #fixes-1-20-1 }
 
 New versions for **Minecraft 1.20.1**, with fixes and no balance change. Worlds are kept. Update the server and every client.
 
 - **AkumaLib 7.1.1** ([changelog](akumalib/changelog.md#v7-1-1)): a long Devil Fruit flight no longer has its player kicked, and a server crash and a freeze are gone
+- **Missing Missing no Mi 9.1.2** ([changelog](mods/missing-missing-no-mi/changelog.md#v9-1-2)): new icons for 26 fruits, new looks for the 48 failed SMILE forms, and fixes
 - **Sky Island 1.1.2** ([changelog](mods/sky-island/changelog.md#v1-1-2)): in [Enel's Ordeal](mods/sky-island/upper-yards.md#enels-ordeal), his lightning is seen at every cast and no longer flickers, and Raigo's ball is seen before every fall
 
 ## 2026-12-28: Sky Island 1.1.2 for 1.21.1 { #sky-island-1-1-2 }

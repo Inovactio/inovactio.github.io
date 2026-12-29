@@ -26,12 +26,12 @@ This page is for:
 
 ## The files { #files }
 
-AkumaLib, Missing Missing no Mi, Race Race no Mi, Sky Island and Impel Down have their own version numbers on 1.21.1: AkumaLib 7.4.0, Missing Missing no Mi 10.0.0, Race Race no Mi 1.1.1 and Impel Down 1.0.0 are published for 1.21.1 only, while 1.20.1 is on 7.1.1, 9.1.0, 1.0.0 and 0.2.0. Sky Island is 1.1.2 on both, with a file for each. InoFruits and Awaken Path keep the number of the 1.20.1 version they were ported from: InoFruits 4.0.1 for 1.21.1 is the 4.0.1 of 1.20.1. The **file name** tells the two apart: the 1.21.1 jar has `1.21.1` before the version. Both files are on the same CurseForge page of each mod: take the one for your Minecraft version.
+AkumaLib, Missing Missing no Mi, Race Race no Mi, Sky Island and Impel Down have their own version numbers on 1.21.1: AkumaLib 7.4.0, Missing Missing no Mi 10.0.0, Race Race no Mi 1.1.1 and Impel Down 1.0.0 are published for 1.21.1 only, while 1.20.1 is on 7.1.1, 9.1.2, 1.0.0 and 0.2.0. Sky Island is 1.1.2 on both, with a file for each. InoFruits and Awaken Path keep the number of the 1.20.1 version they were ported from: InoFruits 4.0.1 for 1.21.1 is the 4.0.1 of 1.20.1. The **file name** tells the two apart: the 1.21.1 jar has `1.21.1` before the version. Both files are on the same CurseForge page of each mod: take the one for your Minecraft version.
 
 | Mod | 1.20.1 (Forge) | 1.21.1 (NeoForge) |
 |---|---|---|
 | [AkumaLib](akumalib/index.md) | 7.1.1: `akumalib-7.1.1.jar` | 7.4.0: `akumalib-1.21.1-7.4.0.jar` (a release) |
-| [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.0: `inomissing-9.1.0.jar` | 10.0.0: `inomissing-1.21.1-10.0.0.jar` (a release, 1.21.1 only) |
+| [Missing Missing no Mi](mods/missing-missing-no-mi/index.md) | 9.1.2: `inomissing-9.1.2.jar` | 10.0.0: `inomissing-1.21.1-10.0.0.jar` (a release, 1.21.1 only) |
 | [Race Race no Mi](mods/race-race-no-mi/index.md) | 1.0.0: `racenomi-1.0.0.jar` | 1.1.1: `racenomi-1.21.1-1.1.1.jar` (a release, 1.21.1 only) |
 | [Sky Island](mods/sky-island/index.md) | 1.1.2: `inosky-1.1.2.jar` | 1.1.2: `inosky-1.21.1-1.1.2.jar` (a release, no longer a beta; 1.1.1 is on 1.21.1 only) |
 | [Impel Down](mods/impel-down/index.md) | 0.2.0: `inoimpel-0.2.0.jar` | 1.0.0: `inoimpel-1.21.1-1.0.0.jar` (a release, 1.21.1 only) |
@@ -60,7 +60,7 @@ What each mod needs:
 | Mod | On 1.20.1 | On 1.21.1 |
 |---|---|---|
 | AkumaLib (7.1.1 on 1.20.1, 7.4.0 on 1.21.1) | Mine Mine no Mi 0.11.6 or newer; JEI, EMI and Curios optional | Mine Mine no Mi 1.21.1-0.11.1 or newer; JEI, EMI and Curios optional |
-| Missing Missing no Mi (9.1.0 on 1.20.1, 10.0.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib **7.4.0 for 1.21.1** or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 1.21.1-0.11.1 or newer (it does not start with 1.21.1-0.11.0); Curios optional |
+| Missing Missing no Mi (9.1.2 on 1.20.1, 10.0.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Curios optional (5.2.0 or newer) | AkumaLib **7.4.0 for 1.21.1** or newer, the same AkumaLib on the server and on every client; Mine Mine no Mi 1.21.1-0.11.1 or newer (it does not start with 1.21.1-0.11.0); Curios optional |
 | Race Race no Mi (1.0.0 on 1.20.1, 1.1.1 on 1.21.1) | AkumaLib 7.1.0 or newer; Sky Island, Impel Down, Cruise and Missing optional | Mine Mine no Mi 1.21.1-0.11.1 or newer (1.1.1 does not start with 0.11.0) and AkumaLib **7.4.0 for 1.21.1** or newer; Sky Island 1.1.2, Impel Down 1.0.0 and Missing Missing no Mi 10.0.0 optional (their 1.21.1 files); Cruise is not on 1.21.1 |
 | Sky Island 1.1.2, on both | AkumaLib 7.1.0 or newer (7.1.1 is recommended); Race Race no Mi optional; Valkyrien Skies 2 optional | Mine Mine no Mi **1.21.1-0.11.1** or newer (1.1.2 does not start with 0.11.0) and AkumaLib **7.3.0 for 1.21.1** or newer, on the server and on every client; Race Race no Mi 1.1.0 for 1.21.1 optional; Impel Down 1.0.0 for 1.21.1 optional; no Valkyrien Skies |
 | Impel Down (0.2.0 on 1.20.1, 1.0.0 on 1.21.1) | AkumaLib 7.1.0 or newer; Race Race no Mi optional | AkumaLib 7.3.0 for 1.21.1 or newer and Mine Mine no Mi 1.21.1-0.11.1 or newer; Race Race no Mi 1.1.0 for 1.21.1 and Lootr optional |
@@ -116,7 +116,7 @@ What 7.4.0 adds: a Logia's body opens where a blow goes through it and an arrow 
 
 ### Missing Missing no Mi { #missing }
 
-On 1.21.1, Missing Missing no Mi 9.1.0 was a beta; 9.2.0 is the first stable version there, and 10.0.0 the latest; both are for 1.21.1 only (1.20.1 stays at 9.1.0). What 10.0.0 adds, the fruits of the Five Elders first of all: [changelog](mods/missing-missing-no-mi/changelog.md#v10-0-0-1-21-1). What 9.2.0 added: [changelog](mods/missing-missing-no-mi/changelog.md#v9-2-0-1-21-1). What plays differently from 1.20.1:
+On 1.21.1, Missing Missing no Mi 9.1.0 was a beta; 9.2.0 is the first stable version there, and 10.0.0 the latest; both are for 1.21.1 only (1.20.1 is at 9.1.2). What 10.0.0 adds, the fruits of the Five Elders first of all: [changelog](mods/missing-missing-no-mi/changelog.md#v10-0-0-1-21-1). What 9.2.0 added: [changelog](mods/missing-missing-no-mi/changelog.md#v9-2-0-1-21-1). What plays differently from 1.20.1:
 
 
 - **Damage follows the base mod's 1.21 calculation.** The base mod now deals a blow in its own way, and some figures move a little:
