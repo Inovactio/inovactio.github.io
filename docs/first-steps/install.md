@@ -38,7 +38,7 @@ Choose the version first: a world cannot move from one to the other, and the fil
 | Mod loader | **Forge** 47.4.2 or later | **NeoForge** 21.1.208 or later |
 | Java | 17 | 21 |
 | Mine Mine no Mi | **0.11.6** | **1.21.1-0.11.1** |
-| AkumaLib | **7.1.0** | **7.4.0 for 1.21.1** |
+| AkumaLib | **7.1.1** | **7.4.0 for 1.21.1** |
 | The addons | their file for 1.20.1 | their file for 1.21.1 |
 
 The mods are on **CurseForge**, one page each. A mod made for both Minecraft versions has its two files on the same page: take the one for yours.

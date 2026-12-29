@@ -202,7 +202,7 @@ The priests' own weapons, Shura's **Heat Javelin** and Ohm's **Eisen Whip**, are
 
 - **His body is lightning: a blow goes through him.** It reaches him only with **Busoshoku Haki** (imbued or hardened), a **seastone** weapon, rubber, or what passes through a Logia — or **when he glows**: after each of his great attacks he is solid for a few seconds, and anything hits.
 - **Every attack shows where it will land** before it falls: El Thor's pillar of lightning, Sango's line, the gold he lights under your feet. From two thirds of his health he beats his drums: **Hino**, **Kiten** that hunts you, and **Julungul**.
-- **In his last third, Raigo** gathers over the Ark: a dark ball of storm clouds that grows over the deck (seen before every fall since 1.1.2 on 1.21.1), and a countdown, ninety seconds in Standard, sixty in Hard. Beat him before it falls — **it destroys everything on the deck**.
+- **In his last third, Raigo** gathers over the Ark: a dark ball of storm clouds that grows over the deck (seen before every fall since 1.1.2), and a countdown, ninety seconds in Standard, sixty in Hard. Beat him before it falls — **it destroys everything on the deck**.
 - **In Hard** he is twice as tough and hits harder, and in his last third he takes the form of **Amaru**, the giant.
 
 His first defeat gives you his golden staff, the **Nonosama Bo**, beside a challenge's own payout, four times a priest's.
@@ -217,7 +217,7 @@ His first defeat gives you his golden staff, the **Nonosama Bo**, beside a chall
 About **one Upper Yard in four** hides the lair of **the great serpent**: a stepped pit in the jungle, thirty blocks across, a carcass of one of its kind at the bottom — and the treasure under its ribs. The serpent lies coiled round it, and never strays far.
 
 !!! note "How many lairs"
-    **About one Upper Yard in four** holds a lair since **Sky Island 1.1.1 on Minecraft 1.21.1**. Before, half of the drawn lairs found no ground wide enough for the pit and were never dug, so barely **one Upper Yard in six** had one, and fewer on some worlds: that is still so with **1.1.0, on Minecraft 1.20.1 and on the 1.21.1 beta**. In a world played before 1.1.1, the lairs already there stay where they are, and the new ones appear only in land not yet explored: to find more, explore new Upper Yards.
+    **About one Upper Yard in four** holds a lair since **Sky Island 1.1.1 on Minecraft 1.21.1**. Before, half of the drawn lairs found no ground wide enough for the pit and were never dug, so barely **one Upper Yard in six** had one, and fewer on some worlds: that is still so **on Minecraft 1.20.1, and with 1.1.0, the 1.21.1 beta**. In a world played before 1.1.1, the lairs already there stay where they are, and the new ones appear only in land not yet explored: to find more, explore new Upper Yards.
 
 - **400 health**, armoured, and long: hit any part of its body. Touching its coils crushes and slows you.
 - **It swallows you whole.** Inside, you lose health every second; **strike it** — from inside, or have a friend strike it from outside — and it spits you out. It does so on its own after eight seconds, and cannot swallow again for a while.
