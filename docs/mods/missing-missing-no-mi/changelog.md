@@ -4,7 +4,7 @@ Every Missing Missing no Mi release, newest first: for Minecraft 1.20.1 (Forge) 
 
 ## 9.1.2 { #v9-1-2 }
 
-<small>Released for Minecraft 1.20.1 (Forge), 2026-12-29 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all)</small>
+<small>Released for Minecraft 1.20.1 (Forge), 2026-12-29 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10700866)</small>
 
 <div class="changelog-body" markdown="0">
 <p>The 26 new Devil Fruit icons were missing from 9.1.1. They are here now.</p>
