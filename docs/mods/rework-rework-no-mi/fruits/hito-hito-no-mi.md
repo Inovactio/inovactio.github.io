@@ -33,9 +33,9 @@ tags:
 | **Abilities** | 36: 9 Points and 27 techniques, of which 1 Point and 3 techniques unlock once awakened |
 | **Transformations** | [Brain Point](#hito-brain-point), [Horn Point](#hito-horn-point), [Walk Point](#hito-walk-point), [Jumping Point](#hito-jumping-point), [Heavy Point](#hito-heavy-point), [Guard Point](#hito-guard-point), [Arm Point](#hito-arm-point), [Kung Fu Point](#hito-kung-fu-point), [Monster Point](#hito-monster-point) |
 
-In 3D, the tornado of Kung Fu Cyclone: drag to turn, pinch or click then scroll to zoom.
+In 3D, each Point as it is and awakened (Monster Point exists only awakened), and the tornado of Kung Fu Cyclone: drag to turn, pinch or click then scroll to zoom. The Points are shown on the default skin; in the game they keep the player's own skin and clothes. The size shown on a model is the whole drawing's, horns and awakened smoke included; the heights in the text below are the body's box, the part that can be hit.
 
-<div class="model-viewer" data-models="../../" data-ids="objects/kung-fu-cyclone"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/hito-brain-point forms/hito-horn-point forms/hito-walk-point forms/hito-jumping-point forms/hito-heavy-point forms/hito-guard-point forms/hito-arm-point forms/hito-kung-fu-point forms/hito-monster-point objects/kung-fu-cyclone"></div>
 
 Tony Tony Chopper's fruit, made again from scratch: one body for every need. Eight **Points** reshape the user's own body, from a small one with a big head to huge arms or a round ball, and each Point brings three techniques of its own.
 

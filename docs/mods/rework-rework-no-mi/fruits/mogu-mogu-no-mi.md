@@ -40,6 +40,10 @@ tags:
 | **Abilities** | 9: 9 active, of which 1 unlocks once awakened |
 | **Transformations** | [Mogu Heavy Point](#mogu-heavy-point), [Mogu Walk Point](#mogu-walk-point) |
 
+In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin; in the game it keeps the player's own hair and clothes. The size shown on a model is the whole drawing's, awakened smoke included; the heights in the text below are the body's box, the part that can be hit.
+
+<div class="model-viewer" data-models="../../" data-ids="forms/mogu-heavy-point forms/mogu-walk-point"></div>
+
 The mole of Miss Merry Christmas, made again from scratch: a fruit that fights from below. The user dives into soft ground and swims through it, hidden and out of reach, then comes up under the foe, drags them along by the feet, or opens the ground under them.
 
 Everything depends on the ground. Earth, sand and gravel are the mole's by nature. Stone needs Busoshoku Haki: Hardening, or the awakened fruit. On a wooden floor or on obsidian, the mole has only its claws. Out of a fight it is a digger: it mines several times as fast as a man, sees in the dark, and digs a real tunnel in one rush. Awakened, the fruit gives **Machi Otoshi**, which sinks all the ground for 24 blocks around, and then gives it back.
