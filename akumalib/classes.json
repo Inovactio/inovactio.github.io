@@ -1,5 +1,5 @@
 {
-"version": "7.4.0",
+"version": "7.5.0",
 "classes": [
 {
 "name": "AbilityContext",
@@ -652,6 +652,16 @@
 ]
 },
 {
+"name": "AkumaSounds",
+"package": "init",
+"kind": "class",
+"text": "General sounds for every addon",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "AkumaSourceTooltip",
 "package": "util",
 "kind": "class",
@@ -772,6 +782,26 @@
 "since": "7.2.0"
 },
 {
+"name": "AkumaVoice",
+"package": "api.effects",
+"kind": "class",
+"text": "A technique that works by being heard - a roar, a song, an order - in a silence, whichever power laid it",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "AkumaWalls",
+"package": "util",
+"kind": "class",
+"text": "What a wall shuts off, for a kit whose blows do not go through walls",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "AkumaWorldEvents",
 "package": "api.events.world",
 "kind": "class",
@@ -780,6 +810,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "AllyCalls",
+"package": "util",
+"kind": "class",
+"text": "Whom a player's allies go for",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "AmmoSources",
@@ -832,6 +872,16 @@
 ]
 },
 {
+"name": "AnswersWhileChanging",
+"package": "api.morph",
+"kind": "interface",
+"text": "A technique that does something with a press made while its user takes or leaves a form, when every other one is refused (`MorphTransitions`): one that keeps the press and goes once the form is on, for instance",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "ApproachFlightGoal",
 "package": "api.entities.ai",
 "kind": "class",
@@ -870,6 +920,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "ArmKeys",
+"package": "client.firstperson",
+"kind": "record",
+"text": "A gesture as plain data, and the few ways its keys are written",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "Arrests",
@@ -992,10 +1052,30 @@
 ]
 },
 {
+"name": "AwakeningTerrain",
+"package": "api.abilities",
+"kind": "enum",
+"text": "What an awakening that is not a Logia's leaves of the ground it changes, one answer for every addon",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "AwakeningWords",
+"package": "api.testing",
+"kind": "class",
+"text": "For an addon's tests: which texts of its techniques speak of the awakening to a player who has not reached it",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "AwakenSmoke",
 "package": "api.morph",
 "kind": "class",
-"text": "Where and in what colour a form wears the awakening smoke",
+"text": "Where, in what colour and in which style a form wears the awakening smoke",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -1372,6 +1452,16 @@
 "since": "7.4.0"
 },
 {
+"name": "BodyStruckEvent",
+"package": "api.events.combat",
+"kind": "class",
+"text": "A blow lands on a body that stops a share of every blow",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "BookScreen",
 "package": "client",
 "kind": "abstract class",
@@ -1390,6 +1480,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "BrokenHolds",
+"package": "api.common",
+"kind": "class",
+"text": "A body breaks free of whatever holds it",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "BurningBlock",
@@ -1492,6 +1592,16 @@
 ]
 },
 {
+"name": "CharacterSheetPlanks",
+"package": "api.client",
+"kind": "class",
+"text": "The planks addons add to the base mod's character sheet, after AkumaLib's own (professions, titles, race)",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "ChargeGuard",
 "package": "api.abilities.components",
 "kind": "class",
@@ -1580,6 +1690,36 @@
 "1.21.1"
 ],
 "since": "7.4.0"
+},
+{
+"name": "ClosingWoundsAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A passive that gives part of each blow back over a few seconds, paid by its gauge",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "CloudMass",
+"package": "api.renderers",
+"kind": "class",
+"text": "Draws cloud, smoke and dust (`CloudPuffs`): masses that roll on themselves, with a grain of pixels and ragged edges",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "CloudPuffs",
+"package": "api.common",
+"kind": "class",
+"text": "Cloud, smoke, dust: where the masses of one stand, how large, in which colours",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "CommandReceivers",
@@ -1942,6 +2082,16 @@
 "since": "7.4.0"
 },
 {
+"name": "EffectShare",
+"package": "api.common",
+"kind": "class",
+"text": "Particles and sounds one power shows in many places at once, whoever uses it",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "EffectsHelper",
 "package": "util",
 "kind": "class",
@@ -2002,6 +2152,16 @@
 ]
 },
 {
+"name": "FightClock",
+"package": "util",
+"kind": "class",
+"text": "How long a body has been left alone",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "FireBrush",
 "package": "api.renderers",
 "kind": "record",
@@ -2030,6 +2190,46 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "FlightDrawing",
+"package": "api.renderers",
+"kind": "class",
+"text": "Leans and rolls a whole body as it flies, by its `FlightMotion` and its form's `FlightLean`: its skin, armour, cape and held things with it, and who rides it",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "FlightLean",
+"package": "api.morph",
+"kind": "record",
+"text": "How one form holds its whole body in flight, from what `FlightMotion` says it does",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "FlightMotion",
+"package": "api.morph",
+"kind": "class",
+"text": "What a flying body is doing, smoothed",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "FlightSeat",
+"package": "api.morph",
+"kind": "class",
+"text": "How somebody sits on a back that moves by itself",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "FlurryAbility",
@@ -2112,14 +2312,34 @@
 ]
 },
 {
+"name": "FrameLayers",
+"package": "api.renderers",
+"kind": "class",
+"text": "Where a mod's drawn effects go for one frame",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "FrozenLand",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A frozen land: wide plates of blue ice ringed with packed ice, snow in the hollows between them and toward its edge, the water's surface frozen too, and at its top tier a few clusters of tall ice needles that lean out round one another",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "FruitFlight",
 "package": "util",
 "kind": "class",
 "text": "Ends a Devil Fruit's free flight (`FlyAbility`: sand, gas, smoke...) when its player goes into creative or spectator mode in the air, or no longer has it",
 "lines": [
-"1.21.1"
-],
-"since": "7.4.0"
+"1.21.1",
+"1.20.1"
+]
 },
 {
 "name": "FruitRegister",
@@ -2172,6 +2392,16 @@
 ]
 },
 {
+"name": "GameTestFilter",
+"package": "gametest",
+"kind": "class",
+"text": "`-PgameTests` for the library's own tests (`com.inovactio.akumalib.api.testing.GameTestFilter`)",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
 "name": "GameTestJournal",
 "package": "util",
 "kind": "class",
@@ -2212,6 +2442,16 @@
 ]
 },
 {
+"name": "GiantRules",
+"package": "api.common",
+"kind": "class",
+"text": "How a giant lives in a world made for men",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "GrabAbility",
 "package": "api.abilities",
 "kind": "abstract class",
@@ -2220,6 +2460,26 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "Grade",
+"package": "api.client.grade",
+"kind": "record",
+"text": "What a `ScreenGrade` looks like",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "GradeRules",
+"package": "api.client.grade",
+"kind": "class",
+"text": "The rules of `ScreenGrade` that need no screen",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "GreyedSlots",
@@ -2240,6 +2500,36 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "GroundBand",
+"package": "api.common",
+"kind": "class",
+"text": "The ground between two edges of a zone, step by step",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "GroundBursts",
+"package": "util",
+"kind": "class",
+"text": "The ground that opens or shakes, in its own matter",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "GroundClods",
+"package": "api.entities",
+"kind": "class",
+"text": "What a mass of ground breaks into (`shattering`): lumps of its own blocks, whole, and loose ones",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "GroundLayerBlock",
@@ -2310,6 +2600,26 @@
 "1.21.1"
 ],
 "since": "7.4.0"
+},
+{
+"name": "GroundRing",
+"package": "util",
+"kind": "class",
+"text": "Where a ring that runs along the ground goes from a point",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "GroundSides",
+"package": "api.common",
+"kind": "class",
+"text": "The sides of the steps under what is laid on the ground",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "GroundTrace",
@@ -2402,6 +2712,16 @@
 ]
 },
 {
+"name": "HealOverTime",
+"package": "util",
+"kind": "class",
+"text": "A heal given evenly over a time, in a share of the body's most health",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "HealthLost",
 "package": "util",
 "kind": "class",
@@ -2410,6 +2730,16 @@
 "1.21.1"
 ],
 "since": "7.4.0"
+},
+{
+"name": "HeldBody",
+"package": "util",
+"kind": "class",
+"text": "A body held at a point that moves, tick after tick (`CarryAbility`, `SizeGrabs`)",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "HeldInputs",
@@ -2440,6 +2770,16 @@
 "1.21.1"
 ],
 "since": "7.4.0"
+},
+{
+"name": "HeldTornadoEntity",
+"package": "api.entities.abilities",
+"kind": "abstract class",
+"text": "A column that is only a look",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "HiddenArmour",
@@ -2662,6 +3002,16 @@
 ]
 },
 {
+"name": "LandFalls",
+"package": "api.abilities",
+"kind": "class",
+"text": "Bodies whose next fall, soon, does not hurt",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "LandingGoal",
 "package": "api.entities.creatures",
 "kind": "class",
@@ -2670,6 +3020,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "LandPeaks",
+"package": "api.abilities",
+"kind": "class",
+"text": "The few solid peaks a `LogiaTerrainSpread` raises on its top tier",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "LandStructures",
@@ -2722,6 +3082,16 @@
 "since": "7.4.0"
 },
 {
+"name": "LayerSides",
+"package": "api.renderers",
+"kind": "class",
+"text": "A layer of blocks spread on the ground (`GroundLayerBlock`) that also covers the sides of the steps under it, down to the lower ground",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "LeapStrikeAbility",
 "package": "api.abilities",
 "kind": "abstract class",
@@ -2740,6 +3110,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "LightClock",
+"package": "api.common",
+"kind": "class",
+"text": "How often a screen may light up",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "LightEffects",
@@ -2802,6 +3182,16 @@
 "since": "7.1.0"
 },
 {
+"name": "LivingWalls",
+"package": "util",
+"kind": "class",
+"text": "Bodies that stand as a wall for those behind them",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "LoadedRay",
 "package": "util",
 "kind": "class",
@@ -2822,6 +3212,46 @@
 "since": "7.4.0"
 },
 {
+"name": "LogiaBorder",
+"package": "api.abilities",
+"kind": "class",
+"text": "What lies between two lands made to meet",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "LogiaBorderLine",
+"package": "api.abilities",
+"kind": "class",
+"text": "One border between two standing lands",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "LogiaBorders",
+"package": "api.abilities",
+"kind": "class",
+"text": "The lands made to meet. Two lands of `LogiaTerrainSpread` cover each other, the last one over the first",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "LogiaBordersClient",
+"package": "client",
+"kind": "class",
+"text": "The borders between lands this client was told of, for whoever draws them",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "LogiaDodge",
 "package": "api.common",
 "kind": "class",
@@ -2830,6 +3260,16 @@
 "1.21.1"
 ],
 "since": "7.4.0"
+},
+{
+"name": "LogiaLandAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A Logia's awakening: after a cast, the land round the user turns to his matter in tiers, on a `LogiaTerrainSpread`, and follows him till its time is run or he presses again",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "LogiaPasses",
@@ -2876,6 +3316,26 @@
 "package": "api.abilities",
 "kind": "class",
 "text": "How far a `LogiaTerrainSpread` has come on each column of ground",
+"lines": [
+"1.21.1",
+"1.20.1"
+]
+},
+{
+"name": "LongArmGestures",
+"package": "client.firstperson",
+"kind": "class",
+"text": "`ArmGestures` of a form that gives its user a long body (`AkumaBody`): the arm drawn is that body's, straight, as the game's own hand is drawn",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "LongBodies",
+"package": "client.race",
+"kind": "class",
+"text": "Lends a body's real parts to a renderer, for one drawing",
 "lines": [
 "1.21.1",
 "1.20.1"
@@ -2940,6 +3400,26 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "LoweredForms",
+"package": "api.morph",
+"kind": "class",
+"text": "The forms that lower themselves under a roof (`lowersUnderRoofs`): their crouched box is a way of standing, not only the sneak key's",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "LunarianWingsModel",
+"package": "client.race",
+"kind": "class",
+"text": "The Lunarians' wings: huge, black with grey-blue lights, folded round the body from over the head to past the hips, and stretched out to about four blocks in flight",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "MakesDrunk",
@@ -3032,6 +3512,16 @@
 ]
 },
 {
+"name": "MatterExits",
+"package": "util",
+"kind": "class",
+"text": "Lets out of his matter a user whose travel stopped while he was in it",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "MatterGiantAbility",
 "package": "api.abilities",
 "kind": "abstract class",
@@ -3052,6 +3542,16 @@
 ]
 },
 {
+"name": "MatterReach",
+"package": "util",
+"kind": "class",
+"text": "Touching a body through the last blocks of his matter, for a travel that asks for it (`MatterTravelAbility``.reachedThrough`); nothing is read or changed for any other",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "MatterSource",
 "package": "util",
 "kind": "class",
@@ -3060,6 +3560,36 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "MatterStride",
+"package": "util",
+"kind": "class",
+"text": "The motion of a body carried by its matter",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "MatterTravelAbility",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A player's travel through the blocks of his own matter",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "MetalArms",
+"package": "api.races",
+"kind": "class",
+"text": "Whose arm is a fitted one, of metal, that a form drawn on his own body leaves as it is",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "MistakenEnemies",
@@ -3112,6 +3642,16 @@
 ]
 },
 {
+"name": "MoltenLand",
+"package": "api.abilities",
+"kind": "abstract class",
+"text": "A land of molten rock: a dark crust, safe to walk on, cut by glowing veins, and at its top tier a few volcanoes",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "MorphEyes",
 "package": "api.morph",
 "kind": "class",
@@ -3152,6 +3692,16 @@
 ]
 },
 {
+"name": "MountLift",
+"package": "api.common",
+"kind": "class",
+"text": "A mount set higher without pulling back the player who drives it",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "MoveAbility",
 "package": "api.abilities",
 "kind": "abstract class",
@@ -3170,6 +3720,26 @@
 "1.21.1"
 ],
 "since": "7.4.0"
+},
+{
+"name": "MoverCheck",
+"package": "api.testing",
+"kind": "class",
+"text": "For a mod's game tests: its abilities that move their user (`UserMovers`), all at once",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "MovesItsUser",
+"package": "api.abilities",
+"kind": "interface",
+"text": "A mark: a press of this ability moves its user - a rush, a leap, a flight, a teleport, a dive",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "NaturalTrees",
@@ -3362,6 +3932,16 @@
 ]
 },
 {
+"name": "OncePerPlace",
+"package": "api.common",
+"kind": "class",
+"text": "Places where something was done for good, and is not to be done again",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "OutfitItem",
 "package": "api.outfits",
 "kind": "class",
@@ -3430,6 +4010,46 @@
 "1.21.1"
 ],
 "since": "7.4.0"
+},
+{
+"name": "OwnedTalentEvent",
+"package": "api.professions.talents",
+"kind": "abstract class",
+"text": "`TalentEvent`, for a web that belongs to a `TalentOwner`",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "OwnedTalents",
+"package": "api.professions.talents",
+"kind": "class",
+"text": "`AkumaTalents`, for the webs that belong to a `TalentOwner` and not to a profession",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "OwnPoseCheck",
+"package": "api.testing",
+"kind": "class",
+"text": "For a mod's game tests: that the poses of its own abilities, a guard, a charge, a seizure, a form that does not jump, are not taken for somebody's hold (`OwnPoses`), which would refuse their user's rushes",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "OwnPoses",
+"package": "util",
+"kind": "class",
+"text": "Whether a body that cannot move is held by another, or stands still for an ability of its own",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "PacketChecks",
@@ -3530,6 +4150,16 @@
 "1.21.1"
 ],
 "since": "7.4.0"
+},
+{
+"name": "PlayerBodyEntity",
+"package": "api.entities",
+"kind": "abstract class",
+"text": "A body standing for a player (`PlayerCopy`): a decoy (`DecoyEntity`), or the body he leaves behind while he is elsewhere",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "PlayerCopy",
@@ -3942,6 +4572,16 @@
 ]
 },
 {
+"name": "RealDamageProjectile",
+"package": "api.entities.projectiles",
+"kind": "abstract class",
+"text": "A shot that deals its own blow, in real HP, as its technique's",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "RecipeItem",
 "package": "api.workstations",
 "kind": "class",
@@ -3982,6 +4622,16 @@
 "since": "7.2.0"
 },
 {
+"name": "ResistantBody",
+"package": "util",
+"kind": "class",
+"text": "A body that stops a share of every blow, by kind of blow",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "RidersOnPlayers",
 "package": "util",
 "kind": "class",
@@ -4000,6 +4650,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "RisingColumns",
+"package": "api.common",
+"kind": "class",
+"text": "Ground that rises for real, in columns of `TemporaryBlocks`, with the bodies on it",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "RunningSmashAbility",
@@ -4052,6 +4712,16 @@
 "since": "7.3.0"
 },
 {
+"name": "ScreenGrade",
+"package": "api.client.grade",
+"kind": "class",
+"text": "This player's own screen in another light",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "ScreenMarkers",
 "package": "api.common",
 "kind": "class",
@@ -4092,6 +4762,16 @@
 "since": "7.3.0"
 },
 {
+"name": "SeesThroughMatter",
+"package": "api.abilities",
+"kind": "interface",
+"text": "A passive whose user sees through his matter while his eyes are in it",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "ServerAim",
 "package": "util",
 "kind": "class",
@@ -4110,6 +4790,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "SetApart",
+"package": "api.common",
+"kind": "class",
+"text": "Bodies set apart from their level without leaving it, for a few seconds",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "SharedCooldowns",
@@ -4152,6 +4842,16 @@
 "since": "7.3.0"
 },
 {
+"name": "ShotClashes",
+"package": "api.abilities",
+"kind": "class",
+"text": "Two shots that meet and clash, for a pair of elements a mod declares",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "Shots",
 "package": "util",
 "kind": "class",
@@ -4160,6 +4860,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "SideFaces",
+"package": "api.renderers",
+"kind": "class",
+"text": "Draws a side of the ground (`GroundSides`) as what covers the top goes on over it",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "SixPowersTechniques",
@@ -4272,6 +4982,16 @@
 ]
 },
 {
+"name": "SkinnedGroundRenderer",
+"package": "api.renderers",
+"kind": "abstract class",
+"text": "The ground of an area dressed in something else",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "SkinSwaps",
 "package": "client",
 "kind": "class",
@@ -4290,6 +5010,26 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "SkyAurora",
+"package": "client",
+"kind": "class",
+"text": "The aurora in the sky, on `SkyCurtains`: a trait of the biomes in `AURORA`, every night for whoever is in one, and whatever an ability shows for a while (`add`), by day too",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "SkyCurtains",
+"package": "api.worldgen",
+"kind": "class",
+"text": "Where the curtains of an aurora hang",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "Smash",
@@ -4410,6 +5150,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "SparingGround",
+"package": "api.common",
+"kind": "class",
+"text": "Hot ground and lava that spare the one who laid them",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "SpawnedItems",
@@ -4572,6 +5322,16 @@
 ]
 },
 {
+"name": "StaleUnloads",
+"package": "util",
+"kind": "class",
+"text": "Minecraft 1.21.1 can stay on \"Saving worlds\" for ever",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "SteadyBiomes",
 "package": "worldgen",
 "kind": "class",
@@ -4580,6 +5340,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "StillCast",
+"package": "api.abilities",
+"kind": "interface",
+"text": "An ability whose cast is made standing still, on the ground",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "StillFlameBlock",
@@ -4610,6 +5380,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "StoppedShots",
+"package": "util",
+"kind": "class",
+"text": "A shot a technique puts an end to",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "StrikeMarks",
@@ -4702,6 +5482,16 @@
 "since": "7.2.0"
 },
 {
+"name": "SuspendedDeaths",
+"package": "api.abilities",
+"kind": "class",
+"text": "The wait of an `ExtraLivesAbility` that has one",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "SwallowedBodies",
 "package": "api.common",
 "kind": "class",
@@ -4732,6 +5522,16 @@
 ]
 },
 {
+"name": "TakenLegs",
+"package": "client.firstperson",
+"kind": "interface",
+"text": "The model of a hybrid whose legs take the place of the player's (`AkumaBody.legsTaken`): a beast's, a bird's",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "TakeOffEscapeGoal",
 "package": "api.entities.creatures",
 "kind": "class",
@@ -4760,6 +5560,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "TalentOwner",
+"package": "api.professions.talents",
+"kind": "interface",
+"text": "What a `TalentWeb` belongs to when it is no profession",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "TalentWeb",
@@ -5132,6 +5942,26 @@
 ]
 },
 {
+"name": "TurnedSteps",
+"package": "api.effects",
+"kind": "class",
+"text": "A body that no longer knows which way it goes",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "TurnedStepsEffect",
+"package": "api.effects",
+"kind": "class",
+"text": "The effect of a body whose steps go astray while its aim stays true",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "name": "TwoFormFlightAbility",
 "package": "api.abilities",
 "kind": "abstract class",
@@ -5150,6 +5980,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "UserMovers",
+"package": "util",
+"kind": "class",
+"text": "The one place that knows which abilities move their user, and when he may not use them",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "VanishEffects",
@@ -5200,6 +6040,16 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"name": "WallPassages",
+"package": "api.common",
+"kind": "class",
+"text": "A short way through a wall, a floor or a roof",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "WaveAbility",
@@ -5420,6 +6270,26 @@
 "1.21.1"
 ],
 "since": "7.4.0"
+},
+{
+"name": "ZoneGust",
+"package": "api.common",
+"kind": "class",
+"text": "One gust over a whole zone, all in one direction",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"name": "ZoneGustsClient",
+"package": "client",
+"kind": "class",
+"text": "The gusts this client was told of, for whoever draws them",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "name": "ZoneSoundSet",
