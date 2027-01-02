@@ -36,6 +36,10 @@ Four mods move together, for **Minecraft 1.21.1** only: update them at the same 
 
 - [Lunarians](mods/race-race-no-mi/lunarians.md): the flight of the black wings; [Buccaneers](mods/race-race-no-mi/buccaneers.md): Living Wall stops arrows and shots
 
+### AkumaLib 7.5.1
+
+The same day, 7.5.1 replaced 7.5.0: with **Create Aeronautics** or **Sable**, 7.5.0 crashed when a world opened. Take 7.5.1.
+
 ### AkumaLib 7.5.0
 
 [Changelog](akumalib/changelog.md#v7-5-0-1-21-1)

@@ -44,7 +44,7 @@ Every Devil Fruit: [Missing Missing no Mi](mods/missing-missing-no-mi/fruits/ind
 
 <div class="home-news" markdown>
 
-**New on 2027-01-02, for Minecraft 1.21.1:** [Rework Rework no Mi 3.0.0](mods/rework-rework-no-mi/index.md) makes eleven more fruits again, from Magu Magu and Hie Hie to the Phoenix; [Missing Missing no Mi 10.1.0](mods/missing-missing-no-mi/index.md) adds two awakenings. With them, Race Race no Mi 1.2.0 and AkumaLib 7.5.0: update all four together, on the server and in every player's game. Everything else: [What's new](whats-new.md).
+**New on 2027-01-02, for Minecraft 1.21.1:** [Rework Rework no Mi 3.0.0](mods/rework-rework-no-mi/index.md) makes eleven more fruits again, from Magu Magu and Hie Hie to the Phoenix; [Missing Missing no Mi 10.1.0](mods/missing-missing-no-mi/index.md) adds two awakenings. With them, Race Race no Mi 1.2.0 and AkumaLib 7.5.1: update all four together, on the server and in every player's game. Everything else: [What's new](whats-new.md).
 
 </div>
 
