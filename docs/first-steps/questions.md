@@ -26,7 +26,7 @@ Check these first, in this order:
 
 1. **AkumaLib is missing or too old.** The loader's own screen then names it. Every mod here needs it: [what to download](install.md#what-to-download).
 2. **A file is for the other Minecraft version.** Files for 1.20.1 (Forge) do not load on 1.21.1 (NeoForge), nor the other way round.
-3. **On 1.21.1, Mine Mine no Mi and AkumaLib do not match.** Mine Mine no Mi `1.21.1-0.11.1` goes with AkumaLib **7.5.0 for 1.21.1**. AkumaLib 7.2.0 and earlier do not load with it, and 7.3.0 and later do not start with Mine Mine no Mi `1.21.1-0.11.0`. Rework Rework no Mi 3.0.0, Missing Missing no Mi 10.1.0 and Race Race no Mi 1.2.0 need AkumaLib 7.5.0 and do not start with an older one.
+3. **On 1.21.1, Mine Mine no Mi and AkumaLib do not match.** Mine Mine no Mi `1.21.1-0.11.1` goes with AkumaLib **7.5.1 for 1.21.1**. AkumaLib 7.2.0 and earlier do not load with it, and 7.3.0 and later do not start with Mine Mine no Mi `1.21.1-0.11.0`. Rework Rework no Mi 3.0.0, Missing Missing no Mi 10.1.0 and Race Race no Mi 1.2.0 need AkumaLib 7.5.0 and do not start with an older one.
 4. **Another addon is in conflict.** The two we know of are in [Known incompatible mods](../incompatible-mods.md).
 5. **Forge is older than 47.4.2** on 1.20.1. Cruise Cruise no Mi does not start with it, and Missing Missing no Mi crashes when a chest is opened.
 

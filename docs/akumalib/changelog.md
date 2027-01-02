@@ -1,6 +1,22 @@
 # Changelog
 
-Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). Up to 7.1.0, the 1.21.1 files kept the version number of the 1.20.1 version they were ported from; 7.2.0 to 7.5.0 are published for 1.21.1 only, and 7.1.1 for 1.20.1 only. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+Every AkumaLib release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). Up to 7.1.0, the 1.21.1 files kept the version number of the 1.20.1 version they were ported from; 7.2.0 to 7.5.1 are published for 1.21.1 only, and 7.1.1 for 1.20.1 only. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/all).
+
+## 7.5.1 for Minecraft 1.21.1 { #v7-5-1-1-21-1 }
+
+<small>Released for Minecraft 1.21.1 (NeoForge), 2027-01-02 · [Download](https://www.curseforge.com/minecraft/mc-mods/akumalib/files/10830580)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>A fix for players of Create Aeronautics.</strong> No new content and no balance change.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer and <strong>Mine Mine no Mi 0.11.1</strong>. Rework Rework no Mi 3.0.0,
+Missing Missing no Mi 10.1.0 and Race Race no Mi 1.2.0 work with it as they are.</p>
+<p>A 7.5.0 server and a 7.5.1 player can play together, and worlds are kept.</p>
+<hr />
+<h2>Fixed</h2>
+<ul>
+<li><strong>Create Aeronautics and Sable</strong>: the game no longer crashes when you open a world, or start a server, with one of them.</li>
+</ul>
+</div>
 
 ## 7.5.0 for Minecraft 1.21.1 { #v7-5-0-1-21-1 }
 
