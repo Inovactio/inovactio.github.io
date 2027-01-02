@@ -330,7 +330,8 @@
 
 /* Normal / Awakened switch of a Missing fruit page (awakened.js). Without the script: the normal text, and the
    awakening techniques below it, marked by their gold edge. */
-.md-typeset .awk-a {
+.md-typeset .awk-a,
+.md-typeset img.awk-a {
   display: none;
 }
 
