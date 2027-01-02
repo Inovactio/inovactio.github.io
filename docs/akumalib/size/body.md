@@ -1,7 +1,7 @@
 ---
 title: What size changes
-description: What AkumaLib changes on a body bigger or smaller than a man - its walk, its health, its blows, its senses, where it fits - on 1.21.1 and 1.20.1.
-classes: [SizeBodyStats, SizedStep]
+description: What AkumaLib changes on a body bigger or smaller than a man - its walk, its health, its blows, its senses, where it fits, the giants' rules - on 1.21.1 and 1.20.1.
+classes: [SizeBodyStats, SizedStep, GiantRules]
 ---
 
 # What size changes
@@ -61,6 +61,24 @@ A small body hits as hard as a man. One that an effect made small reaches as far
 - When a big and a small body push each other, the big one hardly moves.
 
 A giant that stoops under a ceiling is the work of its race, not of AkumaLib.
+
+## A giant in a forest: `GiantRules` { #giant-rules }
+
+*Since 7.5.0, on 1.21.1 only.* A giant who walks through leaves and wades where men swim. **Nobody has these rules by their size**: you say who does, once, on both sides, in common setup.
+
+```java
+GiantRules.declare(entity -> MY_FORM.get().isActive(entity), GiantRules.Rule.LEAVES, GiantRules.Rule.WADES);
+```
+
+| Rule | What it does |
+|---|---|
+| `LEAVES` | walks and sees through leaves and bamboo, without breaking them |
+| `PLANTS` | vines, webs and berry bushes neither hold nor slow |
+| `WADES` | walks on the bottom while the eyes are above the water, and climbs out on a bank |
+| `STEPS` | steps over a third of the body's height, in place of a quarter |
+| `STEPS_IN_ALL` | the same third, the form's own step counted in it |
+
+The test is asked several times a tick, even of a body still being made: keep it cheap, and `false` when it cannot tell. The paths of NPCs follow. The block tags `akumalib:giant_passes_through`, `giant_does_not_climb` and `giant_not_stuck_in` say which blocks.
 
 ## See also
 

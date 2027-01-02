@@ -1,7 +1,7 @@
 ---
 title: Dives, leaps and gusts
 description: Dive on a target, rush through a crowd, leap and strike, blow bodies back. DiveStrikeAbility, RushThroughAbility, LeapStrikeAbility, GustAbility.
-classes: [DiveStrikeAbility, RushThroughAbility, LeapStrikeAbility, GustAbility, ServerAim]
+classes: [DiveStrikeAbility, RushThroughAbility, LeapStrikeAbility, GustAbility, ServerAim, ZoneGust, ZoneGustsClient]
 ---
 
 # Dives, leaps and gusts
@@ -12,6 +12,7 @@ classes: [DiveStrikeAbility, RushThroughAbility, LeapStrikeAbility, GustAbility,
 | to rush through everybody on the way, until a wall | [`RushThroughAbility`](#rushthroughability) |
 | to leap at a target from the ground, then strike | [`LeapStrikeAbility`](#leapstrikeability) |
 | to blow bodies back, and shots too | [`GustAbility`](#gustability) |
+| a gust over a whole place, that a wall shelters from | [`ZoneGust`](#zonegust) |
 
 `mayStrike` says whom the blow may land on. Damage is in **real health**: no `scaledDamage` here, except for blows you deal yourself.
 
@@ -83,6 +84,21 @@ In `Leap(distance, up, longest, steer, inFlight)`, `steer` guides the fall onto 
 
 `land` strikes whom you choose: it does not ask `mayStrike`.
 
+### Keys held, leaps from the air, leaps to a friend { #leap-from-air }
+
+*Since 7.5.0, on 1.21.1 only.* A thrown player who holds forward comes down blocks past the target. Two options of the `Leap`, both off unless you ask:
+
+```java
+// a high leap: the movement keys do nothing until the landing
+private static final Leap HIGH = new Leap(20.0F, 1.25D, 120, false, false).holdCourse();
+// this one may leave from the air too, straight, at 1.2 blocks a tick
+private static final Leap ANYWHERE = new Leap(12.0F, 0.6D, 60, false, false).fromAir(1.2D);
+```
+
+- `holdCourse()` only counts for a leap thrown at a target.
+- With `fromAir`, a leap from the air goes straight and ends at its point. From the ground it goes straight too when the throw cannot get there. With a wall in between, the press fails and costs nothing. `isStraight()` tells your pose which one it is.
+- **To stand before a friend in danger**: find them with `AkumaAim.allyInSight(user, distance)` in `findQuarry`, and answer `this.beforeAlly(user, ally, 1.0D, 10.0D)` in `leapTo`: one block from the friend, on the side of the nearest threat within 10 blocks.
+
 ## A gust: `GustAbility` { #gustability }
 
 A beat of wings, a breath, a fan: every body in a cone in front of the user is hurt and thrown back.
@@ -94,6 +110,27 @@ A beat of wings, a breath, a fan: every body in a cone in front of the user is h
 - `gustPush()` and `gustLift()` say how hard it throws. A body the blow did not hurt is not thrown.
 - `turnsBack(user, projectile)` chooses the shots it sends back: none by default. Leave out pearls and hooks.
 - `onGustHit(user, target)` and `onGust(level, user)`: an effect on each body, a sound, a look.
+
+## A gust over a whole place: `ZoneGust` { #zonegust }
+
+*Since 7.5.0, on 1.21.1 only.* A storm, a blast that crosses a field. It is announced, blows once, all in one direction, and carries everybody. **Whoever has a solid block close by, on the side the wind comes from, does not move.**
+
+```java
+private static final ResourceLocation STORM = ResourceLocation.fromNamespaceAndPath("mymod", "storm");
+
+// 24 blocks around the centre, 5 blocks of way, after a warning of 20 ticks
+ZoneGust.announce(user, this, new ZoneGust.Plan(STORM, centre, 24.0D, heading, 5.0D, 20), new ZoneGust.Blow() {
+    @Override
+    public boolean takes(LivingEntity user, LivingEntity body) {
+        return AkumaTargeting.isEnemy(user, body);
+    }
+});
+```
+
+- `onAnnounced`, `onBlow`, `onTaken`, `onSheltered` and `onCalledOff` are for its sounds and its looks. `callOff()` cancels it.
+- One block shelters a man, a slab does not. A taller body needs more: `ZoneGust.isSheltered(body, heading)` answers on both sides.
+- The radius and the distance grow with the user. Never list the ability in `size_pushes`: it would grow twice.
+- AkumaLib draws nothing. On the client, `ZoneGustsClient.of(STORM)` gives the gusts of that kind, with `ticksLeft()`, then `blownFor()`.
 
 ## Good to know
 

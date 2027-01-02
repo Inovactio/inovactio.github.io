@@ -1,7 +1,7 @@
 ---
 title: Hold and carry a body
-description: Grab a body in front of you, carry it while you move, pin it where it stands, and keep holds fair. GrabAbility, CarryAbility, Pins, HoldBudget.
-classes: [GrabAbility, CarryAbility, Pins, HoldBudget]
+description: Grab a body in front of you, carry it while you move, pin it where it stands, keep holds fair, and break free. GrabAbility, CarryAbility, Pins, HoldBudget.
+classes: [GrabAbility, CarryAbility, Pins, HoldBudget, BrokenHolds]
 ---
 
 # Hold and carry a body
@@ -12,6 +12,7 @@ classes: [GrabAbility, CarryAbility, Pins, HoldBudget]
 | to take a body along: over the head, under your claws | [`CarryAbility`](#carryability) | moves, flies, fights |
 | to nail a body where it stands | [`Pins`](#pins) | is free |
 | to stop several holds in a row from keeping a player helpless | [`HoldBudget`](#hold-budget) | |
+| to break free of every hold at once | [`BrokenHolds`](#breaking-free) | is held |
 
 To close a ball of water or mud on a body: [Holding spheres](../entities/tornadoes.md#holding-spheres). To swallow one: [Pull, push and swallow](../utilities/motion.md#swallow).
 
@@ -49,6 +50,7 @@ Somebody caught costs the full cooldown, even when let go early. Nobody caught c
 | `getEscape()` | `Escape.anyBlow()` | how the body frees itself: one blow, `afterDamage(total)`, or `none()` |
 | `getLostDistance()` | `6` | let go when it is this far from its place |
 | `isRefused(user, target)` | `false` | asked at the seizing. `CarryAbility.isGuarding(target)` knows a raised shield |
+| `slipsAway(user, target)` | a body that dodges, or turns to its element | *since 7.5.0, on 1.21.1*: such a body is let go. Answer `false` for a hold nothing slips from |
 | `getNpcHold()` | `-1` | an NPC lets go after this many ticks. `-1`: holds to the end |
 
 | When | Method |
@@ -91,7 +93,28 @@ For a body that must do nothing at all, use the base mod's `MOVEMENT_BLOCKED` ef
 | `withMaxSize(times)` | `2` | refuses a body bigger than this many times the user |
 | `withSharedRespite(key, ticks)` | none | the respite counts for every user of the same fruit |
 
-It only counts time: holding and drawing stay yours. The end (`why`) comes once, whatever caused it: undo everything there. `HoldBudget.ask(user, target, rules)` answers without holding, `breakFree(body)` ends every hold on a body.
+It only counts time: holding and drawing stay yours. The end (`why`) comes once, whatever caused it: undo everything there. `HoldBudget.ask(user, target, rules)` answers without holding, `isHeld(body)` whether anybody holds it, and `breakFree(body)` ends every hold that was counted here.
+
+**A body that is held less long**, *since 7.5.0*. Once, in your mod's constructor:
+
+```java
+HoldBudget.resist(body -> hasMyPower(body) ? 0.5D : 1.0D);    // half the time, from 0.1 to 1
+```
+
+Of several such answers, the smallest counts: they do not multiply.
+
+## Break free of everything: `BrokenHolds` { #breaking-free }
+
+*Since 7.5.0, on 1.21.1 only.* For a user who grows into a giant, or bursts. Grabs, carries, pins, swallows, ice and stuns all let go, whichever mod they come from:
+
+```java
+BrokenHolds.breakAll(user, 40);    // and nothing holds them again for 40 ticks
+```
+
+- The ability that held them ends as when it loses a body. Its last blow or throw misses them. If it held others too, it goes on for those.
+- A poison, a fire and the user's own guard stay.
+- To be pressed while held, your technique needs [one line in a list](movement.md#held).
+- A hold of your own, made without AkumaLib, asks `BrokenHolds.isFree(body)` before it takes somebody.
 
 ## Traps
 

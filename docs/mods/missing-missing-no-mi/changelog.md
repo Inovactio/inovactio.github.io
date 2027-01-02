@@ -1,6 +1,132 @@
 # Changelog
 
-Every Missing Missing no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 9.1.0 for 1.21.1 was a beta; 9.2.0, the first stable version on 1.21.1, and 10.0.0 are for 1.21.1 only, and 9.1.1 and 9.1.2 are for 1.20.1 only. The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all).
+Every Missing Missing no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 9.1.0 for 1.21.1 was a beta; 9.2.0, the first stable version on 1.21.1, 10.0.0 and 10.1.0 are for 1.21.1 only, and 9.1.1 and 9.1.2 are for 1.20.1 only. The 1.21.1 files keep the version number of the 1.20.1 version they are ported from. Both are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/all).
+
+## 10.1.0 for Minecraft 1.21.1 { #v10-1-0-1-21-1 }
+
+<small>Released for Minecraft 1.21.1 (NeoForge), 2027-01-02 · [Download](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10823579)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>Two new awakenings, the Atsu Atsu's volcano and the Hoya Hoya's giant genie</strong>, and awakened Zoans wear the smokes of the
+anime. Winged forms lean into their turns and dive, the forms given by a failed SMILE are drawn again in the Minecraft style,
+and a new world no longer freezes while the stages of Uta World are being built.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.1</strong> or newer and
+<strong>AkumaLib 7.5.0 for 1.21.1</strong> or newer. <strong>Update AkumaLib and Missing together, on the server and on every client</strong>: Missing 10.1.0
+does not start with AkumaLib 7.4.0. Curios is optional. Servers: <code>allow-flight=true</code>, as before.</p>
+<hr />
+<h2>New</h2>
+<ul>
+<li><strong>Atsu Atsu no Mi: awakening, Atsukazan.</strong> A volcano of baked clay, 12 blocks high, rises where you aim and stands for 15
+    seconds.<ul>
+<li>Every 3 seconds the ground glows, then lava runs to the four closest enemies, 8 damage each. A wall stops it.</li>
+<li>At the end, or when you press again, it rumbles, turns white and erupts: 40 damage up to 12 blocks away, down to 20 at 24 blocks.
+    Nobody takes more than 80 in all.</li>
+<li>The ground, the plants and the crops come back as they were.</li>
+<li>With the awakening, the whole kit is stronger: Netsuryo Up lasts longer, Atsutto Odoroku Hana Jet flies 24 blocks, Atsuage lifts 3 enemies, Net
+    Tire bounces 3 times, and Slippery Slippery works on any solid ground.</li>
+</ul>
+</li>
+<li><strong>Hoya Hoya no Mi: awakening, Majin Daisaidan.</strong> A giant genie, 32 blocks tall, rises behind you for 15 seconds.<ul>
+<li>Every 3 seconds, half of the area around it turns dark, then its halberd sweeps it. Run to the other side, or stay close to
+    the giant.</li>
+<li>Its last strike splits the ground open where you look. The trench closes a few seconds later and the ground is back as it
+    was. Buildings and protected areas are not touched.</li>
+<li>You can still give orders: a genie comes out of the giant to strike. A heavy hit sends the giant back.</li>
+<li>With the awakening, the whole kit is stronger: more health for the genie, longer orders, wider attacks, and three blades for
+    Majin Saidan.</li>
+</ul>
+</li>
+<li>
+<p><strong>Soru Soru no Mi: the sun and the thundercloud hunt monsters.</strong> With a player, they now go by themselves for the nearest
+    hostile monster within 16 blocks. Whoever strikes you, or whoever you strike, by hand or with an ability, comes first, and Follow and Stay still
+    hold them.</p>
+<ul>
+<li>They never choose an animal, a villager, a golem, a player, or a creature that is named, tamed or on a lead. Endermen,
+    piglins, wardens, marines, pirates and bandits are left alone unless they are after you or one of your allies.</li>
+</ul>
+</li>
+<li>
+<p><strong>The awakening smokes of the anime.</strong> The Kirin wears its scarf of white cloud, Cerberus two dark arches edged with light, the Elders'
+    beasts their arch of ink, and the Gear Fifth of Toshi Toshi its ring of white cotton. Every other awakened Zoan wears the new flowing scarf. To keep the
+    old smoke: <code>classicSmoke = true</code>, in <code>config/akumalib-client.toml</code>.</p>
+</li>
+<li><strong>Winged forms fly like real birds.</strong> The falcon, the eagle, the albatross, the Nue, the bat, the vampire, Nidhoggr, the Pegasus,
+    the Kabutomushi and the Suzumebachi lean into their turns, lie down with their speed, tip into a dive and rear up to
+    land. The Kirin leans a little. Speed and damage do not change.</li>
+<li><strong>The tallest forms walk like giants</strong>: Toshi Toshi's giant, the Onyudo, the biggest bodies of Ishi Ishi, Mori Mori and Gasha
+    Gasha, and Big Father go through leaves and bamboo without breaking them, are not held by vines, cobwebs or bushes, wade while their
+    eyes are above the water, and climb a third of their height. Goru Goru's biggest golems do too, but still fear water.</li>
+</ul>
+<h2>Changed</h2>
+<ul>
+<li><strong>Four Logia awakenings are cast standing still, on the ground</strong>: Daishinrin, Dai Numachi, Paper Land and Syrup Land. In the air
+    the slot is grey and costs nothing. You can still end them from anywhere. Abilities that move you, like Slingshot, wait for
+    the end of the cast.</li>
+<li><strong>Nobody hears a cry from inside a silence.</strong> Roars, songs and orders are refused, for free, to a user in a silence, and do nothing to
+    whoever is in one. Lash still hurts, but its order fails.</li>
+<li><strong>Your servants attack whoever your abilities wound</strong>, as they did for a blow by hand: the Kibi Kibi's servants, the genie, the
+    homies of Soru Soru, Kazenbo, the Gasha Gasha's turret.</li>
+<li><strong>Tearing the Mountain</strong> still goes under walls, but no longer reaches another storey: a cellar is safe from it, and so is the floor
+    above.</li>
+<li><strong>Tooltips tell what an awakening changes</strong> only once your fruit is awakened.</li>
+<li><strong>Milk and totems of undying</strong> take many effects off again, but not the Shibo Shibo's Dried Out, which needs water or time, nor Stomped
+    Flat.</li>
+<li><strong>Blood and dust</strong> are drawn with the same drops and puffs for every beast: the Spinosaurus, the Chihuahua, the hounds, the Saber
+    Tiger and the koala.</li>
+<li><strong>Hoya Hoya no Mi: a better genie.</strong> It now goes for the enemy you look at, and so do Maji Giren, Maji Karu, Majin Saidan and
+    Genie Grab.<ul>
+<li>Use Genie Command on a block and the genie guards that place for 15 seconds.</li>
+<li>It gets tougher with your Doriki, from 120 to 360 health. A small hit no longer sends it back: it takes more than 15% of your
+    health, and at least 8 health.</li>
+<li>Wider attacks: Maji Giren 4 blocks, Majin Saidan 6, and much more with Great Genie (9 and 12).</li>
+<li>New look for its halberd, its attacks and the trail of smoke that ties it to you. Smoke ends when you use it again.</li>
+</ul>
+</li>
+<li><strong>47 of the 48 failed SMILE forms are drawn again</strong>, with large boxes and painted details, like the other Zoans. The last
+    one, the second face of the Hito Hito no Mi, was already in this style. Colours, animations, abilities, damage and hit boxes do
+    not change.<ul>
+<li>The wings of the birds stay clear of the arms and legs at rest, and those of the pteranodon stay behind the back while
+    crouching.</li>
+</ul>
+</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Uta World no longer freezes a new world.</strong> Its big stages are built in the background when a world is created. That stopped
+    the server for a moment again and again, up to 3 seconds at a time, even when nobody had the fruit. They are now built bit by
+    bit, and much sooner. The stages are the same, and the ones already built stay as they are.<ul>
+<li>The first big dream after the game or the server starts can take a moment longer to begin. The server froze for that moment
+    before.</li>
+</ul>
+</li>
+<li><strong>Fengxi: Devastating Charge on a slow connection.</strong> Ending the charge early throws the carried enemy from where the user
+    stops. The enemy was left up to 10 blocks behind.</li>
+<li><strong>Fengxi: a player carried on the tusks</strong> sees the crosshair where their blows really go. They hit the ground in front of
+    their target.</li>
+<li><strong>Azure dragon: Kaen Daiko goes out in the ice.</strong> While the dragon is frozen, it no longer burns or wounds whoever touches it,
+    it cannot lunge, and it can be struck by hand. All of it comes back when it thaws, and a lunge refused in the ice costs nothing.</li>
+<li><strong>City of Gold in singleplayer</strong>: the city no longer forgets its user, nor loses its gold when they go far away and come back.</li>
+<li><strong>A Logia awakening no longer ends at once</strong> when the key is pressed once too often: Daishinrin, Dai Numachi, Paper Land and
+    Syrup Land.</li>
+<li><strong>Lift and Constriction's Carry</strong> keep a player in the hand and throw them the right way, even with lag.</li>
+<li><strong>Sefer Briah</strong> has its whole cooldown, 45 seconds, even when another page is pressed during its cast. It came back after 10.</li>
+<li><strong>The wolf, the Dalmatian and the Saber Tiger</strong>: the abilities built on Rokushiki leave with the fruit, whatever takes it away.</li>
+<li><strong>Coming out of syrup, wood, mud or paper</strong> no longer chokes you for a moment.</li>
+<li><strong>A thrown sword, spear, trident or chakram is never lost</strong>: stopped by U-turn or by the Gunyo Gunyo's web, it falls and stays its
+    owner's. Maki Maki no longer puts a chakram in a scroll.</li>
+<li><strong>On a slope</strong>, the syrup, cream, clay, mochi, oil and butter laid on the ground cover the sides of the steps too, as do the
+    Bakotsu's frost, the ground the Sandworm splits, the Gyuki's venom and the ring of Serpent Lash.</li>
+<li><strong>Until When? and Upturned Street</strong> no longer leave blocks hanging in the air where another technique's pit was open.</li>
+<li><strong>Sewing Stinger</strong>: the user no longer shrinks and swells when going up and down on the stilts.</li>
+<li><strong>The fluffy cape</strong> lies on the back of the Sandworm, Gyuki and Bakotsu hybrids instead of going through it.</li>
+<li><strong>The bat and Nidhoggr hybrids</strong> show the gestures of their abilities in flight.</li>
+<li><strong>Daishinrin's lowest oaks</strong> grow on flat ground too.</li>
+<li><strong>An NPC killed while it swings Rakko Hammer</strong> drops its own weapon. It dropped the mace it takes for that blow.</li>
+<li><strong>The Nue's Abduction lets go</strong> of a prey that dodges or turns to its element, as the Eagle's Carry Off. Hardening Haki keeps
+    hold of a Logia's body, for both and for the Riki Riki's Lift.</li>
+<li><strong>A little less work for the game</strong> in every frame, for each player and creature in sight that has no SMILE form.</li>
+</ul>
+</div>
 
 ## 9.1.2 { #v9-1-2 }
 

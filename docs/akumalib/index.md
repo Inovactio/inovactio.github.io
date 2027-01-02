@@ -70,7 +70,7 @@ Each film is an ability of a published addon, built on the class under it.
 
 | | Minecraft 1.21.1 | Minecraft 1.20.1 |
 |---|---|---|
-| AkumaLib | 7.4.0 | 7.1.1 |
+| AkumaLib | 7.5.0 | 7.1.1 |
 | Loader | NeoForge 21.1.208 or newer | Forge 47.4.2 or newer |
 | Java | 21 | 17 |
 | Mine Mine no Mi | 0.11.1 or newer | 0.11.6 or newer |

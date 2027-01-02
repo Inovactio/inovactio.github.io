@@ -70,4 +70,5 @@ Two techniques of one fruit with the same pose look like one technique.
 
 - [Write a pose](writing-an-animation.md)
 - [Poses on forms](morphs.md): a pose for a man does nothing on a wolf
+- [Forms that fly](flight.md): a winged body that leans into its turns
 - [First person](first-person-limbs.md): the player hardly sees their own pose

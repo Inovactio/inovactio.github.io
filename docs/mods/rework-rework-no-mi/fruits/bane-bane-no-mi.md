@@ -258,7 +258,7 @@ The arm takes the enemy in its line, strikes it and pulls it before the user, st
 
 | Stat | Value |
 |---|---|
-| Cooldown | 12 s (6 s when it catches no one) |
+| Cooldown | 12 s |
 | Damage | 4 |
 | Range | 10 blocks (line) |
 | Stun | 1.5 s |
@@ -269,7 +269,7 @@ The arm takes the enemy in its line, strikes it and pulls it before the user, st
 
 | Stat | Value |
 |---|---|
-| Cooldown | 12 s (6 s when it catches no one) |
+| Cooldown | 12 s |
 | Damage | <span class="awk-v">4 (+2)</span> |
 | Range | 10 blocks (line) |
 | Stun | 1.5 s |
@@ -280,7 +280,7 @@ The arm takes the enemy in its line, strikes it and pulls it before the user, st
 - The enemy in sight within 10 blocks (+50 % at chain 9) is struck for 4 times the chain's tier, brought right before the user (if there is room there), its motion stopped, and paralysed for 1.5 s.
 - A body more than twice the user's size is struck and paralysed, but not moved.
 - **Awakened**: it also takes a second enemy, the one nearest the first along the look.
-- A catch that takes no one has half the cooldown.
+- A catch that takes no one costs the whole cooldown.
 
 ### Spring Grapple (second mode) { #spring-grapple }
 
@@ -458,7 +458,7 @@ A spring uppercut that throws the enemy high in the air; the user springs up aft
 
 | Stat | Value |
 |---|---|
-| Cooldown | 8 s (0.5 s when it finds nobody) |
+| Cooldown | 8 s (3 s when it finds nobody) |
 | Damage | 6 |
 | Reach | 3 blocks |
 | Thrown up | about 5 blocks |
@@ -469,7 +469,7 @@ A spring uppercut that throws the enemy high in the air; the user springs up aft
 
 | Stat | Value |
 |---|---|
-| Cooldown | 8 s (0.5 s when it finds nobody) |
+| Cooldown | 8 s (3 s when it finds nobody) |
 | Damage | <span class="awk-v">6 (+3)</span> |
 | Reach | 3 blocks |
 | Thrown up | <span class="awk-v">about 8 blocks</span> |
@@ -478,7 +478,7 @@ A spring uppercut that throws the enemy high in the air; the user springs up aft
 </div>
 
 - It strikes the nearest enemy in front of the user within 3 blocks (+50 % at chain 9), two awakened, for 6 times the chain's tier, and throws it straight up.
-- When it hits, the user springs up after it, a little short of it. When it finds nobody, the user stays where they are, the cooldown is only 0.5 s and the chain does not climb.
+- When it hits, the user springs up after it, a little short of it. When it finds nobody, the user stays where they are, the cooldown is only 3 s and the chain does not climb.
 
 ## Spring Death Hammer { #spring-death-hammer }
 
@@ -490,7 +490,7 @@ The user hardens and compresses their spring arm, then brings it down like a ham
 
 | Stat | Value |
 |---|---|
-| Cooldown | 14 s (0.5 s when it finds nobody) |
+| Cooldown | 14 s (3 s when it finds nobody) |
 | Charge | 0.75 s |
 | Damage | 18 |
 | Reach | 3 blocks (line) |
@@ -502,7 +502,7 @@ The user hardens and compresses their spring arm, then brings it down like a ham
 
 | Stat | Value |
 |---|---|
-| Cooldown | 14 s (0.5 s when it finds nobody) |
+| Cooldown | 14 s (3 s when it finds nobody) |
 | Charge | 0.75 s |
 | Damage | <span class="awk-v">18 (+9)</span> |
 | Reach | <span class="awk-v">5</span> blocks (line) |
@@ -515,7 +515,7 @@ The user hardens and compresses their spring arm, then brings it down like a ham
 - The blow is always **hardened**, Armament Haki on or not: it pierces 25 % of the target's protection, reaches a Logia, and knocks the target back.
 - It **breaks the target's guard** (locked for 1 s) and **paralyses** it for 1 s.
 - It costs **60 of the Haki gauge**, paid when the blow finds an enemy; it cannot be used without 60 to spend. A cast cut short costs nothing.
-- **On nobody**: no Haki spent, only 0.5 s of cooldown, and the chain does not climb.
+- **On nobody**: no Haki spent, only 3 s of cooldown, and the chain does not climb.
 - **Awakened**: a shock 2 blocks behind the target strikes the other enemies there (2 blocks round) for half the blow.
 
 <div class="awk-only" markdown>

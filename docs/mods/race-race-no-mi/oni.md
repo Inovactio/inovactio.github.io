@@ -213,6 +213,8 @@ The user swings all the way round: every enemy close is hit and thrown away. Str
 
 A great jump onto the enemy in sight. Landing, the Oni hits whoever is under them, and a wave throws those around. No block breaks. It needs the ground under the user's feet, and with nobody in sight it does not go. In the air it is refused with "You must be on the ground to use this ability." (on Minecraft 1.21.1, since 1.1.0, the message every mod shares; "You need solid ground for that" on 1.20.1).
 
+*Since 1.2.0, on Minecraft 1.21.1*, a player comes down on the target whatever movement key they hold: the keys answer again at the landing. A target that moves away meanwhile may only meet the wave.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 16 s, from the landing |

@@ -1,7 +1,7 @@
 {
 "versions": {
-"1.21.1": "7.4.0",
-"1.20.1": "7.1.0"
+"1.21.1": "7.5.0",
+"1.20.1": "7.1.1"
 },
 "sections": [
 {
@@ -105,6 +105,15 @@
 },
 {
 "file": "server",
+"name": "shotClashes",
+"text": [
+"Two shots of opposite elements that meet in the air.",
+"entities/projectiles.md",
+"Shots that clash"
+]
+},
+{
+"file": "server",
 "name": "awakenedFruits",
 "text": [
 "What an awakening adds, and what it leaves on the land.",
@@ -155,6 +164,24 @@
 "The corrections of what the player sees.",
 "utilities/base-mod-fixes.md",
 "Fixes to what is drawn"
+]
+},
+{
+"file": "client",
+"name": "screen",
+"text": [
+"The abilities that show you the world in another light.",
+"utilities/screen-grade.md",
+"The world in another light"
+]
+},
+{
+"file": "client",
+"name": "awakeningSmoke",
+"text": [
+"The smoke worn by an awakened Zoan.",
+"core-concepts/awakenings.md#smoke-styles",
+"Awakening smoke"
 ]
 },
 {
@@ -862,6 +889,17 @@
 ]
 },
 {
+"key": "shotClashes",
+"file": "server",
+"section": "shotClashes",
+"text": "Whether the pairs of elements a mod declares (lightning and rubber, wind and smoke) settle their shots by their own rule when they meet in the air: who is awakened, who has more doriki. false: Mine Mine no Mi's own rule for them too, the bigger damage wins. Without such a mod, nothing changes either way.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
 "key": "awakenedDamage",
 "file": "server",
 "section": "awakenedFruits",
@@ -902,6 +940,45 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"key": "logiaLandBorders",
+"file": "server",
+"section": "awakenedFruits",
+"text": "Whether two awakened Logia lands made to meet (their mod says which) stop at a border between them, each keeping its side. false: the last one covers the first, as any two lands do.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"key": "awakeningTerrain",
+"file": "server",
+"section": "awakenedFruits",
+"text": "What the awakening of any other fruit (not a Logia, see logiaAwakeningTerrain) leaves of the ground it changes. FRUIT: as the fruit's own mod says. KEEP: the ground stays changed. GIVE_BACK: everything comes back at the end. NONE: no block changes, the technique is still used. An NPC never changes it for good. Read at each cast.",
+"default": "\"FRUIT\"",
+"values": [
+"FRUIT",
+"KEEP",
+"GIVE_BACK",
+"NONE"
+],
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"key": "awakeningTerrainFruits",
+"file": "server",
+"section": "awakenedFruits",
+"text": "Fruits that do not follow awakeningTerrain, one line each: the fruit's item id, =, its own mode. Example: [\"mymod:my_fruit=GIVE_BACK\"]. A line that reads wrong is skipped.",
+"default": "[]",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "key": "logiaDodge",
@@ -2184,12 +2261,56 @@
 "key": "fixFlightKick",
 "file": "server",
 "section": "baseModFixes",
-"text": "On a server that does not allow flying (allow-flight=false in server.properties, the default), a player who ends a Devil Fruit flight in the air after more than 4 seconds is kicked for floating too long. true: the time spent in that flight is not counted; the time in the air after it is. false: the base mod's own behaviour.",
+"text": "On a server that does not allow flying (allow-flight=false in server.properties, the default), a player who ends a Devil Fruit flight in the air after more than 4 seconds is kicked for floating too long. So is one who chains Black Leg's Skywalk, Geppo or Sora no Michi, or uses Kamisori, and is still in the air after 4 seconds. true: the time spent in that flight, held up by Skywalk or in Kamisori's zigzag is not counted, and each Geppo or Sora no Michi starts the count again; the time in the air after it is counted. false: the base mod's own behaviour.",
 "default": "true",
 "lines": [
 "1.21.1"
 ],
 "since": "7.4.0"
+},
+{
+"key": "fixFirstJumps",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi gives Sora no Michi its twelve jumps only once it has been used: the first press after it was learnt finds none left and starts the whole cooldown. true: the twelve jumps are there from the first press, as Geppo's six. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"key": "fixVoicesInSilence",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi's Oto Oto no Mi (Don, Bon, Shan) spares only whoever is under its own Silent, and plays from inside a silence; its Goe Goe no Mi (Todoroki, Dragon's Roar) shouts from inside one too. true: every effect of the tag akumalib:silenced is a silence for them, the Oto Oto spares whoever is in one, and both fruits are refused, at no cost, to a user in one. A shout already on its way is not stopped. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"key": "fixStopLoop",
+"file": "server",
+"section": "baseModFixes",
+"text": "Minecraft 1.21.1 itself: a world left or a server stopped while chunks are being generated can stay on \"Saving worlds\" for ever, when a chunk was let go and asked for again just before (a Knock-Up Stream, a teleport, a player who turns back). The game must then be killed, and what was not saved is lost. true: as the server stops, the unload of a chunk that went back into use is dropped, the chunk being saved as any other, and a line in the log says it. false: Minecraft's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"key": "fixRemovedAnimations",
+"file": "server",
+"section": "baseModFixes",
+"text": "Mine Mine no Mi takes a technique away (/removedf, a fruit lost at death, a slot changed) without stopping its animation: in the middle of a cast, the body stays in the pose of a technique it no longer has. true: the animation stops with the technique. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "key": "fixClimaTactTag",
@@ -2256,6 +2377,28 @@
 "1.21.1"
 ],
 "since": "7.1.0"
+},
+{
+"key": "fixTechniqueAllies",
+"file": "server",
+"section": "baseModFixes",
+"text": "Tamed animals and summoned allies go for whoever their master strikes by hand, but Mine Mine no Mi's techniques never tell them: a wolf stands beside a master who fights with his fruit. true: they go for whoever a technique of his wounds too, the first body of each use; never one of his side, somebody else's creature or for poison, bleeding and burning. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"key": "fixMilkCures",
+"file": "server",
+"section": "baseModFixes",
+"text": "On Mine Mine no Mi 1.21.1, milk and a totem of undying take off none of its effects, not even those it says can be taken off. true: they take off those again (Dizzy, Fatigue, Hunger, the hormones and the like), as in Mine Mine no Mi 1.20.1, except No Hands and Launched; what holds a body (Bind, Paralysis, Frozen, nets...) still stays on. An effect already on a body keeps the cures it was laid with. false: the base mod's own behaviour.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "key": "abilityBlockEvents",
@@ -2377,6 +2520,44 @@
 "1.21.1",
 "1.20.1"
 ]
+},
+{
+"key": "screenGrade",
+"file": "client",
+"section": "screen",
+"text": "AUTO: the whole picture is recoloured, or the simple look taken when this computer is too slow for it; tried again the next time, and given up for the rest of the game the second time. FULL: always recoloured. SIMPLE: a coloured fog and tinted bodies, for nearly nothing. You see as far with one as with the other.",
+"default": "\"AUTO\"",
+"values": [
+"AUTO",
+"FULL",
+"SIMPLE"
+],
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"key": "screenGradeFootMist",
+"file": "client",
+"section": "screen",
+"text": "The low mist at the foot of the walls, in the techniques that have one. Not in the simple look.",
+"default": "true",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
+},
+{
+"key": "classicSmoke",
+"file": "client",
+"section": "awakeningSmoke",
+"text": "true: every awakened form wears Mine Mine no Mi's own thin scarf, in its colour. false: each wears the smoke its mod chose for it. Only what you see: nothing changes for the other players.",
+"default": "false",
+"lines": [
+"1.21.1"
+],
+"since": "7.5.0"
 },
 {
 "key": "gridBook",
@@ -2921,6 +3102,36 @@
 ]
 },
 {
+"name": "abilities/moves_user",
+"text": [
+"These abilities move their user: refused to whoever is held, and during a cast made standing still.",
+"ability-base-classes/movement.md#held"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "abilities/moves_user_exempt",
+"text": [
+"These do not move their user, although the base mod asks it of them.",
+"ability-base-classes/movement.md#held"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "abilities/moves_user_when_held",
+"text": [
+"These move their user, and work all the same while somebody holds them: to get out of a hold.",
+"ability-base-classes/movement.md#held"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
 "name": "abilities/npc_no_gap",
 "text": [
 "An NPC may use these at once after another technique.",
@@ -3031,6 +3242,36 @@
 ]
 },
 {
+"name": "block/giant_does_not_climb",
+"text": [
+"What a giant does not climb: vines.",
+"size/body.md#giant-rules"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "block/giant_not_stuck_in",
+"text": [
+"What neither holds nor slows a giant: cobwebs, bushes.",
+"size/body.md#giant-rules"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "block/giant_passes_through",
+"text": [
+"What a giant walks through without breaking it: leaves, bamboo.",
+"size/body.md#giant-rules"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
 "name": "block/logia_land_decor",
 "text": [
 "What a Logia's land stands on its ground: canes, stacks. Another land takes it away.",
@@ -3050,6 +3291,16 @@
 "lines": [
 "1.21.1",
 "1.20.1"
+]
+},
+{
+"name": "block/logia_land_laid",
+"text": [
+"Ordinary blocks an awakened land lays: they count as its own only where a land laid them.",
+"ability-base-classes/logia-terrain.md"
+],
+"lines": [
+"1.21.1"
 ]
 },
 {
@@ -3109,6 +3360,26 @@
 "text": [
 "Earth, sand, gravel, clay.",
 "ability-base-classes/underground.md"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "damage_type/lasting_harm",
+"text": [
+"What was caught before and goes on once its bearer is set apart: a fire, a poison, a bleeding.",
+"utilities/motion.md#set-apart"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "damage_type/no_blow",
+"text": [
+"What is no blow, so a body that resists blows does not stop it: a fall, a fire, hunger.",
+"utilities/ability-helpers.md#resistantbody"
 ],
 "lines": [
 "1.21.1"
@@ -3267,6 +3538,16 @@
 ]
 },
 {
+"name": "mob_effect/frozen",
+"text": [
+"The effects that freeze a body whole: every power knows them, and a thaw takes them off.",
+"utilities/effects.md"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
 "name": "mob_effect/metal",
 "text": [
 "The body is of metal: lightning runs through it, rust bites it.",
@@ -3329,6 +3610,26 @@
 "lines": [
 "1.21.1",
 "1.20.1"
+]
+},
+{
+"name": "worldgen/biome/aurora",
+"text": [
+"The biomes with an aurora every night.",
+"ability-base-classes/logia-terrain.md"
+],
+"lines": [
+"1.21.1"
+]
+},
+{
+"name": "worldgen/biome/leaves_no_weather",
+"text": [
+"The biomes whose cold freezes no water and lays no snow.",
+"ability-base-classes/logia-terrain.md"
+],
+"lines": [
+"1.21.1"
 ]
 },
 {

@@ -1,7 +1,7 @@
 ---
 title: Find a target
 description: Whom an ability hits - the body the user looks at, the first in a line, everybody around, a cone, a spot. AkumaAim and AkumaTargeting.
-classes: [AkumaAim, AkumaTargeting, Quarry]
+classes: [AkumaAim, AkumaTargeting, Quarry, AkumaWalls, GroundRing]
 ---
 
 # Find a target
@@ -99,6 +99,8 @@ A press that finds nobody still costs half a second: without it, a key held down
 
 `firstInLine` and `firstInSight` do not ask `mayFight`: ask it yourself.
 
+*Since 7.5.0, on 1.21.1*, `isAlly` also knows the NPCs of one side: two marines, a marine and a bounty hunter. An NPC who serves a master is on that master's side.
+
 A side of your own, or creatures that serve a master: [Friends, enemies, owners](sides.md).
 
 ## Big and small bodies { #a-big-bodys-aim }
@@ -113,6 +115,27 @@ One case needs care: a box you have already made bigger yourself goes to `AkumaA
     `AkumaTargeting.aimRange(user, range)` gives the range grown for the user's size, up to 48 blocks. A range already longer stays as it is.
 
     `AkumaTargeting.sizedRange(user, range)` adds the user's own height and width: a ray starts from the eyes, and those of a big form are far above and behind what stands at its feet. `inSight` already does it, `firstInSight` does not.
+
+## Does a wall stop it? { #walls }
+
+*Since 7.5.0, on 1.21.1 only.* An area goes through walls. For one that should not, ask of each body:
+
+```java
+for (LivingEntity body : AkumaAim.around(user, 8.0D, core)) {
+    if (AkumaWalls.finds(user, body)) {
+        this.dealDamageComponent.hurtTarget(user, body, AkumaAbilityHelper.scaledDamage(6.0F));
+    }
+}
+```
+
+| The blow | Ask |
+|---|---|
+| comes from the user | `AkumaWalls.finds(user, body)` |
+| falls on a place | `AkumaWalls.findsFrom(user, place, body)` |
+| shakes the ground: under walls, but to no other floor | `AkumaWalls.shakes(user, place, body)` |
+| runs along the ground, by the open doors | `new GroundRing(level, place, radius).reaches(body)`: one ring for all the bodies |
+
+One part of the body in the clear is enough: a low wall, a fence or a corner hides nobody.
 
 ## Hide from creatures { #quarry-making-a-creature-lose-the-one-it-is-after }
 

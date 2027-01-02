@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 11: 9 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Pegasus Assault Point](#pegasus-assault-point), [Pegasus Fly Point](#pegasus-fly-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/pegasus-assault-point forms/pegasus-fly-point objects/pegasus-feather-volley"></div>
 
@@ -164,6 +164,8 @@ Transforms the user into a Pegasus, a winged war horse that flies and carries tw
     It does not appear in the ability menu.
 
 Requires Pegasus Assault Point or Pegasus Fly Point to be active.
+
+In flight, both forms lean into their turns, lie down with their speed, tip into a dive and rear up to land.
 
 ## Pegasus Rideable { #pegasus-rideable }
 

@@ -142,6 +142,8 @@ Spikes of hardened syrup shoot out of the user's whole body. Every enemy around 
 
 ![](../abilities/spiked-charge.png){ .effect-mini }With the **Alt key** it is **Spiked Charge**: Covered in spikes of hardened syrup, the user dashes forward. Every enemy on the way is hit and thrown aside.
 
+Spiked Charge waits while [Syrup Land](#syrup-flood) is being cast: the slot is grey and a press costs nothing.
+
 <div class="awk-n" markdown>
 
 | Stat | Spike Burst | Spiked Charge |
@@ -177,6 +179,8 @@ Applies [Held in the Syrup](../effects.md#effect-held-in-the-syrup)
 While the key is held, the user's syrup body stretches back like a slingshot. When it is let go, the body snaps forward and throws the user where they look. The longer it is held, the farther the leap and the harder the blow.
 
 The first enemy in the way is struck and stuck in the syrup.
+
+It waits while [Syrup Land](#syrup-flood) is being cast: the slot is grey and a press costs nothing.
 
 <div class="awk-n" markdown>
 
@@ -250,7 +254,7 @@ Using it again hardens the pool into spikes that hit every enemy standing in it.
 
 ![](../abilities/syrup-flood.png){ .ability-icon } *Active · Awakening*
 
-Awakened. While it lasts, the land around the user turns to a world of green candy that follows them, column by column, in three tiers. Depending on the server, it stays for good or goes away at the end.
+Awakened. Cast on the ground, standing still. While it lasts, the land around the user turns to a world of green candy that follows them, column by column, in three tiers. Depending on the server, it stays for good or goes away at the end.
 
 **Tier 1**, at once: the ground turns to green syrup, hardened or liquid: enemies sink into the liquid syrup and wade through it slowly, the user and their allies at their full speed.
 
@@ -284,7 +288,8 @@ Awakened. While it lasts, the land around the user turns to a world of green can
     - `PERMANENT` (default): the land stays candy for good, biome included. A later cast goes on from the tiers the land already holds.
     - `TEMPORARY`: every block and the biome come back when it ends, also when the user dies, logs out or changes world, and when the server stops.
     - `OFF`: the technique cannot be used ("Syrup Land is turned off on this server.").
-- **Ends** after 120 s, when used again, or when the user dies or leaves the world. The cooldown of 300 s starts when it ends; a cast cut short gives a share of it. The other techniques can be used while it lasts.
+- **The cast**: 2 seconds with the feet on the ground. The user can look around but not walk or jump, and a blow still pushes them. In the air or on a mount the slot is grey, and a press costs nothing. A technique that moves the user (Slingshot, Spiked Charge) waits for the end of the cast, and the cast for the end of that technique.
+- **Ends** after 120 s, when used again (from anywhere, in the air too), or when the user dies or leaves the world. The cooldown of 300 s starts when it ends; a cast cut short gives a share of it. The other techniques can be used while it lasts.
 - Size: a smaller user's land is smaller; a giant's is not bigger than the setting. NPCs never use it.
 
 </div>

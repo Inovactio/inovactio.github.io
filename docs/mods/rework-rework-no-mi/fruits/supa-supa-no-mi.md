@@ -118,7 +118,7 @@ Once **Busoshoku Haki: Hardening** is learnt, keep it on with a blade out (its f
 - Anything else stops a cut: earth, sand, ores, deepslate, obsidian, metal. Only the part of the edge that meets it stops; the rest goes on.
 - A block that holds something (a chest, a furnace) and the ground under the user's feet are never cut. One flying cut (each edge of an X) opens 64 blocks at most.
 - A cut aimed a little down at a foe skims the ground instead of digging into it.
-- The base mod's griefing options and the protected areas hold. With the server option `supaCutsBlocks` off (`serverconfig/inorework-server.toml`, on by default), the blades open no block at all: the cuts and the rushes stop at the walls.
+- The base mod's griefing options and the protected areas hold. With the server option `supaCutsBlocks` off (`config/inorework-server.toml`, on by default), the blades open no block at all: the cuts and the rushes stop at the walls.
 
 ## Spar Claw { #spar-claw }
 

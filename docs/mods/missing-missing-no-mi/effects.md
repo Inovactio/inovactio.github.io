@@ -2,6 +2,8 @@
 
 The **121 status effects** Missing Missing no Mi adds, and what applies them.
 
+On Minecraft 1.21.1, milk and a totem of undying take off [Antibodies](#effect-antibodies), [Corroded](#effect-corroded), [Cream Burn](#effect-cream-burn), [Fluttering](#effect-fluttering), [Frightened](#effect-frightened), [Hamstrung](#effect-hamstrung), [On Display](#effect-on-display), [Softened](#effect-softened), [Spat On](#effect-spat-on), [Spores](#effect-spores) and [Unlucky](#effect-unlucky). They leave the others on: [Dried Out](#effect-dried-out), for one, needs water or time, and [Stomped Flat](#effect-stomped-flat) needs time.
+
 | Effect | Kind | Applied by |
 |---|---|---|
 | ![](effect-icons/absorbed.png){ .effect-icon } **Absorbed**{ #effect-absorbed } | Neutral | [Song](fruits/uta-uta-no-mi.md#uta-song), [Knight Form](fruits/uta-uta-no-mi.md#knight-form), [Swallowing Pocket](fruits/poke-poke-no-mi.md#poke-swallow), [Tot Musica](fruits/uta-uta-no-mi.md#tot-musica) |

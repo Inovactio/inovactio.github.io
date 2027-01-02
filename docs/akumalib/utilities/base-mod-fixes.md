@@ -36,7 +36,29 @@ The hybrid and its box, the sync, the icon, the registers, and the Logia's camer
 - <span id="an-arrow-that-goes-through-a-logia"></span>On 1.21.1, an arrow that a Logia lets through flies on: [Logia bodies](logia-dodge.md), and its setting [`logiaDodge`](../reference/settings.md#logiaDodge).
 - <span id="a-big-npc-that-stops-short-of-its-target"></span><span id="a-flight-left-on-in-creative-or-spectator-mode"></span><span id="a-player-kicked-after-a-flight-that-ends-in-the-air"></span><span id="smaller-corrections-of-740"></span>On 1.21.1, a big NPC walks up to its target, a fruit's flight ends when its player goes into creative mode, and a flight that ends in the air no longer has the player kicked.
 
+**Since 7.5.0, on 1.21.1.** Each one has its switch, in the section `[baseModFixes]` of [`akumalib-server.toml`](../core-concepts/index.md#server-file):
+
+| Setting | With it, as by default |
+|---|---|
+| <span id="stop-loop"></span>`fixStopLoop` | a world you leave while new terrain loads finishes saving, instead of staying on "Saving worlds". The fault is Minecraft 1.21.1's own |
+| <span id="technique-allies"></span>`fixTechniqueAllies` | tamed animals and summoned allies attack whoever your abilities wound, not only whoever you strike by hand. Never one of your side, and never for a poison or a burn. One that sits stays |
+| <span id="milk-cures"></span>`fixMilkCures` | milk and totems of undying take off Dizzy, Fatigue, Hunger, the hormones and the like, as on 1.20.1. What holds a body stays: Paralysis, Frozen, nets. So do No Hands and Launched |
+| <span id="removed-animations"></span>`fixRemovedAnimations` | an ability lost in the middle of its cast takes its pose with it |
+| <span id="voices-in-silence"></span>`fixVoicesInSilence` | Don, Bon and Shan spare whoever is in a silence, an addon's too. A user who is in one cannot play them, nor use Todoroki or Dragon's Roar: the press costs nothing |
+| <span id="first-jumps"></span>`fixFirstJumps` | Sora no Michi has its twelve jumps from the first press |
+| <span id="flight-kick"></span>`fixFlightKick` | the one of 7.4.0, wider: where `allow-flight` is off, chained Skywalk, Geppo, Sora no Michi and Kamisori no longer have the player kicked either |
+
 What each version corrected is in the [changelog](../changelog.md).
+
+## Three settings that are no fix { #other-settings }
+
+*Since 7.5.0, on 1.21.1 only.*
+
+| Setting | Where | What it does |
+|---|---|---|
+| `holdsStopMoves` | `[holds]`, server | `true`, the default: whoever is held, rooted or frozen by somebody cannot start an ability that moves them. NPCs neither. `false`: only those Mine Mine no Mi refuses itself. [For addons](../ability-base-classes/movement.md#held) |
+| `awakeningTerrain`, `awakeningTerrainFruits` | `[awakenedFruits]`, server | whether the awakening of a fruit that is no Logia leaves the ground changed: `FRUIT`, `KEEP`, `GIVE_BACK` or `NONE`, for all or fruit by fruit. [What each one does](../core-concepts/awakenings.md#awakeningterrain) |
+| `classicSmoke` | `[awakeningSmoke]`, `config/akumalib-client.toml` | `true`: awakened Zoans wear the thin smoke of before, on your screen only |
 
 ## See also
 

@@ -19,7 +19,7 @@ tags:
 
 **On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. The Rokushiki techniques (Jusshigan, Gekko Jusshigan, Rankyaku: Koro, Tekkai Kenpo: Roga no Kamae, Tekkai Kenpo: Don Poro and Rokaru Area Network) stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/wolf-walk-point forms/wolf-heavy-point objects/rankyaku-koro"></div>
 
@@ -249,6 +249,8 @@ While in the wolf form, the user runs at full speed knocking down all enemies in
 ![](../abilities/toboe.png){ .ability-icon } *Active*
 
 The user howls, weakening and slowing all nearby enemies. During the night the user also hits harder and runs faster for a while.
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

@@ -1,7 +1,7 @@
 ---
 title: Friends, enemies, owners
 description: Sides of your own in Mine Mine no Mi's factions, guards that remember a blow, creatures that serve a master.
-classes: [FactionRules, MistakenEnemies, StrikeMarks, Masters]
+classes: [FactionRules, MistakenEnemies, StrikeMarks, Masters, AllyCalls]
 ---
 
 # Friends, enemies, owners
@@ -53,6 +53,17 @@ and ask before you take one:
 | `Masters.serves(mob, user)` | it serves `user` |
 
 Wolves, cats, horses and the creatures tamed by Mine Mine no Mi are known already. For a power that holds players: `claimPlayer`, `holderOf`, `isHeld`.
+
+## Whom an ally goes for: `AllyCalls` { #allycalls }
+
+*Since 7.5.0, on 1.21.1 only.* Tamed animals and summons go for whoever their master's abilities wound, [not only his fists](base-mod-fixes.md#technique-allies). The game's own `OwnerHurtTargetGoal` knows it already. In a goal of your own:
+
+| Call | Instead of |
+|---|---|
+| `AllyCalls.lastStruck(master)` | `getLastHurtMob()` |
+| `AllyCalls.lastStruckTimestamp(master)` | `getLastHurtMobTimestamp()` |
+
+`AllyCalls.struck(user, body, core)` says it for an ability that harms without a wound.
 
 ## See also
 

@@ -1,7 +1,7 @@
 ---
 title: Logia bodies
-description: A Logia's body that opens where a blow goes through, shows fire, smoke or ice inside, and closes. LogiaBodyAbility, DodgeMatters, LogiaDodge.
-classes: [LogiaBodyAbility, LogiaDodge, DodgeMatters, DodgeMatter, LogiaPasses]
+description: A Logia's body that opens where a blow goes through, shows fire, smoke or ice inside, and closes, and its travel through its own matter. LogiaBodyAbility, DodgeMatters, MatterTravelAbility.
+classes: [LogiaBodyAbility, LogiaDodge, DodgeMatters, DodgeMatter, LogiaPasses, MatterTravelAbility, SeesThroughMatter]
 ---
 
 # Logia bodies
@@ -52,6 +52,34 @@ Two colours at least, from the darkest to the brightest.
 An arrow that went through a Logia goes on, and may hit who stands behind. So do tridents and Mine Mine no Mi's spear and chakram. It keeps its speed, its owner and its Haki.
 
 For a body that keeps them, override `arrowsGoOn(entity)` and return `false`: they bounce off, as on anybody else.
+
+## Travel through your own matter: `MatterTravelAbility` { #mattertravelability }
+
+*Since 7.5.0, on 1.21.1 only.* A passive for players: crouched on a block of sand, a user of sand goes in, then moves through it every way without smothering.
+
+```java
+public class SandDiveAbility extends MatterTravelAbility implements SeesThroughMatter {
+
+    public static final TagKey<Block> BLOCKS =
+            TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("mymod", "logia_block_pass/sand"));
+
+    public SandDiveAbility(AbilityCore<SandDiveAbility> core) {
+        super(core, BLOCKS);
+    }
+}
+```
+
+!!! danger "Two block tags"
+    Yours, and a line in the base mod's, or the blocks open to nobody: `"#mymod:logia_block_pass/sand"` in `data/mineminenomi/tags/block/logia_block_pass/all.json`.
+
+`SeesThroughMatter` lets the user see through the blocks their eyes are in. Everything else is off until you override it:
+
+| Override | What it does |
+|---|---|
+| `matterSpeed(user)` | the speed inside, in blocks a second. 0: that of the creative flight |
+| `barred(user)` | shut now: a form too big, a rider. Asked on both sides |
+| `wayOut(user)` | how far, in blocks, the matter lets the user out when it can no longer hold them, or when their power is cut inside |
+| `reachedThrough(user)` | how close to the surface a blow on the block still touches the user inside |
 
 ## Good to know
 

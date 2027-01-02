@@ -33,7 +33,7 @@ The figures of the components already follow the user's size.
 
 ## One page for each ALT mode { #modetooltips }
 
-An ability with ALT modes shows one page for each, opened on the one in use. In the ability's `appendDescription`, `ModeTooltips.pages(ability, player, tip, modes, title, text, lines)` asks you, for each mode, its title, its text and its lines. `ModeTooltips.text(modId, id, lines...)` reads the texts from the lang file.
+An ability with ALT modes shows one page for each, opened on the one in use. In the ability's `appendDescription`, `ModeTooltips.pages(ability, player, tip, modes, title, text, lines)` asks you, for each mode, its title, its text and its lines. `ModeTooltips.text(modId, id, lines...)` reads the texts from the lang file. *Since 7.5.0, on 1.21.1*, a longer form of `pages` also takes each mode's [part for the awakened fruit](../core-concepts/awakenings.md#awakeningsection), and `ModeTooltips.expand(ability, player, tip, lines...)` adds such lines to a tooltip that you write by hand.
 
 ## The texts { #library-translation-keys-akumai18n }
 

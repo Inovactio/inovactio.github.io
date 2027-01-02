@@ -38,6 +38,8 @@ The user unrolls a large scroll in front of them, every projectile that reaches 
 
 Hokan gives the stored attacks back
 
+A thrown sword, spear, trident or chakram is never caught.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 10 s |

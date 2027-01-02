@@ -1,7 +1,7 @@
 [[dependencies.mymod]]
     modId = "akumalib"
     type = "required"
-    versionRange = "[7.4.0,)"
+    versionRange = "[7.5.0,)"
     ordering = "AFTER"
     side = "BOTH"
 

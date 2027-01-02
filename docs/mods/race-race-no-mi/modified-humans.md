@@ -249,7 +249,7 @@ After a 1 s crouch, the user rushes 8 blocks ahead through every enemy on the wa
 |---|---|---|
 | ![](abilities/winch-arm.png){ .fruit-icon } **Winch Arm** | 6 s | the gauntlet flies out on its steel cable (15 blocks), grabs the enemy and pulls it to the user. **Alt:** ![](abilities/winch-grapple.png){ .fruit-icon } **Winch Grapple**, the hand grabs the block or body looked at (20 blocks) and pulls the user there |
 | ![](abilities/winch-punch.png){ .fruit-icon } **Winch Punch** | 8 s | the fist on its cable, 16 blocks: 14 damage to the first enemy, thrown far |
-| ![](abilities/winch-danton.png){ .fruit-icon } **Winch Danton** | 18 s | grabs an enemy by the head and swings it round for 3 s: 12 damage to each body it hits, then thrown where the user looks. Hits on the user make them let go |
+| ![](abilities/winch-danton.png){ .fruit-icon } **Winch Danton** | 18 s | grabs an enemy by the head and swings it round for 3 s: 12 damage to each body it hits, then thrown where the user looks. Hits on the user make them let go. *Since 1.2.0, on Minecraft 1.21.1*, a held body that starts to dodge or turns to its element gets free without being thrown, and the full cooldown follows. With Hardening Haki active, the user keeps hold of a Logia |
 | ![](abilities/winch-bomber.png){ .fruit-icon } **Winch Bomber** | 18 s | after a 0.5 s wind-up, a series of jabs (3 damage each, one every 0.15 s for 1.5 s, within 3 blocks), then a wave along a 10-block line: 20 damage. The arms come down after it |
 | ![](abilities/black-bug.png){ .fruit-icon } [Black Bug](#black-bug) | 15 s | |
 

@@ -57,6 +57,8 @@ Applies ![](../effect-icons/asleep.png){ .effect-mini }[Asleep](../effects.md#ef
 
 The user sings a low lullaby and the enemies around fall asleep. A sleeper can't move, hit or use abilities until something hits it. Bosses sleep half as long
 
+It fails in a silence, and whoever is in one does not hear it.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 20 s |

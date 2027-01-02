@@ -1,7 +1,7 @@
 ---
 title: Places and seats
 description: Find room for a body, teleport it far away, hurt whoever is thrown on a wall, keep a summon in line, and seat a player.
-classes: [AkumaRoom, RandomTeleportHelper, ThrownBodies, SummonedAllies, SummonedAlly, StrongBodies, Shots, UnseenSeat, LookWinding]
+classes: [AkumaRoom, RandomTeleportHelper, ThrownBodies, SummonedAllies, SummonedAlly, StrongBodies, Shots, StoppedShots, UnseenSeat, LookWinding]
 ---
 
 # Places and seats
@@ -13,7 +13,7 @@ classes: [AkumaRoom, RandomTeleportHelper, ThrownBodies, SummonedAllies, Summone
 | send somebody far away, at random | [`RandomTeleportHelper`](#randomteleporthelper) |
 | hurt a body thrown on a wall | [`ThrownBodies`](#thrownbodies) |
 | a summon that fights for its owner, then leaves | [`SummonedAllies`](#summonedallies) |
-| turn an arrow back | [`Shots`](#shots) |
+| turn an arrow back, or stop it | [`Shots`, `StoppedShots`](#shots) |
 | a chair | [`UnseenSeat`](#unseenseat) |
 
 ## Room for a body: AkumaRoom { #akumaroom }
@@ -26,6 +26,7 @@ At the end of a dive, a swap, a dash:
 
 - `fits(level, body, place)`: is the body in no block there?
 - `firstRoomAbove(level, body, place)`: straight up, however far. For somebody in a pit that closes.
+- *Since 7.5.0, on 1.21.1:* `isClear(...)` tells whether a whole body can go straight from one place to another, `hasFloor(...)` whether there is ground under it.
 
 ### Is the cell still shut? { #getting-out }
 
@@ -64,6 +65,8 @@ For several at once, see [Squads](../entities/decoys.md#squads).
 <!-- code: BodyExamples#shot title="on the server" -->
 
 A pearl, a fishing hook and a thrown weapon go back too, but stay their owner's.
+
+**Stop a shot**, with a wall or a guard, *since 7.5.0, on 1.21.1*: `StoppedShots.stop(shot)`. An arrow is gone. A trident or another weapon falls, strikes nobody, and its owner picks it up. It answers `false` the second time: call it every tick without a second sound. In a search of your own, leave alone those for which `StoppedShots.isDown(shot)` is true.
 
 `StrongBodies.is(body)`: a player, a boss, and the entities of the tag `akumalib:bosses`. Hold them for less time, rather than not at all.
 

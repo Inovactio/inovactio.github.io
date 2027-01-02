@@ -1,7 +1,7 @@
 ---
 title: First person
 description: What the player sees of their own arms - a gesture that goes with a pose, a form's claws, a skin, nails on the hand - and hiding the hand or the armour.
-classes: [ArmGestures, ArmGesture, FirstPersonLimbs, HandGraft, ArmCoating, SkinSwaps, OwnCoatings, IHandAnimation, AnimationRenderTracker, HiddenArmour]
+classes: [ArmGestures, ArmGesture, ArmKeys, LongArmGestures, FirstPersonLimbs, TakenLegs, HandGraft, ArmCoating, SkinSwaps, OwnCoatings, IHandAnimation, AnimationRenderTracker, HiddenArmour]
 ---
 
 # First person
@@ -40,6 +40,11 @@ The arm has the right skin, a race's or a form's. *Since 7.4.0, on 1.21.1*, it a
 
 `play`, `hold` and `stop` drive a gesture by hand.
 
+*Since 7.5.0, on 1.21.1 only:*
+
+- `ArmKeys` keeps a gesture as plain data: an enum that implements `ArmKeys.Holder` returns one from `arms()`, and that is all. `ArmKeys.at(tick, hand)` writes a key from a place of the right hand, `ArmKeys.off(tick, hand)` the same for the other hand.
+- For a form that gives its user [long arms](../utilities/races.md#body-shape), extend `LongArmGestures` instead. The keys stay written for a man's arm. In `drawMore`, call `super.drawMore` last.
+
 ## The arm of a form: `FirstPersonLimbs` { #firstpersonlimbs }
 
 In your form's model. Without it, the claws sit beside the arm, and the Haki is missing.
@@ -56,6 +61,16 @@ In your form's model. Without it, the claws sit beside the arm, and the Haki is 
 The game may call your method twice for one hand, the second time for the Haki: answer the same.
 
 For a kick, `ownLeg(...)` draws the player's own leg, raised: call it from `drawMore`. *1.21.1 only.*
+
+**A hybrid with legs of its own** hides the player's: the coat of a Black Leg fighter's leg then shows nowhere. *Since 7.5.0, on 1.21.1 only*, its model implements `TakenLegs`:
+
+| Method | Draws |
+|---|---|
+| `coatLeg(...)` | on the body: your leg again, a little larger, in the coat it is given |
+| `renderRestingLeg(...)` | in first person: your leg at rest |
+| `coatRestingLeg(...)` | the same, coated |
+
+For first person, return `FirstPersonLimbs.takenLeg(this, side, stack, light)` from `renderFirstPersonArm`.
 
 ## A part on the hand: `HandGraft` { #handgraft }
 

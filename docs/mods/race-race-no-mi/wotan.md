@@ -182,7 +182,7 @@ He holds the giants' passives, [Pride of Elbaf](giants.md#elbaf-pride) and [Shou
 
 He swims fast and breathes and sees under water through [Fishman Body](fishmen.md#fishman-body), which a Devil Fruit user loses in the water, as a fishman does. For the base mod he **counts as a fishman**, but since 1.0.0 he is **not born** to [Fish-Man Karate](fishman-karate.md): the art is taught to him as to any other race.
 
-- **Learning it.** A [Fishman Karate Master](fishman-karate.md#master) gives him the [trial](fishman-karate.md#trial) (1,000 Doriki, a fee of 5,000 belly), or a player who knows the art teaches him for free.
+- **Learning it.** A [Fishman Karate Master](fishman-karate.md#master) gives him the [trial](fishman-karate.md#trial) (1,000 Doriki, a fee of [5,000 belly by default](configuration.md#masters-fee)), or a player who knows the art teaches him for free.
 - **Then all of it.** Unlike the other students, a taught Wotan may buy **every** technique of the art, the reserved ones included: Pack of Sharks, Yarinami, Yabusame, Kairyu Ipponzeoi, Uzushio Ipponzeoi and Buraikan. Untaught, none of them opens.
 - **At a student's price.** Every technique of the art costs him **1.5 times the points** a fishman pays (Buraikan 30 martial arts points against 20); the Doriki asked is the same. See [Prices](fishman-karate.md#prices).
 - **Half the water bonus** on Uchimizu, Kachiage Haisoku, Karakusagawara Seiken and Senmaigawara Seiken (x1.5 where a fishman gets x2, x1.75 for x2.5). See [Water bonus](fishman-karate.md#water-bonus).

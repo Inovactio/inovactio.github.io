@@ -33,9 +33,11 @@ While the form is on, everything follows its size: reach, damage, areas, cooldow
 <!-- code: GrowExamples#mode -->
 
 - `declare(id, 1)` takes a declaration back.
+- `FormSizes.declareHeight(id, 9.0F)`, *since 7.5.0, on 1.21.1*, is for a form over 7.2 blocks: past 4 times a man, `declare` stands a little lower than you wrote, and this gives the height itself. Write the box, the eyes and the model at 9 blocks. About 14 is the most.
 - A hybrid, `partial()`, always counts as a man. For one that really grows, see [below](#a-hybrid-that-makes-its-user-bigger-declarehybrid).
 - An undeclared full form counts by its height for reach and damage, and its body does not follow. `FormSizes.asMan(id)` makes it count as a man. *1.21.1 only.*
 - Do not declare a form of Mine Mine no Mi: it already gives its own speed and health.
+- A small or giant NPC in a declared form is as tall as a player of its size in it, *since 7.5.0, on 1.21.1*. Its reach, damage and health stay as written, unless it is in the tag `akumalib:size_followers`.
 
 To read a size in your code: [Follow the user's size](index.md#reading).
 
@@ -107,6 +109,11 @@ A file changes the time and the colour of yours:
 ```
 
 In ticks: 15 for a full form and 5 for a hybrid when nothing is written. `0` is instant. The colour is else the one of the fruit's type.
+
+*Since 7.5.0, on 1.21.1 only:*
+
+- `"keeps_drawing": ["mymod:on_stilts"]`, in the same file, names the forms whose box grows while the drawn body does not. Without it, such a body shrinks for a moment, then grows back.
+- Every slot of the ability bar is grey meanwhile. An ability that does something with a press made then implements `AnswersWhileChanging`, and its slot stays lit.
 
 A server turns it all off with `morphTransitions = false` in [`akumalib-server.toml`](../core-concepts/index.md#server-file). It is off in game tests.
 

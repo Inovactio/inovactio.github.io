@@ -39,7 +39,7 @@ Found in the base mod's **golden Devil Fruit box**, in place of the original. Ea
 - **Set on fire**: every blow of the kit that hurts leaves its target on fire for **3 s**. Another blow starts the 3 s over, it never adds up. Water and rain put it out, and it does not take on a body in water or in the rain, nor on one with Fire Resistance or immune to fire. While a lance of [Shiranui](#shinka-shiranui) burns in a body, or the land of [Shodo](#dai-enkai-shodo) under it, that burn takes its place.
 - **Shots hit each body once**: a shot that goes through bodies hits each of them one time, and a shot that blows up does so once, where it stops.
 - **Fire in the world**: the kit leaves its own flames, which do not spread, go out by themselves and never burn the user. Only **Hiken** and **Dai Enkai: Entei** light real fire, and only over blocks that burn. Hiken, Entei and Hiyaku's landing **melt ice and snow** (packed and blue ice too) and free a frozen body, as do Hotarubi's burst. Every block follows the base mod's griefing rule and the protected areas.
-- **A cast cut short** costs a share of the cooldown; a technique that finds nothing to do (Hotarubi with no one in sight) costs only a short cooldown.
+- **A cast cut short** costs a share of the cooldown; a technique that finds nothing to do (Hotarubi with no one in sight) costs only a short cooldown. Kaen Ryuo, a blow at arm's length, costs [3 s](../index.md#miss) when it meets nobody; what leaves the user costs its whole cooldown, hit or not.
 - **Cooldowns start when a technique is over**: when its ring, pillar, wall or net is gone.
 
 ## Hiken { #hiken }
@@ -598,7 +598,7 @@ Unlocked once the user has Busoshoku Haki hardening; each catch pays the base mo
 
 ![](../abilities/dai-enkai-shodo.png){ .ability-icon } *Active · Awakening*
 
-Awakened. The scorched land (an awakening invented for the fruit: the manga shows none). Press: the user puts his hands to the ground for 2 s, then the land around him burns, column by column, in three tiers, and follows him as he moves. It lasts 2 minutes, or until he presses again; the rest of the kit can be used on it meanwhile. Depending on the server, the land stays for good or comes back at the end.
+Awakened. The scorched land (an awakening invented for the fruit: the manga shows none). Press: the user puts his hands to the ground for 2 s, then the land around him burns, column by column, in three tiers, and follows him as he moves. It lasts 2 minutes, or until he presses again; the rest of the kit can be used on it meanwhile. Depending on the server, the land stays for good or comes back at the end. It is cast **on the ground, standing still**: in the air the slot is grey and the press costs nothing, and during the 2 s the user cannot walk, only look around. A second press ends the land from anywhere, once the first half second is over.
 
 **The land is the user's Enkai**: on it, every fire technique has an [Enkai](#enkai)'s boost (+25 % damage, x1.5 size) without spending one. It is never added to a real Enkai.
 

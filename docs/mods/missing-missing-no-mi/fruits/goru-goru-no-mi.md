@@ -409,6 +409,8 @@ The user covers their whole body with gold, becoming much tougher and harder to 
 
 The user creates a giant golden body around them, the hits damages the gold instead of the user and it repairs itself while standing among gold blocks. The golem breaks when there is no gold left. The size can be changed before using it, a bigger golem is slower and golems can't jump.
 
+The Great and Huge golems walk through leaves and bamboo without breaking them, and vines, cobwebs and bushes do not hold them. They climb steps up to a third of their height without jumping, the step height below included. Water still makes them fall apart.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |

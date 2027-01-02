@@ -9,6 +9,39 @@ tags:
 
 The pages each release added or changed, newest first. What every release does, in full: the changelog of each mod.
 
+## 2027-01-02: Rework Rework no Mi 3.0.0, Missing Missing no Mi 10.1.0, Race Race no Mi 1.2.0, AkumaLib 7.5.0 for 1.21.1 { #release-rework-3-0-0 }
+
+Four mods move together, for **Minecraft 1.21.1** only: update them at the same time, on the server and in every player's game. The three addons do not start with an AkumaLib older than 7.5.0, which does not connect to an older one. They need Mine Mine no Mi 1.21.1-0.11.1; Sky Island, Impel Down, InoFruits and Awaken Path run on AkumaLib 7.5.0 as they are. The files and requirements: [Moving to 1.21.1](moving-to-1.21.1.md#files).
+
+### Rework Rework no Mi 3.0.0
+
+[Changelog](mods/rework-rework-no-mi/changelog.md#v3-0-0)
+
+- **Eleven more fruits made again**, each with a page and all its figures: [Magu Magu](mods/rework-rework-no-mi/fruits/magu-magu-no-mi.md), [Hie Hie](mods/rework-rework-no-mi/fruits/hie-hie-no-mi.md), [Goro Goro](mods/rework-rework-no-mi/fruits/goro-goro-no-mi.md), [Gura Gura](mods/rework-rework-no-mi/fruits/gura-gura-no-mi.md), [Kira Kira](mods/rework-rework-no-mi/fruits/kira-kira-no-mi.md), [Doa Doa](mods/rework-rework-no-mi/fruits/doa-doa-no-mi.md), [Baku Baku](mods/rework-rework-no-mi/fruits/baku-baku-no-mi.md), [Sabi Sabi](mods/rework-rework-no-mi/fruits/sabi-sabi-no-mi.md), [the Phoenix](mods/rework-rework-no-mi/fruits/tori-tori-no-mi-model-phoenix.md), [the Brachiosaurus](mods/rework-rework-no-mi/fruits/ryu-ryu-no-mi-model-brachiosaurus.md) and [the Bison](mods/rework-rework-no-mi/fruits/ushi-ushi-no-mi-model-bison.md)
+- Changed figures: [Kurouzu, Black Hole and Dark Matter](mods/rework-rework-no-mi/fruits/yami-yami-no-mi.md), [Takt](mods/rework-rework-no-mi/fruits/ope-ope-no-mi.md#takt), [Rokuogan](mods/rework-rework-no-mi/fruits/neko-neko-no-mi-model-leopard.md#sai-dai-rin-rokuogan), [the Monster Point](mods/rework-rework-no-mi/fruits/hito-hito-no-mi.md#hito-monster-point)
+- [Walls protect](mods/rework-rework-no-mi/index.md#how-it-works) from every blow, and ten new [server options](mods/rework-rework-no-mi/index.md#server-options)
+- To keep originals on a server: the ids of the twenty-six are in [Keeping an original fruit](mods/rework-rework-no-mi/index.md#kept-fruits)
+
+### Missing Missing no Mi 10.1.0
+
+[Changelog](mods/missing-missing-no-mi/changelog.md#v10-1-0-1-21-1)
+
+- **Two awakenings**: [Atsu Atsu](mods/missing-missing-no-mi/fruits/atsu-atsu-no-mi.md), a volcano, and [Hoya Hoya](mods/missing-missing-no-mi/fruits/hoya-hoya-no-mi.md), a genie 32 blocks tall, whose whole kit changes too
+- [Soru Soru](mods/missing-missing-no-mi/fruits/soru-soru-no-mi.md): the sun and the thundercloud hunt monsters by themselves
+- The awakenings of [Mori Mori](mods/missing-missing-no-mi/fruits/mori-mori-no-mi.md), [Numa Numa](mods/missing-missing-no-mi/fruits/numa-numa-no-mi.md), [Pasa Pasa](mods/missing-missing-no-mi/fruits/pasa-pasa-no-mi.md) and [Ame Ame](mods/missing-missing-no-mi/fruits/ame-ame-no-mi.md) are cast standing still, on the ground
+
+### Race Race no Mi 1.2.0
+
+[Changelog](mods/race-race-no-mi/changelog.md#v1-2-0-1-21-1)
+
+- [Lunarians](mods/race-race-no-mi/lunarians.md): the flight of the black wings; [Buccaneers](mods/race-race-no-mi/buccaneers.md): Living Wall stops arrows and shots
+
+### AkumaLib 7.5.0
+
+[Changelog](akumalib/changelog.md#v7-5-0-1-21-1)
+
+- [Fixes to Mine Mine no Mi](akumalib/utilities/base-mod-fixes.md): what is new, each with its switch
+
 ## 2026-12-29: fixes for 1.20.1 { #fixes-1-20-1 }
 
 New versions for **Minecraft 1.20.1**, with fixes and no balance change. Worlds are kept. Update the server and every client.

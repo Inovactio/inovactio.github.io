@@ -1,7 +1,7 @@
 ---
 title: Dashes, stomps, flights
-description: Dash, teleport, stomp, fly in two forms, walk through walls. MoveAbility, InstantDashAbility, StompAbility, TwoFormFlightAbility and more.
-classes: [MoveAbility, DashAbility, InstantDashAbility, StompAbility, GroundAbility, TwoFormFlightAbility, AkumaFlight, FlightAbilityWrapperGoal, BlockPassageAbility, AkumaSweep, LateSteps]
+description: Dash, teleport, stomp, fly in two forms, walk through walls, and what stops a held body from dashing. MoveAbility, InstantDashAbility, StompAbility, TwoFormFlightAbility and more.
+classes: [MoveAbility, DashAbility, InstantDashAbility, StompAbility, GroundAbility, TwoFormFlightAbility, AkumaFlight, FlightAbilityWrapperGoal, BlockPassageAbility, WallPassages, AkumaSweep, LateSteps, UserMovers, MovesItsUser, OwnPoses]
 ---
 
 # Dashes, stomps, flights
@@ -14,6 +14,8 @@ classes: [MoveAbility, DashAbility, InstantDashAbility, StompAbility, GroundAbil
 | a blow on the ground, on everybody around | [`StompAbility`](#stompability) |
 | wings, in a beast form and in a hybrid | [`TwoFormFlightAbility`](#twoformflightability) |
 | to walk through walls | [`BlockPassageAbility`](#blockpassageability) |
+| one step through a wall, or a door left open for the others | [`WallPassages`](#wallpassages) |
+| your dash refused while somebody holds its user | [one line in a list](#held) |
 
 A dive, a leap or a rush through a crowd: [Dives, leaps and gusts](dives-and-gusts.md). Under the ground: [Under the ground](underground.md).
 
@@ -123,6 +125,43 @@ The user passes through blocks and breaks nothing.
 !!! warning "`steer` runs in the player's game too"
     Read only what both sides know: the keys, the look, the blocks. Not a field that only the server sets.
 
+## A door in a wall: `WallPassages` { #wallpassages }
+
+*Since 7.5.0, on 1.21.1 only.* The user is on the other side at once, or a door stays open for everybody. No block changes, and you draw the door.
+
+```java
+// 4 blocks of reach, a door 1 wide and 2 high, 5 blocks of wall at most
+WallPassages.Found found = WallPassages.find(user, user.getEyePosition(), user.getLookAngle(), 4.0D, 1.0D, 2.0D, 5,
+        (pos, step) -> null);                       // null: allowed. Else, what to tell the player
+if (found.way() == null) return;                    // found.refusal() says why
+
+WallPassages.go(user, found.way());                 // the user alone
+WallPassages.open(user, found.way(), 100);          // or five seconds, both ways, for whoever walks into it
+```
+
+- It works for a floor and a roof too. Nobody is ever inside the wall: a body goes across in one move, if it fits.
+- Ask [`AkumaProtection.mayEnter`](../utilities/blocks.md#mayenter) in the question, for the steps `ENTRY` and `ARRIVAL`.
+- `open(...)` takes a test as a fourth argument, to let some bodies through only. `.onTake(...)` and `.onClose(...)` are for your sounds.
+
+## Held, and no dash { #held }
+
+*Since 7.5.0, on 1.21.1 only.* A player or an NPC whom somebody holds, roots or freezes cannot start an ability that moves them. The press costs nothing. Dashes, leaps and rushes of AkumaLib are known already, and so is any ability that asks the base mod's `canUseMomentumAbilities`. For another one, **one line**:
+
+```json title="data/akumalib/tags/abilities/moves_user.json"
+{ "values": ["mymod:my_rush", "mymod:my_leap"] }
+```
+
+| The ability | The file, in the same folder |
+|---|---|
+| asks that check, and moves nobody: a dodge on the spot | `moves_user_exempt.json` |
+| is made to get out of a hold | `moves_user_when_held.json` |
+
+- One that moves its user in one mode only implements `MovesItsUser`, and answers in `movesItsUser(user)`. The player's own game asks too, at every frame: read synced state only.
+- **A hold of your own** that no effect and no attribute shows: `UserMovers.holdWhile(user -> isBoundToMyAltar(user))`, once, in your mod's constructor.
+- A guard, a charge or a form that roots its own user is no hold. `OwnPoses.isHeldByAnother(body)` tells the two apart, on the server.
+- An ability already under way is not cut.
+- A server turns it off with `holdsStopMoves = false`, section `[holds]` of [`akumalib-server.toml`](../core-concepts/index.md#server-file).
+
 ## A rush of your own { #late-rushes }
 
 *Since 7.4.0, on 1.21.1 only.* The server hears of a player by steps, sometimes long, sometimes late: a search round the last one misses whom they went through. `MoveAbility` and the rushes of the next page handle it. For a rush you write yourself, two classes do.
@@ -135,6 +174,7 @@ The user passes through blocks and breaks nothing.
     - Size the width you give `AkumaSweep` (1.5 here) yourself for a big user: `AkumaSize.reach(user, this, 1.5)`. It is never less than half their body. Walls stop the blow.
     - Call `steps.forget()` when something stopped the rush: a wall, a second press, its first blow.
     - For an NPC, or a player close to the server, `finish` does nothing.
+    - The server stopped for a moment, then reads all the steps at once: *since 7.5.0*, the game no longer sends the player back. Give `sent` the true length of each step, never more.
     - A subclass of `MoveAbility` with a tick of its own calls `lateSteps.heard` and `lateSteps.sent` in it.
     - To test it as a player far from the server: [Test your addon](../utilities/test-players.md#a-player-whose-game-is-far).
 

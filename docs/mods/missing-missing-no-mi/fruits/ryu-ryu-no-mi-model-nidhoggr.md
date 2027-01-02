@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Nidhoggr Heavy Point](#nidhoggr-heavy-point), [Nidhoggr Fly Point](#nidhoggr-fly-point) |
 | **Effects applied** | ![](../effect-icons/nidhoggr-wound.png){ .effect-mini }[Nidhoggr Wound](../effects.md#effect-nidhoggr-wound) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/nidhoggr-heavy-point forms/nidhoggr-fly-point objects/ragna-jinheim"></div>
 
@@ -185,6 +185,8 @@ Transforms the user into the Nidhoggr, a huge black dragon with four legs and tw
     It does not appear in the ability menu.
 
 Requires Nidhoggr Heavy Point or Nidhoggr Fly Point to be active.
+
+In flight, both forms lean into their turns, lie down with their speed, tip into a dive and rear up to land.
 
 ## Nidhoggr Storm { #nidhoggr-storm }
 

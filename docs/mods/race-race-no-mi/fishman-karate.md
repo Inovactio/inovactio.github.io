@@ -22,7 +22,7 @@ tags:
 | **Born to it** | every [fishman](fishmen.md) (all seven sub-races) and every [merfolk](merfolk.md) |
 | **Taught** | every other race, by a **Fishman Karate Master** or by a player who knows the art, after a trial |
 | **Trial** | 30 unarmed blows, 10 of them standing in water; at least 1,000 Doriki |
-| **Master's fee** | 5,000 belly, paid once (a player teaches for free) |
+| **Master's fee** | [5,000 belly by default](configuration.md#masters-fee), paid once (a player teaches for free) |
 | **Techniques** | 14 a player can buy (12 of the art, Two Fish Engine and Shark on Tooth), and 3 more used by NPCs only |
 | **Taught student** | pays 1.5 times the points and gets half the water bonus |
 
@@ -64,8 +64,8 @@ The **Fishman Karate Master** is a fishman in a white gi, open on the chest, wit
 
 ## The trial { #trial }
 
-1. **Right-click the master.** His window is the base mod's trainer window. It lists his trial, **Fish-Man Karate Initiation**, only if the player may begin it: they do not know the art yet, have at least **1,000 Doriki**, and can pay **5,000 belly** (or paid already). A born fishman or merfolk sees nothing to take.
-2. **Begin it.** The fee is taken as the trial begins, once: a trial dropped and taken again is not paid twice. One who cannot pay is not started.
+1. **Right-click the master.** His window is the base mod's trainer window. It lists his trial, **Fish-Man Karate Initiation**, only if the player may begin it: they do not know the art yet, have at least **1,000 Doriki**, and can pay the fee, **5,000 belly** by default (or paid already). A born fishman or merfolk sees nothing to take.
+2. **Begin it.** The fee is taken as the trial begins, once: a trial dropped and taken again is not paid twice. One who cannot pay is not started. *Since 1.2.0, on Minecraft 1.21.1*, the server sets the amount, 0 for a free trial: [the masters' fee](configuration.md#masters-fee).
 3. **Land 30 unarmed blows** on any creature: struck by hand, with nothing in the main hand. Arrows, techniques and weapons do not count.
 4. **Land 10 unarmed blows standing in water.**
 5. **Turn it in** at a Fishman Karate Master: any master takes it back while it is under way, not only the one who gave it.

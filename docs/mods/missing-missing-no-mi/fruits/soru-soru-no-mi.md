@@ -88,7 +88,7 @@ With the **Alt key** it is **Give Back a Soul**: the user gives one stolen soul 
 
 ![Thundercloud](../objects/soru-thundercloud.png){ .form-picture }
 
-The user puts a piece of their soul into a storm cloud that comes alive. It guards the user and strikes with lightning by itself whoever hits them or whoever they hit, Indra on one enemy and Tenman Daijizai Tenjin all around it
+The user puts a piece of their soul into a storm cloud that comes alive. It guards the user and strikes with lightning by itself whoever hits them or whoever they hit, then the hostile monsters near them. It uses Indra on one enemy and Tenman Daijizai Tenjin all around it
 
 The user rides the cloud to fly by using it or by jumping twice while it is out. With the sun out too the sun shoots Heavenly Feuer Blitz, and with the sun and the sword out the cloud fires Maser
 
@@ -132,13 +132,21 @@ The cloud holds one soul while it is out, taken from the stolen souls first and 
 
 </div>
 
+- **Hunting by itself**{ #soru-hunt }: the thundercloud and the [sun](#soru-sun) of a player go for the nearest hostile monster they can see within 16 blocks of the user. They let go of one that stays out of sight for 3 seconds.
+    - **The user's fight comes first**: whoever strikes the user, or whoever the user strikes by hand or wounds with an ability, is attacked before any monster. Soul Pocus counts too, on whoever it takes a soul from.
+    - **Only when they are after the user or an ally**: endermen, piglins, zombified piglins, wardens, and the base mod's marines, pirates and bandits.
+    - **Never by themselves**: a player, an animal, a villager, a golem, a creature with a name tag, on a lead, tamed or serving somebody, or a zombie villager being cured.
+    - When they attack a monster the user is not fighting, their blows that hit several enemies spare the animals, villagers and players beside it.
+    - Told to follow or to stay with the base mod's Command, they don't hunt.
+    - The reach grows with the user's size, up to 32 blocks. An NPC's sun and thundercloud don't hunt, and neither do the sword, Misery and the other homies.
+
 ## Sun { #soru-sun }
 
 ![](../abilities/soru-sun.png){ .ability-icon } *Active*
 
 ![Sun](../objects/soru-sun.png){ .form-picture }
 
-The user puts a piece of their soul into a ball of fire that comes alive. It guards the user and burns by itself whoever hits them or whoever they hit, Heavenly Feuer on one enemy and Heavenly Bonbon that bursts around it
+The user puts a piece of their soul into a ball of fire that comes alive. It guards the user and burns by itself whoever hits them or whoever they hit, then the hostile monsters near them. It uses Heavenly Feuer on one enemy and Heavenly Bonbon that bursts around it
 
 While the sun is out the user's own hits set enemies on fire. With the thundercloud out too the sun shoots Heavenly Feuer Blitz
 
@@ -182,6 +190,8 @@ The sun holds one soul while it is out, taken from the stolen souls first and fr
 - Awakened, a destroyed sun's soul comes back after 30 seconds (the text still says 60).
 
 </div>
+
+- The sun hunts hostile monsters by itself, by the same rules as the [thundercloud](#soru-hunt).
 
 ## Soul Sword { #soru-soul-sword }
 
@@ -235,6 +245,7 @@ The sword holds one soul while it is out, taken from the stolen souls first and 
 </div>
 
 - The special hit of the sword held in hand grows with the user's size, as the flying sword's does.
+- The flying sword goes for whoever strikes the user, and whoever the user strikes by hand or wounds with an ability.
 
 ## Misery { #soru-misery }
 
@@ -273,6 +284,8 @@ Using it again splits her and the three come back, as they do when the time is o
 - Awakened, if she is destroyed the souls of the three come back after 30 seconds (the text still says 60).
 
 </div>
+
+- She goes for whoever strikes the user, and whoever the user strikes by hand or wounds with an ability.
 
 ## Sacrifice { #soru-sacrifice }
 
@@ -384,7 +397,7 @@ It holds one soul while it stands, stolen ones first, and stands until it is des
     - **A rock**: stone, granite, diorite, andesite, deepslate, tuff, cobblestone, mossy cobblestone, cobbled deepslate, sandstone or red sandstone. The block looked at goes, with up to 2 blocks of the same stone touching it (3 at most), and a rock homie stands in its place.
     - **A flower**: any small flower. It goes and a flower homie of its colour stands in its place.
 - The blocks are taken for good and drop nothing. A block holding an inventory, a block of The Land Comes Alive, a protected place, or the server's ability griefing turned off: refused, nothing is taken. A press at nothing that can take a soul, or with the most homies already out, says why and gives a 0.5 s cooldown.
-- A homie follows the user and takes the base mod's Command orders (follow, stay). By itself it goes for whoever struck it or the user, else for whom the user struck last, up to 24 blocks away. It strikes every 2 s.
+- A homie follows the user and takes the base mod's Command orders (follow, stay). By itself it goes for whoever struck it or the user, else for whom the user last struck by hand or wounded with an ability, up to 24 blocks away. It strikes every 2 s.
 - A homie's health grows with the user's Doriki, up to x3 at 10,000 Doriki (the figures above are for no Doriki).
 - The homies go when the user goes to another world, logs out, dies, loses the power or is weakened by Seastone, as the fruit's other homies do. They are not kept when the world is saved and loaded again: the soul then comes back after the usual time.
 - It never puts out the user's last own soul: with one soul of their own and no stolen soul, it is refused.

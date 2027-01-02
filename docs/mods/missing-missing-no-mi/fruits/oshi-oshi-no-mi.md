@@ -96,6 +96,8 @@ The slab is 5 blocks wide, 3 long and 2 thick. It lands centred on the spot the 
 
 With fewer than 4 blocks to tear up, nothing moves and the press only costs 0.5 s
 
+In a pit another technique has opened, the ground that was to come back over the strip goes too, up to 6 blocks of it. Deeper than that, nothing moves and the press only costs 0.5 s
+
 <div class="awk-n" markdown>
 
 | Stat | Value |

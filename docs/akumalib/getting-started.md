@@ -29,7 +29,7 @@ With the NeoForge template, the file is in `src/main/templates/META-INF/`.
 ??? note "Take a newer AkumaLib later"
     The last number of a `curse.maven` line is the file. Open the file on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/akumalib/files): its number ends the address. On that page, the 1.21.1 files have `1.21.1` in their name.
 
-    In the version range, write the version the game shows, `[7.4.0,)`, and leave the end open: your players can then update AkumaLib without waiting for you.
+    In the version range, write the version the game shows, `[7.5.0,)`, and leave the end open: your players can then update AkumaLib without waiting for you.
 
 ## 2. The mod { #3-attach-the-deferred-registers-to-the-event-bus }
 

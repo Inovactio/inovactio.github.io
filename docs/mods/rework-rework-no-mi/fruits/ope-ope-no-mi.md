@@ -59,7 +59,7 @@ Found in the base mod's **golden Devil Fruit box**. The original was in the iron
 - **Too strong to be moved.** A boss, or a foe whose Haki is at least **1.5 times** the user's, cannot be moved: neither Shambles, Takt, Scan's disarm, Jinkaku Ishoku Shujutsu nor Puncture Wille's nail acts on them. The user's Haki counts as 20 at least. Trying Shambles, Takt or Jinkaku Ishoku Shujutsu on them costs **half the stamina and the whole cooldown**. Allies always let themselves be moved.
 - **Holds have a limit.** Being Cut Apart, lifted by Takt or nailed are holds, and they add up: **2 s** in all on a player, **4 s** on a creature or an NPC, then **5 s of respite** during which this user cannot hold that body again. The respite also starts once the body has been free for 1 s, even if the count is not spent. A body more than **twice the user's size** is not held.
 - **Heavy blows.** A blow that really takes **8 health points** or more from the user breaks what they are preparing. A technique cut short costs a share of its cooldown.
-- **A press that finds nothing** (nobody in reach, a target that is refused) costs no stamina and 0.5 s of cooldown, unless the ability says otherwise below.
+- **A press that finds nothing** (nobody in reach, a target that is refused) costs no stamina and 0.5 s of cooldown, unless the ability says otherwise below. Close blows cost [3 s](../index.md#miss).
 - **Cooldowns start when a technique is over.** Where a second press ends a technique, it counts only from 0.5 s after the start.
 - **Logia users.** Cut Apart, Mes, Counter Shock, Gamma Knife and both Wille reach a Logia only while the user's Armament Haki is on (imbuing or hardening).
 - **Big bodies**: reach and damage follow the square root of the user's size (a body four times a man's reaches twice as far and hits twice as hard), three times a man's at most: `reachCeiling` and `damageCeiling` in `akumalib-server.toml`. A bigger user's ROOM is larger too, for the same stamina.
@@ -218,16 +218,17 @@ Press: the user changes places with what they look at in their ROOM. It may be a
 
 ## Takt { #takt }
 
-![](../abilities/takt.png){ .ability-icon } *Active · Hold · ALT modes*
+![](../abilities/takt.png){ .ability-icon } *Active · Grab · ALT modes*
 
 Two modes, switched with the ALT key.
 
 ### Takt { #takt-lift }
 
-**Hold the key**: what the user points at in their ROOM rises and follows their finger. Let go: it is thrown where they look.
+**Press**: what the user points at in their ROOM rises, stays up and follows their finger. **Press again**: it is thrown where they look. Meanwhile the user can neither strike, use an item nor use another ability.
 
-- **A body** is lifted and carried, then thrown. It takes its damage as it lands, and no fall damage.
-- **The ground** (earth, sand, stone) comes up in a mass and bursts where it lands, on everyone around.
+- **A body** is caught and carried, then thrown. It takes its damage as it lands, and no fall damage. Not thrown in time, it falls unhurt.
+- **How long a body is held** depends on the doriki of both: 3 s between equals, 6 s for a user with twice as much, 1.5 s with half as much; never under 1 s, nor over 6 s on a player and 8 s on anything else. A creature without doriki counts for 40 times its health, 800 at least.
+- **The ground** (earth, sand, stone) comes up in a mass, wider the longer the key is held (2.5 s for the whole of it); an outline shows what will be taken. It shatters where it lands, on everyone around. A wall or a floor protects from it. The ground comes back under the user's steps, so that they never fall in their own hole.
 - **A shot** of a foe that flies near, or that the user points at, stops and goes back at its shooter 0.35 s later.
 - **Tap** the ground under a foe: spikes of stone rise and throw them up.
 
@@ -237,12 +238,12 @@ Two modes, switched with the ALT key.
 |---|---|
 | Cooldown | 12 s |
 | Damage, body thrown | 10 as it lands |
-| Damage, mass of ground | 15 |
-| Radius of the burst | 3.5 blocks |
-| Width of the mass | 5 blocks, 3 deep |
+| Damage, mass of ground | 15 to 30, with its width |
+| Width of the mass | 11 to 25 blocks |
+| Burst | 1.5 blocks past the mass, all around |
 | Damage, spikes | 12 to foes within 1.8 blocks |
 | Shots stopped | within 4.5 blocks before the user |
-| Hold | 2 s on a player, 4 s on a creature or an NPC; the ground 2 s |
+| Hold | 1 to 6 s on a player, up to 8 s on anything else; the ground 8 s |
 | Bodies lifted | 1 |
 | Charge | 0.3 s |
 | Stamina | 8 |
@@ -255,12 +256,12 @@ Two modes, switched with the ALT key.
 |---|---|
 | Cooldown | 12 s |
 | Damage, body thrown | <span class="awk-v">10 (+5)</span> as it lands |
-| Damage, mass of ground | <span class="awk-v">15 (+7.5)</span> |
-| Radius of the burst | <span class="awk-v">4.5 blocks</span> |
-| Width of the mass | <span class="awk-v">7 blocks</span>, 3 deep |
+| Damage, mass of ground | <span class="awk-v">15 (+7.5) to 30 (+15)</span>, with its width |
+| Width of the mass | <span class="awk-v">15 to 35 blocks</span> |
+| Burst | 1.5 blocks past the mass, all around |
 | Damage, spikes | <span class="awk-v">12 (+6)</span> to foes within 1.8 blocks |
 | Shots stopped | within 4.5 blocks before the user |
-| Hold | 2 s on a player, 4 s on a creature or an NPC; the ground 2 s |
+| Hold | 1 to 6 s on a player, up to 8 s on anything else; the ground 8 s |
 | Bodies lifted | <span class="awk-v">2</span> (a second foe within 6 blocks of the first) |
 | Charge | 0.3 s |
 | Stamina | 8 |
@@ -387,7 +388,7 @@ Press: one flat cut 5 blocks wide, all the way to the ROOM's wall. The bodies in
 
 </div>
 
-- Nobody there: no stamina, 0.5 s.
+- Nobody there: no stamina, [3 s](../index.md#miss).
 - In a small ROOM of R-ROOM, the range above does not apply.
 
 ### Cut Apart { #cut-apart }
@@ -527,7 +528,7 @@ Press: both hands on a body, and a shock from within. No armour stops it. The fo
 
 - The guard of a body [Cut Apart](../effects.md#cut-apart) does not stop it.
 - The technique it interrupts waits 2 s before it can be used again.
-- Nobody in reach: no stamina, 0.5 s.
+- Nobody in reach: no stamina, [3 s](../index.md#miss).
 
 ## Injection Shot { #injection-shot }
 
@@ -882,7 +883,7 @@ Awakened, with [K-ROOM](#k-room) on. Press: a thrust 8 blocks long, through ever
 | Stamina | 25 |
 
 - The foe loses what they were charging.
-- Nobody in reach: no stamina, 0.5 s.
+- Nobody in reach: no stamina, [3 s](../index.md#miss).
 - **One Wille at a time**: once one has landed, the other waits **3.5 s**.
 
 </div>
@@ -908,9 +909,9 @@ Awakened, with [K-ROOM](#k-room) on. Press: the user leaps on a foe who stands o
 | Well | 3 blocks of radius, 12 deep, for 60 s |
 | Stamina | 40, paid even if it is lost |
 
-- **It is lost** if a blow takes 8 health points or more from the user before the end, if they press again, or if they put the sword away.
+- **It is lost** if the leap does not reach its target, if a blow takes 8 health points or more from the user before the end, if they press again, or if they put the sword away.
 - A boss, a foe with too much Haki, or one more than twice the user's size is not nailed: they may walk away.
-- A foe in the air or nobody in reach: no stamina, 0.5 s.
+- A foe in the air or nobody within 5 blocks as the cast ends: the user does not leap. No stamina, [3 s](../index.md#miss).
 - **The well** hurts nobody who falls in, and steps climb along its wall. It stops before liquids, and leaves chests, unbreakable blocks and protected areas alone. It fills up again after 60 s, or sooner if the user dies or loses their power.
 - Once one Wille has landed, the other waits 3.5 s.
 

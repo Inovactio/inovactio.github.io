@@ -1,7 +1,7 @@
 ---
 title: "Forms: stats and locks"
 description: Describe a form, give it health, speed and strength, lock an ability to it, grey its slot, and make the kit stronger while the form is on.
-classes: [DataMorphInfo, MorphStats, MorphGates, GreyedSlots, AkumaUseChecks, TechniqueClouds, IAmplifiableAbility, AmplifiedPresentation, AmplificationBus, MatterBodyMorphInfo, MorphEyes]
+classes: [DataMorphInfo, MorphStats, MorphGates, GreyedSlots, AkumaUseChecks, TechniqueClouds, IAmplifiableAbility, AmplifiedPresentation, AmplificationBus, MatterBodyMorphInfo, MorphEyes, LoweredForms, AnswersWhileChanging]
 ---
 
 # Forms: stats and locks
@@ -46,6 +46,8 @@ Two things to do once. Add `MyContent.REGISTRY.MORPHS.register(modEventBus)` bes
 | `covers(spots…)` | the places this hybrid takes, a back or a head: what a race wears there is not drawn under it |
 | `raisesTail(degrees)` | with `keepsBody()`, the race's tail passes over the form's back. *Since 7.4.0* |
 | [`cameraRise(blocks)`](#camera) | the camera above a wide back |
+| `keepsLegLength()` | with `keepsBody()` and `hidesLegs()`, a race's long legs count: the model makes its own `LongBodies.legLength(entity)` pixels long. *Since 7.5.0* |
+| [`lowersUnderRoofs()`](#lowersunderroofs) | a tall form that bends under a low roof. *Since 7.5.0* |
 
 A form with rules of its own, a rider's seat for example, extends `DataMorphInfo` and gives the same data in its constructor.
 
@@ -78,7 +80,7 @@ There are also `armorToughness`, `attackSpeed`, `blockReach`, `entityReach`, `st
 
 <!-- code: BiteAbility#gate title="in the ability" -->
 
-The slot is grey while the form is off: nothing to write. A gate can be joined to another check with `and`, `or` and `not`.
+The slot is grey while the form is off: nothing to write. *Since 7.5.0, on 1.21.1*, every slot is grey too while the user [changes form](../size/forms.md#transformations). A gate can be joined to another check with `and`, `or` and `not`.
 
 !!! warning "Both lines"
     Without the second one, a player who leaves the form keeps the hold or the bonus of a body they no longer have.
@@ -126,6 +128,16 @@ Keep the skin as a lambda, `entity -> …`. With `MySkins::of`, a dedicated serv
 *Since 7.4.0, on 1.21.1 only.* From behind, a beast's back hides what it aims at. `cameraRise(d)` puts the camera `d` blocks above the eyes, and turns it down to what they look at, so the middle of the screen stays right. It comes down under a ceiling and never enters a wall. It goes up by 0.8 times its distance behind the body at most: for more, `zoom` further.
 
 Mine Mine no Mi's own `getCameraHeight` does nothing.
+
+## A tall form under a low roof { #lowersunderroofs }
+
+*Since 7.5.0, on 1.21.1 only.* By default a form is refused where its standing box does not fit. With `lowersUnderRoofs()`, it is taken bent, in the crouching box you gave to `box(...)`, and stands up as soon as there is room.
+
+- Held down by the roof alone, a player walks at their own pace. To go in from outside, they sneak.
+- On uneven ground or beside a wall, the body is moved a little. It never goes through a block.
+- NPCs follow the same rule.
+- It needs `fixMorphPoseSize`, [on by default](../reference/settings.md#server-basemodfixes).
+- `LoweredForms.find(body, form)` asks the same question from your code: `null` when there is no room.
 
 ## See also
 

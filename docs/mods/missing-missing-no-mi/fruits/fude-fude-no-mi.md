@@ -132,6 +132,8 @@ The user draws a huge ghost of ink wreathed in flames on the ground in front of 
 
 Using the ability again dissolves the ghost. It also dissolves in water
 
+It leaves animals, villagers and golems alone, except one that fights the user or the ghost, or the last one the user struck, by hand or with a technique.
+
 Needs a brush in one hand
 
 | Stat | Value |
@@ -150,6 +152,8 @@ Needs a brush in one hand
 The user draws a huge ghost of ink wreathed in flames on the ground in front of them. After a short moment it comes to life, for 60 seconds at most, it floats to the user's enemies through walls, damages every second the ones it touches and sets them on fire.
 
 Using the ability again dissolves the ghost. It also dissolves in water
+
+It leaves animals, villagers and golems alone, except one that fights the user or the ghost, or the last one the user struck, by hand or with a technique.
 
 Needs a brush in one hand
 

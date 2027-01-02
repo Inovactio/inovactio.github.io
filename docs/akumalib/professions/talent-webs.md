@@ -1,7 +1,7 @@
 ---
 title: Talent webs
 description: A web of nodes for a profession, where each player spends the points of their levels, written in a data file.
-classes: [AkumaTalents, TalentWeb, TalentEvent]
+classes: [AkumaTalents, TalentWeb, TalentEvent, TalentOwner, OwnedTalents, OwnedTalentEvent, CharacterSheetPlanks]
 ---
 
 # Talent webs
@@ -71,6 +71,32 @@ When the web changes, a node that is gone, or no longer linked, gives its point 
 ## The screen
 
 The **Talents** button on the page of the profession, or the **J** key.
+
+## A web without a profession { #owned-talents }
+
+*Since 7.5.0, on 1.21.1 only.* A school, a rank, a power may have a web too. Its file is `data/mymod/talent_webs/school.json`, written the same way. On both sides, in your mod's constructor:
+
+```java
+public static final TalentOwner SCHOOL = new TalentOwner() {
+    public ResourceLocation id() { return ResourceLocation.fromNamespaceAndPath("mymod", "school"); }
+    public Component name() { return Component.translatable("mymod.school"); }
+    public int points(ServerPlayer player) { return MySchool.rank(player) * 2; }    // all those earned, the spent ones too
+};
+
+OwnedTalents.register(SCHOOL);
+```
+
+- `OwnedTalents` has the methods of `AkumaTalents`, with `SCHOOL` in place of the profession. Its events are `OwnedTalentEvent.Taken` and `OwnedTalentEvent.Reset`.
+- **When the points or the rank change, call `OwnedTalents.sync(player)`.** The player's game knows nothing of it otherwise.
+- `TalentOwner` may also answer `mayUse(player)`, `cost(player, node)` and `refusal(player, node)`, a reason the screen shows.
+
+Open it from the character sheet, in your client setup:
+
+```java
+CharacterSheetPlanks.add(Component.translatable("mymod.school"), player -> true, sheet -> new TalentWebScreen(SCHOOL, sheet));
+```
+
+A plank may open any screen of yours.
 
 ## See also
 

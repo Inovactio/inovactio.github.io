@@ -24,7 +24,7 @@ tags:
 
 In 3D: drag to turn, pinch or click then scroll to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/old-self forms/nika-mitaina-mirai forms/nika-mitaina-mirai-awakened forms/distortion-future forms/distortion-future-awakened forms/atashi-ga-ichiban-jiyuna-mirai forms/child-self"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/old-self forms/nika-mitaina-mirai forms/distortion-future forms/atashi-ga-ichiban-jiyuna-mirai forms/child-self"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -73,6 +73,8 @@ Each future costs conviction to start and every second, and ends when none is le
 
 ![](../abilities/kyojin-mitaina-mirai.png){ .effect-mini }With the **Alt key** it is **Distortion Future: Kyojin Mitaina Mirai**: Kyojin Mitaina Mirai is a future like a giant, the user grows as big as a giant, but it costs the most and cannot last.
 
+The giant of Kyojin Mitaina Mirai walks through leaves and bamboo without breaking them, and vines, cobwebs and bushes do not hold it. It wades on the bottom of water that leaves its eyes above it, and climbs steps up to a third of its height without jumping.
+
 | Stat | Distortion Future | Distortion Future: Kyojin Mitaina Mirai |
 |---|---|---|
 | Cooldown | 10 s | 60 s |
@@ -94,6 +96,8 @@ Each future costs conviction to start and every second, and ends when none is le
 ![Nika Mitaina Mirai](../forms/nika-mitaina-mirai.png){ .form-picture .awk-n }![Nika Mitaina Mirai, awakened](../forms/nika-mitaina-mirai-awakened.png){ .form-picture .awk-a }
 
 The user ages into a future like Nika, their arms stretch and their fist inflates, they reach further, jump higher and take no fall damage. It allows Tokudai!! "Nika no Punch". It costs conviction to start and every second, and ends when none is left.
+
+Awakened, the user wears a ring of white cotton.
 
 | Stat | Value |
 |---|---|

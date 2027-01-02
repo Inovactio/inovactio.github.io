@@ -140,6 +140,7 @@ The user takes a body in their fist and holds it before their chest. Used again,
 
 - **A man's body at any size**: every Half Giant, even the smallest (3.6 blocks, whose half is 1.8), holds a player, a zombie or a villager.
 - **Two bodies**: from size 2.25 the fist takes a second body beside the first (the one nearest the line of sight, no farther than the first), as every big body's grab does.
+- *Since 1.2.0, on Minecraft 1.21.1*, a held body that starts to dodge or turns to its element gets free without being thrown, and the full cooldown follows. With Hardening Haki active, the user keeps hold of a Logia.
 - A body that blocks with a shield, guards or dodges cannot be taken. The slam is not dealt inside an area that forbids the technique.
 
 ### What follows the size { #size }

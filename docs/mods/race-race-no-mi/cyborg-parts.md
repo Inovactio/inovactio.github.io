@@ -21,7 +21,7 @@ tags:
     - The [accessories](cyborg-accessories.md#accessories) are on their own page, and so are the [recipes](cyborg-crafting.md#crafting).
 
 ??? note "About the values"
-    Damage is what the target really loses, in health points (2 = one heart): a technique's tooltip shows the base mod's own number, 2.5 times the iron figure. Ranges are in blocks, for a body of size 1. Times are in seconds. "Iron / diamond / netherite" gives a part's three tiers. The damage figures are for a cyborg of no fighting style or another one than Sniper ([Sniper: +25 % on five shots](cyborgs.md#sniper)).
+    Damage is what the target really loses, in health points (2 = one heart): a technique's tooltip shows the iron figure. Ranges are in blocks, for a body of size 1. Times are in seconds. "Iron / diamond / netherite" gives a part's three tiers. The damage figures are for a cyborg of no fighting style or another one than Sniper ([Sniper: +25 % on five shots](cyborgs.md#sniper)).
 
 ## Every part { #parts }
 
@@ -439,7 +439,7 @@ The tooltip shows the 1.4 cola each shell burns.
 
 <!-- /models:14 -->
 
-**Franky Kentauros** ![](abilities/kentauros.png){ .fruit-icon }: the cyborg pins the enemy in reach to the ground: it cannot move, jump nor break free. The cyborg is slowed (Slowness II) while holding. Press again to let go.
+**Franky Kentauros** ![](abilities/kentauros.png){ .fruit-icon }: the cyborg pins the enemy in reach to the ground: it cannot move, jump nor break free. The cyborg is slowed (Slowness II) while holding. Press again to let go. *Since 1.2.0, on Minecraft 1.21.1*, a held body that starts to dodge or turns to its element gets free, and the full cooldown follows. With Hardening Haki active, the user keeps hold of a Logia.
 
 | Stat | Iron | Diamond | Netherite |
 |---|---|---|---|

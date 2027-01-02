@@ -233,6 +233,8 @@ The cannons reach 16 blocks (24 awakened) for a body of size 1, counted from the
 
 Use it again to stop. The less is left of the fortress the longer the cooldown, if it is destroyed everyone inside the castle is thrown out next to the user
 
+The fortress walks through leaves and bamboo without breaking them, and vines, cobwebs and bushes do not hold it. It wades on the bottom of water that leaves its eyes above it, and climbs steps up to a third of its height without jumping, the step height below included.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |

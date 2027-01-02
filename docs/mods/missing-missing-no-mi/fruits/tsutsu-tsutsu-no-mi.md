@@ -234,7 +234,7 @@ Every shot of the fruit heats the head cannon, the bigger the shot the more. Whe
 | Heat Limit | 100 |
 | Cooling | 1 /s |
 | Cleaning Time | <span class="awk-v">6 s</span> |
-| Awakened Heat | 0.5 x |
+| Heat of a Shot | 0.5 x |
 
 </div>
 

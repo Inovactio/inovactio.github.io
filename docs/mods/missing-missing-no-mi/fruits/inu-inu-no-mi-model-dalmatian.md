@@ -19,7 +19,7 @@ tags:
 
 **On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. The Rokushiki techniques (Kiba Shigan, O Rankyaku, Tekkai: Kaeshi Kiba and Soru: Inazuma) stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/dalmatian-heavy-point forms/dalmatian-walk-point"></div>
 
@@ -216,6 +216,8 @@ The user jumps on the target and knocks it down, holding it on the ground with t
 ![](../abilities/hoegoe.png){ .ability-icon } *Active*
 
 The user barks very sharp, the enemies around are pushed back and stop what they were doing
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

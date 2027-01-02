@@ -242,6 +242,8 @@ The user takes a body in their fist and holds it before their chest. Used again,
 | Damage | 10, when the thrown body slams into something (x1.25 as a Swordsman) |
 | Lets go | once he takes 8 damage |
 
+*Since 1.2.0, on Minecraft 1.21.1*, a held body that starts to dodge or turns to its element gets free without being thrown, and the full cooldown follows. With Hardening Haki active, the user keeps hold of a Logia.
+
 ### Boulder Throw { #boulder-throw }
 
 ![](abilities/boulder-throw.png){ .ability-icon } *Active, giants*

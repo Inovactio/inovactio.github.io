@@ -209,6 +209,8 @@ The unused bullets are given back to the user. Only one turret can be active, tw
 
 Building the turret takes metal blocks near the user, or 4 iron ingots and 2 gunpowder from the inventory.
 
+It leaves animals, villagers, golems and the creatures that only fight back alone, except one that attacks the user or the turret, or the last one the user struck, by hand or with a technique.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |
@@ -286,6 +288,8 @@ The size can be changed before using it. The colossus looks like the ground it w
 
 Building the mech takes metal blocks near the user, or 8 iron ingots and 2 copper ingots from the inventory.
 
+The colossus walks through leaves and bamboo without breaking them, and vines, cobwebs and bushes do not hold it. It wades on the bottom of water that leaves its eyes above it, and climbs steps up to a third of its height without jumping, the step height below included.
+
 <div class="awk-n" markdown>
 
 **Unión Armado**
@@ -308,7 +312,7 @@ Building the mech takes metal blocks near the user, or 8 iron ingots and 2 coppe
 | Fist Damage | +22 |
 | Armor | +14 |
 | Colossus Extra Reach | +4 |
-| Colossus Extra Step Height | +1.5 |
+| Colossus Extra Step Height | +2.1 |
 | Colossus Extra Knockback Resistance | +0.5 |
 | Colossus Extra Fall Resistance | +14 |
 | Colossus Attack Speed | <span class="stat-malus">-18 %</span> |
@@ -340,7 +344,7 @@ Parts: <span class="awk-v">Free</span>
 | Fist Damage | <span class="awk-v">+33</span> |
 | Armor | +14 |
 | Colossus Extra Reach | +4 |
-| Colossus Extra Step Height | +1.5 |
+| Colossus Extra Step Height | +2.1 |
 | Colossus Extra Knockback Resistance | +0.5 |
 | Colossus Extra Fall Resistance | +14 |
 | Colossus Attack Speed | <span class="stat-malus">-18 %</span> |

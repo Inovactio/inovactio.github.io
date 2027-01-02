@@ -134,7 +134,7 @@ There is one snake for all of them: it cannot bite or bind while it is a bow or 
 
 ![](abilities/serpent-call.png){ .ability-icon } *Active, Kuja*
 
-The user's snake leaves the body and follows them as a real creature, the **Kuja Serpent**, for as long as the technique is on: press again to put it away. Meanwhile Serpent Strike and Serpent Bind become orders to it, Kuja Volley aims at its prey, and Snake Bow calls it home to become the bow. On Minecraft 1.21.1, since 1.1.0, it also bites on its own between orders, whoever hurts you, whoever you hit and whoever hurts it (see below). Taking this technique is what gives a player the snake.
+The user's snake leaves the body and follows them as a real creature, the **Kuja Serpent**, for as long as the technique is on: press again to put it away. Meanwhile Serpent Strike and Serpent Bind become orders to it, Kuja Volley aims at its prey, and Snake Bow calls it home to become the bow. On Minecraft 1.21.1, since 1.1.0, it also bites on its own between orders, whoever hurts you, whoever you hit (since 1.2.0, with a technique too) and whoever hurts it (see below). Taking this technique is what gives a player the snake.
 
 | Stat | Value |
 |---|---|
@@ -151,7 +151,7 @@ The serpent has its master's colours and grows with their Doriki, as a share of 
 | 10,000 | x2.5 | 50 | x2 |
 
 - It **follows** its master, keeping within 2 blocks plus its size; further than 16 blocks, it slips back behind them at once.
-- **Between orders it fights at its master's side** (*since 1.1.0, on Minecraft 1.21.1*). Every **2 s** while it follows, it bites the first of these that is alive and within **16 blocks** of its master (the reach of an order, grown with the size): whoever hurt its master (the game remembers that body for 5 s), whoever its master hit in the last **5 s**, then whoever hurt the serpent. A body its master may not fight (an ally) is left alone. The bite is Serpent Strike's: 6 times its force (6 to 12 with the Doriki, x1.25 as a Sniper) and **Poison I** for 4 s. After the bite it comes back to following. A bite of its own is not an order: Serpent Strike, Serpent Bind, Snake Bow and Kuja Volley take it over at once. The tooltip says: "Between orders it bites whoever hurts the user, whoever the user hits and whoever hurts it".
+- **Between orders it fights at its master's side** (*since 1.1.0, on Minecraft 1.21.1*). Every **2 s** while it follows, it bites the first of these that is alive and within **16 blocks** of its master (the reach of an order, grown with the size): whoever hurt its master (the game remembers that body for 5 s), whoever its master hit in the last **5 s** (by hand or with an arrow; *since 1.2.0* whoever a technique of theirs wounds too, a Devil Fruit's included), then whoever hurt the serpent. A body its master may not fight (an ally) is left alone. The bite is Serpent Strike's: 6 times its force (6 to 12 with the Doriki, x1.25 as a Sniper) and **Poison I** for 4 s. After the bite it comes back to following. A bite of its own is not an order: Serpent Strike, Serpent Bind, Snake Bow and Kuja Volley take it over at once. The tooltip says: "Between orders it bites whoever hurts the user, whoever the user hits and whoever hurts it".
 - On Minecraft 1.20.1 (Race Race no Mi 1.0.0) it does nothing on its own: it acts on orders only.
 - **On an order** it darts at the target, 0.6 block a tick at x1 (12 blocks a second, 30 at x2.5), and gives up after 3 s if it cannot reach it.
 - It can be hurt and killed by others, never by its master nor their arrows (the arrows of the master go through it). It takes no fall damage and gives no experience. It counts as an ally of its master and their allies.
@@ -190,7 +190,8 @@ The snake crawls from the user's feet to the enemy they aim at and coils round i
 | Hold | 3 s |
 | Damage | 3 a second, the first as the coil closes: 9 in all (11.25 as a Sniper) |
 
-- The body cannot break free. The bind is refused if, as the snake arrives, the body blocks with a shield, guards, dodges or turns intangible (a Logia), or is more than twice the user's size, or has gone further than the range: the full 20 s of cooldown then. With nobody in sight: half a second.
+- The body cannot break free by its blows. *Since 1.2.0, on Minecraft 1.21.1*, a held body that starts to dodge or turns to its element gets free, and the full cooldown follows. With Hardening Haki active, the user keeps hold of a Logia.
+- The bind is refused if, as the snake arrives, the body blocks with a shield, guards, dodges or turns intangible (a Logia), or is more than twice the user's size, or has gone further than the range: the full 20 s of cooldown then. With nobody in sight: half a second.
 - **With Serpent Call's serpent out**, the serpent itself goes, at its own speed, and coils round the body: the damage is 3 a second times its force (3 to 6, x1.25 as a Sniper). If the serpent is killed or Snake Bow calls it home, the coil is gone. Refused while the serpent is busy.
 - While the snake binds from the shoulder, it is off the body: Serpent Strike, Snake Bow and Serpent Call are refused.
 - **NPCs** use it when their target is within 12 blocks.

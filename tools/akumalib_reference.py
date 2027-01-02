@@ -132,8 +132,9 @@ def string(expression):
 # ---------------------------------------------------------------- the settings
 
 def constants(release, simple):
-    """The names of an enum."""
-    code = bare(release.of(simple) or "")
+    """The names of an enum, one written inside another class (Outer.Inner) included."""
+    *outer, simple = simple.split(".")
+    code = bare(release.of(simple) or (release.of(outer[-1]) if outer else None) or "")
     match = re.search(r"\benum %s\b[^{]*\{" % simple, code)
     if not match:
         sys.exit("an enum is not found: " + simple)
@@ -191,7 +192,7 @@ def setting(release, file, section, call, given, comment):
     value = given[1]
     if call == "defineEnum":
         kind, name = value.rsplit(".", 1)
-        entry.update(default='"%s"' % name, values=constants(release, kind.split(".")[-1]))
+        entry.update(default='"%s"' % name, values=constants(release, ".".join(kind.split(".")[-2:])))
     elif call.startswith("defineList"):
         entry["default"] = "[]"
         if value not in ("List::of", "List.of()", "Collections::emptyList", "ArrayList::new"):

@@ -66,6 +66,7 @@ In order: its name, who may use it, the jump itself, what the server plays (a so
 - `SpringBounceEvent` comes once for each bounce, on the server: sounds, a gauge. A crouched landing sends it too, with `getBounce().bounced()` false.
 - Crouching lands without a bounce. An NPC presses with `Springs.press(entity)`.
 - `Surfaces.touching(entity, side, margin)` and `Surfaces.blocked(entity, motion, margin)` tell which face a body is against, for a dash of your own.
+- `Surfaces.stops(body, way)`, *since 7.5.0, on 1.21.1*, on the server: does a wall stop this body on its way? For the end of a rush. `horizontalCollision` misses it when a player turns their head.
 - Whatever `restitution` reads must be known by the player's game too.
 
 ## See also

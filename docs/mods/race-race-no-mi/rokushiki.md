@@ -16,7 +16,7 @@ tags:
 |---|---|
 | **Who may learn** | everyone, every race |
 | **Taught by** | a Rokushiki Instructor (in the base mod's Marine bases), or a player who knows the art |
-| **To begin the trial** | 1,000 Doriki and 5,000 belly (no belly when a player teaches) |
+| **To begin the trial** | 1,000 Doriki and [5,000 belly by default](configuration.md#masters-fee) (no belly when a player teaches) |
 | **The trial** | The Rokushiki Initiation: bring down 20 enemies bare-handed, 5 of them while running |
 | **Techniques** | 8 (Soru, Tekkai, Geppo, Kamisori, Shigan, Kami-E, Rankyaku, Rokuogan), and 3 variants (Tekkai Gō, Rankyaku Ran, Shigan Ōren) |
 | **Price** | the human price for humans and the races that count as humans, x1.5 the training points for the others |
@@ -35,8 +35,8 @@ The **Rokushiki Instructor** is a Marine in a Marine's uniform: his skin is one 
 - **Where he is met**: in the base mod's **Marine bases**, small and large. Every 30 seconds, for each player standing inside such a base, there is a 35 % chance that an instructor arrives: he is placed on the ground 12 to 24 blocks from the player, never in water, and only if no instructor is already within 64 blocks.
 - **How long he stays**: like the base mod's own trainers, he is kept while a player is within 200 blocks, and goes when nobody is near.
 - **By an egg** (*since 1.1.1*): in creative mode, the **Rokushiki Instructor Spawn Egg** sets one down, from the Race Race no Mi tab or the game's Spawn Eggs tab. An instructor set down by an egg, by hand or from a dispenser, stays for good.
-- **Talking to him**: right-click him. He opens the base mod's trainer window, with his one trial, **The Rokushiki Initiation**, if the player may begin it: a player who does not know the art yet, has **1,000 Doriki** or more and can pay **5,000 belly**. A trial under way stays in his list, so that any instructor takes it back.
-- **The fee** is taken when the trial begins, once: a trial dropped and taken again is not paid twice. A player who cannot pay is not started.
+- **Talking to him**: right-click him. He opens the base mod's trainer window, with his one trial, **The Rokushiki Initiation**, if the player may begin it: a player who does not know the art yet, has **1,000 Doriki** or more and can pay the fee, **5,000 belly** by default. A trial under way stays in his list, so that any instructor takes it back.
+- **The fee** is taken when the trial begins, once: a trial dropped and taken again is not paid twice. A player who cannot pay is not started. *Since 1.2.0, on Minecraft 1.21.1*, the server sets the amount, 0 for a free trial: [the masters' fee](configuration.md#masters-fee).
 
 | Stat | Value |
 |---|---|

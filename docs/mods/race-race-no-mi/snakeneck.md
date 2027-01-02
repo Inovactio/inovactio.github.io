@@ -117,7 +117,7 @@ The user winds their neck up to the right, then whips it across their front to t
 
 ![](abilities/neck-coil.png){ .ability-icon } *Active, Snakeneck Tribe*
 
-The user winds their long neck round the enemy they look at and holds it before them, feet on the ground and unable to move, squeezing it each second. Pressed again, they let it go where it stands.
+The user winds their long neck round the enemy they look at and holds it before them, feet on the ground and unable to move, squeezing it each second. Pressed again, they let it go where it stands: *since 1.2.0, on Minecraft 1.21.1*, the cooldown is then the share of the time held, never under a quarter.
 
 | Stat | Value |
 |---|---|
@@ -128,7 +128,7 @@ The user winds their long neck round the enemy they look at and holds it before 
 
 - **Too tall**: a body taller than the user is not coiled: it is struck once (3) and slowed (Slowness III for 1.5 s), and the full cooldown follows.
 - **Refused**: a body that blocks with a shield, guards or dodges is not taken, and the full cooldown follows. With nobody in sight, only a short wait of 0.5 s.
-- **Breaking free**: one blow of the held body that lands on the user sets it free. A held player sees how many seconds are left.
+- **Breaking free**: one blow of the held body that lands on the user sets it free. A held player sees how many seconds are left. *Since 1.2.0, on Minecraft 1.21.1*, a held body that starts to dodge or turns to its element gets free, and the full cooldown follows. With Hardening Haki active, the user keeps hold of a Logia.
 
 ### Neck Sway { #neck-sway }
 

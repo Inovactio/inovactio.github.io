@@ -17,6 +17,8 @@
   function apply(on, buttons) {
     root.classList.toggle("awk-on", on);
     buttons.forEach(function (b) { b.setAttribute("aria-pressed", String((b.dataset.awk === "1") === on)); });
+    // the page's 3D models follow (model-viewer.js)
+    document.dispatchEvent(new CustomEvent("inovactio-awakened", { detail: on }));
   }
 
   function hiddenTarget() {

@@ -1,7 +1,7 @@
 ---
 title: Awakenings
 description: Abilities a fruit only has once awakened, the damage bonus every awakened fruit gets, and Zoan forms that awaken by themselves, smoke included.
-classes: [Awakenings, AwakenedLines, LogiaTerrain, AutoAwakenedForms, AwakenSmoke, AwakenZoanAbility, AwakenedParts, AwakenZoanSmokeLayer, AwakenZoanMorphRenderer]
+classes: [Awakenings, AwakenedLines, AwakeningWords, LogiaTerrain, AwakeningTerrain, OncePerPlace, AutoAwakenedForms, AwakenSmoke, AwakenZoanAbility, AwakenedParts, AwakenZoanSmokeLayer, AwakenZoanMorphRenderer]
 ---
 
 # Awakenings
@@ -13,9 +13,10 @@ No fruit is ever awakened until the server turns on "Enable Awakenings", an opti
 | an ability only the awakened fruit has | [`Awakenings`](#mark) |
 | the awakened numbers in the tooltip | [`AwakenedLines`](#tooltips) |
 | Zoan forms that awaken | [nothing to write](#automatic-awakened-forms) |
-| the smoke at the right place | [`AwakenSmoke`](#placing-the-smoke) |
+| the smoke at the right place, in another shape | [`AwakenSmoke`](#placing-the-smoke) |
 | an awakened form of your own | [`AwakenZoanAbility`](#awakenzoanability) |
 | a Logia that changes the land | [`LogiaTerrain`](#a-logia-awakening-that-reshapes-the-land) |
+| another fruit that changes the ground | [`AwakeningTerrain`](#awakeningterrain) |
 
 ## An awakening ability { #mark }
 
@@ -55,6 +56,18 @@ An ability that becomes an awakening for a while, in another mode: `Awakenings.m
 
 Times are in ticks, damage in health points. Give `damage` two numbers only when the technique itself changes: the bonus of 1.5 is already shown. `AwakenedLines.awakenedOnly(line)` is a line that the awakening alone brings.
 
+### What the awakening adds, in words { #awakeningsection }
+
+*Since 7.5.0, on 1.21.1 only.* A player who has not awakened the fruit should not read about it. This part of the tooltip is for those who have: the title "Awakening", then your sentences, in gold.
+
+```java
+.addDescriptionLine(AwakenedLines.awakeningSection(MyMod.MODID, "my_ability", "Your arms hold §e2§r enemies."))
+```
+
+- The keys of your lang file are `ability.mymod.my_ability.awakened.description.0`, then `.1`.
+- With ALT modes, give each mode's section to [`ModeTooltips.pages`](../utilities/tooltips.md#modetooltips), under an id of its own.
+- `AwakeningWords.told("mymod", Set.of(), "en_us")`, in a game test, lists the texts that still speak of the awakening to everybody.
+
 ## Zoan forms awaken by themselves { #automatic-awakened-forms }
 
 Once a Zoan is awakened, its forms get the smoke and better stats. It is the same form, so every check on it still works.
@@ -90,7 +103,7 @@ Speed, jump and the rest do not change. The tooltip of the ability shows the awa
 
 ## Where the smoke goes: `AwakenSmoke` { #placing-the-smoke }
 
-The scarf of smoke finds the head by itself. When it lands wrong, or for another colour:
+The smoke finds the head by itself. When it lands wrong, or for another colour:
 
 <!-- code: AwakeningExamples#smoke -->
 
@@ -105,6 +118,32 @@ In blocks, or nearly: `1` is 1.3 blocks. A negative `y` goes **up**. Without a c
 - A hybrid whose `postRenderCallback` moves the head must use `origin`.
 - `AwakenSmoke.drop(form, (entity, partialTick) -> pixels)`, on the client, lowers the smoke with a body that crouches or folds. *1.21.1 only.*
 - A renderer that overrides `render` and draws no layer calls `AwakenZoanSmokeLayer.drawHere(stack, buffer, light, entity, head)` after its model.
+- One colour for a form, never one that changes: *since 7.5.0*, each colour is painted once into a texture, and kept. A scale of 0 draws nothing.
+
+### Another shape of smoke { #smoke-styles }
+
+*Since 7.5.0, on 1.21.1 only.* A form that says nothing wears a dark scarf that flows round the neck. To choose another one:
+
+```java
+AwakenSmoke.style(MyMorphs.WOLF_WALK, AwakenSmoke.Style.FLAME_ROPE);
+AwakenSmoke.style(MyMorphs.WOLF_HEAVY, AwakenSmoke.Style.INK_ARCH, AwakenSmoke.Fit.scale(0.9F));
+AwakenSmoke.styleAll("mymod", AwakenSmoke.Style.CLASSIC);   // all your forms that have none of their own
+```
+
+| `Style` | What is seen |
+|---|---|
+| `SCARF`, the default | round the neck, both ends hanging in front |
+| `TWIN_ARCHES` | two arches over the shoulders, their edge alight even at night |
+| `CLOUD_SCARF` | round the neck, its cloth floating behind: for a pale colour |
+| `FLAME_ROPE` | a rope of flames round the whole body |
+| `FLAME_WINGS` | a collar of flames, and two wings of them down the sides |
+| `INK_ARCH` | a horseshoe of ink behind the head |
+| `COTTON` | a ring of cotton behind the head: for white |
+| `CLASSIC` | the thin scarf of before 7.5.0 |
+
+The placement holds for every style. A `Fit(scale, tilt, y, z)` adjusts one style on one form.
+
+A player who prefers the old smoke sets `classicSmoke = true`, section `[awakeningSmoke]` of `config/akumalib-client.toml`: every form then wears `CLASSIC`, on their screen only.
 
 ## An awakened form of your own: `AwakenZoanAbility` { #awakenzoanability }
 
@@ -130,6 +169,38 @@ A forest, a swamp, a desert: servers have one setting for all of them. Ask it at
 | `OFF` | your ability must refuse to start: the engine does not do it for you |
 
 `logiaAwakeningTerrainFruits = ["mymod:my_my_no_mi=TEMPORARY"]` gives one fruit its own answer. The rest of the work: [Logia lands](../ability-base-classes/logia-terrain.md).
+
+## Another fruit that changes the ground: `AwakeningTerrain` { #awakeningterrain }
+
+*Since 7.5.0, on 1.21.1 only.* A fruit that is no Logia has a setting of its own, `awakeningTerrain`, in the section `[awakenedFruits]` of [`akumalib-server.toml`](index.md#server-file):
+
+| `awakeningTerrain` | The ground |
+|---|---|
+| `FRUIT`, the default | as the fruit's mod says, part by part |
+| `KEEP` | stays changed |
+| `GIVE_BACK` | all comes back at the end |
+| `NONE` | never changes. **The technique is still used**, and only draws its ground |
+
+`awakeningTerrainFruits = ["mymod:my_my_no_mi=GIVE_BACK"]` gives one fruit its own answer. An NPC never changes the ground for good. Say once what your fruit does, then ask at each cast:
+
+```java
+// in common setup: the cracks stay, the rest comes back. Say nothing, and all comes back
+AwakeningTerrain.declare(MY_FRUIT, part -> CRACKS.equals(part) ? AwakeningTerrain.KEEP : AwakeningTerrain.GIVE_BACK);
+
+// at the cast. Keep the answer until its end
+AwakeningTerrain cracks = AwakeningTerrain.of(user, MY_FRUIT, CRACKS);
+```
+
+`MY_FRUIT` is the id of the fruit's item, `CRACKS` a `ResourceLocation` of yours.
+
+**A mark that stays** must not be dug deeper at each use. `OncePerPlace` remembers where it was done, with the world:
+
+```java
+OncePerPlace done = OncePerPlace.saved(level, "mymod_cracks");
+if (done.claim(middle, radius) && !this.dig(middle, radius)) {
+    done.release(middle);    // nothing changed, a protected area for example: the place stays free
+}
+```
 
 ## See also
 

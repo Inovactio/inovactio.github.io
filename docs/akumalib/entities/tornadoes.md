@@ -1,7 +1,7 @@
 ---
 title: Tornadoes and spheres
-description: Call a tornado that pulls bodies in and can be steered, or close a ball of water, mud or sand on somebody.
-classes: [TornadoEntity, TornadoModel, HoldingSphereEntity]
+description: Call a tornado that pulls bodies in and can be steered, hold a pillar of fire where your ability wants it, or close a ball of water, mud or sand on somebody.
+classes: [TornadoEntity, TornadoModel, HeldTornadoEntity, HoldingSphereEntity]
 ---
 
 # Tornadoes and spheres
@@ -9,9 +9,10 @@ classes: [TornadoEntity, TornadoModel, HoldingSphereEntity]
 | You want | Use |
 |---|---|
 | a funnel that pulls, lifts, tears blocks loose, and goes where you look | [`TornadoEntity`](#tornado) |
+| a column that your ability holds: a pillar of fire | [`HeldTornadoEntity`](#heldtornado) |
 | a ball that closes on a body and takes its air | [`HoldingSphereEntity`](#holding-spheres) |
 
-Both are entities of yours: [register them](index.md), and draw them.
+All are entities of yours: [register them](index.md), and draw them.
 
 ## A tornado: TornadoEntity { #tornado }
 
@@ -53,6 +54,30 @@ AkumaLib has a model of five rings that turn, without a texture: draw yours on 6
 <!-- code: SandFunnelRenderer#render title="in its renderer" -->
 
 Draw it a second time, smaller and with its age backwards, to give it depth.
+
+## A column your ability holds: HeldTornadoEntity { #heldtornado }
+
+*Since 7.5.0, on 1.21.1 only.* It stands where the ability says, as wide and as high as it says, and does nothing by itself: no pull, no damage, no block.
+
+```java
+public class MyPillar extends HeldTornadoEntity {
+
+    public MyPillar(EntityType<? extends MyPillar> type, Level level) {
+        super(type, level);
+    }
+
+    public MyPillar(Level level, LivingEntity owner, Vec3 base, int life, boolean awakened) {
+        super(MyEntities.PILLAR.get(), level, owner, base, life, awakened);
+    }
+
+    /** Each tick, on the client: hand it to what draws it, with radius() and height(). */
+    @Override
+    protected void stands() {
+    }
+}
+```
+
+Each tick, in the ability, `pillar.keep(centre, radius, height)`. It goes 4 ticks after you stop, and with its user. Register its type with `noSave()`.
 
 ## A ball that holds: HoldingSphereEntity { #holding-spheres }
 

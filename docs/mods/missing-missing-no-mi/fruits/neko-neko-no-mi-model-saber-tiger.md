@@ -19,7 +19,7 @@ tags:
 
 **On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. The Rokushiki techniques (Gagan, Tekkai: Kibasen and Shigan: Madara) stay off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/saber-tiger-heavy-point forms/saber-tiger-walk-point"></div>
 
@@ -293,6 +293,8 @@ The user slashes all the enemies in front of them with their claws, making them 
 ![](../abilities/roar.png){ .ability-icon } *Active*
 
 The user roars, pushing back and weakening all nearby enemies.
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

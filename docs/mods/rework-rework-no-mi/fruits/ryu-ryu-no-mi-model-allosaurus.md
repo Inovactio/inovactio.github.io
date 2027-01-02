@@ -161,7 +161,7 @@ Press to become a whole allosaurus, five blocks high: the user's techniques reac
 
 - **What the size gives a man in this form**: x1.67 damage, reach and max health, and cooldowns about x1.25 as long. Ancient Bite and Hatchet Bite reach a little farther still, about x1.96. The tables of the techniques give the figures before that size; a line under each one gives them in this form.
 - A user of 20 max health has about 50 as a whole allosaurus: 20 + 5, then +20 %, then x1.67.
-- The growth has a ceiling, however big the user is: at most x3 for damage and reach (x10 for the reach of the two bites), at most x1.5 for cooldowns. These curves are in the `[sizeSystem]` section of `serverconfig/akumalib-server.toml`.
+- The growth has a ceiling, however big the user is: at most x3 for damage and reach (x10 for the reach of the two bites), at most x1.5 for cooldowns. These curves are in the `[sizeSystem]` section of `config/akumalib-server.toml`.
 - It climbs one block without jumping.
 - It cannot get on a horse, a boat or a minecart.
 - Awakened, it wears the awakening smoke. It does not grow.
@@ -208,7 +208,7 @@ A bite of either mode that lands gives the user [Tail Feint](../effects.md#tail-
 
 - The heal is then multiplied by the user's Regen Rate, as any heal: with the +0.5 of the awakened forms, a player gets back 15 %.
 - As a whole allosaurus: 23.3 damage (+11.7 awakened), about 5.9 blocks of range (8.8 awakened), about 8.7 s of cooldown.
-- A bite that hits nobody costs the whole cooldown. A bite cut short before it falls costs only a part of it.
+- A bite that hits nobody costs only [3 s](../index.md#miss). A bite cut short before it falls costs only a part of it.
 
 ### Hatchet Bite { #hatchet-bite }
 
@@ -241,7 +241,7 @@ A bite of either mode that lands gives the user [Tail Feint](../effects.md#tail-
 - Guard broken: a raised shield is put on cooldown, and the foe's guard techniques are locked for that time.
 - It ignores no armour and causes no bleeding.
 - As a whole allosaurus: 30 damage (+15 awakened), about 5.9 blocks of range, about 15 s of cooldown.
-- A bite that hits nobody costs the whole cooldown. A bite cut short before it falls costs only a part of it.
+- A bite that hits nobody costs only [3 s](../index.md#miss). A bite cut short before it falls costs only a part of it.
 
 ## Ancient Tail { #ancient-tail-spin }
 
@@ -278,7 +278,7 @@ Two blows of the tail in one slot; the mode key switches between them (the icon 
 - The radius is counted from the edge of the user's body. A foe near the user and a foe at the edge are thrown with the same push. A foe behind a wall is not hit.
 - It does not use up [Tail Feint](../effects.md#tail-feint).
 - As a whole allosaurus: 16.7 damage (+8.3 awakened), 7.5 blocks of radius (10 awakened), about 15 s of cooldown.
-- A spin that hits nobody costs the whole cooldown. A spin cut short before it strikes costs only a part of it.
+- A spin that hits nobody costs only [3 s](../index.md#miss). A spin cut short before it strikes costs only a part of it.
 
 ### Tail Slam { #tail-slam }
 
@@ -316,7 +316,7 @@ Used within 3 s of an Ancient Bite, a Hatchet Bite or a Crunch that landed, whil
 - The pin counts in the limit of every hold: 2 s in all on a player, 4 s on any other foe, then none for 5 s. A foe who cannot be pinned any more, or who is more than twice the user's size, only takes the blow.
 - The Slam spends Tail Feint, even if it hits nobody.
 - As a whole allosaurus: 21.7 damage (+10.8 awakened), 28.2 as a feint (32.5 +16.3 awakened), 8.3 blocks of range, about 15 s of cooldown.
-- A slam that hits nobody costs the whole cooldown. A slam cut short before it falls costs only a part of it.
+- A slam that hits nobody costs only [3 s](../index.md#miss). A slam cut short before it falls costs only a part of it.
 
 ## Crunch { #crunch }
 
@@ -482,7 +482,7 @@ Press: the user's two weapons come down in an X on every foe ahead that they can
 - A Knocked Flat foe cannot walk, swim or jump, and their plain blows no longer recharge.
 - The pin counts in the limit of every hold: 2 s in all on a player, 4 s on any other foe, then none for 5 s. A foe who cannot be pinned any more, or who is more than twice the user's size, only takes the blow.
 - If the weapon is put away during the charge, nothing happens and the cooldown is 0.5 s.
-- An X that hits nobody costs the whole cooldown. An X cut short before it falls costs only a part of it.
+- An X that hits nobody costs only [3 s](../index.md#miss); once awakened, its blades fly off, and it costs the whole cooldown. An X cut short before it falls costs only a part of it.
 
 ## Talon Kick { #talon-kick }
 
@@ -520,7 +520,7 @@ Press: the hybrid hops forward and rakes every foe ahead that it can see with on
 
 - The hop stops at the first foe ahead: it never goes past them.
 - It cannot be used while the user is held in place.
-- A kick that hits nobody costs the whole cooldown. A kick cut short before it strikes costs only a part of it.
+- A kick that hits nobody costs only [3 s](../index.md#miss). A kick cut short before it strikes costs only a part of it.
 
 ## Spine Saw { #spine-saw }
 

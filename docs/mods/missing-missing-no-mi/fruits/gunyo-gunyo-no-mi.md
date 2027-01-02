@@ -127,6 +127,8 @@ Used again the clay goes away.
 
 A web of clay stands before the user where they aim, the longer they charge it the bigger it is. Pressed again it stands. It stops every projectile and holds the enemies that touch it, until the user uses it again or goes too far from it.
 
+A thrown sword, spear, trident or chakram falls before the web, and stays its owner's.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |

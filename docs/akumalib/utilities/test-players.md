@@ -1,7 +1,7 @@
 ---
 title: Test your addon
 description: Players for your game tests, a real challenge, a player far from the server, and a test that finds the sizes you forgot.
-classes: [TestPlayers, TestChallenge, LateGame, SizeAreaCheck, SizeGuard]
+classes: [TestPlayers, TestChallenge, LateGame, SizeAreaCheck, SizeGuard, MoverCheck, OwnPoseCheck, GameTestFilter]
 ---
 
 # Test your addon
@@ -44,6 +44,12 @@ Nothing ticks such a player, and they are in no player list. For a check that ma
 
 `freeze(ticks)` stops their game, then plays it all at once. `stumble()` loses one step. The player walks on a flat floor, and knows no wall.
 
+*Since 7.5.0:* `stopsAtWalls()` makes the blocks in the way stop them. `holdBack(ticks)` keeps their steps on the way, then hands them all over at once, as after a server that stopped for a moment. `steeredBy(at -> speed)` is for an ability that their own game flies.
+
+## Abilities that move their user { #movers }
+
+*Since 7.5.0, on 1.21.1 only.* `MoverCheck.faults("mymod", player, "my_rush", "my_leap")` lists what is wrong with [these abilities](../ability-base-classes/movement.md#held): a name that does not exist, one that still goes off while its user is held. `OwnPoseCheck.play(...)` plays your guards and your charges, and gives those taken for a hold by mistake.
+
 ## Sizes you forgot { #sizes }
 
 *On both versions.* Two checks for [what does not grow](../size/written-sizes.md) with a giant.
@@ -52,4 +58,4 @@ Nothing ticks such a player, and they are in no player list. For a check that ma
 
 It writes `size-areas.txt` in the run folder: every ability that searches or changes blocks no farther for a big body, and those it could not run. `run(helper, "mymod", 1, 4)` does a quarter of them.
 
-And at each blow of any test, `SizeGuard` looks whether the damage went through the size. It lists the others in `size-guard.txt`. To make a test fail on them, add `-Dakumalib.sizeGuard.strict=mymod` to the run.
+At each blow of any test, `SizeGuard` looks whether the damage went through the size. It lists the others in `size-guard.txt`. To make a test fail on them, add `-Dakumalib.sizeGuard.strict=mymod` to the run.

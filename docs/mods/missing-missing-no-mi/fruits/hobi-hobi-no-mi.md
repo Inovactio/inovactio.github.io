@@ -189,6 +189,8 @@ The fruit keeps the user as a child, smaller and weaker. All the toys are turned
 
 Gives an absolute order to every toy under contract near the user. For 10 seconds they hit harder, move faster and take less damage.
 
+It fails in a silence, and whoever is in one does not hear it.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 30 s |

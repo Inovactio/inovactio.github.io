@@ -1,7 +1,7 @@
 ---
 title: Register a race
 description: Add a race to the character creator, give it its size, its body and its look, from horns to a fish tail, and make NPCs of it.
-classes: [AkumaRaces, RaceSizes, AkumaBody, AkumaFishmen, AkumaMinks, AkumaHorns, AkumaDwarves, AkumaMerfolk, AkumaThirdEyes, WingsLayer, AkumaNpcRaces, NpcRaceRenderers, AkumaRolls]
+classes: [AkumaRaces, RaceSizes, AkumaBody, AkumaFishmen, AkumaMinks, AkumaHorns, AkumaDwarves, AkumaMerfolk, AkumaThirdEyes, WingsLayer, LunarianWingsModel, MetalArms, AkumaNpcRaces, NpcRaceRenderers, AkumaRolls]
 ---
 
 # Register a race
@@ -92,7 +92,9 @@ A hybrid is drawn on a man's body, unless it says that it keeps the player's:
 
 With a [`DataMorphInfo`](../core-concepts/morph-gates-and-stats.md#datamorphinfo), it is one word: `.keepsBody()`. Say it for a hybrid that is the player with wings, ears or claws. Do not say it for one that hides or reshapes his limbs.
 
-`covers` hides what the race has at the same place: `BACK` its wings and fin, `MUZZLE` its nose and jaws, `SKULL` its ears and antennae, `TAIL` its tail.
+`covers` hides what the race has at the same place: `BACK` its wings and fin, `MUZZLE` its nose and jaws, `SKULL` its ears and antennae, `TAIL` its tail. *Since 7.5.0*, `HAIR` is a lion's mane: it comes out of a hood, not out of a beast's whole head.
+
+**An arm of metal**, *since 7.5.0*: a form that draws its own forearms asks `MetalArms.has(body, arm)`, and leaves such an arm as it is. The mod that fits them says so once: `MetalArms.declare((body, arm) -> …)`.
 
 ## Looks { #looks }
 
@@ -119,6 +121,7 @@ One line for each, on both sides. `AkumaMinks` and `AkumaFishmen` take the id of
 - `AkumaSnakes.declare(race)`: a snake worn over the shoulders.
 - `AkumaDials.register(bonus)`: your race uses the dials of any addon better. An addon with dials reads `AkumaDials.power(user)`.
 - Wings are a layer that you add to the player's renderer: `new WingsLayer<>(renderer, event.getEntityModels(), WingsLayer.Kind.LUNARIAN, test)`.
+- *Since 7.5.0, on 1.21.1*, the Lunarian's wings stretch out and beat by themselves as their wearer flies. To lean the body with them: [`FlightDrawing.onBodies`](../animations/flight.md#onbodies), with `LunarianWingsModel.FLIGHT` as its rules.
 
 ### A look of your own that differs from one player to another { #looks-rolled-from-the-uuid-akumarolls }
 

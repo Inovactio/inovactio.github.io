@@ -402,13 +402,21 @@ nav:
       - Fruits:
           - Paramecia:
               - "Awa Awa no Mi": mods/rework-rework-no-mi/fruits/awa-awa-no-mi.md
+              - "Baku Baku no Mi": mods/rework-rework-no-mi/fruits/baku-baku-no-mi.md
               - "Bane Bane no Mi": mods/rework-rework-no-mi/fruits/bane-bane-no-mi.md
               - "Bari Bari no Mi": mods/rework-rework-no-mi/fruits/bari-bari-no-mi.md
+              - "Doa Doa no Mi": mods/rework-rework-no-mi/fruits/doa-doa-no-mi.md
+              - "Gura Gura no Mi": mods/rework-rework-no-mi/fruits/gura-gura-no-mi.md
+              - "Kira Kira no Mi": mods/rework-rework-no-mi/fruits/kira-kira-no-mi.md
               - "Noro Noro no Mi": mods/rework-rework-no-mi/fruits/noro-noro-no-mi.md
               - "Ope Ope no Mi": mods/rework-rework-no-mi/fruits/ope-ope-no-mi.md
+              - "Sabi Sabi no Mi": mods/rework-rework-no-mi/fruits/sabi-sabi-no-mi.md
               - "Supa Supa no Mi": mods/rework-rework-no-mi/fruits/supa-supa-no-mi.md
               - "Wara Wara no Mi": mods/rework-rework-no-mi/fruits/wara-wara-no-mi.md
           - Logia:
+              - "Goro Goro no Mi": mods/rework-rework-no-mi/fruits/goro-goro-no-mi.md
+              - "Hie Hie no Mi": mods/rework-rework-no-mi/fruits/hie-hie-no-mi.md
+              - "Magu Magu no Mi": mods/rework-rework-no-mi/fruits/magu-magu-no-mi.md
               - "Mera Mera no Mi": mods/rework-rework-no-mi/fruits/mera-mera-no-mi.md
               - "Moku Moku no Mi": mods/rework-rework-no-mi/fruits/moku-moku-no-mi.md
               - "Yami Yami no Mi": mods/rework-rework-no-mi/fruits/yami-yami-no-mi.md
@@ -417,6 +425,9 @@ nav:
               - "Mogu Mogu no Mi": mods/rework-rework-no-mi/fruits/mogu-mogu-no-mi.md
               - "Neko Neko no Mi, Model: Leopard": mods/rework-rework-no-mi/fruits/neko-neko-no-mi-model-leopard.md
               - "Ryu Ryu no Mi, Model: Allosaurus": mods/rework-rework-no-mi/fruits/ryu-ryu-no-mi-model-allosaurus.md
+              - "Ryu Ryu no Mi, Model: Brachiosaurus": mods/rework-rework-no-mi/fruits/ryu-ryu-no-mi-model-brachiosaurus.md
+              - "Tori Tori no Mi, Model: Phoenix": mods/rework-rework-no-mi/fruits/tori-tori-no-mi-model-phoenix.md
+              - "Ushi Ushi no Mi, Model: Bison": mods/rework-rework-no-mi/fruits/ushi-ushi-no-mi-model-bison.md
               - "Ushi Ushi no Mi, Model: Giraffe": mods/rework-rework-no-mi/fruits/ushi-ushi-no-mi-model-giraffe.md
       - Status effects: mods/rework-rework-no-mi/effects.md
       - Changelog: mods/rework-rework-no-mi/changelog.md
@@ -577,9 +588,11 @@ nav:
           - "Play a pose": akumalib/animations/index.md
           - "Write a pose": akumalib/animations/writing-an-animation.md
           - "Poses on forms": akumalib/animations/morphs.md
+          - "Forms that fly": akumalib/animations/flight.md
           - "First person": akumalib/animations/first-person-limbs.md
           - "Particles": akumalib/utilities/particles.md
           - "Zones, fire and ground drawn": akumalib/utilities/zone-effects.md
+          - "The world in another light": akumalib/utilities/screen-grade.md
           - "Lines": akumalib/utilities/lines.md
           - "Bodies: pieces and matter": akumalib/utilities/body-pieces.md
           - "Screens": akumalib/utilities/screens.md

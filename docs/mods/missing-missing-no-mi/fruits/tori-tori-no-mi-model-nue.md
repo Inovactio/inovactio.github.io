@@ -18,7 +18,7 @@ tags:
 | **Abilities** | 11: 9 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Nue Heavy Point](#nue-heavy-point), [Nue Walk Point](#nue-walk-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/nue-heavy-point forms/nue-walk-point objects/nue-thunder-of-the-nue"></div>
 
@@ -243,6 +243,8 @@ The snake that is the user's tail bites the nearest enemy, in front or behind, a
 
 While in the Nue form, the user pounces on an enemy, takes it in their forepaws and carries it off. Use the ability again to drop it.
 
+The prey gets free by dodging, or by turning to its element if it is a Logia. Busoshoku Haki: Hardening on, the user keeps hold of a Logia.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |
@@ -302,6 +304,8 @@ While in the air, the user dives on the target and crashes down, throwing back e
 ![](../abilities/nue-ominous-cry.png){ .ability-icon } *Active*
 
 The user lets out the eerie cry of the Nue. Enemies around are weakened, slowed and sickened for a few seconds.
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|
@@ -379,6 +383,8 @@ A huge black thundercloud gathers over where the user looks and lightning strike
     It does not appear in the ability menu.
 
 Requires Nue Heavy Point or Nue Walk Point to be active.
+
+In flight, both forms lean into their turns, lie down with their speed, tip into a dive and rear up to land.
 
 ## Nue Rideable { #nue-rideable }
 

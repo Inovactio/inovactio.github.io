@@ -20,7 +20,7 @@ tags:
 
 **On the fruit's tooltip** (since 9.2.0): the fruit's tooltip in the inventory lists its own kit only. Heavy Stick, unlocked by Armament Haki, stays off it, even once unlocked. Their own tooltip, the abilities screen and how they are unlocked do not change.
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/king-cobra-heavy-point forms/king-cobra-walk-point objects/modoku objects/hebigami-tsuki-salamander"></div>
 
@@ -278,6 +278,8 @@ The user winds their long body round the enemy in front of them and squeezes it.
 Applies ![](../effect-icons/frightened.png){ .effect-mini }[Frightened](../effects.md#effect-frightened)
 
 The user spreads their hood and hisses. Nearby enemies are frightened. Small creatures run away and the others are weakened and slowed. Modoku's poison lasts twice as long on a frightened enemy
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

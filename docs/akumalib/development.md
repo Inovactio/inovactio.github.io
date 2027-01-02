@@ -9,9 +9,9 @@ For an addon that already runs: which AkumaLib to ask for, how to run a few game
 
 ## Ask for the lowest version you need { #versioning }
 
-In your mod file, name the lowest AkumaLib you need and leave the end open: `[7.4.0,)` on 1.21.1, `[7.1.0,)` on 1.20.1.
+In your mod file, name the lowest AkumaLib you need and leave the end open: `[7.5.0,)` on 1.21.1, `[7.1.0,)` on 1.20.1.
 
-A range that stops at the next number (`[7.4.0,8)`) forces you to publish again at each big AkumaLib release, and stops your players until you do.
+A range that stops at the next number (`[7.5.0,8)`) forces you to publish again at each big AkumaLib release, and stops your players until you do.
 
 What an addon uses changes only at a **major** version (7 to 8). What is about to go is marked `@Deprecated` first.
 
@@ -35,6 +35,8 @@ Then name the tests you want:
 - A class, a `Class#method`, or the name of a test or a batch. `*` stands for anything.
 - Without `-Ptests`, every test runs. A name that matches nothing stops the server.
 - Each test writes its own time in the log: `[test-timing] <test> <ms> ms`.
+
+*Since 7.5.0*, a mod may also have a filter of its own: call `GameTestFilter.apply(event, "mymod")` in a listener of `ServerStartingEvent`. It reads the system property `mymod.gameTests`, set on the run in the same way.
 
 For players in your tests: [Test your addon](utilities/test-players.md).
 

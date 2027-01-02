@@ -113,6 +113,8 @@ The user drains the life juice of every enemy around while charging. They get dr
 
 Use it again to stop early, the juice already taken is kept
 
+A dried out body gets its max health back little by little, or at once in water, in the rain or with a water bottle. Milk and a totem of undying do not help
+
 | Stat | Value |
 |---|---|
 | Cooldown | 20 s |

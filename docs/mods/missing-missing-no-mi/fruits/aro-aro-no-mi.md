@@ -81,6 +81,8 @@ The user taps the enemies around with strips and sets arrows on them. For a whil
 
 ![](../abilities/u-turn.png){ .effect-mini }With the **Alt key** it is **U-turn**: an arrow bent back on itself guards the user for a moment. The first attack aimed at the user goes back to the one who sent it, as strong as it came.
 
+A thrown sword, spear, trident or chakram stopped by U-turn is not lost: it falls, and stays its owner's.
+
 <div class="awk-n" markdown>
 
 | Stat | Aloe | U-turn |

@@ -138,13 +138,13 @@ In Uta World, the user calls soldiers shaped like musical notes that fight for t
 | Stat | Value |
 |---|---|
 | Cooldown | 30 s |
-| Awakened, Cooldown Outside | <span class="awk-v">15 s</span> |
+| Cooldown Outside | <span class="awk-v">15 s</span> |
 | Damage | <span class="awk-v">14</span> |
 | Soldiers | 4 |
 | Fat Soldier Damage | <span class="awk-v">10</span> |
 | Note Damage | <span class="awk-v">8</span> |
 | Soldier Time | 25 s |
-| Awakened, Voice Outside | 25 % |
+| Voice Outside | 25 % |
 
 </div>
 
@@ -185,7 +185,7 @@ With the **Alt key** it is **Toy**: the user turns the enemy looked at into a st
 | Hold | 4 s | — |
 | Damage | <span class="awk-v">20 (+10)</span> | — |
 | Range | 14 blocks (line) | 14 blocks (line) |
-| Awakened, Voice Outside | 15 % | 15 % |
+| Voice Outside | 15 % | 15 % |
 | Toy Time | — | 4 s |
 
 </div>
@@ -218,7 +218,7 @@ In Uta World, the user rides a giant musical note that rams forward where the us
 | Cooldown | 12 s |
 | Damage | <span class="awk-v">30 (+15)</span> |
 | Range | 24.2 blocks (line) |
-| Awakened, Voice Outside | 10 % |
+| Voice Outside | 10 % |
 
 </div>
 
@@ -288,8 +288,8 @@ In Uta World, the user puts on golden armour with a lance and a shield, becoming
 |---|---|
 | Awakened Armor | <span class="awk-v">16</span> |
 | Awakened Punch Damage | <span class="awk-v">+12</span> |
-| Awakened, Voice Outside | 10 % |
-| Awakened, Voice Outside | 2 %/s |
+| Voice Outside | 10 % |
+| Voice Outside | 2 %/s |
 | Cooldown | 10 s |
 | Hold | ∞ s |
 

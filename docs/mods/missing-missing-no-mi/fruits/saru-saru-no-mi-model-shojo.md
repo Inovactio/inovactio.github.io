@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 9: 9 active, 0 passive |
 | **Transformations** | [Shojo Heavy Point](#shojo-heavy-point), [Shojo Walk Point](#shojo-walk-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/shojo-heavy-point forms/shojo-walk-point"></div>
 
@@ -293,6 +293,8 @@ The fall does them no harm and they crush and throw back the enemies around wher
 ![](../abilities/shojo-chest-drum.png){ .ability-icon } *Active*
 
 The shojo beats its chest and roars, every enemy nearby is pushed back, slowed and weakened for a while.
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

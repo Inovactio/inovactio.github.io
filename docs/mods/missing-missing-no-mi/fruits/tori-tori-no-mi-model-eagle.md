@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 7: 6 active, 1 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Eagle Assault Point](#eagle-assault-point), [Eagle Fly Point](#eagle-fly-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/eagle-assault-point forms/eagle-fly-point"></div>
 
@@ -157,6 +157,8 @@ Transforms the user into a great eagle, which flies and can carry off its prey i
 
 Requires Eagle Hybrid or Eagle to be active.
 
+In flight, both forms lean into their turns, lie down with their speed, tip into a dive and rear up to land.
+
 ## Talon Strike { #talon-strike }
 
 ![](../abilities/talon-strike.png){ .ability-icon } *Active*
@@ -192,6 +194,8 @@ While in the air, the user dives at the target and strikes it with their talons 
 ![](../abilities/carry-off.png){ .ability-icon } *Active*
 
 While in the eagle form, the user grabs the enemy under them with their talons and carries it off. Use the ability again to drop it.
+
+The prey gets free by dodging, or by turning to its element if it is a Logia. Busoshoku Haki: Hardening on, the user keeps hold of a Logia.
 
 | Stat | Value |
 |---|---|
@@ -235,6 +239,8 @@ The user beats their great wings, throwing far back all enemies in front of them
 ![](../abilities/screech.png){ .ability-icon } *Active*
 
 The user lets out a piercing cry that shakes all enemies around them, slowing and weakening them for a moment
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|
