@@ -44,6 +44,8 @@ The user lashes the enemy they look at with the whip. A player lashed obeys a sh
 
 Needs the whip in hand, take it out with Whip
 
+In a silence the order fails, but the lash still hurts.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |
@@ -179,6 +181,8 @@ The user lashes the one they look at and it cannot move for a few seconds. It ca
 
 Needs the whip in hand, take it out with Whip
 
+It fails in a silence, and whoever is in one does not hear it.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 16 s |
@@ -198,6 +202,8 @@ The user lashes the one they look at and for a few seconds it can not jump nor s
 Needs the whip in hand, take it out with Whip
 
 A target at least twice as big as the user falls to its knees, can not walk and bows its head down to the user's height
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

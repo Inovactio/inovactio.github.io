@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Seiryu Heavy Point](#seiryu-heavy-point), [Seiryu Fly Point](#seiryu-fly-point) |
 | **Effects applied** | [Kaen Daiko](../effects.md#effect-kaen-daiko) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/seiryu-heavy-point forms/seiryu-fly-point forms/seiryu-kaen-daiko"></div>
 
@@ -504,6 +504,8 @@ While in the dragon form, a giant dragon of fire wraps the user. Melee blows wit
 Use it again while it burns for Kaen Hakke, the user lunges forward jaws first, biting and burning every enemy on the way, then the fire goes out
 
 Water puts it out
+
+While the dragon is held in ice, its fire is out: it burns and wounds nobody, and it can be struck by hand. It cannot lunge either, and trying costs nothing. The fire is back when it thaws, if its time is not over.
 
 <div class="awk-n" markdown>
 

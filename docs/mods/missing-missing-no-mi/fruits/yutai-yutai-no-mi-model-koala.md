@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 9: 8 active, 1 passive |
 | **Transformations** | [Koala Heavy Point](#koala-heavy-point), [Koala Walk Point](#koala-walk-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/koala-heavy-point forms/koala-walk-point"></div>
 
@@ -275,6 +275,8 @@ The user chews a handful of eucalyptus leaves, which heals them and keeps healin
 ![](../abilities/koala-bellow.png){ .ability-icon } *Active*
 
 The user lets out the deep bellow of a male koala. The enemies around are slowed and weakened, and creatures lose their target for a moment.
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

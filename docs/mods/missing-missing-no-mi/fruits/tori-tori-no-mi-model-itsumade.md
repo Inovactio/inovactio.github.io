@@ -37,7 +37,7 @@ tags:
 | **Abilities** | 8: 7 active, 1 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Itsumade Heavy Point](#itsumade-heavy-point), [Itsumade Fly Point](#itsumade-fly-point) |
 
-In 3D, each form as it is and awakened, and a ball of Fire Spit: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own body. The size shown on a model is the whole drawing's, wings and tail included.
+In 3D, each form as it is and awakened, and a ball of Fire Spit: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin: in the game it keeps the player's own body. The size shown on a model is that of the form on the ground, tail included.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/itsumade-heavy-point forms/itsumade-fly-point objects/itsumade-fire-ball"></div>
 
@@ -86,7 +86,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the fruit's tooltip and ability screen in game, with the default settings, for a user of a man's size. A user whose own body is bigger reaches farther and hits harder; the size the two forms give does not change the figures of the techniques. Damage is given in health points (2 are one heart), as the ability screen shows it.
-    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): in gold, the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5, on every technique of this fruit: `awakenedDamage` in `serverconfig/akumalib-server.toml`).
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): in gold, the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5, on every technique of this fruit: `awakenedDamage` in `config/akumalib-server.toml`).
 
 ## The whole kit at a glance
 
@@ -149,7 +149,7 @@ The hybrid stands 4 blocks tall and about 1 wide (3 tall crouching). The wings a
 - **It needs room**: where the body does not fit, the form is refused. Beside a wall the user is moved aside, by 2 blocks at most. Going back to a man always works.
 - The user can go straight from one form to the other.
 - In this form the user cannot get on a horse, a boat or a minecart.
-- Awakened, both forms wear the awakening smoke.
+- Awakened, both forms wear an arch of black ink behind the head.
 
 ## Itsumade Fly Point { #itsumade-fly-point }
 
@@ -517,6 +517,7 @@ The user stops where they are, spreads their wings and cries out. Then they brea
 - It cannot start in water, and entering it ends the ray. The ray draws no line on water.
 - Allies are spared.
 - **The trench stays**: the broken blocks do not come back, and drop nothing. Chests and whatever else holds items, very hard blocks (obsidian, ancient debris, a block of netherite) and water are left as they are. Trees in the way burn whole.
+- **Over a pit another technique has opened**, the ground that was to fill it again is burnt away with the rest. The trench is no deeper there, and nothing is left hanging in the air.
 - **A high wall** stops the ray for that second, then bursts too, with the same damage to whoever stands beside it.
 - **Where nothing may be broken** (the base mod's ability griefing off, a protected area), there is no trench: the ray and the bursts look the same and hurt as much. An NPC digs only if the server lets NPC abilities break blocks (`npcAbilityGriefing` in `akumalib-server.toml`, off by default).
 - It is refused during another of the fruit's attacks.
@@ -535,4 +536,4 @@ Captains, notorious NPCs and other fruit users of the base mod can draw this fru
 - **Serpent Lash**: on the ground, before anything else, on a target within 5 blocks. The hybrid lashes only at a target its tail reaches.
 - **Until When?**: against at least two foes within 32 blocks, or once it is under half its health, on a target it sees within 32 blocks and with 6 blocks of free air above it.
 - It gives no plain blow while one of its techniques runs.
-- Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`, in the `[npcPacing]` section of `serverconfig/akumalib-server.toml`).
+- Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`, in the `[npcPacing]` section of `config/akumalib-server.toml`).

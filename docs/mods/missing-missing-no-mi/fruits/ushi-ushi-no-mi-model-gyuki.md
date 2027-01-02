@@ -51,7 +51,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the fruit's tooltip and ability screen in game, with the default settings, for a user of a man's size. A user whose own body is bigger reaches farther and hits harder; the size the two forms give does not change the figures of the techniques. Damage is given in health points (2 are one heart), as the ability screen shows it.
-    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): in gold, the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5: `awakenedDamage` in `serverconfig/akumalib-server.toml`). The venom has its own x1.5, which that option does not change.
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): in gold, the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5: `awakenedDamage` in `config/akumalib-server.toml`). The venom has its own x1.5, which that option does not change.
 
 ## The whole kit at a glance
 
@@ -124,7 +124,7 @@ The hybrid stands 4.5 blocks tall and 2 wide (3 tall crouching). The plain blows
 - It climbs one block without jumping. On top of the table, a body this tall jumps higher than a man and falls farther without harm.
 - **It needs room**: where the body does not fit, a corridor one block wide for instance, the form is refused. Beside a wall the user is moved a step aside. Going back to a man always works.
 - The user can go straight from one form to the other.
-- Awakened, both forms wear the awakening smoke.
+- Awakened, both forms wear an arch of black ink behind the head.
 - In this form the user cannot get on a horse, a boat or a minecart.
 
 ## Gyuki Walk Point { #gyuki-walk-point }
@@ -502,4 +502,4 @@ Captains, notorious NPCs and other fruit users of the base mod can draw this fru
 - **Venom Orb Rain**: its last resort, under half its health, on a target within 28 blocks. The target must be more than 8 blocks away, or at least two targets must be within those 28 blocks.
 - **Wall Climb**: it climbs to a target higher than itself, up to 16 blocks away.
 - It gives no plain blow while one of its techniques runs.
-- Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`), and it visibly prepares Ox Glare and Venom Orb Rain for 0.5 s more (`npcWindUpTicks`). Both options are in the `[npcPacing]` section of `serverconfig/akumalib-server.toml`.
+- Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`), and it visibly prepares Ox Glare and Venom Orb Rain for 0.5 s more (`npcWindUpTicks`). Both options are in the `[npcPacing]` section of `config/akumalib-server.toml`.

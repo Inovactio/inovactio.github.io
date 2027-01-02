@@ -81,4 +81,5 @@ WornHead.seat(entity, renderer, graft, partialTick, 0.8F, 0.0F, 1.5F, graft::hea
 ## See also
 
 - [Forms: stats and locks](../core-concepts/morph-gates-and-stats.md): `keepsBody()`, for a hybrid that keeps a race's long legs
+- [Forms that fly](flight.md)
 - [First person](first-person-limbs.md)

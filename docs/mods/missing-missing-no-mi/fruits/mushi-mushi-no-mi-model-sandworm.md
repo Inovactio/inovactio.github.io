@@ -82,7 +82,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the fruit's tooltip and ability screen in game, with the default settings, for a user of a man's size. A user whose own body is bigger reaches farther and hits harder; the size the two forms give does not change the figures of the techniques. Damage is given in health points (2 are one heart), as the ability screen shows it.
-    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): in gold, the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5, on every technique of this fruit: `awakenedDamage` in `serverconfig/akumalib-server.toml`).
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): in gold, the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5, on every technique of this fruit: `awakenedDamage` in `config/akumalib-server.toml`).
 
 ## The whole kit at a glance
 
@@ -141,7 +141,7 @@ The hybrid stands 4.5 blocks tall and 1.1 wide (3.4 tall crouching). The tail be
 - **What a body this tall adds**: the plain blows of a man in this form reach about 6.4 blocks. A big body also walks a little slower, so the hybrid goes about 7 % faster than a man, not 15 %.
 - **It needs room**: where the body does not fit, a corridor one block wide for instance, the form is refused. Beside a wall the user is moved a step aside. Going back to a man always works.
 - In this form the user cannot get on a horse, a boat or a minecart.
-- Awakened, both forms wear the awakening smoke.
+- Awakened, both forms wear an arch of black ink behind the head.
 
 ## Sandworm Walk Point { #sandworm-walk-point }
 
@@ -492,7 +492,7 @@ Press: the user rears up and sucks in everything around them for about 4 s, foes
 - **A block goes back to its place** when it cannot come down: somebody stands there, there is water or no ground under it, or the zone is protected. No block is lost and none is doubled.
 - If the user dies or leaves before the blocks land, the ground closes again as it was.
 - Choked or stopped, the blocks still fall in the ring, and hurt nobody.
-- **Where abilities may not change blocks** (the base mod's "Ability Griefing" server option off, or a protected area), the ground never moves: the blocks are only drawn. The damage is the same. For an NPC, `npcAbilityGriefing` must also be on, in the `[npcFruitUsers]` section of `serverconfig/akumalib-server.toml`: it is off by default.
+- **Where abilities may not change blocks** (the base mod's "Ability Griefing" server option off, or a protected area), the ground never moves: the blocks are only drawn. The damage is the same. For an NPC, `npcAbilityGriefing` must also be on, in the `[npcFruitUsers]` section of `config/akumalib-server.toml`: it is off by default.
 
 ## NPCs with this fruit
 
@@ -505,4 +505,4 @@ Captains, notorious NPCs and other fruit users of the base mod can draw this fru
 - **Grinding Bite**: as the whole worm, on a target in reach.
 - **Island Eater**: against at least two foes, or once it is under half its health, on a target within 9.8 blocks as the hybrid or 14 as the whole worm.
 - It gives no plain blow while one of its techniques runs.
-- Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`, in the `[npcPacing]` section of `serverconfig/akumalib-server.toml`).
+- Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`, in the `[npcPacing]` section of `config/akumalib-server.toml`).

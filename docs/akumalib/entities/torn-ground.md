@@ -1,7 +1,7 @@
 ---
 title: Torn ground and marks
 description: Tear a rock or a slab out of the ground, carry it and throw it, and lay a mark or a puddle on the ground.
-classes: [TornGroundEntity, TornColumns, MovedGround, GroundMarkEntity, GroundLooks, GroundPatch]
+classes: [TornGroundEntity, TornColumns, MovedGround, GroundClods, GroundMarkEntity, GroundLooks, GroundPatch, GroundSides, SideFaces, LayerSides]
 ---
 
 # Torn ground and marks
@@ -33,6 +33,7 @@ It flies, falls, and bursts on the first block or body.
 | `falling(gravity)` | 0.02 | how fast it falls |
 | `flying(ticks)` | 100 | after that, it bursts where it is |
 
+- *Since 7.5.0, on 1.21.1:* `reaching((centre, body) -> …)` says whom the burst reaches, for a blow that [stops at walls](../utilities/targeting.md#walls). `shattering()` breaks the rock into clods that tumble and lie on the ground, instead of vanishing. It is only drawn.
 - The damage and the radius of the burst grow with the user. The rock is as big as what you tear: for a big user, tear more, with [`AkumaSize.reach`](../size/index.md).
 - `new TornGroundEntity(level, user, pieces, half, high, at)` lies at `at` instead of being carried: `hurl` it at once.
 - It is not kept in a save.
@@ -50,6 +51,7 @@ It flies, falls, and bursts on the first block or body.
 - What stands on the ground stays: a tree, a wall, a chest, water.
 - The surface goes last, all at once.
 - `closeAll()` gives it all back at once. If the user dies or leaves, the ground comes back by itself.
+- *Since 7.5.0*, `giveBackUnder(user)`, each tick while the slab is carried, closes the hole under whoever carries it: they no longer fall in.
 
 ### A slab dropped on a place { #lifted-then-smashed-on-a-place }
 
@@ -57,7 +59,7 @@ Too wide to be thrown: it rises onto the hands of the user, with whoever stands 
 
 <!-- code: SlabExamples#slab title="1.21.1 only" -->
 
-`resting(1.07)` carries it at 1.07 times the user's height. Those who stand on it cannot act until it bursts. Aim at a place **on the ground**: nothing stops it on the way.
+`resting(1.07)` carries it at 1.07 times the user's height. Those who stand on it cannot act until it bursts. Aim at a place **on the ground**: nothing stops it on the way. `smashAt(place, ticks, arc)`, *since 7.5.0*, sets how high the way bends: 5 blocks by default, 0 for a straight line.
 
 On 1.21.1, `floatAt(place)`, each tick, holds a rock in the air away from its owner. `drawn(2)` draws it twice as big.
 
@@ -93,6 +95,8 @@ It follows the ground, step by step. What you see is what is touched.
 To draw more than a texture, a rim or bubbles:
 
 <!-- code: MarkExamples#own title="1.21.1 only, client setup" -->
+
+**On a slope**, *since 7.5.0*, the drawing goes down the sides of the steps too. A look that draws its own pieces takes them from `mark.sides(patch)`, and `SideFaces.draw(...)` lays each one. Elsewhere, `GroundSides.of(level, pieces)` finds them: once, not at every frame. For a thin layer of blocks, `LayerSides.cover(event, MY_BLOCK)` in `ModelEvent.ModifyBakingResult` does it all. Only the look changes: who is touched stays the same.
 
 ## See also
 

@@ -126,7 +126,7 @@ Two techniques come with the race and need no points: **Black Wings** and **Flam
 
 ![](abilities/black-wings.png){ .ability-icon } *Active, Lunarians*
 
-The user takes off at once and flies for a few seconds, leaning forward. Then the wings stop and the body falls as any body does, so the landing is theirs to choose. Putting the flame out ends the flight.
+The user takes off at once and flies for a few seconds. Then the wings stop and the body falls as any body does, so the landing is theirs to choose. Putting the flame out ends the flight.
 
 | Stat | Value |
 |---|---|
@@ -135,6 +135,16 @@ The user takes off at once and flies for a few seconds, leaning forward. Then th
 | Ceiling | 20 blocks over the ground |
 
 They fly at the base mod's Pteranodon's top speed, and reach it in about 3 seconds. Sprinting flies faster than cruising. The wings give way to another flight the body can use (a Devil Fruit's) and in a whole form, which hides them: the technique is then refused. The double jump does nothing here. Black Wings does not grow with the size.
+
+**How the body flies** (*since 1.2.0, on Minecraft 1.21.1*):
+
+- In place, the user stands upright in the air.
+- The faster they fly, the more they lie along the flight, arms along the body.
+- In a dive they go head down, and in a turn they lean to the side.
+- Before the ground they rear up, legs forward, to land.
+- Techniques used in flight show their gestures, [Wing Gust](#wing-gust)'s beat included.
+
+An NPC Lunarian flies the same way. It is only the look: the camera, the aim and the body's hitbox do not move with it. On Minecraft 1.20.1 the body only leans forward.
 
 ### Flame Switch { #flame-switch }
 
@@ -189,7 +199,7 @@ A shape of flame wraps round the user and burns everyone close, once a second. P
 
 ![](abilities/wing-gust.png){ .ability-icon } *Active, Lunarians*
 
-The user beats their wings once: the wind throws back everything ahead, and burns it 2 s if the flame is lit. Not with the wings hidden.
+The user beats their wings once: the wind throws back everything ahead, and burns it 2 s if the flame is lit. Not with the wings hidden. *Since 1.2.0, on Minecraft 1.21.1*, the black wings themselves strike with the arms, on the ground and in flight.
 
 | Stat | Value |
 |---|---|

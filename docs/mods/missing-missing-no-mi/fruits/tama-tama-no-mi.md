@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 5: 4 active, 1 passive |
 | **Effects applied** | ![](../effect-icons/yolk.png){ .effect-mini }[Yolk](../effects.md#effect-yolk) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/tama-lives"></div>
 
@@ -105,6 +105,8 @@ As a rooster the user beats their wings and throws back all enemies in front of 
 ![](../abilities/tama-crow.png){ .ability-icon } *Active*
 
 As a rooster the user crows so loud that all enemies around them are shaken, slowing and weakening them for a moment
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

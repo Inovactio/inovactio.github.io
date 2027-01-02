@@ -40,7 +40,7 @@ tags:
 | **Abilities** | 9: 9 active, of which 1 unlocks once awakened |
 | **Transformations** | [Mogu Heavy Point](#mogu-heavy-point), [Mogu Walk Point](#mogu-walk-point) |
 
-In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin; in the game it keeps the player's own hair and clothes. The size shown on a model is the whole drawing's, awakened smoke included; the heights in the text below are the body's box, the part that can be hit.
+In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrid is shown on the default skin; in the game it keeps the player's own hair and clothes. The size shown on a model is the whole drawing's, without the awakened smoke; the heights in the text below are the body's box, the part that can be hit.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/mogu-heavy-point forms/mogu-walk-point"></div>
 
@@ -171,6 +171,7 @@ Hybrid only. The huge claws swipe one after the other in front of the user and h
 - The swipes are 0.25 s apart. They need a clear line to the foe: a wall stops them.
 - On the surface, swipes in the void cost the whole cooldown.
 - From under the ground, the blow falls 0.1 s after the user is out. A foe who has jumped out of the claws' reach by then is missed.
+- On the ground, claws that meet nobody cost [3 s](../index.md#miss).
 - Under the ground, with nobody aimed at, or a foe too high over the ground for the claws, the user is told so, pays 0.5 s and stays under.
 - The user cannot burst out through a floor they cannot pass: a foe on planks is safe.
 - With Busoshoku Haki: Hardening on, it hits a Logia.
@@ -344,7 +345,7 @@ Hybrid only, and only under the ground, during [Mogura Tonpo: Mogugyo](#mogugyo)
 - It takes the foe the user aims at, or else the nearest one in range.
 - One graze falls every 0.55 s.
 - **There is no way to break free** before the end. A dragged player reads the seconds left on their screen.
-- **A raised guard refuses it**: a shield up, or a guard technique running. So does a body more than twice the user's size. Both cost 3 s. The size limit is `liftRatio` in `serverconfig/akumalib-server.toml`.
+- **A raised guard refuses it**: a shield up, or a guard technique running. So does a body more than twice the user's size. Both cost 3 s. The size limit is `liftRatio` in `config/akumalib-server.toml`.
 - A boss is taken like anybody else.
 - With nobody in range, it costs 0.5 s.
 - At the end of the time or of the distance, or when a wall holds the foe back, they are let go without a blow and the dive goes on.
@@ -377,7 +378,7 @@ Hybrid only, and only under the ground, during [Mogura Tonpo: Mogugyo](#mogugyo)
 
 - The blow falls 0.2 s after the press.
 - **The solid block** is a full block within 1.5 blocks in front of the foe. They are driven into it and stay there. With none, they are thrown ahead.
-- The stun is the base mod's Paralysis: the foe cannot strike and walks 10 % slower.
+- The stun is the base mod's Paralysis: the foe can neither strike nor walk.
 - When the dive ends during the drag (its time, a wall, water) with the foe against such a block, the Impact comes on its own. With no such block, the foe is let go.
 
 ## Otoshiana { #otoshiana }

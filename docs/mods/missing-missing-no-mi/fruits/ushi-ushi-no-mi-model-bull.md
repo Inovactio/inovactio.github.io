@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 9: 9 active, 0 passive |
 | **Transformations** | [Bull Heavy Point](#bull-heavy-point), [Bull Walk Point](#bull-walk-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/bull-heavy-point forms/bull-walk-point"></div>
 
@@ -323,6 +323,8 @@ The user stamps the ground with a hoof. Enemies around get hurt and slowed.
 ![](../abilities/bull-bellow.png){ .ability-icon } *Active*
 
 The user throws the head up and bellows. Enemies around are weakened and slowed for a few seconds.
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

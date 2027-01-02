@@ -32,7 +32,7 @@ tags:
 | **Abilities** | 15: 15 active, 13 with the fruit, of which 6 also need a Rokushiki technique, and 2 that unlock once the fruit is awakened |
 | **Transformations** | [Leopard Heavy Point](#leopard-heavy-point), [Leopard Walk Point](#leopard-walk-point), [Kami-e: Bushin](#kamie-bushin) |
 
-In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrids are shown on the default skin; in the game they keep the player's own hair and clothes. The size shown on a model is the whole drawing's, ears and awakened smoke included; the heights in the text below are the body's box, the part that can be hit.
+In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrids are shown on the default skin; in the game they keep the player's own hair and clothes. The size shown on a model is the whole drawing's, ears included, without the awakened smoke and mane of black flames; the heights in the text below are the body's box, the part that can be hit.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/leopard-heavy-point forms/leopard-walk-point forms/kamie-bushin"></div>
 
@@ -282,7 +282,7 @@ Press: after a short wind-up the claws swipe in an arc in front of the user, a q
 </div>
 
 - Busoshoku Haki: Hardening on: +25 % armour ignored, hits Logia.
-- A wind-up cut short costs part of the cooldown.
+- A wind-up cut short costs part of the cooldown. Claws that meet nobody cost [3 s](../index.md#miss), as do Nape Bite and Shigan: Madara.
 
 ## Nape Bite { #nape-bite }
 
@@ -594,8 +594,8 @@ Unlocked once the user has learnt the base mod's **Rokuogan**, and shares its co
 | Stat | Value |
 |---|---|
 | Cooldown | 35 s (3 s when nobody was in reach) |
-| Damage | 24 |
-| On the body the tail holds | 28 |
+| Damage | 36 |
+| On the body the tail holds | 40 |
 | Range | 2.5 blocks |
 | Charge | 1.5 s |
 | Armor ignored | 100 % |
@@ -607,10 +607,10 @@ Unlocked once the user has learnt the base mod's **Rokuogan**, and shares its co
 | Stat | Value |
 |---|---|
 | Cooldown | 35 s (3 s when nobody was in reach) |
-| Damage | <span class="awk-v">24 (+12)</span> |
-| On the body the tail holds | <span class="awk-v">28 (+14)</span> |
+| Damage | <span class="awk-v">36 (+18)</span> |
+| On the body the tail holds | <span class="awk-v">40 (+20)</span> |
 | Range | 2.5 blocks |
-| Shock wave behind the body | <span class="awk-v">6 blocks</span>, <span class="awk-v">24 (+12)</span> to each body |
+| Shock wave behind the body | <span class="awk-v">6 blocks</span>, <span class="awk-v">36 (+18)</span> to each body |
 | Charge | <span class="awk-v">1 s</span> |
 | Armor ignored | 100 % |
 
@@ -653,7 +653,7 @@ Every awakened Leopard has it, once the user has learnt the base mod's **Shigan*
 
 ### Shugan: Oren { #oren }
 
-![](../abilities/shugan-oren.png){ .ability-icon } The default mode. One hand drives Shugan into **one** enemy in front of the user, again and again: three blows over 1.5 s. The enemy is chosen at the end of the wind-up and is struck while he stays within reach; with nobody in front, nothing happens and the cooldown is a missed press's.
+![](../abilities/shugan-oren.png){ .ability-icon } The default mode. One hand drives Shugan into **one** enemy in front of the user, again and again: three blows over 1.5 s. The enemy is chosen at the end of the wind-up and is struck while he stays within reach; with nobody in front, nothing happens and the cooldown is 0.5 s. Once the hand has struck, the whole cooldown runs, hit or not.
 
 | Stat | Value |
 |---|---|

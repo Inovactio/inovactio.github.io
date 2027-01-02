@@ -89,7 +89,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the fruit's tooltip and ability screen in game, with the default settings, for a user of a man's size. A user whose own body is bigger reaches farther and hits harder; the size the two forms give does not change the figures of the techniques. Damage is given in health points (2 are one heart), as the ability screen shows it.
-    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): in gold, the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5, on every technique of this fruit: `awakenedDamage` in `serverconfig/akumalib-server.toml`).
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): in gold, the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5, on every technique of this fruit: `awakenedDamage` in `config/akumalib-server.toml`).
 
 ## The whole kit at a glance
 
@@ -154,7 +154,7 @@ The hybrid stands 4.5 blocks tall and 1.6 wide (3.75 tall crouching).
 - **What a body this tall adds**: the plain blows of a man in this form reach about 6.4 blocks and fall as fast as a man's. A big body also walks a little slower, so the hybrid goes about 7 % faster than a man, not 15 %.
 - **It needs room**: where the body does not fit, a corridor one block wide for instance, the form is refused. Beside a wall the user is moved a step aside. Going back to a man always works.
 - In this form the user cannot get on a horse, a boat or a minecart.
-- Awakened, both forms wear the awakening smoke.
+- Awakened, both forms wear an arch of black ink behind the head.
 
 ## Fengxi Walk Point { #fengxi-walk-point }
 
@@ -354,6 +354,8 @@ Blades come out of the user's back, then they leap forward, turn head over heels
 
 The user raises their head and lets out a deafening roar. Every foe ahead is pushed back and stunned, and a technique they were charging is cut short. It deals no damage. The weaker the foe is next to the user, the longer the stun lasts. Awakened, it reaches everyone around. Either form.
 
+It fails in a silence, and whoever is in one does not hear it.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |
@@ -508,4 +510,4 @@ Captains, notorious NPCs and other fruit users of the base mod can draw this fru
 - **Devastating Charge**: under half its health, or against two foes or more, on a target within 15 blocks with 15 open blocks that way.
 - An NPC breaks no block, in either form.
 - It gives no plain blow while one of its techniques runs.
-- Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`, in the `[npcPacing]` section of `serverconfig/akumalib-server.toml`).
+- Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`, in the `[npcPacing]` section of `config/akumalib-server.toml`).

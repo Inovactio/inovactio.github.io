@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Onyudo Heavy Point](#onyudo-heavy-point), [Onyudo Guard Point](#onyudo-guard-point) |
 | **Effects applied** | [Stomped Flat](../effects.md#effect-stomped-flat) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/onyudo-heavy-point forms/onyudo-guard-point"></div>
 
@@ -110,6 +110,8 @@ Transforms the user into an onyudo hybrid, a tall and strong warrior monk with a
 ![Onyudo Guard Point](../forms/onyudo-guard-point.png){ .form-picture }
 
 Transforms the user into an onyudo, a giant warrior monk as tall as 8 blocks, very strong, fast for its size and with a very long reach.
+
+The giant walks through leaves and bamboo without breaking them, and vines, cobwebs and bushes do not hold it. It wades on the bottom of water that leaves its eyes above it, and climbs steps up to a third of its height without jumping, the step height below included.
 
 | Stat | Value |
 |---|---|
@@ -244,6 +246,8 @@ Applies [Stomped Flat](../effects.md#effect-stomped-flat)
 The user stomps the ground, all nearby enemies standing on it are damaged and knocked down for a moment
 
 A target at least twice as small as the user stays pinned to the ground for longer
+
+Milk and a totem of undying do not get it up sooner
 
 <div class="awk-n" markdown>
 

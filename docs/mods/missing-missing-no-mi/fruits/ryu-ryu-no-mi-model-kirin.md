@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 12: 11 active, 1 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Kirin Heavy Point](#kirin-heavy-point), [Kirin Walk Point](#kirin-walk-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/kirin-heavy-point forms/kirin-walk-point objects/kirin-log-outouto objects/kirin-sleep-rings"></div>
 
@@ -87,6 +87,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ![Kirin Heavy Point](../forms/kirin-heavy-point.png){ .form-picture }
 
 Transforms the user into a qilin centaur that walks on golden clouds.
+
+Awakened, both forms wear a scarf of white cloud.
 
 | Stat | Value |
 |---|---|
@@ -216,7 +218,7 @@ The user shoots a beam of rings, the first enemy it meets falls asleep. A blow d
 
 ![](../abilities/kirin-nightmare-holes.png){ .ability-icon } *Active*
 
-A hole of nightmare opens under each sleeper nearby, and the shadow of what it fears climbs out and fights for the user. Struck down, it rises once more. With no sleeper, the user's own nightmare comes out
+A hole of nightmare opens under each sleeper nearby, and the shadow of what it fears climbs out and fights for the user. Struck down, it rises once more. With no sleeper, the user's own nightmare comes out, and goes first for the last one the user struck, by hand or with a technique
 
 | Stat | Value |
 |---|---|
@@ -348,3 +350,6 @@ The user pulls dishes out of the dream of a sleeper they look at, they fill the 
     It does not appear in the ability menu.
 
 Requires Kirin Heavy Point or Kirin Walk Point to be active.
+
+In flight, both forms lean a little into their turns.
+

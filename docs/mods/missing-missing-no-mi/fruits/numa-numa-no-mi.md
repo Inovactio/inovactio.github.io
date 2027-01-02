@@ -234,6 +234,8 @@ Applies [In the Swamp](../effects.md#effect-in-the-swamp)
 
 The user sinks into the ground and moves under it while hidden, then comes back up
 
+It waits while [Dai Numachi](#numa-great-swamp) is being cast: the slot is grey and a press costs nothing. Dai Numachi can't be cast either until the user is back up.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |
@@ -432,7 +434,7 @@ Turns the ground around the user into a bottomless swamp, all enemies standing i
 
 Applies [In the Swamp](../effects.md#effect-in-the-swamp)
 
-Awakened. While it lasts, the land around the user turns to a bottomless swamp that follows them, column by column, in three tiers. Depending on the server, it stays for good or goes away at the end.
+Awakened. Cast on the ground, standing still. While it lasts, the land around the user turns to a bottomless swamp that follows them, column by column, in three tiers. Depending on the server, it stays for good or goes away at the end.
 
 **Tier 1**, at once: wet ground and mud. On it the whole swamp is the user's body: Hikizuri Komi and Numa no Te reach every enemy on it, and Numa Kura swallows what lies on it.
 
@@ -468,7 +470,8 @@ Awakened. While it lasts, the land around the user turns to a bottomless swamp t
     - `PERMANENT` (default): the mud, the pools, the mangroves and the biome stay for good, and the tiers are saved with the world; what it does to bodies stops with the technique. A later cast goes on from the tiers it already holds; a column whose mud is gone turns again from tier 1.
     - `TEMPORARY`: every block and the biome come back when it ends, a little each tick, the last turned first; all at once when the user dies, logs out or changes world, and when the server stops.
     - `OFF`: the technique cannot be used ("Dai Numachi is turned off on this server.").
-- **Ends** after 120 s, when used again, or when the user dies or leaves the world; the enemies still swallowed come up. The cooldown of 300 s starts when it ends; a cast cut short gives a share of it. The other techniques can be used while it lasts.
+- **The cast**: 2 seconds with the feet on the ground. The user can look around but not walk or jump, and a blow still pushes them. In the air or on a mount the slot is grey, and a press costs nothing. A technique that moves the user (Numa Sensui) waits for the end of the cast, and the cast for the end of that technique.
+- **Ends** after 120 s, when used again (from anywhere, in the air too), or when the user dies or leaves the world; the enemies still swallowed come up. The cooldown of 300 s starts when it ends; a cast cut short gives a share of it. The other techniques can be used while it lasts.
 - Size: a smaller user's swamp is smaller; a giant's is not bigger than the setting. NPCs never use it.
 
 </div>

@@ -278,6 +278,8 @@ The user's arm stretches out in stone and strikes every enemy in a line in front
 
 The user creates a giant stone body around them, hits break the stone instead of hurting the user, and it grows back while standing on stone. The giant breaks when there is no stone left. The size can be changed before using it, a bigger giant is slower and giants can't jump.
 
+The Great and Huge giants walk through leaves and bamboo without breaking them, and vines, cobwebs and bushes do not hold them. They wade on the bottom of water that leaves their eyes above it, and climb steps up to a third of their height without jumping, the step height below included.
+
 | Stat | Value |
 |---|---|
 | Cooldown | 60 s |
@@ -341,6 +343,8 @@ The user creates a giant stone body around them, hits break the stone instead of
 <div class="awk-a" markdown>
 
 Awakened, each block of the giant takes 3 HP of blows instead of 2, and the stone grows back twice as fast. The user creates a giant stone body around them, hits break the stone instead of hurting the user, and it grows back while standing on stone. The giant breaks when there is no stone left. The size can be changed before using it, a bigger giant is slower and giants can't jump.
+
+The Great and Huge giants walk through leaves and bamboo without breaking them, and vines, cobwebs and bushes do not hold them. They wade on the bottom of water that leaves their eyes above it, and climb steps up to a third of their height without jumping, the step height below included.
 
 | Stat | Value |
 |---|---|

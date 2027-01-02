@@ -20,9 +20,9 @@ tags:
 | **Abilities** | 10: 10 active, 0 passive |
 | **Transformations** | [Cerberus Heavy Point](#cerberus-heavy-point), [Cerberus Walk Point](#cerberus-walk-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/cerberus-heavy-point forms/cerberus-heavy-point-awakened forms/cerberus-walk-point forms/cerberus-walk-point-awakened objects/flying-pack"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/cerberus-heavy-point forms/cerberus-walk-point objects/flying-pack"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -86,6 +86,8 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 ![Cerberus Heavy Point](../forms/cerberus-heavy-point.png){ .form-picture .awk-n }![Cerberus Heavy Point, awakened](../forms/cerberus-heavy-point-awakened.png){ .form-picture .awk-a }
 
 Transforms the user into a three-headed dog hybrid.
+
+Awakened, both forms wear two dark arches of smoke edged with light.
 
 | Stat | Value |
 |---|---|
@@ -246,6 +248,8 @@ The spiked collars of the user's three heads spin like saws, tearing every enemy
 ![](../abilities/triple-howl.png){ .ability-icon } *Active*
 
 The user's three heads bark at once, every enemy nearby is pushed back, slowed and weakened for a while.
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

@@ -34,7 +34,7 @@ compile() {  # version, release, jars...
 }
 
 code=0
-compile 1.21.1 21 "$(lib curse.maven/akumalib-1678152/10631280)" "$(newest "$build"/build/moddev/artifacts/neoforge-*-merged.jar)" \
+compile 1.21.1 21 "$(lib curse.maven/akumalib-1678152/10823576)" "$(newest "$build"/build/moddev/artifacts/neoforge-*-merged.jar)" \
   "$(lib curse.maven/mine-mine-no-mi-78726/10414196)" "$(lib net.neoforged/bus/8.0.5)" "$(newest "$files"/net.neoforged/mergetool/*/*/*-api.jar)" "$(newest "$files"/net.fabricmc/sponge-mixin/*/*/*.jar)" "$(lib net.neoforged.fancymodloader/loader/4.0.45)" \
   "$(lib com.mojang/datafixerupper/8.0.16)" "$(lib com.mojang/authlib/6.0.54)" "$(lib com.mojang/brigadier/1.3.10)" $(for l in $common; do lib $l; done) || code=1
 compile 1.20.1 17 "$(newest "$forge"/deobf_dependencies/curse/maven/akumalib-1678152/10137430_mapped_official_1.20.1/*.jar)" \

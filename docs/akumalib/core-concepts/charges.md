@@ -1,7 +1,7 @@
 ---
 title: Casts and charges
-description: What happens when a charge is cut, how to take back what it started, and what it should cost. ChargeGuard and IChargeInterruptible.
-classes: [ChargeGuard, IChargeInterruptible, AkumaCharges]
+description: What happens when a charge is cut, how to take back what it started, what it should cost, and a cast made standing still. ChargeGuard, IChargeInterruptible, StillCast.
+classes: [ChargeGuard, IChargeInterruptible, AkumaCharges, StillCast]
 ---
 
 # Casts and charges
@@ -47,6 +47,29 @@ AkumaLib calls it for you, on the server, just before the charge stops. Do not s
 
 `ZoneAbility`, `SpreadingBlockAbility`, `StompAbility` and `OceanAbility` already do it.
 
+*Since 7.5.0, on 1.21.1*, it is also called when a protected area or a challenge stops the charge, without a cooldown, and when the ability is taken away in the middle of its cast.
+
+## A cast made standing still: `StillCast` { #stillcast }
+
+*Since 7.5.0, on 1.21.1 only.* For a long gesture before something big, which looks wrong on a body that runs or falls:
+
+```java
+public class MyLandAbility extends Ability implements StillCast {
+
+    public MyLandAbility(AbilityCore<MyLandAbility> core) {
+        super(core);
+        this.addComponents(this.chargeComponent);
+        StillCast.onGround(this);    // after the components
+    }
+}
+```
+
+- In the air, in the water, on a mount, the slot is grey and the press costs nothing.
+- During the charge, the movement keys do nothing and the head is free. A blow still pushes the user.
+- The abilities that [move their user](../ability-base-classes/movement.md#held) are grey meanwhile, and one already under way ends first.
+- An NPC has no keys: its own goals must keep it still.
+- `isCastStill()` changes when it holds. `StillCast.isCasting(entity)` answers for anything else of yours that moves somebody.
+
 ## Cut somebody else's charge { #cut }
 
 For a power that breaks a target's focus, call this on each of its abilities:
@@ -66,7 +89,7 @@ Do not choose between `stopCharging`, which fires the technique, and `forceStopC
     | its full time, or `stopCharging` | yes |
     | a second press, when the charge may be cancelled | yes |
     | water, seastone, handcuffs, `AbilityHelper.disableAbilities` | no: `onChargeInterrupted` |
-    | a protected area, the base mod's *in event* state | no, and nothing is called |
+    | a protected area, the base mod's *in event* state | no: `onChargeInterrupted` since 7.5.0. Before, and on 1.20.1, nothing is called |
     | `DisableComponent` | no: the charge waits, frozen |
 
 ## See also

@@ -1,7 +1,7 @@
 ---
 title: Decoys and squads
 description: Leave a copy of the player that monsters attack, draw a body in the skin of a player, and lead a squad of summons that comes back when it breaks.
-classes: [DecoyEntity, PlayerCopy, PlayerCopyRenderer, PlayerSkins, SquadAbility]
+classes: [DecoyEntity, PlayerBodyEntity, PlayerCopy, PlayerCopyRenderer, PlayerSkins, SquadAbility]
 ---
 
 # Decoys and squads
@@ -13,7 +13,7 @@ classes: [DecoyEntity, PlayerCopy, PlayerCopyRenderer, PlayerSkins, SquadAbility
 | You want | Use |
 |---|---|
 | a copy of the player that monsters take for them | [`DecoyEntity`](#a-copy) |
-| a body of yours that wears a player's skin | [`PlayerCopy`](#a-body-that-is-not-a-decoy) |
+| a body of yours that wears a player's skin | [`PlayerBodyEntity`, `PlayerCopy`](#a-body-that-is-not-a-decoy) |
 | summons that fight while the ability is on | [`SquadAbility`](#squads) |
 
 ## A copy: DecoyEntity { #a-copy }
@@ -39,7 +39,30 @@ A copy that moulds, melts or is still being drawn: override `keeps(level)`. Whil
 
 ### A body that is not a decoy { #a-body-that-is-not-a-decoy }
 
-A body left behind, a double that stays when the player leaves: any `Mob` may be drawn this way. It implements `PlayerCopy`, whose two methods tell the player's id and profile. Keep both in its synced data and in its save: `PlayerCopy.write(player.getGameProfile())` makes a tag, `PlayerCopy.read(tag)` reads it.
+A body left behind, a double that stays when the player leaves. *Since 7.5.0, on 1.21.1*, extend `PlayerBodyEntity`: it knows whose body it is, wears their look and armour, does not walk, is not pushed and drops nothing. How long it lives, and what a blow does to it, are yours.
+
+```java
+public class LeftBody extends PlayerBodyEntity {
+
+    public LeftBody(EntityType<? extends LeftBody> type, Level level) {
+        super(type, level);
+    }
+
+    public void standFor(Player player) {
+        this.copy(player, player.position(), player.getYRot(), player.getXRot());
+    }
+
+    /** The name it is saved under. Without it, a loaded body has no owner. */
+    @Override
+    protected String savedAs() {
+        return "MyLeft";
+    }
+}
+```
+
+Its attributes start from `PlayerBodyEntity.createBodyAttributes(health)`.
+
+On 1.20.1, or for a body with a parent of its own, any `Mob` may be drawn this way. It implements `PlayerCopy`, whose two methods tell the player's id and profile. Keep both in its synced data and in its save: `PlayerCopy.write(player.getGameProfile())` makes a tag, `PlayerCopy.read(tag)` reads it.
 
 The skin is found even when the player is far away or out of the game, on a server that checks accounts.
 

@@ -28,7 +28,7 @@ tags:
 | **Abilities** | 17: 16 active, 1 passive, of which 1 unlocks once awakened |
 | **Transformations** | [Giraffe Heavy Point](#giraffe-heavy-point), [Giraffe Walk Point](#giraffe-walk-point), and the [Pasta Machine](#pasta-machine) inside the hybrid |
 
-In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrids are shown on the default skin; in the game they keep the player's own clothes. The size shown on a model is the whole drawing's, horns and awakened smoke included; the heights in the text below are the body's box, the part that can be hit.
+In 3D, each form as it is and awakened: drag to turn, pinch or click then scroll to zoom. The hybrids are shown on the default skin; in the game they keep the player's own clothes. The size shown on a model is the whole drawing's, horns included, without the awakened smoke; the heights in the text below are the body's box, the part that can be hit.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/giraffe-heavy-point forms/giraffe-walk-point forms/pasta-machine"></div>
 
@@ -51,7 +51,7 @@ Found in the base mod's **wooden Devil Fruit box**, in place of the original. Ea
 - **The awakened neck.** Once the fruit is awakened, the neck is longer: every neck technique reaches **1.5 times as far**, and the forms' own reach grows by half again. Henchi Kirin's awakened lashes bend round a guard or a raised shield.
 - **The hardened neck.** While the user's **Armament Haki (Busoshoku: Hardening)** is on, every neck technique ignores **25 %** of the target's armour and touches a Logia. It costs nothing more than the Haki itself.
 - **The Neji Hakujin combo.** A Bigan, a Kama Kirin or a Kirin Hodai shot that lands opens a **3 second** window in which [Rankyaku: Neji Hakujin](#rankyaku-neji-hakujin) deals 50 % more and ignores more armour.
-- **A cast that is cut short.** The neck techniques draw back before they strike. A cast interrupted (the form left, the user stunned) costs part of the cooldown; a strike that finds no enemy in sight (Kama Kirin, Mouchi Kirin) costs half a second.
+- **A cast that is cut short.** The neck techniques draw back before they strike. A cast interrupted (the form left, the user stunned) costs part of the cooldown; a strike that meets nobody costs [3 s](../index.md#miss): Bigan, Henchi Kirin, Kama Kirin, Mouchi Kirin, Necking and Ruade.
 
 ## Giraffe Heavy Point { #giraffe-heavy-point }
 

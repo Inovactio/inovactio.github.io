@@ -443,7 +443,7 @@ The user marks a page that protects their paper from fire for a while, fire deal
 
 ![](../abilities/paper-land.png){ .ability-icon } *Active · Awakening*
 
-Awakened. While it lasts, the land around the user turns to a world of paper that follows them, column by column, in three tiers. Depending on the server, it stays for good or goes away at the end.
+Awakened. Cast on the ground, standing still. While it lasts, the land around the user turns to a world of paper that follows them, column by column, in three tiers. Depending on the server, it stays for good or goes away at the end.
 
 **Tier 1**, at once: the ground turns to paper.
 
@@ -478,7 +478,8 @@ Awakened. While it lasts, the land around the user turns to a world of paper tha
     - `PERMANENT` (default): the land stays paper for good, biome included. A later cast goes on from the tiers the land already holds; a column whose paper is gone or burning starts again from tier 1.
     - `TEMPORARY`: every block and the biome come back when it ends (the grass under burnt paper too), also when the user dies, logs out or changes world, and when the server stops.
     - `OFF`: the technique cannot be used ("Paper Land is turned off on this server.").
-- **Ends** after 120 s, when used again, or when the user dies or leaves the world. The cooldown of 300 s starts when it ends; a cast cut short gives a share of it. The other techniques can be used while it lasts.
+- **The cast**: 2 seconds with the feet on the ground. The user can look around but not walk or jump, and a blow still pushes them. In the air or on a mount the slot is grey, and a press costs nothing. A technique that moves the user waits for the end of the cast, and the cast for the end of that technique.
+- **Ends** after 120 s, when used again (from anywhere, in the air too), or when the user dies or leaves the world. The cooldown of 300 s starts when it ends; a cast cut short gives a share of it. The other techniques can be used while it lasts.
 - Size: a smaller user's land is smaller; a giant's is not bigger than the setting. NPCs never use it.
 
 </div>

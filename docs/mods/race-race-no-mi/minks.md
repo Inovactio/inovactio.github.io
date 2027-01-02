@@ -401,6 +401,8 @@ From 4,000 Doriki it is as in the first table.
 
 Carrot's leap: the user springs at the enemy under the crosshair (or the nearest one straight ahead), strikes the first enemy met with a charged claw, and paralyses it. No fall damage from the leap. Needs the ground underfoot: in the air it is refused with "You must be on the ground to use this ability." (on Minecraft 1.21.1, since 1.1.0, the message every mod shares; "You need solid ground for that" on 1.20.1). Standing on the bed of a lake counts as the ground, swimming does not. Since 1.1.0 on 1.21.1, a mink whose connection drops mid-leap no longer lands the leap's blow.
 
+*Since 1.2.0, on Minecraft 1.21.1*, a player who leaps at an enemy reaches it whatever movement key they hold: the keys answer again once the blow lands or the mink is down. With no enemy to leap at, they steer the leap.
+
 | Stat | Value | In Sulong |
 |---|---|---|
 | Damage | 10 | 15 |
@@ -571,7 +573,7 @@ A great slash across everything in front, with bare claws or anything held; a sw
 
 ![](abilities/bear-hug.png){ .ability-icon } *Hold, Polar Bear minks*
 
-The bear seizes the enemy in sight and crushes it. Press again to let go.
+The bear seizes the enemy in sight and crushes it. Press again to let go: *since 1.2.0, on Minecraft 1.21.1*, the cooldown is then the share of the time held, never under a quarter.
 
 | Stat | Value | In Sulong |
 |---|---|---|
@@ -582,7 +584,7 @@ The bear seizes the enemy in sight and crushes it. Press again to let go.
 | Electro charges | 1, at the catch | none |
 | Cooldown | 15 s | 7.5 s |
 
-It can only take a body no taller than four fifths of the bear, and not one more than twice its size; a raised shield, a guard or a dodge refuses it. The held enemy breaks free after dealing 8 damage to the bear.
+It can only take a body no taller than four fifths of the bear, and not one more than twice its size; a raised shield, a guard or a dodge refuses it. The held enemy breaks free after dealing 8 damage to the bear. *Since 1.2.0, on Minecraft 1.21.1*, a held body that starts to dodge or turns to its element gets free, and the full cooldown follows. With Hardening Haki active, the user keeps hold of a Logia.
 
 ### Mo Golova { #mo-golova }
 

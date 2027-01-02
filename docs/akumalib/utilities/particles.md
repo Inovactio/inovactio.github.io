@@ -1,7 +1,7 @@
 ---
 title: Particles
-description: Four particles to colour as you like, their glowing twins, bursts, single particles with their own motion, and lightning in the colours of your fruit.
-classes: [AkumaParticles, ParticleBursts, AkumaParticleProviders]
+description: Four particles to colour as you like, their glowing twins, bursts, clods of the real ground, lightning in the colours of your fruit, and three sounds to share.
+classes: [AkumaParticles, ParticleBursts, GroundBursts, EffectShare, AkumaSounds, AkumaParticleProviders]
 ---
 
 # Particles
@@ -27,6 +27,8 @@ All the particles of one `sendParticles` go the same way. `burst` throws them al
 
 <!-- code: ParticleExamples#bursts title="server side" -->
 
+*Since 7.5.0, on 1.21.1*, `burst` takes a colour as its last argument, for the whole burst.
+
 ## In the dark { #glowing }
 
 *Since 7.4.0, on 1.21.1 only.* These four are as dark as the place they are in: right for dust, wrong for a power. Twins that always shine:
@@ -48,6 +50,42 @@ The three flames are the game's own kind: no colour, and `level.sendParticles(Ak
 ![The same lightning on a man and on a giant four times as tall](../../assets/akumalib/particles/discharges-by-size.png){ .akl-picture }
 
 Take deep colours: they are added to what is behind, and a pale one comes out white.
+
+## The ground thrown up: `GroundBursts` { #groundbursts }
+
+*Since 7.5.0, on 1.21.1 only.* Clods cut out of the very block that is there, and dust in its colour. Nothing is broken.
+
+```java
+// 24 clods from a ring of 0.55 blocks: 0.2 outwards, 0.55 up, 5 pixels wide, for 22 ticks
+GroundBursts.clods(level, user.position(), 24, 0.55D, 0.2D, 0.55D, 5.0D, 22);
+```
+
+`crown(...)` makes dust that runs out along the ground, `sound(...)` is the block's own sound. Every size is final: grow it with the user yourself.
+
+## When several players use it at once { #effectshare }
+
+*Since 7.5.0, on 1.21.1 only.* A power that smokes in many places fills the screen when four players use it. `EffectShare` counts for all of them, on the server:
+
+```java
+// 8 places wanted; 16 for all the users together, and at least 2 for each
+int places = EffectShare.take(level, MY_SMOKE, 8, 2, 16);
+```
+
+`EffectShare.play(...)` does the same for a sound: not again when it was just played close by.
+
+## Three sounds to share { #sounds }
+
+*Since 7.5.0, on 1.21.1 only.* AkumaLib plays none of them itself.
+
+| In `AkumaSounds` | What is heard |
+|---|---|
+| `EARTH_RUMBLE` | rock and soil that shake, very low |
+| `EARTH_SLIDE` | soil and stones that rush past |
+| `GLASS_COLLAPSE` | a mass of glass or ice that comes down |
+
+```java
+level.playSound(null, pos, AkumaSounds.EARTH_RUMBLE.get(), SoundSource.PLAYERS, 1.0F, 0.9F);
+```
 
 ## Your own particle { #motions-for-your-own-particles }
 

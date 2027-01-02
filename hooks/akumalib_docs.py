@@ -249,7 +249,8 @@ def shown_folders(page):
     return "| File | What | More |\n|---|---|---|\n" + "\n".join(rows)
 
 
-KINDS = {"abilities": "Abilities", "block": "Blocks", "entity_type": "Entities", "item": "Items", "mob_effect": "Effects", "worldgen/structure": "Structures"}
+KINDS = {"abilities": "Abilities", "block": "Blocks", "entity_type": "Entities", "item": "Items", "mob_effect": "Effects", "worldgen/structure": "Structures",
+         "worldgen/biome": "Biomes", "damage_type": "Damage types"}
 
 
 def shown_tags(page):
@@ -260,6 +261,8 @@ def shown_tags(page):
             if e["name"].startswith(kind + "/"):
                 words, more = told(e["text"], page)
                 rows.append("| `%s` | %s%s | %s |" % (e["name"][len(kind) + 1:], words, badge(e), more))
+        if not rows:
+            continue
         blocks.append("### %s: `tags/%s/` { #tags-%s }\n\n| Tag | What it holds | More |\n|---|---|---|\n%s" % (title, kind, kind.split("/")[-1].replace("_", "-"), "\n".join(rows)))
     left = [e["name"] for e in state["reference"]["tags"] if not e["name"].startswith(tuple(k + "/" for k in KINDS))]
     if left:

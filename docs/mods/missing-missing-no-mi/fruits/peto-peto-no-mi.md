@@ -53,6 +53,8 @@ The **Alt key** picks: **Lie Down** or **Drop**
 
 **Drop**: Drop makes them unable to strike.
 
+It fails in a silence, and whoever is in one does not hear it.
+
 | Stat | Lie Down | Drop |
 |---|---|---|
 | Cooldown | 6 s | 6 s |
@@ -64,6 +66,8 @@ The **Alt key** picks: **Lie Down** or **Drop**
 ![](../abilities/full-strength.png){ .ability-icon } *Active*
 
 The user orders the collared creature they are looking at to its full strength, it hits harder, runs faster and takes less damage for a while. With none in sight, all the user's creatures nearby are ordered
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

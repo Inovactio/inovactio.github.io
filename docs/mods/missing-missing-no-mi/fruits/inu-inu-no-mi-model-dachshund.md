@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 6: 6 active, 0 passive |
 | **Transformations** | [Dachshund Heavy Point](#dachshund-heavy-point), [Dachshund Walk Point](#dachshund-walk-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/dachshund-heavy-point forms/dachshund-walk-point"></div>
 
@@ -173,6 +173,8 @@ While in the full dachshund form and on soft ground, the user goes under the gro
 ![](../abilities/big-bark.png){ .ability-icon } *Active*
 
 The user barks way too loud for their size at the enemies in front of them. Small creatures run away and the others are slowed and lose their target for a moment
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

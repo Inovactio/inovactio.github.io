@@ -17,16 +17,23 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | hit everybody around, ahead, or in a cone | [`AkumaAim`](utilities/targeting.md) |
 | write damage in real health points | [`AkumaAbilityHelper`](core-concepts/damage.md) |
 | strike after a charge, with a pose | [`ChargeGuard`](core-concepts/charges.md#whole) |
+| keep the user still during a cast | [`StillCast`](core-concepts/charges.md#stillcast) |
 | slam the ground after a cast | [`StompAbility`](ability-base-classes/movement.md#stompability) |
 | dive on a target from the air | [`DiveStrikeAbility`](ability-base-classes/dives-and-gusts.md#divestrikeability) |
 | leap at a target from the ground | [`LeapStrikeAbility`](ability-base-classes/dives-and-gusts.md#leapstrikeability) |
 | run through everybody in the way | [`RushThroughAbility`](ability-base-classes/dives-and-gusts.md#rushthroughability) |
 | blow bodies back, and turn shots back | [`GustAbility`](ability-base-classes/dives-and-gusts.md#gustability) |
+| blow a storm over a whole place | [`ZoneGust`](ability-base-classes/dives-and-gusts.md#zonegust) |
+| stop an area at the walls | [`AkumaWalls`](utilities/targeting.md#walls) |
 | use a baton or a spear | [`WeaponTechniques`](ability-base-classes/weapon-techniques.md) |
 | throw something that comes back | [`BoomerangProjectile`](entities/projectiles.md#boomerangprojectile) |
 | throw something that sticks and hits again | [`LatchingProjectile`](entities/projectiles.md#latchingprojectile) |
+| fire a volley whose every shot counts | [`RealDamageProjectile`](entities/projectiles.md#realdamageprojectile) |
+| make two shots clash in the air | [`ShotClashes`](entities/projectiles.md#shotclashes) |
+| stop an arrow in flight | [`StoppedShots`](utilities/bodies-and-places.md#shots) |
 | tear a piece of ground out and throw it | [`TornGroundEntity`](entities/torn-ground.md) |
 | call a tornado | [`TornadoEntity`](entities/tornadoes.md) |
+| raise a pillar of fire | [`HeldTornadoEntity`](entities/tornadoes.md#heldtornado) |
 
 ## Hold, pull, swallow { #hold }
 
@@ -41,6 +48,8 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | breathe everything in | [`Suction`](utilities/motion.md#suction) |
 | swallow a body and give it back later | [`SwallowedBodies`](utilities/motion.md#swallow) |
 | keep holds fair when several are used in a row | [`HoldBudget`](ability-base-classes/grabs.md#hold-budget) |
+| break free of every hold | [`BrokenHolds`](ability-base-classes/grabs.md#breaking-free) |
+| take bodies out of everybody's reach for a while | [`SetApart`](utilities/motion.md#set-apart) |
 
 ## Move { #move }
 
@@ -51,6 +60,9 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | teleport, and hit what is on the way | [`InstantDashAbility`](ability-base-classes/movement.md#instantdashability) |
 | fly in one form and in another | [`TwoFormFlightAbility`](ability-base-classes/movement.md#twoformflightability) |
 | walk through walls | [`BlockPassageAbility`](ability-base-classes/movement.md#blockpassageability) |
+| open a door in a wall, for me or for everybody | [`WallPassages`](ability-base-classes/movement.md#wallpassages) |
+| travel through the matter of my Logia | [`MatterTravelAbility`](utilities/logia-dodge.md#mattertravelability) |
+| refuse my dash to a user who is held | [`UserMovers`](ability-base-classes/movement.md#held) |
 | travel under the ground | [`BurrowAbility`](ability-base-classes/underground.md) |
 | know that a key is held down | [`HeldInputs`](core-concepts/held-inputs.md) |
 | jump a second time in the air | [`DoubleJumps`](core-concepts/held-inputs.md#double-jumps) |
@@ -68,6 +80,8 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | flood the place | [`OceanAbility`](ability-base-classes/terrain.md#oceanability) |
 | spread a Logia's land round its user | [`LogiaTerrainSpread`](ability-base-classes/logia-terrain.md) |
 | raise a wall that stands while the ability runs | [`WallAbility`](ability-base-classes/terrain.md#wallability) |
+| make the ground rise, with whoever stands on it | [`RisingColumns`](utilities/blocks.md#risingcolumns) |
+| lay lava that spares my side | [`SparingGround`](utilities/blocks.md#hot-ground) |
 | place blocks, a dome, a cage, then take them back | [`TemporaryBlocks`](utilities/blocks.md#temporaryblocks) |
 | mark the ground: a puddle, a circle, a shadow | [`GroundMarkEntity`](entities/torn-ground.md#ground-marks) |
 
@@ -90,6 +104,13 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | hurt or help whoever stands near | [`AuraAbility`](ability-base-classes/passives.md#auraability) |
 | fill a gauge on the screen | [`GaugePassiveAbility`](ability-base-classes/passives.md#gaugepassiveability) |
 | mark a body with an effect of mine | [`MarkerEffect`](utilities/effects.md#markereffect) |
+| survive a deadly blow a few times | [`ExtraLivesAbility`](ability-base-classes/passives.md#extralivesability) |
+| close wounds over time | [`ClosingWoundsAbility`](ability-base-classes/passives.md#closingwoundsability) |
+| heal friends over a few seconds, or in a zone | [`HealOverTime`](utilities/effects.md#healovertime) |
+| make a body hard to hurt | [`ResistantBody`](utilities/ability-helpers.md#resistantbody) |
+| take the blows aimed at my friends | [`LivingWalls`](utilities/ability-helpers.md#livingwalls) |
+| turn the steps of a body aside | [`TurnedSteps`](utilities/effects.md#turnedsteps) |
+| make a song fail in a silence | [`AkumaVoice`](utilities/effects.md#akumavoice) |
 | make fire or lightning hurt more on a wet body | [`AkumaReactions`](utilities/effects.md#reactions) |
 | know who gave an effect to whom | [`EffectOwners`](utilities/effects.md#effect-owners) |
 | shorten what a body sees | [`ShortSight`](utilities/effects.md#shortsight) |
@@ -116,6 +137,10 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | turn somebody into something | [`ExternalMorphs`](utilities/devil-fruits.md#externalmorphs) |
 | give an ability to the awakened fruit only | [`Awakenings`](core-concepts/awakenings.md#mark) |
 | wake a Zoan form up, with its smoke | [`AwakenZoanAbility`](core-concepts/awakenings.md#awakenzoanability) |
+| choose the shape of that smoke | [`AwakenSmoke.style`](core-concepts/awakenings.md#smoke-styles) |
+| write the whole awakening of a Logia | [`LogiaLandAbility`](ability-base-classes/logia-terrain.md#logialandability) |
+| let the server say whether my awakening keeps the ground | [`AwakeningTerrain`](core-concepts/awakenings.md#awakeningterrain) |
+| bend a tall form under a low roof | [`lowersUnderRoofs`](core-concepts/morph-gates-and-stats.md#lowersunderroofs) |
 | spread a Logia's land round its user | [`LogiaTerrainSpread`](ability-base-classes/logia-terrain.md) |
 | open a Logia's body where a blow goes through | [`LogiaBodyAbility`](utilities/logia-dodge.md) |
 | make artificial fruits | [`Smiles`](utilities/smiles.md) |
@@ -128,6 +153,7 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | play a pose | [a pose of the base mod](animations/index.md) |
 | write a pose of my own | [`PoseTracks`](animations/writing-an-animation.md) |
 | make a wolf or a dragon move | [a pose on a form](animations/morphs.md) |
+| lean a winged form into its turns | [`FlightDrawing`](animations/flight.md) |
 | keep a pose for as long as a form lasts | [`PlayerPoses`](animations/morphs.md#a-pose-held-for-the-whole-form-playerposes) |
 | show the blow in first person | [`ArmGestures`](animations/first-person-limbs.md#gestures-in-first-person-armgestures) |
 | show the claws of a form in first person | [`FirstPersonLimbs`](animations/first-person-limbs.md#firstpersonlimbs) |
@@ -135,6 +161,10 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | hide the hand or the armour | [`HiddenArmour`](animations/first-person-limbs.md#hide) |
 | throw drops, puffs or sparks | [`AkumaParticles`](utilities/particles.md) |
 | draw lightning in my colours | [`ParticleBursts`](utilities/particles.md#lightning) |
+| throw up clods of the ground | [`GroundBursts`](utilities/particles.md#groundbursts) |
+| play a rumble of the earth | [`AkumaSounds`](utilities/particles.md#sounds) |
+| draw a storm sky or a wall of dust | [`CloudMass`](utilities/zone-effects.md#clouds) |
+| show one player the world in another light | [`ScreenGrade`](utilities/screen-grade.md) |
 | draw a rope or a thread between two points | [`AkumaLines`](utilities/lines.md) |
 | draw flames or spikes on the edge of a zone | [`ZoneEffects`](utilities/zone-effects.md#zoneeffects) |
 | draw a ball, a dome or a beam of light | [`LightEffects`](utilities/zone-effects.md#light) |
@@ -176,6 +206,7 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | give a race a technique or a bonus | [`setUnlockCheck`](utilities/races.md#own-techniques) |
 | give a race horns, ears or a tail | [the looks](utilities/races.md#looks) |
 | give a race long legs or a broad chest | [`AkumaBody`](utilities/races.md#body-shape) |
+| let giants walk through leaves | [`GiantRules`](size/body.md#giant-rules) |
 | choose the races on offer, without code | [a data pack](utilities/races-by-datapack.md) |
 | graft something of a race on a body | [`AkumaTraits`](utilities/traits.md) |
 | describe or lock a choice of the character creator | [`AkumaCreator`](utilities/character-creator.md) |
@@ -185,6 +216,7 @@ Find your need, open the class. Every line leads to the page that shows how to u
 | add titles | [`AkumaTitles`](utilities/titles.md) |
 | make a theft count for a civilian | [`CivilianFaction`](core-concepts/civilian-faction.md) |
 | add a trade with levels | [`Profession`](professions/index.md) |
+| give a school or a rank a web of talents | [`OwnedTalents`](professions/talent-webs.md#owned-talents) |
 | add a kitchen with its recipes | [`WorkstationBlock`](professions/workstations.md) |
 | add a fruit on a tree, a crop | [`HangingFruitBlock`](professions/workstations.md#gathering) |
 | place islands far from each other | [`AkumaCells`](worldgen/index.md#cells) |

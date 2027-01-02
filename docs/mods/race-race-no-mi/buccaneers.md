@@ -163,6 +163,12 @@ With the **Alt key** it is ![](abilities/buccaneer-palm.png){ .fruit-icon } the 
 
 For a few seconds the user stands as a wall of flesh. A blow from the front at an ally behind them lands on the user instead; blows from the front hurt the user half as much and do not push them back. Allies are players who are not their enemies, the creatures on their side and their own tamed animals.
 
+*Since 1.2.0, on Minecraft 1.21.1*:
+
+- **Arrows and shots** that come from the front at an ally behind are stopped too, techniques' shots included. The user takes half of them, as of a blow. From behind, they reach the ally.
+- **One shot strikes the wall once every half second** at most, even one that goes through bodies. Its explosion is another blow.
+- **An NPC's wall** also covers the NPCs of its side behind it.
+
 Press again to stop it early: the cooldown is then the share of the time used, never under a quarter.
 
 | Stat | Value |
@@ -170,12 +176,15 @@ Press again to stop it early: the cooldown is then the share of the time used, n
 | Cooldown | 20 s |
 | Duration | 5 s |
 | Damage taken from the front | -50 % |
+| Covers | allies up to 4 blocks behind |
 
 ### Crushing Hold { #crushing-hold }
 
 ![](abilities/crushing-hold.png){ .ability-icon } *Active, Buccaneers*
 
 The user seizes a body up to 0.6 of their own height against their chest and crushes it: hurt at once, then each second, and dropped at their feet at the end. 8 damage on the user sets it free. Press again to let go early, for a shorter cooldown.
+
+*Since 1.2.0, on Minecraft 1.21.1*, a held body that starts to dodge or turns to its element gets free, and the full cooldown follows. With Hardening Haki active, the user keeps hold of a Logia.
 
 | Stat | Value |
 |---|---|

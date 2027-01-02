@@ -18,9 +18,9 @@ tags:
 | **Abilities** | 11: 9 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Kabutomushi Heavy Point](#kabutomushi-heavy-point), [Kabutomushi Walk Point](#kabutomushi-walk-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/kabutomushi-heavy-point forms/kabutomushi-heavy-point-awakened forms/kabutomushi-walk-point forms/kabutomushi-walk-point-awakened"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/kabutomushi-heavy-point forms/kabutomushi-walk-point"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -205,6 +205,8 @@ Transforms the user into a big rhinoceros beetle with a thick shell. It can fly 
     It does not appear in the ability menu.
 
 Requires Kabutomushi Heavy Point or Kabutomushi Walk Point to be active.
+
+In flight, both forms lean into their turns, lie down with their speed, tip into a dive and rear up to land.
 
 <div class="awk-n" markdown>
 

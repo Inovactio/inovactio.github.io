@@ -358,6 +358,7 @@ A rain of quick, light fists right in front of the user. On a foe in [Noroma](..
 - "Held back" is what all the fists deal when they land together, before the [limit of the blows held back](#noroma-blows). On a player without armor and with 50 max health or less, one whole rush is enough to reach that limit.
 - A foe who is not slowed takes the fists one by one, and is kept in place by them.
 - With an empty main hand, the user's Punch Damage is added to each fist.
+- Fists that meet nobody cost only [3 s](../index.md#miss), those of Megaton too.
 - Busoshoku Haki: Hardening strengthens the fists and lets them hurt a Logia.
 - Press again to stop sooner (not in the first 0.5 s): the whole cooldown starts. Starting another lasting technique, one that cannot be used alongside it, stops the rush too.
 

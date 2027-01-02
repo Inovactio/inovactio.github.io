@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 11: 9 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Falcon Assault Point](#falcon-assault-point), [Falcon Fly Point](#falcon-fly-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/falcon-assault-point forms/falcon-fly-point objects/hane-tsubute"></div>
 
@@ -160,6 +160,8 @@ Transforms the user into a big falcon, which flies fast and can carry another pl
     It does not appear in the ability menu.
 
 Requires Falcon Assault Point or Falcon Fly Point to be active.
+
+In flight, both forms lean into their turns, lie down with their speed, tip into a dive and rear up to land.
 
 ## Falcon Rideable { #falcon-rideable }
 

@@ -33,13 +33,13 @@ tags:
 | **Abilities** | 36: 9 Points and 27 techniques, of which 1 Point and 3 techniques unlock once awakened |
 | **Transformations** | [Brain Point](#hito-brain-point), [Horn Point](#hito-horn-point), [Walk Point](#hito-walk-point), [Jumping Point](#hito-jumping-point), [Heavy Point](#hito-heavy-point), [Guard Point](#hito-guard-point), [Arm Point](#hito-arm-point), [Kung Fu Point](#hito-kung-fu-point), [Monster Point](#hito-monster-point) |
 
-In 3D, each Point as it is and awakened (Monster Point exists only awakened), and the tornado of Kung Fu Cyclone: drag to turn, pinch or click then scroll to zoom. The Points are shown on the default skin; in the game they keep the player's own skin and clothes. The size shown on a model is the whole drawing's, horns and awakened smoke included; the heights in the text below are the body's box, the part that can be hit.
+In 3D, each Point as it is and awakened (Monster Point exists only awakened), and the tornado of Kung Fu Cyclone: drag to turn, pinch or click then scroll to zoom. The Points are shown on the default skin; in the game they keep the player's own skin and clothes. The size shown on a model is the whole drawing's, horns included, without the awakened smoke; the heights in the text below are the body's box, the part that can be hit.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/hito-brain-point forms/hito-horn-point forms/hito-walk-point forms/hito-jumping-point forms/hito-heavy-point forms/hito-guard-point forms/hito-arm-point forms/hito-kung-fu-point forms/hito-monster-point objects/kung-fu-cyclone"></div>
 
 Tony Tony Chopper's fruit, made again from scratch: one body for every need. Eight **Points** reshape the user's own body, from a small one with a big head to huge arms or a round ball, and each Point brings three techniques of its own.
 
-The fruit is played by changing Point. Two Points share a slot, the mode key goes from one to the other, and the three technique slots follow at once. A technique that cools down keeps cooling while another Point fights. Scope finds a foe's weak points in the Brain Point, and every Point then strikes it harder. Awakened, the fruit adds the **Monster Point**, a giant six blocks high with three techniques.
+The fruit is played by changing Point. Two Points share a slot, the mode key goes from one to the other, and the three technique slots follow at once. A technique that cools down keeps cooling while another Point fights. Scope finds a foe's weak points in the Brain Point, and every Point then strikes it harder. Awakened, the fruit adds the **Monster Point**, a giant nine blocks high with three techniques.
 
 Found in the base mod's **wooden Devil Fruit box**, in place of the original. Eat it and its slots appear in the ability menu, grouped under the fruit. The original had no technique: a player who ate it gets this fruit and its whole kit when they log in. As with the original, whoever eats it counts as a human from then on, whatever their race.
 
@@ -73,7 +73,7 @@ Each slot holds two Points: Brain and Horn, Walk and Jumping, Heavy and Guard, A
 - **0.5 s** between two changes, for all the slots together.
 - There must be room for the new body. Without it, the Point does not change.
 - The user keeps their share of health: at 75 % health they stay at 75 %.
-- While the body changes, the user can neither use an ability nor strike, but can move: 0.25 s for the eight Points, 0.75 s for the Monster Point (`morphTransitions` in `serverconfig/akumalib-server.toml` turns this off).
+- While the body changes, the user can neither use an ability nor strike, but can move: 0.25 s for the eight Points, 0.75 s for the Monster Point (`morphTransitions` in `config/akumalib-server.toml` turns this off).
 - The body is the user's own, its parts resized. The height of the eight Points changes no figure: the user keeps their own size in them. Only the Monster Point counts as a bigger size.
 
 ### Point Technique I, II and III { #point-techniques }
@@ -108,7 +108,7 @@ Once the fruit is awakened:
 ### Rules of the techniques { #technique-rules }
 
 - **A second press ends a technique of several blows, or one that lasts**, with its whole cooldown. It does nothing in the first 0.5 s after the first press, nor to a wind-up.
-- **A missed press**: a technique that needs a foe in sight and finds none says "No enemy in your sight." and costs only 0.5 s. A blow through the air costs the whole cooldown, unless its table gives another one.
+- **A missed press**: a technique that needs a foe in sight and finds none says "No enemy in your sight." and costs only 0.5 s. A blow or a hold that goes off and meets nobody costs [3 s](../index.md#miss) (Triple Bound and Ricochet too, once they have gone). What leaves the user costs its whole cooldown, hit or not.
 - **Busoshoku Haki: Hardening**: while it is on, these techniques also hit a Logia user: Zutsuki, Horn Toss, Heavy Gong, Heavy Pound, the four Kokutei of the Arm Point, the five techniques of the Kung Fu Point, and awakened, Kokutei: Palme. The two grabs are apart: Heavy Suplex and Washizukami never seize a Logia who is not solid, Hardening or not.
 - **Held bodies**: the user cannot lift a body more than twice their size.
 - **Steps**: every charge of the kit climbs one-block steps without slowing.
@@ -628,7 +628,7 @@ Press while aiming at a foe: the user dives on it, feet first, then bounds off i
 
 | Stat | Value |
 |---|---|
-| Cooldown | 10 s (4 s if the dive misses) |
+| Cooldown | 10 s (3 s if the dive misses) |
 | Damage | 5, plus 0.5 a block of height |
 | Damage at most | 12, from 14 blocks high |
 | Range | 20 blocks |
@@ -640,7 +640,7 @@ Press while aiming at a foe: the user dives on it, feet first, then bounds off i
 
 | Stat | Value |
 |---|---|
-| Cooldown | 10 s (4 s if the dive misses) |
+| Cooldown | 10 s (3 s if the dive misses) |
 | Damage | <span class="awk-v">5 (+2.5), plus 0.5 (+0.25) a block of height</span> |
 | Damage at most | <span class="awk-v">12 (+6), from 14 blocks high</span> |
 | Range | 20 blocks |
@@ -1427,8 +1427,9 @@ Awakened. Press to become a giant with the strength of every Point; press again 
 
 | Stat | Value |
 |---|---|
-| Height | 6 blocks for a man (5 crouching), 2 wide |
-| Size | **3.33** times a man's: its reach, its damage and its cooldowns follow that size |
+| Height | 9 blocks for a man, 3 wide |
+| Size | **5** times a man's: its reach follows that size; its damage and its cooldowns are those of a giant **3.33** times a man |
+| Step | 3 blocks, without jumping |
 
 **Stats while active**
 
@@ -1442,9 +1443,10 @@ Awakened. Press to become a giant with the strength of every Point; press again 
 | Knockback Resistance | +100 % |
 
 - A user of 20 max health has **90** as a giant: 20 + 40, then +50 %. The size of the form adds no health on top.
-- **What the size gives a man in this form**: x1.83 damage and reach, and cooldowns about x1.3 as long. Kokutei: Palme reaches a little farther still, about x2.2. The tables of the three techniques give the figures before that size; a line under each one gives them in this form.
-- The growth has a ceiling, however big the user is: at most x3 for damage and reach, at most x1.5 for cooldowns. These curves are in the `[sizeSystem]` section of `serverconfig/akumalib-server.toml`.
-- A user who is already bigger than a man adds that to the giant's size.
+- **What the size gives a man in this form**: x1.83 damage, cooldowns about x1.3 as long, and x2.24 reach. Kokutei: Palme reaches farther still, about x2.9. The tables of the three techniques give the figures before that size; a line under each one gives them in this form.
+- The growth has a ceiling, however big the user is: at most x3 for damage and reach, at most x1.5 for cooldowns. These curves are in the `[sizeSystem]` section of `config/akumalib-server.toml`.
+- A user who is already bigger than a man adds that to the giant's size: 9.95 blocks for one twice a man, 11.3 for one four times a man.
+- **It lives as a giant**: it walks through leaves and bamboo, vines, cobwebs and bushes do not hold it, and it wades while its eyes are above the water. Under a roof too low for it, the press is refused and costs nothing.
 
 </div>
 
@@ -1464,7 +1466,7 @@ Awakened. Press: the open palm of the giant crushes the foe in front of the user
 | Push | 8 blocks |
 | Charge | 0.5 s |
 
-- **In the Monster Point**, a man deals about 54.8 damage, reaches 8.9 blocks and waits about 19.5 s.
+- **In the Monster Point**, a man deals about 54.8 damage, reaches 11.6 blocks and waits about 19.5 s.
 - **The guard**: a raised shield goes on cooldown, a guard ability under way is stopped and the foe's guard abilities are locked for 3 s. The blow then lands whole.
 - It strikes one foe, the nearest ahead.
 
@@ -1485,7 +1487,7 @@ Awakened. Press: the giant roars. The foes around lose the technique they were c
 | Slowed | Slowness III, 2 s |
 | Charge | 0.4 s |
 
-- **In the Monster Point**, a man's roar reaches 14.6 blocks and waits about 26 s.
+- **In the Monster Point**, a man's roar reaches 17.9 blocks and waits about 26 s.
 - It deals no damage and makes nobody faint.
 - Each technique it stops must then wait 2 s. It never takes a transformation off, nor a Haki.
 
@@ -1509,7 +1511,7 @@ Awakened. Press: the giant's hand closes on the foe in front of the user and hol
 | Hold | 2 s at most |
 | Charge | 0.25 s |
 
-- **In the Monster Point**, a man deals about 29.2 damage to the foe thrown and 14.6 to those it meets, reaches 5.5 blocks and waits about 20.8 s. The throw stays at 14 blocks and the hold at 2 s. The hand of a man's giant can close on **two** foes at once.
+- **In the Monster Point**, a man deals about 29.2 damage to the foe thrown and 14.6 to those it meets, reaches 6.7 blocks and waits about 20.8 s. The throw stays at 14 blocks and the hold at 2 s. The hand of a man's giant can close on **two** foes at once.
 - **Too big to lift**, more than twice the user's size: the foe is struck where it stands, for the same damage and the whole cooldown.
 - **Who is not taken**: a foe behind a raised shield, guarding or dodging, or a Logia who is not solid. The cooldown is then 3 s.
 - The foe cannot break free. The second press does nothing in the first 0.5 s.

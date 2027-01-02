@@ -99,7 +99,7 @@ Awakened, the arm goes out again after the punch and draws a second foe, if one 
 |---|---|
 | Cooldown | 12 s |
 | Charge | 0.5 s |
-| Damage | 16 (the punch) |
+| Damage | 24 (the punch) |
 | Range | 24 blocks |
 | Hold | 3 s at most |
 | Foes | 1 |
@@ -114,7 +114,7 @@ Awakened, the arm goes out again after the punch and draws a second foe, if one 
 |---|---|
 | Cooldown | 12 s |
 | Charge | 0.5 s |
-| Damage | <span class="awk-v">16 (+8)</span> (the punch) |
+| Damage | <span class="awk-v">24 (+12)</span> (the punch) |
 | Range | <span class="awk-v">36 blocks</span> |
 | Hold | 3 s at most |
 | Foes | <span class="awk-v">2</span>, one after the other |
@@ -126,7 +126,7 @@ Awakened, the arm goes out again after the punch and draws a second foe, if one 
 - **What stops it**: a wall or a barrier between the two. A foe the user let go or threw out less than 8 s ago is not taken.
 - **The held foe keeps their arms**: they can strike, and use what is not of their fruit.
 - **The grip can slip**: a blow that takes 8 health points or more from the user while they hold (the x1.5 of their body counted) gives the foe their fruit back for 1 s. The hold goes on.
-- **Giants**: if the foe is more than 3 times the user's size, the user is drawn to them instead. The punch still lands, but does not throw them.
+- **Giants**: if the foe is more than 3 times the user's size, the user is drawn to them instead. Held or frozen by somebody else, the user stays where they are, and the giant is not taken. The punch still lands, but does not throw them.
 - A foe on a mount or in a boat is taken off it.
 - Held over the user's own Black Hole, a foe is not swallowed out of their hand.
 
@@ -149,7 +149,8 @@ It also takes copies of the ground it covers into the [Abyss](#abyss), as ammuni
 | Swallows after | 1.5 s on it |
 | Time inside | 3 s at most (creature or NPC: 8 s) |
 | Damage | 2 a second inside |
-| Thrown out | 8 |
+| Thrown out | 16, plus 8 % of the foe's max health |
+| At most, in all | 75 % of the foe's max health, and 100 on a creature or an NPC |
 | Ground taken | 1 block for 8 columns covered, up to 24 |
 
 </div>
@@ -165,7 +166,8 @@ It also takes copies of the ground it covers into the [Abyss](#abyss), as ammuni
 | Swallows after | <span class="awk-v">1 s</span> on it |
 | Time inside | 3 s at most (creature or NPC: 8 s) |
 | Damage | <span class="awk-v">2 (+1)</span> a second inside |
-| Thrown out | <span class="awk-v">8 (+4)</span> |
+| Thrown out | <span class="awk-v">16 (+8)</span>, plus <span class="awk-v">12 %</span> of the foe's max health |
+| At most, in all | 75 % of the foe's max health, and 100 on a creature or an NPC |
 | Ground taken | 1 block for 8 columns covered, up to <span class="awk-v">32</span> |
 
 </div>
@@ -218,7 +220,7 @@ One sweep of the arm opens a pool of darkness on the ground in front of the user
 Everything in the [Abyss](#abyss) bursts out at once: swallowed foes, items, shots and blocks of ground. The ALT key changes where it goes: all around (Ring) or at the spot the user looks at (Torrent).
 
 - **It only gives back what was swallowed**: with nothing in the abyss, its slot is grey and the press is refused ("Your abyss is empty.").
-- **Foes** come out with the blow of what swallowed them: 8 after Black Hole (8 (+4) awakened), 10 after Yamiagari (10 (+5) awakened), 8 after the land of Mugen Ankoku, none after Black Road.
+- **Foes** come out with the blow of what swallowed them: 16 plus 8 % of their max health after Black Hole (16 (+8) plus 12 % awakened, with Black Hole's limits), 10 after Yamiagari (10 (+5) awakened), 8 after the land of Mugen Ankoku, none after Black Road.
 - **Shots** are now the user's, and strike as they would have.
 - **Items** fall whole, to be picked up.
 - **Blocks** turn toward the foes in flight, burst on the first foe or block they meet, and lay nothing on the ground.
@@ -296,7 +298,7 @@ The user gathers a ball of darkness over their head, then throws it where they l
 |---|---|
 | Cooldown | 14 s, from the throw |
 | Charge | 1.5 s |
-| Damage | 14 |
+| Damage | 24 |
 | Range | 40 blocks |
 | Burst radius | 2.2 blocks |
 | Knockback | 10 blocks |
@@ -310,7 +312,7 @@ The user gathers a ball of darkness over their head, then throws it where they l
 |---|---|
 | Cooldown | 14 s, from the throw |
 | Charge | 1.5 s |
-| Damage | <span class="awk-v">14 (+7)</span> |
+| Damage | <span class="awk-v">24 (+12)</span> |
 | Range | 40 blocks |
 | Burst radius | 2.2 blocks |
 | Knockback | 10 blocks |
@@ -318,7 +320,7 @@ The user gathers a ball of darkness over their head, then throws it where they l
 
 </div>
 
-- **The pool only slows.** On the land of the user's own [Mugen Ankoku](#mugen-ankoku) it swallows too, after 1 s on it, with Black Hole's blows: 2 (+1) a second inside, 8 (+4) thrown out.
+- **The pool only slows.** On the land of the user's own [Mugen Ankoku](#mugen-ankoku) it swallows too, after 1 s on it, 2 (+1) a second inside, 8 (+4) thrown out.
 - A ball that bursts more than 5 blocks above the ground leaves no pool.
 - It works under a ceiling: the ball is held lower.
 
@@ -445,7 +447,7 @@ Awakened, when the guard comes down, the shots in the abyss fly back at once to 
 
 ![](../abilities/mugen-ankoku.png){ .ability-icon } *Active · Zone · Awakening*
 
-Awakened. Hands to the ground for 2 s, then darkness falls over the land around the user, in three tiers, and follows them. It lasts 2 minutes, or until they press again; the rest of the kit can be used on it meanwhile.
+Awakened. Hands to the ground for 2 s, then darkness falls over the land around the user, in three tiers, and follows them. It lasts 2 minutes, or until they press again; the rest of the kit can be used on it meanwhile. It is cast **on the ground, standing still**: in the air the slot is grey and the press costs nothing, and during the 2 s the user cannot walk, only look around. A second press ends the land from anywhere, once the first half second is over.
 
 **Tier 1**, at once: the sky goes black, and a dark fog hides what is more than 16 blocks away. It does not trouble the user, nor anyone else who has this fruit. Foes on the land are [Wading](../effects.md#wading): 40 % slower, and they cannot jump.
 

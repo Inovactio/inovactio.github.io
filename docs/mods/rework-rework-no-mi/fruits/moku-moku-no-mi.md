@@ -661,7 +661,7 @@ The resistances of a body of smoke. They work by themselves and do not show in t
 
 ![](../abilities/hakuryo.png){ .ability-icon } *Active · Land · Awakening*
 
-Awakened. The land of smoke. Press: after a cast of 2 s, smoke smothers the land around the user, in three tiers, and follows them as they move. The grass and the leaves turn ash-grey, and a white fog hides what is far from everybody but the user. The rest of the kit can be used on it meanwhile.
+Awakened. The land of smoke. Press: after a cast of 2 s, smoke smothers the land around the user, in three tiers, and follows them as they move. The grass and the leaves turn ash-grey, and a white fog hides what is far from everybody but the user. The rest of the kit can be used on it meanwhile. It is cast **on the ground, standing still**: in the air the slot is grey and the press costs nothing, and during the 2 s the user cannot walk, only look around. A second press ends the land from anywhere, once the first half second is over.
 
 **Tier 1**, at once: every foe on the land is [Smoked](../effects.md#smoked) for as long as it stays there, so the user sees it through walls, and can pull it or lift it.
 

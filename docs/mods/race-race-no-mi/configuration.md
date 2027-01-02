@@ -2,7 +2,7 @@
 
 Race Race no Mi has two settings files:
 
-- **`<world>/serverconfig/racenomi-server.toml`**: the world's settings, written the first time the world starts. The server sends its values to each player who joins, so the character creator shows what the server allows.
+- **`racenomi-server.toml`**: the server's settings, or yours in single player. On Minecraft 1.21.1 it is in `config/`, and a copy in the world's `serverconfig/` replaces it for that world. On 1.20.1 it is in the world's `serverconfig/`, written the first time the world starts. The server sends its values to each player who joins, so the character creator shows what the server allows.
 - **`config/racenomi-client.toml`**: each player's own settings, in their game folder. Both are also buttons in **Options > Controls**.
 
 ## Server settings { #server }
@@ -14,6 +14,7 @@ Race Race no Mi has two settings files:
 | `npcs.npcRaceScale` | `1.0` (0 to 10) | How often the base mod's generic fighters are born of one of this mod's races: each race's chance in the [tables below](#npcs) is multiplied by it, and so is each [crew of one race](#crews)'s chance. 2 doubles them, 0 turns both off. Addons that give their NPCs a race (Sky Island, Impel Down) use their own chances. |
 | `humans.hiddenModifiedHuman` | `DRAW` | The [hidden modified human](modified-humans.md), a Human who finds out late: with 5000 Doriki and 20 hours played, they get the modified humans' body, Raid Suit and techniques, and keep their emotions. `DRAW`: the first time a player is a Human, a secret draw makes them one. `CHOICE`: the player picks it in the character creator, as a sub-race of the Human. `OFF`: nobody is one (those already awakened stay so). |
 | `humans.hiddenModifiedChance` | `0.01` (0 to 1) | The chance of the `DRAW`: 0.01 is 1 Human in 100. |
+| <span id="masters-fee"></span>`arts.mastersFee` | `5000` (0 to 1,000,000,000) | *Since 1.2.0, on Minecraft 1.21.1.* What a master asks, in belly, as his trial begins: the [Rokushiki instructor](rokushiki.md#instructor)'s and the [Fishman Karate Master](fishman-karate.md#master)'s. 0 is free. A player who teaches never asks for anything. |
 | `cyborgs.greenBloodHeart` | `true` | *Since 1.0.0.* Whether a cyborg wearing the [Green Blood Heart](cyborg-parts.md#green-blood-heart) may eat a second Devil Fruit (two powers at most, the Yami included). At `false`, the module takes no new fruit; a fruit it already holds stays, with its cola cost. |
 
 ## Client settings { #client }

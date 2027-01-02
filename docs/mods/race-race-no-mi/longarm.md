@@ -127,7 +127,7 @@ The user's long arm seizes the enemy they look at, far off, and holds it up at a
 
 - **Too heavy**: a body more than 1.5 times the user's height (bosses included) is not taken: it takes the catch's blow where it stands, and the full cooldown follows.
 - **Refused**: a body that blocks with a shield, guards or dodges is not taken, and the full cooldown follows. With nobody in sight, only the short wait.
-- **Breaking free**: one blow of the held body that lands on the user sets it free. A held player sees how many seconds are left.
+- **Breaking free**: one blow of the held body that lands on the user sets it free. A held player sees how many seconds are left. *Since 1.2.0, on Minecraft 1.21.1*, a held body that starts to dodge or turns to its element gets free without being thrown, and the full cooldown follows. With Hardening Haki active, the user keeps hold of a Logia.
 - **Water**: a body that lands in water is not slammed; it only took the catch's blow. The slam's damage grows with the thrower's size, and is not dealt inside an area that forbids the technique.
 
 ### Arm Vault { #arm-vault }

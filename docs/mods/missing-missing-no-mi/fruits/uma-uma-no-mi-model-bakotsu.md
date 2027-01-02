@@ -90,7 +90,7 @@ Found in the base mod's **golden Devil Fruit box**. Eat it and its abilities app
 
 !!! note "About the values"
     The values are those of the fruit's tooltip and ability screen in game, with the default settings, for a user of a man's size. A user whose own body is bigger reaches farther and hits harder; the size the two forms give does not change the figures of the techniques. Damage is given in health points (2 are one heart), as the ability screen shows it.
-    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): in gold, the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5, on every technique of this fruit: `awakenedDamage` in `serverconfig/akumalib-server.toml`).
+    **Awakened** shows the fruit once awakened (the base mod's "Enable Awakenings" server option, off by default): in gold, the values the awakening changes. A damage written `18 (+9)` deals 18, plus 9 for the awakened fruit (AkumaLib's awakened damage, x1.5, on every technique of this fruit: `awakenedDamage` in `config/akumalib-server.toml`).
 
 ## The whole kit at a glance
 
@@ -191,7 +191,7 @@ The hybrid stands 4 blocks tall and 1.4 wide (3 tall crouching).
 - **It needs room**: where the body does not fit, the form is refused. Beside a wall the user is moved a step aside. It goes through a passage 2 blocks wide and, crouching, 3 blocks high. Going back to a man always works.
 - In this form the user cannot get on a horse, a boat or a minecart.
 - The user can go straight from one form to the other.
-- Awakened, both forms wear the awakening smoke.
+- Awakened, both forms wear an arch of black ink behind the head.
 
 ## Bakotsu Walk Point { #bakotsu-walk-point }
 
@@ -505,4 +505,4 @@ Captains, notorious NPCs and other fruit users of the base mod can draw this fru
 - **Frozen Gallop**: against at least two targets within 12 blocks, or once it is under half its health, on a target 2 to 12 blocks away with clear, dry ground all the way.
 - It gives no plain blow while one of its techniques runs.
 - Its forms are slower than a player's: Speed +45 % as the hybrid and +85 % as the whole horse, awakened too.
-- Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`), and at least 2 s pass between the starts of two techniques (`npcAbilityGapTicks`). Both options are in the `[npcPacing]` section of `serverconfig/akumalib-server.toml`.
+- Its cooldowns are 1.5 times a player's (`npcCooldownMultiplier`), and at least 2 s pass between the starts of two techniques (`npcAbilityGapTicks`). Both options are in the `[npcPacing]` section of `config/akumalib-server.toml`.

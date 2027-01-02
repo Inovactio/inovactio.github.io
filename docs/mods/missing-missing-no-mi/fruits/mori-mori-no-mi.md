@@ -361,6 +361,8 @@ While standing on natural ground, the user transforms into a tree golem, increas
 
 The size can be changed before using it, the giant golem lasts less and has a longer cooldown.
 
+The giant golem walks through leaves and bamboo without breaking them, and vines, cobwebs and bushes do not hold it. It wades on the bottom of water that leaves its eyes above it, and climbs steps up to a third of its height without jumping, the step height below included.
+
 <div class="awk-n" markdown>
 
 **Kinniku Mori Mori**
@@ -549,7 +551,7 @@ While the flower is spinning the user can fly, until they have no more stamina.
 
 ![](../abilities/daishinrin.png){ .ability-icon } *Active · Awakening*
 
-Awakened. While it lasts, a forest of the place's own trees spreads around the user and follows them, column by column, in three tiers. Depending on the server, it stays for good or goes away at the end.
+Awakened. Cast on the ground, standing still. While it lasts, a forest of the place's own trees spreads around the user and follows them, column by column, in three tiers. Depending on the server, it stays for good or goes away at the end.
 
 **Tier 1**, at once: grass, flowers, ferns and bushes. On it the user's roots reach 1.5 times as far and Kogosei works under the leaves.
 
@@ -582,7 +584,8 @@ Awakened. While it lasts, a forest of the place's own trees spreads around the u
     - `PERMANENT` (default): the forest stays for good, biome included, and its tiers are saved with the world. A later cast goes on from the tiers it already holds; where one of its trees is gone (cut or burnt, no log left), the column falls back a tier (to 2 under a great tree, to 1 under a young one) and grows the tree again after its wait.
     - `TEMPORARY`: every block, every tree and the biome come back when it ends, a little each tick, the last grown first; all at once when the user dies, logs out or changes world, and when the server stops.
     - `OFF`: the technique cannot be used ("Daishinrin is turned off on this server.").
-- **Ends** after 180 s, when used again, or when the user dies or leaves the world. The cooldown of 300 s starts when it ends; a cast cut short gives a share of it. The other techniques can be used while it lasts.
+- **The cast**: 2 seconds with the feet on the ground. The user can look around but not walk or jump, and a blow still pushes them. In the air or on a mount the slot is grey, and a press costs nothing. A technique that moves the user waits for the end of the cast, and the cast for the end of that technique.
+- **Ends** after 180 s, when used again (from anywhere, in the air too), or when the user dies or leaves the world. The cooldown of 300 s starts when it ends; a cast cut short gives a share of it. The other techniques can be used while it lasts.
 - Size: a smaller user's forest is smaller; a giant's is not bigger than the setting. NPCs never use it. The awakened x1.5 does not apply to its roots.
 
 </div>

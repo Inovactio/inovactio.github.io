@@ -18,9 +18,9 @@ tags:
 | **Abilities** | 10: 9 active, 1 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Suzumebachi Heavy Point](#suzumebachi-heavy-point), [Suzumebachi Walk Point](#suzumebachi-walk-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
-<div class="model-viewer" data-models="../../" data-ids="forms/suzumebachi-heavy-point forms/suzumebachi-heavy-point-awakened forms/suzumebachi-walk-point forms/suzumebachi-walk-point-awakened objects/pink-hornets objects/suzumebachi-su"></div>
+<div class="model-viewer" data-models="../../" data-ids="forms/suzumebachi-heavy-point forms/suzumebachi-walk-point objects/pink-hornets objects/suzumebachi-su"></div>
 
 <!-- animations -->
 ??? example "Animations"
@@ -173,6 +173,8 @@ Transforms the user into a giant hornet, which is light, fast in the air and has
     It does not appear in the ability menu.
 
 Requires Suzumebachi Heavy Point or Suzumebachi Walk Point to be active.
+
+In flight, both forms lean into their turns, lie down with their speed, tip into a dive and rear up to land.
 
 <div class="awk-n" markdown>
 

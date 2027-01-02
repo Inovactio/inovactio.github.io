@@ -19,7 +19,7 @@ tags:
 | **Abilities** | 8: 8 active, 0 passive |
 | **Transformations** | [Hound Heavy Point](#hound-heavy-point), [Hound Walk Point](#hound-walk-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/hound-heavy-point forms/hound-walk-point objects/hound-phantom-pack"></div>
 
@@ -257,6 +257,8 @@ The user bites the enemy in front and does not let go while the key is held, lon
 ![](../abilities/hound-baying.png){ .ability-icon } *Active*
 
 The user bays like a hunting hound. The enemies in front are stunned for a moment, unable to move or attack, and glow through walls for a while.
+
+It fails in a silence, and whoever is in one does not hear it.
 
 <div class="awk-n" markdown>
 

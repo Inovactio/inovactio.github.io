@@ -96,6 +96,8 @@ The user seizes the enemy in front of them and lifts it over their head. Used ag
 
 Hits on the user set it free. It lasts less on players and bosses
 
+The enemy also gets free by dodging, or by turning to its element if it is a Logia. Busoshoku Haki: Hardening on, the user keeps hold of a Logia.
+
 <div class="awk-n" markdown>
 
 | Stat | Value |
@@ -350,6 +352,7 @@ Still held at the end, it falls where the user stands. The ground is whole again
 
 - **The hill** is 25 blocks wide and 10 deep, about 2,200 blocks. It is torn out in front of the user.
 - **The throw**: the hill can be smashed up to 32 blocks away. The user swings it for 0.3 seconds, then it flies for 0.75 seconds. The damage is for every enemy within 16 blocks of where it falls.
+- **The blow runs along the ground**: it goes under walls and into a closed house, and a jump does not avoid it. It reaches no other storey: a cellar under the fall is safe from it, and so is the floor above. Those the hill was torn out with are hurt wherever they are.
 - **While they hold it**, the user can't use their other techniques of the fruit, Leap aside. The shock of a Leap's landing spares the bodies on the hill.
 - It can't be cast with something already in the user's hands, as with [Lift](#riki-lift) or [Mountain Throw](#riki-mountain-throw).
 - **The ground**: the hill leaves a hole, and heaps of rubble where it falls. The hole closes and the heaps go away 20 seconds after the fall.

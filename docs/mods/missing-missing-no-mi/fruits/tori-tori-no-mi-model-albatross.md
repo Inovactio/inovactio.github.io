@@ -17,7 +17,7 @@ tags:
 | **Abilities** | 6: 4 active, 2 passive (1 hidden, not in the ability menu) |
 | **Transformations** | [Albatross Assault Point](#albatross-assault-point), [Albatross Fly Point](#albatross-fly-point) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/albatross-assault-point forms/albatross-fly-point"></div>
 
@@ -160,6 +160,8 @@ Transforms the user into a great albatross, which flies for a very long time, fa
     It does not appear in the ability menu.
 
 Requires Albatross Hybrid or Albatross to be active.
+
+In flight, both forms lean into their turns, lie down with their speed, tip into a dive and rear up to land.
 
 ## Albatross Rideable { #albatross-rideable }
 

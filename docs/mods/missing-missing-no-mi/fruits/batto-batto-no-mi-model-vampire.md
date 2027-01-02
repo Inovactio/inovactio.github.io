@@ -18,7 +18,7 @@ tags:
 | **Transformations** | [Vampire Assault Point](#vampire-assault-point), [Vampire Fly Point](#vampire-fly-point) |
 | **Effects applied** | ![](../effect-icons/aged.png){ .effect-mini }[Aged](../effects.md#effect-aged), ![](../effect-icons/in-his-darkness.png){ .effect-mini }[In His Darkness](../effects.md#effect-in-his-darkness), ![](../effect-icons/swarm-of-bats.png){ .effect-mini }[Swarm of Bats](../effects.md#effect-swarm-of-bats) |
 
-In 3D: drag to turn, pinch or click then scroll to zoom.
+In 3D, as it is and awakened: drag to turn, pinch or click then scroll to zoom.
 
 <div class="model-viewer" data-models="../../" data-ids="forms/vampire-assault-point forms/vampire-fly-point objects/dark-shot"></div>
 
@@ -163,6 +163,8 @@ Transforms the user into a giant bat, fast in the air
     It does not appear in the ability menu.
 
 Requires Vampire or Giant Bat to be active.
+
+In flight, both forms lean into their turns, lie down with their speed, tip into a dive and rear up to land.
 
 ## Wing Slash { #wing-slash }
 
@@ -360,6 +362,8 @@ At night or in the dark, it lasts twice as long
 The user lets out a cry that reveals all nearby enemies through walls for a few seconds
 
 At night or in the dark, the cry reaches further
+
+It fails in a silence, and whoever is in one does not hear it.
 
 | Stat | Value |
 |---|---|

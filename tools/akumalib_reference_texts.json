@@ -17,7 +17,7 @@
    "text": "A big body reaches its own feet plus an arm: the arm is the base reach x size to this power. 0.661: x2.5 at SIZE 4, the giant. 0.5: a square root. 1: the arm in proportion. The reach of the melee skills of akumalib:size_melee follows the same curve."
   },
   "enabled": {
-   "for": "6d1de2a0",
+   "for": "4885b148",
    "text": "Whether the abilities of a big body follow its size: a player taller than a man (a giant, an enlarging fruit, a big form) reaches further and hits harder. Size = height of the body / 1.8. A smaller body never goes under the normal figures. Creatures follow only when listed in the entity type tag akumalib:size_followers; abilities listed in data/akumalib/tags/abilities/size_exempt.json never follow. false: every family below is off."
   },
   "sizeCurveSoftness": {
@@ -135,6 +135,21 @@
    "The book of the character creator.",
    "utilities/character-creator.md",
    "Character creator"
+  ],
+  "server shotClashes": [
+   "Two shots of opposite elements that meet in the air.",
+   "entities/projectiles.md",
+   "Shots that clash"
+  ],
+  "client screen": [
+   "The abilities that show you the world in another light.",
+   "utilities/screen-grade.md",
+   "The world in another light"
+  ],
+  "client awakeningSmoke": [
+   "The smoke worn by an awakened Zoan.",
+   "core-concepts/awakenings.md#smoke-styles",
+   "Awakening smoke"
   ]
  },
  "commands": {
@@ -316,6 +331,18 @@
    "Forms whose own bonus of reach stays, on top of what their size gives.",
    "size/body.md#melee"
   ],
+  "abilities/moves_user": [
+   "These abilities move their user: refused to whoever is held, and during a cast made standing still.",
+   "ability-base-classes/movement.md#held"
+  ],
+  "abilities/moves_user_exempt": [
+   "These do not move their user, although the base mod asks it of them.",
+   "ability-base-classes/movement.md#held"
+  ],
+  "abilities/moves_user_when_held": [
+   "These move their user, and work all the same while somebody holds them: to get out of a hold.",
+   "ability-base-classes/movement.md#held"
+  ],
   "abilities/npc_no_gap": [
    "An NPC may use these at once after another technique.",
    "utilities/npc-fruits.md#readable-fights-against-npcs"
@@ -356,12 +383,28 @@
    "Their searches for bodies are left as written.",
    "size/written-sizes.md#searches"
   ],
+  "block/giant_does_not_climb": [
+   "What a giant does not climb: vines.",
+   "size/body.md#giant-rules"
+  ],
+  "block/giant_not_stuck_in": [
+   "What neither holds nor slows a giant: cobwebs, bushes.",
+   "size/body.md#giant-rules"
+  ],
+  "block/giant_passes_through": [
+   "What a giant walks through without breaking it: leaves, bamboo.",
+   "size/body.md#giant-rules"
+  ],
   "block/logia_land_decor": [
    "What a Logia's land stands on its ground: canes, stacks. Another land takes it away.",
    "ability-base-classes/logia-terrain.md"
   ],
   "block/logia_land_ground": [
    "The ground a Logia's land lays: other lands take it as ground.",
+   "ability-base-classes/logia-terrain.md"
+  ],
+  "block/logia_land_laid": [
+   "Ordinary blocks an awakened land lays: they count as its own only where a land laid them.",
    "ability-base-classes/logia-terrain.md"
   ],
   "block/logia_soil": [
@@ -387,6 +430,14 @@
   "block/underground/soft": [
    "Earth, sand, gravel, clay.",
    "ability-base-classes/underground.md"
+  ],
+  "damage_type/lasting_harm": [
+   "What was caught before and goes on once its bearer is set apart: a fire, a poison, a bleeding.",
+   "utilities/motion.md#set-apart"
+  ],
+  "damage_type/no_blow": [
+   "What is no blow, so a body that resists blows does not stop it: a fall, a fire, hunger.",
+   "utilities/ability-helpers.md#resistantbody"
   ],
   "entity_type/blown_away": [
    "Clouds that a wind blows away.",
@@ -444,6 +495,10 @@
    "A civilian who steals one becomes a pirate at once.",
    "core-concepts/civilian-faction.md"
   ],
+  "mob_effect/frozen": [
+   "The effects that freeze a body whole: every power knows them, and a thaw takes them off.",
+   "utilities/effects.md"
+  ],
   "mob_effect/metal": [
    "The body is of metal: lightning runs through it, rust bites it.",
    "utilities/effects.md#reactions"
@@ -467,6 +522,14 @@
   "mob_effect/unsociable": [
    "Nobody warms to the body. For the mods with traders or a reputation, which ask `AkumaStates.unsociable`. Empty at first.",
    "utilities/effects.md"
+  ],
+  "worldgen/biome/aurora": [
+   "The biomes with an aurora every night.",
+   "ability-base-classes/logia-terrain.md"
+  ],
+  "worldgen/biome/leaves_no_weather": [
+   "The biomes whose cold freezes no water and lays no snow.",
+   "ability-base-classes/logia-terrain.md"
   ],
   "worldgen/structure/logia_land_open": [
    "Structures whose ground a Logia's land takes. The buildings stay.",

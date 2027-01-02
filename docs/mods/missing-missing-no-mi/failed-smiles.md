@@ -15,7 +15,7 @@ A few Zoans [have no failed form](index.md#which-zoans-have-no-failed-smile-form
 
 - ![](abilities/back-gaze.png){ .ability-mini } **Back Gaze**: The face on the back of the user's head opens its eyes wide and every enemy behind them glows for a while.
   Cooldown **20 s**
-- ![](abilities/twin-cry.png){ .ability-mini } **Twin Cry**: Both of the user's mouths scream at once, weakening and slowing everyone around them.
+- ![](abilities/twin-cry.png){ .ability-mini } **Twin Cry**: Both of the user's mouths scream at once, weakening and slowing everyone around them. It fails in a silence, and whoever is in one does not hear it.
   Cooldown **15 s** · Range **5 blocks (area)**
 
 ### Hito Hito no Mi, Model: Daibutsu { #smile-hito-hito-no-mi-model-daibutsu }
@@ -151,7 +151,7 @@ Copies the [Hebi Hebi no Mi, Model: Yamata no Orochi](fruits/hebi-hebi-no-mi-mod
 
 - ![](abilities/biting-hair.png){ .ability-mini } **Biting Hair**: The eight snakes on the user's head bite everything around them.
   Cooldown **8 s** · Damage **17.5** · Range **2.5 blocks (area)**
-- ![](abilities/hair-hiss.png){ .ability-mini } **Hiss**: The eight snakes hiss at once and leave every nearby enemy slowed and dizzy for a while.
+- ![](abilities/hair-hiss.png){ .ability-mini } **Hiss**: The eight snakes hiss at once and leave every nearby enemy slowed and dizzy for a while. It fails in a silence, and whoever is in one does not hear it.
   Cooldown **15 s** · Range **6 blocks (area)**
 
 ### Hito Hito no Mi, Model: Onyudo { #smile-hito-hito-no-mi-model-onyudo }
@@ -232,7 +232,7 @@ Copies the [Inu Inu no Mi, Model: Wolf](fruits/inu-inu-no-mi-model-wolf.md).
 
 - ![](abilities/belly-bite.png){ .ability-mini } **Belly Bite**: The wolf of the user's belly bites what is right in front of them, slowing it.
   Cooldown **8 s** · Damage **20** · Range **3 blocks (line)**
-- ![](abilities/belly-howl.png){ .ability-mini } **Belly Howl**: The wolf of the user's belly howls, weakening every nearby enemy.
+- ![](abilities/belly-howl.png){ .ability-mini } **Belly Howl**: The wolf of the user's belly howls, weakening every nearby enemy. It fails in a silence, and whoever is in one does not hear it.
   Cooldown **20 s** · Range **8 blocks (area)**
 
 ### Kumo Kumo no Mi, Model: Rosamygale Grauvogeli { #smile-kumo-kumo-no-mi-model-rosamygale-grauvogeli }
@@ -259,7 +259,7 @@ Copies the [Mushi Mushi no Mi, Model: Suzumebachi](fruits/mushi-mushi-no-mi-mode
 
 - ![](abilities/four-slaps.png){ .ability-mini } **Four Slaps**: The user's four arms slap everything around them.
   Cooldown **8 s** · Damage **17.5** · Range **2.5 blocks (area)**
-- ![](abilities/wing-buzz.png){ .ability-mini } **Buzz**: The user's small wings buzz loudly and leave every nearby enemy dizzy for a while.
+- ![](abilities/wing-buzz.png){ .ability-mini } **Buzz**: The user's small wings buzz loudly and leave every nearby enemy dizzy for a while. It fails in a silence, and whoever is in one does not hear it.
   Cooldown **15 s** · Range **5 blocks (area)**
 
 ### Neko Neko no Mi, Model: Cheetah { #smile-neko-neko-no-mi-model-cheetah }
@@ -400,7 +400,7 @@ It can fail in 3 ways, each with its own two techniques.
 
 - ![](abilities/seiryu-warm-breath.png){ .ability-mini } **Warm Breath**: The user breathes a hot wind ahead that sets what it reaches on fire.
   Cooldown **12 s** · Range **4 blocks (line)**
-- ![](abilities/seiryu-smile-roar.png){ .ability-mini } **Roar**: The user roars like a dragon and leaves every nearby enemy dizzy for a while.
+- ![](abilities/seiryu-smile-roar.png){ .ability-mini } **Roar**: The user roars like a dragon and leaves every nearby enemy dizzy for a while. It fails in a silence, and whoever is in one does not hear it.
   Cooldown **15 s** · Range **6 blocks (area)**
 
 **Body 3**

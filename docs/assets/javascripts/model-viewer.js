@@ -18,6 +18,7 @@
  * multiplies its texture, as the game's vertex colour does (an Oni's horns, from the root's colour to the tip's).
  * A layer's `render` is "translucent" (its see-through texels are blended, the faces sorted from far to near) or "glow"
  * (its light is added to what is behind it); without it, a texel is drawn or it is not. "bright" is lit by itself.
+ * It comes from the layer itself, or from data-layers.
  *
  * A model may have `choices`: rows of options, [{label, options: [{label, swatch?}]}], and each pose a `pick`, one
  * option index per row; the viewer then shows one row of buttons per choice in place of the poses' (a horn's shape,
@@ -26,8 +27,17 @@
  * A row whose options have a `gradient` [root, tip] (hex colours) picks no pose: it colours the layers that have an
  * `along` (0 at the root, 1 at the tip) as the game does, root + (tip - root) * along; its pick in a pose is null.
  *
+ * A layer drawn towards the eye in the game (a phoenix's flames) has `views` in place of `faces`: its faces seen from
+ * as many ways round, evenly, from behind the eye's own turn 0; the nearest one is shown.
+ * A pose may be `like` another (its number): it wears that one's faces, then its own layers if it has any. Its `smoke`
+ * {shape, sheet, m} is the awakening smoke AkumaLib draws, made by model-smoke.js, loaded with the first one shown: the
+ * shape's name in assets/models/smoke/shapes.json, the picture beside it, and the pose it is drawn in (4 x 3 by
+ * columns, in blocks, y up, the feet at 0). On a page with the Normal / Awakened switch (awakened.js), the viewer shows
+ * the pose called "Awakened" with it, and back.
+ *
  * A face is [ox, oy, oz, ux, uy, uz, vx, vy, vz, tu, tv, tw, th, nx, ny, nz] in Minecraft model space (y down, head
- * towards -z): corners O, O+U, O+U+V, O+V, texture rectangle (tu, tv, tw, th) in texels. The shading is the
+ * towards -z): corners O, O+U, O+U+V, O+V, texture rectangle (tu, tv, tw, th) in texels. A face that is
+ * no parallelogram (a flame) is its four corners instead, [x, y, z, tu, tv] each, lit from above. The shading is the
  * game's own for entities.
  *
  * A list of many models (a page of clothes): data-list="1" hides the row of model buttons and loads each model only
@@ -36,6 +46,19 @@
  * data-model="<id>" aria-label="<name>"><img ...></button>, the one clicked marked `selected`.
  */
 (function () {
+  const here = document.currentScript ? document.currentScript.src.replace(/[^/]*$/, '') : '', SMOKE = here + '../models/smoke/';
+  let smokes = null;
+  // the smoke's own code and shapes, once for the page
+  function smoke() {
+    return smokes || (smokes = Promise.all([new Promise(function (done, lost) {
+      const s = document.createElement('script');
+      s.src = here + 'model-smoke.js';
+      s.onload = done; s.onerror = lost;
+      document.head.append(s);
+    }), fetch(SMOKE + 'shapes.json').then(r => r.json())]).then(r => r[1]));
+  }
+  const awakenedPage = () => document.documentElement.classList.contains('awk-on');
+
   const VERTEX = `
     attribute vec3 position; attribute vec2 uv; attribute vec3 normal; attribute vec4 part;
     uniform mat4 view; uniform mat4 turn; uniform vec2 scale; uniform float depth; uniform float bright;
@@ -94,10 +117,21 @@
   function buildMesh(faces, tex, scale) {
     const pos = [], uv = [], nor = [], part = [], idx = [], k = scale || 1;
     faces.forEach(function (f) {
+      const base = pos.length / 3;
+      if (f.length === 20) {
+        const us = [3, 8, 13, 18].map(i => f[i] / tex[0]), vs = [4, 9, 14, 19].map(i => f[i] / tex[1]);
+        for (let c = 0; c < 4; c++) {
+          pos.push(f[c * 5] * k, GROUND + (f[c * 5 + 1] - GROUND) * k, f[c * 5 + 2] * k);
+          uv.push(us[c], vs[c]);
+          nor.push(0, -1, 0);
+          part.push(Math.min(...us), Math.min(...vs), Math.max(...us), Math.max(...vs));
+        }
+        idx.push(base, base + 1, base + 2, base, base + 2, base + 3);
+        return;
+      }
       // scaled about the feet, as the game does
       const O = [f[0] * k, GROUND + (f[1] - GROUND) * k, f[2] * k], U = f.slice(3, 6).map(v => v * k), V = f.slice(6, 9).map(v => v * k);
       const [tu, tv, tw, th] = f.slice(9, 13), N = f.slice(13, 16);
-      const base = pos.length / 3;
       const within = (a, d, size) => { const e = Math.min(0.01, Math.abs(d) / 2); return [(Math.min(a, a + d) + e) / size, (Math.max(a, a + d) - e) / size]; };
       const [u0, u1] = within(tu, tw, tex[0]), [v0, v1] = within(tv, th, tex[1]);
       [[0, 0], [1, 0], [1, 1], [0, 1]].forEach(function ([a, b]) {
@@ -161,8 +195,19 @@
     const picture = i => items[i] && items[i].querySelector('img'), nameOf = i => items[i] ? items[i].textContent.trim() : '';
     const canvas = document.createElement('canvas');
     const gl = canvas.getContext('webgl', { alpha: true, antialias: true, premultipliedAlpha: true });
-    // no 3D here: the pictures stay
-    if (!gl) return;
+    // no 3D here: the pictures stay, and follow the page's switch where a form has its awakened one (thumbs/<id>-awakened.webp)
+    if (!gl) {
+      items.forEach(function (_, i) {
+        const img = picture(i);
+        if (img) { img.dataset.normal = img.src; img.addEventListener('error', function () { if (img.src !== img.dataset.normal) img.src = img.dataset.normal; }); }
+      });
+      root.showAwakened = on => items.forEach(function (_, i) {
+        const img = picture(i);
+        if (img) img.src = on ? img.dataset.normal.replace(/\.webp$/, '-awakened.webp') : img.dataset.normal;
+      });
+      if (awakenedPage()) root.showAwakened(true);
+      return;
+    }
     canvas.tabIndex = 0;
     canvas.setAttribute('role', 'img');
     const bar = document.createElement('div'), variants = document.createElement('div'), poses = document.createElement('div');
@@ -187,9 +232,12 @@
     const attr = n => gl.getAttribLocation(prog, n);
     const textures = {}, waited = new Set();   // loaded once each; those on their way
     let player = null, beside = false, seen = false, last = 0;
+    const HOLD = 4;   // seconds
+    let rest = HOLD;
     const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const zoomBy = k => { zoom = Math.min(3, Math.max(0.4, zoom * k)); };
-    const front = function () { yaw = -2.5; pitch = 0.3; zoom = 1; spinning = !calm; };
+    // three quarters from the front, held a moment before it turns
+    const front = function () { yaw = -2.5; pitch = 0.3; zoom = 1; spinning = !calm && !beside; rest = HOLD; if (beside) { yaw = -2.9; pitch = 0.2; } };
     const playerButton = tool('player', 'Next to a player', function () {
       beside = !beside;
       playerButton.setAttribute('aria-pressed', String(beside));
@@ -214,7 +262,7 @@
       seen = now;
     }).observe(canvas);
 
-    let wanted = 0, models = ids.map(() => null), data = null, meshes = [], frame = null, animal = 0, variant = 0, pose = 0, picks = [];
+    let shapes = null, wanted = 0, models = ids.map(() => null), data = null, meshes = [], frame = null, animal = 0, variant = 0, pose = 0, picks = [];
     let yaw = -2.5, pitch = 0.3, zoom = 1, spinning = !calm;
 
     // a model's button: its still picture over its name
@@ -255,12 +303,12 @@
     const ready = function () { if (frame && !waited.size) stage.classList.add('ready'); };
 
     // One texture per image, loaded once; transparent until it arrives.
-    function glTexture(url) {
+    function glTexture(url, smooth, soft) {
       if (textures[url]) return textures[url];
       const t = textures[url] = gl.createTexture();
       const params = function () {
-        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
-        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, soft ? gl.LINEAR : gl.NEAREST);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, smooth ? gl.LINEAR : gl.NEAREST);
         gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
         gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
       };
@@ -283,8 +331,8 @@
 
     // A pose is drawn in layers, each with its own texture (a partial form: the player, then the form over it).
     // Older files have one layer: the pose's faces, with the chosen variant's texture.
-    function layers() {
-      const p = data.poses[pose];
+    function layers(p) {
+      if (p.like !== undefined) return layers(data.poses[p.like]).concat(p.layers ? layers({ layers: p.layers }) : []);
       if (!p.layers) return [{ texture: data.variants[variant].texture, size: data.texture, faces: p.faces }];
       // a layer whose texture is "$variant" wears the chosen variant's (a boat: the hull chosen, then its sail)
       const g = gradient();
@@ -306,15 +354,16 @@
     function upload() {
       meshes.forEach(m => Object.values(m.buf).forEach(b => gl.deleteBuffer(b)));
       const scale = scales[ids[animal]];
-      const built = layers().map(function (l) {
+      const built = layers(data.poses[pose]).flatMap(l => l.views ? l.views.map((f, i) => Object.assign({}, l, { faces: f, view: i, of: l.views.length })) : [l]).map(function (l) {
         // how the game draws this texture: "translucent", "translucent 0.7 bright", "glow"
-        const how = (drawn[ids[animal].replace(/[^/]*$/, '') + l.texture] || '').split(' '), alpha = how.find(h => h > 0);
-        return { mesh: buildMesh(l.faces, l.size, scale), url: data.folder + l.texture, tint: l.tint || [1, 1, 1],
+        const how = (l.render || drawn[ids[animal].replace(/[^/]*$/, '') + l.texture] || '').split(' '), alpha = how.find(h => h > 0);
+        return { view: l.view, of: l.of, mesh: buildMesh(l.faces, l.size, scale), url: data.folder + l.texture, tint: l.tint || [1, 1, 1],
           render: how[0], alpha: alpha ? Number(alpha) : 1, bright: how.includes('bright') || how[0] === 'glow' ? 1 : 0 };
       });
       const own = [0, 1].map(k => built.map(b => b.mesh[k ? 'hi' : 'lo']).reduce((a, b) => a.map((v, c) => Math[k ? 'max' : 'min'](v, b[c]))));
-      const grounded = Math.abs(own[1][1] - GROUND) < 6, tall = ((grounded ? GROUND : own[1][1]) - own[0][1]) / PX;
-      const long = Math.max(own[1][0] - own[0][0], own[1][2] - own[0][2]) / PX, most = Math.max(tall, long);
+      // a pose says its height and length, in blocks, when its drawing is not its body's: a mane of black flames, wings held open
+      const grounded = Math.abs(own[1][1] - GROUND) < 6, told = data.poses[pose].size, tall = told ? told[0] : ((grounded ? GROUND : own[1][1]) - own[0][1]) / PX;
+      const long = told ? told[1] : Math.max(own[1][0] - own[0][0], own[1][2] - own[0][2]) / PX, most = Math.max(tall, long);
       const blocks = v => (v < 10 ? Number(v.toFixed(1)) : Math.round(v)) + (v.toFixed(1) === '1.0' ? ' block ' : ' blocks ');
       playerButton.hidden = !scale || !root.dataset.player;
       const compared = beside && player && !playerButton.hidden;
@@ -324,6 +373,9 @@
         const mesh = buildMesh(player.faces.map(f => [f[0] + at, ...f.slice(1)]), player.size);
         built.push({ mesh: mesh, url: player.url, tint: [1, 1, 1], alpha: 1, bright: 0 });
       }
+      const worn = data.poses[pose].smoke;
+      if (worn && !shapes) smoke().then(function (s) { shapes = s; if (data) upload(); }, function () {});
+      else if (worn) built.push(smokeMesh(worn));
       const lo = [0, 1, 2].map(k => Math.min(...built.map(b => b.mesh.lo[k])));
       const hi = [0, 1, 2].map(k => Math.max(...built.map(b => b.mesh.hi[k])));
       if (compared) {
@@ -333,18 +385,44 @@
       }
       frame = { centre: lo.map((l, k) => (l + hi[k]) / 2), half: (hi[1] - lo[1]) / 2, round: Math.hypot(hi[0] - lo[0], hi[2] - lo[2]) / 2,
         radius: Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 2 };
-      meshes = built.map(function ({ mesh, url, tint, render, alpha, bright }) {
+      meshes = built.map(function ({ mesh, url, tint, render, alpha, bright, smoke, view, of }) {
         const buf = { pos: gl.createBuffer(), uv: gl.createBuffer(), nor: gl.createBuffer(), part: gl.createBuffer(), idx: gl.createBuffer() };
         ['pos', 'uv', 'nor', 'part'].forEach(function (k) {
           gl.bindBuffer(gl.ARRAY_BUFFER, buf[k]);
-          gl.bufferData(gl.ARRAY_BUFFER, mesh[k], gl.STATIC_DRAW);
+          gl.bufferData(gl.ARRAY_BUFFER, mesh[k], smoke ? gl.DYNAMIC_DRAW : gl.STATIC_DRAW);
         });
         gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, buf.idx);
         gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, mesh.idx, gl.STATIC_DRAW);
-        return { buf: buf, mesh: mesh, count: mesh.idx.length, texture: url ? glTexture(url) : white(), tint: tint, render: render, alpha: alpha, bright: bright };
+        return { buf: buf, mesh: mesh, count: mesh.idx.length, texture: url ? glTexture(url, smoke && smoke.smooth, smoke) : white(), tint: tint, render: render, alpha: alpha, bright: bright, smoke: smoke, view: view, of: of };
       });
       ready();
     }
+
+    // the smoke as a mesh that is filled again for each picture; its box is where it may reach
+    function smokeMesh(worn) {
+      const look = shapes[worn.shape], made = window.modelSmoke(look, worn.m), n = made.quads * 4, box = made.box();
+      const idx = new Uint16Array(made.quads * 6);
+      for (let f = 0; f < made.quads; f++) idx.set([0, 1, 2, 0, 2, 3].map(v => f * 4 + v), f * 6);
+      return { url: SMOKE + worn.sheet + '.webp', tint: [1, 1, 1], alpha: 1, bright: 1, smoke: { made: made, smooth: look.smooth },
+        mesh: { pos: new Float32Array(n * 3), uv: new Float32Array(n * 2), nor: new Float32Array(n * 3).fill(-1), part: new Float32Array(n * 4).map((_, i) => i % 4 > 1 ? 1 : 0), idx: idx,
+          lo: [-box.hi[0] * PX, GROUND - box.hi[1] * PX, box.lo[2] * PX], hi: [-box.lo[0] * PX, GROUND - box.lo[1] * PX, box.hi[2] * PX] } };
+    }
+
+    // turned to the eye, and moved on: the mod counts 20 ticks a second
+    function drift(m, view, now) {
+      const made = m.smoke.made, n = made.draw(calm ? 60 : now / 50, [-view[2], -view[6], view[10]], 5), p = m.mesh.pos;
+      for (let i = 0; i < n * 3; i += 3) {
+        p[i] = -PX * made.pos[i]; p[i + 1] = GROUND - PX * made.pos[i + 1]; p[i + 2] = PX * made.pos[i + 2];
+      }
+      m.mesh.uv.set(made.uv);
+      m.count = n / 4 * 6;
+      ['pos', 'uv'].forEach(function (k) {
+        gl.bindBuffer(gl.ARRAY_BUFFER, m.buf[k]);
+        gl.bufferSubData(gl.ARRAY_BUFFER, 0, m.mesh[k]);
+      });
+    }
+
+    const awakened = () => data.poses.findIndex(p => p.label === 'Awakened');
 
     // the pose whose pick is `want`, or -1
     function poseOf(want) {
@@ -389,7 +467,7 @@
       variants.replaceChildren(...(data.variants.length > 1 ? data.variants.map((v, i) =>
         button(v.label, function () { variant = i; highlight(variants, i); upload(); })) : []));
       poses.replaceChildren(...(data.poses.length > 1 && !data.choices ? data.poses.map((p, i) =>
-        button(p.label, function () { pose = i; highlight(poses, i); upload(); })) : []));
+        button(p.label, function () { pose = i; highlight(poses, i); front(); upload(); })) : []));
       highlight(variants, variant);
       highlight(poses, pose);
       choiceRows();
@@ -403,14 +481,15 @@
         load(i).then(function () { if (wanted === i) show(i); });
         return;
       }
-      animal = wanted = i; variant = 0; pose = 0;
+      animal = wanted = i; variant = 0;
+      data = models[i];
+      pose = awakenedPage() ? Math.max(0, awakened()) : 0;
       picks = models[i].poses[0].pick ? models[i].poses[0].pick.map(o => o === null ? 0 : o) : [];
       highlight(bar, i);
-      data = models[i];
       // a list has no model buttons: its name says which piece is shown
       if (root.dataset.list) bar.textContent = data.name;
       canvas.setAttribute('aria-label', data.name + ', 3D model. Arrow keys turn it, plus and minus zoom.');
-      rows(); upload();
+      rows(); front(); upload();
     }
 
     function draw(now) {
@@ -425,7 +504,10 @@
       gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
       if (frame) {
         // the same pace on every screen
-        if (spinning && last) yaw += 0.36 * Math.min(0.1, (now - last) / 1000);
+        if (spinning && last && !waited.size) {
+          const gone = Math.min(0.1, (now - last) / 1000);
+          if (rest > 0) rest -= gone; else yaw += 0.36 * gone;
+        }
         last = now;
         // at the start view the whole model stays in the picture, all the way round
         const reach = Math.max((frame.half * Math.cos(0.3) + frame.round * Math.sin(0.3)) * Math.min(1, w / h), frame.round * Math.min(1, h / w));
@@ -435,7 +517,9 @@
         gl.uniform2f(u('scale'), s * Math.min(1, h / w), s * Math.min(1, w / h));
         gl.uniform1f(u('depth'), 1 / (frame.radius * 1.1));
         const pass = m => m.render === 'translucent' ? 1 : m.render === 'glow' ? 2 : m.render === 'grid' ? 0.5 : 0;
-        meshes.slice().sort((a, b) => pass(a) - pass(b)).forEach(function (m) {
+        meshes.forEach(function (m) { if (m.smoke) drift(m, view, now); });
+        const round = m => ((Math.round(yaw / (2 * Math.PI) * m.of) % m.of) + m.of) % m.of;
+        meshes.filter(m => m.of === undefined || m.view === round(m)).sort((a, b) => pass(a) - pass(b)).forEach(function (m) {
           [['pos', 3, 'position'], ['uv', 2, 'uv'], ['nor', 3, 'normal'], ['part', 4, 'part']].forEach(function ([k, n, name]) {
             gl.bindBuffer(gl.ARRAY_BUFFER, m.buf[k]);
             gl.enableVertexAttribArray(attr(name));
@@ -517,10 +601,23 @@
       if (i >= 0) show(i);
       return i >= 0;
     };
+    // the page's switch: only a model that has an awakened pose follows it
+    root.showAwakened = function (on) {
+      const k = data ? awakened() : -1;
+      if (k < 0 || (pose === k) === on) return;
+      pose = on ? k : 0;
+      highlight(poses, pose);
+      front();
+      upload();
+    };
     if (root.dataset.list) bar.setAttribute('aria-live', 'polite');
     else if (ids.length > 1) bar.append(...ids.map((id, i) => thumb(i)));
     show(0);
   }
+
+  document.addEventListener('inovactio-awakened', function (e) {
+    document.querySelectorAll('.model-viewer').forEach(v => v.showAwakened && v.showAwakened(e.detail));
+  });
 
   // a link with data-model="<id>": that model in the viewer of the page that has it
   document.addEventListener('click', function (e) {

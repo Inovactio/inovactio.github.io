@@ -26,7 +26,7 @@ Its name is the text `art.mymod.karate`.
 | `teachable(techniques)` | what it opens in the tree. Their price and their Doriki stay |
 | `reserved(techniques)` | for those born to it only |
 | `accepts(test)` | whom a master agrees to teach |
-| `minDoriki(amount)`, `belly(amount)` | what the trial asks |
+| `minDoriki(amount)`, `belly(amount)` | what the trial asks. `belly(() -> …)` reads a setting of the server, *since 7.5.0, on 1.21.1* |
 | `counted(techniques)` | their uses are counted |
 | `mastery(technique, times, others)` | opens once each of the others was used that many times |
 

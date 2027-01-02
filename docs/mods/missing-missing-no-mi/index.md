@@ -17,10 +17,10 @@ tags:
 
 | | |
 |---|---|
-| Version documented | **10.0.0** (Minecraft 1.21.1); 9.1.2 on Minecraft 1.20.1 |
+| Version documented | **10.1.0** (Minecraft 1.21.1); 9.1.2 on Minecraft 1.20.1 |
 | Mod id | `inomissing` |
-| Minecraft | 1.21.1 (NeoForge, `inomissing-1.21.1-10.0.0.jar`, a release) and 1.20.1 (Forge, `inomissing-9.1.2.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#missing) |
-| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [10.0.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10631290) · [9.1.2 for 1.20.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10700866) · [changelog](changelog.md) |
+| Minecraft | 1.21.1 (NeoForge, `inomissing-1.21.1-10.1.0.jar`, a release) and 1.20.1 (Forge, `inomissing-9.1.2.jar`): see [Moving to 1.21.1](../../moving-to-1.21.1.md#missing) |
+| Download | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi) · [10.1.0 for 1.21.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10823579) · [9.1.2 for 1.20.1](https://www.curseforge.com/minecraft/mc-mods/missing-missing-no-mi/files/10700866) · [changelog](changelog.md) |
 
 ## What it adds
 
@@ -35,6 +35,9 @@ The fruits behave like the base mod's own:
 Nothing here replaces or rebalances the base mod, and a fruit Mine Mine no Mi has itself is never added twice.
 
 **What fights for you fights in your name.** A mob killed by a puppet, a servant, a mount or anything they shoot drops its experience and its loot as if you had killed it. Doriki, Belly, bounty and quests count only your own blows.
+
+!!! note "The fruit pages describe 10.1.0, for Minecraft 1.21.1"
+    1.20.1 stays at 9.1.2: it does not have the fruits of the Five Elders, the awakenings that came with 10.0.0 and 10.1.0, nor the changes of these two versions. What each one changed: the [changelog](changelog.md).
 
 ## Awakenings { #awakenings }
 
@@ -97,15 +100,15 @@ A form that replaces or redraws a part of the body keeps a man's body, as before
 
 ## Requirements
 
-| Mod | On 1.21.1 (10.0.0) | On 1.20.1 (9.1.2) |
+| Mod | On 1.21.1 (10.1.0) | On 1.20.1 (9.1.2) |
 |---|---|---|
 | Minecraft | 1.21.1 | 1.20.1 |
 | Loader | NeoForge 21.1.208 or later, Java 21 | Forge 47.4.2 or later (an older Forge crashes when a chest is opened) |
-| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | `1.21.1-0.11.1` or later (10.0.0 does not start with `1.21.1-0.11.0`) | 0.11.6 |
-| [AkumaLib](../../akumalib/index.md) | **7.4.0 for 1.21.1** or later | **7.1.0 or later** (7.1.1 is recommended) |
+| [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-mod) | `1.21.1-0.11.1` or later (10.1.0 does not start with `1.21.1-0.11.0`) | 0.11.6 |
+| [AkumaLib](../../akumalib/index.md) | **7.5.0 for 1.21.1** or later | **7.1.0 or later** (7.1.1 is recommended) |
 | Curios | optional | optional (5.2.0 or later) |
 
-The same AkumaLib on the server and on every client. When you move to 10.0.0, update Mine Mine no Mi to `1.21.1-0.11.1` and AkumaLib to 7.4.0 for 1.21.1 on the server and on every client at the same time. A server needs `allow-flight=true`, on both lines. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#missing).
+The same AkumaLib on the server and on every client. When you move to 10.1.0, update Mine Mine no Mi to `1.21.1-0.11.1` and AkumaLib to 7.5.0 for 1.21.1 on the server and on every client at the same time. A server needs `allow-flight=true`, on both lines. On 1.21.1, a 1.20.1 world is not converted: start a new world. What plays differently there: [Moving to 1.21.1](../../moving-to-1.21.1.md#missing).
 
 ## Getting started
 

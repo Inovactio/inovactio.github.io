@@ -30,6 +30,8 @@ The user pulls a dango from their cheek. It costs hunger, more when several are 
 
 An animal or an NPC who ate a SMILE, given a dango, serves the user, it follows them, fights for them and obeys Command. A real Zoan user does not eat it.
 
+A servant goes for whoever strikes the user, and for whoever the user strikes, by hand or with a technique, within 24 blocks.
+
 A second dango makes a servant stronger and tougher, and heals it.
 
 Sneaking and clicking a servant twice with an empty hand sends it away.

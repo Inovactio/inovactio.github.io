@@ -35,10 +35,15 @@ A press starts it. Then each block clicked calls `onBlockUsed`, until the limit 
 
 <!-- code: PetrifyAbility#main title="PetrifyAbility.java" -->
 
-!!! danger "The clicks are yours to send"
-    AkumaLib does not listen to them: without this listener in your mod, nothing happens.
+A click is a right click with the main hand. *Since 7.5.0, on 1.21.1*, AkumaLib listens to them for you.
 
-<!-- code: PetrifyEvents#clicks title="in a class of events" -->
+!!! danger "Coming from 7.4.0? Take your listener out"
+    With your own listener and AkumaLib's, each click counts twice.
+
+??? note "On 1.20.1, and up to 7.4.0, the clicks are yours to send"
+    Without this listener in your mod, nothing happens:
+
+    <!-- code: PetrifyEvents#clicks title="in a class of events" -->
 
 | Method | What for |
 |---|---|
@@ -46,6 +51,7 @@ A press starts it. Then each block clicked calls `onBlockUsed`, until the limit 
 | `getPunchHoldTime()` | how long it lasts, in ticks. `-1`: until a second press |
 | `canActivate()` | when `false`, the click does nothing |
 | `isActive()` | is it on? |
+| `GetAllowBlockActivation()` | when `false`, a click that counts, made with an empty hand, opens no chest |
 
 ## Throw a transmutation: `TransmutationAbility` { #transmutationability }
 

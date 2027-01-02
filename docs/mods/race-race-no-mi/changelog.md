@@ -1,6 +1,51 @@
 # Changelog
 
-Every Race Race no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 1.0.0 for 1.21.1, a beta, kept the version number of the 1.20.1 version it was ported from; 1.1.0, the first stable version on 1.21.1, and 1.1.1 are published for 1.21.1 only. Both lines are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/all).
+Every Race Race no Mi release, newest first: for Minecraft 1.20.1 (Forge) and, since 2026-12-10, for Minecraft 1.21.1 (NeoForge; the entries say "for Minecraft 1.21.1"). 1.0.0 for 1.21.1, a beta, kept the version number of the 1.20.1 version it was ported from; 1.1.0, the first stable version on 1.21.1, 1.1.1 and 1.2.0 are published for 1.21.1 only. Both lines are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/all).
+
+## 1.2.0 for Minecraft 1.21.1 { #v1-2-0-1-21-1 }
+
+<small>Released for Minecraft 1.21.1 (NeoForge), 2027-01-02 · [Download](https://www.curseforge.com/minecraft/mc-mods/race-race-no-mi/files/10823580)</small>
+
+<div class="changelog-body" markdown="0">
+<p><strong>The Lunarians' black wings fly as in the anime, and Living Wall really protects your friends</strong>: it stops arrows and shots
+too. Demon Leap and Eleclaw land on their target whatever key you hold, and eleven abilities show their true damage.</p>
+<p>Requires Minecraft <strong>1.21.1</strong>, NeoForge <strong>21.1.208</strong> or newer, Java <strong>21</strong>, <strong>Mine Mine no Mi 1.21.1-0.11.1</strong> or newer and
+<strong>AkumaLib 7.5.0 for 1.21.1</strong> or newer.
+<a href="https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi-sky-island">Mine Mine no Mi: Sky Island</a> 1.1.1 for 1.21.1 is
+optional. Install it on the client and on the server.</p>
+<p>⚠️ <strong>Update Race and AkumaLib together, on the server and on every client</strong>: this version does not start with an older
+AkumaLib.</p>
+<hr />
+<h2>New</h2>
+<ul>
+<li><strong>Lunarians: Black Wings flies as in the anime.</strong> The user stands up in place, lies along a fast flight, goes head down in a
+    dive, leans into the turns and rears up before the ground. The wings strike with Wing Gust, and abilities show their
+    gestures in the air. NPCs fly the same way. Speed, height and cooldown do not change.</li>
+<li><strong>Buccaneers: Living Wall stops arrows and shots</strong> that come from the front, not only blows. An NPC who raises it covers the
+    NPCs of its side behind it.</li>
+<li><strong>Servers: the masters' fee is a setting.</strong> <code>mastersFee</code>, in the <code>[arts]</code> part of <code>config/racenomi-server.toml</code>: what the
+    Rokushiki instructor and the Fish-Man Karate master ask for their trial, 5000 belly by default, 0 for free.</li>
+</ul>
+<h2>Changed</h2>
+<ul>
+<li><strong>Kuja: the snake bites whoever your abilities wound</strong>, between your orders, as it did for a blow by hand.</li>
+<li><strong>Every race hold lets go</strong> of a body that dodges or turns to its element, as Mine Mine no Mi's grabs do: Giant's Grip, Crushing
+    Hold, Bear Hug, Neck Coil, Arm Sling, Serpent Bind, Franky Kentauros and Winch Danton. Hardening Haki keeps hold of a Logia's body.</li>
+<li><strong>Bear Hug and Neck Coil cool down faster when you let go early</strong>: for the time held, a quarter of the cooldown at least.
+    Crushing Hold already did.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Demon Leap and Eleclaw thrown at an enemy come down on it</strong> whatever movement key you hold. Holding forward threw Demon Leap 8 blocks
+    too far, for no damage.</li>
+<li><strong>Eleclaw, Comet Rabbit and Demon Leap on a slow connection</strong>: a leap made while running no longer ends where it began.</li>
+<li><strong>Eleven abilities show their real damage in their tooltip.</strong> Giant's Grip, Impact, Dial Blend, Divine Stride, Breath Gale,
+    Undertow and Sparking Blast showed 2.5 times too little. Crushing Hold, Neck Coil, Arm Sling (the slam) and Answering Fist
+    (its most) showed 2.5 times too much. Only the text changes, the damage is the same.</li>
+<li><strong>Percentages are written properly</strong> on the race pages and in the character creator: "+25 %", where it said "+%25" or only
+    "+25".</li>
+</ul>
+</div>
 
 ## 1.1.1 for Minecraft 1.21.1 { #v1-1-1-1-21-1 }
 

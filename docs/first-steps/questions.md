@@ -26,7 +26,7 @@ Check these first, in this order:
 
 1. **AkumaLib is missing or too old.** The loader's own screen then names it. Every mod here needs it: [what to download](install.md#what-to-download).
 2. **A file is for the other Minecraft version.** Files for 1.20.1 (Forge) do not load on 1.21.1 (NeoForge), nor the other way round.
-3. **On 1.21.1, Mine Mine no Mi and AkumaLib do not match.** Mine Mine no Mi `1.21.1-0.11.1` goes with AkumaLib **7.4.0 for 1.21.1**. AkumaLib 7.2.0 and earlier do not load with it, and 7.3.0 and later do not start with Mine Mine no Mi `1.21.1-0.11.0`. Rework Rework no Mi 2.0.0, Missing Missing no Mi 10.0.0 and Race Race no Mi 1.1.1 need AkumaLib 7.4.0 and do not start with an older one.
+3. **On 1.21.1, Mine Mine no Mi and AkumaLib do not match.** Mine Mine no Mi `1.21.1-0.11.1` goes with AkumaLib **7.5.0 for 1.21.1**. AkumaLib 7.2.0 and earlier do not load with it, and 7.3.0 and later do not start with Mine Mine no Mi `1.21.1-0.11.0`. Rework Rework no Mi 3.0.0, Missing Missing no Mi 10.1.0 and Race Race no Mi 1.2.0 need AkumaLib 7.5.0 and do not start with an older one.
 4. **Another addon is in conflict.** The two we know of are in [Known incompatible mods](../incompatible-mods.md).
 5. **Forge is older than 47.4.2** on 1.20.1. Cruise Cruise no Mi does not start with it, and Missing Missing no Mi crashes when a chest is opened.
 
@@ -34,11 +34,11 @@ If none of these is the cause, the crash report names the mod that failed: it is
 
 ## The game closes when I place a wanted poster { #wanted-poster }
 
-On a 1.21.1 server, Mine Mine no Mi `1.21.1-0.11.1` closes the game of the player who places one, or who hits a pirate's summon. AkumaLib 7.4.0 corrects both: [what to download](install.md#what-to-download). Playing alone, neither happens.
+On a 1.21.1 server, Mine Mine no Mi `1.21.1-0.11.1` closes the game of the player who places one, or who hits a pirate's summon. AkumaLib 7.4.0 and later correct both: [what to download](install.md#what-to-download). Playing alone, neither happens.
 
 ## I cannot join the server { #cannot-join }
 
-Your mods are not the server's. Compare the versions of Mine Mine no Mi, **AkumaLib** and every addon: they must be the same on both sides. AkumaLib 7.4.0 does not connect to an older AkumaLib: the server and every player update it together, with Rework Rework no Mi, Missing Missing no Mi and Race Race no Mi. See [On a server](install.md#server).
+Your mods are not the server's. Compare the versions of Mine Mine no Mi, **AkumaLib** and every addon: they must be the same on both sides. AkumaLib 7.5.0 does not connect to an older AkumaLib: the server and every player update it together, with Rework Rework no Mi, Missing Missing no Mi and Race Race no Mi. See [On a server](install.md#server).
 
 ## The server kicks me out { #flying }
 
@@ -82,7 +82,7 @@ Those are the awakened ones. Mine Mine no Mi's option **Enable Awakenings** is o
 
 ## My arrow goes through a Logia { #arrow-through-a-logia }
 
-It is meant to: a Logia's body opens where the blow passes, and the arrow flies on to whoever stands behind. Haki, Seastone and a shield stop it as before. A server that prefers the arrow to bounce off, as it did, sets `logiaDodge = false` in the `[logiaDodge]` section of `serverconfig/akumalib-server.toml` (AkumaLib 7.4.0 for 1.21.1).
+It is meant to: a Logia's body opens where the blow passes, and the arrow flies on to whoever stands behind. Haki, Seastone and a shield stop it as before. A server that prefers the arrow to bounce off, as it did, sets `logiaDodge = false` in the `[logiaDodge]` section of `config/akumalib-server.toml` (AkumaLib 7.4.0 for 1.21.1 or later).
 
 ## A Zoan of the Five Elders has me { #five-elders }
 
